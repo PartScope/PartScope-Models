@@ -1,0 +1,7495 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "lid"
+      },
+      {
+        "id": "floor"
+      },
+      {
+        "id": "lid-fix"
+      },
+      {
+        "id": "mount-screws-l"
+      },
+      {
+        "id": "mount-screws-r"
+      },
+      {
+        "id": "guide"
+      },
+      {
+        "id": "wall-l"
+      },
+      {
+        "id": "wall-r"
+      },
+      {
+        "id": "tray-1"
+      },
+      {
+        "id": "tray-2"
+      },
+      {
+        "id": "tray-3"
+      },
+      {
+        "id": "tray-4"
+      },
+      {
+        "id": "tray-5"
+      },
+      {
+        "id": "tray-6"
+      },
+      {
+        "id": "tray-7"
+      },
+      {
+        "id": "tray-8"
+      },
+      {
+        "id": "backplane"
+      },
+      {
+        "id": "pcb-land"
+      },
+      {
+        "id": "pcb-traces"
+      },
+      {
+        "id": "bp-legend"
+      },
+      {
+        "id": "pcb-smd"
+      },
+      {
+        "id": "led-pairs"
+      },
+      {
+        "id": "logic"
+      },
+      {
+        "id": "sense"
+      },
+      {
+        "id": "bp-convert"
+      },
+      {
+        "id": "bp-i2c"
+      },
+      {
+        "id": "bp-pwr"
+      },
+      {
+        "id": "socket-0"
+      },
+      {
+        "id": "socket-1"
+      },
+      {
+        "id": "socket-2"
+      },
+      {
+        "id": "socket-3"
+      },
+      {
+        "id": "socket-4"
+      },
+      {
+        "id": "socket-5"
+      },
+      {
+        "id": "socket-6"
+      },
+      {
+        "id": "socket-7"
+      },
+      {
+        "id": "bp-pcie-0"
+      },
+      {
+        "id": "bp-pcie-1"
+      },
+      {
+        "id": "bp-pcie-2"
+      },
+      {
+        "id": "bp-pcie-3"
+      },
+      {
+        "id": "bp-sashd-0"
+      },
+      {
+        "id": "bp-sashd-1"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "fan-brace"
+      },
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "cup"
+      },
+      {
+        "id": "axle"
+      },
+      {
+        "id": "stator"
+      },
+      {
+        "id": "bearing"
+      },
+      {
+        "id": "motor-board"
+      },
+      {
+        "id": "wire-grille"
+      },
+      {
+        "id": "fan-fix"
+      },
+      {
+        "id": "tunnel"
+      },
+      {
+        "id": "fan-plate"
+      },
+      {
+        "id": "aux"
+      },
+      {
+        "id": "aux-power"
+      },
+      {
+        "id": "aux-chips"
+      },
+      {
+        "id": "aux-io"
+      },
+      {
+        "id": "bp-harness"
+      },
+      {
+        "id": "fan-cord"
+      },
+      {
+        "id": "bp-retain"
+      }
+    ],
+    "shots": {
+      "lid": {
+        "main": {
+          "view": "detail",
+          "target": "lid",
+          "frame": [
+            "lid"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "floor": {
+        "main": {
+          "view": "detail",
+          "target": "floor",
+          "frame": [
+            "floor"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "lid-fix": {
+        "main": {
+          "view": "detail",
+          "target": "lid-fix",
+          "frame": [
+            "lid-fix"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "mount-screws-l": {
+        "main": {
+          "view": "detail",
+          "target": "mount-screws-l",
+          "frame": [
+            "mount-screws-l"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "mount-screws-r": {
+        "main": {
+          "view": "detail",
+          "target": "mount-screws-r",
+          "frame": [
+            "mount-screws-r"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "guide": {
+        "main": {
+          "view": "detail",
+          "target": "guide",
+          "frame": [
+            "guide"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "wall-l": {
+        "main": {
+          "view": "detail",
+          "target": "wall-l",
+          "frame": [
+            "wall-l"
+          ],
+          "direction": [
+            -1,
+            0.11,
+            0.13
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "wall-r": {
+        "main": {
+          "view": "detail",
+          "target": "wall-r",
+          "frame": [
+            "wall-r"
+          ],
+          "direction": [
+            1,
+            0.11,
+            0.13
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-1": {
+        "main": {
+          "view": "detail",
+          "target": "tray-1",
+          "frame": [
+            "tray-1"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-2": {
+        "main": {
+          "view": "detail",
+          "target": "tray-2",
+          "frame": [
+            "tray-2"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-3": {
+        "main": {
+          "view": "detail",
+          "target": "tray-3",
+          "frame": [
+            "tray-3"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-4": {
+        "main": {
+          "view": "detail",
+          "target": "tray-4",
+          "frame": [
+            "tray-4"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-5": {
+        "main": {
+          "view": "detail",
+          "target": "tray-5",
+          "frame": [
+            "tray-5"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-6": {
+        "main": {
+          "view": "detail",
+          "target": "tray-6",
+          "frame": [
+            "tray-6"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-7": {
+        "main": {
+          "view": "detail",
+          "target": "tray-7",
+          "frame": [
+            "tray-7"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tray-8": {
+        "main": {
+          "view": "detail",
+          "target": "tray-8",
+          "frame": [
+            "tray-8"
+          ],
+          "direction": [
+            0.96,
+            0.41,
+            1.02
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "backplane": {
+        "main": {
+          "view": "detail",
+          "target": "backplane",
+          "frame": [
+            "backplane"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "pcb-land": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-land",
+          "frame": [
+            "pcb-land"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "pcb-traces": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-traces",
+          "frame": [
+            "pcb-traces"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-legend": {
+        "main": {
+          "view": "detail",
+          "target": "bp-legend",
+          "frame": [
+            "bp-legend"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "pcb-smd": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-smd",
+          "frame": [
+            "pcb-smd"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "led-pairs": {
+        "main": {
+          "view": "detail",
+          "target": "led-pairs",
+          "frame": [
+            "led-pairs"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "logic": {
+        "main": {
+          "view": "detail",
+          "target": "logic",
+          "frame": [
+            "logic"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "sense": {
+        "main": {
+          "view": "detail",
+          "target": "sense",
+          "frame": [
+            "sense"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-convert": {
+        "main": {
+          "view": "detail",
+          "target": "bp-convert",
+          "frame": [
+            "bp-convert"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-i2c": {
+        "main": {
+          "view": "detail",
+          "target": "bp-i2c",
+          "frame": [
+            "bp-i2c"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-pwr": {
+        "main": {
+          "view": "detail",
+          "target": "bp-pwr",
+          "frame": [
+            "bp-pwr"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-0": {
+        "main": {
+          "view": "detail",
+          "target": "socket-0",
+          "frame": [
+            "socket-0"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-1": {
+        "main": {
+          "view": "detail",
+          "target": "socket-1",
+          "frame": [
+            "socket-1"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-2": {
+        "main": {
+          "view": "detail",
+          "target": "socket-2",
+          "frame": [
+            "socket-2"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-3": {
+        "main": {
+          "view": "detail",
+          "target": "socket-3",
+          "frame": [
+            "socket-3"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-4": {
+        "main": {
+          "view": "detail",
+          "target": "socket-4",
+          "frame": [
+            "socket-4"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-5": {
+        "main": {
+          "view": "detail",
+          "target": "socket-5",
+          "frame": [
+            "socket-5"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-6": {
+        "main": {
+          "view": "detail",
+          "target": "socket-6",
+          "frame": [
+            "socket-6"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "socket-7": {
+        "main": {
+          "view": "detail",
+          "target": "socket-7",
+          "frame": [
+            "socket-7"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-pcie-0": {
+        "main": {
+          "view": "detail",
+          "target": "bp-pcie-0",
+          "frame": [
+            "bp-pcie-0"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-pcie-1": {
+        "main": {
+          "view": "detail",
+          "target": "bp-pcie-1",
+          "frame": [
+            "bp-pcie-1"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-pcie-2": {
+        "main": {
+          "view": "detail",
+          "target": "bp-pcie-2",
+          "frame": [
+            "bp-pcie-2"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-pcie-3": {
+        "main": {
+          "view": "detail",
+          "target": "bp-pcie-3",
+          "frame": [
+            "bp-pcie-3"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-sashd-0": {
+        "main": {
+          "view": "detail",
+          "target": "bp-sashd-0",
+          "frame": [
+            "bp-sashd-0"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-sashd-1": {
+        "main": {
+          "view": "detail",
+          "target": "bp-sashd-1",
+          "frame": [
+            "bp-sashd-1"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "fan-brace": {
+        "main": {
+          "view": "detail",
+          "target": "fan-brace",
+          "frame": [
+            "fan-brace"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "cup": {
+        "main": {
+          "view": "detail",
+          "target": "cup",
+          "frame": [
+            "cup"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "axle": {
+        "main": {
+          "view": "detail",
+          "target": "axle",
+          "frame": [
+            "axle"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "stator": {
+        "main": {
+          "view": "detail",
+          "target": "stator",
+          "frame": [
+            "stator"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bearing": {
+        "main": {
+          "view": "detail",
+          "target": "bearing",
+          "frame": [
+            "bearing"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "motor-board": {
+        "main": {
+          "view": "detail",
+          "target": "motor-board",
+          "frame": [
+            "motor-board"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "wire-grille": {
+        "main": {
+          "view": "detail",
+          "target": "wire-grille",
+          "frame": [
+            "wire-grille"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "fan-fix": {
+        "main": {
+          "view": "detail",
+          "target": "fan-fix",
+          "frame": [
+            "fan-fix"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "tunnel": {
+        "main": {
+          "view": "detail",
+          "target": "tunnel",
+          "frame": [
+            "tunnel"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "fan-plate": {
+        "main": {
+          "view": "detail",
+          "target": "fan-plate",
+          "frame": [
+            "fan-plate"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "aux": {
+        "main": {
+          "view": "detail",
+          "target": "aux",
+          "frame": [
+            "aux"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "aux-power": {
+        "main": {
+          "view": "detail",
+          "target": "aux-power",
+          "frame": [
+            "aux-power"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "aux-chips": {
+        "main": {
+          "view": "detail",
+          "target": "aux-chips",
+          "frame": [
+            "aux-chips"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-io",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "aux-io": {
+        "main": {
+          "view": "detail",
+          "target": "aux-io",
+          "frame": [
+            "aux-io"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "bp-harness",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-harness": {
+        "main": {
+          "view": "detail",
+          "target": "bp-harness",
+          "frame": [
+            "bp-harness"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "fan-cord",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "fan-cord": {
+        "main": {
+          "view": "detail",
+          "target": "fan-cord",
+          "frame": [
+            "fan-cord"
+          ],
+          "direction": [
+            0.38,
+            0.21,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "bp-retain"
+          ],
+          "lit": []
+        }
+      },
+      "bp-retain": {
+        "main": {
+          "view": "detail",
+          "target": "bp-retain",
+          "frame": [
+            "bp-retain"
+          ],
+          "direction": [
+            0.1,
+            0.065,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.24,
+          "hidden": [
+            "lid",
+            "floor",
+            "lid-fix",
+            "mount-screws-l",
+            "mount-screws-r",
+            "guide",
+            "wall-l",
+            "wall-r",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "backplane",
+            "pcb-land",
+            "pcb-traces",
+            "bp-legend",
+            "pcb-smd",
+            "led-pairs",
+            "logic",
+            "sense",
+            "bp-convert",
+            "bp-i2c",
+            "bp-pwr",
+            "socket-0",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "bp-pcie-0",
+            "bp-pcie-1",
+            "bp-pcie-2",
+            "bp-pcie-3",
+            "bp-sashd-0",
+            "bp-sashd-1",
+            "fan-frame",
+            "fan-brace",
+            "impeller",
+            "cup",
+            "axle",
+            "stator",
+            "bearing",
+            "motor-board",
+            "wire-grille",
+            "fan-fix",
+            "tunnel",
+            "fan-plate",
+            "aux",
+            "aux-power",
+            "aux-chips",
+            "aux-io",
+            "bp-harness",
+            "fan-cord"
+          ],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "lid": "lid",
+      "floor": "floor",
+      "lid-fix": "lid-fix",
+      "mount-screws-l": "mount-screws-l",
+      "mount-screws-r": "mount-screws-r",
+      "guide": "guide",
+      "wall-l": "wall-l",
+      "wall-r": "wall-r",
+      "tray-1": "tray-1",
+      "tray-2": "tray-2",
+      "tray-3": "tray-3",
+      "tray-4": "tray-4",
+      "tray-5": "tray-5",
+      "tray-6": "tray-6",
+      "tray-7": "tray-7",
+      "tray-8": "tray-8",
+      "backplane": "backplane",
+      "pcb-land": "pcb-land",
+      "pcb-traces": "pcb-traces",
+      "bp-legend": "bp-legend",
+      "pcb-smd": "pcb-smd",
+      "led-pairs": "led-pairs",
+      "logic": "logic",
+      "sense": "sense",
+      "bp-convert": "bp-convert",
+      "bp-i2c": "bp-i2c",
+      "bp-pwr": "bp-pwr",
+      "socket-0": "socket-0",
+      "socket-1": "socket-1",
+      "socket-2": "socket-2",
+      "socket-3": "socket-3",
+      "socket-4": "socket-4",
+      "socket-5": "socket-5",
+      "socket-6": "socket-6",
+      "socket-7": "socket-7",
+      "bp-pcie-0": "bp-pcie-0",
+      "bp-pcie-1": "bp-pcie-1",
+      "bp-pcie-2": "bp-pcie-2",
+      "bp-pcie-3": "bp-pcie-3",
+      "bp-sashd-0": "bp-sashd-0",
+      "bp-sashd-1": "bp-sashd-1",
+      "fan-frame": "fan-frame",
+      "fan-brace": "fan-brace",
+      "impeller": "impeller",
+      "cup": "cup",
+      "axle": "axle",
+      "stator": "stator",
+      "bearing": "bearing",
+      "motor-board": "motor-board",
+      "wire-grille": "wire-grille",
+      "fan-fix": "fan-fix",
+      "tunnel": "tunnel",
+      "fan-plate": "fan-plate",
+      "aux": "aux",
+      "aux-power": "aux-power",
+      "aux-chips": "aux-chips",
+      "aux-io": "aux-io",
+      "bp-harness": "bp-harness",
+      "fan-cord": "fan-cord",
+      "bp-retain": "bp-retain"
+    },
+    "markers": [
+      {
+        "part": "wall-r",
+        "owner": "wall-r",
+        "origin": [
+          142.5375,
+          42.1485,
+          122.849995
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "tray-3",
+        "owner": "tray-3",
+        "origin": [
+          46.27,
+          42.05879,
+          125.35
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "tray-7",
+        "owner": "tray-7",
+        "origin": [
+          117.55,
+          42.05879,
+          125.35
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "backplane",
+        "owner": "backplane",
+        "origin": [
+          73,
+          42.05,
+          0
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "wire-grille",
+        "owner": "wire-grille",
+        "origin": [
+          108.29337,
+          43.00852,
+          -123.79876
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "aux",
+        "owner": "aux",
+        "origin": [
+          17.85,
+          42.05,
+          -107.185
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "aux-power",
+        "owner": "aux-power",
+        "origin": [
+          20.33,
+          60.67,
+          -115.375
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.74,
+          0.38,
+          1.19
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.055,
+          0.061,
+          -1
+        ],
+        "yaw": 178
+      },
+      "inside": {
+        "view": "inside",
+        "hidden": [
+          "lid",
+          "floor",
+          "lid-fix",
+          "mount-screws-l",
+          "mount-screws-r",
+          "guide",
+          "wall-l",
+          "wall-r",
+          "tray-1",
+          "tray-2",
+          "tray-3",
+          "tray-4",
+          "tray-5",
+          "tray-6",
+          "tray-7",
+          "tray-8",
+          "fan-frame",
+          "fan-brace",
+          "impeller",
+          "cup",
+          "axle",
+          "stator",
+          "bearing",
+          "motor-board",
+          "wire-grille",
+          "fan-fix",
+          "tunnel",
+          "fan-plate",
+          "aux",
+          "aux-power",
+          "aux-chips",
+          "aux-io",
+          "bp-harness",
+          "fan-cord",
+          "bp-retain"
+        ],
+        "direction": [
+          0.12,
+          0.04,
+          1
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          1,
+          0.43,
+          0.62
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "lid",
+      "part": "lid",
+      "label": "上盖 · 折弯镀锌钢板",
+      "name": "上盖 · 折弯镀锌钢板",
+      "subtitle": "上盖 · 折弯镀锌钢板",
+      "title": "上盖 · 折弯镀锌钢板",
+      "description": "机身宽度按 146 mm 配准。前缘两侧搭接，顶部通孔及尾端压住导风罩的位置取自斜视图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "case"
+    },
+    {
+      "id": "floor",
+      "part": "floor",
+      "label": "底板 · 双层前止口",
+      "name": "底板 · 双层前止口",
+      "subtitle": "底板 · 双层前止口",
+      "title": "底板 · 双层前止口",
+      "description": "下侧无完整同版照片，按 SGCC 机身、前缘双折边和两列孔距还原。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "case"
+    },
+    {
+      "id": "lid-fix",
+      "part": "lid-fix",
+      "label": "上盖定位铆钉与锁固件",
+      "name": "上盖定位铆钉与锁固件",
+      "subtitle": "上盖定位铆钉与锁固件",
+      "title": "上盖定位铆钉与锁固件",
+      "description": "上盖前边与尾端有沉孔。头型、选用的紧固深度依板厚推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "mount-screws-l",
+      "part": "mount-screws-l",
+      "label": "左侧光驱位预装钉 · 四枚",
+      "name": "左侧光驱位预装钉 · 四枚",
+      "subtitle": "左侧光驱位预装钉 · 四枚",
+      "title": "左侧光驱位预装钉 · 四枚",
+      "description": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "mount-screws-r",
+      "part": "mount-screws-r",
+      "label": "右侧光驱位预装钉 · 四枚",
+      "name": "右侧光驱位预装钉 · 四枚",
+      "subtitle": "右侧光驱位预装钉 · 四枚",
+      "title": "右侧光驱位预装钉 · 四枚",
+      "description": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "guide",
+      "part": "guide",
+      "label": "双排滚边滑轨与止挡",
+      "name": "双排滚边滑轨与止挡",
+      "subtitle": "双排滚边滑轨与止挡",
+      "title": "双排滚边滑轨与止挡",
+      "description": "按 8 个立置托盘及背板节距配出上下滑轨，前口保留直抽净空。内侧筋、止动舌和折弯厚度未获原厂分件图。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "wall-l",
+      "part": "wall-l",
+      "label": "左侧板 · 压筋与光驱位孔",
+      "name": "左侧板 · 压筋与光驱位孔",
+      "subtitle": "左侧板 · 压筋与光驱位孔",
+      "title": "左侧板 · 压筋与光驱位孔",
+      "description": "原图未显示完整左侧，按右侧及双光驱孔位对称推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "case"
+    },
+    {
+      "id": "wall-r",
+      "part": "wall-r",
+      "label": "右侧板 · 压筋与光驱位孔",
+      "name": "右侧板 · 压筋与光驱位孔",
+      "subtitle": "右侧板 · 压筋与光驱位孔",
+      "title": "右侧板 · 压筋与光驱位孔",
+      "description": "同型号右前视可见四处宽压筋、前后两列小孔、头端冲孔和尾缘两处扣窗。用 SFF-8551 侧孔 79.2 mm 复核。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "case"
+    },
+    {
+      "id": "tray-1",
+      "part": "tray-1",
+      "label": "黄色托盘 1 · HDD_0",
+      "name": "黄色托盘 1 · HDD_0",
+      "subtitle": "黄色托盘 1 · HDD_0",
+      "title": "黄色托盘 1 · HDD_0",
+      "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE00 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-2",
+      "part": "tray-2",
+      "label": "黄色托盘 2 · HDD_1",
+      "name": "黄色托盘 2 · HDD_1",
+      "subtitle": "黄色托盘 2 · HDD_1",
+      "title": "黄色托盘 2 · HDD_1",
+      "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE01 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-3",
+      "part": "tray-3",
+      "label": "黄色托盘 3 · HDD_2",
+      "name": "黄色托盘 3 · HDD_2",
+      "subtitle": "黄色托盘 3 · HDD_2",
+      "title": "黄色托盘 3 · HDD_2",
+      "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE02 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-4",
+      "part": "tray-4",
+      "label": "黄色托盘 4 · HDD_3",
+      "name": "黄色托盘 4 · HDD_3",
+      "subtitle": "黄色托盘 4 · HDD_3",
+      "title": "黄色托盘 4 · HDD_3",
+      "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE03 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-5",
+      "part": "tray-5",
+      "label": "蓝色托盘 5 · HDD_4",
+      "name": "蓝色托盘 5 · HDD_4",
+      "subtitle": "蓝色托盘 5 · HDD_4",
+      "title": "蓝色托盘 5 · HDD_4",
+      "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-6",
+      "part": "tray-6",
+      "label": "蓝色托盘 6 · HDD_5",
+      "name": "蓝色托盘 6 · HDD_5",
+      "subtitle": "蓝色托盘 6 · HDD_5",
+      "title": "蓝色托盘 6 · HDD_5",
+      "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-7",
+      "part": "tray-7",
+      "label": "蓝色托盘 7 · HDD_6",
+      "name": "蓝色托盘 7 · HDD_6",
+      "subtitle": "蓝色托盘 7 · HDD_6",
+      "title": "蓝色托盘 7 · HDD_6",
+      "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "tray-8",
+      "part": "tray-8",
+      "label": "蓝色托盘 8 · HDD_7",
+      "name": "蓝色托盘 8 · HDD_7",
+      "subtitle": "蓝色托盘 8 · HDD_7",
+      "title": "蓝色托盘 8 · HDD_7",
+      "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "backplane",
+      "part": "backplane",
+      "label": "380-23710-3011A1 · 蓝色八层背板",
+      "name": "380-23710-3011A1 · 蓝色八层背板",
+      "subtitle": "380-23710-3011A1 · 蓝色八层背板",
+      "title": "380-23710-3011A1 · 蓝色八层背板",
+      "description": "SK62801 订货表将 4T4S 版对应到该背板。RM238 手册图 86、87 提供双面参照。142 × 80 × 2.4 mm，七个过风槽，FR4 叠层按手册。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "pcb-land",
+      "part": "pcb-land",
+      "label": "镀金接地耳、金属化孔与焊脚",
+      "name": "镀金接地耳、金属化孔与焊脚",
+      "subtitle": "镀金接地耳、金属化孔与焊脚",
+      "title": "镀金接地耳、金属化孔与焊脚",
+      "description": "根据同号板正反面的安装耳、针脚电镀区及裸铜定位孔配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "pcb-traces",
+      "part": "pcb-traces",
+      "label": "表层走线与过孔",
+      "name": "表层走线与过孔",
+      "subtitle": "表层走线与过孔",
+      "title": "表层走线与过孔",
+      "description": "只绘可辨区域附近的表层线路形态。未获得叠层文件或网表，差分对走向与过孔不能用于制板。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "bp-legend",
+      "part": "bp-legend",
+      "label": "背板双面白油丝印与原厂字标",
+      "name": "背板双面白油丝印与原厂字标",
+      "subtitle": "背板双面白油丝印与原厂字标",
+      "title": "背板双面白油丝印与原厂字标",
+      "description": "图 86、87 内可辨的 HDD、SASHD、PCIE、LED 和器件位号按矢量字重排。未复写个体条码及不可读批次。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "pcb-smd",
+      "part": "pcb-smd",
+      "label": "双面阻容与端接器件",
+      "name": "双面阻容与端接器件",
+      "subtitle": "双面阻容与端接器件",
+      "title": "双面阻容与端接器件",
+      "description": "以重复盘位周边阵列和背面终端网络为依据。贴片外廓复用 0402、0603、0805 公件，数值及被遮位置未核实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "led-pairs",
+      "part": "led-pairs",
+      "label": "八组双灯 · 活动与故障状态",
+      "name": "八组双灯 · 活动与故障状态",
+      "subtitle": "八组双灯 · 活动与故障状态",
+      "title": "八组双灯 · 活动与故障状态",
+      "description": "图 86 板底 LD11 至 LD82 共八对。空托盘时显示未点亮的 LED 与导光件。手册蓝色表示在位，绿色活动，红色为故障或状态提示。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "logic",
+      "part": "logic",
+      "label": "U01 与 U10 · 监控逻辑封装",
+      "name": "U01 与 U10 · 监控逻辑封装",
+      "subtitle": "U01 与 U10 · 监控逻辑封装",
+      "title": "U01 与 U10 · 监控逻辑封装",
+      "description": "图 87 的四边引脚、图 86 双排引脚可辨。按邻近接口比例选近似封装，不标控制器料号、字版或固件。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "sense",
+      "part": "sense",
+      "label": "U02 · 温度监控",
+      "name": "U02 · 温度监控",
+      "subtitle": "U02 · 温度监控",
+      "title": "U02 · 温度监控",
+      "description": "RM238 手册第 67 页将 U02 标为 TMP75。封装尺寸以可见轮廓校正，实装字印不可读。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "bp-convert",
+      "part": "bp-convert",
+      "label": "背板降压区与电感",
+      "name": "背板降压区与电感",
+      "subtitle": "背板降压区与电感",
+      "title": "背板降压区与电感",
+      "description": "根据图 87 上下两组磁件、开关器件及电容外形放样。电路参数与芯片字符未确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "component"
+    },
+    {
+      "id": "bp-i2c",
+      "part": "bp-i2c",
+      "label": "I²C 监控接头与跳线座",
+      "name": "I²C 监控接头与跳线座",
+      "subtitle": "I²C 监控接头与跳线座",
+      "title": "I²C 监控接头与跳线座",
+      "description": "手册图 87 标注两组 4 针，其中一组传递 LED 信号，另一组用于温度监测。跳线状态以控制卡说明为准。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-pwr",
+      "part": "bp-pwr",
+      "label": "背板内部 · 2 × 4 Mini-Fit",
+      "name": "背板内部 · 2 × 4 Mini-Fit",
+      "subtitle": "背板内部 · 2 × 4 Mini-Fit",
+      "title": "背板内部 · 2 × 4 Mini-Fit",
+      "description": "手册图 87 的 A 端为 12 V 背板输入，间距 4.2 mm。库件仅复用外形，不等于 CPU 电源定义。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "socket-0",
+      "part": "socket-0",
+      "label": "SFF-8639 · 68 针三模 · HDD_0",
+      "name": "SFF-8639 · 68 针三模 · HDD_0",
+      "subtitle": "SFF-8639 · 68 针三模 · HDD_0",
+      "title": "SFF-8639 · 68 针三模 · HDD_0",
+      "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-1",
+      "part": "socket-1",
+      "label": "SFF-8639 · 68 针三模 · HDD_1",
+      "name": "SFF-8639 · 68 针三模 · HDD_1",
+      "subtitle": "SFF-8639 · 68 针三模 · HDD_1",
+      "title": "SFF-8639 · 68 针三模 · HDD_1",
+      "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-2",
+      "part": "socket-2",
+      "label": "SFF-8639 · 68 针三模 · HDD_2",
+      "name": "SFF-8639 · 68 针三模 · HDD_2",
+      "subtitle": "SFF-8639 · 68 针三模 · HDD_2",
+      "title": "SFF-8639 · 68 针三模 · HDD_2",
+      "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-3",
+      "part": "socket-3",
+      "label": "SFF-8639 · 68 针三模 · HDD_3",
+      "name": "SFF-8639 · 68 针三模 · HDD_3",
+      "subtitle": "SFF-8639 · 68 针三模 · HDD_3",
+      "title": "SFF-8639 · 68 针三模 · HDD_3",
+      "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-4",
+      "part": "socket-4",
+      "label": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+      "name": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+      "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+      "title": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+      "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-5",
+      "part": "socket-5",
+      "label": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+      "name": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+      "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+      "title": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+      "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-6",
+      "part": "socket-6",
+      "label": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+      "name": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+      "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+      "title": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+      "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-7",
+      "part": "socket-7",
+      "label": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+      "name": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+      "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+      "title": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+      "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "bp-pcie-0",
+      "part": "bp-pcie-0",
+      "label": "PCIE00 · OCuLink 4i",
+      "name": "PCIE00 · OCuLink 4i",
+      "subtitle": "PCIE00 · OCuLink 4i",
+      "title": "PCIE00 · OCuLink 4i",
+      "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-pcie-1",
+      "part": "bp-pcie-1",
+      "label": "PCIE01 · OCuLink 4i",
+      "name": "PCIE01 · OCuLink 4i",
+      "subtitle": "PCIE01 · OCuLink 4i",
+      "title": "PCIE01 · OCuLink 4i",
+      "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-pcie-2",
+      "part": "bp-pcie-2",
+      "label": "PCIE02 · OCuLink 4i",
+      "name": "PCIE02 · OCuLink 4i",
+      "subtitle": "PCIE02 · OCuLink 4i",
+      "title": "PCIE02 · OCuLink 4i",
+      "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-pcie-3",
+      "part": "bp-pcie-3",
+      "label": "PCIE03 · OCuLink 4i",
+      "name": "PCIE03 · OCuLink 4i",
+      "subtitle": "PCIE03 · OCuLink 4i",
+      "title": "PCIE03 · OCuLink 4i",
+      "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-sashd-0",
+      "part": "bp-sashd-0",
+      "label": "SASHD00 · Mini-SAS HD 4i",
+      "name": "SASHD00 · Mini-SAS HD 4i",
+      "subtitle": "SASHD00 · Mini-SAS HD 4i",
+      "title": "SASHD00 · Mini-SAS HD 4i",
+      "description": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-sashd-1",
+      "part": "bp-sashd-1",
+      "label": "SASHD01 · Mini-SAS HD 4i",
+      "name": "SASHD01 · Mini-SAS HD 4i",
+      "subtitle": "SASHD01 · Mini-SAS HD 4i",
+      "title": "SASHD01 · Mini-SAS HD 4i",
+      "description": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "80 × 80 × 38 mm 风扇框",
+      "name": "80 × 80 × 38 mm 风扇框",
+      "subtitle": "80 × 80 × 38 mm 风扇框",
+      "title": "80 × 80 × 38 mm 风扇框",
+      "description": "该 SKU 后装一把 80 × 38 mm 风扇。按常用 71.5 mm 孔距和后视轮廓复原。框体深度按规格，安装孔位是工程基准。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "shell"
+    },
+    {
+      "id": "fan-brace",
+      "part": "fan-brace",
+      "label": "出风侧静叶与电机座",
+      "name": "出风侧静叶与电机座",
+      "subtitle": "出风侧静叶与电机座",
+      "title": "出风侧静叶与电机座",
+      "description": "后视能见轮毂和沿支臂引出的四芯线。支臂断面及导线槽依同类高压轴流扇推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "风扇叶轮 · 七片扭转翼型",
+      "name": "风扇叶轮 · 七片扭转翼型",
+      "subtitle": "风扇叶轮 · 七片扭转翼型",
+      "title": "风扇叶轮 · 七片扭转翼型",
+      "description": "尾面被护网遮挡，按常见 8038 轴流扇还原七片变螺距叶轮。轴向由机内流向后侧，慢转用于观察，叶数与额定转速待核实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "cup",
+      "part": "cup",
+      "label": "转子钢杯与永磁环",
+      "name": "转子钢杯与永磁环",
+      "subtitle": "转子钢杯与永磁环",
+      "title": "转子钢杯与永磁环",
+      "description": "按同类无刷轴流扇的套杯结构还原磁环、背铁和轴套。未取得本机电机剖面。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "axle",
+      "part": "axle",
+      "label": "转轴与扣环",
+      "name": "转轴与扣环",
+      "subtitle": "转轴与扣环",
+      "title": "转轴与扣环",
+      "description": "轴体和端部扣环同轴旋转。内部规格按 80 mm 风扇空间推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "stator",
+      "part": "stator",
+      "label": "定子 · 四极硅钢片与漆包铜绕组",
+      "name": "定子 · 四极硅钢片与漆包铜绕组",
+      "subtitle": "定子 · 四极硅钢片与漆包铜绕组",
+      "title": "定子 · 四极硅钢片与漆包铜绕组",
+      "description": "按四极无刷电机示意，槽型、匝数和磁路未经同版拆解确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "coil"
+    },
+    {
+      "id": "bearing",
+      "part": "bearing",
+      "label": "轴承座与双列滚珠",
+      "name": "轴承座与双列滚珠",
+      "subtitle": "轴承座与双列滚珠",
+      "title": "轴承座与双列滚珠",
+      "description": "参考 8038 服务器风扇内部空间绘制两组轴承。所用轴承及额定寿命须核实实物。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "component"
+    },
+    {
+      "id": "motor-board",
+      "part": "motor-board",
+      "label": "风扇电机驱动板",
+      "name": "风扇电机驱动板",
+      "subtitle": "风扇电机驱动板",
+      "title": "风扇电机驱动板",
+      "description": "环形驱动小板、驱动开关与传感器按同类无刷电机推定，无已辨器件字版。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pcb"
+    },
+    {
+      "id": "wire-grille",
+      "part": "wire-grille",
+      "label": "黑色钢丝风扇护网",
+      "name": "黑色钢丝风扇护网",
+      "subtitle": "黑色钢丝风扇护网",
+      "title": "黑色钢丝风扇护网",
+      "description": "同型号背照中的同心防护圈与对角压杆。两颗对角螺钉从后方固定，另两孔可见。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-fix",
+      "part": "fan-fix",
+      "label": "风扇对角紧固件",
+      "name": "风扇对角紧固件",
+      "subtitle": "风扇对角紧固件",
+      "title": "风扇对角紧固件",
+      "description": "按后视图左上与右下的两颗螺钉配准。夹持长度为模型量测值，实物牙型待核。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "tunnel",
+      "part": "tunnel",
+      "label": "后段导风罩 · 黑色折边",
+      "name": "后段导风罩 · 黑色折边",
+      "subtitle": "后段导风罩 · 黑色折边",
+      "title": "后段导风罩 · 黑色折边",
+      "description": "实物右侧黑色尾罩可见两道加强筋，顶盖和底面分别压至后框。内部接缝和风道深度据 250.7 mm 总深推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "shell"
+    },
+    {
+      "id": "fan-plate",
+      "part": "fan-plate",
+      "label": "后板 · 进线开口与风扇座",
+      "name": "后板 · 进线开口与风扇座",
+      "subtitle": "后板 · 进线开口与风扇座",
+      "title": "后板 · 进线开口与风扇座",
+      "description": "由风扇侧面与后视窗口确定功能区域。固定耳厚度、卡扣和背面进线窗口的隐藏部分依装配空间还原。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "aux",
+      "part": "aux",
+      "label": "窄型绿板 · 尾部供电与风扇控制",
+      "name": "窄型绿板 · 尾部供电与风扇控制",
+      "subtitle": "窄型绿板 · 尾部供电与风扇控制",
+      "title": "窄型绿板 · 尾部供电与风扇控制",
+      "description": "原厂背照可见窄绿色电路板与上下两枚固定螺钉。按板边比例配准，背面及内部走线待核。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "pcb"
+    },
+    {
+      "id": "aux-power",
+      "part": "aux-power",
+      "label": "外部大 D 形四针供电口",
+      "name": "外部大 D 形四针供电口",
+      "subtitle": "外部大 D 形四针供电口",
+      "title": "外部大 D 形四针供电口",
+      "description": "尾部绿板可见带斜角外壳和四个圆形触针，按 5.08 mm 间距还原。背板侧八针与本端功能区分，未确认线束分配和供电能力。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "aux-chips",
+      "part": "aux-chips",
+      "label": "小板监控区与贴片网络",
+      "name": "小板监控区与贴片网络",
+      "subtitle": "小板监控区与贴片网络",
+      "title": "小板监控区与贴片网络",
+      "description": "后视上部可见方形封装、右缘有分立元件及识别点，按外廓放置。白色小签未获可辨文字。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "aux-io",
+      "part": "aux-io",
+      "label": "小板插座与四线风扇插头",
+      "name": "小板插座与四线风扇插头",
+      "subtitle": "小板插座与四线风扇插头",
+      "title": "小板插座与四线风扇插头",
+      "description": "尾部小板可见两组浅色端子和一组四线风扇插头。功能与针序未见同版手册，不作为接线依据。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "bp-harness",
+      "part": "bp-harness",
+      "label": "背板内侧延长线束",
+      "name": "背板内侧延长线束",
+      "subtitle": "背板内侧延长线束",
+      "title": "背板内侧延长线束",
+      "description": "包装列出电源延长线。只按 2 × 4 板座和尾部小板间可用空间画出内部候选路径，不代表已证实的转接拓扑、线序或线规。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-cord",
+      "part": "fan-cord",
+      "label": "四芯风扇尾线与热缩管",
+      "name": "四芯风扇尾线与热缩管",
+      "subtitle": "四芯风扇尾线与热缩管",
+      "title": "四芯风扇尾线与热缩管",
+      "description": "原厂背照可见黑、红、黄、蓝导线，自支臂引向小板。隐藏的电机出口、弯曲半径及长度为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "bp-retain",
+      "part": "bp-retain",
+      "label": "背板安装梁与压铆螺柱",
+      "name": "背板安装梁与压铆螺柱",
+      "subtitle": "背板安装梁与压铆螺柱",
+      "title": "背板安装梁与压铆螺柱",
+      "description": "按蓝板接地耳和上下壳体设置承托梁。上方定位孔及下方板耳位置来自同号板，螺柱厚度、攻丝方式待核。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    }
+  ],
+  "data": {
+    "id": "chenbro-sk62801-tri",
+    "hash": "v-03f42675effa47",
+    "assetId": "v-03f42675effa47",
+    "dimensions": {
+      "width": 146,
+      "height": 84.1,
+      "depth": 250.7
+    },
+    "triangles": 680270,
+    "components": [
+      {
+        "id": "lid",
+        "name": "上盖 · 折弯镀锌钢板",
+        "kind": "case",
+        "grade": "observed",
+        "detail": "机身宽度按 146 mm 配准。前缘两侧搭接，顶部通孔及尾端压住导风罩的位置取自斜视图。",
+        "explode": [
+          0,
+          66,
+          0
+        ],
+        "side": "front",
+        "label": "上盖 · 折弯镀锌钢板",
+        "level": "observed",
+        "center": [
+          73,
+          1.6075,
+          44.4
+        ],
+        "size": [
+          146,
+          2.585,
+          156.89999
+        ]
+      },
+      {
+        "id": "floor",
+        "name": "底板 · 双层前止口",
+        "kind": "case",
+        "grade": "inferred",
+        "detail": "下侧无完整同版照片，按 SGCC 机身、前缘双折边和两列孔距还原。",
+        "explode": [
+          0,
+          -48,
+          0
+        ],
+        "side": "front",
+        "label": "底板 · 双层前止口",
+        "level": "inferred",
+        "center": [
+          73,
+          82.65,
+          44.4
+        ],
+        "size": [
+          146,
+          2.9,
+          156.89999
+        ]
+      },
+      {
+        "id": "lid-fix",
+        "name": "上盖定位铆钉与锁固件",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "上盖前边与尾端有沉孔。头型、选用的紧固深度依板厚推定。",
+        "explode": [
+          0,
+          83,
+          0
+        ],
+        "side": "front",
+        "label": "上盖定位铆钉与锁固件",
+        "level": "observed",
+        "center": [
+          73,
+          1.17,
+          44.225
+        ],
+        "size": [
+          138.65,
+          2.34,
+          150.7
+        ]
+      },
+      {
+        "id": "mount-screws-l",
+        "name": "左侧光驱位预装钉 · 四枚",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+        "explode": [
+          -84,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "左侧光驱位预装钉 · 四枚",
+        "level": "inferred",
+        "center": [
+          0.95,
+          41.275,
+          30.85
+        ],
+        "size": [
+          1.9,
+          47.83,
+          84.98
+        ]
+      },
+      {
+        "id": "mount-screws-r",
+        "name": "右侧光驱位预装钉 · 四枚",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+        "explode": [
+          84,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "右侧光驱位预装钉 · 四枚",
+        "level": "observed",
+        "center": [
+          145.05,
+          41.275,
+          30.85
+        ],
+        "size": [
+          1.9,
+          47.83,
+          84.98
+        ]
+      },
+      {
+        "id": "guide",
+        "name": "双排滚边滑轨与止挡",
+        "kind": "bracket",
+        "grade": "inferred",
+        "detail": "按 8 个立置托盘及背板节距配出上下滑轨，前口保留直抽净空。内侧筋、止动舌和折弯厚度未获原厂分件图。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "双排滚边滑轨与止挡",
+        "level": "inferred",
+        "center": [
+          73,
+          42.2975,
+          61.8
+        ],
+        "size": [
+          143.08999,
+          80.955,
+          116.85
+        ]
+      },
+      {
+        "id": "wall-l",
+        "name": "左侧板 · 压筋与光驱位孔",
+        "kind": "case",
+        "grade": "inferred",
+        "detail": "原图未显示完整左侧，按右侧及双光驱孔位对称推定。",
+        "explode": [
+          -64,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "左侧板 · 压筋与光驱位孔",
+        "level": "inferred",
+        "center": [
+          3.4625,
+          42.1485,
+          44.4
+        ],
+        "size": [
+          6.915,
+          81.843,
+          156.89999
+        ]
+      },
+      {
+        "id": "wall-r",
+        "name": "右侧板 · 压筋与光驱位孔",
+        "kind": "case",
+        "grade": "observed",
+        "detail": "同型号右前视可见四处宽压筋、前后两列小孔、头端冲孔和尾缘两处扣窗。用 SFF-8551 侧孔 79.2 mm 复核。",
+        "explode": [
+          64,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "右侧板 · 压筋与光驱位孔",
+        "level": "observed",
+        "center": [
+          142.5375,
+          42.1485,
+          44.4
+        ],
+        "size": [
+          6.915,
+          81.843,
+          156.89999
+        ]
+      },
+      {
+        "id": "tray-1",
+        "name": "黄色托盘 1 · HDD_0",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE00 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          138
+        ],
+        "side": "front",
+        "label": "黄色托盘 1 · HDD_0",
+        "level": "observed",
+        "center": [
+          10.63,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-2",
+        "name": "黄色托盘 2 · HDD_1",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE01 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          151
+        ],
+        "side": "front",
+        "label": "黄色托盘 2 · HDD_1",
+        "level": "observed",
+        "center": [
+          28.45,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-3",
+        "name": "黄色托盘 3 · HDD_2",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE02 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          194
+        ],
+        "side": "front",
+        "label": "黄色托盘 3 · HDD_2",
+        "level": "observed",
+        "center": [
+          46.27,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-4",
+        "name": "黄色托盘 4 · HDD_3",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE03 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          125
+        ],
+        "side": "front",
+        "label": "黄色托盘 4 · HDD_3",
+        "level": "observed",
+        "center": [
+          64.09,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-5",
+        "name": "蓝色托盘 5 · HDD_4",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          138
+        ],
+        "side": "front",
+        "label": "蓝色托盘 5 · HDD_4",
+        "level": "observed",
+        "center": [
+          81.91,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-6",
+        "name": "蓝色托盘 6 · HDD_5",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          151
+        ],
+        "side": "front",
+        "label": "蓝色托盘 6 · HDD_5",
+        "level": "observed",
+        "center": [
+          99.73,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-7",
+        "name": "蓝色托盘 7 · HDD_6",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          164
+        ],
+        "side": "front",
+        "label": "蓝色托盘 7 · HDD_6",
+        "level": "observed",
+        "center": [
+          117.55,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "tray-8",
+        "name": "蓝色托盘 8 · HDD_7",
+        "kind": "tray",
+        "grade": "observed",
+        "detail": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "explode": [
+          0,
+          0,
+          125
+        ],
+        "side": "front",
+        "label": "蓝色托盘 8 · HDD_7",
+        "level": "observed",
+        "center": [
+          135.37,
+          42.05879,
+          63.785
+        ],
+        "size": [
+          16.42,
+          77.26758,
+          123.13
+        ]
+      },
+      {
+        "id": "backplane",
+        "name": "380-23710-3011A1 · 蓝色八层背板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "SK62801 订货表将 4T4S 版对应到该背板。RM238 手册图 86、87 提供双面参照。142 × 80 × 2.4 mm，七个过风槽，FR4 叠层按手册。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "380-23710-3011A1 · 蓝色八层背板",
+        "level": "observed",
+        "center": [
+          73,
+          42.05,
+          -1.2
+        ],
+        "size": [
+          142,
+          80,
+          2.4
+        ]
+      },
+      {
+        "id": "pcb-land",
+        "name": "镀金接地耳、金属化孔与焊脚",
+        "kind": "pad",
+        "grade": "observed",
+        "detail": "根据同号板正反面的安装耳、针脚电镀区及裸铜定位孔配准。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "镀金接地耳、金属化孔与焊脚",
+        "level": "observed",
+        "center": [
+          73.1,
+          42.045,
+          -1.14125
+        ],
+        "size": [
+          141.47,
+          79.8,
+          2.7245
+        ]
+      },
+      {
+        "id": "pcb-traces",
+        "name": "表层走线与过孔",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "只绘可辨区域附近的表层线路形态。未获得叠层文件或网表，差分对走向与过孔不能用于制板。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "表层走线与过孔",
+        "level": "inferred",
+        "center": [
+          73.49583,
+          51.165,
+          -1.2025
+        ],
+        "size": [
+          127.4399,
+          30.13,
+          2.455
+        ]
+      },
+      {
+        "id": "bp-legend",
+        "name": "背板双面白油丝印与原厂字标",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "图 86、87 内可辨的 HDD、SASHD、PCIE、LED 和器件位号按矢量字重排。未复写个体条码及不可读批次。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "背板双面白油丝印与原厂字标",
+        "level": "observed",
+        "center": [
+          73,
+          42.05,
+          -1.2
+        ],
+        "size": [
+          142,
+          80,
+          2.448
+        ]
+      },
+      {
+        "id": "pcb-smd",
+        "name": "双面阻容与端接器件",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "以重复盘位周边阵列和背面终端网络为依据。贴片外廓复用 0402、0603、0805 公件，数值及被遮位置未核实。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "双面阻容与端接器件",
+        "level": "inferred",
+        "center": [
+          71.6775,
+          42.595,
+          -1.2065
+        ],
+        "size": [
+          134.695,
+          72.39,
+          4.967
+        ]
+      },
+      {
+        "id": "led-pairs",
+        "name": "八组双灯 · 活动与故障状态",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "图 86 板底 LD11 至 LD82 共八对。空托盘时显示未点亮的 LED 与导光件。手册蓝色表示在位，绿色活动，红色为故障或状态提示。",
+        "explode": [
+          0,
+          0,
+          -26
+        ],
+        "side": "front",
+        "label": "八组双灯 · 活动与故障状态",
+        "level": "observed",
+        "center": [
+          71.72,
+          79.7,
+          0.595
+        ],
+        "size": [
+          131.38,
+          0.8,
+          1.1
+        ]
+      },
+      {
+        "id": "logic",
+        "name": "U01 与 U10 · 监控逻辑封装",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "图 87 的四边引脚、图 86 双排引脚可辨。按邻近接口比例选近似封装，不标控制器料号、字版或固件。",
+        "explode": [
+          0,
+          -16,
+          -40
+        ],
+        "side": "back",
+        "label": "U01 与 U10 · 监控逻辑封装",
+        "level": "inferred",
+        "center": [
+          77.115,
+          69.77,
+          -1.053
+        ],
+        "size": [
+          21.87,
+          9,
+          5.694
+        ]
+      },
+      {
+        "id": "sense",
+        "name": "U02 · 温度监控",
+        "kind": "ic",
+        "grade": "observed",
+        "detail": "RM238 手册第 67 页将 U02 标为 TMP75。封装尺寸以可见轮廓校正，实装字印不可读。",
+        "explode": [
+          0,
+          11,
+          14
+        ],
+        "side": "front",
+        "label": "U02 · 温度监控",
+        "level": "observed",
+        "center": [
+          79.68,
+          42.7,
+          0.891
+        ],
+        "size": [
+          4.9,
+          6,
+          1.75
+        ]
+      },
+      {
+        "id": "bp-convert",
+        "name": "背板降压区与电感",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "根据图 87 上下两组磁件、开关器件及电容外形放样。电路参数与芯片字符未确认。",
+        "explode": [
+          20,
+          0,
+          -45
+        ],
+        "side": "back",
+        "label": "背板降压区与电感",
+        "level": "inferred",
+        "center": [
+          121.4625,
+          40.3175,
+          -5.115
+        ],
+        "size": [
+          32.215,
+          72.275,
+          5.42
+        ]
+      },
+      {
+        "id": "bp-i2c",
+        "name": "I²C 监控接头与跳线座",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "手册图 87 标注两组 4 针，其中一组传递 LED 信号，另一组用于温度监测。跳线状态以控制卡说明为准。",
+        "explode": [
+          8,
+          -9,
+          -45
+        ],
+        "side": "back",
+        "label": "I²C 监控接头与跳线座",
+        "level": "observed",
+        "center": [
+          104.77,
+          67.165,
+          -5.203
+        ],
+        "size": [
+          27.6,
+          11.01,
+          11.54
+        ]
+      },
+      {
+        "id": "bp-pwr",
+        "name": "背板内部 · 2 × 4 Mini-Fit",
+        "kind": "power",
+        "grade": "observed",
+        "detail": "手册图 87 的 A 端为 12 V 背板输入，间距 4.2 mm。库件仅复用外形，不等于 CPU 电源定义。",
+        "explode": [
+          -16,
+          15,
+          -48
+        ],
+        "side": "back",
+        "label": "背板内部 · 2 × 4 Mini-Fit",
+        "level": "observed",
+        "center": [
+          35.5,
+          10.11,
+          -7.209
+        ],
+        "size": [
+          18.474,
+          10.7305,
+          15.918
+        ]
+      },
+      {
+        "id": "socket-0",
+        "name": "SFF-8639 · 68 针三模 · HDD_0",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8639 · 68 针三模 · HDD_0",
+        "level": "verified",
+        "center": [
+          14.885,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-1",
+        "name": "SFF-8639 · 68 针三模 · HDD_1",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8639 · 68 针三模 · HDD_1",
+        "level": "verified",
+        "center": [
+          32.705,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-2",
+        "name": "SFF-8639 · 68 针三模 · HDD_2",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8639 · 68 针三模 · HDD_2",
+        "level": "verified",
+        "center": [
+          50.525,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-3",
+        "name": "SFF-8639 · 68 针三模 · HDD_3",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8639 · 68 针三模 · HDD_3",
+        "level": "verified",
+        "center": [
+          68.345,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-4",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "level": "verified",
+        "center": [
+          86.165,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-5",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "level": "verified",
+        "center": [
+          103.985,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-6",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "level": "verified",
+        "center": [
+          121.805,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "socket-7",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "level": "verified",
+        "center": [
+          139.625,
+          38.37,
+          3.29275
+        ],
+        "size": [
+          8.31,
+          46.54,
+          6.5825
+        ]
+      },
+      {
+        "id": "bp-pcie-0",
+        "name": "PCIE00 · OCuLink 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "explode": [
+          0,
+          -14,
+          -45
+        ],
+        "side": "back",
+        "label": "PCIE00 · OCuLink 4i",
+        "level": "verified",
+        "center": [
+          8.25,
+          67.47,
+          -5.45
+        ],
+        "size": [
+          4,
+          14.43,
+          7.22
+        ]
+      },
+      {
+        "id": "bp-pcie-1",
+        "name": "PCIE01 · OCuLink 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "explode": [
+          0,
+          -14,
+          -45
+        ],
+        "side": "back",
+        "label": "PCIE01 · OCuLink 4i",
+        "level": "verified",
+        "center": [
+          24.37,
+          67.47,
+          -5.45
+        ],
+        "size": [
+          4,
+          14.43,
+          7.22
+        ]
+      },
+      {
+        "id": "bp-pcie-2",
+        "name": "PCIE02 · OCuLink 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "explode": [
+          0,
+          -14,
+          -45
+        ],
+        "side": "back",
+        "label": "PCIE02 · OCuLink 4i",
+        "level": "verified",
+        "center": [
+          42.26,
+          67.47,
+          -5.45
+        ],
+        "size": [
+          4,
+          14.43,
+          7.22
+        ]
+      },
+      {
+        "id": "bp-pcie-3",
+        "name": "PCIE03 · OCuLink 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "explode": [
+          0,
+          -14,
+          -45
+        ],
+        "side": "back",
+        "label": "PCIE03 · OCuLink 4i",
+        "level": "verified",
+        "center": [
+          60.46,
+          67.47,
+          -5.45
+        ],
+        "size": [
+          4,
+          14.43,
+          7.22
+        ]
+      },
+      {
+        "id": "bp-sashd-0",
+        "name": "SASHD00 · Mini-SAS HD 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+        "explode": [
+          0,
+          13,
+          -45
+        ],
+        "side": "back",
+        "label": "SASHD00 · Mini-SAS HD 4i",
+        "level": "verified",
+        "center": [
+          59.96,
+          11.23,
+          -8.71
+        ],
+        "size": [
+          16.3,
+          13.64,
+          12.57
+        ]
+      },
+      {
+        "id": "bp-sashd-1",
+        "name": "SASHD01 · Mini-SAS HD 4i",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+        "explode": [
+          0,
+          13,
+          -45
+        ],
+        "side": "back",
+        "label": "SASHD01 · Mini-SAS HD 4i",
+        "level": "verified",
+        "center": [
+          97.1,
+          11.23,
+          -8.71
+        ],
+        "size": [
+          16.3,
+          13.64,
+          12.57
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "name": "80 × 80 × 38 mm 风扇框",
+        "kind": "shell",
+        "grade": "verified",
+        "detail": "该 SKU 后装一把 80 × 38 mm 风扇。按常用 71.5 mm 孔距和后视轮廓复原。框体深度按规格，安装孔位是工程基准。",
+        "explode": [
+          0,
+          0,
+          -97
+        ],
+        "side": "back",
+        "label": "80 × 80 × 38 mm 风扇框",
+        "level": "verified",
+        "center": [
+          85.68,
+          43.04,
+          -101.75
+        ],
+        "size": [
+          80,
+          80,
+          38
+        ]
+      },
+      {
+        "id": "fan-brace",
+        "name": "出风侧静叶与电机座",
+        "kind": "bracket",
+        "grade": "inferred",
+        "detail": "后视能见轮毂和沿支臂引出的四芯线。支臂断面及导线槽依同类高压轴流扇推定。",
+        "explode": [
+          0,
+          0,
+          -111
+        ],
+        "side": "back",
+        "label": "出风侧静叶与电机座",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -118.2975
+        ],
+        "size": [
+          71.99648,
+          71.99648,
+          5.435
+        ]
+      },
+      {
+        "id": "impeller",
+        "name": "风扇叶轮 · 七片扭转翼型",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "尾面被护网遮挡，按常见 8038 轴流扇还原七片变螺距叶轮。轴向由机内流向后侧，慢转用于观察，叶数与额定转速待核实。",
+        "explode": [
+          0,
+          0,
+          -49
+        ],
+        "side": "back",
+        "label": "风扇叶轮 · 七片扭转翼型",
+        "level": "inferred",
+        "center": [
+          85.64927,
+          43.04607,
+          -99.0325
+        ],
+        "size": [
+          74.3164,
+          74.38243,
+          26.775
+        ]
+      },
+      {
+        "id": "cup",
+        "name": "转子钢杯与永磁环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按同类无刷轴流扇的套杯结构还原磁环、背铁和轴套。未取得本机电机剖面。",
+        "explode": [
+          0,
+          0,
+          -57
+        ],
+        "side": "back",
+        "label": "转子钢杯与永磁环",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -100.12
+        ],
+        "size": [
+          33.29,
+          33.29,
+          24.25
+        ]
+      },
+      {
+        "id": "axle",
+        "name": "转轴与扣环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "轴体和端部扣环同轴旋转。内部规格按 80 mm 风扇空间推定。",
+        "explode": [
+          0,
+          0,
+          -61
+        ],
+        "side": "back",
+        "label": "转轴与扣环",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -102.22
+        ],
+        "size": [
+          5.12,
+          5.12,
+          28.87
+        ]
+      },
+      {
+        "id": "stator",
+        "name": "定子 · 四极硅钢片与漆包铜绕组",
+        "kind": "coil",
+        "grade": "inferred",
+        "detail": "按四极无刷电机示意，槽型、匝数和磁路未经同版拆解确认。",
+        "explode": [
+          0,
+          0,
+          -66
+        ],
+        "side": "back",
+        "label": "定子 · 四极硅钢片与漆包铜绕组",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -102.21752
+        ],
+        "size": [
+          26.34,
+          26.34,
+          12.63149
+        ]
+      },
+      {
+        "id": "bearing",
+        "name": "轴承座与双列滚珠",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "参考 8038 服务器风扇内部空间绘制两组轴承。所用轴承及额定寿命须核实实物。",
+        "explode": [
+          0,
+          0,
+          -74
+        ],
+        "side": "back",
+        "label": "轴承座与双列滚珠",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -103.39
+        ],
+        "size": [
+          9.03,
+          9.03,
+          25.98
+        ]
+      },
+      {
+        "id": "motor-board",
+        "name": "风扇电机驱动板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "环形驱动小板、驱动开关与传感器按同类无刷电机推定，无已辨器件字版。",
+        "explode": [
+          0,
+          0,
+          -79
+        ],
+        "side": "back",
+        "label": "风扇电机驱动板",
+        "level": "inferred",
+        "center": [
+          85.68,
+          43.04,
+          -114.875
+        ],
+        "size": [
+          30.34,
+          30.34,
+          2.79
+        ]
+      },
+      {
+        "id": "wire-grille",
+        "name": "黑色钢丝风扇护网",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "同型号背照中的同心防护圈与对角压杆。两颗对角螺钉从后方固定，另两孔可见。",
+        "explode": [
+          0,
+          0,
+          -145
+        ],
+        "side": "back",
+        "label": "黑色钢丝风扇护网",
+        "level": "observed",
+        "center": [
+          85.68,
+          43.04,
+          -122.33
+        ],
+        "size": [
+          78.70995,
+          78.67046,
+          3.14
+        ]
+      },
+      {
+        "id": "fan-fix",
+        "name": "风扇对角紧固件",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "按后视图左上与右下的两颗螺钉配准。夹持长度为模型量测值，实物牙型待核。",
+        "explode": [
+          0,
+          0,
+          -166
+        ],
+        "side": "back",
+        "label": "风扇对角紧固件",
+        "level": "observed",
+        "center": [
+          85.68,
+          43.04,
+          -103.335
+        ],
+        "size": [
+          77.83995,
+          77.83995,
+          44.03
+        ]
+      },
+      {
+        "id": "tunnel",
+        "name": "后段导风罩 · 黑色折边",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "实物右侧黑色尾罩可见两道加强筋，顶盖和底面分别压至后框。内部接缝和风道深度据 250.7 mm 总深推定。",
+        "explode": [
+          0,
+          48,
+          -28
+        ],
+        "side": "back",
+        "label": "后段导风罩 · 黑色折边",
+        "level": "observed",
+        "center": [
+          73,
+          42.452,
+          -67.03
+        ],
+        "size": [
+          145.53,
+          83.256,
+          65.74
+        ]
+      },
+      {
+        "id": "fan-plate",
+        "name": "后板 · 进线开口与风扇座",
+        "kind": "bracket",
+        "grade": "inferred",
+        "detail": "由风扇侧面与后视窗口确定功能区域。固定耳厚度、卡扣和背面进线窗口的隐藏部分依装配空间还原。",
+        "explode": [
+          0,
+          0,
+          -86
+        ],
+        "side": "back",
+        "label": "后板 · 进线开口与风扇座",
+        "level": "inferred",
+        "center": [
+          72.9475,
+          42.9,
+          -90.565
+        ],
+        "size": [
+          142.14499,
+          82.00999,
+          21.12
+        ]
+      },
+      {
+        "id": "aux",
+        "name": "窄型绿板 · 尾部供电与风扇控制",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "原厂背照可见窄绿色电路板与上下两枚固定螺钉。按板边比例配准，背面及内部走线待核。",
+        "explode": [
+          -20,
+          0,
+          -93
+        ],
+        "side": "back",
+        "label": "窄型绿板 · 尾部供电与风扇控制",
+        "level": "observed",
+        "center": [
+          17.85,
+          42.05,
+          -103
+        ],
+        "size": [
+          18.48,
+          80.83,
+          8.37
+        ]
+      },
+      {
+        "id": "aux-power",
+        "name": "外部大 D 形四针供电口",
+        "kind": "power",
+        "grade": "observed",
+        "detail": "尾部绿板可见带斜角外壳和四个圆形触针，按 5.08 mm 间距还原。背板侧八针与本端功能区分，未确认线束分配和供电能力。",
+        "explode": [
+          -28,
+          -8,
+          -121
+        ],
+        "side": "back",
+        "label": "外部大 D 形四针供电口",
+        "level": "observed",
+        "center": [
+          20.33,
+          60.67,
+          -110.03
+        ],
+        "size": [
+          9.34,
+          23.62,
+          10.69
+        ]
+      },
+      {
+        "id": "aux-chips",
+        "name": "小板监控区与贴片网络",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "后视上部可见方形封装、右缘有分立元件及识别点，按外廓放置。白色小签未获可辨文字。",
+        "explode": [
+          -28,
+          12,
+          -117
+        ],
+        "side": "back",
+        "label": "小板监控区与贴片网络",
+        "level": "inferred",
+        "center": [
+          17.145,
+          39.535,
+          -105.55
+        ],
+        "size": [
+          12.93,
+          65.99,
+          1.7
+        ]
+      },
+      {
+        "id": "aux-io",
+        "name": "小板插座与四线风扇插头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "尾部小板可见两组浅色端子和一组四线风扇插头。功能与针序未见同版手册，不作为接线依据。",
+        "explode": [
+          -30,
+          0,
+          -108
+        ],
+        "side": "back",
+        "label": "小板插座与四线风扇插头",
+        "level": "observed",
+        "center": [
+          20.59,
+          36.748,
+          -111.038
+        ],
+        "size": [
+          11.3,
+          21.786,
+          18.664
+        ]
+      },
+      {
+        "id": "bp-harness",
+        "name": "背板内侧延长线束",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "包装列出电源延长线。只按 2 × 4 板座和尾部小板间可用空间画出内部候选路径，不代表已证实的转接拓扑、线序或线规。",
+        "explode": [
+          -14,
+          21,
+          -46
+        ],
+        "side": "back",
+        "label": "背板内侧延长线束",
+        "level": "inferred",
+        "center": [
+          30.14,
+          16.6425,
+          -57.7525
+        ],
+        "size": [
+          28.2,
+          23.805,
+          85.115
+        ]
+      },
+      {
+        "id": "fan-cord",
+        "name": "四芯风扇尾线与热缩管",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "原厂背照可见黑、红、黄、蓝导线，自支臂引向小板。隐藏的电机出口、弯曲半径及长度为推定。",
+        "explode": [
+          -9,
+          12,
+          -124
+        ],
+        "side": "back",
+        "label": "四芯风扇尾线与热缩管",
+        "level": "observed",
+        "center": [
+          43.8372,
+          35.95554,
+          -119.42197
+        ],
+        "size": [
+          55.60219,
+          32.00094,
+          7.8634
+        ]
+      },
+      {
+        "id": "bp-retain",
+        "name": "背板安装梁与压铆螺柱",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "按蓝板接地耳和上下壳体设置承托梁。上方定位孔及下方板耳位置来自同号板，螺柱厚度、攻丝方式待核。",
+        "explode": [
+          0,
+          0,
+          -36
+        ],
+        "side": "back",
+        "label": "背板安装梁与压铆螺柱",
+        "level": "inferred",
+        "center": [
+          73,
+          42.05,
+          -2.815
+        ],
+        "size": [
+          141.46,
+          82.98001,
+          8.91
+        ]
+      }
+    ],
+    "skill": {
+      "category": "bay",
+      "scopeNote": "SK62801-0020A0 使用 380-23710-3011A1 背板。面对托盘，左侧四个黄色位置支持 U.2、SAS 和 SATA，右侧四个蓝色位置支持 SAS 和 SATA。NVMe 上限按该背板采用 PCIe 3.0。 壳体与前后接口以原厂照片配准。背板两面参照 RM238 同料号资料，旧手册的盘端总表与照片及本 SKU 数据不一致，采用 4 × 68 针和 4 × 29 针。盘厚空间、内侧锁点、格栅后导风片、线束、被遮的器件和扇叶电机为工程推定。未核实的批号、固件和条码留空。",
+      "hide": [
+        "lid",
+        "floor",
+        "lid-fix",
+        "mount-screws-l",
+        "mount-screws-r",
+        "guide",
+        "wall-l",
+        "wall-r",
+        "tray-1",
+        "tray-2",
+        "tray-3",
+        "tray-4",
+        "tray-5",
+        "tray-6",
+        "tray-7",
+        "tray-8",
+        "fan-frame",
+        "fan-brace",
+        "impeller",
+        "cup",
+        "axle",
+        "stator",
+        "bearing",
+        "motor-board",
+        "wire-grille",
+        "fan-fix",
+        "tunnel",
+        "fan-plate",
+        "aux",
+        "aux-power",
+        "aux-chips",
+        "aux-io",
+        "bp-harness",
+        "fan-cord",
+        "bp-retain"
+      ],
+      "port": [
+        1,
+        0.11,
+        0.09
+      ],
+      "focus": [
+        "backplane"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "impeller",
+      "cup",
+      "axle"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "cup",
+          "axle"
+        ],
+        "center": [
+          12.68,
+          -0.99,
+          -100.1
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 380,
+        "sign": 1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "chenbro-sk62801-tri",
+    "sku": "SK62801-0020A0",
+    "category": "bay",
+    "rev": "1.0.0",
+    "hash": "v-03f42675effa47",
+    "areas": [
+      {
+        "id": "lid",
+        "part": "lid",
+        "label": "上盖 · 折弯镀锌钢板",
+        "name": "上盖 · 折弯镀锌钢板",
+        "subtitle": "上盖 · 折弯镀锌钢板",
+        "title": "上盖 · 折弯镀锌钢板",
+        "description": "机身宽度按 146 mm 配准。前缘两侧搭接，顶部通孔及尾端压住导风罩的位置取自斜视图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "case"
+      },
+      {
+        "id": "floor",
+        "part": "floor",
+        "label": "底板 · 双层前止口",
+        "name": "底板 · 双层前止口",
+        "subtitle": "底板 · 双层前止口",
+        "title": "底板 · 双层前止口",
+        "description": "下侧无完整同版照片，按 SGCC 机身、前缘双折边和两列孔距还原。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "case"
+      },
+      {
+        "id": "lid-fix",
+        "part": "lid-fix",
+        "label": "上盖定位铆钉与锁固件",
+        "name": "上盖定位铆钉与锁固件",
+        "subtitle": "上盖定位铆钉与锁固件",
+        "title": "上盖定位铆钉与锁固件",
+        "description": "上盖前边与尾端有沉孔。头型、选用的紧固深度依板厚推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "mount-screws-l",
+        "part": "mount-screws-l",
+        "label": "左侧光驱位预装钉 · 四枚",
+        "name": "左侧光驱位预装钉 · 四枚",
+        "subtitle": "左侧光驱位预装钉 · 四枚",
+        "title": "左侧光驱位预装钉 · 四枚",
+        "description": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "mount-screws-r",
+        "part": "mount-screws-r",
+        "label": "右侧光驱位预装钉 · 四枚",
+        "name": "右侧光驱位预装钉 · 四枚",
+        "subtitle": "右侧光驱位预装钉 · 四枚",
+        "title": "右侧光驱位预装钉 · 四枚",
+        "description": "前右图可见凸起的两列头部。对侧对称还原。装机时隐藏预装钉，实际伸入量及机箱配钉按实物核对。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "guide",
+        "part": "guide",
+        "label": "双排滚边滑轨与止挡",
+        "name": "双排滚边滑轨与止挡",
+        "subtitle": "双排滚边滑轨与止挡",
+        "title": "双排滚边滑轨与止挡",
+        "description": "按 8 个立置托盘及背板节距配出上下滑轨，前口保留直抽净空。内侧筋、止动舌和折弯厚度未获原厂分件图。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "wall-l",
+        "part": "wall-l",
+        "label": "左侧板 · 压筋与光驱位孔",
+        "name": "左侧板 · 压筋与光驱位孔",
+        "subtitle": "左侧板 · 压筋与光驱位孔",
+        "title": "左侧板 · 压筋与光驱位孔",
+        "description": "原图未显示完整左侧，按右侧及双光驱孔位对称推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "case"
+      },
+      {
+        "id": "wall-r",
+        "part": "wall-r",
+        "label": "右侧板 · 压筋与光驱位孔",
+        "name": "右侧板 · 压筋与光驱位孔",
+        "subtitle": "右侧板 · 压筋与光驱位孔",
+        "title": "右侧板 · 压筋与光驱位孔",
+        "description": "同型号右前视可见四处宽压筋、前后两列小孔、头端冲孔和尾缘两处扣窗。用 SFF-8551 侧孔 79.2 mm 复核。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "case"
+      },
+      {
+        "id": "tray-1",
+        "part": "tray-1",
+        "label": "黄色托盘 1 · HDD_0",
+        "name": "黄色托盘 1 · HDD_0",
+        "subtitle": "黄色托盘 1 · HDD_0",
+        "title": "黄色托盘 1 · HDD_0",
+        "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE00 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-2",
+        "part": "tray-2",
+        "label": "黄色托盘 2 · HDD_1",
+        "name": "黄色托盘 2 · HDD_1",
+        "subtitle": "黄色托盘 2 · HDD_1",
+        "title": "黄色托盘 2 · HDD_1",
+        "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE01 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-3",
+        "part": "tray-3",
+        "label": "黄色托盘 3 · HDD_2",
+        "name": "黄色托盘 3 · HDD_2",
+        "subtitle": "黄色托盘 3 · HDD_2",
+        "title": "黄色托盘 3 · HDD_2",
+        "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE02 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-4",
+        "part": "tray-4",
+        "label": "黄色托盘 4 · HDD_3",
+        "name": "黄色托盘 4 · HDD_3",
+        "subtitle": "黄色托盘 4 · HDD_3",
+        "title": "黄色托盘 4 · HDD_3",
+        "description": "左区三模位，可用 U.2、SAS 或 SATA。NVMe 经 PCIE03 独立引出。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-5",
+        "part": "tray-5",
+        "label": "蓝色托盘 5 · HDD_4",
+        "name": "蓝色托盘 5 · HDD_4",
+        "subtitle": "蓝色托盘 5 · HDD_4",
+        "title": "蓝色托盘 5 · HDD_4",
+        "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-6",
+        "part": "tray-6",
+        "label": "蓝色托盘 6 · HDD_5",
+        "name": "蓝色托盘 6 · HDD_5",
+        "subtitle": "蓝色托盘 6 · HDD_5",
+        "title": "蓝色托盘 6 · HDD_5",
+        "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-7",
+        "part": "tray-7",
+        "label": "蓝色托盘 7 · HDD_6",
+        "name": "蓝色托盘 7 · HDD_6",
+        "subtitle": "蓝色托盘 7 · HDD_6",
+        "title": "蓝色托盘 7 · HDD_6",
+        "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "tray-8",
+        "part": "tray-8",
+        "label": "蓝色托盘 8 · HDD_7",
+        "name": "蓝色托盘 8 · HDD_7",
+        "subtitle": "蓝色托盘 8 · HDD_7",
+        "title": "蓝色托盘 8 · HDD_7",
+        "description": "右区 SAS / SATA 位，SFF-8680 29 触点，不接 NVMe。 按下下端色条处的释放键，将上铰链手柄外翻后向前抽出。钢架的内部侧孔与限位片依据同系列螺钉版推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "backplane",
+        "part": "backplane",
+        "label": "380-23710-3011A1 · 蓝色八层背板",
+        "name": "380-23710-3011A1 · 蓝色八层背板",
+        "subtitle": "380-23710-3011A1 · 蓝色八层背板",
+        "title": "380-23710-3011A1 · 蓝色八层背板",
+        "description": "SK62801 订货表将 4T4S 版对应到该背板。RM238 手册图 86、87 提供双面参照。142 × 80 × 2.4 mm，七个过风槽，FR4 叠层按手册。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "pcb-land",
+        "part": "pcb-land",
+        "label": "镀金接地耳、金属化孔与焊脚",
+        "name": "镀金接地耳、金属化孔与焊脚",
+        "subtitle": "镀金接地耳、金属化孔与焊脚",
+        "title": "镀金接地耳、金属化孔与焊脚",
+        "description": "根据同号板正反面的安装耳、针脚电镀区及裸铜定位孔配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "pcb-traces",
+        "part": "pcb-traces",
+        "label": "表层走线与过孔",
+        "name": "表层走线与过孔",
+        "subtitle": "表层走线与过孔",
+        "title": "表层走线与过孔",
+        "description": "只绘可辨区域附近的表层线路形态。未获得叠层文件或网表，差分对走向与过孔不能用于制板。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "bp-legend",
+        "part": "bp-legend",
+        "label": "背板双面白油丝印与原厂字标",
+        "name": "背板双面白油丝印与原厂字标",
+        "subtitle": "背板双面白油丝印与原厂字标",
+        "title": "背板双面白油丝印与原厂字标",
+        "description": "图 86、87 内可辨的 HDD、SASHD、PCIE、LED 和器件位号按矢量字重排。未复写个体条码及不可读批次。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "pcb-smd",
+        "part": "pcb-smd",
+        "label": "双面阻容与端接器件",
+        "name": "双面阻容与端接器件",
+        "subtitle": "双面阻容与端接器件",
+        "title": "双面阻容与端接器件",
+        "description": "以重复盘位周边阵列和背面终端网络为依据。贴片外廓复用 0402、0603、0805 公件，数值及被遮位置未核实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "led-pairs",
+        "part": "led-pairs",
+        "label": "八组双灯 · 活动与故障状态",
+        "name": "八组双灯 · 活动与故障状态",
+        "subtitle": "八组双灯 · 活动与故障状态",
+        "title": "八组双灯 · 活动与故障状态",
+        "description": "图 86 板底 LD11 至 LD82 共八对。空托盘时显示未点亮的 LED 与导光件。手册蓝色表示在位，绿色活动，红色为故障或状态提示。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "logic",
+        "part": "logic",
+        "label": "U01 与 U10 · 监控逻辑封装",
+        "name": "U01 与 U10 · 监控逻辑封装",
+        "subtitle": "U01 与 U10 · 监控逻辑封装",
+        "title": "U01 与 U10 · 监控逻辑封装",
+        "description": "图 87 的四边引脚、图 86 双排引脚可辨。按邻近接口比例选近似封装，不标控制器料号、字版或固件。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "sense",
+        "part": "sense",
+        "label": "U02 · 温度监控",
+        "name": "U02 · 温度监控",
+        "subtitle": "U02 · 温度监控",
+        "title": "U02 · 温度监控",
+        "description": "RM238 手册第 67 页将 U02 标为 TMP75。封装尺寸以可见轮廓校正，实装字印不可读。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "bp-convert",
+        "part": "bp-convert",
+        "label": "背板降压区与电感",
+        "name": "背板降压区与电感",
+        "subtitle": "背板降压区与电感",
+        "title": "背板降压区与电感",
+        "description": "根据图 87 上下两组磁件、开关器件及电容外形放样。电路参数与芯片字符未确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "component"
+      },
+      {
+        "id": "bp-i2c",
+        "part": "bp-i2c",
+        "label": "I²C 监控接头与跳线座",
+        "name": "I²C 监控接头与跳线座",
+        "subtitle": "I²C 监控接头与跳线座",
+        "title": "I²C 监控接头与跳线座",
+        "description": "手册图 87 标注两组 4 针，其中一组传递 LED 信号，另一组用于温度监测。跳线状态以控制卡说明为准。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-pwr",
+        "part": "bp-pwr",
+        "label": "背板内部 · 2 × 4 Mini-Fit",
+        "name": "背板内部 · 2 × 4 Mini-Fit",
+        "subtitle": "背板内部 · 2 × 4 Mini-Fit",
+        "title": "背板内部 · 2 × 4 Mini-Fit",
+        "description": "手册图 87 的 A 端为 12 V 背板输入，间距 4.2 mm。库件仅复用外形，不等于 CPU 电源定义。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "socket-0",
+        "part": "socket-0",
+        "label": "SFF-8639 · 68 针三模 · HDD_0",
+        "name": "SFF-8639 · 68 针三模 · HDD_0",
+        "subtitle": "SFF-8639 · 68 针三模 · HDD_0",
+        "title": "SFF-8639 · 68 针三模 · HDD_0",
+        "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-1",
+        "part": "socket-1",
+        "label": "SFF-8639 · 68 针三模 · HDD_1",
+        "name": "SFF-8639 · 68 针三模 · HDD_1",
+        "subtitle": "SFF-8639 · 68 针三模 · HDD_1",
+        "title": "SFF-8639 · 68 针三模 · HDD_1",
+        "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-2",
+        "part": "socket-2",
+        "label": "SFF-8639 · 68 针三模 · HDD_2",
+        "name": "SFF-8639 · 68 针三模 · HDD_2",
+        "subtitle": "SFF-8639 · 68 针三模 · HDD_2",
+        "title": "SFF-8639 · 68 针三模 · HDD_2",
+        "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-3",
+        "part": "socket-3",
+        "label": "SFF-8639 · 68 针三模 · HDD_3",
+        "name": "SFF-8639 · 68 针三模 · HDD_3",
+        "subtitle": "SFF-8639 · 68 针三模 · HDD_3",
+        "title": "SFF-8639 · 68 针三模 · HDD_3",
+        "description": "S1–S7、P1–P15、E1–E6 与背面 40 片混合节距弹片。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-4",
+        "part": "socket-4",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "title": "SFF-8680 · 29 针 SAS / SATA · HDD_4",
+        "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-5",
+        "part": "socket-5",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "title": "SFF-8680 · 29 针 SAS / SATA · HDD_5",
+        "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-6",
+        "part": "socket-6",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "title": "SFF-8680 · 29 针 SAS / SATA · HDD_6",
+        "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-7",
+        "part": "socket-7",
+        "label": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "name": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "subtitle": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "title": "SFF-8680 · 29 针 SAS / SATA · HDD_7",
+        "description": "S1–14 及 P1–15，保留双端口 SAS 信号位。 同型号 SKU 数据及背板图 86 互证。导向口、弹片弯折与焊脚外形依据盘端公件和接口机械图推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "bp-pcie-0",
+        "part": "bp-pcie-0",
+        "label": "PCIE00 · OCuLink 4i",
+        "name": "PCIE00 · OCuLink 4i",
+        "subtitle": "PCIE00 · OCuLink 4i",
+        "title": "PCIE00 · OCuLink 4i",
+        "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-pcie-1",
+        "part": "bp-pcie-1",
+        "label": "PCIE01 · OCuLink 4i",
+        "name": "PCIE01 · OCuLink 4i",
+        "subtitle": "PCIE01 · OCuLink 4i",
+        "title": "PCIE01 · OCuLink 4i",
+        "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-pcie-2",
+        "part": "bp-pcie-2",
+        "label": "PCIE02 · OCuLink 4i",
+        "name": "PCIE02 · OCuLink 4i",
+        "subtitle": "PCIE02 · OCuLink 4i",
+        "title": "PCIE02 · OCuLink 4i",
+        "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-pcie-3",
+        "part": "bp-pcie-3",
+        "label": "PCIE03 · OCuLink 4i",
+        "name": "PCIE03 · OCuLink 4i",
+        "subtitle": "PCIE03 · OCuLink 4i",
+        "title": "PCIE03 · OCuLink 4i",
+        "description": "对应左侧三模组的独立 NVMe 主机连接。产品称 SFF-8621，42 位接口按 SFF-8612 表 5-1 和 5-2 的 0.50 mm 节距、定位柱与配合外廓还原。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-sashd-0",
+        "part": "bp-sashd-0",
+        "label": "SASHD00 · Mini-SAS HD 4i",
+        "name": "SASHD00 · Mini-SAS HD 4i",
+        "subtitle": "SASHD00 · Mini-SAS HD 4i",
+        "title": "SASHD00 · Mini-SAS HD 4i",
+        "description": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-sashd-1",
+        "part": "bp-sashd-1",
+        "label": "SASHD01 · Mini-SAS HD 4i",
+        "name": "SASHD01 · Mini-SAS HD 4i",
+        "subtitle": "SASHD01 · Mini-SAS HD 4i",
+        "title": "SASHD01 · Mini-SAS HD 4i",
+        "description": "两口 SFF-8643 各承载四路 SAS / SATA。按图 87 后视定位，具体盘序和线束方向需按主机控制器核对。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "80 × 80 × 38 mm 风扇框",
+        "name": "80 × 80 × 38 mm 风扇框",
+        "subtitle": "80 × 80 × 38 mm 风扇框",
+        "title": "80 × 80 × 38 mm 风扇框",
+        "description": "该 SKU 后装一把 80 × 38 mm 风扇。按常用 71.5 mm 孔距和后视轮廓复原。框体深度按规格，安装孔位是工程基准。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "shell"
+      },
+      {
+        "id": "fan-brace",
+        "part": "fan-brace",
+        "label": "出风侧静叶与电机座",
+        "name": "出风侧静叶与电机座",
+        "subtitle": "出风侧静叶与电机座",
+        "title": "出风侧静叶与电机座",
+        "description": "后视能见轮毂和沿支臂引出的四芯线。支臂断面及导线槽依同类高压轴流扇推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "风扇叶轮 · 七片扭转翼型",
+        "name": "风扇叶轮 · 七片扭转翼型",
+        "subtitle": "风扇叶轮 · 七片扭转翼型",
+        "title": "风扇叶轮 · 七片扭转翼型",
+        "description": "尾面被护网遮挡，按常见 8038 轴流扇还原七片变螺距叶轮。轴向由机内流向后侧，慢转用于观察，叶数与额定转速待核实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "cup",
+        "part": "cup",
+        "label": "转子钢杯与永磁环",
+        "name": "转子钢杯与永磁环",
+        "subtitle": "转子钢杯与永磁环",
+        "title": "转子钢杯与永磁环",
+        "description": "按同类无刷轴流扇的套杯结构还原磁环、背铁和轴套。未取得本机电机剖面。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "axle",
+        "part": "axle",
+        "label": "转轴与扣环",
+        "name": "转轴与扣环",
+        "subtitle": "转轴与扣环",
+        "title": "转轴与扣环",
+        "description": "轴体和端部扣环同轴旋转。内部规格按 80 mm 风扇空间推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "stator",
+        "part": "stator",
+        "label": "定子 · 四极硅钢片与漆包铜绕组",
+        "name": "定子 · 四极硅钢片与漆包铜绕组",
+        "subtitle": "定子 · 四极硅钢片与漆包铜绕组",
+        "title": "定子 · 四极硅钢片与漆包铜绕组",
+        "description": "按四极无刷电机示意，槽型、匝数和磁路未经同版拆解确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "coil"
+      },
+      {
+        "id": "bearing",
+        "part": "bearing",
+        "label": "轴承座与双列滚珠",
+        "name": "轴承座与双列滚珠",
+        "subtitle": "轴承座与双列滚珠",
+        "title": "轴承座与双列滚珠",
+        "description": "参考 8038 服务器风扇内部空间绘制两组轴承。所用轴承及额定寿命须核实实物。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "component"
+      },
+      {
+        "id": "motor-board",
+        "part": "motor-board",
+        "label": "风扇电机驱动板",
+        "name": "风扇电机驱动板",
+        "subtitle": "风扇电机驱动板",
+        "title": "风扇电机驱动板",
+        "description": "环形驱动小板、驱动开关与传感器按同类无刷电机推定，无已辨器件字版。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pcb"
+      },
+      {
+        "id": "wire-grille",
+        "part": "wire-grille",
+        "label": "黑色钢丝风扇护网",
+        "name": "黑色钢丝风扇护网",
+        "subtitle": "黑色钢丝风扇护网",
+        "title": "黑色钢丝风扇护网",
+        "description": "同型号背照中的同心防护圈与对角压杆。两颗对角螺钉从后方固定，另两孔可见。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-fix",
+        "part": "fan-fix",
+        "label": "风扇对角紧固件",
+        "name": "风扇对角紧固件",
+        "subtitle": "风扇对角紧固件",
+        "title": "风扇对角紧固件",
+        "description": "按后视图左上与右下的两颗螺钉配准。夹持长度为模型量测值，实物牙型待核。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "tunnel",
+        "part": "tunnel",
+        "label": "后段导风罩 · 黑色折边",
+        "name": "后段导风罩 · 黑色折边",
+        "subtitle": "后段导风罩 · 黑色折边",
+        "title": "后段导风罩 · 黑色折边",
+        "description": "实物右侧黑色尾罩可见两道加强筋，顶盖和底面分别压至后框。内部接缝和风道深度据 250.7 mm 总深推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "shell"
+      },
+      {
+        "id": "fan-plate",
+        "part": "fan-plate",
+        "label": "后板 · 进线开口与风扇座",
+        "name": "后板 · 进线开口与风扇座",
+        "subtitle": "后板 · 进线开口与风扇座",
+        "title": "后板 · 进线开口与风扇座",
+        "description": "由风扇侧面与后视窗口确定功能区域。固定耳厚度、卡扣和背面进线窗口的隐藏部分依装配空间还原。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "aux",
+        "part": "aux",
+        "label": "窄型绿板 · 尾部供电与风扇控制",
+        "name": "窄型绿板 · 尾部供电与风扇控制",
+        "subtitle": "窄型绿板 · 尾部供电与风扇控制",
+        "title": "窄型绿板 · 尾部供电与风扇控制",
+        "description": "原厂背照可见窄绿色电路板与上下两枚固定螺钉。按板边比例配准，背面及内部走线待核。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "pcb"
+      },
+      {
+        "id": "aux-power",
+        "part": "aux-power",
+        "label": "外部大 D 形四针供电口",
+        "name": "外部大 D 形四针供电口",
+        "subtitle": "外部大 D 形四针供电口",
+        "title": "外部大 D 形四针供电口",
+        "description": "尾部绿板可见带斜角外壳和四个圆形触针，按 5.08 mm 间距还原。背板侧八针与本端功能区分，未确认线束分配和供电能力。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "aux-chips",
+        "part": "aux-chips",
+        "label": "小板监控区与贴片网络",
+        "name": "小板监控区与贴片网络",
+        "subtitle": "小板监控区与贴片网络",
+        "title": "小板监控区与贴片网络",
+        "description": "后视上部可见方形封装、右缘有分立元件及识别点，按外廓放置。白色小签未获可辨文字。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "aux-io",
+        "part": "aux-io",
+        "label": "小板插座与四线风扇插头",
+        "name": "小板插座与四线风扇插头",
+        "subtitle": "小板插座与四线风扇插头",
+        "title": "小板插座与四线风扇插头",
+        "description": "尾部小板可见两组浅色端子和一组四线风扇插头。功能与针序未见同版手册，不作为接线依据。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "bp-harness",
+        "part": "bp-harness",
+        "label": "背板内侧延长线束",
+        "name": "背板内侧延长线束",
+        "subtitle": "背板内侧延长线束",
+        "title": "背板内侧延长线束",
+        "description": "包装列出电源延长线。只按 2 × 4 板座和尾部小板间可用空间画出内部候选路径，不代表已证实的转接拓扑、线序或线规。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-cord",
+        "part": "fan-cord",
+        "label": "四芯风扇尾线与热缩管",
+        "name": "四芯风扇尾线与热缩管",
+        "subtitle": "四芯风扇尾线与热缩管",
+        "title": "四芯风扇尾线与热缩管",
+        "description": "原厂背照可见黑、红、黄、蓝导线，自支臂引向小板。隐藏的电机出口、弯曲半径及长度为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "bp-retain",
+        "part": "bp-retain",
+        "label": "背板安装梁与压铆螺柱",
+        "name": "背板安装梁与压铆螺柱",
+        "subtitle": "背板安装梁与压铆螺柱",
+        "title": "背板安装梁与压铆螺柱",
+        "description": "按蓝板接地耳和上下壳体设置承托梁。上方定位孔及下方板耳位置来自同号板，螺柱厚度、攻丝方式待核。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      }
+    ],
+    "scope": "SK62801-0020A0 使用 380-23710-3011A1 背板。面对托盘，左侧四个黄色位置支持 U.2、SAS 和 SATA，右侧四个蓝色位置支持 SAS 和 SATA。NVMe 上限按该背板采用 PCIe 3.0。 壳体与前后接口以原厂照片配准。背板两面参照 RM238 同料号资料，旧手册的盘端总表与照片及本 SKU 数据不一致，采用 4 × 68 针和 4 × 29 针。盘厚空间、内侧锁点、格栅后导风片、线束、被遮的器件和扇叶电机为工程推定。未核实的批号、固件和条码留空。",
+    "width": 146,
+    "height": 84.1,
+    "depth": 250.7,
+    "missing": [],
+    "dies": []
+  }
+}

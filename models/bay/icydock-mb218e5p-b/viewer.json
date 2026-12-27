@@ -1,0 +1,7089 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "lid"
+      },
+      {
+        "id": "floor"
+      },
+      {
+        "id": "floor-bosses"
+      },
+      {
+        "id": "stays"
+      },
+      {
+        "id": "lid-bolts"
+      },
+      {
+        "id": "guide-upper"
+      },
+      {
+        "id": "floor-bolts"
+      },
+      {
+        "id": "guide-lower"
+      },
+      {
+        "id": "wall-left"
+      },
+      {
+        "id": "wall-right"
+      },
+      {
+        "id": "left-screen"
+      },
+      {
+        "id": "tray-1"
+      },
+      {
+        "id": "signal-1"
+      },
+      {
+        "id": "tray-2"
+      },
+      {
+        "id": "signal-2"
+      },
+      {
+        "id": "tray-3"
+      },
+      {
+        "id": "signal-3"
+      },
+      {
+        "id": "tray-4"
+      },
+      {
+        "id": "signal-4"
+      },
+      {
+        "id": "tray-5"
+      },
+      {
+        "id": "signal-5"
+      },
+      {
+        "id": "tray-6"
+      },
+      {
+        "id": "signal-6"
+      },
+      {
+        "id": "tray-7"
+      },
+      {
+        "id": "signal-7"
+      },
+      {
+        "id": "tray-8"
+      },
+      {
+        "id": "signal-8"
+      },
+      {
+        "id": "backplane"
+      },
+      {
+        "id": "rear-frame"
+      },
+      {
+        "id": "pcb-copper"
+      },
+      {
+        "id": "socket-1"
+      },
+      {
+        "id": "socket-2"
+      },
+      {
+        "id": "socket-3"
+      },
+      {
+        "id": "socket-4"
+      },
+      {
+        "id": "socket-5"
+      },
+      {
+        "id": "socket-6"
+      },
+      {
+        "id": "socket-7"
+      },
+      {
+        "id": "socket-8"
+      },
+      {
+        "id": "mcio-1"
+      },
+      {
+        "id": "mcio-2"
+      },
+      {
+        "id": "mcio-3"
+      },
+      {
+        "id": "mcio-4"
+      },
+      {
+        "id": "eps-8"
+      },
+      {
+        "id": "header-1"
+      },
+      {
+        "id": "header-2"
+      },
+      {
+        "id": "distribution"
+      },
+      {
+        "id": "smd-array"
+      },
+      {
+        "id": "load-switches"
+      },
+      {
+        "id": "fan-frame-1"
+      },
+      {
+        "id": "fan-wheel-1"
+      },
+      {
+        "id": "fan-core-1"
+      },
+      {
+        "id": "fan-bearing-1"
+      },
+      {
+        "id": "fan-driver-1"
+      },
+      {
+        "id": "fan-lead-1"
+      },
+      {
+        "id": "fan-bolts-1"
+      },
+      {
+        "id": "fan-frame-2"
+      },
+      {
+        "id": "fan-wheel-2"
+      },
+      {
+        "id": "fan-core-2"
+      },
+      {
+        "id": "fan-bearing-2"
+      },
+      {
+        "id": "fan-driver-2"
+      },
+      {
+        "id": "fan-lead-2"
+      },
+      {
+        "id": "fan-bolts-2"
+      }
+    ],
+    "shots": {
+      "lid": {
+        "main": {
+          "view": "detail",
+          "target": "lid",
+          "frame": [
+            "lid"
+          ],
+          "direction": [
+            0,
+            1,
+            0.08
+          ],
+          "fit": 1.118,
+          "lit": [],
+          "hidden": [],
+          "up": [
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      "floor": {
+        "main": {
+          "view": "detail",
+          "target": "floor",
+          "frame": [
+            "floor"
+          ],
+          "direction": [
+            0,
+            -1,
+            0.02
+          ],
+          "fit": 1.124,
+          "lit": [],
+          "hidden": [],
+          "up": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "floor-bosses": {
+        "main": {
+          "view": "detail",
+          "target": "floor-bosses",
+          "frame": [
+            "floor-bosses"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "stays": {
+        "main": {
+          "view": "detail",
+          "target": "stays",
+          "frame": [
+            "stays"
+          ],
+          "direction": [
+            0.22,
+            0.95,
+            0.52
+          ],
+          "fit": 1.12,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "lid-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "lid-bolts",
+          "frame": [
+            "lid-bolts"
+          ],
+          "direction": [
+            0.12,
+            0.84,
+            0.52
+          ],
+          "fit": 1.13,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "guide-upper": {
+        "main": {
+          "view": "detail",
+          "target": "guide-upper",
+          "frame": [
+            "guide-upper"
+          ],
+          "direction": [
+            0.22,
+            0.95,
+            0.52
+          ],
+          "fit": 1.12,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "floor-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "floor-bolts",
+          "frame": [
+            "floor-bolts"
+          ],
+          "direction": [
+            0.12,
+            -0.84,
+            0.52
+          ],
+          "fit": 1.13,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "guide-lower": {
+        "main": {
+          "view": "detail",
+          "target": "guide-lower",
+          "frame": [
+            "guide-lower"
+          ],
+          "direction": [
+            0.22,
+            0.95,
+            0.52
+          ],
+          "fit": 1.12,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "wall-left": {
+        "main": {
+          "view": "detail",
+          "target": "wall-left",
+          "frame": [
+            "wall-left"
+          ],
+          "direction": [
+            -1,
+            0.08,
+            0.015
+          ],
+          "fit": 1.108,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "wall-right": {
+        "main": {
+          "view": "detail",
+          "target": "wall-right",
+          "frame": [
+            "wall-right"
+          ],
+          "direction": [
+            1,
+            0.08,
+            0.015
+          ],
+          "fit": 1.108,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "left-screen": {
+        "main": {
+          "view": "detail",
+          "target": "left-screen",
+          "frame": [
+            "left-screen"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-1": {
+        "main": {
+          "view": "detail",
+          "target": "tray-1",
+          "frame": [
+            "tray-1",
+            "signal-1"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-1": {
+        "main": {
+          "view": "detail",
+          "target": "signal-1",
+          "frame": [
+            "signal-1"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-2": {
+        "main": {
+          "view": "detail",
+          "target": "tray-2",
+          "frame": [
+            "tray-2",
+            "signal-2"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-2": {
+        "main": {
+          "view": "detail",
+          "target": "signal-2",
+          "frame": [
+            "signal-2"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-3": {
+        "main": {
+          "view": "detail",
+          "target": "tray-3",
+          "frame": [
+            "tray-3",
+            "signal-3"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-3": {
+        "main": {
+          "view": "detail",
+          "target": "signal-3",
+          "frame": [
+            "signal-3"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-4": {
+        "main": {
+          "view": "detail",
+          "target": "tray-4",
+          "frame": [
+            "tray-4",
+            "signal-4"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-4": {
+        "main": {
+          "view": "detail",
+          "target": "signal-4",
+          "frame": [
+            "signal-4"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-5": {
+        "main": {
+          "view": "detail",
+          "target": "tray-5",
+          "frame": [
+            "tray-5",
+            "signal-5"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-5": {
+        "main": {
+          "view": "detail",
+          "target": "signal-5",
+          "frame": [
+            "signal-5"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-6": {
+        "main": {
+          "view": "detail",
+          "target": "tray-6",
+          "frame": [
+            "tray-6",
+            "signal-6"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-6": {
+        "main": {
+          "view": "detail",
+          "target": "signal-6",
+          "frame": [
+            "signal-6"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-7": {
+        "main": {
+          "view": "detail",
+          "target": "tray-7",
+          "frame": [
+            "tray-7",
+            "signal-7"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-7": {
+        "main": {
+          "view": "detail",
+          "target": "signal-7",
+          "frame": [
+            "signal-7"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-8": {
+        "main": {
+          "view": "detail",
+          "target": "tray-8",
+          "frame": [
+            "tray-8",
+            "signal-8"
+          ],
+          "direction": [
+            -1.3,
+            0.78,
+            0.818
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "signal-8": {
+        "main": {
+          "view": "detail",
+          "target": "signal-8",
+          "frame": [
+            "signal-8"
+          ],
+          "direction": [
+            0.12,
+            0.05,
+            1
+          ],
+          "fit": 3.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "backplane": {
+        "main": {
+          "view": "detail",
+          "target": "backplane",
+          "frame": [
+            "backplane"
+          ],
+          "direction": [
+            0.03,
+            0.095,
+            1
+          ],
+          "fit": 1.115,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "rear-frame": {
+        "main": {
+          "view": "detail",
+          "target": "rear-frame",
+          "frame": [
+            "rear-frame"
+          ],
+          "direction": [
+            -0.111,
+            0.205,
+            -1
+          ],
+          "fit": 1.088,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "pcb-copper": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-copper",
+          "frame": [
+            "pcb-copper"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-1": {
+        "main": {
+          "view": "detail",
+          "target": "socket-1",
+          "frame": [
+            "socket-1"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-2": {
+        "main": {
+          "view": "detail",
+          "target": "socket-2",
+          "frame": [
+            "socket-2"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-3": {
+        "main": {
+          "view": "detail",
+          "target": "socket-3",
+          "frame": [
+            "socket-3"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-4": {
+        "main": {
+          "view": "detail",
+          "target": "socket-4",
+          "frame": [
+            "socket-4"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-5": {
+        "main": {
+          "view": "detail",
+          "target": "socket-5",
+          "frame": [
+            "socket-5"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-6": {
+        "main": {
+          "view": "detail",
+          "target": "socket-6",
+          "frame": [
+            "socket-6"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-7": {
+        "main": {
+          "view": "detail",
+          "target": "socket-7",
+          "frame": [
+            "socket-7"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "socket-8": {
+        "main": {
+          "view": "detail",
+          "target": "socket-8",
+          "frame": [
+            "socket-8"
+          ],
+          "direction": [
+            -0.285,
+            0.112,
+            1
+          ],
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "mcio-1": {
+        "main": {
+          "view": "detail",
+          "target": "mcio-1",
+          "frame": [
+            "mcio-1"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "mcio-2": {
+        "main": {
+          "view": "detail",
+          "target": "mcio-2",
+          "frame": [
+            "mcio-2"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "mcio-3": {
+        "main": {
+          "view": "detail",
+          "target": "mcio-3",
+          "frame": [
+            "mcio-3"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "mcio-4": {
+        "main": {
+          "view": "detail",
+          "target": "mcio-4",
+          "frame": [
+            "mcio-4"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "eps-8": {
+        "main": {
+          "view": "detail",
+          "target": "eps-8",
+          "frame": [
+            "eps-8"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "header-1": {
+        "main": {
+          "view": "detail",
+          "target": "header-1",
+          "frame": [
+            "header-1"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "header-2": {
+        "main": {
+          "view": "detail",
+          "target": "header-2",
+          "frame": [
+            "header-2"
+          ],
+          "direction": [
+            -0.151,
+            0.062,
+            -1
+          ],
+          "fit": 1.31,
+          "lit": [],
+          "hidden": [
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "distribution": {
+        "main": {
+          "view": "detail",
+          "target": "distribution",
+          "frame": [
+            "distribution"
+          ],
+          "direction": [
+            0.08,
+            0.18,
+            1
+          ],
+          "fit": 1.294,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "smd-array": {
+        "main": {
+          "view": "detail",
+          "target": "smd-array",
+          "frame": [
+            "smd-array"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "load-switches": {
+        "main": {
+          "view": "detail",
+          "target": "load-switches",
+          "frame": [
+            "load-switches"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "guide-upper",
+            "guide-lower",
+            "stays",
+            "floor-bosses",
+            "lid-bolts",
+            "floor-bolts",
+            "tray-1",
+            "tray-2",
+            "tray-3",
+            "tray-4",
+            "tray-5",
+            "tray-6",
+            "tray-7",
+            "tray-8",
+            "signal-1",
+            "signal-2",
+            "signal-3",
+            "signal-4",
+            "signal-5",
+            "signal-6",
+            "signal-7",
+            "signal-8",
+            "rear-frame",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2",
+            "eps-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "header-1",
+            "header-2"
+          ]
+        }
+      },
+      "fan-frame-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame-1",
+          "frame": [
+            "fan-frame-1"
+          ],
+          "direction": [
+            0.21,
+            0.25,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-wheel-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-wheel-1",
+          "frame": [
+            "fan-wheel-1"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-core-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-core-1",
+          "frame": [
+            "fan-core-1"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-bearing-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bearing-1",
+          "frame": [
+            "fan-bearing-1"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-driver-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-driver-1",
+          "frame": [
+            "fan-driver-1"
+          ],
+          "direction": [
+            0.17,
+            0.045,
+            1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-lead-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-lead-1",
+          "frame": [
+            "fan-lead-1"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-bolts-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bolts-1",
+          "frame": [
+            "fan-bolts-1"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-frame-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame-2",
+          "frame": [
+            "fan-frame-2"
+          ],
+          "direction": [
+            0.21,
+            0.25,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1"
+          ]
+        }
+      },
+      "fan-wheel-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-wheel-2",
+          "frame": [
+            "fan-wheel-2"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-core-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-core-2",
+          "frame": [
+            "fan-core-2"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-bearing-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bearing-2",
+          "frame": [
+            "fan-bearing-2"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-driver-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-driver-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-driver-2",
+          "frame": [
+            "fan-driver-2"
+          ],
+          "direction": [
+            0.17,
+            0.045,
+            1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-lead-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-lead-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-lead-2",
+          "frame": [
+            "fan-lead-2"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-bolts-2"
+          ]
+        }
+      },
+      "fan-bolts-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bolts-2",
+          "frame": [
+            "fan-bolts-2"
+          ],
+          "direction": [
+            0.41,
+            0.43,
+            -1
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "lid",
+            "floor",
+            "floor-bosses",
+            "stays",
+            "lid-bolts",
+            "guide-upper",
+            "floor-bolts",
+            "guide-lower",
+            "wall-left",
+            "wall-right",
+            "left-screen",
+            "tray-1",
+            "signal-1",
+            "tray-2",
+            "signal-2",
+            "tray-3",
+            "signal-3",
+            "tray-4",
+            "signal-4",
+            "tray-5",
+            "signal-5",
+            "tray-6",
+            "signal-6",
+            "tray-7",
+            "signal-7",
+            "tray-8",
+            "signal-8",
+            "backplane",
+            "rear-frame",
+            "pcb-copper",
+            "socket-1",
+            "socket-2",
+            "socket-3",
+            "socket-4",
+            "socket-5",
+            "socket-6",
+            "socket-7",
+            "socket-8",
+            "mcio-1",
+            "mcio-2",
+            "mcio-3",
+            "mcio-4",
+            "eps-8",
+            "header-1",
+            "header-2",
+            "distribution",
+            "smd-array",
+            "load-switches",
+            "fan-frame-1",
+            "fan-wheel-1",
+            "fan-core-1",
+            "fan-bearing-1",
+            "fan-driver-1",
+            "fan-lead-1",
+            "fan-bolts-1",
+            "fan-frame-2",
+            "fan-wheel-2",
+            "fan-core-2",
+            "fan-bearing-2",
+            "fan-driver-2",
+            "fan-lead-2"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "lid": "lid",
+      "floor": "floor",
+      "floor-bosses": "floor-bosses",
+      "stays": "stays",
+      "lid-bolts": "lid-bolts",
+      "guide-upper": "guide-upper",
+      "floor-bolts": "floor-bolts",
+      "guide-lower": "guide-lower",
+      "wall-left": "wall-left",
+      "wall-right": "wall-right",
+      "left-screen": "left-screen",
+      "tray-1": "tray-1",
+      "signal-1": "signal-1",
+      "tray-2": "tray-2",
+      "signal-2": "signal-2",
+      "tray-3": "tray-3",
+      "signal-3": "signal-3",
+      "tray-4": "tray-4",
+      "signal-4": "signal-4",
+      "tray-5": "tray-5",
+      "signal-5": "signal-5",
+      "tray-6": "tray-6",
+      "signal-6": "signal-6",
+      "tray-7": "tray-7",
+      "signal-7": "signal-7",
+      "tray-8": "tray-8",
+      "signal-8": "signal-8",
+      "backplane": "backplane",
+      "rear-frame": "rear-frame",
+      "pcb-copper": "pcb-copper",
+      "socket-1": "socket-1",
+      "socket-2": "socket-2",
+      "socket-3": "socket-3",
+      "socket-4": "socket-4",
+      "socket-5": "socket-5",
+      "socket-6": "socket-6",
+      "socket-7": "socket-7",
+      "socket-8": "socket-8",
+      "mcio-1": "mcio-1",
+      "mcio-2": "mcio-2",
+      "mcio-3": "mcio-3",
+      "mcio-4": "mcio-4",
+      "eps-8": "eps-8",
+      "header-1": "header-1",
+      "header-2": "header-2",
+      "distribution": "distribution",
+      "smd-array": "smd-array",
+      "load-switches": "load-switches",
+      "fan-frame-1": "fan-frame-1",
+      "fan-wheel-1": "fan-wheel-1",
+      "fan-core-1": "fan-core-1",
+      "fan-bearing-1": "fan-bearing-1",
+      "fan-driver-1": "fan-driver-1",
+      "fan-lead-1": "fan-lead-1",
+      "fan-bolts-1": "fan-bolts-1",
+      "fan-frame-2": "fan-frame-2",
+      "fan-wheel-2": "fan-wheel-2",
+      "fan-core-2": "fan-core-2",
+      "fan-bearing-2": "fan-bearing-2",
+      "fan-driver-2": "fan-driver-2",
+      "fan-lead-2": "fan-lead-2",
+      "fan-bolts-2": "fan-bolts-2"
+    },
+    "markers": [
+      {
+        "part": "lid",
+        "owner": "lid",
+        "origin": [
+          73,
+          1.02,
+          84.35000000000001
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "floor",
+        "owner": "floor",
+        "origin": [
+          73,
+          40.18,
+          84.35000000000001
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "lid-bolts",
+        "owner": "lid-bolts",
+        "origin": [
+          140.09357,
+          0.035,
+          60.1605
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "rear-frame",
+        "owner": "rear-frame",
+        "origin": [
+          73,
+          20.6,
+          -63.55
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "mcio-1",
+        "owner": "mcio-1",
+        "origin": [
+          8.6,
+          20.6,
+          -65.57000000000001
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "mcio-2",
+        "owner": "mcio-2",
+        "origin": [
+          59.88,
+          15.5,
+          -65.57000000000001
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.583,
+          0.405,
+          1
+        ],
+        "fit": 1.082
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          -0.143,
+          0.205,
+          -1
+        ],
+        "fit": 1.093
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.04,
+          0.205,
+          1
+        ],
+        "hidden": [
+          "lid",
+          "floor",
+          "wall-left",
+          "wall-right",
+          "left-screen",
+          "guide-upper",
+          "guide-lower",
+          "stays",
+          "floor-bosses",
+          "lid-bolts",
+          "floor-bolts",
+          "tray-1",
+          "tray-2",
+          "tray-3",
+          "tray-4",
+          "tray-5",
+          "tray-6",
+          "tray-7",
+          "tray-8",
+          "signal-1",
+          "signal-2",
+          "signal-3",
+          "signal-4",
+          "signal-5",
+          "signal-6",
+          "signal-7",
+          "signal-8",
+          "rear-frame",
+          "fan-frame-1",
+          "fan-wheel-1",
+          "fan-core-1",
+          "fan-bearing-1",
+          "fan-driver-1",
+          "fan-lead-1",
+          "fan-bolts-1",
+          "fan-frame-2",
+          "fan-wheel-2",
+          "fan-core-2",
+          "fan-bearing-2",
+          "fan-driver-2",
+          "fan-lead-2",
+          "fan-bolts-2",
+          "eps-8",
+          "mcio-1",
+          "mcio-2",
+          "mcio-3",
+          "mcio-4",
+          "header-1",
+          "header-2"
+        ],
+        "fit": 1.083
+      },
+      "explode": {
+        "view": "explode",
+        "amount": 1,
+        "direction": [
+          1.029,
+          0.748,
+          0.58
+        ],
+        "fit": 1.093
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "lid",
+      "part": "lid",
+      "label": "上盖与前缘折边",
+      "name": "上盖与前缘折边",
+      "subtitle": "上盖与前缘折边",
+      "title": "上盖与前缘折边",
+      "description": "冲压黑色金属盖，前沿可辨 13 处锁闩与导向冲孔。六个沉头紧固点按原厂 1.0 工程图配准。盖板折弯半径与厚度据外观拟合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "floor",
+      "part": "floor",
+      "label": "底板与四处底装孔",
+      "name": "底板与四处底装孔",
+      "subtitle": "底板与四处底装孔",
+      "title": "底板与四处底装孔",
+      "description": "底部四孔横距 139.70 mm，中心离长边 3.15 mm，纵距 79.20 mm。可与机箱底装固定面核对。孔内径按 M3 名义牙底近似。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "floor-bosses",
+      "part": "floor-bosses",
+      "label": "底面 M3 孔套",
+      "name": "底面 M3 孔套",
+      "subtitle": "底面 M3 孔套",
+      "title": "底面 M3 孔套",
+      "description": "四个套筒避让托盘，孔套长度按原厂安装图拟合，实际牙型和内深待核。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "stays",
+      "part": "stays",
+      "label": "两侧纵梁与顶部定位柱",
+      "name": "两侧纵梁与顶部定位柱",
+      "subtitle": "两侧纵梁与顶部定位柱",
+      "title": "两侧纵梁与顶部定位柱",
+      "description": "按盖板螺钉、底孔及两侧机箱固定孔位置，重建边梁、螺纹座和支撑肩。内侧截面无原厂剖面可核。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "lid-bolts",
+      "part": "lid-bolts",
+      "label": "上盖六颗十字沉头钉",
+      "name": "上盖六颗十字沉头钉",
+      "subtitle": "上盖六颗十字沉头钉",
+      "title": "上盖六颗十字沉头钉",
+      "description": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "guide-upper",
+      "part": "guide-upper",
+      "label": "上导槽与前端定位口",
+      "name": "上导槽与前端定位口",
+      "subtitle": "上导槽与前端定位口",
+      "title": "上导槽与前端定位口",
+      "description": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "floor-bolts",
+      "part": "floor-bolts",
+      "label": "底板六颗十字沉头钉",
+      "name": "底板六颗十字沉头钉",
+      "subtitle": "底板六颗十字沉头钉",
+      "title": "底板六颗十字沉头钉",
+      "description": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "guide-lower",
+      "part": "guide-lower",
+      "label": "下导槽与止退唇",
+      "name": "下导槽与止退唇",
+      "subtitle": "下导槽与止退唇",
+      "title": "下导槽与止退唇",
+      "description": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "wall-left",
+      "part": "wall-left",
+      "label": "左侧板与 M3 孔列",
+      "name": "左侧板与 M3 孔列",
+      "subtitle": "左侧板与 M3 孔列",
+      "title": "左侧板与 M3 孔列",
+      "description": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "wall-right",
+      "part": "wall-right",
+      "label": "右侧板与 M3 孔列",
+      "name": "右侧板与 M3 孔列",
+      "subtitle": "右侧板与 M3 孔列",
+      "title": "右侧板与 M3 孔列",
+      "description": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "left-screen",
+      "part": "left-screen",
+      "label": "左端窄型通风格栅",
+      "name": "左端窄型通风格栅",
+      "subtitle": "左端窄型通风格栅",
+      "title": "左端窄型通风格栅",
+      "description": "原厂正投影左端的独立窄格栅。上半部有三道长短错列通风口，下方是小矩形凹口。此处没有第九个盘位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "tray-1",
+      "part": "tray-1",
+      "label": "托盘 1 · 免工具卡扣",
+      "name": "托盘 1 · 免工具卡扣",
+      "subtitle": "托盘 1 · 免工具卡扣",
+      "title": "托盘 1 · 免工具卡扣",
+      "description": "从正面左起第 1 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-1",
+      "part": "signal-1",
+      "label": "盘位 1 · 绿色状态窗",
+      "name": "盘位 1 · 绿色状态窗",
+      "subtitle": "盘位 1 · 绿色状态窗",
+      "title": "盘位 1 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-2",
+      "part": "tray-2",
+      "label": "托盘 2 · E1.S 抽取架",
+      "name": "托盘 2 · E1.S 抽取架",
+      "subtitle": "托盘 2 · E1.S 抽取架",
+      "title": "托盘 2 · E1.S 抽取架",
+      "description": "从正面左起第 2 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-2",
+      "part": "signal-2",
+      "label": "盘位 2 · 绿色状态窗",
+      "name": "盘位 2 · 绿色状态窗",
+      "subtitle": "盘位 2 · 绿色状态窗",
+      "title": "盘位 2 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-3",
+      "part": "tray-3",
+      "label": "托盘 3 · E1.S 抽取架",
+      "name": "托盘 3 · E1.S 抽取架",
+      "subtitle": "托盘 3 · E1.S 抽取架",
+      "title": "托盘 3 · E1.S 抽取架",
+      "description": "从正面左起第 3 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-3",
+      "part": "signal-3",
+      "label": "盘位 3 · 绿色状态窗",
+      "name": "盘位 3 · 绿色状态窗",
+      "subtitle": "盘位 3 · 绿色状态窗",
+      "title": "盘位 3 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-4",
+      "part": "tray-4",
+      "label": "托盘 4 · E1.S 抽取架",
+      "name": "托盘 4 · E1.S 抽取架",
+      "subtitle": "托盘 4 · E1.S 抽取架",
+      "title": "托盘 4 · E1.S 抽取架",
+      "description": "从正面左起第 4 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-4",
+      "part": "signal-4",
+      "label": "盘位 4 · 绿色状态窗",
+      "name": "盘位 4 · 绿色状态窗",
+      "subtitle": "盘位 4 · 绿色状态窗",
+      "title": "盘位 4 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-5",
+      "part": "tray-5",
+      "label": "托盘 5 · E1.S 抽取架",
+      "name": "托盘 5 · E1.S 抽取架",
+      "subtitle": "托盘 5 · E1.S 抽取架",
+      "title": "托盘 5 · E1.S 抽取架",
+      "description": "从正面左起第 5 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-5",
+      "part": "signal-5",
+      "label": "盘位 5 · 绿色状态窗",
+      "name": "盘位 5 · 绿色状态窗",
+      "subtitle": "盘位 5 · 绿色状态窗",
+      "title": "盘位 5 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-6",
+      "part": "tray-6",
+      "label": "托盘 6 · E1.S 抽取架",
+      "name": "托盘 6 · E1.S 抽取架",
+      "subtitle": "托盘 6 · E1.S 抽取架",
+      "title": "托盘 6 · E1.S 抽取架",
+      "description": "从正面左起第 6 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-6",
+      "part": "signal-6",
+      "label": "盘位 6 · 绿色状态窗",
+      "name": "盘位 6 · 绿色状态窗",
+      "subtitle": "盘位 6 · 绿色状态窗",
+      "title": "盘位 6 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-7",
+      "part": "tray-7",
+      "label": "托盘 7 · E1.S 抽取架",
+      "name": "托盘 7 · E1.S 抽取架",
+      "subtitle": "托盘 7 · E1.S 抽取架",
+      "title": "托盘 7 · E1.S 抽取架",
+      "description": "从正面左起第 7 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-7",
+      "part": "signal-7",
+      "label": "盘位 7 · 绿色状态窗",
+      "name": "盘位 7 · 绿色状态窗",
+      "subtitle": "盘位 7 · 绿色状态窗",
+      "title": "盘位 7 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "tray-8",
+      "part": "tray-8",
+      "label": "托盘 8 · 可抽拉金属框",
+      "name": "托盘 8 · 可抽拉金属框",
+      "subtitle": "托盘 8 · 可抽拉金属框",
+      "title": "托盘 8 · 可抽拉金属框",
+      "description": "从正面左起第 8 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "signal-8",
+      "part": "signal-8",
+      "label": "盘位 8 · 绿色状态窗",
+      "name": "盘位 8 · 绿色状态窗",
+      "subtitle": "盘位 8 · 绿色状态窗",
+      "title": "盘位 8 · 绿色状态窗",
+      "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lens"
+    },
+    {
+      "id": "backplane",
+      "part": "backplane",
+      "label": "八盘无源信号背板",
+      "name": "八盘无源信号背板",
+      "subtitle": "八盘无源信号背板",
+      "title": "八盘无源信号背板",
+      "description": "尺寸由后窗、风扇横距、端子及 15.9 mm 托盘节距配准。绿色阻焊可见，开窗、焊盘与内层分配依据相邻连接器反推。未取得同版 PCB 文件或导通测量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rear-frame",
+      "part": "rear-frame",
+      "label": "后窗与风扇承架",
+      "name": "后窗与风扇承架",
+      "subtitle": "后窗与风扇承架",
+      "title": "后窗与风扇承架",
+      "description": "四处 MCIO 竖窗、中央 EPS 口与两个 40 mm 风道。对角锁点对应后扇，背板与承架的连接方式从外形拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "pcb-copper",
+      "part": "pcb-copper",
+      "label": "双面焊盘与接地过孔",
+      "name": "双面焊盘与接地过孔",
+      "subtitle": "双面焊盘与接地过孔",
+      "title": "双面焊盘与接地过孔",
+      "description": "焊盘尺寸按立式连接器规范重建。阻焊下邻近引出段和过孔只解释局部连接关系，未描出未经验证的网表、差分走线或层叠。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "socket-1",
+      "part": "socket-1",
+      "label": "盘位 1 · EDSFF 1C 主机座",
+      "name": "盘位 1 · EDSFF 1C 主机座",
+      "subtitle": "盘位 1 · EDSFF 1C 主机座",
+      "title": "盘位 1 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-2",
+      "part": "socket-2",
+      "label": "盘位 2 · EDSFF 1C 主机座",
+      "name": "盘位 2 · EDSFF 1C 主机座",
+      "subtitle": "盘位 2 · EDSFF 1C 主机座",
+      "title": "盘位 2 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-3",
+      "part": "socket-3",
+      "label": "盘位 3 · EDSFF 1C 主机座",
+      "name": "盘位 3 · EDSFF 1C 主机座",
+      "subtitle": "盘位 3 · EDSFF 1C 主机座",
+      "title": "盘位 3 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-4",
+      "part": "socket-4",
+      "label": "盘位 4 · EDSFF 1C 主机座",
+      "name": "盘位 4 · EDSFF 1C 主机座",
+      "subtitle": "盘位 4 · EDSFF 1C 主机座",
+      "title": "盘位 4 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-5",
+      "part": "socket-5",
+      "label": "盘位 5 · EDSFF 1C 主机座",
+      "name": "盘位 5 · EDSFF 1C 主机座",
+      "subtitle": "盘位 5 · EDSFF 1C 主机座",
+      "title": "盘位 5 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-6",
+      "part": "socket-6",
+      "label": "盘位 6 · EDSFF 1C 主机座",
+      "name": "盘位 6 · EDSFF 1C 主机座",
+      "subtitle": "盘位 6 · EDSFF 1C 主机座",
+      "title": "盘位 6 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-7",
+      "part": "socket-7",
+      "label": "盘位 7 · EDSFF 1C 主机座",
+      "name": "盘位 7 · EDSFF 1C 主机座",
+      "subtitle": "盘位 7 · EDSFF 1C 主机座",
+      "title": "盘位 7 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "socket-8",
+      "part": "socket-8",
+      "label": "盘位 8 · EDSFF 1C 主机座",
+      "name": "盘位 8 · EDSFF 1C 主机座",
+      "subtitle": "盘位 8 · EDSFF 1C 主机座",
+      "title": "盘位 8 · EDSFF 1C 主机座",
+      "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "mcio-1",
+      "part": "mcio-1",
+      "label": "MCIO 8i 1 · 74 位直立座",
+      "name": "MCIO 8i 1 · 74 位直立座",
+      "subtitle": "MCIO 8i 1 · 74 位直立座",
+      "title": "MCIO 8i 1 · 74 位直立座",
+      "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 1 和 1。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "mcio-2",
+      "part": "mcio-2",
+      "label": "MCIO 8i 2 · 74 位直立座",
+      "name": "MCIO 8i 2 · 74 位直立座",
+      "subtitle": "MCIO 8i 2 · 74 位直立座",
+      "title": "MCIO 8i 2 · 74 位直立座",
+      "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 3 和 2。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "mcio-3",
+      "part": "mcio-3",
+      "label": "MCIO 8i 3 · 74 位直立座",
+      "name": "MCIO 8i 3 · 74 位直立座",
+      "subtitle": "MCIO 8i 3 · 74 位直立座",
+      "title": "MCIO 8i 3 · 74 位直立座",
+      "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 5 和 3。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "mcio-4",
+      "part": "mcio-4",
+      "label": "MCIO 8i 4 · 74 位直立座",
+      "name": "MCIO 8i 4 · 74 位直立座",
+      "subtitle": "MCIO 8i 4 · 74 位直立座",
+      "title": "MCIO 8i 4 · 74 位直立座",
+      "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 7 和 4。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "eps-8",
+      "part": "eps-8",
+      "label": "EPS-12V · 8 针供电",
+      "name": "EPS-12V · 8 针供电",
+      "subtitle": "EPS-12V · 8 针供电",
+      "title": "EPS-12V · 8 针供电",
+      "description": "后面板下部的 2×4 键孔以锁钩朝上装入。应连接 EPS-12V，或按手册使用随附双 PCIe 8 针转接线。禁止直接把 PCIe 8 针插头插进这个口。库件仅复用端面及机械配合，电气定义依本机说明书。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "header-1",
+      "part": "header-1",
+      "label": "风扇 1 · 3 针插座",
+      "name": "风扇 1 · 3 针插座",
+      "subtitle": "风扇 1 · 3 针插座",
+      "title": "风扇 1 · 3 针插座",
+      "description": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "header-2",
+      "part": "header-2",
+      "label": "风扇 2 · 3 针插座",
+      "name": "风扇 2 · 3 针插座",
+      "subtitle": "风扇 2 · 3 针插座",
+      "title": "风扇 2 · 3 针插座",
+      "description": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "distribution",
+      "part": "distribution",
+      "label": "背板配电与状态控制",
+      "name": "背板配电与状态控制",
+      "subtitle": "背板配电与状态控制",
+      "title": "背板配电与状态控制",
+      "description": "按 12 V 输入、活动指示和装盘启停需求示意控制封装及分支开关。原厂图只显示插口与局部绿色 PCB，不能据此识别控制器型号、数量或字码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "smd-array",
+      "part": "smd-array",
+      "label": "滤波电感与贴片阻容",
+      "name": "滤波电感与贴片阻容",
+      "subtitle": "滤波电感与贴片阻容",
+      "title": "滤波电感与贴片阻容",
+      "description": "端口周围退耦和滤波元件的规格与分布按可用面积推定。用 KiCad 0603、0402 元件建立上锡和连接关系。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "load-switches",
+      "part": "load-switches",
+      "label": "八组负载开关示意",
+      "name": "八组负载开关示意",
+      "subtitle": "八组负载开关示意",
+      "title": "八组负载开关示意",
+      "description": "以每盘一组开关支路表现分盘配电，精确拓扑、封装和料号不可辨。铜焊盘及 Pin 1 方向仅用于说明结构。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "fan-frame-1",
+      "part": "fan-frame-1",
+      "label": "风扇 1 · 40 × 40 × 20 mm",
+      "name": "风扇 1 · 40 × 40 × 20 mm",
+      "subtitle": "风扇 1 · 40 × 40 × 20 mm",
+      "title": "风扇 1 · 40 × 40 × 20 mm",
+      "description": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-wheel-1",
+      "part": "fan-wheel-1",
+      "label": "风扇 1 · 扭转叶轮与磁环",
+      "name": "风扇 1 · 扭转叶轮与磁环",
+      "subtitle": "风扇 1 · 扭转叶轮与磁环",
+      "title": "风扇 1 · 扭转叶轮与磁环",
+      "description": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-core-1",
+      "part": "fan-core-1",
+      "label": "风扇 1 · 定子与绕组",
+      "name": "风扇 1 · 定子与绕组",
+      "subtitle": "风扇 1 · 定子与绕组",
+      "title": "风扇 1 · 定子与绕组",
+      "description": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-bearing-1",
+      "part": "fan-bearing-1",
+      "label": "风扇 1 · 轴承座",
+      "name": "风扇 1 · 轴承座",
+      "subtitle": "风扇 1 · 轴承座",
+      "title": "风扇 1 · 轴承座",
+      "description": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-driver-1",
+      "part": "fan-driver-1",
+      "label": "风扇 1 · 驱动环板",
+      "name": "风扇 1 · 驱动环板",
+      "subtitle": "风扇 1 · 驱动环板",
+      "title": "风扇 1 · 驱动环板",
+      "description": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "fan-lead-1",
+      "part": "fan-lead-1",
+      "label": "风扇 1 · 红黑引线与线端",
+      "name": "风扇 1 · 红黑引线与线端",
+      "subtitle": "风扇 1 · 红黑引线与线端",
+      "title": "风扇 1 · 红黑引线与线端",
+      "description": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-bolts-1",
+      "part": "fan-bolts-1",
+      "label": "风扇 1 · 对角固定螺钉",
+      "name": "风扇 1 · 对角固定螺钉",
+      "subtitle": "风扇 1 · 对角固定螺钉",
+      "title": "风扇 1 · 对角固定螺钉",
+      "description": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "fan-frame-2",
+      "part": "fan-frame-2",
+      "label": "风扇 2 · 40 × 40 × 20 mm",
+      "name": "风扇 2 · 40 × 40 × 20 mm",
+      "subtitle": "风扇 2 · 40 × 40 × 20 mm",
+      "title": "风扇 2 · 40 × 40 × 20 mm",
+      "description": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-wheel-2",
+      "part": "fan-wheel-2",
+      "label": "风扇 2 · 扭转叶轮与磁环",
+      "name": "风扇 2 · 扭转叶轮与磁环",
+      "subtitle": "风扇 2 · 扭转叶轮与磁环",
+      "title": "风扇 2 · 扭转叶轮与磁环",
+      "description": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-core-2",
+      "part": "fan-core-2",
+      "label": "风扇 2 · 定子与绕组",
+      "name": "风扇 2 · 定子与绕组",
+      "subtitle": "风扇 2 · 定子与绕组",
+      "title": "风扇 2 · 定子与绕组",
+      "description": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-bearing-2",
+      "part": "fan-bearing-2",
+      "label": "风扇 2 · 轴承座",
+      "name": "风扇 2 · 轴承座",
+      "subtitle": "风扇 2 · 轴承座",
+      "title": "风扇 2 · 轴承座",
+      "description": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-driver-2",
+      "part": "fan-driver-2",
+      "label": "风扇 2 · 驱动环板",
+      "name": "风扇 2 · 驱动环板",
+      "subtitle": "风扇 2 · 驱动环板",
+      "title": "风扇 2 · 驱动环板",
+      "description": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "fan-lead-2",
+      "part": "fan-lead-2",
+      "label": "风扇 2 · 红黑引线与线端",
+      "name": "风扇 2 · 红黑引线与线端",
+      "subtitle": "风扇 2 · 红黑引线与线端",
+      "title": "风扇 2 · 红黑引线与线端",
+      "description": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-bolts-2",
+      "part": "fan-bolts-2",
+      "label": "风扇 2 · 对角固定螺钉",
+      "name": "风扇 2 · 对角固定螺钉",
+      "subtitle": "风扇 2 · 对角固定螺钉",
+      "title": "风扇 2 · 对角固定螺钉",
+      "description": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    }
+  ],
+  "data": {
+    "id": "icydock-mb218e5p-b",
+    "hash": "v-a0a8827929c245",
+    "assetId": "v-a0a8827929c245",
+    "dimensions": {
+      "width": 146,
+      "height": 41.2,
+      "depth": 168.7
+    },
+    "triangles": 905468,
+    "components": [
+      {
+        "id": "lid",
+        "name": "上盖与前缘折边",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "冲压黑色金属盖，前沿可辨 13 处锁闩与导向冲孔。六个沉头紧固点按原厂 1.0 工程图配准。盖板折弯半径与厚度据外观拟合。",
+        "explode": [
+          0,
+          38,
+          0
+        ],
+        "side": "front",
+        "label": "上盖与前缘折边",
+        "level": "observed",
+        "center": [
+          73,
+          1.02,
+          10.4
+        ],
+        "size": [
+          146,
+          2.04,
+          147.9
+        ]
+      },
+      {
+        "id": "floor",
+        "name": "底板与四处底装孔",
+        "kind": "base",
+        "grade": "verified",
+        "detail": "底部四孔横距 139.70 mm，中心离长边 3.15 mm，纵距 79.20 mm。可与机箱底装固定面核对。孔内径按 M3 名义牙底近似。",
+        "explode": [
+          0,
+          -30,
+          0
+        ],
+        "side": "front",
+        "label": "底板与四处底装孔",
+        "level": "verified",
+        "center": [
+          73,
+          40.18,
+          10.4
+        ],
+        "size": [
+          146,
+          2.04,
+          147.9
+        ]
+      },
+      {
+        "id": "floor-bosses",
+        "name": "底面 M3 孔套",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "四个套筒避让托盘，孔套长度按原厂安装图拟合，实际牙型和内深待核。",
+        "explode": [
+          0,
+          -30,
+          0
+        ],
+        "side": "front",
+        "label": "底面 M3 孔套",
+        "level": "inferred",
+        "center": [
+          73,
+          39.39,
+          -7.6
+        ],
+        "size": [
+          143.29079,
+          1.49,
+          82.79079
+        ]
+      },
+      {
+        "id": "stays",
+        "name": "两侧纵梁与顶部定位柱",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "按盖板螺钉、底孔及两侧机箱固定孔位置，重建边梁、螺纹座和支撑肩。内侧截面无原厂剖面可核。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "两侧纵梁与顶部定位柱",
+        "level": "inferred",
+        "center": [
+          73,
+          20.6,
+          3.24509
+        ],
+        "size": [
+          143.511,
+          37.662,
+          128.21981
+        ]
+      },
+      {
+        "id": "lid-bolts",
+        "name": "上盖六颗十字沉头钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+        "explode": [
+          0,
+          51,
+          0
+        ],
+        "side": "front",
+        "label": "上盖六颗十字沉头钉",
+        "level": "observed",
+        "center": [
+          73,
+          2.125,
+          1.905
+        ],
+        "size": [
+          138.14943,
+          4.18,
+          125.57943
+        ]
+      },
+      {
+        "id": "guide-upper",
+        "name": "上导槽与前端定位口",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+        "explode": [
+          0,
+          24,
+          0
+        ],
+        "side": "front",
+        "label": "上导槽与前端定位口",
+        "level": "inferred",
+        "center": [
+          73,
+          1.8765,
+          13.28
+        ],
+        "size": [
+          129.98,
+          1.573,
+          124.26001
+        ]
+      },
+      {
+        "id": "floor-bolts",
+        "name": "底板六颗十字沉头钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+        "explode": [
+          0,
+          -43,
+          0
+        ],
+        "side": "front",
+        "label": "底板六颗十字沉头钉",
+        "level": "observed",
+        "center": [
+          73,
+          39.075,
+          1.905
+        ],
+        "size": [
+          138.14943,
+          4.18,
+          125.57943
+        ]
+      },
+      {
+        "id": "guide-lower",
+        "name": "下导槽与止退唇",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+        "explode": [
+          0,
+          -17,
+          0
+        ],
+        "side": "front",
+        "label": "下导槽与止退唇",
+        "level": "inferred",
+        "center": [
+          73,
+          39.3235,
+          13.28
+        ],
+        "size": [
+          129.98,
+          1.573,
+          124.26001
+        ]
+      },
+      {
+        "id": "wall-left",
+        "name": "左侧板与 M3 孔列",
+        "kind": "guard",
+        "grade": "verified",
+        "detail": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+        "explode": [
+          -31,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "左侧板与 M3 孔列",
+        "level": "verified",
+        "center": [
+          4.54775,
+          20.6,
+          10.429
+        ],
+        "size": [
+          9.0955,
+          39.01,
+          147.782
+        ]
+      },
+      {
+        "id": "wall-right",
+        "name": "右侧板与 M3 孔列",
+        "kind": "guard",
+        "grade": "verified",
+        "detail": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+        "explode": [
+          31,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "右侧板与 M3 孔列",
+        "level": "verified",
+        "center": [
+          141.45225,
+          20.6,
+          10.429
+        ],
+        "size": [
+          9.0955,
+          39.01,
+          147.782
+        ]
+      },
+      {
+        "id": "left-screen",
+        "name": "左端窄型通风格栅",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "原厂正投影左端的独立窄格栅。上半部有三道长短错列通风口，下方是小矩形凹口。此处没有第九个盘位。",
+        "explode": [
+          -12,
+          0,
+          32
+        ],
+        "side": "front",
+        "label": "左端窄型通风格栅",
+        "level": "observed",
+        "center": [
+          5.255,
+          19.78,
+          83.723
+        ],
+        "size": [
+          6.22,
+          34.25,
+          1.246
+        ]
+      },
+      {
+        "id": "tray-1",
+        "name": "托盘 1 · 免工具卡扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 1 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          128
+        ],
+        "side": "front",
+        "label": "托盘 1 · 免工具卡扣",
+        "level": "observed",
+        "center": [
+          17.9265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-1",
+        "name": "盘位 1 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 1 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-1",
+        "center": [
+          21.86,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-2",
+        "name": "托盘 2 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 2 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          139
+        ],
+        "side": "front",
+        "label": "托盘 2 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          33.8265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-2",
+        "name": "盘位 2 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 2 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-2",
+        "center": [
+          37.76,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-3",
+        "name": "托盘 3 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 3 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          146
+        ],
+        "side": "front",
+        "label": "托盘 3 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          49.7265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-3",
+        "name": "盘位 3 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 3 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-3",
+        "center": [
+          53.66,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-4",
+        "name": "托盘 4 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 4 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          139
+        ],
+        "side": "front",
+        "label": "托盘 4 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          65.6265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-4",
+        "name": "盘位 4 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 4 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-4",
+        "center": [
+          69.56,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-5",
+        "name": "托盘 5 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 5 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          128
+        ],
+        "side": "front",
+        "label": "托盘 5 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          81.5265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-5",
+        "name": "盘位 5 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 5 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-5",
+        "center": [
+          85.46,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-6",
+        "name": "托盘 6 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 6 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          139
+        ],
+        "side": "front",
+        "label": "托盘 6 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          97.4265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-6",
+        "name": "盘位 6 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 6 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-6",
+        "center": [
+          101.36,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-7",
+        "name": "托盘 7 · E1.S 抽取架",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 7 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          128
+        ],
+        "side": "front",
+        "label": "托盘 7 · E1.S 抽取架",
+        "level": "observed",
+        "center": [
+          113.3265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-7",
+        "name": "盘位 7 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 7 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-7",
+        "center": [
+          117.26,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "tray-8",
+        "name": "托盘 8 · 可抽拉金属框",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从正面左起第 8 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+        "explode": [
+          0,
+          0,
+          139
+        ],
+        "side": "front",
+        "label": "托盘 8 · 可抽拉金属框",
+        "level": "observed",
+        "center": [
+          129.2265,
+          20.4645,
+          20.66675
+        ],
+        "size": [
+          15.321,
+          36.721,
+          125.6335
+        ]
+      },
+      {
+        "id": "signal-8",
+        "name": "盘位 8 · 绿色状态窗",
+        "kind": "lens",
+        "grade": "observed",
+        "detail": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "盘位 8 · 绿色状态窗",
+        "level": "observed",
+        "parent": "tray-8",
+        "center": [
+          133.16,
+          15.66,
+          76.477
+        ],
+        "size": [
+          2.34,
+          4.745,
+          12.154
+        ]
+      },
+      {
+        "id": "backplane",
+        "name": "八盘无源信号背板",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "尺寸由后窗、风扇横距、端子及 15.9 mm 托盘节距配准。绿色阻焊可见，开窗、焊盘与内层分配依据相邻连接器反推。未取得同版 PCB 文件或导通测量。",
+        "explode": [
+          0,
+          0,
+          -21
+        ],
+        "side": "front",
+        "label": "八盘无源信号背板",
+        "level": "inferred",
+        "center": [
+          73,
+          20.6,
+          -55.82
+        ],
+        "size": [
+          142.67999,
+          38.688,
+          1.6
+        ]
+      },
+      {
+        "id": "rear-frame",
+        "name": "后窗与风扇承架",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "四处 MCIO 竖窗、中央 EPS 口与两个 40 mm 风道。对角锁点对应后扇，背板与承架的连接方式从外形拟合。",
+        "explode": [
+          0,
+          0,
+          -47
+        ],
+        "side": "back",
+        "label": "后窗与风扇承架",
+        "level": "observed",
+        "center": [
+          73,
+          20.6,
+          -58.683
+        ],
+        "size": [
+          143.46001,
+          38.91,
+          9.734
+        ]
+      },
+      {
+        "id": "pcb-copper",
+        "name": "双面焊盘与接地过孔",
+        "kind": "contact",
+        "grade": "inferred",
+        "detail": "焊盘尺寸按立式连接器规范重建。阻焊下邻近引出段和过孔只解释局部连接关系，未描出未经验证的网表、差分走线或层叠。",
+        "explode": [
+          0,
+          0,
+          -21
+        ],
+        "side": "front",
+        "label": "双面焊盘与接地过孔",
+        "level": "inferred",
+        "center": [
+          72.89,
+          20.6,
+          -55.5605
+        ],
+        "size": [
+          142.7322,
+          37.25221,
+          2.35
+        ]
+      },
+      {
+        "id": "socket-1",
+        "name": "盘位 1 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 1 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          20.105,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-2",
+        "name": "盘位 2 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 2 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          36.005,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-3",
+        "name": "盘位 3 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 3 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          51.905,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-4",
+        "name": "盘位 4 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 4 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          67.805,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-5",
+        "name": "盘位 5 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 5 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          83.705,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-6",
+        "name": "盘位 6 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 6 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          99.605,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-7",
+        "name": "盘位 7 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 7 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          115.505,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "socket-8",
+        "name": "盘位 8 · EDSFF 1C 主机座",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "label": "盘位 8 · EDSFF 1C 主机座",
+        "level": "inferred",
+        "center": [
+          131.405,
+          16.14,
+          -51.3045
+        ],
+        "size": [
+          6,
+          23.88,
+          10.831
+        ]
+      },
+      {
+        "id": "mcio-1",
+        "name": "MCIO 8i 1 · 74 位直立座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 1 和 1。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "explode": [
+          0,
+          0,
+          -35
+        ],
+        "side": "back",
+        "label": "MCIO 8i 1 · 74 位直立座",
+        "level": "verified",
+        "center": [
+          8.6,
+          20.6,
+          -60.475
+        ],
+        "size": [
+          7.22,
+          25.79,
+          10.19
+        ]
+      },
+      {
+        "id": "mcio-2",
+        "name": "MCIO 8i 2 · 74 位直立座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 3 和 2。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "explode": [
+          0,
+          0,
+          -35
+        ],
+        "side": "back",
+        "label": "MCIO 8i 2 · 74 位直立座",
+        "level": "verified",
+        "center": [
+          59.88,
+          15.5,
+          -60.475
+        ],
+        "size": [
+          7.22,
+          25.79,
+          10.19
+        ]
+      },
+      {
+        "id": "mcio-3",
+        "name": "MCIO 8i 3 · 74 位直立座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 5 和 3。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "explode": [
+          0,
+          0,
+          -35
+        ],
+        "side": "back",
+        "label": "MCIO 8i 3 · 74 位直立座",
+        "level": "verified",
+        "center": [
+          90.92,
+          15.5,
+          -60.475
+        ],
+        "size": [
+          7.22,
+          25.79,
+          10.19
+        ]
+      },
+      {
+        "id": "mcio-4",
+        "name": "MCIO 8i 4 · 74 位直立座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 7 和 4。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "explode": [
+          0,
+          0,
+          -35
+        ],
+        "side": "back",
+        "label": "MCIO 8i 4 · 74 位直立座",
+        "level": "verified",
+        "center": [
+          140.62,
+          20.6,
+          -60.475
+        ],
+        "size": [
+          7.22,
+          25.79,
+          10.19
+        ]
+      },
+      {
+        "id": "eps-8",
+        "name": "EPS-12V · 8 针供电",
+        "kind": "power",
+        "grade": "verified",
+        "detail": "后面板下部的 2×4 键孔以锁钩朝上装入。应连接 EPS-12V，或按手册使用随附双 PCIe 8 针转接线。禁止直接把 PCIe 8 针插头插进这个口。库件仅复用端面及机械配合，电气定义依本机说明书。",
+        "explode": [
+          0,
+          0,
+          -36
+        ],
+        "side": "back",
+        "label": "EPS-12V · 8 针供电",
+        "level": "verified",
+        "center": [
+          75.1,
+          32.965,
+          -61.255
+        ],
+        "size": [
+          18,
+          11.17,
+          16.33
+        ]
+      },
+      {
+        "id": "header-1",
+        "name": "风扇 1 · 3 针插座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+        "explode": [
+          0,
+          0,
+          -34
+        ],
+        "side": "back",
+        "label": "风扇 1 · 3 针插座",
+        "level": "verified",
+        "center": [
+          58.88,
+          35.15,
+          -60.04132
+        ],
+        "size": [
+          5.79,
+          8.15,
+          12.84264
+        ]
+      },
+      {
+        "id": "header-2",
+        "name": "风扇 2 · 3 针插座",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+        "explode": [
+          0,
+          0,
+          -34
+        ],
+        "side": "back",
+        "label": "风扇 2 · 3 针插座",
+        "level": "verified",
+        "center": [
+          91.56,
+          35.15,
+          -60.04132
+        ],
+        "size": [
+          5.79,
+          8.15,
+          12.84264
+        ]
+      },
+      {
+        "id": "distribution",
+        "name": "背板配电与状态控制",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "按 12 V 输入、活动指示和装盘启停需求示意控制封装及分支开关。原厂图只显示插口与局部绿色 PCB，不能据此识别控制器型号、数量或字码。",
+        "explode": [
+          0,
+          0,
+          -9
+        ],
+        "side": "front",
+        "label": "背板配电与状态控制",
+        "level": "inferred",
+        "center": [
+          75.68,
+          17.1555,
+          -54.62375
+        ],
+        "size": [
+          3.791,
+          11.242,
+          0.7855
+        ]
+      },
+      {
+        "id": "smd-array",
+        "name": "滤波电感与贴片阻容",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "端口周围退耦和滤波元件的规格与分布按可用面积推定。用 KiCad 0603、0402 元件建立上锡和连接关系。",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "side": "front",
+        "label": "滤波电感与贴片阻容",
+        "level": "inferred",
+        "center": [
+          74.947,
+          21.215,
+          -55.82
+        ],
+        "size": [
+          128.936,
+          35.49,
+          3.396
+        ]
+      },
+      {
+        "id": "load-switches",
+        "name": "八组负载开关示意",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "以每盘一组开关支路表现分盘配电，精确拓扑、封装和料号不可辨。铜焊盘及 Pin 1 方向仅用于说明结构。",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "side": "front",
+        "label": "八组负载开关示意",
+        "level": "inferred",
+        "center": [
+          74.713,
+          32.594,
+          -54.66825
+        ],
+        "size": [
+          125.907,
+          9.713,
+          0.6965
+        ]
+      },
+      {
+        "id": "fan-frame-1",
+        "name": "风扇 1 · 40 × 40 × 20 mm",
+        "kind": "guard",
+        "grade": "verified",
+        "detail": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+        "explode": [
+          0,
+          0,
+          -88
+        ],
+        "side": "back",
+        "label": "风扇 1 · 40 × 40 × 20 mm",
+        "level": "verified",
+        "center": [
+          33.55,
+          20.6,
+          -73.555
+        ],
+        "size": [
+          39.99599,
+          39.996,
+          20.01
+        ]
+      },
+      {
+        "id": "fan-wheel-1",
+        "name": "风扇 1 · 扭转叶轮与磁环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+        "explode": [
+          0,
+          0,
+          -62
+        ],
+        "side": "back",
+        "label": "风扇 1 · 扭转叶轮与磁环",
+        "level": "inferred",
+        "center": [
+          33.55093,
+          20.50399,
+          -72.953
+        ],
+        "size": [
+          35.51752,
+          35.32076,
+          15.249
+        ]
+      },
+      {
+        "id": "fan-core-1",
+        "name": "风扇 1 · 定子与绕组",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+        "explode": [
+          0,
+          0,
+          -73
+        ],
+        "side": "back",
+        "label": "风扇 1 · 定子与绕组",
+        "level": "inferred",
+        "center": [
+          33.55,
+          20.6,
+          -72.21895
+        ],
+        "size": [
+          14.90808,
+          14.90808,
+          9.53024
+        ]
+      },
+      {
+        "id": "fan-bearing-1",
+        "name": "风扇 1 · 轴承座",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+        "explode": [
+          0,
+          0,
+          -77
+        ],
+        "side": "back",
+        "label": "风扇 1 · 轴承座",
+        "level": "inferred",
+        "center": [
+          33.55,
+          20.6,
+          -73.6305
+        ],
+        "size": [
+          5.13232,
+          5.13232,
+          13.515
+        ]
+      },
+      {
+        "id": "fan-driver-1",
+        "name": "风扇 1 · 驱动环板",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+        "explode": [
+          0,
+          0,
+          -82
+        ],
+        "side": "back",
+        "label": "风扇 1 · 驱动环板",
+        "level": "inferred",
+        "center": [
+          33.55,
+          20.6,
+          -79.842
+        ],
+        "size": [
+          17.50429,
+          17.50429,
+          1.648
+        ]
+      },
+      {
+        "id": "fan-lead-1",
+        "name": "风扇 1 · 红黑引线与线端",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+        "explode": [
+          0,
+          0,
+          -88
+        ],
+        "side": "back",
+        "label": "风扇 1 · 红黑引线与线端",
+        "level": "observed",
+        "center": [
+          51.47331,
+          24.749,
+          -74.06722
+        ],
+        "size": [
+          19.24339,
+          28.526,
+          18.72444
+        ]
+      },
+      {
+        "id": "fan-bolts-1",
+        "name": "风扇 1 · 对角固定螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+        "explode": [
+          0,
+          0,
+          -104
+        ],
+        "side": "back",
+        "label": "风扇 1 · 对角固定螺钉",
+        "level": "observed",
+        "center": [
+          33.55,
+          20.6,
+          -71.62125
+        ],
+        "size": [
+          36.898,
+          36.898,
+          25.4575
+        ]
+      },
+      {
+        "id": "fan-frame-2",
+        "name": "风扇 2 · 40 × 40 × 20 mm",
+        "kind": "guard",
+        "grade": "verified",
+        "detail": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+        "explode": [
+          0,
+          0,
+          -88
+        ],
+        "side": "back",
+        "label": "风扇 2 · 40 × 40 × 20 mm",
+        "level": "verified",
+        "center": [
+          114.65,
+          20.6,
+          -73.555
+        ],
+        "size": [
+          39.996,
+          39.996,
+          20.01
+        ]
+      },
+      {
+        "id": "fan-wheel-2",
+        "name": "风扇 2 · 扭转叶轮与磁环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+        "explode": [
+          0,
+          0,
+          -62
+        ],
+        "side": "back",
+        "label": "风扇 2 · 扭转叶轮与磁环",
+        "level": "inferred",
+        "center": [
+          114.65093,
+          20.50399,
+          -72.953
+        ],
+        "size": [
+          35.51752,
+          35.32076,
+          15.249
+        ]
+      },
+      {
+        "id": "fan-core-2",
+        "name": "风扇 2 · 定子与绕组",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+        "explode": [
+          0,
+          0,
+          -73
+        ],
+        "side": "back",
+        "label": "风扇 2 · 定子与绕组",
+        "level": "inferred",
+        "center": [
+          114.65,
+          20.6,
+          -72.21895
+        ],
+        "size": [
+          14.90808,
+          14.90808,
+          9.53024
+        ]
+      },
+      {
+        "id": "fan-bearing-2",
+        "name": "风扇 2 · 轴承座",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+        "explode": [
+          0,
+          0,
+          -77
+        ],
+        "side": "back",
+        "label": "风扇 2 · 轴承座",
+        "level": "inferred",
+        "center": [
+          114.65,
+          20.6,
+          -73.6305
+        ],
+        "size": [
+          5.13232,
+          5.13232,
+          13.515
+        ]
+      },
+      {
+        "id": "fan-driver-2",
+        "name": "风扇 2 · 驱动环板",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+        "explode": [
+          0,
+          0,
+          -82
+        ],
+        "side": "back",
+        "label": "风扇 2 · 驱动环板",
+        "level": "inferred",
+        "center": [
+          114.65,
+          20.6,
+          -79.842
+        ],
+        "size": [
+          17.50429,
+          17.50429,
+          1.648
+        ]
+      },
+      {
+        "id": "fan-lead-2",
+        "name": "风扇 2 · 红黑引线与线端",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+        "explode": [
+          0,
+          0,
+          -88
+        ],
+        "side": "back",
+        "label": "风扇 2 · 红黑引线与线端",
+        "level": "observed",
+        "center": [
+          92.33502,
+          28.05505,
+          -73.99796
+        ],
+        "size": [
+          28.02674,
+          21.91391,
+          18.58591
+        ]
+      },
+      {
+        "id": "fan-bolts-2",
+        "name": "风扇 2 · 对角固定螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+        "explode": [
+          0,
+          0,
+          -104
+        ],
+        "side": "back",
+        "label": "风扇 2 · 对角固定螺钉",
+        "level": "observed",
+        "center": [
+          114.65,
+          20.6,
+          -71.62125
+        ],
+        "size": [
+          36.898,
+          36.898,
+          25.4575
+        ]
+      }
+    ],
+    "skill": {
+      "category": "bay",
+      "scopeNote": "ICY DOCK 八盘版 MB218E5P-B。机身和安装孔按 2026 年 Rev 1.0 工程图，八个抽取架、后口与双扇按同版图库。双扇采用官网规格与图纸支持的 20 mm 厚度，图 04 题注为 10 mm。图鉴示范装盘通电时的绿灯，托盘内不含 SSD。未见同版裸板或电机剖面，背板走线、芯片、插座落位、快扣内构、风扇叶数及轴承均按工程配合推定。每两盘一组用于预算 PCIe 带宽，实际端口顺序与主机分拆请核对设备。",
+      "hide": [
+        "lid",
+        "floor",
+        "wall-left",
+        "wall-right",
+        "left-screen",
+        "guide-upper",
+        "guide-lower",
+        "stays",
+        "floor-bosses",
+        "lid-bolts",
+        "floor-bolts",
+        "tray-1",
+        "tray-2",
+        "tray-3",
+        "tray-4",
+        "tray-5",
+        "tray-6",
+        "tray-7",
+        "tray-8",
+        "signal-1",
+        "signal-2",
+        "signal-3",
+        "signal-4",
+        "signal-5",
+        "signal-6",
+        "signal-7",
+        "signal-8",
+        "rear-frame",
+        "fan-frame-1",
+        "fan-wheel-1",
+        "fan-core-1",
+        "fan-bearing-1",
+        "fan-driver-1",
+        "fan-lead-1",
+        "fan-bolts-1",
+        "fan-frame-2",
+        "fan-wheel-2",
+        "fan-core-2",
+        "fan-bearing-2",
+        "fan-driver-2",
+        "fan-lead-2",
+        "fan-bolts-2",
+        "eps-8",
+        "mcio-1",
+        "mcio-2",
+        "mcio-3",
+        "mcio-4",
+        "header-1",
+        "header-2"
+      ],
+      "port": [
+        -1,
+        0.006,
+        0.007
+      ],
+      "focus": [
+        "tray-3",
+        "signal-3"
+      ],
+      "emitting": true,
+      "lighting": {
+        "zones": [
+          {
+            "id": "drive-activity"
+          }
+        ],
+        "location": "前面八个活动窗",
+        "shape": "单色导光窗",
+        "basis": "observed",
+        "notes": "演示八盘通电的绿灯。访问时闪烁、空盘断电；界面调色不代表本机支持 RGB。",
+        "sources": [
+          {
+            "title": "ICY DOCK 状态表",
+            "url": "https://global.icydock.com/product_409.html"
+          }
+        ]
+      },
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "fan-wheel-1",
+      "fan-wheel-2"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-wheel-1"
+        ],
+        "center": [
+          -39.45,
+          0,
+          -72.38
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-wheel-2"
+        ],
+        "center": [
+          41.65,
+          0,
+          -72.38
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "sign": 1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "icydock-mb218e5p-b",
+    "sku": "MB218E5P-B",
+    "category": "bay",
+    "rev": "1.0.1",
+    "hash": "v-a0a8827929c245",
+    "areas": [
+      {
+        "id": "lid",
+        "part": "lid",
+        "label": "上盖与前缘折边",
+        "name": "上盖与前缘折边",
+        "subtitle": "上盖与前缘折边",
+        "title": "上盖与前缘折边",
+        "description": "冲压黑色金属盖，前沿可辨 13 处锁闩与导向冲孔。六个沉头紧固点按原厂 1.0 工程图配准。盖板折弯半径与厚度据外观拟合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "floor",
+        "part": "floor",
+        "label": "底板与四处底装孔",
+        "name": "底板与四处底装孔",
+        "subtitle": "底板与四处底装孔",
+        "title": "底板与四处底装孔",
+        "description": "底部四孔横距 139.70 mm，中心离长边 3.15 mm，纵距 79.20 mm。可与机箱底装固定面核对。孔内径按 M3 名义牙底近似。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "floor-bosses",
+        "part": "floor-bosses",
+        "label": "底面 M3 孔套",
+        "name": "底面 M3 孔套",
+        "subtitle": "底面 M3 孔套",
+        "title": "底面 M3 孔套",
+        "description": "四个套筒避让托盘，孔套长度按原厂安装图拟合，实际牙型和内深待核。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "stays",
+        "part": "stays",
+        "label": "两侧纵梁与顶部定位柱",
+        "name": "两侧纵梁与顶部定位柱",
+        "subtitle": "两侧纵梁与顶部定位柱",
+        "title": "两侧纵梁与顶部定位柱",
+        "description": "按盖板螺钉、底孔及两侧机箱固定孔位置，重建边梁、螺纹座和支撑肩。内侧截面无原厂剖面可核。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "lid-bolts",
+        "part": "lid-bolts",
+        "label": "上盖六颗十字沉头钉",
+        "name": "上盖六颗十字沉头钉",
+        "subtitle": "上盖六颗十字沉头钉",
+        "title": "上盖六颗十字沉头钉",
+        "description": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "guide-upper",
+        "part": "guide-upper",
+        "label": "上导槽与前端定位口",
+        "name": "上导槽与前端定位口",
+        "subtitle": "上导槽与前端定位口",
+        "title": "上导槽与前端定位口",
+        "description": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "floor-bolts",
+        "part": "floor-bolts",
+        "label": "底板六颗十字沉头钉",
+        "name": "底板六颗十字沉头钉",
+        "subtitle": "底板六颗十字沉头钉",
+        "title": "底板六颗十字沉头钉",
+        "description": "原厂视图中每面六颗，前后四颗锁侧梁，后侧两颗对应背板架。槽底、杆径及螺纹长度推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "guide-lower",
+        "part": "guide-lower",
+        "label": "下导槽与止退唇",
+        "name": "下导槽与止退唇",
+        "subtitle": "下导槽与止退唇",
+        "title": "下导槽与止退唇",
+        "description": "依据托盘 C 形折边、冲筋和口部间距确定八条直滑道。上、下滑道为受遮挡的工程复原，实际冲筋深度未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "wall-left",
+        "part": "wall-left",
+        "label": "左侧板与 M3 孔列",
+        "name": "左侧板与 M3 孔列",
+        "subtitle": "左侧板与 M3 孔列",
+        "title": "左侧板与 M3 孔列",
+        "description": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "wall-right",
+        "part": "wall-right",
+        "label": "右侧板与 M3 孔列",
+        "name": "右侧板与 M3 孔列",
+        "subtitle": "右侧板与 M3 孔列",
+        "title": "右侧板与 M3 孔列",
+        "description": "两列上下 M3 孔，距前端 52.35 和 131.55 mm。上下孔距 21.30 mm，中心距底 9.95 / 31.25 mm。中间为两个独立竖槽。图纸建议 M3×2.5，手册整机安装配 M3×6，需复核夹持厚度。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "left-screen",
+        "part": "left-screen",
+        "label": "左端窄型通风格栅",
+        "name": "左端窄型通风格栅",
+        "subtitle": "左端窄型通风格栅",
+        "title": "左端窄型通风格栅",
+        "description": "原厂正投影左端的独立窄格栅。上半部有三道长短错列通风口，下方是小矩形凹口。此处没有第九个盘位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "tray-1",
+        "part": "tray-1",
+        "label": "托盘 1 · 免工具卡扣",
+        "name": "托盘 1 · 免工具卡扣",
+        "subtitle": "托盘 1 · 免工具卡扣",
+        "title": "托盘 1 · 免工具卡扣",
+        "description": "从正面左起第 1 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-1",
+        "part": "signal-1",
+        "label": "盘位 1 · 绿色状态窗",
+        "name": "盘位 1 · 绿色状态窗",
+        "subtitle": "盘位 1 · 绿色状态窗",
+        "title": "盘位 1 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-2",
+        "part": "tray-2",
+        "label": "托盘 2 · E1.S 抽取架",
+        "name": "托盘 2 · E1.S 抽取架",
+        "subtitle": "托盘 2 · E1.S 抽取架",
+        "title": "托盘 2 · E1.S 抽取架",
+        "description": "从正面左起第 2 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 1，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-2",
+        "part": "signal-2",
+        "label": "盘位 2 · 绿色状态窗",
+        "name": "盘位 2 · 绿色状态窗",
+        "subtitle": "盘位 2 · 绿色状态窗",
+        "title": "盘位 2 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-3",
+        "part": "tray-3",
+        "label": "托盘 3 · E1.S 抽取架",
+        "name": "托盘 3 · E1.S 抽取架",
+        "subtitle": "托盘 3 · E1.S 抽取架",
+        "title": "托盘 3 · E1.S 抽取架",
+        "description": "从正面左起第 3 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-3",
+        "part": "signal-3",
+        "label": "盘位 3 · 绿色状态窗",
+        "name": "盘位 3 · 绿色状态窗",
+        "subtitle": "盘位 3 · 绿色状态窗",
+        "title": "盘位 3 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-4",
+        "part": "tray-4",
+        "label": "托盘 4 · E1.S 抽取架",
+        "name": "托盘 4 · E1.S 抽取架",
+        "subtitle": "托盘 4 · E1.S 抽取架",
+        "title": "托盘 4 · E1.S 抽取架",
+        "description": "从正面左起第 4 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 2，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-4",
+        "part": "signal-4",
+        "label": "盘位 4 · 绿色状态窗",
+        "name": "盘位 4 · 绿色状态窗",
+        "subtitle": "盘位 4 · 绿色状态窗",
+        "title": "盘位 4 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-5",
+        "part": "tray-5",
+        "label": "托盘 5 · E1.S 抽取架",
+        "name": "托盘 5 · E1.S 抽取架",
+        "subtitle": "托盘 5 · E1.S 抽取架",
+        "title": "托盘 5 · E1.S 抽取架",
+        "description": "从正面左起第 5 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-5",
+        "part": "signal-5",
+        "label": "盘位 5 · 绿色状态窗",
+        "name": "盘位 5 · 绿色状态窗",
+        "subtitle": "盘位 5 · 绿色状态窗",
+        "title": "盘位 5 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-6",
+        "part": "tray-6",
+        "label": "托盘 6 · E1.S 抽取架",
+        "name": "托盘 6 · E1.S 抽取架",
+        "subtitle": "托盘 6 · E1.S 抽取架",
+        "title": "托盘 6 · E1.S 抽取架",
+        "description": "从正面左起第 6 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 3，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-6",
+        "part": "signal-6",
+        "label": "盘位 6 · 绿色状态窗",
+        "name": "盘位 6 · 绿色状态窗",
+        "subtitle": "盘位 6 · 绿色状态窗",
+        "title": "盘位 6 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-7",
+        "part": "tray-7",
+        "label": "托盘 7 · E1.S 抽取架",
+        "name": "托盘 7 · E1.S 抽取架",
+        "subtitle": "托盘 7 · E1.S 抽取架",
+        "title": "托盘 7 · E1.S 抽取架",
+        "description": "从正面左起第 7 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-7",
+        "part": "signal-7",
+        "label": "盘位 7 · 绿色状态窗",
+        "name": "盘位 7 · 绿色状态窗",
+        "subtitle": "盘位 7 · 绿色状态窗",
+        "title": "盘位 7 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "tray-8",
+        "part": "tray-8",
+        "label": "托盘 8 · 可抽拉金属框",
+        "name": "托盘 8 · 可抽拉金属框",
+        "subtitle": "托盘 8 · 可抽拉金属框",
+        "title": "托盘 8 · 可抽拉金属框",
+        "description": "从正面左起第 8 位。按下下方退盘键，握住弹开的格栅手柄沿前方抽出。盘自托架后方滑向橙色卡扣，双耳锁定时听到咔哒声。9.5 与 15 mm 盘共用同一机械位。对应 MCIO 逻辑组 4，原厂未公开排线次序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "signal-8",
+        "part": "signal-8",
+        "label": "盘位 8 · 绿色状态窗",
+        "name": "盘位 8 · 绿色状态窗",
+        "subtitle": "盘位 8 · 绿色状态窗",
+        "title": "盘位 8 · 绿色状态窗",
+        "description": "装盘通电常亮，活动时闪绿。这里演示原厂图 01 亮灯状态，空托盘不自行供电。导光路径按状态窗位置推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lens"
+      },
+      {
+        "id": "backplane",
+        "part": "backplane",
+        "label": "八盘无源信号背板",
+        "name": "八盘无源信号背板",
+        "subtitle": "八盘无源信号背板",
+        "title": "八盘无源信号背板",
+        "description": "尺寸由后窗、风扇横距、端子及 15.9 mm 托盘节距配准。绿色阻焊可见，开窗、焊盘与内层分配依据相邻连接器反推。未取得同版 PCB 文件或导通测量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rear-frame",
+        "part": "rear-frame",
+        "label": "后窗与风扇承架",
+        "name": "后窗与风扇承架",
+        "subtitle": "后窗与风扇承架",
+        "title": "后窗与风扇承架",
+        "description": "四处 MCIO 竖窗、中央 EPS 口与两个 40 mm 风道。对角锁点对应后扇，背板与承架的连接方式从外形拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "pcb-copper",
+        "part": "pcb-copper",
+        "label": "双面焊盘与接地过孔",
+        "name": "双面焊盘与接地过孔",
+        "subtitle": "双面焊盘与接地过孔",
+        "title": "双面焊盘与接地过孔",
+        "description": "焊盘尺寸按立式连接器规范重建。阻焊下邻近引出段和过孔只解释局部连接关系，未描出未经验证的网表、差分走线或层叠。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "socket-1",
+        "part": "socket-1",
+        "label": "盘位 1 · EDSFF 1C 主机座",
+        "name": "盘位 1 · EDSFF 1C 主机座",
+        "subtitle": "盘位 1 · EDSFF 1C 主机座",
+        "title": "盘位 1 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-2",
+        "part": "socket-2",
+        "label": "盘位 2 · EDSFF 1C 主机座",
+        "name": "盘位 2 · EDSFF 1C 主机座",
+        "subtitle": "盘位 2 · EDSFF 1C 主机座",
+        "title": "盘位 2 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-3",
+        "part": "socket-3",
+        "label": "盘位 3 · EDSFF 1C 主机座",
+        "name": "盘位 3 · EDSFF 1C 主机座",
+        "subtitle": "盘位 3 · EDSFF 1C 主机座",
+        "title": "盘位 3 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-4",
+        "part": "socket-4",
+        "label": "盘位 4 · EDSFF 1C 主机座",
+        "name": "盘位 4 · EDSFF 1C 主机座",
+        "subtitle": "盘位 4 · EDSFF 1C 主机座",
+        "title": "盘位 4 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-5",
+        "part": "socket-5",
+        "label": "盘位 5 · EDSFF 1C 主机座",
+        "name": "盘位 5 · EDSFF 1C 主机座",
+        "subtitle": "盘位 5 · EDSFF 1C 主机座",
+        "title": "盘位 5 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-6",
+        "part": "socket-6",
+        "label": "盘位 6 · EDSFF 1C 主机座",
+        "name": "盘位 6 · EDSFF 1C 主机座",
+        "subtitle": "盘位 6 · EDSFF 1C 主机座",
+        "title": "盘位 6 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-7",
+        "part": "socket-7",
+        "label": "盘位 7 · EDSFF 1C 主机座",
+        "name": "盘位 7 · EDSFF 1C 主机座",
+        "subtitle": "盘位 7 · EDSFF 1C 主机座",
+        "title": "盘位 7 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "socket-8",
+        "part": "socket-8",
+        "label": "盘位 8 · EDSFF 1C 主机座",
+        "name": "盘位 8 · EDSFF 1C 主机座",
+        "subtitle": "盘位 8 · EDSFF 1C 主机座",
+        "title": "盘位 8 · EDSFF 1C 主机座",
+        "description": "SFF-TA-1002 直立 1C 双排 28 触点，节距 0.60 mm。以盘端中心和 3.17 mm 落座面配准，非盘端金手指。具体供货料号及板位为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "mcio-1",
+        "part": "mcio-1",
+        "label": "MCIO 8i 1 · 74 位直立座",
+        "name": "MCIO 8i 1 · 74 位直立座",
+        "subtitle": "MCIO 8i 1 · 74 位直立座",
+        "title": "MCIO 8i 1 · 74 位直立座",
+        "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 1 和 1。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "mcio-2",
+        "part": "mcio-2",
+        "label": "MCIO 8i 2 · 74 位直立座",
+        "name": "MCIO 8i 2 · 74 位直立座",
+        "subtitle": "MCIO 8i 2 · 74 位直立座",
+        "title": "MCIO 8i 2 · 74 位直立座",
+        "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 3 和 2。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "mcio-3",
+        "part": "mcio-3",
+        "label": "MCIO 8i 3 · 74 位直立座",
+        "name": "MCIO 8i 3 · 74 位直立座",
+        "subtitle": "MCIO 8i 3 · 74 位直立座",
+        "title": "MCIO 8i 3 · 74 位直立座",
+        "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 5 和 3。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "mcio-4",
+        "part": "mcio-4",
+        "label": "MCIO 8i 4 · 74 位直立座",
+        "name": "MCIO 8i 4 · 74 位直立座",
+        "subtitle": "MCIO 8i 4 · 74 位直立座",
+        "title": "MCIO 8i 4 · 74 位直立座",
+        "description": "SFF-TA-1016，双排 37 位、双锁窗。每组预算 PCIe ×8，逻辑关联盘位 7 和 4。背板内部映射、线缆方向和主机端分拆能力需按实物核实。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "eps-8",
+        "part": "eps-8",
+        "label": "EPS-12V · 8 针供电",
+        "name": "EPS-12V · 8 针供电",
+        "subtitle": "EPS-12V · 8 针供电",
+        "title": "EPS-12V · 8 针供电",
+        "description": "后面板下部的 2×4 键孔以锁钩朝上装入。应连接 EPS-12V，或按手册使用随附双 PCIe 8 针转接线。禁止直接把 PCIe 8 针插头插进这个口。库件仅复用端面及机械配合，电气定义依本机说明书。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "header-1",
+        "part": "header-1",
+        "label": "风扇 1 · 3 针插座",
+        "name": "风扇 1 · 3 针插座",
+        "subtitle": "风扇 1 · 3 针插座",
+        "title": "风扇 1 · 3 针插座",
+        "description": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "header-2",
+        "part": "header-2",
+        "label": "风扇 2 · 3 针插座",
+        "name": "风扇 2 · 3 针插座",
+        "subtitle": "风扇 2 · 3 针插座",
+        "title": "风扇 2 · 3 针插座",
+        "description": "手册后视为 3 针风扇座，图 04 可见红黑两根导线。采用 2.54 mm 公件拟合插座，未据此假定第三路测速功能。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "distribution",
+        "part": "distribution",
+        "label": "背板配电与状态控制",
+        "name": "背板配电与状态控制",
+        "subtitle": "背板配电与状态控制",
+        "title": "背板配电与状态控制",
+        "description": "按 12 V 输入、活动指示和装盘启停需求示意控制封装及分支开关。原厂图只显示插口与局部绿色 PCB，不能据此识别控制器型号、数量或字码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "smd-array",
+        "part": "smd-array",
+        "label": "滤波电感与贴片阻容",
+        "name": "滤波电感与贴片阻容",
+        "subtitle": "滤波电感与贴片阻容",
+        "title": "滤波电感与贴片阻容",
+        "description": "端口周围退耦和滤波元件的规格与分布按可用面积推定。用 KiCad 0603、0402 元件建立上锡和连接关系。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "load-switches",
+        "part": "load-switches",
+        "label": "八组负载开关示意",
+        "name": "八组负载开关示意",
+        "subtitle": "八组负载开关示意",
+        "title": "八组负载开关示意",
+        "description": "以每盘一组开关支路表现分盘配电，精确拓扑、封装和料号不可辨。铜焊盘及 Pin 1 方向仅用于说明结构。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "fan-frame-1",
+        "part": "fan-frame-1",
+        "label": "风扇 1 · 40 × 40 × 20 mm",
+        "name": "风扇 1 · 40 × 40 × 20 mm",
+        "subtitle": "风扇 1 · 40 × 40 × 20 mm",
+        "title": "风扇 1 · 40 × 40 × 20 mm",
+        "description": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-wheel-1",
+        "part": "fan-wheel-1",
+        "label": "风扇 1 · 扭转叶轮与磁环",
+        "name": "风扇 1 · 扭转叶轮与磁环",
+        "subtitle": "风扇 1 · 扭转叶轮与磁环",
+        "title": "风扇 1 · 扭转叶轮与磁环",
+        "description": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-core-1",
+        "part": "fan-core-1",
+        "label": "风扇 1 · 定子与绕组",
+        "name": "风扇 1 · 定子与绕组",
+        "subtitle": "风扇 1 · 定子与绕组",
+        "title": "风扇 1 · 定子与绕组",
+        "description": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-bearing-1",
+        "part": "fan-bearing-1",
+        "label": "风扇 1 · 轴承座",
+        "name": "风扇 1 · 轴承座",
+        "subtitle": "风扇 1 · 轴承座",
+        "title": "风扇 1 · 轴承座",
+        "description": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-driver-1",
+        "part": "fan-driver-1",
+        "label": "风扇 1 · 驱动环板",
+        "name": "风扇 1 · 驱动环板",
+        "subtitle": "风扇 1 · 驱动环板",
+        "title": "风扇 1 · 驱动环板",
+        "description": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "fan-lead-1",
+        "part": "fan-lead-1",
+        "label": "风扇 1 · 红黑引线与线端",
+        "name": "风扇 1 · 红黑引线与线端",
+        "subtitle": "风扇 1 · 红黑引线与线端",
+        "title": "风扇 1 · 红黑引线与线端",
+        "description": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-bolts-1",
+        "part": "fan-bolts-1",
+        "label": "风扇 1 · 对角固定螺钉",
+        "name": "风扇 1 · 对角固定螺钉",
+        "subtitle": "风扇 1 · 对角固定螺钉",
+        "title": "风扇 1 · 对角固定螺钉",
+        "description": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "fan-frame-2",
+        "part": "fan-frame-2",
+        "label": "风扇 2 · 40 × 40 × 20 mm",
+        "name": "风扇 2 · 40 × 40 × 20 mm",
+        "subtitle": "风扇 2 · 40 × 40 × 20 mm",
+        "title": "风扇 2 · 40 × 40 × 20 mm",
+        "description": "双可拆式 40 mm 风扇，支臂面向机尾。原厂规格和机身侧视均支持厚度 20 mm。后摄图小字写 10 mm，本模型采用前者。四孔节距由工程图换算约 32 mm。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-wheel-2",
+        "part": "fan-wheel-2",
+        "label": "风扇 2 · 扭转叶轮与磁环",
+        "name": "风扇 2 · 扭转叶轮与磁环",
+        "subtitle": "风扇 2 · 扭转叶轮与磁环",
+        "title": "风扇 2 · 扭转叶轮与磁环",
+        "description": "参考图可见宽弦叶片，视角与支臂遮挡使叶数无法完全确认。采用五叶变螺距曲面、内钢碗和永磁环。中心取自四孔，转速只作演示。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-core-2",
+        "part": "fan-core-2",
+        "label": "风扇 2 · 定子与绕组",
+        "name": "风扇 2 · 定子与绕组",
+        "subtitle": "风扇 2 · 定子与绕组",
+        "title": "风扇 2 · 定子与绕组",
+        "description": "40 mm 风扇同类结构示意。四齿叠片定子配漆包线绕组，铁芯槽数和极数未见原厂剖面证据。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-bearing-2",
+        "part": "fan-bearing-2",
+        "label": "风扇 2 · 轴承座",
+        "name": "风扇 2 · 轴承座",
+        "subtitle": "风扇 2 · 轴承座",
+        "title": "风扇 2 · 轴承座",
+        "description": "黄铜轴套、含油滑动轴承与止动卡环依据小型无刷风扇剖面推定。未将轴承形式视作已证实规格。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-driver-2",
+        "part": "fan-driver-2",
+        "label": "风扇 2 · 驱动环板",
+        "name": "风扇 2 · 驱动环板",
+        "subtitle": "风扇 2 · 驱动环板",
+        "title": "风扇 2 · 驱动环板",
+        "description": "小型环板包含换相驱动、霍尔位置感应及贴片元件。未取得同型号定子拆解，字样及电机驱动型号不可辨。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "fan-lead-2",
+        "part": "fan-lead-2",
+        "label": "风扇 2 · 红黑引线与线端",
+        "name": "风扇 2 · 红黑引线与线端",
+        "subtitle": "风扇 2 · 红黑引线与线端",
+        "title": "风扇 2 · 红黑引线与线端",
+        "description": "原厂图 04 可见红、黑两线沿加宽支臂走向中间白色插座。端头按 3 位外形复原，第三路无明确可见导线；内部压接与固定点推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-bolts-2",
+        "part": "fan-bolts-2",
+        "label": "风扇 2 · 对角固定螺钉",
+        "name": "风扇 2 · 对角固定螺钉",
+        "subtitle": "风扇 2 · 对角固定螺钉",
+        "title": "风扇 2 · 对角固定螺钉",
+        "description": "每扇仅两处对角锁钉，另两个角为贯通孔。杆穿前后法兰并锚入后窗支承座。实际螺距、牙型及夹持长度待测。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      }
+    ],
+    "scope": "ICY DOCK 八盘版 MB218E5P-B。机身和安装孔按 2026 年 Rev 1.0 工程图，八个抽取架、后口与双扇按同版图库。双扇采用官网规格与图纸支持的 20 mm 厚度，图 04 题注为 10 mm。图鉴示范装盘通电时的绿灯，托盘内不含 SSD。未见同版裸板或电机剖面，背板走线、芯片、插座落位、快扣内构、风扇叶数及轴承均按工程配合推定。每两盘一组用于预算 PCIe 带宽，实际端口顺序与主机分拆请核对设备。",
+    "width": 146,
+    "height": 41.2,
+    "depth": 168.7,
+    "missing": [],
+    "dies": []
+  }
+}
