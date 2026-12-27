@@ -1,0 +1,1912 @@
+{
+  "id": "z890m-force-duo-x-wifi7",
+  "type": 0,
+  "sku": "Z890M FORCE DUO X WIFI7",
+  "name": "Z890M FORCE DUO X WIFI7",
+  "brand": "GIGABYTE",
+  "cn": "技嘉",
+  "url": "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/sp",
+  "chip": "Z890",
+  "socket": "LGA1851",
+  "tags": [
+    "Z890",
+    "LGA1851",
+    "Micro ATX",
+    "CQDIMM",
+    "Wi-Fi 7"
+  ],
+  "specs": [
+    [
+      "平台与内存",
+      [
+        [
+          "支持处理器",
+          "Intel Core Ultra 系列 2",
+          8
+        ],
+        [
+          "插座",
+          "LGA1851 · 78 × 78 mm 孔距",
+          8
+        ],
+        [
+          "芯片组",
+          "Intel Z890 · DMI 4.0 ×8",
+          64
+        ],
+        [
+          "板型",
+          "Micro ATX · 244 × 244 mm",
+          7
+        ],
+        [
+          "安装孔",
+          "八处机箱孔",
+          4
+        ],
+        [
+          "内存",
+          "双通道 DDR5 CQDIMM，最高 256 GB",
+          1
+        ],
+        [
+          "插槽顺序",
+          "CPU 侧为 B，外侧为 A",
+          17
+        ],
+        [
+          "兼容",
+          "厂商另列 CUDIMM",
+          16
+        ]
+      ]
+    ],
+    [
+      "扩展与存储",
+      [
+        [
+          "主槽",
+          "首挡 · CPU PCIe 5.0 ×16",
+          18
+        ],
+        [
+          "副槽",
+          "第四挡 · Z890 PCIe 4.0 ×4，全长",
+          20
+        ],
+        [
+          "M.2 总数",
+          "5 处，均支持 PCIe ×4/×2",
+          0
+        ],
+        [
+          "M2A_CPU",
+          "Gen5 · 2280 或 2580 · 双面导热",
+          75
+        ],
+        [
+          "M2B_CPU",
+          "Gen4 · 2280",
+          77
+        ],
+        [
+          "M2P_SB",
+          "Gen4 · 2280 或 22110",
+          79
+        ],
+        [
+          "M2Q_SB",
+          "Gen4 · 2280 或 22110 · 纵向上盖",
+          81
+        ],
+        [
+          "M2M_SB",
+          "Gen4 · 2280",
+          83
+        ],
+        [
+          "SATA3",
+          "4 × 6 Gb/s · 水平侧插",
+          3
+        ]
+      ]
+    ],
+    [
+      "网络、显示与音频",
+      [
+        [
+          "后窗",
+          "九只 Type-A、一只 Type-C",
+          123
+        ],
+        [
+          "USB4",
+          "40 Gb/s · DP 2.1 最高 4096 × 2304 @ 144 Hz",
+          109
+        ],
+        [
+          "独立 DP",
+          "DP 2.1 最高 4096 × 2304 @ 60 Hz",
+          108
+        ],
+        [
+          "有线网络",
+          "Realtek 5GbE",
+          111
+        ],
+        [
+          "无线模块",
+          "RTL8922AE · Wi-Fi 7 与 BT 5.4",
+          118
+        ],
+        [
+          "模拟音频",
+          "Realtek ALC897",
+          61
+        ],
+        [
+          "光纤",
+          "S/PDIF 输出",
+          116
+        ],
+        [
+          "前置 Type-C",
+          "10 Gb/s",
+          43
+        ],
+        [
+          "前置 USB",
+          "2 × 5 Gb/s",
+          44
+        ],
+        [
+          "USB 2.0",
+          "两颗 Hub，前后各四口",
+          6
+        ]
+      ]
+    ],
+    [
+      "电源、散热与控制",
+      [
+        [
+          "主供电",
+          "24 针 ATX",
+          22
+        ],
+        [
+          "处理器供电",
+          "2 × 8 针 EPS",
+          23
+        ],
+        [
+          "供电设计",
+          "12 + 1 + 2 相，另有常开辅助级",
+          51
+        ],
+        [
+          "风扇接口",
+          "CPU、CPU_OPT、SYS 1–3、FAN4_PUMP，每座 2 A",
+          25
+        ],
+        [
+          "数字灯带",
+          "3 × 5 V ARGB，单座 3 A",
+          31
+        ],
+        [
+          "模拟灯带",
+          "1 × 12 V RGB，单座 2 A",
+          34
+        ],
+        [
+          "诊断",
+          "CPU、DRAM、VGA 与 BOOT",
+          49
+        ],
+        [
+          "固件",
+          "512 Mbit · Q-Flash Plus",
+          104
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "五个 M.2 盘位",
+      "五个 M.2 盘位",
+      "五个 M 键盘位均支持 PCIe ×4 或 ×2 SSD。主盘和第二盘直连 CPU，下方 M2P_SB、内存右侧 M2Q_SB 和右下角 M2M_SB 由 Z890 提供。无 SATA M.2 或共享开关的文档依据。"
+    ],
+    [
+      "DDR5 CQDIMM · 两槽双通道",
+      "DDR5 CQDIMM · 两槽双通道",
+      "从插座向外依次为 DDR5_B、DDR5_A。两条 DDR5 CQDIMM 槽各接一个通道，最高合计 256 GB，厂商另列向下兼容 CUDIMM。手册未规定单条优先顺序，双条建议同一套装。"
+    ],
+    [
+      "两条全长 PCIe 插槽",
+      "两条全长 PCIe 插槽",
+      "主槽接处理器，副槽接 Z890，中心相距三挡共 60.96 mm。两槽均可机械容纳 ×16 卡，副槽电气宽度为 ×4。"
+    ],
+    [
+      "SATA3 4–7 · 右侧水平",
+      "SATA3 4–7 · 右侧水平",
+      "四只 6 Gb/s SATA 口均朝右，4、6 靠板，5、7 在上层。官网未注与 M.2 互斥，四口均连接 Z890。"
+    ],
+    [
+      "八处机箱安装孔",
+      "八处机箱安装孔",
+      "采用 244 × 244 mm 的 Micro ATX 版型。机箱孔为上三、中三和下二。CPU 周围四个固定孔的横纵节距均为 78 mm。"
+    ],
+    [
+      "后窗接口的板内侧",
+      "后窗接口的板内侧",
+      "移开左侧装甲与后窗挡板，可单独查看无线模块竖插座、网卡控制器、USB 2.0 集线器及各接口的板端结构。"
+    ],
+    [
+      "前后 USB 与集线器",
+      "前后 USB 与集线器",
+      "Z890 提供一只后置 10G 红口和四只 5G 蓝口，板边另有一组前置 10G Type-C、两口前置 5G。两颗 USB 2.0 集线器接出前后各四口，图中依接口距离分组，单颗下游分配为推定。"
+    ],
+    [
+      "244 × 244 mm 双面阻焊主板",
+      "244 × 244 mm 双面阻焊主板",
+      "技嘉 1001 版手册第 9 页的 Micro ATX 尺寸，按正面图的 8 个机箱孔和背面照片校正。板厚取 1.60 mm，端子焊盘按可见区域建模。外层铜箔仅表示走向，未取得内层网表。"
+    ],
+    [
+      "LGA1851 · 1,851 个成形触点",
+      "LGA1851 · 1,851 个成形触点",
+      "英特尔酷睿 Ultra 200S 系列插座，第一触点在左下。短边各有一处防呆凸键。独立触针的簧片截面按同平台触点拟合，中央为去耦开窗。"
+    ],
+    [
+      "加载底座与紧固件",
+      "加载底座与紧固件",
+      "上沿为锁杆转轴，底部为压框转轴。四颗内六角螺栓向背板施力。"
+    ],
+    [
+      "减压式加载框 RL-ILM",
+      "减压式加载框 RL-ILM",
+      "按同款开扣实拍还原冲压边和两侧折耳。中央开窗以四边整列可见为限，无工程图处按同平台拟合。"
+    ],
+    [
+      "右侧锁杆",
+      "右侧锁杆",
+      "钢丝杆从右侧圆角向下延伸，在压框侧钩处闭合。"
+    ],
+    [
+      "插座承力背板",
+      "插座承力背板",
+      "背面实拍可见四角沉台与中央电容窗。钢板通过绝缘膜贴合 PCB，四个螺柱与正面加载机构配合。"
+    ],
+    [
+      "LGA1851 防尘保护盖",
+      "LGA1851 防尘保护盖",
+      "按同款量产实拍的深色注塑件、两侧卡脚和外翻止口建立。装入处理器后取下，警示细字不清晰处留空。"
+    ],
+    [
+      "中央窗口去耦阵列",
+      "中央窗口去耦阵列",
+      "可见两组竖列和中部横向电容列。按针床开窗净宽还原，不分配电气参数。"
+    ],
+    [
+      "背窗去耦阵列",
+      "背窗去耦阵列",
+      "按背窗实拍保留上排密集区、两列纵向焊点和下方空位。小封装尺寸为比例推定。"
+    ],
+    [
+      "DDR5_A · 双通道中的 A 通道",
+      "DDR5_A · 双通道中的 A 通道",
+      "288 个独立簧片，0.85 mm 节距。单通道一槽，活动扣朝板顶。支持 CQDIMM 和 CUDIMM。低位 SMT 座以同规格工具拟合，单根安装次序未见手册规定。"
+    ],
+    [
+      "DDR5_B · 双通道中的 B 通道",
+      "DDR5_B · 双通道中的 B 通道",
+      "288 个独立簧片，0.85 mm 节距。单通道一槽，活动扣朝板顶。支持 CQDIMM 和 CUDIMM。低位 SMT 座以同规格工具拟合，单根安装次序未见手册规定。"
+    ],
+    [
+      "PCIEX16 · PCIe 5.0 ×16",
+      "PCIEX16 · PCIe 5.0 ×16",
+      "CPU 直连。加固钢甲覆盖 164 个镀金弹性触点，尾端为加大手压卡扣。手册第 8 页仅列显卡或 NVMe SSD，单张显卡优先使用该槽。"
+    ],
+    [
+      "PCIEX16 尾端卡扣",
+      "PCIEX16 尾端卡扣",
+      "加大的压片、枢轴与双摆臂。此型号在插槽尾部直接操作，未设置远端快拆按键。"
+    ],
+    [
+      "PCIEX4 · PCIe 4.0 ×4",
+      "PCIEX4 · PCIe 4.0 ×4",
+      "第 4 挡，Z890 提供的 PCIe 4.0 ×4。全长 ×16 塑胶槽体，背面仅在靠挡板一段可见通孔焊尾，按 ×4 建 64 触点，触点总数为拟合。"
+    ],
+    [
+      "PCIEX4 尾端卡扣",
+      "PCIEX4 尾端卡扣",
+      "黑色尾扣与主槽分开。显卡或转接卡占用下方机箱空间时，应先检查主槽显卡厚度。"
+    ],
+    [
+      "ATX · 24 针主电源",
+      "ATX · 24 针主电源",
+      "正面直插，卡扣朝板右。两排 12 孔，按手册第 18 页校对防呆截面和 1 脚方位。实心端子与背面焊尾独立。"
+    ],
+    [
+      "12V_2X4_1 · CPU 8 针供电",
+      "12V_2X4_1 · CPU 8 针供电",
+      "8 针 EPS，卡扣朝板顶。手册第 18 页上排左右两端为削角，下排内侧两孔削角。两座共用供电区域，手册没有单座独立带载承诺。"
+    ],
+    [
+      "12V_2X4_2 · CPU 8 针供电",
+      "12V_2X4_2 · CPU 8 针供电",
+      "8 针 EPS，卡扣朝板顶。手册第 18 页上排左右两端为削角，下排内侧两孔削角。两座共用供电区域，手册没有单座独立带载承诺。"
+    ],
+    [
+      "CPU_FAN · CPU 风扇",
+      "CPU_FAN · CPU 风扇",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在右，导轨朝板顶。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "CPU_OPT · 副 CPU 风扇或水泵",
+      "CPU_OPT · 副 CPU 风扇或水泵",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在右，导轨朝板顶。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "SYS_FAN1 · 系统风扇",
+      "SYS_FAN1 · 系统风扇",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在右，导轨朝板顶。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "SYS_FAN2 · 系统风扇",
+      "SYS_FAN2 · 系统风扇",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在下，导轨朝板右。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "SYS_FAN3 · 系统风扇",
+      "SYS_FAN3 · 系统风扇",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在左，导轨朝下。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "FAN4_PUMP · 系统风扇或水泵",
+      "FAN4_PUMP · 系统风扇或水泵",
+      "手册第 19–20 页，4 针 PWM，最大 12 V / 2 A / 24 W。1 脚在右，导轨朝板顶。四针依次为接地、供电、转速检测和 PWM 调速。"
+    ],
+    [
+      "ARGB_V2_1 · 5 V 可寻址灯带",
+      "ARGB_V2_1 · 5 V 可寻址灯带",
+      "手册第 21 页，Gen2 灯带 5 V / 3 A，最多 256 颗 LED。第三位为空，按 V、D、空、G 排列。"
+    ],
+    [
+      "ARGB_V2_2 · 5 V 可寻址灯带",
+      "ARGB_V2_2 · 5 V 可寻址灯带",
+      "手册第 21 页，Gen2 灯带 5 V / 3 A，最多 256 颗 LED。第三位为空，按 V、D、空、G 排列。"
+    ],
+    [
+      "ARGB_V2_3 · 5 V 可寻址灯带",
+      "ARGB_V2_3 · 5 V 可寻址灯带",
+      "手册第 21 页，Gen2 灯带 5 V / 3 A，最多 256 颗 LED。第三位为空，按 V、D、空、G 排列。"
+    ],
+    [
+      "LED_C · 12 V 模拟灯带",
+      "LED_C · 12 V 模拟灯带",
+      "手册第 21 页，12 V / G / R / B 四针，2 A，灯带长度上限 2 m。与三个 5 V ARGB 座不能互插。"
+    ],
+    [
+      "RST · 重置针脚",
+      "RST · 重置针脚",
+      "两针供机箱重置开关或裸机测试，独立于后窗按键和 F_PANEL。"
+    ],
+    [
+      "F_PANEL · 机箱前面板",
+      "F_PANEL · 机箱前面板",
+      "两排 20 位，保留缺针 10、12、13。经手册第 24 页核对电源、复位、硬盘灯、电源灯、入侵检测和扬声器。"
+    ],
+    [
+      "F_AUDIO · 前置 HD 音频",
+      "F_AUDIO · 前置 HD 音频",
+      "双列 9 针，第 8 脚留空。Realtek 音频芯片连接前面板麦克风、耳机与检测脚。"
+    ],
+    [
+      "FUSB_2 · 前置 USB 2.0 双口",
+      "FUSB_2 · 前置 USB 2.0 双口",
+      "双列 9 针，第 9 脚留空。经板载 USB 2.0 集线器接出两个 480 Mb/s 端口，需另接线。"
+    ],
+    [
+      "FUSB_1 · 前置 USB 2.0 双口",
+      "FUSB_1 · 前置 USB 2.0 双口",
+      "双列 9 针，第 9 脚留空。经板载 USB 2.0 集线器接出两个 480 Mb/s 端口，需另接线。"
+    ],
+    [
+      "SPI_TPM · 可信平台模块",
+      "SPI_TPM · 可信平台模块",
+      "2 mm 间距 12 位排针。手册第 27 页，本插座限搭配 GC-TPM2.0 SPI V2。"
+    ],
+    [
+      "THB_U4_C2 · 雷电扩展卡控制",
+      "THB_U4_C2 · 雷电扩展卡控制",
+      "配合技嘉 Thunderbolt 5 雷电扩展卡的 3 针辅助连接，数据链路仍经扩展卡的 PCIe 插槽。"
+    ],
+    [
+      "THB_C1 · 雷电扩展卡控制",
+      "THB_C1 · 雷电扩展卡控制",
+      "配合技嘉 Thunderbolt 5 雷电扩展卡的 5 针辅助连接，数据链路仍经扩展卡的 PCIe 插槽。"
+    ],
+    [
+      "FU3C_10G · 前置 10 Gb/s Type-C",
+      "FU3C_10G · 前置 10 Gb/s Type-C",
+      "芯片组提供的 USB 3.2 Gen 2。20 触点 Type-E 主板端，下方为 4 针 SYS_FAN2。"
+    ],
+    [
+      "FU3A_5G · 前置双口 5 Gb/s",
+      "FU3A_5G · 前置双口 5 Gb/s",
+      "手册第 26 页，立式 19 针，缺第 20 脚，导向缺口朝右。一个接头提供两个 USB 3.2 Gen 1 端口。"
+    ],
+    [
+      "SATA3 4 · 6 Gb/s",
+      "SATA3 4 · 6 Gb/s",
+      "Z890 侧出 SATA 3.0 端口，7 针 L 形防呆。下层，靠 PCB。支持 RAID 0、1、5、10，热插拔须在固件中启用。"
+    ],
+    [
+      "SATA3 5 · 6 Gb/s",
+      "SATA3 5 · 6 Gb/s",
+      "Z890 侧出 SATA 3.0 端口，7 针 L 形防呆。上层，远离 PCB。支持 RAID 0、1、5、10，热插拔须在固件中启用。"
+    ],
+    [
+      "SATA3 6 · 6 Gb/s",
+      "SATA3 6 · 6 Gb/s",
+      "Z890 侧出 SATA 3.0 端口，7 针 L 形防呆。下层，靠 PCB。支持 RAID 0、1、5、10，热插拔须在固件中启用。"
+    ],
+    [
+      "SATA3 7 · 6 Gb/s",
+      "SATA3 7 · 6 Gb/s",
+      "Z890 侧出 SATA 3.0 端口，7 针 L 形防呆。上层，远离 PCB。支持 RAID 0、1、5、10，热插拔须在固件中启用。"
+    ],
+    [
+      "CPU、DRAM、VGA、BOOT 自检指示灯",
+      "CPU、DRAM、VGA、BOOT 自检指示灯",
+      "右上角四枚独立状态灯用于上电诊断。图示为断电状态，另有后窗 Q-Flash Plus 指示灯。"
+    ],
+    [
+      "NCP81537 · 数字 PWM 控制器",
+      "NCP81537 · 数字 PWM 控制器",
+      "双 EPS 下方可见四边引脚控制器。型号依据 HKEPC 同款拆解，实拍浅刻印不足以核准批号。"
+    ],
+    [
+      "北侧 · 八颗合金电感",
+      "北侧 · 八颗合金电感",
+      "据正面图按单颗间隙配准。整体可见两列各八个磁芯，官方列出 12 + 1 + 2 相，HKEPC 在此之外另列一相 VNNAON。"
+    ],
+    [
+      "北侧 · 八组功率级",
+      "北侧 · 八组功率级",
+      "HKEPC 拆机识别 12 组 Vcore（6 × 2 并联）及 2 组 VCCSA 为 NCP302155R，GT、VNNAON 各一组为 NCP81526C。隐藏位置跟随电感估计，未给每颗指定电源轨。"
+    ],
+    [
+      "北侧输入滤波电容",
+      "北侧输入滤波电容",
+      "紧邻双 EPS 和功率级。上边缘按露出的罐顶定位，西侧数量与坐标受遮挡，容量留空。"
+    ],
+    [
+      "北侧输出聚合物电容",
+      "北侧输出聚合物电容",
+      "LGA 接口周边黑色固态电容，正面图和装机图可辨 560 与 6.3V。顶高以两张同款斜视图拟合为 9.51 mm，气隙与扣具兼容性需实测。"
+    ],
+    [
+      "左侧 · 八颗合金电感",
+      "左侧 · 八颗合金电感",
+      "据正面图按单颗间隙配准。整体可见两列各八个磁芯，官方列出 12 + 1 + 2 相，HKEPC 在此之外另列一相 VNNAON。"
+    ],
+    [
+      "左侧 · 八组功率级",
+      "左侧 · 八组功率级",
+      "HKEPC 拆机识别 12 组 Vcore（6 × 2 并联）及 2 组 VCCSA 为 NCP302155R，GT、VNNAON 各一组为 NCP81526C。隐藏位置跟随电感估计，未给每颗指定电源轨。"
+    ],
+    [
+      "左侧输入滤波电容",
+      "左侧输入滤波电容",
+      "紧邻双 EPS 和功率级。上边缘按露出的罐顶定位，西侧数量与坐标受遮挡，容量留空。"
+    ],
+    [
+      "左侧输出聚合物电容",
+      "左侧输出聚合物电容",
+      "LGA 接口周边黑色固态电容，正面图和装机图可辨 560 与 6.3V。顶高以两张同款斜视图拟合为 9.51 mm，气隙与扣具兼容性需实测。"
+    ],
+    [
+      "iTE IT8696E · Super I/O",
+      "iTE IT8696E · Super I/O",
+      "手册第 4、9 页的 I/O 控制器，照片可辨 IT8696E、2524-AXA 和 S18SFB。负责温度、风扇监控等板级管理，具体引脚分配未公开。"
+    ],
+    [
+      "iTE IT5711E · 小型控制器",
+      "iTE IT5711E · 小型控制器",
+      "电池右侧、BIOS 左侧的 iTE 方形封装。能辨厂标及前缀，细分型号与固件功能未核实。"
+    ],
+    [
+      "Realtek ALC897 · HD 音频",
+      "Realtek ALC897 · HD 音频",
+      "左下角四枚音频电容旁的 48 引脚芯片。原图与样机系统信息均指向 ALC897。连接前置 HD 音频排针、后置模拟接口和光纤 S/PDIF。"
+    ],
+    [
+      "音频电解电容组",
+      "音频电解电容组",
+      "金色套膜和放射防爆槽按同版照片建模。四颗电容安装在音频分区内。"
+    ],
+    [
+      "GigaDevice · 512 Mbit SPI Flash",
+      "GigaDevice · 512 Mbit SPI Flash",
+      "M_BIOS 对应手册的单颗 512 Mbit AMI UEFI 闪存。可见 GigaDevice 与 25B512，订货后缀和批号不清晰。"
+    ],
+    [
+      "Intel Z890 · 平台控制器",
+      "Intel Z890 · 平台控制器",
+      "手册第 4 页的独立南桥。DMI 4.0 ×8 上联，承担三组 M.2、下方 PCIe、四个 SATA、USB 与外设。按本机定位配准，封装及裸硅轮廓采用同芯片工具。"
+    ],
+    [
+      "Realtek 5GbE 网络控制器",
+      "Realtek 5GbE 网络控制器",
+      "手册第 4、7 页于音频座内侧标出 5GbE LAN。无直视刻印，按定位图建立控制器和晶振，不推断具体修订或 PCIe 代际。"
+    ],
+    [
+      "USB 2.0 Hub · 后窗侧",
+      "USB 2.0 Hub · 后窗侧",
+      "手册第 4 页标明 USB 2.0 集线器位置。两颗合计接出八个端口。单颗分给前后接口的具体线路未公开，分组按相邻位置示意。"
+    ],
+    [
+      "USB 2.0 Hub · 板底侧",
+      "USB 2.0 Hub · 板底侧",
+      "手册第 4 页标明 USB 2.0 集线器位置。两颗合计接出八个端口。单颗分给前后接口的具体线路未公开，分组按相邻位置示意。"
+    ],
+    [
+      "参考时钟与石英谐振器",
+      "参考时钟与石英谐振器",
+      "下方扩展槽上沿可见金属谐振器。邻接时钟和信号调理封装根据局部空间估计，不赋具体型号。"
+    ],
+    [
+      "USB-C 接口辅助电路",
+      "USB-C 接口辅助电路",
+      "CPU 提供 USB4，后窗 Type-C 另有接口管理和保护器件。遮罩下封装个数与坐标为电气功能拟合，未认定独立 USB4 桥或 MUX。"
+    ],
+    [
+      "板面稳压和信号小封装",
+      "板面稳压和信号小封装",
+      "依据原厂正面图和同款 M.2 裸露区域分布。保留封装、第一脚和引线，不为不可辨小芯片分配料号和网络。"
+    ],
+    [
+      "1R0 · 右侧电感",
+      "1R0 · 右侧电感",
+      "SATA 连接器旁电感在厂图样张可读 1R0 和 2544，其他位置未复用此批次。"
+    ],
+    [
+      "内存及外围供电",
+      "内存及外围供电",
+      "内存右侧、PCH 和扩展区可见的小电感与输入滤波。按 1R0 等可辨顶标重绘，电气参数未外推。"
+    ],
+    [
+      "CR2032 · 3 V 纽扣电池",
+      "CR2032 · 3 V 纽扣电池",
+      "按原厂图核对正极朝外的 CR2032。电池钢壳与插座负极弹片、底部绝缘架和正极弹簧分开。供应商印字仅对应图示样件。"
+    ],
+    [
+      "纽扣电池座与弹簧",
+      "纽扣电池座与弹簧",
+      "可见正负极簧片和两端焊脚，锁扣由下方弹簧压住。"
+    ],
+    [
+      "M2A_CPU · PCIe 5.0 ×4",
+      "M2A_CPU · PCIe 5.0 ×4",
+      "CPU 直连，支持 2280 和 2580。向右斜插，左端卡扣固定。上下导热垫和 EZ-Flex 底板随盘位安装。 M 键 67 个双面交错触点，亦支持 PCIe ×2 SSD。手册未列 SATA SSD 模式。"
+    ],
+    [
+      "M2A_CPU · 80 mm 位置",
+      "M2A_CPU · 80 mm 位置",
+      "CPU 直连，支持 2280 和 2580。向右斜插，左端卡扣固定。上下导热垫和 EZ-Flex 底板随盘位安装。 以 SSD 前缘为零点，螺孔沿同一轴线布置。"
+    ],
+    [
+      "M2B_CPU · PCIe 4.0 ×4",
+      "M2B_CPU · PCIe 4.0 ×4",
+      "CPU 直连，支持 2280。位于主显卡槽下方，用 80 mm 螺柱固定。 M 键 67 个双面交错触点，亦支持 PCIe ×2 SSD。手册未列 SATA SSD 模式。"
+    ],
+    [
+      "M2B_CPU · 80 mm 位置",
+      "M2B_CPU · 80 mm 位置",
+      "CPU 直连，支持 2280。位于主显卡槽下方，用 80 mm 螺柱固定。 以 SSD 前缘为零点，螺孔沿同一轴线布置。"
+    ],
+    [
+      "M2P_SB · PCIe 4.0 ×4",
+      "M2P_SB · PCIe 4.0 ×4",
+      "Z890 提供，支持 2280 和 22110。装长盘须先把 80 mm 位螺柱移至 110 mm 位。长盘越过电池区，插座标高为避让推定，双面盘需复核电池净空。 M 键 67 个双面交错触点，亦支持 PCIe ×2 SSD。手册未列 SATA SSD 模式。"
+    ],
+    [
+      "M2P_SB · 80 / 110 mm 位置",
+      "M2P_SB · 80 / 110 mm 位置",
+      "Z890 提供，支持 2280 和 22110。装长盘须先把 80 mm 位螺柱移至 110 mm 位。长盘越过电池区，插座标高为避让推定，双面盘需复核电池净空。 以 SSD 前缘为零点，螺孔沿同一轴线布置。"
+    ],
+    [
+      "M2Q_SB · PCIe 4.0 ×4",
+      "M2Q_SB · PCIe 4.0 ×4",
+      "内存右侧的纵向盘位，由 Z890 提供。装 22110 前移走 80 mm 螺柱，长盘首端以散热片 EZ-Latch Click 固定。 M 键 67 个双面交错触点，亦支持 PCIe ×2 SSD。手册未列 SATA SSD 模式。"
+    ],
+    [
+      "M2Q_SB · 80 / 110 mm 位置",
+      "M2Q_SB · 80 / 110 mm 位置",
+      "内存右侧的纵向盘位，由 Z890 提供。装 22110 前移走 80 mm 螺柱，长盘首端以散热片 EZ-Latch Click 固定。 以 SSD 前缘为零点，螺孔沿同一轴线布置。"
+    ],
+    [
+      "M2M_SB · PCIe 4.0 ×4",
+      "M2M_SB · PCIe 4.0 ×4",
+      "右下角 Z890 盘位，支持 2280，螺丝固定。 M 键 67 个双面交错触点，亦支持 PCIe ×2 SSD。手册未列 SATA SSD 模式。"
+    ],
+    [
+      "M2M_SB · 80 mm 位置",
+      "M2M_SB · 80 mm 位置",
+      "右下角 Z890 盘位，支持 2280，螺丝固定。 以 SSD 前缘为零点，螺孔沿同一轴线布置。"
+    ],
+    [
+      "M.2 EZ-Flex · 弹性底板",
+      "M.2 EZ-Flex · 弹性底板",
+      "仅 M2A_CPU 有底部散热片。采用底托、限位弹片和板下垫片，弹片截面和压缩量按产品功能示意推断。"
+    ],
+    [
+      "M2A_CPU · 下导热垫",
+      "M2A_CPU · 下导热垫",
+      "同款双面贴板结构。底垫覆盖金属托架，图中按卸下出厂保护膜表示。"
+    ],
+    [
+      "M2A_CPU · 横向开槽散热片",
+      "M2A_CPU · 横向开槽散热片",
+      "七道纵长鳍片，橙色斜线跨过铣槽。左端快拆扣和右端金属挂钩独立，装盘前先移开散热片。"
+    ],
+    [
+      "M2A_CPU · 上盖挂耳",
+      "M2A_CPU · 上盖挂耳",
+      "插座端金属折片，挂耳承托上盖。与左端 EZ-Latch 分开显示。"
+    ],
+    [
+      "M2A_CPU · 上导热垫",
+      "M2A_CPU · 上导热垫",
+      "预留 SSD PCB 和上层封装厚度。实际压合高度依设备而定。"
+    ],
+    [
+      "M.2 EZ-Latch Click · 主盘上甲",
+      "M.2 EZ-Latch Click · 主盘上甲",
+      "顺时针拨动把手，取下上盖后再装盘。中心螺柱与盘保持同轴，带开口的扇形锁舌扣住上盖。"
+    ],
+    [
+      "M2Q_SB · 纵向散热片",
+      "M2Q_SB · 纵向散热片",
+      "内存右侧的 110 mm 纵向装甲。上端为快拆扣，底端压在白色插座的挂耳。"
+    ],
+    [
+      "M2Q_SB · 上导热垫",
+      "M2Q_SB · 上导热垫",
+      "长垫覆盖纵向盘位。安装 22110 需先移除 80 mm 螺柱。"
+    ],
+    [
+      "M.2 EZ-Latch Click · 纵向上甲",
+      "M.2 EZ-Latch Click · 纵向上甲",
+      "顺时针拨动把手，取下上盖后再装盘。中心螺柱与盘保持同轴，带开口的扇形锁舌扣住上盖。"
+    ],
+    [
+      "Z890 · 分层散热器",
+      "Z890 · 分层散热器",
+      "右下黑色散热器，四边留出盘位和 SATA 接线区。按官方正面与同期照片重建拉丝顶板及橙色折线。内部台阶与压紧高度为拟合。"
+    ],
+    [
+      "芯片组导热垫",
+      "芯片组导热垫",
+      "按实际散热接触关系拟合垫片。下接硅片上表面，高度配合上方散热器。"
+    ],
+    [
+      "功率级导热垫",
+      "功率级导热垫",
+      "两条导热界面独立随散热器拆开。功率级朝向和厚度按两排电感拟合。"
+    ],
+    [
+      "上侧供电散热器",
+      "上侧供电散热器",
+      "按朝 CPU 的近照复原上排铝挤鳍片、左右端限位台、双螺柱以及顶部细槽。内壁深度由照片推定。"
+    ],
+    [
+      "左侧供电散热器",
+      "左侧供电散热器",
+      "一列铝挤散热鳍片位于左侧供电区。由装甲下方的功率级、弹性垫和铝底座向上导热。未发现本型号连通热管的实物依据。"
+    ],
+    [
+      "散热器背锁固定组",
+      "散热器背锁固定组",
+      "从背面进入的紧固件与正面的支承柱对正。参考背面实拍。隐藏螺孔和螺纹有效长度按接触关系拟合。"
+    ],
+    [
+      "FORCE · 左侧一体式装甲",
+      "FORCE · 左侧一体式装甲",
+      "按厂家正投影与开盖近照分层重建斜切装甲、条形斜槽、上端菱形通风口和凸字。侧臂搭在左供电散热器上。隐蔽扣柱及板下间隙由实拍拟合。"
+    ],
+    [
+      "RESET · 复位",
+      "RESET · 复位",
+      "重启系统。 开关行程和支架轮廓按近照估计。"
+    ],
+    [
+      "POWER · 开关机",
+      "POWER · 开关机",
+      "后窗电源键。 开关行程和支架轮廓按近照估计。"
+    ],
+    [
+      "CLEAR CMOS · 清除设置",
+      "CLEAR CMOS · 清除设置",
+      "关闭并拔掉电源线后再使用。 开关行程和支架轮廓按近照估计。"
+    ],
+    [
+      "Q-FLASH PLUS · 固件更新",
+      "Q-FLASH PLUS · 固件更新",
+      "搭配红色 BIOS 接口使用，工作状态由邻近 QFLED 显示。 开关行程和支架轮廓按近照估计。"
+    ],
+    [
+      "QFLED · 更新状态指示灯",
+      "QFLED · 更新状态指示灯",
+      "Q-Flash Plus 写入期间闪烁，更新结束后熄灭。这里表现未通电状态。"
+    ],
+    [
+      "USB-A · 双层 5 Gb/s 1",
+      "USB-A · 双层 5 Gb/s 1",
+      "两枚蓝色 USB 3.2 Gen 1 Type-A，Z890 提供，九触点。位于 DisplayPort 上方。"
+    ],
+    [
+      "USB-A · 双层 5 Gb/s 2",
+      "USB-A · 双层 5 Gb/s 2",
+      "两枚蓝色 USB 3.2 Gen 1 Type-A，Z890 提供，九触点。位于 USB4 上方。"
+    ],
+    [
+      "DisplayPort 2.1",
+      "DisplayPort 2.1",
+      "CPU 集成显卡输出，须处理器提供显示核心。手册第 7、15 页给出最高 4096 × 2304 @ 60 Hz。插座有单角防呆与两排触点。"
+    ],
+    [
+      "USB4 Type-C · 40 Gb/s 与 DP 2.1",
+      "USB4 Type-C · 40 Gb/s 与 DP 2.1",
+      "同一接口支持 USB4 数据与核显 DP 2.1 视频，视频上限为 4096 × 2304 @ 144 Hz，需处理器具备显示核心。按原厂近照复原双排 24 触点、内舌及白色托架。"
+    ],
+    [
+      "USB-A · 四层 USB 2.0",
+      "USB-A · 四层 USB 2.0",
+      "四枚黑色 480 Mb/s Type-A，每枚四触点，经 USB 2.0 集线器接入 Z890。"
+    ],
+    [
+      "Realtek 5GbE · RJ45",
+      "Realtek 5GbE · RJ45",
+      "5 G / 2.5 G / 1 G / 100 M，接口带八片接触簧片和连接、活动两枚状态灯。"
+    ],
+    [
+      "USB-A · 10 Gb/s 与 BIOS",
+      "USB-A · 10 Gb/s 与 BIOS",
+      "Z890 提供的 USB 3.2 Gen 2 接口，兼作 Q-Flash Plus 的专用 BIOS USB 口。"
+    ],
+    [
+      "音频座外壳",
+      "音频座外壳",
+      "一体式双孔与光纤座的金属外壳，保留三个接入口。"
+    ],
+    [
+      "LINE OUT · 音频输出",
+      "LINE OUT · 音频输出",
+      "3.5 mm 模拟插孔，音频编解码器为 Realtek ALC897。通过控制软件可调整用途。"
+    ],
+    [
+      "MIC IN · 麦克风",
+      "MIC IN · 麦克风",
+      "3.5 mm 模拟插孔，音频编解码器为 Realtek ALC897。通过控制软件可调整用途。"
+    ],
+    [
+      "S/PDIF · 光纤输出",
+      "S/PDIF · 光纤输出",
+      "光学数字音频输出，入口带弹簧防尘门。"
+    ],
+    [
+      "M.2 Wi-Fi · E 键立插座",
+      "M.2 Wi-Fi · E 键立插座",
+      "手册第 4、8 页列出 M.2 Wi-Fi。采用 67 触点标准 E 键，插座与两侧金属支架按后窗宽度估算。"
+    ],
+    [
+      "Realtek RTL8922AE · 2230 无线模块",
+      "Realtek RTL8922AE · 2230 无线模块",
+      "对应 PCB Rev. 1.0，2×2 Wi-Fi 7、160 MHz、蓝牙 5.4。手册另列 Rev. 1.1 为 MT7925。罩内布局和裸片封装为示意。"
+    ],
+    [
+      "无线模块屏蔽盖",
+      "无线模块屏蔽盖",
+      "2230 模组屏蔽罩形状推定，顶标只列官网可核对的芯片系列和无线规格。"
+    ],
+    [
+      "Wi-Fi 金属仓与侧板",
+      "Wi-Fi 金属仓与侧板",
+      "主板后窗的金属支架和侧板，内部接线避开两枚天线座。按同款后窗、俯视图及规格推定遮盖部分。"
+    ],
+    [
+      "WIFI EZ-Plug · 双天线快接",
+      "WIFI EZ-Plug · 双天线快接",
+      "双同轴快接端口，射频引线分别连接 2230 卡的两个微型射频座。"
+    ],
+    [
+      "两根射频同轴线",
+      "两根射频同轴线",
+      "管线长度、弯折和绝缘颜色按支架内可用空间推定。"
+    ],
+    [
+      "一体式后置 I/O 挡板",
+      "一体式后置 I/O 挡板",
+      "按厂家正视图逐口配准，保留独立按键孔、QFLED 小孔、20 个冲压菱孔、卷边、定位卡点、标签和 11-G173-02 编号。"
+    ],
+    [
+      "正面供电区小型阻容件",
+      "正面供电区小型阻容件",
+      "在实拍照片中识别到 10 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "正面处理器区小型阻容件",
+      "正面处理器区小型阻容件",
+      "在实拍照片中识别到 87 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "正面内存区小型阻容件",
+      "正面内存区小型阻容件",
+      "在实拍照片中识别到 91 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "正面音频区小型阻容件",
+      "正面音频区小型阻容件",
+      "在实拍照片中识别到 174 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "正面扩展区小型阻容件",
+      "正面扩展区小型阻容件",
+      "在实拍照片中识别到 179 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "正面平台控制器区小型阻容件",
+      "正面平台控制器区小型阻容件",
+      "在实拍照片中识别到 181 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面供电区小型阻容件",
+      "背面供电区小型阻容件",
+      "在实拍照片中识别到 110 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面处理器区小型阻容件",
+      "背面处理器区小型阻容件",
+      "在实拍照片中识别到 9 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面内存区小型阻容件",
+      "背面内存区小型阻容件",
+      "在实拍照片中识别到 3 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面音频区小型阻容件",
+      "背面音频区小型阻容件",
+      "在实拍照片中识别到 4 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面扩展区小型阻容件",
+      "背面扩展区小型阻容件",
+      "在实拍照片中识别到 1 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ],
+    [
+      "背面平台控制器区小型阻容件",
+      "背面平台控制器区小型阻容件",
+      "在实拍照片中识别到 48 对独立焊端。以可见外形选取接近的 0402、0603 或 0805 封装。电气值和实际物料未核定。"
+    ]
+  ],
+  "note": "技嘉 Z890M FORCE DUO X WIFI7，244 × 244 mm，按 PCB Rev. 1.0 建模。参考原厂 1001 版手册、正面图、后窗图及同款背面和局部拆卸实拍。遮挡的供电、电气网络和固定件尺寸为推定。仅描绘可见导线和示意表层铜箔。",
+  "evidence": [
+    [
+      "Z890M FORCE DUO X WIFI7 · 官方中文使用手册 Rev.1001",
+      "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8",
+      "p.4 布局、p.7–9 规格、p.10–14 安装、p.15–29 端子。无线模块须按 PCB 修订区分。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 装箱展示",
+      "https://www.gigabyte.cn/Image/2d0eac1519833554aafac7e95452a871/Product/47751/png/2000",
+      "技嘉图库，图号 47751。主基准图以板边和安装孔校正。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PCB 正面与 REV:1.0",
+      "https://www.gigabyte.cn/Image/e5c9acd4d79435bacf7ed41b04f17b43/Product/47752/png/2000",
+      "技嘉图库，图号 47752。主基准图以板边和安装孔校正。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 左前装甲与侧影",
+      "https://www.gigabyte.cn/Image/39ba6933f2dc53b30ad724694795a0de/Product/47753/png/2000",
+      "技嘉图库，图号 47753。主基准图以板边和安装孔校正。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 后窗正投影",
+      "https://www.gigabyte.cn/Image/a28b6ecdf7df00d6f1e835b06c8cac34/Product/47754/png/2000",
+      "技嘉图库，图号 47754。主基准图以板边和安装孔校正。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 音频区与版本角标",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/audio.png",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 上、左两列电感",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/vrm.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 上甲槽与功率区",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/vrm-2.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 弹性背板和双面冷却",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/m2ezflex.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 供电散热器的层叠槽",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/heatsinks.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · M2Q 上盖与橙色印字",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/m.2.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 后窗通风口和背面开关",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/vents.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 处理器触针与装载机构",
+      "https://www.gigabyte.cn/FileUpload/Global/KeyFeature/4287/innergigabyte/images/product/RL-ILM.jpg",
+      "技嘉产品页局部展示，配合同型号实拍和手册辨认形状。"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 带保护盖实拍",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b01.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 背面和承力板",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b02.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 开扣状态与侧面铣槽",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b03.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 双内存槽和 24 针",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b04.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 后窗正视",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b05.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 插槽通道分配标注",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b06.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · M2A 卡扣",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b07.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 卸主盘上盖",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b08.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 主副槽之间的小芯片",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b09.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 芯片组与右下角",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b10.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · M2Q 与 CPU 风扇座",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b11.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · AKIBA · 卸 M2Q 上盖",
+      "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b12.jpg",
+      "同款评测实拍，样张批次未单独核定。https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · 带盖整板",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8pv-p06-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · CPU 滤波和盖",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8q9-1tm2-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · 钢甲与 M.2",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8qm-15y1-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · 供电装甲",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8qz-ddi-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · DIMM 与诊断灯",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8ra-19q1-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · PChome · 后窗",
+      "https://img-cms.pchome.net/article/1ka/b5/52/t8n8rk-20na-ori.jpg",
+      "同款实拍。https://article.pchome.net/content-2194501-all.html"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 左侧甲",
+      "https://am.zdmimg.com/202604/24/69ead3e33f7d59655.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 顶部",
+      "https://am.zdmimg.com/202604/24/69ead3e38aaa19655.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · DIMM",
+      "https://am.zdmimg.com/202604/24/69ead3e3d7b469655.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 双槽",
+      "https://am.zdmimg.com/202604/24/69ead3e4f03393285.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 主盘垫",
+      "https://am.zdmimg.com/202604/24/69ead3e469a393285.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 卸下双甲",
+      "https://am.zdmimg.com/202604/24/69ead3e4b21d83285.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 后窗",
+      "https://am.zdmimg.com/202604/24/69ead3e446c6f3285.jpg_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ],
+    [
+      "Z890M FORCE DUO X WIFI7 · 什么值得买 · 系统识别",
+      "https://am.zdmimg.com/202604/24/69ead3e4e6a2e3285.png_e1080.jpg",
+      "同款样机。https://post.smzdm.com/p/a95mg5ve/"
+    ]
+  ],
+  "keywords": [
+    "Z890M FORCE DUO X WIFI7"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "boardFit": {
+    "width": 244,
+    "height": 244,
+    "thickness": 1.776,
+    "holes": [
+      [
+        33.02,
+        -6.35
+      ],
+      [
+        165.1,
+        -6.35
+      ],
+      [
+        237.49,
+        -6.35
+      ],
+      [
+        10.16,
+        -163.83
+      ],
+      [
+        165.1,
+        -163.83
+      ],
+      [
+        237.49,
+        -163.83
+      ],
+      [
+        10.16,
+        -209.55
+      ],
+      [
+        165.1,
+        -229.87
+      ]
+    ],
+    "io": {
+      "id": "IO_SHIELD",
+      "min": [
+        -6.621,
+        -153.6339,
+        -1.5593
+      ],
+      "max": [
+        -3.197,
+        5.1191,
+        44.2467
+      ]
+    },
+    "cpu": {
+      "id": "LGA1851",
+      "min": [
+        99.17,
+        -107.425,
+        0.002
+      ],
+      "max": [
+        142.03,
+        -58.155,
+        3.227
+      ]
+    },
+    "peg": {
+      "id": "PCIEX16",
+      "min": [
+        41.375,
+        -168.992,
+        -3.085
+      ],
+      "max": [
+        136.338,
+        -157.988,
+        11.381
+      ]
+    },
+    "outliers": [
+      {
+        "id": "CPU_BACK",
+        "min": [
+          94.275,
+          -118.005,
+          -5.169
+        ],
+        "max": [
+          146.925,
+          -47.575,
+          0.082
+        ]
+      },
+      {
+        "id": "SATA3_4",
+        "min": [
+          230.276,
+          -193.7875,
+          -3.153
+        ],
+        "max": [
+          246.003,
+          -176.4325,
+          8.127
+        ]
+      },
+      {
+        "id": "SATA3_5",
+        "min": [
+          229.039,
+          -193.7875,
+          -3.153
+        ],
+        "max": [
+          246.003,
+          -176.4325,
+          15.497
+        ]
+      },
+      {
+        "id": "SATA3_6",
+        "min": [
+          230.276,
+          -211.4875,
+          -3.153
+        ],
+        "max": [
+          246.003,
+          -194.1325,
+          8.127
+        ]
+      },
+      {
+        "id": "SATA3_7",
+        "min": [
+          229.039,
+          -211.4875,
+          -3.153
+        ],
+        "max": [
+          246.003,
+          -194.1325,
+          15.497
+        ]
+      },
+      {
+        "id": "SINK_FIX",
+        "min": [
+          20.104,
+          -210.757,
+          -3.437
+        ],
+        "max": [
+          211.083,
+          -2.534,
+          38.476
+        ]
+      },
+      {
+        "id": "IO_ARMOUR",
+        "min": [
+          -5.487,
+          -158.512,
+          28.467
+        ],
+        "max": [
+          64.47,
+          0.533,
+          42.506
+        ]
+      },
+      {
+        "id": "USB2_IO",
+        "min": [
+          -6.683,
+          -91.9316,
+          -2.697
+        ],
+        "max": [
+          14.976,
+          -76.9336,
+          36.5018
+        ]
+      },
+      {
+        "id": "SOUND_CAGE",
+        "min": [
+          -5.532,
+          -149.2792,
+          0.2205
+        ],
+        "max": [
+          14.173,
+          -136.5672,
+          35.7675
+        ]
+      },
+      {
+        "id": "WIFI_CAN",
+        "min": [
+          -2.4481,
+          -133.4045,
+          -2.853
+        ],
+        "max": [
+          28.1375,
+          -121.1751,
+          35.193
+        ]
+      },
+      {
+        "id": "IO_SHIELD",
+        "min": [
+          -6.621,
+          -153.6339,
+          -1.5593
+        ],
+        "max": [
+          -3.197,
+          5.1191,
+          44.2467
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "id": "z890m-force-duo-x-wifi7",
+    "engine": "glb",
+    "references": [
+      [
+        "技嘉 · DUO X 与 CUDIMM",
+        "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7"
+      ],
+      [
+        "主板规格",
+        "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/sp"
+      ],
+      [
+        "处理器支持列表",
+        "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/support#support-cpu"
+      ],
+      [
+        "技嘉中国 · 20 款处理器与 BIOS",
+        "https://www.gigabyte.cn/Ajax/SupportFunction/Getcpulist?Type=Product&Value=10680"
+      ],
+      [
+        "布局 · 第 4 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=4"
+      ],
+      [
+        "内存、视频与无线 · 第 7 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=7"
+      ],
+      [
+        "双长槽、M.2 与 USB 资源 · 第 8 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=8"
+      ],
+      [
+        "外形、闪存和板载按键 · 第 9 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=9"
+      ],
+      [
+        "处理器安装 · 第 10 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=10"
+      ],
+      [
+        "DDR5 安装 · 第 13 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=13"
+      ],
+      [
+        "扩展卡 · 第 14 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=14"
+      ],
+      [
+        "后置 I/O · 第 15 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=15"
+      ],
+      [
+        "音频与网络 · 第 16 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=16"
+      ],
+      [
+        "板内连接器 · 第 17 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=17"
+      ],
+      [
+        "ATX 与 EPS · 第 18 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=18"
+      ],
+      [
+        "风扇和水泵 · 第 19 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      ],
+      [
+        "SATA 端口 · 第 20 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=20"
+      ],
+      [
+        "灯带接口 · 第 21 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      ],
+      [
+        "M.2 规格 · 第 22 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=22"
+      ],
+      [
+        "M.2 长盘与散热片 · 第 23 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=23"
+      ],
+      [
+        "前面板 · 第 24 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=24"
+      ],
+      [
+        "板边 USB · 第 26 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=26"
+      ],
+      [
+        "TPM 与扩展控制 · 第 27 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=27"
+      ],
+      [
+        "诊断灯 · 第 29 页",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=29"
+      ]
+    ],
+    "evidence": [
+      [
+        "技嘉正面 · Rev. 1.0",
+        "https://www.gigabyte.cn/Image/e5c9acd4d79435bacf7ed41b04f17b43/Product/47752/png/2000"
+      ],
+      [
+        "技嘉后窗",
+        "https://www.gigabyte.cn/Image/a28b6ecdf7df00d6f1e835b06c8cac34/Product/47754/png/2000"
+      ],
+      [
+        "AKIBA 同款背面",
+        "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b02.jpg"
+      ],
+      [
+        "AKIBA 主盘拆解",
+        "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b08.jpg"
+      ],
+      [
+        "AKIBA 横向双盘与电池",
+        "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b09.jpg"
+      ],
+      [
+        "AKIBA 纵向盘位",
+        "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b12.jpg"
+      ],
+      [
+        "AKIBA 双内存",
+        "https://asset.watch.impress.co.jp/img/ah/docs/2096/327/b04.jpg"
+      ],
+      [
+        "AKIBA 同款实拍",
+        "https://akiba-pc.watch.impress.co.jp/docs/topic/special/2096327.html"
+      ],
+      [
+        "PChome 供电与插座",
+        "https://article.pchome.net/content-2194501-all.html"
+      ],
+      [
+        "同版实拍与系统截图",
+        "https://post.smzdm.com/p/a95mg5ve/"
+      ],
+      [
+        "HKEPC 供电与 DMI",
+        "https://h1.hkepc.com/26126/mATX_%E8%B6%85%E9%A0%BB%E5%A6%96%E6%9D%BF_GIGABYTE_Z890M_FORCE_DUO_X_WIFI7_%E4%B8%BB%E6%A9%9F%E6%9D%BF"
+      ]
+    ],
+    "targets": {
+      "cpu": "LGA1851",
+      "pch": "PCH",
+      "ram": "DDR5",
+      "peg": "PCIEX16",
+      "lower": "PCIEX4",
+      "pcie": "PCIE",
+      "m2all": "M2",
+      "sata": "SATA",
+      "usb4": "USB4",
+      "dp": "DP",
+      "wifi": "WIFI",
+      "wifiSlot": "M2_WIFI",
+      "antenna": "ANT",
+      "lan": "LAN",
+      "bt": "WIFI",
+      "audio": "AUDIO",
+      "sio": "SIO",
+      "hub": "USB_GROUP",
+      "io": "IO_SHIELD",
+      "ioBack": "IO_BACK",
+      "back": "CPU_BACK",
+      "mounts": "MOUNTS",
+      "flash": "M_BIOS",
+      "tpm": "SPI_TPM",
+      "m1": "M2A_CPU",
+      "m2": "M2B_CPU",
+      "m3": "M2P_SB",
+      "m4": "M2Q_SB",
+      "m5": "M2M_SB"
+    },
+    "parts": [
+      {
+        "id": "M2"
+      },
+      {
+        "id": "DDR5"
+      },
+      {
+        "id": "PCIE"
+      },
+      {
+        "id": "SATA"
+      },
+      {
+        "id": "MOUNTS"
+      },
+      {
+        "id": "IO_BACK"
+      },
+      {
+        "id": "USB_GROUP"
+      },
+      {
+        "id": "PCB"
+      },
+      {
+        "id": "LGA1851"
+      },
+      {
+        "id": "ILM_BASE"
+      },
+      {
+        "id": "ILM"
+      },
+      {
+        "id": "ILM_LEVER"
+      },
+      {
+        "id": "CPU_BACK"
+      },
+      {
+        "id": "CAP"
+      },
+      {
+        "id": "CPU_MLCC"
+      },
+      {
+        "id": "CPU_BACK_MLCC"
+      },
+      {
+        "id": "DDR5_A"
+      },
+      {
+        "id": "DDR5_B"
+      },
+      {
+        "id": "PCIEX16"
+      },
+      {
+        "id": "PCIEX16_LOCK"
+      },
+      {
+        "id": "PCIEX4"
+      },
+      {
+        "id": "PCIEX4_LOCK"
+      },
+      {
+        "id": "ATX"
+      },
+      {
+        "id": "12V_2X4_1"
+      },
+      {
+        "id": "12V_2X4_2"
+      },
+      {
+        "id": "CPU_FAN"
+      },
+      {
+        "id": "CPU_OPT"
+      },
+      {
+        "id": "SYS_FAN1"
+      },
+      {
+        "id": "SYS_FAN2"
+      },
+      {
+        "id": "SYS_FAN3"
+      },
+      {
+        "id": "FAN4_PUMP"
+      },
+      {
+        "id": "ARGB_V2_1"
+      },
+      {
+        "id": "ARGB_V2_2"
+      },
+      {
+        "id": "ARGB_V2_3"
+      },
+      {
+        "id": "LED_C"
+      },
+      {
+        "id": "RST"
+      },
+      {
+        "id": "F_PANEL"
+      },
+      {
+        "id": "F_AUDIO"
+      },
+      {
+        "id": "FUSB_2"
+      },
+      {
+        "id": "FUSB_1"
+      },
+      {
+        "id": "SPI_TPM"
+      },
+      {
+        "id": "THB_U4_C2"
+      },
+      {
+        "id": "THB_C1"
+      },
+      {
+        "id": "FU3C_10G"
+      },
+      {
+        "id": "FU3A_5G"
+      },
+      {
+        "id": "SATA3_4"
+      },
+      {
+        "id": "SATA3_5"
+      },
+      {
+        "id": "SATA3_6"
+      },
+      {
+        "id": "SATA3_7"
+      },
+      {
+        "id": "STATUS_LED"
+      },
+      {
+        "id": "PWM"
+      },
+      {
+        "id": "CHOKE_N"
+      },
+      {
+        "id": "MOS_N"
+      },
+      {
+        "id": "INPUT_N"
+      },
+      {
+        "id": "OUTPUT_N"
+      },
+      {
+        "id": "CHOKE_W"
+      },
+      {
+        "id": "MOS_W"
+      },
+      {
+        "id": "INPUT_W"
+      },
+      {
+        "id": "OUTPUT_W"
+      },
+      {
+        "id": "SIO"
+      },
+      {
+        "id": "MCU"
+      },
+      {
+        "id": "AUDIO"
+      },
+      {
+        "id": "AUDIO_CAP"
+      },
+      {
+        "id": "M_BIOS"
+      },
+      {
+        "id": "PCH"
+      },
+      {
+        "id": "LAN"
+      },
+      {
+        "id": "HUB1"
+      },
+      {
+        "id": "HUB2"
+      },
+      {
+        "id": "CLOCK"
+      },
+      {
+        "id": "CC"
+      },
+      {
+        "id": "AUX_IC"
+      },
+      {
+        "id": "AUX_1R0"
+      },
+      {
+        "id": "AUX_PWR"
+      },
+      {
+        "id": "BAT"
+      },
+      {
+        "id": "BAT_HOLDER"
+      },
+      {
+        "id": "M2A_CPU"
+      },
+      {
+        "id": "BOSS1"
+      },
+      {
+        "id": "M2B_CPU"
+      },
+      {
+        "id": "BOSS2"
+      },
+      {
+        "id": "M2P_SB"
+      },
+      {
+        "id": "BOSS3"
+      },
+      {
+        "id": "M2Q_SB"
+      },
+      {
+        "id": "BOSS4"
+      },
+      {
+        "id": "M2M_SB"
+      },
+      {
+        "id": "BOSS5"
+      },
+      {
+        "id": "M2A_BOTTOM"
+      },
+      {
+        "id": "M2A_BOTTOM_PAD"
+      },
+      {
+        "id": "M2A_TOP"
+      },
+      {
+        "id": "M2A_HOOK"
+      },
+      {
+        "id": "M2A_TOP_PAD"
+      },
+      {
+        "id": "M2A_LATCH"
+      },
+      {
+        "id": "M2Q_TOP"
+      },
+      {
+        "id": "M2Q_TOP_PAD"
+      },
+      {
+        "id": "M2Q_LATCH"
+      },
+      {
+        "id": "PCH_SINK"
+      },
+      {
+        "id": "PCH_TIM"
+      },
+      {
+        "id": "VRM_TIM"
+      },
+      {
+        "id": "VRM_N"
+      },
+      {
+        "id": "VRM_W"
+      },
+      {
+        "id": "SINK_FIX"
+      },
+      {
+        "id": "IO_ARMOUR"
+      },
+      {
+        "id": "RST_SW"
+      },
+      {
+        "id": "PW_SW"
+      },
+      {
+        "id": "CMOS_SW"
+      },
+      {
+        "id": "QFLASH"
+      },
+      {
+        "id": "QFLED"
+      },
+      {
+        "id": "USB5_1"
+      },
+      {
+        "id": "USB5_2"
+      },
+      {
+        "id": "DP"
+      },
+      {
+        "id": "USB4"
+      },
+      {
+        "id": "USB2_IO"
+      },
+      {
+        "id": "RJ45"
+      },
+      {
+        "id": "USB_BIOS"
+      },
+      {
+        "id": "SOUND_CAGE"
+      },
+      {
+        "id": "LINE_OUT"
+      },
+      {
+        "id": "MIC_IN"
+      },
+      {
+        "id": "SPDIF_OUT"
+      },
+      {
+        "id": "M2_WIFI"
+      },
+      {
+        "id": "WIFI"
+      },
+      {
+        "id": "WIFI_LID"
+      },
+      {
+        "id": "WIFI_CAN"
+      },
+      {
+        "id": "ANT"
+      },
+      {
+        "id": "WIFI_COAX"
+      },
+      {
+        "id": "IO_SHIELD"
+      },
+      {
+        "id": "SMT_F1"
+      },
+      {
+        "id": "SMT_F2"
+      },
+      {
+        "id": "SMT_F3"
+      },
+      {
+        "id": "SMT_F4"
+      },
+      {
+        "id": "SMT_F5"
+      },
+      {
+        "id": "SMT_F6"
+      },
+      {
+        "id": "SMT_B1"
+      },
+      {
+        "id": "SMT_B2"
+      },
+      {
+        "id": "SMT_B3"
+      },
+      {
+        "id": "SMT_B4"
+      },
+      {
+        "id": "SMT_B5"
+      },
+      {
+        "id": "SMT_B6"
+      }
+    ]
+  }
+}

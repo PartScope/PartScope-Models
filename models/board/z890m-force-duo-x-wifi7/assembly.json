@@ -1,0 +1,973 @@
+{
+  "name": "GIGABYTE Z890M FORCE DUO X WIFI7",
+  "info": {
+    "socket": "LGA1851",
+    "shape": "Micro-ATX",
+    "w": 244,
+    "h": 244,
+    "spec": "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/sp",
+    "manual": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8",
+    "qvl": "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/support#support-cpu",
+    "cpu": {
+      "Core Ultra 9 285K": "F1",
+      "Core Ultra 9 285": "F1",
+      "Core Ultra 9 285T": "F1",
+      "Core Ultra 7 270K Plus": "F1",
+      "Core Ultra 7 265K": "F1",
+      "Core Ultra 7 265KF": "F1",
+      "Core Ultra 7 265": "F1",
+      "Core Ultra 7 265F": "F1",
+      "Core Ultra 7 265T": "F1",
+      "Core Ultra 5 250K Plus": "F1",
+      "Core Ultra 5 250KF Plus": "F1",
+      "Core Ultra 5 245K": "F1",
+      "Core Ultra 5 245KF": "F1",
+      "Core Ultra 5 245": "F1",
+      "Core Ultra 5 245T": "F1",
+      "Core Ultra 5 235": "F1",
+      "Core Ultra 5 235T": "F1",
+      "Core Ultra 5 225": "F1",
+      "Core Ultra 5 225F": "F1",
+      "Core Ultra 5 225T": "F1"
+    },
+    "eps": 2,
+    "minimum": 1,
+    "powerUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=18",
+    "channels": 2,
+    "type": "DDR5",
+    "moduleType": "CQDIMM",
+    "moduleTypes": [
+      "CQDIMM",
+      "CUDIMM"
+    ],
+    "maxGB": 256,
+    "positions": 2,
+    "one": [
+      "DDR5_A"
+    ],
+    "two": [
+      "DDR5_A",
+      "DDR5_B"
+    ],
+    "onePreferred": false,
+    "memUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=7",
+    "memoryNote": "两条 DDR5 插槽，每通道一条。临近处理器的是 B，外侧是 A。单条初始显示在 A 槽，手册没有指定单条优先顺序。仅对照已列明的 CQDIMM 与 CUDIMM，其他模块须核对技嘉内存兼容列表。",
+    "peg": "PCIEX16",
+    "gen": 5,
+    "expansionSlots": [
+      {
+        "id": "PCIEX16",
+        "position": 1,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "primary": true,
+        "uses": [
+          "gpu",
+          "nvme"
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=8",
+        "origin": "CPU",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 1 个后窗的槽中心距板顶 162.26 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "PCIEX4",
+        "position": 4,
+        "mechanical": 16,
+        "lanes": 4,
+        "gen": 4,
+        "primary": false,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=8",
+        "origin": "Z890",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 4 个后窗的槽中心距板顶 223.22 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ],
+    "headers": [
+      {
+        "id": "ATX",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          235.1,
+          66.93,
+          12.932
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pin1": [
+          233,
+          90.03
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=18"
+      },
+      {
+        "id": "12V_2X4_1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          50.44,
+          5.12,
+          12.932
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "volts": 12,
+        "pin1": [
+          44.14,
+          7.22
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=18"
+      },
+      {
+        "id": "12V_2X4_2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          69.63,
+          5.12,
+          12.932
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "volts": 12,
+        "pin1": [
+          63.33,
+          7.22
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=18"
+      },
+      {
+        "id": "CPU_FAN",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          197.15,
+          6.56,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          200.96,
+          6.56
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      },
+      {
+        "id": "CPU_OPT",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          162.22,
+          19.08,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          166.03,
+          19.08
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=20"
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          40.44,
+          17.39,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          44.25,
+          17.39
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      },
+      {
+        "id": "SYS_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          237,
+          118.35,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          237,
+          122.16
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      },
+      {
+        "id": "SYS_FAN3",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          149.15,
+          237.12,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          145.34,
+          237.12
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      },
+      {
+        "id": "FAN4_PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          225.85,
+          6.53,
+          9.75464
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          229.66,
+          6.53
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=19"
+      },
+      {
+        "id": "ARGB_V2_1",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          71.45,
+          237.72,
+          8.3844
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 3,
+        "volts": 5,
+        "pin1": [
+          67.64,
+          237.72
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      },
+      {
+        "id": "ARGB_V2_2",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          211,
+          5.36,
+          8.3844
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "amps": 3,
+        "volts": 5,
+        "pin1": [
+          214.81,
+          5.36
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      },
+      {
+        "id": "ARGB_V2_3",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          57.15,
+          237.72,
+          8.3844
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 3,
+        "volts": 5,
+        "pin1": [
+          53.34,
+          237.72
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      },
+      {
+        "id": "LED_C",
+        "type": "rgb",
+        "pins": 4,
+        "at": [
+          85.55,
+          237.72,
+          8.452
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "amps": 2,
+        "volts": 12,
+        "pin1": [
+          81.74,
+          237.72
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      }
+    ],
+    "slots": [
+      {
+        "name": "M2A_CPU",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2280,
+          2580
+        ],
+        "widths": [
+          22,
+          25
+        ],
+        "lengths": [
+          80
+        ]
+      },
+      {
+        "name": "M2B_CPU",
+        "origin": "CPU",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280
+        ],
+        "widths": [
+          22
+        ],
+        "lengths": [
+          80
+        ]
+      },
+      {
+        "name": "M2P_SB",
+        "origin": "Z890",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ],
+        "widths": [
+          22
+        ],
+        "lengths": [
+          80,
+          110
+        ]
+      },
+      {
+        "name": "M2Q_SB",
+        "origin": "Z890",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ],
+        "widths": [
+          22
+        ],
+        "lengths": [
+          80,
+          110
+        ]
+      },
+      {
+        "name": "M2M_SB",
+        "origin": "Z890",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280
+        ],
+        "widths": [
+          22
+        ],
+        "lengths": [
+          80
+        ]
+      }
+    ],
+    "diskUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=22",
+    "hint": "M2A_CPU 可装 2280 或 2580。M2P_SB 与 M2Q_SB 支持 22110，长盘须调整 80 mm 位固定件。M2P_SB 长盘经过纽扣电池上方，装双面盘前应实测间隙。",
+    "rules": {
+      "sataNote": "SATA3 4、5、6、7 均朝右侧。手册未列出与 M.2 互斥的端口。",
+      "frame": {
+        "contactOffset": -0.85061,
+        "seats": {
+          "DDR5_A": {
+            "at": [
+              185,
+              83.13,
+              1.912
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          },
+          "DDR5_B": {
+            "at": [
+              173.6,
+              83.13,
+              1.912
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          },
+          "PCIEX16": {
+            "at": [
+              87.1,
+              162.26,
+              4.085
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.312,
+                5.112
+              ],
+              "pcbZ": -0.088,
+              "floor": [
+                3.312,
+                3.312
+              ],
+              "peak": [
+                7.712,
+                7.712
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.41234,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.312,
+                          3.41234
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                }
+              }
+            }
+          },
+          "PCIEX4": {
+            "at": [
+              87.1,
+              223.22,
+              4.085
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.312,
+                5.112
+              ],
+              "pcbZ": -0.088,
+              "floor": [
+                3.312,
+                3.312
+              ],
+              "peak": [
+                7.712,
+                7.712
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 64,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.40145,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX4",
+                      "ranges": [
+                        [
+                          3.312,
+                          3.40145
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.312,
+                      5.112
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                }
+              }
+            }
+          }
+        },
+        "coolerHoles": {
+          "pitch": 78,
+          "maskOffset": -0.088,
+          "thickness": 1.6
+        }
+      }
+    },
+    "mount": {
+      "width": 244,
+      "height": 244,
+      "thickness": 1.752,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          165.1,
+          -6.35
+        ],
+        [
+          237.49,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ],
+        [
+          237.49,
+          -163.83
+        ],
+        [
+          10.16,
+          -209.55
+        ],
+        [
+          165.1,
+          -229.87
+        ]
+      ],
+      "io": {
+        "id": "IO_SHIELD",
+        "min": [
+          -6.621,
+          -153.6339,
+          -1.5593
+        ],
+        "max": [
+          -3.197,
+          5.1191,
+          44.2467
+        ]
+      },
+      "cpu": {
+        "id": "LGA1851",
+        "min": [
+          99.17,
+          -107.425,
+          0.002
+        ],
+        "max": [
+          142.03,
+          -58.155,
+          3.227
+        ]
+      },
+      "peg": {
+        "id": "PCIEX16",
+        "min": [
+          41.625,
+          -167.762,
+          -3.085
+        ],
+        "max": [
+          136.588,
+          -156.758,
+          11.381
+        ]
+      },
+      "outliers": [
+        {
+          "id": "CPU_BACK",
+          "min": [
+            94.275,
+            -118.005,
+            -5.169
+          ],
+          "max": [
+            146.925,
+            -47.575,
+            0.082
+          ]
+        },
+        {
+          "id": "SATA3_4",
+          "min": [
+            230.276,
+            -193.7875,
+            -3.153
+          ],
+          "max": [
+            246.003,
+            -176.4325,
+            6.6862
+          ]
+        },
+        {
+          "id": "SATA3_5",
+          "min": [
+            229.039,
+            -193.7875,
+            -3.153
+          ],
+          "max": [
+            246.003,
+            -176.4325,
+            12.73
+          ]
+        },
+        {
+          "id": "SATA3_6",
+          "min": [
+            230.276,
+            -211.4875,
+            -3.153
+          ],
+          "max": [
+            246.003,
+            -194.1325,
+            6.6862
+          ]
+        },
+        {
+          "id": "SATA3_7",
+          "min": [
+            229.039,
+            -211.4875,
+            -3.153
+          ],
+          "max": [
+            246.003,
+            -194.1325,
+            12.73
+          ]
+        },
+        {
+          "id": "SINK_FIX",
+          "min": [
+            20.104,
+            -210.757,
+            -3.437
+          ],
+          "max": [
+            211.083,
+            -2.534,
+            38.476
+          ]
+        },
+        {
+          "id": "IO_ARMOUR",
+          "min": [
+            -5.487,
+            -155.6816,
+            28.467
+          ],
+          "max": [
+            64.47,
+            0.533,
+            42.506
+          ]
+        },
+        {
+          "id": "USB2_IO",
+          "min": [
+            -6.683,
+            -91.9316,
+            -2.697
+          ],
+          "max": [
+            14.976,
+            -76.9336,
+            36.5018
+          ]
+        },
+        {
+          "id": "SOUND_CAGE",
+          "min": [
+            -5.532,
+            -149.2792,
+            0.2205
+          ],
+          "max": [
+            14.173,
+            -136.5672,
+            35.7675
+          ]
+        },
+        {
+          "id": "WIFI_CAN",
+          "min": [
+            -2.4481,
+            -133.4045,
+            -2.853
+          ],
+          "max": [
+            28.1375,
+            -121.1751,
+            35.193
+          ]
+        },
+        {
+          "id": "IO_SHIELD",
+          "min": [
+            -6.621,
+            -153.6339,
+            -1.5593
+          ],
+          "max": [
+            -3.197,
+            5.1191,
+            44.2467
+          ]
+        }
+      ],
+      "compactThickness": 1.752
+    }
+  }
+}
