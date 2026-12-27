@@ -264,7 +264,12 @@
     [
       "背插小尾板",
       "背插小尾板",
-      "I/O 开口在中间。右侧为背插卡上下向的双槽共窗，顶部是低矮的双槽半高扩展位。两处都保留滑入空间，实拍空框没有逐槽挡片。"
+      "I/O 开口在中间。右侧为背插卡上下向的双槽共窗，左上半高双槽设接口共窗、独立折耳槽和台阶承面。装卡前先拆宽压条。实拍空框未见逐槽挡片。"
+    ],
+    [
+      "BKB 半高双槽压条",
+      "BKB 半高双槽压条",
+      "机尾左上角的两颗沉头螺钉共用一个压条。拆下压条，松开中板后端两颗沉头钉，向后退出小尾板。装卡后让折耳穿过侧槽，挡片脚端对准窗内台阶，再依次复位尾板和压条。内侧压面与定位销按半高挡片推定。"
     ],
     [
       "背插背卡压条",
@@ -598,6 +603,11 @@
       "EIXA · B850BKB 背插装机",
       "https://www.bilibili.com/video/BV1k9yuBVEZQ/?t=346",
       "背插短卡、顶部半高双槽、下方叠盘。06:32 起展示切短的供电散热片。以实拍改动为风险，不对原装板作兼容承诺。"
+    ],
+    [
+      "EIXA · 半高尾窗与折耳",
+      "https://www.bilibili.com/video/BV1PzdMYyEcA/?t=691",
+      "11:31 拆压条后可见折耳槽和共窗，11:37 装单槽网卡，11:59 增加第二块扩展卡。压条内侧台阶与夹持尺寸为推定。"
     ],
     [
       "EIXA · BKB 顶部风扇",
@@ -1500,8 +1510,8 @@
         "label": "BKB · 背面直插",
         "steps": [
           "拆前盖和两侧板，按背槽方向换尾板与中板。",
-          "主板倒置。从背面对准弯座，短卡插到底后锁尾部压条。",
-          "正面可加双槽半高卡，先复核上架和供电散热片两端。",
+          "倒置主板。要加正面半高卡，先卸左上宽压条和中板后端两颗沉头钉，向后退小尾板，再从主板侧装卡。",
+          "将半高挡片折耳穿过侧槽，脚端对准内台阶。复位尾板，锁回宽压条，再给主板背面弯座装短卡并锁紧背卡压条。",
           "装 140 前扇须从背卡限长扣去扇厚。若保留全长，改选偏置双 80。"
         ],
         "url": "https://www.bilibili.com/video/BV1k9yuBVEZQ/?t=346"
@@ -1893,8 +1903,8 @@
         "drive-atx",
         "feet-back",
         "feet-front",
-        "stern-lock",
         "tail-bkb",
+        "keeper-bkb-lp",
         "keeper-bkb",
         "plug-bkb",
         "sfx-adapter"
@@ -1902,6 +1912,7 @@
       "sideBracket": [],
       "rearBracket": [
         "tail-bkb",
+        "keeper-bkb-lp",
         "keeper-bkb",
         "plug-bkb"
       ],
@@ -1974,6 +1985,7 @@
             "amethyst",
             "window-acrylic",
             "base-long",
+            "stern-lock",
             "tail-a4",
             "keeper-a4",
             "plug-a4",
@@ -2063,6 +2075,7 @@
             "amethyst",
             "window-acrylic",
             "base-long",
+            "stern-lock",
             "tail-a4",
             "keeper-a4",
             "plug-a4",
@@ -3406,8 +3419,8 @@
                 "drive-atx",
                 "feet-back",
                 "feet-front",
-                "stern-lock",
                 "tail-bkb",
+                "keeper-bkb-lp",
                 "keeper-bkb",
                 "plug-bkb",
                 "sfx-adapter"
@@ -3415,6 +3428,7 @@
               "sideBracket": [],
               "rearBracket": [
                 "tail-bkb",
+                "keeper-bkb-lp",
                 "keeper-bkb",
                 "plug-bkb"
               ],
@@ -3487,6 +3501,7 @@
             "panel-short-band",
             "window-acrylic",
             "base-long",
+            "stern-lock",
             "tail-a4",
             "keeper-a4",
             "plug-a4",
@@ -4872,8 +4887,8 @@
                 "drive-atx",
                 "feet-back",
                 "feet-front",
-                "stern-lock",
                 "tail-bkb",
+                "keeper-bkb-lp",
                 "keeper-bkb",
                 "plug-bkb",
                 "sfx-adapter",
@@ -4888,6 +4903,7 @@
               "sideBracket": [],
               "rearBracket": [
                 "tail-bkb",
+                "keeper-bkb-lp",
                 "keeper-bkb",
                 "plug-bkb"
               ],
@@ -4966,6 +4982,7 @@
             "roof-carrier",
             "base-long",
             "tail-bkb",
+            "keeper-bkb-lp",
             "keeper-bkb",
             "plug-bkb",
             "tail-a4",
@@ -6362,6 +6379,7 @@
             "window-acrylic",
             "base-long",
             "tail-bkb",
+            "keeper-bkb-lp",
             "keeper-bkb",
             "plug-bkb",
             "tail-direct",
@@ -7753,7 +7771,7 @@
         {
           "id": "vertical",
           "label": "立式 · 标准底板",
-          "note": "立式套件，显卡接口朝下。保留栅格底板时限长 301 mm。SFX 或 SFX-L 装入滑框，弯头线接往机尾。",
+          "note": "立式套件，显卡接口朝下。保留栅格底板时限长 301 mm。SFX 或 SFX-L 装入滑框，弯头线接往机尾。按 SF1000 原配 300 mm 主板线试装，前置 140 mm 风扇时未找到两支同时接通的路径。拆掉前扇后模拟可接通，余量很小，须实测。",
           "url": "https://www.bilibili.com/video/BV1PzdMYyEcA/?t=886",
           "rotation": [
             0,
@@ -7773,6 +7791,7 @@
             "drive-front-4",
             "drive-atx",
             "tail-bkb",
+            "keeper-bkb-lp",
             "keeper-bkb",
             "plug-bkb",
             "tail-a4",
@@ -9398,7 +9417,7 @@
               140
             ],
             "fanPos": "前 140",
-            "desc": "立式套件，显卡接口朝下。保留栅格底板时限长 301 mm。SFX 或 SFX-L 装入滑框，弯头线接往机尾。",
+            "desc": "立式套件，显卡接口朝下。保留栅格底板时限长 301 mm。SFX 或 SFX-L 装入滑框，弯头线接往机尾。按 SF1000 原配 300 mm 主板线试装，前置 140 mm 风扇时未找到两支同时接通的路径。拆掉前扇后模拟可接通，余量很小，须实测。",
             "manual": "https://www.bilibili.com/video/BV1PzdMYyEcA/?t=886",
             "mounts": {
               "board": {
@@ -9764,7 +9783,7 @@
         {
           "id": "vertical-long",
           "label": "立式 · 306 mm 沉口",
-          "note": "换专用沉口底板，显卡接口朝下。304 mm 的 5080 FE 需此底板，另需核实卡宽、三槽通风和供电端 36 mm 弯线空间。",
+          "note": "换专用沉口底板，显卡接口朝下。304 mm 的 5080 FE 需此底板，另需核实卡宽、三槽通风和供电端 36 mm 弯线空间。按 SF1000 原配 300 mm 主板线试装，前置 140 mm 风扇时未找到两支同时接通的路径。拆掉前扇后模拟可接通，余量很小，须实测。",
           "url": "https://www.bilibili.com/video/BV1PzdMYyEcA/?t=894",
           "rotation": [
             0,
@@ -9784,6 +9803,7 @@
             "drive-front-4",
             "drive-atx",
             "tail-bkb",
+            "keeper-bkb-lp",
             "keeper-bkb",
             "plug-bkb",
             "tail-a4",
@@ -11619,7 +11639,7 @@
               140
             ],
             "fanPos": "前 140",
-            "desc": "换专用沉口底板，显卡接口朝下。304 mm 的 5080 FE 需此底板，另需核实卡宽、三槽通风和供电端 36 mm 弯线空间。",
+            "desc": "换专用沉口底板，显卡接口朝下。304 mm 的 5080 FE 需此底板，另需核实卡宽、三槽通风和供电端 36 mm 弯线空间。按 SF1000 原配 300 mm 主板线试装，前置 140 mm 风扇时未找到两支同时接通的路径。拆掉前扇后模拟可接通，余量很小，须实测。",
             "manual": "https://www.bilibili.com/video/BV1PzdMYyEcA/?t=894",
             "mounts": {
               "board": {
@@ -12049,7 +12069,7 @@
       ]
     },
     "bkb/maxsun-b850bkb-wifi": {
-      "source": "partscope:maxsun-b850bkb-wifi@1.0.0",
+      "source": "partscope:maxsun-b850bkb-wifi@1.0.1",
       "near": [
         {
           "frame": "spine-bkb",
@@ -12099,7 +12119,7 @@
       ]
     },
     "bkb-top/maxsun-b850bkb-wifi": {
-      "source": "partscope:maxsun-b850bkb-wifi@1.0.0",
+      "source": "partscope:maxsun-b850bkb-wifi@1.0.1",
       "near": [
         {
           "frame": "spine-bkb",
@@ -12149,7 +12169,7 @@
       ]
     },
     "bkb-blowers/maxsun-b850bkb-wifi": {
-      "source": "partscope:maxsun-b850bkb-wifi@1.0.0",
+      "source": "partscope:maxsun-b850bkb-wifi@1.0.1",
       "near": [
         {
           "frame": "spine-bkb",
@@ -12203,8 +12223,8 @@
     "id": "eixa-v99",
     "sku": "V99",
     "category": "chassis",
-    "rev": "1.0.1",
-    "hash": "v-afec5bef3d4446",
+    "rev": "1.0.2",
+    "hash": "v-c95fa041a8744e",
     "scope": "V99 立式版包含标准版的 BKB、普通 A4 与倒置直插三种结构。默认氧化银、超白玻璃，紫晶为选件。依据 EIXA 的规格图和装机实拍复原。外壳、尾板、转接件与风道按不同装法独立组合。内侧倒角、埋头、转接座焊脚、线长及脚垫高度据影像推定。B850BKB 实拍样机切短过供电散热片，原装件需要另行试合。",
     "width": 225.6,
     "height": 319.53,
@@ -12379,6 +12399,10 @@
       {
         "id": "tail-bkb",
         "part": "tail-bkb"
+      },
+      {
+        "id": "keeper-bkb-lp",
+        "part": "keeper-bkb-lp"
       },
       {
         "id": "keeper-bkb",
