@@ -1,0 +1,93 @@
+{
+  "name": "Mighty40 V180",
+  "info": {
+    "diameter": 180,
+    "thickness": 40,
+    "pattern": "haf-ii-500-rear-180",
+    "mountNote": "HAF II 500 原配后部 180 mm 专用安装，孔距据正照约 165 mm。异机安装与螺孔公差须实测。",
+    "center": [
+      -9.46192,
+      0,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "hub",
+          "hub-face",
+          "steel-cup",
+          "magnet",
+          "balance",
+          "spindle",
+          "retainer",
+          "inner-front",
+          "inner-back"
+        ],
+        "center": [
+          -9.46192,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1370,
+        "sign": 1
+      }
+    ],
+    "fitHidden": [
+      "main-lead",
+      "split-lead",
+      "pwm-plug",
+      "chain-pin"
+    ],
+    "holes": [
+      [
+        73.03808,
+        82.5,
+        0
+      ],
+      [
+        -91.96192,
+        82.5,
+        0
+      ],
+      [
+        -91.96192,
+        -82.5,
+        0
+      ],
+      [
+        73.03808,
+        -82.5,
+        0
+      ]
+    ],
+    "power": "12 V DC · 4 针 PWM",
+    "spec": "https://www.coolermaster.com/en-global/products/HAFII-500.html",
+    "exit": [
+      80.53808,
+      38.633,
+      -17.38
+    ],
+    "exitAxis": [
+      1,
+      0,
+      0
+    ],
+    "wireLengthNote": "只见原配集线器和部分展开的线束，不给出未经证实的线长。",
+    "note": "机内热空气从叶轮面进入，越过六臂后架排向机外。原扇安装孔按照片换算，外接线束随机箱布置。",
+    "exitGrade": "model",
+    "source": "https://www.1foteam.com/ressources/site/document/product/presentation-de-la-gamme-pour-cooler-master-haf-ii-500-noir_16473.pdf#page=4",
+    "amps": 0.3,
+    "ampBasis": "maximum"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "name": "NF-A14x25 G2 PWM",
+  "info": {
+    "diameter": 140,
+    "frameWidth": 139.8,
+    "thickness": 27,
+    "nominal": 25,
+    "pitch": 124.5,
+    "center": [
+      -7.375,
+      7.973,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "blade-8",
+          "blade-9",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle"
+        ],
+        "center": [
+          -7.375,
+          7.973,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1500,
+        "sign": 1
+      }
+    ],
+    "padIds": [
+      "pad-front-1",
+      "pad-back-1",
+      "pad-front-2",
+      "pad-back-2",
+      "pad-front-3",
+      "pad-back-3",
+      "pad-front-4",
+      "pad-back-4",
+      "na-avg2-lr"
+    ],
+    "fitHidden": [
+      "pad-back-1",
+      "pad-back-2",
+      "pad-back-3",
+      "pad-back-4",
+      "label-ppa",
+      "label-ppb",
+      "lead",
+      "pwm"
+    ],
+    "modules": {
+      "label": "出风侧减振件",
+      "default": "gasket",
+      "options": [
+        {
+          "id": "gasket",
+          "label": "NA-AVG2-LR 密封垫",
+          "ids": [
+            "na-avg2-lr"
+          ]
+        },
+        {
+          "id": "corners",
+          "label": "四角减振垫",
+          "ids": [
+            "pad-back-1",
+            "pad-back-2",
+            "pad-back-3",
+            "pad-back-4"
+          ]
+        }
+      ]
+    },
+    "pairedLabels": {
+      "default": [
+        "label"
+      ],
+      "PPA": [
+        "label-ppa"
+      ],
+      "PPB": [
+        "label-ppb"
+      ]
+    },
+    "exit": [
+      -38.725,
+      -62.127,
+      -10.52
+    ],
+    "exitAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exitGrade": "observed",
+    "wireLength": 200,
+    "extensionLength": 300,
+    "wireLengthNote": "原线 200 mm，零售随附 NA-EC1 延长 300 mm。出口由同版照片配准，重接处在框边外 0.2 mm。线径、直线段和弯曲半径为装机估值。",
+    "source": "https://www.noctua.at/en/products/nf-a14x25-g2-pwm/specifications",
+    "ratingSource": "https://cdn.noctua.at/media/56b5552c/Noctua%20NF-A14x25%20G2%20PWM%20Specification.pdf#page=4",
+    "amps": 0.19,
+    "ampBasis": "maximum",
+    "pins": 4,
+    "volts": 12,
+    "radius": 2.05,
+    "fromStraight": 4,
+    "toStraight": 7,
+    "minBendRadius": 9.5,
+    "bendGrade": "inferred",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  }
+}

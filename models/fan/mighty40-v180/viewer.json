@@ -1,0 +1,4608 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "hub"
+      },
+      {
+        "id": "hub-face"
+      },
+      {
+        "id": "frame"
+      },
+      {
+        "id": "bushes"
+      },
+      {
+        "id": "in-pad-1"
+      },
+      {
+        "id": "out-pad-1"
+      },
+      {
+        "id": "in-pad-2"
+      },
+      {
+        "id": "out-pad-2"
+      },
+      {
+        "id": "in-pad-3"
+      },
+      {
+        "id": "out-pad-3"
+      },
+      {
+        "id": "in-pad-4"
+      },
+      {
+        "id": "out-pad-4"
+      },
+      {
+        "id": "frame-emblem"
+      },
+      {
+        "id": "opposite-mark"
+      },
+      {
+        "id": "stays"
+      },
+      {
+        "id": "wire-stay"
+      },
+      {
+        "id": "tray"
+      },
+      {
+        "id": "back-face"
+      },
+      {
+        "id": "side-label"
+      },
+      {
+        "id": "steel-cup"
+      },
+      {
+        "id": "magnet"
+      },
+      {
+        "id": "balance"
+      },
+      {
+        "id": "spindle"
+      },
+      {
+        "id": "retainer"
+      },
+      {
+        "id": "bearing-front"
+      },
+      {
+        "id": "inner-front"
+      },
+      {
+        "id": "balls-front"
+      },
+      {
+        "id": "seal-front"
+      },
+      {
+        "id": "bearing-back"
+      },
+      {
+        "id": "inner-back"
+      },
+      {
+        "id": "balls-back"
+      },
+      {
+        "id": "seal-back"
+      },
+      {
+        "id": "bearing-seat"
+      },
+      {
+        "id": "preload"
+      },
+      {
+        "id": "laminations"
+      },
+      {
+        "id": "bobbins"
+      },
+      {
+        "id": "windings"
+      },
+      {
+        "id": "motor-board"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "hall"
+      },
+      {
+        "id": "passives"
+      },
+      {
+        "id": "solder-joints"
+      },
+      {
+        "id": "board-studs"
+      },
+      {
+        "id": "internal-leads"
+      },
+      {
+        "id": "main-lead"
+      },
+      {
+        "id": "split-lead"
+      },
+      {
+        "id": "pwm-plug"
+      },
+      {
+        "id": "chain-pin"
+      }
+    ],
+    "shots": {
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "direction": [
+            -0.288,
+            0.234,
+            1
+          ],
+          "yaw": 0,
+          "fit": 0.414,
+          "lit": [],
+          "hidden": [],
+          "center": [
+            59,
+            58.00001,
+            3.4
+          ]
+        }
+      },
+      "hub": {
+        "main": {
+          "view": "detail",
+          "target": "hub",
+          "frame": [
+            "hub"
+          ],
+          "direction": [
+            0.58,
+            -0.46,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.37,
+          "lit": [],
+          "hidden": [
+            "hub-face"
+          ]
+        }
+      },
+      "hub-face": {
+        "main": {
+          "view": "detail",
+          "target": "hub-face",
+          "frame": [
+            "hub-face"
+          ],
+          "direction": [
+            -0.12,
+            -0.1,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.44,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "frame": {
+        "main": {
+          "view": "detail",
+          "target": "frame",
+          "frame": [
+            "frame"
+          ],
+          "direction": [
+            -0.585,
+            -0.423,
+            0.91
+          ],
+          "yaw": 0,
+          "fit": 0.85,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "bushes": {
+        "main": {
+          "view": "detail",
+          "target": "bushes",
+          "frame": [
+            "bushes"
+          ],
+          "direction": [
+            -0.07,
+            -0.08,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.13,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub-face",
+            "hub"
+          ]
+        }
+      },
+      "in-pad-1": {
+        "main": {
+          "view": "detail",
+          "target": "in-pad-1",
+          "frame": [
+            "in-pad-1"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "out-pad-1": {
+        "main": {
+          "view": "detail",
+          "target": "out-pad-1",
+          "frame": [
+            "out-pad-1"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "in-pad-2": {
+        "main": {
+          "view": "detail",
+          "target": "in-pad-2",
+          "frame": [
+            "in-pad-2"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "out-pad-2": {
+        "main": {
+          "view": "detail",
+          "target": "out-pad-2",
+          "frame": [
+            "out-pad-2"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "in-pad-3": {
+        "main": {
+          "view": "detail",
+          "target": "in-pad-3",
+          "frame": [
+            "in-pad-3"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "out-pad-3": {
+        "main": {
+          "view": "detail",
+          "target": "out-pad-3",
+          "frame": [
+            "out-pad-3"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "in-pad-4": {
+        "main": {
+          "view": "detail",
+          "target": "in-pad-4",
+          "frame": [
+            "in-pad-4"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "out-pad-4": {
+        "main": {
+          "view": "detail",
+          "target": "out-pad-4",
+          "frame": [
+            "out-pad-4"
+          ],
+          "direction": [
+            0.18,
+            -0.19,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "frame-emblem": {
+        "main": {
+          "view": "detail",
+          "target": "frame-emblem",
+          "frame": [
+            "frame-emblem"
+          ],
+          "direction": [
+            -1,
+            0.085,
+            0.164
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "opposite-mark": {
+        "main": {
+          "view": "detail",
+          "target": "opposite-mark",
+          "frame": [
+            "opposite-mark"
+          ],
+          "direction": [
+            1,
+            0.084,
+            0.165
+          ],
+          "yaw": 0,
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "stays": {
+        "main": {
+          "view": "detail",
+          "target": "stays",
+          "frame": [
+            "stays"
+          ],
+          "direction": [
+            0.21,
+            -0.29,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.14,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "wire-stay": {
+        "main": {
+          "view": "detail",
+          "target": "wire-stay",
+          "frame": [
+            "wire-stay"
+          ],
+          "direction": [
+            0.11,
+            -0.27,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray": {
+        "main": {
+          "view": "detail",
+          "target": "tray",
+          "frame": [
+            "tray"
+          ],
+          "direction": [
+            0.14,
+            -0.25,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.41,
+          "lit": [],
+          "hidden": [
+            "back-face"
+          ]
+        }
+      },
+      "back-face": {
+        "main": {
+          "view": "detail",
+          "target": "back-face",
+          "frame": [
+            "back-face"
+          ],
+          "direction": [
+            -0.14,
+            -0.1,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.47,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "side-label": {
+        "main": {
+          "view": "detail",
+          "target": "side-label",
+          "frame": [
+            "side-label"
+          ],
+          "direction": [
+            0,
+            -1,
+            0.036
+          ],
+          "yaw": 0,
+          "fit": 1.46,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "steel-cup": {
+        "main": {
+          "view": "detail",
+          "target": "steel-cup",
+          "frame": [
+            "steel-cup"
+          ],
+          "direction": [
+            -0.51,
+            -0.39,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "magnet": {
+        "main": {
+          "view": "detail",
+          "target": "magnet",
+          "frame": [
+            "magnet"
+          ],
+          "direction": [
+            -0.21,
+            -0.31,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.56,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "balance": {
+        "main": {
+          "view": "detail",
+          "target": "balance",
+          "frame": [
+            "balance"
+          ],
+          "direction": [
+            -0.21,
+            -0.31,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.56,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "spindle": {
+        "main": {
+          "view": "detail",
+          "target": "spindle",
+          "frame": [
+            "spindle"
+          ],
+          "direction": [
+            0.56,
+            -0.99,
+            0.34
+          ],
+          "yaw": 0,
+          "fit": 1.5,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "retainer": {
+        "main": {
+          "view": "detail",
+          "target": "retainer",
+          "frame": [
+            "retainer"
+          ],
+          "direction": [
+            0.05,
+            -0.21,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.61,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "bearing-front": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-front",
+          "frame": [
+            "bearing-front"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "inner-front": {
+        "main": {
+          "view": "detail",
+          "target": "inner-front",
+          "frame": [
+            "inner-front"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "balls-front": {
+        "main": {
+          "view": "detail",
+          "target": "balls-front",
+          "frame": [
+            "balls-front"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "seal-front": {
+        "main": {
+          "view": "detail",
+          "target": "seal-front",
+          "frame": [
+            "seal-front"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.46,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "bearing-back": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-back",
+          "frame": [
+            "bearing-back"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "inner-back": {
+        "main": {
+          "view": "detail",
+          "target": "inner-back",
+          "frame": [
+            "inner-back"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "balls-back": {
+        "main": {
+          "view": "detail",
+          "target": "balls-back",
+          "frame": [
+            "balls-back"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.38,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "seal-back": {
+        "main": {
+          "view": "detail",
+          "target": "seal-back",
+          "frame": [
+            "seal-back"
+          ],
+          "direction": [
+            0.19,
+            -0.25,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.46,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "bearing-seat": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-seat",
+          "frame": [
+            "bearing-seat"
+          ],
+          "direction": [
+            0.71,
+            -0.65,
+            0.44
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "preload": {
+        "main": {
+          "view": "detail",
+          "target": "preload",
+          "frame": [
+            "preload"
+          ],
+          "direction": [
+            0.51,
+            -0.81,
+            0.23
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "laminations",
+            "bobbins",
+            "windings",
+            "motor-board",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "board-studs",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "laminations": {
+        "main": {
+          "view": "detail",
+          "target": "laminations",
+          "frame": [
+            "laminations"
+          ],
+          "direction": [
+            0.53,
+            -0.6,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "windings"
+          ]
+        }
+      },
+      "bobbins": {
+        "main": {
+          "view": "detail",
+          "target": "bobbins",
+          "frame": [
+            "bobbins"
+          ],
+          "direction": [
+            0.53,
+            -0.6,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "windings"
+          ]
+        }
+      },
+      "windings": {
+        "main": {
+          "view": "detail",
+          "target": "windings",
+          "frame": [
+            "windings"
+          ],
+          "direction": [
+            -0.48,
+            -0.49,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer"
+          ]
+        }
+      },
+      "motor-board": {
+        "main": {
+          "view": "detail",
+          "target": "motor-board",
+          "frame": [
+            "motor-board"
+          ],
+          "direction": [
+            0.16,
+            -0.45,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.32,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "back-face",
+            "stays",
+            "wire-stay",
+            "internal-leads",
+            "retainer",
+            "spindle"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.24,
+            -0.34,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.52,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "back-face",
+            "stays",
+            "wire-stay",
+            "internal-leads",
+            "retainer",
+            "spindle"
+          ]
+        }
+      },
+      "hall": {
+        "main": {
+          "view": "detail",
+          "target": "hall",
+          "frame": [
+            "hall"
+          ],
+          "direction": [
+            -0.23,
+            -0.37,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.49,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "passives": {
+        "main": {
+          "view": "detail",
+          "target": "passives",
+          "frame": [
+            "passives"
+          ],
+          "direction": [
+            0.24,
+            -0.34,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.52,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "back-face",
+            "stays",
+            "wire-stay",
+            "internal-leads",
+            "retainer",
+            "spindle"
+          ]
+        }
+      },
+      "solder-joints": {
+        "main": {
+          "view": "detail",
+          "target": "solder-joints",
+          "frame": [
+            "solder-joints"
+          ],
+          "direction": [
+            -0.14,
+            -0.32,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.36,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "back-face",
+            "stays",
+            "wire-stay",
+            "internal-leads",
+            "retainer",
+            "spindle"
+          ]
+        }
+      },
+      "board-studs": {
+        "main": {
+          "view": "detail",
+          "target": "board-studs",
+          "frame": [
+            "board-studs"
+          ],
+          "direction": [
+            0.41,
+            -0.72,
+            -0.92
+          ],
+          "yaw": 174,
+          "fit": 1.21,
+          "lit": [],
+          "hidden": [
+            "impeller",
+            "hub",
+            "hub-face",
+            "frame",
+            "bushes",
+            "in-pad-1",
+            "out-pad-1",
+            "in-pad-2",
+            "out-pad-2",
+            "in-pad-3",
+            "out-pad-3",
+            "in-pad-4",
+            "out-pad-4",
+            "frame-emblem",
+            "opposite-mark",
+            "stays",
+            "wire-stay",
+            "tray",
+            "back-face",
+            "side-label",
+            "steel-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "bearing-front",
+            "inner-front",
+            "balls-front",
+            "seal-front",
+            "bearing-back",
+            "inner-back",
+            "balls-back",
+            "seal-back",
+            "bearing-seat",
+            "preload",
+            "laminations",
+            "bobbins",
+            "windings",
+            "controller",
+            "hall",
+            "passives",
+            "solder-joints",
+            "internal-leads",
+            "main-lead",
+            "split-lead",
+            "pwm-plug",
+            "chain-pin"
+          ]
+        }
+      },
+      "internal-leads": {
+        "main": {
+          "view": "detail",
+          "target": "internal-leads",
+          "frame": [
+            "internal-leads"
+          ],
+          "direction": [
+            0.11,
+            -0.27,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "main-lead": {
+        "main": {
+          "view": "detail",
+          "target": "main-lead",
+          "frame": [
+            "main-lead"
+          ],
+          "direction": [
+            0.53,
+            -0.11,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.31,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "split-lead": {
+        "main": {
+          "view": "detail",
+          "target": "split-lead",
+          "frame": [
+            "split-lead"
+          ],
+          "direction": [
+            0.53,
+            -0.11,
+            -1
+          ],
+          "yaw": 174,
+          "fit": 1.31,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "pwm-plug": {
+        "main": {
+          "view": "detail",
+          "target": "pwm-plug",
+          "frame": [
+            "pwm-plug"
+          ],
+          "direction": [
+            0.4,
+            -1,
+            0.49
+          ],
+          "yaw": 0,
+          "fit": 1.53,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "chain-pin": {
+        "main": {
+          "view": "detail",
+          "target": "chain-pin",
+          "frame": [
+            "chain-pin"
+          ],
+          "direction": [
+            0.36,
+            1,
+            0.41
+          ],
+          "yaw": 0,
+          "fit": 1.48,
+          "lit": [],
+          "hidden": []
+        }
+      }
+    },
+    "pick": {
+      "impeller": "impeller",
+      "hub": "hub",
+      "hub-face": "hub-face",
+      "frame": "frame",
+      "bushes": "bushes",
+      "in-pad-1": "in-pad-1",
+      "out-pad-1": "out-pad-1",
+      "in-pad-2": "in-pad-2",
+      "out-pad-2": "out-pad-2",
+      "in-pad-3": "in-pad-3",
+      "out-pad-3": "out-pad-3",
+      "in-pad-4": "in-pad-4",
+      "out-pad-4": "out-pad-4",
+      "frame-emblem": "frame-emblem",
+      "opposite-mark": "opposite-mark",
+      "stays": "stays",
+      "wire-stay": "wire-stay",
+      "tray": "tray",
+      "back-face": "back-face",
+      "side-label": "side-label",
+      "steel-cup": "steel-cup",
+      "magnet": "magnet",
+      "balance": "balance",
+      "spindle": "spindle",
+      "retainer": "retainer",
+      "bearing-front": "bearing-front",
+      "inner-front": "inner-front",
+      "balls-front": "balls-front",
+      "seal-front": "seal-front",
+      "bearing-back": "bearing-back",
+      "inner-back": "inner-back",
+      "balls-back": "balls-back",
+      "seal-back": "seal-back",
+      "bearing-seat": "bearing-seat",
+      "preload": "preload",
+      "laminations": "laminations",
+      "bobbins": "bobbins",
+      "windings": "windings",
+      "motor-board": "motor-board",
+      "controller": "controller",
+      "hall": "hall",
+      "passives": "passives",
+      "solder-joints": "solder-joints",
+      "board-studs": "board-studs",
+      "internal-leads": "internal-leads",
+      "main-lead": "main-lead",
+      "split-lead": "split-lead",
+      "pwm-plug": "pwm-plug",
+      "chain-pin": "chain-pin"
+    },
+    "markers": [
+      {
+        "part": "impeller",
+        "owner": "impeller",
+        "origin": [
+          73.24766,
+          27.49526,
+          9.07512
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "hub-face",
+        "owner": "hub-face",
+        "origin": [
+          109.7,
+          94.00001,
+          17.669
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "in-pad-1",
+        "owner": "in-pad-1",
+        "origin": [
+          164.3,
+          5.20001,
+          20
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "back-face",
+        "owner": "back-face",
+        "origin": [
+          70.2,
+          86.00001,
+          -19.661
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "bearing-front",
+        "owner": "bearing-front",
+        "origin": [
+          96,
+          90.00001,
+          11.86
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "laminations",
+        "owner": "laminations",
+        "origin": [
+          103.32907,
+          107.06044,
+          6.13
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "windings",
+        "owner": "windings",
+        "origin": [
+          80.3218,
+          77.61248,
+          7.3
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "motor-board",
+        "owner": "motor-board",
+        "origin": [
+          66.09238,
+          97.3093,
+          -9.32
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.492,
+          -0.395,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          -0.156,
+          -0.16,
+          -1
+        ],
+        "yaw": 178
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.34,
+          -0.38,
+          1
+        ],
+        "hidden": [
+          "impeller",
+          "hub",
+          "hub-face",
+          "steel-cup",
+          "magnet",
+          "balance",
+          "spindle",
+          "retainer",
+          "in-pad-1",
+          "back-face"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          1,
+          -0.67,
+          0.61
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "七片 LCP 前掠叶",
+      "name": "七片 LCP 前掠叶",
+      "subtitle": "七片 LCP 前掠叶",
+      "title": "七片 LCP 前掠叶",
+      "description": "V180 七片独立叶尖。以风向标正照的多半径投影拟合两缘，再沿半径改变螺距和厚度。轴向截面、旋向和约 1 mm 顶隙按可见结构推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "hub",
+      "part": "hub",
+      "label": "杯形轮毂",
+      "name": "杯形轮毂",
+      "subtitle": "杯形轮毂",
+      "title": "杯形轮毂",
+      "description": "杯体外径根据同版正照约 58 mm。后方开口容纳导磁杯和永磁环，内腔尺寸为结构推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "hub-face",
+      "part": "hub-face",
+      "label": "叶轮中心徽标",
+      "name": "叶轮中心徽标",
+      "subtitle": "叶轮中心徽标",
+      "title": "叶轮中心徽标",
+      "description": "深灰圆形覆膜配银色轮廓和黑色字面。外缘与字标分开成形，随叶轮转动。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "frame",
+      "part": "frame",
+      "label": "PBT 双法兰框体",
+      "name": "PBT 双法兰框体",
+      "subtitle": "PBT 双法兰框体",
+      "title": "PBT 双法兰框体",
+      "description": "标称 180 × 180 × 40 mm。两面削角法兰围住收口式风道。各角的月牙形凹位留有底面，内侧加强筋连接孔肩。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "bushes",
+      "part": "bushes",
+      "label": "安装孔肩和定位台",
+      "name": "安装孔肩和定位台",
+      "subtitle": "安装孔肩和定位台",
+      "title": "安装孔肩和定位台",
+      "description": "四角孔距由 V180 正照标定，约 165 × 165 mm。孔径按右下方孔口约 4.4 mm。只用于 HAF II 500 原配位对照，未取得公差图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "in-pad-1",
+      "part": "in-pad-1",
+      "label": "右上进风侧角垫",
+      "name": "右上进风侧角垫",
+      "subtitle": "右上进风侧角垫",
+      "title": "右上进风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "out-pad-1",
+      "part": "out-pad-1",
+      "label": "右上排风侧角垫",
+      "name": "右上排风侧角垫",
+      "subtitle": "右上排风侧角垫",
+      "title": "右上排风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "in-pad-2",
+      "part": "in-pad-2",
+      "label": "左上进风侧角垫",
+      "name": "左上进风侧角垫",
+      "subtitle": "左上进风侧角垫",
+      "title": "左上进风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "out-pad-2",
+      "part": "out-pad-2",
+      "label": "左上排风侧角垫",
+      "name": "左上排风侧角垫",
+      "subtitle": "左上排风侧角垫",
+      "title": "左上排风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "in-pad-3",
+      "part": "in-pad-3",
+      "label": "左下进风侧角垫",
+      "name": "左下进风侧角垫",
+      "subtitle": "左下进风侧角垫",
+      "title": "左下进风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "out-pad-3",
+      "part": "out-pad-3",
+      "label": "左下排风侧角垫",
+      "name": "左下排风侧角垫",
+      "subtitle": "左下排风侧角垫",
+      "title": "左下排风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "in-pad-4",
+      "part": "in-pad-4",
+      "label": "右下进风侧角垫",
+      "name": "右下进风侧角垫",
+      "subtitle": "右下进风侧角垫",
+      "title": "右下进风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "out-pad-4",
+      "part": "out-pad-4",
+      "label": "右下排风侧角垫",
+      "name": "右下排风侧角垫",
+      "subtitle": "右下排风侧角垫",
+      "title": "右下排风侧角垫",
+      "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "frame-emblem",
+      "part": "frame-emblem",
+      "label": "框壁浮雕厂标",
+      "name": "框壁浮雕厂标",
+      "subtitle": "框壁浮雕厂标",
+      "title": "框壁浮雕厂标",
+      "description": "拆扇照片可见侧面标志。以原厂轮廓包覆圆筒壁，保留字腔及圆角。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "opposite-mark",
+      "part": "opposite-mark",
+      "label": "对侧框标",
+      "name": "对侧框标",
+      "subtitle": "对侧框标",
+      "title": "对侧框标",
+      "description": "另一侧的商标按可见侧和同族外框推定，未拍到该面完整特写。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "stays",
+      "part": "stays",
+      "label": "五根后支臂",
+      "name": "五根后支臂",
+      "subtitle": "五根后支臂",
+      "title": "五根后支臂",
+      "description": "与线槽臂共六根，沿转轴四周错开。斜臂偏心方向按背照校正，截面以圆鼻和渐缩尾部模拟。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "wire-stay",
+      "part": "wire-stay",
+      "label": "带槽宽支臂",
+      "name": "带槽宽支臂",
+      "subtitle": "带槽宽支臂",
+      "title": "带槽宽支臂",
+      "description": "机箱背照左上方可见四线槽。臂的朝向由四颗螺钉透视配准，卡扣细节及节距按同系列推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "tray",
+      "part": "tray",
+      "label": "固定侧电机座",
+      "name": "固定侧电机座",
+      "subtitle": "固定侧电机座",
+      "title": "固定侧电机座",
+      "description": "排风面中央装载轴承筒与驱动板的圆盘，内有引线窗口。内壁和定位止口为装配推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "base"
+    },
+    {
+      "id": "back-face",
+      "part": "back-face",
+      "label": "排风面固定徽标",
+      "name": "排风面固定徽标",
+      "subtitle": "排风面固定徽标",
+      "title": "排风面固定徽标",
+      "description": "透过蜂窝网可见圆形深色盖及酷冷至尊标志。固定侧标志与后架保持静止。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mark"
+    },
+    {
+      "id": "side-label",
+      "part": "side-label",
+      "label": "框下沿电气铭牌",
+      "name": "框下沿电气铭牌",
+      "subtitle": "框下沿电气铭牌",
+      "title": "框下沿电气铭牌",
+      "description": "按风向标 V180 样品重排。侧贴可辨 0-1370RPM、DC 12V、0.3A、FA18040L12BPAA。官网运行范围为 250–1370 rpm。未复制批次、二维码和证章中的微小字。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "steel-cup",
+      "part": "steel-cup",
+      "label": "导磁钢碗",
+      "name": "导磁钢碗",
+      "subtitle": "导磁钢碗",
+      "title": "导磁钢碗",
+      "description": "在 LCP 轮毂内包覆磁环，构成回磁路径。钢碗冲压曲面和过盈量依据外转子结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "magnet",
+      "part": "magnet",
+      "label": "环形永磁转子",
+      "name": "环形永磁转子",
+      "subtitle": "环形永磁转子",
+      "title": "环形永磁转子",
+      "description": "磁环内侧面对叠片齿靴，与钢碗同时转动。原机极数及磁材未知，未虚构磁极分割线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "balance",
+      "part": "balance",
+      "label": "转子配平胶示意",
+      "name": "转子配平胶示意",
+      "subtitle": "转子配平胶示意",
+      "title": "转子配平胶示意",
+      "description": "按大直径风扇常见配平方式在磁环口沿设置小块胶点。原机是否采用点胶和配重质量均未核实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "spindle",
+      "part": "spindle",
+      "label": "主轴及轴肩",
+      "name": "主轴及轴肩",
+      "subtitle": "主轴及轴肩",
+      "title": "主轴及轴肩",
+      "description": "两枚滚珠轴承由同一根轴穿过。轴径按 5 mm 级滚珠轴系示意，末端预留止退槽。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "retainer",
+      "part": "retainer",
+      "label": "止退卡簧",
+      "name": "止退卡簧",
+      "subtitle": "止退卡簧",
+      "title": "止退卡簧",
+      "description": "按滚珠轴系示意槽内止退片，随主轴转动。拆分时先沿后端释放。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "bearing-front",
+      "part": "bearing-front",
+      "label": "前轴承外圈",
+      "name": "前轴承外圈",
+      "subtitle": "前轴承外圈",
+      "title": "前轴承外圈",
+      "description": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "inner-front",
+      "part": "inner-front",
+      "label": "前轴承内圈",
+      "name": "前轴承内圈",
+      "subtitle": "前轴承内圈",
+      "title": "前轴承内圈",
+      "description": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "balls-front",
+      "part": "balls-front",
+      "label": "前轴承滚珠和保持架",
+      "name": "前轴承滚珠和保持架",
+      "subtitle": "前轴承滚珠和保持架",
+      "title": "前轴承滚珠和保持架",
+      "description": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "seal-front",
+      "part": "seal-front",
+      "label": "前轴承防尘盖",
+      "name": "前轴承防尘盖",
+      "subtitle": "前轴承防尘盖",
+      "title": "前轴承防尘盖",
+      "description": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "bearing-back",
+      "part": "bearing-back",
+      "label": "后轴承外圈",
+      "name": "后轴承外圈",
+      "subtitle": "后轴承外圈",
+      "title": "后轴承外圈",
+      "description": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "inner-back",
+      "part": "inner-back",
+      "label": "后轴承内圈",
+      "name": "后轴承内圈",
+      "subtitle": "后轴承内圈",
+      "title": "后轴承内圈",
+      "description": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "balls-back",
+      "part": "balls-back",
+      "label": "后轴承滚珠和保持架",
+      "name": "后轴承滚珠和保持架",
+      "subtitle": "后轴承滚珠和保持架",
+      "title": "后轴承滚珠和保持架",
+      "description": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "seal-back",
+      "part": "seal-back",
+      "label": "后轴承防尘盖",
+      "name": "后轴承防尘盖",
+      "subtitle": "后轴承防尘盖",
+      "title": "后轴承防尘盖",
+      "description": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "bearing-seat",
+      "part": "bearing-seat",
+      "label": "轴承定位套筒",
+      "name": "轴承定位套筒",
+      "subtitle": "轴承定位套筒",
+      "title": "轴承定位套筒",
+      "description": "从后盖中央承托两组轴承，内孔两端有肩部。套筒金属、定位台阶和实际公差未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "preload",
+      "part": "preload",
+      "label": "预压件示意",
+      "name": "预压件示意",
+      "subtitle": "预压件示意",
+      "title": "预压件示意",
+      "description": "按双滚珠外转子的一种轴向预压方案建模，包含压簧与垫圈。没有同版拆解可证实预压方式。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "laminations",
+      "part": "laminations",
+      "label": "六槽硅钢片叠层",
+      "name": "六槽硅钢片叠层",
+      "subtitle": "六槽硅钢片叠层",
+      "title": "六槽硅钢片叠层",
+      "description": "用六个齿靴和分离叠片示意磁路。槽数、相数、极数和叠厚没有 V180 拆解数据，不作为原厂参数。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "bobbins",
+      "part": "bobbins",
+      "label": "槽绝缘与绕线骨架",
+      "name": "槽绝缘与绕线骨架",
+      "subtitle": "槽绝缘与绕线骨架",
+      "title": "槽绝缘与绕线骨架",
+      "description": "绝缘壁和前后挡肩把绕组隔开，齿靴端保留通孔。按同类小型外转子推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "windings",
+      "part": "windings",
+      "label": "漆包铜线绕组",
+      "name": "漆包铜线绕组",
+      "subtitle": "漆包铜线绕组",
+      "title": "漆包铜线绕组",
+      "description": "每个齿周围的线包沿圆角矩形连续螺旋绕制。六组均有进出线与板上焊端，匝数和拓扑仅作示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "motor-board",
+      "part": "motor-board",
+      "label": "环形驱动板",
+      "name": "环形驱动板",
+      "subtitle": "环形驱动板",
+      "title": "环形驱动板",
+      "description": "按无刷风扇控制电路推定的环形板。设有套筒通孔、引线孔、铜过孔、固定柱和示意走线。没有原厂板图。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "board"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "无刷电机驱动器示意",
+      "name": "无刷电机驱动器示意",
+      "subtitle": "无刷电机驱动器示意",
+      "title": "无刷电机驱动器示意",
+      "description": "用 SOIC-8 封装示意板背控制器接收 PWM、换相并反馈转速。实装型号、引脚和字版没有同版拆解。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "hall",
+      "part": "hall",
+      "label": "霍尔检测示意",
+      "name": "霍尔检测示意",
+      "subtitle": "霍尔检测示意",
+      "title": "霍尔检测示意",
+      "description": "在磁环下方用 SOT-23 示意转子位置感测。量产机可能采用其他检测方式，元件位置和封装未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "passives",
+      "part": "passives",
+      "label": "电阻、电容和焊点",
+      "name": "电阻、电容和焊点",
+      "subtitle": "电阻、电容和焊点",
+      "title": "电阻、电容和焊点",
+      "description": "以 0603 阻容示意供电滤波、偏置和信号调理。元件数量和电气参数未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "solder-joints",
+      "part": "solder-joints",
+      "label": "电源引线焊端",
+      "name": "电源引线焊端",
+      "subtitle": "电源引线焊端",
+      "title": "电源引线焊端",
+      "description": "四个通孔落在理线槽后方。孔与焊锡按四线接口示意，线序未核实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "board-studs",
+      "part": "board-studs",
+      "label": "驱动板支柱",
+      "name": "驱动板支柱",
+      "subtitle": "驱动板支柱",
+      "title": "驱动板支柱",
+      "description": "三处绝缘柱与板孔相配，保持板背器件与底盘之间的安装空间。数量按内部结构推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "base"
+    },
+    {
+      "id": "internal-leads",
+      "part": "internal-leads",
+      "label": "线槽内四根引线",
+      "name": "线槽内四根引线",
+      "subtitle": "线槽内四根引线",
+      "title": "线槽内四根引线",
+      "description": "从机外看，四根并列线从电机座向左上角引出。线槽与压扣相配，靠近焊点处的路径是推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "main-lead",
+      "part": "main-lead",
+      "label": "编织调速线",
+      "name": "编织调速线",
+      "subtitle": "编织调速线",
+      "title": "编织调速线",
+      "description": "拆机照片中的长段覆黑色编织层，两端露出扁平绝缘线。示意理线后的姿态，未按外露段推算线材总长。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "split-lead",
+      "part": "split-lead",
+      "label": "扁线短尾与分支",
+      "name": "扁线短尾与分支",
+      "subtitle": "扁线短尾与分支",
+      "title": "扁线短尾与分支",
+      "description": "拆扇近照显示四线短尾贴近护套端，另一侧延伸至编织段。分线点、配线顺序和热缩位置为推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "pwm-plug",
+      "part": "pwm-plug",
+      "label": "4 针 PWM 母头",
+      "name": "4 针 PWM 母头",
+      "subtitle": "4 针 PWM 母头",
+      "title": "4 针 PWM 母头",
+      "description": "后部风扇通过独立四针 PWM 线接入原配集线器。线端按公件的四个压接簧片和偏置导向筋建模，孔中心节距 2.54 mm。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "chain-pin",
+      "part": "chain-pin",
+      "label": "短尾护套针座",
+      "name": "短尾护套针座",
+      "subtitle": "短尾护套针座",
+      "title": "短尾护套针座",
+      "description": "按 V180 拆机照可见护套和配合母头建模。公件保留 1、2、4 号位，转速反馈位按常见串联接法留空。实装针位未核实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    }
+  ],
+  "data": {
+    "id": "mighty40-v180",
+    "hash": "v-9d4d6e3d271b4d",
+    "assetId": "v-9d4d6e3d271b4d",
+    "dimensions": {
+      "width": 198.92384,
+      "height": 180.00001,
+      "depth": 40
+    },
+    "triangles": 739000,
+    "components": [
+      {
+        "id": "impeller",
+        "label": "七片 LCP 前掠叶",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "V180 七片独立叶尖。以风向标正照的多半径投影拟合两缘，再沿半径改变螺距和厚度。轴向截面、旋向和约 1 mm 顶隙按可见结构推定。",
+        "explode": [
+          0,
+          0,
+          148
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          89.44194,
+          89.85375,
+          2.06803
+        ],
+        "size": [
+          170.77446,
+          171.60317,
+          28.54072
+        ]
+      },
+      {
+        "id": "hub",
+        "label": "杯形轮毂",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "杯体外径根据同版正照约 58 mm。后方开口容纳导磁杯和永磁环，内腔尺寸为结构推定。",
+        "explode": [
+          0,
+          0,
+          148
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90,
+          90.00001,
+          2.655
+        ],
+        "size": [
+          58.32,
+          58.32,
+          30.25
+        ]
+      },
+      {
+        "id": "hub-face",
+        "label": "叶轮中心徽标",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "深灰圆形覆膜配银色轮廓和黑色字面。外缘与字标分开成形，随叶轮转动。",
+        "explode": [
+          0,
+          0,
+          169
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90,
+          90.00001,
+          17.603
+        ],
+        "size": [
+          52.82,
+          52.82,
+          0.22
+        ]
+      },
+      {
+        "id": "frame",
+        "label": "PBT 双法兰框体",
+        "kind": "frame",
+        "grade": "verified",
+        "detail": "标称 180 × 180 × 40 mm。两面削角法兰围住收口式风道。各角的月牙形凹位留有底面，内侧加强筋连接孔肩。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          90,
+          90.00001,
+          0.02
+        ],
+        "size": [
+          180.00001,
+          180.00001,
+          37.64
+        ]
+      },
+      {
+        "id": "bushes",
+        "label": "安装孔肩和定位台",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "四角孔距由 V180 正照标定，约 165 × 165 mm。孔径按右下方孔口约 4.4 mm。只用于 HAF II 500 原配位对照，未取得公差图。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90,
+          90.00001,
+          0
+        ],
+        "size": [
+          173.66001,
+          173.66001,
+          39.39
+        ]
+      },
+      {
+        "id": "in-pad-1",
+        "label": "右上进风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          25
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          162.23306,
+          17.76695,
+          19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "out-pad-1",
+        "label": "右上排风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          -27
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          162.23306,
+          17.76695,
+          -19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "in-pad-2",
+        "label": "左上进风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          25
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          17.76695,
+          17.76695,
+          19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "out-pad-2",
+        "label": "左上排风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          -27
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          17.76695,
+          17.76695,
+          -19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "in-pad-3",
+        "label": "左下进风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          25
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          17.76695,
+          162.23306,
+          19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "out-pad-3",
+        "label": "左下排风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          -27
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          17.76695,
+          162.23306,
+          -19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "in-pad-4",
+        "label": "右下进风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          25
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          162.23306,
+          162.23306,
+          19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "out-pad-4",
+        "label": "右下排风侧角垫",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "explode": [
+          0,
+          0,
+          -27
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          162.23306,
+          162.23306,
+          -19.396
+        ],
+        "size": [
+          32.08989,
+          32.08989,
+          1.208
+        ]
+      },
+      {
+        "id": "frame-emblem",
+        "label": "框壁浮雕厂标",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "拆扇照片可见侧面标志。以原厂轮廓包覆圆筒壁，保留字腔及圆角。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          0.38799,
+          90.00025,
+          0
+        ],
+        "size": [
+          0.59795,
+          15.84599,
+          20.05
+        ]
+      },
+      {
+        "id": "opposite-mark",
+        "label": "对侧框标",
+        "kind": "mark",
+        "grade": "inferred",
+        "detail": "另一侧的商标按可见侧和同族外框推定，未拍到该面完整特写。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          179.61202,
+          90.00025,
+          0
+        ],
+        "size": [
+          0.59795,
+          15.84599,
+          20.05
+        ]
+      },
+      {
+        "id": "stays",
+        "label": "五根后支臂",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "与线槽臂共六根，沿转轴四周错开。斜臂偏心方向按背照校正，截面以圆鼻和渐缩尾部模拟。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          86.18258,
+          90.00001,
+          -17.035
+        ],
+        "size": [
+          153.79639,
+          176.11268,
+          5.112
+        ]
+      },
+      {
+        "id": "wire-stay",
+        "label": "带槽宽支臂",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "机箱背照左上方可见四线槽。臂的朝向由四颗螺钉透视配准，卡扣细节及节距按同系列推定。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          143.35941,
+          60.94971,
+          -17.091
+        ],
+        "size": [
+          73.01248,
+          27.34732,
+          4.842
+        ]
+      },
+      {
+        "id": "tray",
+        "label": "固定侧电机座",
+        "kind": "base",
+        "grade": "observed",
+        "detail": "排风面中央装载轴承筒与驱动板的圆盘，内有引线窗口。内壁和定位止口为装配推定。",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          90,
+          90.00001,
+          -17.025
+        ],
+        "size": [
+          58.25404,
+          58.25404,
+          5.31
+        ]
+      },
+      {
+        "id": "back-face",
+        "label": "排风面固定徽标",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "透过蜂窝网可见圆形深色盖及酷冷至尊标志。固定侧标志与后架保持静止。",
+        "explode": [
+          0,
+          0,
+          -64
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          90,
+          90.00001,
+          -19.595
+        ],
+        "size": [
+          52.84,
+          52.84,
+          0.22
+        ]
+      },
+      {
+        "id": "side-label",
+        "label": "框下沿电气铭牌",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "按风向标 V180 样品重排。侧贴可辨 0-1370RPM、DC 12V、0.3A、FA18040L12BPAA。官网运行范围为 250–1370 rpm。未复制批次、二维码和证章中的微小字。",
+        "explode": [
+          0,
+          -15,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90,
+          177.54513,
+          0
+        ],
+        "size": [
+          55.622,
+          4.54775,
+          27.9
+        ]
+      },
+      {
+        "id": "steel-cup",
+        "label": "导磁钢碗",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "在 LCP 轮毂内包覆磁环，构成回磁路径。钢碗冲压曲面和过盈量依据外转子结构示意。",
+        "explode": [
+          0,
+          0,
+          119
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          3.17
+        ],
+        "size": [
+          53.854,
+          53.854,
+          23.24
+        ]
+      },
+      {
+        "id": "magnet",
+        "label": "环形永磁转子",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "磁环内侧面对叠片齿靴，与钢碗同时转动。原机极数及磁材未知，未虚构磁极分割线。",
+        "explode": [
+          0,
+          0,
+          97
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          2.275
+        ],
+        "size": [
+          51.496,
+          51.496,
+          19.07
+        ]
+      },
+      {
+        "id": "balance",
+        "label": "转子配平胶示意",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按大直径风扇常见配平方式在磁环口沿设置小块胶点。原机是否采用点胶和配重质量均未核实。",
+        "explode": [
+          0,
+          0,
+          97
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          68.90412,
+          77.08027,
+          -7.47
+        ],
+        "size": [
+          3.35353,
+          4.70603,
+          0.5345
+        ]
+      },
+      {
+        "id": "spindle",
+        "label": "主轴及轴肩",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "两枚滚珠轴承由同一根轴穿过。轴径按 5 mm 级滚珠轴系示意，末端预留止退槽。",
+        "explode": [
+          0,
+          0,
+          74
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          0.26
+        ],
+        "size": [
+          11.08,
+          11.08,
+          31.54
+        ]
+      },
+      {
+        "id": "retainer",
+        "label": "止退卡簧",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "按滚珠轴系示意槽内止退片，随主轴转动。拆分时先沿后端释放。",
+        "explode": [
+          0,
+          0,
+          -40
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          89.65979,
+          90.00001,
+          -14.445
+        ],
+        "size": [
+          7.27957,
+          7.95302,
+          0.53
+        ]
+      },
+      {
+        "id": "bearing-front",
+        "label": "前轴承外圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+        "explode": [
+          0,
+          0,
+          41
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          9.48
+        ],
+        "size": [
+          12.96,
+          12.96,
+          4.76
+        ]
+      },
+      {
+        "id": "inner-front",
+        "label": "前轴承内圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+        "explode": [
+          0,
+          0,
+          41
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          9.48
+        ],
+        "size": [
+          7.36,
+          7.36,
+          4.76
+        ]
+      },
+      {
+        "id": "balls-front",
+        "label": "前轴承滚珠和保持架",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+        "explode": [
+          0,
+          0,
+          41
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          9.35152
+        ],
+        "size": [
+          10.81611,
+          11.02772,
+          2.26305
+        ]
+      },
+      {
+        "id": "seal-front",
+        "label": "前轴承防尘盖",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+        "explode": [
+          0,
+          0,
+          52
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          11.4985
+        ],
+        "size": [
+          10.808,
+          10.79712,
+          0.329
+        ]
+      },
+      {
+        "id": "bearing-back",
+        "label": "后轴承外圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -11.05
+        ],
+        "size": [
+          12.96,
+          12.96,
+          4.76
+        ]
+      },
+      {
+        "id": "inner-back",
+        "label": "后轴承内圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -11.05
+        ],
+        "size": [
+          7.36,
+          7.36,
+          4.76
+        ]
+      },
+      {
+        "id": "balls-back",
+        "label": "后轴承滚珠和保持架",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -11.17848
+        ],
+        "size": [
+          10.81611,
+          11.02772,
+          2.26305
+        ]
+      },
+      {
+        "id": "seal-back",
+        "label": "后轴承防尘盖",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+        "explode": [
+          0,
+          0,
+          -42
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -13.0685
+        ],
+        "size": [
+          10.808,
+          10.79712,
+          0.329
+        ]
+      },
+      {
+        "id": "bearing-seat",
+        "label": "轴承定位套筒",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "从后盖中央承托两组轴承，内孔两端有肩部。套筒金属、定位台阶和实际公差未确认。",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -2.165
+        ],
+        "size": [
+          14.78,
+          14.77014,
+          28.25
+        ]
+      },
+      {
+        "id": "preload",
+        "label": "预压件示意",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "按双滚珠外转子的一种轴向预压方案建模，包含压簧与垫圈。没有同版拆解可证实预压方式。",
+        "explode": [
+          0,
+          0,
+          2
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -5.188
+        ],
+        "size": [
+          8.1,
+          8.1,
+          6.836
+        ]
+      },
+      {
+        "id": "laminations",
+        "label": "六槽硅钢片叠层",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "用六个齿靴和分离叠片示意磁路。槽数、相数、极数和叠厚没有 V180 拆解数据，不作为原厂参数。",
+        "explode": [
+          0,
+          0,
+          21
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          2.04
+        ],
+        "size": [
+          46.30792,
+          46.30968,
+          8.166
+        ]
+      },
+      {
+        "id": "bobbins",
+        "label": "槽绝缘与绕线骨架",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "绝缘壁和前后挡肩把绕组隔开，齿靴端保留通孔。按同类小型外转子推定。",
+        "explode": [
+          0,
+          0,
+          21
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          2.04
+        ],
+        "size": [
+          38.83349,
+          38.44057,
+          12.3
+        ]
+      },
+      {
+        "id": "windings",
+        "label": "漆包铜线绕组",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "每个齿周围的线包沿圆角矩形连续螺旋绕制。六组均有进出线与板上焊端，匝数和拓扑仅作示意。",
+        "explode": [
+          0,
+          0,
+          21
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -1.00698
+        ],
+        "size": [
+          37.90475,
+          37.04734,
+          17.03632
+        ]
+      },
+      {
+        "id": "motor-board",
+        "label": "环形驱动板",
+        "kind": "board",
+        "grade": "inferred",
+        "detail": "按无刷风扇控制电路推定的环形板。设有套筒通孔、引线孔、铜过孔、固定柱和示意走线。没有原厂板图。",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          90.00001,
+          -9.959
+        ],
+        "size": [
+          53.64202,
+          53.63085,
+          1.394
+        ]
+      },
+      {
+        "id": "controller",
+        "label": "无刷电机驱动器示意",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "用 SOIC-8 封装示意板背控制器接收 PWM、换相并反馈转速。实装型号、引脚和字版没有同版拆解。",
+        "explode": [
+          0,
+          0,
+          -21
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          75,
+          90.00001,
+          -11.49275
+        ],
+        "size": [
+          6.576,
+          4.9,
+          1.8285
+        ]
+      },
+      {
+        "id": "hall",
+        "label": "霍尔检测示意",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "在磁环下方用 SOT-23 示意转子位置感测。量产机可能采用其他检测方式，元件位置和封装未确认。",
+        "explode": [
+          0,
+          0,
+          -5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90,
+          66.05,
+          -8.69525
+        ],
+        "size": [
+          2.875,
+          3,
+          1.2665
+        ]
+      },
+      {
+        "id": "passives",
+        "label": "电阻、电容和焊点",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "以 0603 阻容示意供电滤波、偏置和信号调理。元件数量和电气参数未实测。",
+        "explode": [
+          0,
+          0,
+          -18
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          88.70168,
+          88.39266,
+          -11.00625
+        ],
+        "size": [
+          35.52919,
+          36.75469,
+          0.8575
+        ]
+      },
+      {
+        "id": "solder-joints",
+        "label": "电源引线焊端",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "四个通孔落在理线槽后方。孔与焊锡按四线接口示意，线序未核实。",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          103.85305,
+          71.53541,
+          -10.25537
+        ],
+        "size": [
+          2.15539,
+          4.8957,
+          2.15073
+        ]
+      },
+      {
+        "id": "board-studs",
+        "label": "驱动板支柱",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "三处绝缘柱与板孔相配，保持板背器件与底盘之间的安装空间。数量按内部结构推定。",
+        "explode": [
+          0,
+          0,
+          -23
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          94.86906,
+          90.44793,
+          -12.785
+        ],
+        "size": [
+          40.35541,
+          44.55869,
+          7.15
+        ]
+      },
+      {
+        "id": "internal-leads",
+        "label": "线槽内四根引线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "从机外看，四根并列线从电机座向左上角引出。线槽与压扣相配，靠近焊点处的路径是推定。",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          141.3802,
+          61.42509,
+          -14.27855
+        ],
+        "size": [
+          77.23711,
+          25.10324,
+          7.39723
+        ]
+      },
+      {
+        "id": "main-lead",
+        "label": "编织调速线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "拆机照片中的长段覆黑色编织层，两端露出扁平绝缘线。示意理线后的姿态，未按外露段推算线材总长。",
+        "explode": [
+          12,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.46614,
+          94.68121,
+          -12.59313
+        ],
+        "size": [
+          10.9154,
+          107.8976,
+          7.97923
+        ]
+      },
+      {
+        "id": "split-lead",
+        "label": "扁线短尾与分支",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "拆扇近照显示四线短尾贴近护套端，另一侧延伸至编织段。分线点、配线顺序和热缩位置为推定。",
+        "explode": [
+          12,
+          0,
+          -31
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          187.9723,
+          40.23822,
+          -14.44726
+        ],
+        "size": [
+          16.09468,
+          27.33937,
+          6.97802
+        ]
+      },
+      {
+        "id": "pwm-plug",
+        "label": "4 针 PWM 母头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "后部风扇通过独立四针 PWM 线接入原配集线器。线端按公件的四个压接簧片和偏置导向筋建模，孔中心节距 2.54 mm。",
+        "explode": [
+          12,
+          -16,
+          -31
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          192.35,
+          153.45001,
+          -10.6
+        ],
+        "size": [
+          10.8,
+          12.7,
+          5.822
+        ]
+      },
+      {
+        "id": "chain-pin",
+        "label": "短尾护套针座",
+        "kind": "connector",
+        "grade": "inferred",
+        "detail": "按 V180 拆机照可见护套和配合母头建模。公件保留 1、2、4 号位，转速反馈位按常见串联接法留空。实装针位未核实。",
+        "explode": [
+          12,
+          17,
+          -31
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          191.63,
+          19.78001,
+          -11.23
+        ],
+        "size": [
+          12.312,
+          14.67,
+          8.026
+        ]
+      }
+    ],
+    "skill": {
+      "category": "fan",
+      "scopeNote": "HAF II 500 黑色原配后排风扇，标称 180 × 180 × 40 mm。约 165 mm 专用孔距是照片换算值，不能作为开孔图。叶尖约 1 mm、轴向截面和进风侧逆时针旋转按外形推定。厂商确认双滚珠，内部轴系、磁路、六槽线包和电路为同类结构示意。端子分支接法和线长未核实，铭牌未移植二维码及批次。",
+      "hide": [
+        "impeller",
+        "hub",
+        "hub-face",
+        "steel-cup",
+        "magnet",
+        "balance",
+        "spindle",
+        "retainer",
+        "in-pad-1",
+        "back-face"
+      ],
+      "port": [
+        0,
+        -1,
+        0.09
+      ],
+      "focus": [
+        "windings",
+        "laminations",
+        "bearing-front",
+        "motor-board"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "impeller",
+      "hub",
+      "hub-face",
+      "steel-cup",
+      "magnet",
+      "balance",
+      "spindle",
+      "retainer",
+      "inner-front",
+      "inner-back"
+    ],
+    "shafts": {
+      "impeller": [
+        90,
+        90.000005
+      ],
+      "hub": [
+        90,
+        90.000005
+      ],
+      "hub-face": [
+        90,
+        90.000005
+      ],
+      "steel-cup": [
+        90,
+        90.000005
+      ],
+      "magnet": [
+        90,
+        90.000005
+      ],
+      "balance": [
+        90,
+        90.000005
+      ],
+      "spindle": [
+        90,
+        90.000005
+      ],
+      "retainer": [
+        90,
+        90.000005
+      ],
+      "inner-front": [
+        90,
+        90.000005
+      ],
+      "inner-back": [
+        90,
+        90.000005
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "hub",
+          "hub-face",
+          "steel-cup",
+          "magnet",
+          "balance",
+          "spindle",
+          "retainer",
+          "inner-front",
+          "inner-back"
+        ],
+        "center": [
+          -9.46192,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1370,
+        "sign": 1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "mighty40-v180",
+    "sku": "Mighty40 V180",
+    "category": "fan",
+    "rev": "1.0.0",
+    "hash": "v-9d4d6e3d271b4d",
+    "areas": [
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "七片 LCP 前掠叶",
+        "name": "七片 LCP 前掠叶",
+        "subtitle": "七片 LCP 前掠叶",
+        "title": "七片 LCP 前掠叶",
+        "description": "V180 七片独立叶尖。以风向标正照的多半径投影拟合两缘，再沿半径改变螺距和厚度。轴向截面、旋向和约 1 mm 顶隙按可见结构推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "hub",
+        "part": "hub",
+        "label": "杯形轮毂",
+        "name": "杯形轮毂",
+        "subtitle": "杯形轮毂",
+        "title": "杯形轮毂",
+        "description": "杯体外径根据同版正照约 58 mm。后方开口容纳导磁杯和永磁环，内腔尺寸为结构推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "hub-face",
+        "part": "hub-face",
+        "label": "叶轮中心徽标",
+        "name": "叶轮中心徽标",
+        "subtitle": "叶轮中心徽标",
+        "title": "叶轮中心徽标",
+        "description": "深灰圆形覆膜配银色轮廓和黑色字面。外缘与字标分开成形，随叶轮转动。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "frame",
+        "part": "frame",
+        "label": "PBT 双法兰框体",
+        "name": "PBT 双法兰框体",
+        "subtitle": "PBT 双法兰框体",
+        "title": "PBT 双法兰框体",
+        "description": "标称 180 × 180 × 40 mm。两面削角法兰围住收口式风道。各角的月牙形凹位留有底面，内侧加强筋连接孔肩。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "bushes",
+        "part": "bushes",
+        "label": "安装孔肩和定位台",
+        "name": "安装孔肩和定位台",
+        "subtitle": "安装孔肩和定位台",
+        "title": "安装孔肩和定位台",
+        "description": "四角孔距由 V180 正照标定，约 165 × 165 mm。孔径按右下方孔口约 4.4 mm。只用于 HAF II 500 原配位对照，未取得公差图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "in-pad-1",
+        "part": "in-pad-1",
+        "label": "右上进风侧角垫",
+        "name": "右上进风侧角垫",
+        "subtitle": "右上进风侧角垫",
+        "title": "右上进风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "out-pad-1",
+        "part": "out-pad-1",
+        "label": "右上排风侧角垫",
+        "name": "右上排风侧角垫",
+        "subtitle": "右上排风侧角垫",
+        "title": "右上排风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "in-pad-2",
+        "part": "in-pad-2",
+        "label": "左上进风侧角垫",
+        "name": "左上进风侧角垫",
+        "subtitle": "左上进风侧角垫",
+        "title": "左上进风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "out-pad-2",
+        "part": "out-pad-2",
+        "label": "左上排风侧角垫",
+        "name": "左上排风侧角垫",
+        "subtitle": "左上排风侧角垫",
+        "title": "左上排风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "in-pad-3",
+        "part": "in-pad-3",
+        "label": "左下进风侧角垫",
+        "name": "左下进风侧角垫",
+        "subtitle": "左下进风侧角垫",
+        "title": "左下进风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "out-pad-3",
+        "part": "out-pad-3",
+        "label": "左下排风侧角垫",
+        "name": "左下排风侧角垫",
+        "subtitle": "左下排风侧角垫",
+        "title": "左下排风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "in-pad-4",
+        "part": "in-pad-4",
+        "label": "右下进风侧角垫",
+        "name": "右下进风侧角垫",
+        "subtitle": "右下进风侧角垫",
+        "title": "右下进风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "out-pad-4",
+        "part": "out-pad-4",
+        "label": "右下排风侧角垫",
+        "name": "右下排风侧角垫",
+        "subtitle": "右下排风侧角垫",
+        "title": "右下排风侧角垫",
+        "description": "扇框角部有独立三角垫。内缘避让月牙凹槽，外缘贴合切角，环孔避开硬质安装肩。胶种与硬度未知。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "frame-emblem",
+        "part": "frame-emblem",
+        "label": "框壁浮雕厂标",
+        "name": "框壁浮雕厂标",
+        "subtitle": "框壁浮雕厂标",
+        "title": "框壁浮雕厂标",
+        "description": "拆扇照片可见侧面标志。以原厂轮廓包覆圆筒壁，保留字腔及圆角。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "opposite-mark",
+        "part": "opposite-mark",
+        "label": "对侧框标",
+        "name": "对侧框标",
+        "subtitle": "对侧框标",
+        "title": "对侧框标",
+        "description": "另一侧的商标按可见侧和同族外框推定，未拍到该面完整特写。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "stays",
+        "part": "stays",
+        "label": "五根后支臂",
+        "name": "五根后支臂",
+        "subtitle": "五根后支臂",
+        "title": "五根后支臂",
+        "description": "与线槽臂共六根，沿转轴四周错开。斜臂偏心方向按背照校正，截面以圆鼻和渐缩尾部模拟。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "wire-stay",
+        "part": "wire-stay",
+        "label": "带槽宽支臂",
+        "name": "带槽宽支臂",
+        "subtitle": "带槽宽支臂",
+        "title": "带槽宽支臂",
+        "description": "机箱背照左上方可见四线槽。臂的朝向由四颗螺钉透视配准，卡扣细节及节距按同系列推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "tray",
+        "part": "tray",
+        "label": "固定侧电机座",
+        "name": "固定侧电机座",
+        "subtitle": "固定侧电机座",
+        "title": "固定侧电机座",
+        "description": "排风面中央装载轴承筒与驱动板的圆盘，内有引线窗口。内壁和定位止口为装配推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "base"
+      },
+      {
+        "id": "back-face",
+        "part": "back-face",
+        "label": "排风面固定徽标",
+        "name": "排风面固定徽标",
+        "subtitle": "排风面固定徽标",
+        "title": "排风面固定徽标",
+        "description": "透过蜂窝网可见圆形深色盖及酷冷至尊标志。固定侧标志与后架保持静止。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mark"
+      },
+      {
+        "id": "side-label",
+        "part": "side-label",
+        "label": "框下沿电气铭牌",
+        "name": "框下沿电气铭牌",
+        "subtitle": "框下沿电气铭牌",
+        "title": "框下沿电气铭牌",
+        "description": "按风向标 V180 样品重排。侧贴可辨 0-1370RPM、DC 12V、0.3A、FA18040L12BPAA。官网运行范围为 250–1370 rpm。未复制批次、二维码和证章中的微小字。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "steel-cup",
+        "part": "steel-cup",
+        "label": "导磁钢碗",
+        "name": "导磁钢碗",
+        "subtitle": "导磁钢碗",
+        "title": "导磁钢碗",
+        "description": "在 LCP 轮毂内包覆磁环，构成回磁路径。钢碗冲压曲面和过盈量依据外转子结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "magnet",
+        "part": "magnet",
+        "label": "环形永磁转子",
+        "name": "环形永磁转子",
+        "subtitle": "环形永磁转子",
+        "title": "环形永磁转子",
+        "description": "磁环内侧面对叠片齿靴，与钢碗同时转动。原机极数及磁材未知，未虚构磁极分割线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "balance",
+        "part": "balance",
+        "label": "转子配平胶示意",
+        "name": "转子配平胶示意",
+        "subtitle": "转子配平胶示意",
+        "title": "转子配平胶示意",
+        "description": "按大直径风扇常见配平方式在磁环口沿设置小块胶点。原机是否采用点胶和配重质量均未核实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "spindle",
+        "part": "spindle",
+        "label": "主轴及轴肩",
+        "name": "主轴及轴肩",
+        "subtitle": "主轴及轴肩",
+        "title": "主轴及轴肩",
+        "description": "两枚滚珠轴承由同一根轴穿过。轴径按 5 mm 级滚珠轴系示意，末端预留止退槽。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "retainer",
+        "part": "retainer",
+        "label": "止退卡簧",
+        "name": "止退卡簧",
+        "subtitle": "止退卡簧",
+        "title": "止退卡簧",
+        "description": "按滚珠轴系示意槽内止退片，随主轴转动。拆分时先沿后端释放。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "bearing-front",
+        "part": "bearing-front",
+        "label": "前轴承外圈",
+        "name": "前轴承外圈",
+        "subtitle": "前轴承外圈",
+        "title": "前轴承外圈",
+        "description": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "inner-front",
+        "part": "inner-front",
+        "label": "前轴承内圈",
+        "name": "前轴承内圈",
+        "subtitle": "前轴承内圈",
+        "title": "前轴承内圈",
+        "description": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "balls-front",
+        "part": "balls-front",
+        "label": "前轴承滚珠和保持架",
+        "name": "前轴承滚珠和保持架",
+        "subtitle": "前轴承滚珠和保持架",
+        "title": "前轴承滚珠和保持架",
+        "description": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "seal-front",
+        "part": "seal-front",
+        "label": "前轴承防尘盖",
+        "name": "前轴承防尘盖",
+        "subtitle": "前轴承防尘盖",
+        "title": "前轴承防尘盖",
+        "description": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "bearing-back",
+        "part": "bearing-back",
+        "label": "后轴承外圈",
+        "name": "后轴承外圈",
+        "subtitle": "后轴承外圈",
+        "title": "后轴承外圈",
+        "description": "厂商确认双滚珠轴承。模型以两组内外滚道示意径向定位，圈径、沟形、轴向间距未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "inner-back",
+        "part": "inner-back",
+        "label": "后轴承内圈",
+        "name": "后轴承内圈",
+        "subtitle": "后轴承内圈",
+        "title": "后轴承内圈",
+        "description": "滚道内侧套圈与主轴同轴旋转。按双滚珠的常见配合推定挡边和口沿。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "balls-back",
+        "part": "balls-back",
+        "label": "后轴承滚珠和保持架",
+        "name": "后轴承滚珠和保持架",
+        "subtitle": "后轴承滚珠和保持架",
+        "title": "后轴承滚珠和保持架",
+        "description": "各钢珠位于两条同心滚道之间。数量、球径与隔离兜孔按小型深沟球轴承推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "seal-back",
+        "part": "seal-back",
+        "label": "后轴承防尘盖",
+        "name": "后轴承防尘盖",
+        "subtitle": "后轴承防尘盖",
+        "title": "后轴承防尘盖",
+        "description": "同类金属盖片与内外止口示意。展开或查看滚珠特写时可观察下方滚道。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "bearing-seat",
+        "part": "bearing-seat",
+        "label": "轴承定位套筒",
+        "name": "轴承定位套筒",
+        "subtitle": "轴承定位套筒",
+        "title": "轴承定位套筒",
+        "description": "从后盖中央承托两组轴承，内孔两端有肩部。套筒金属、定位台阶和实际公差未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "preload",
+        "part": "preload",
+        "label": "预压件示意",
+        "name": "预压件示意",
+        "subtitle": "预压件示意",
+        "title": "预压件示意",
+        "description": "按双滚珠外转子的一种轴向预压方案建模，包含压簧与垫圈。没有同版拆解可证实预压方式。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "laminations",
+        "part": "laminations",
+        "label": "六槽硅钢片叠层",
+        "name": "六槽硅钢片叠层",
+        "subtitle": "六槽硅钢片叠层",
+        "title": "六槽硅钢片叠层",
+        "description": "用六个齿靴和分离叠片示意磁路。槽数、相数、极数和叠厚没有 V180 拆解数据，不作为原厂参数。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "bobbins",
+        "part": "bobbins",
+        "label": "槽绝缘与绕线骨架",
+        "name": "槽绝缘与绕线骨架",
+        "subtitle": "槽绝缘与绕线骨架",
+        "title": "槽绝缘与绕线骨架",
+        "description": "绝缘壁和前后挡肩把绕组隔开，齿靴端保留通孔。按同类小型外转子推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "windings",
+        "part": "windings",
+        "label": "漆包铜线绕组",
+        "name": "漆包铜线绕组",
+        "subtitle": "漆包铜线绕组",
+        "title": "漆包铜线绕组",
+        "description": "每个齿周围的线包沿圆角矩形连续螺旋绕制。六组均有进出线与板上焊端，匝数和拓扑仅作示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "motor-board",
+        "part": "motor-board",
+        "label": "环形驱动板",
+        "name": "环形驱动板",
+        "subtitle": "环形驱动板",
+        "title": "环形驱动板",
+        "description": "按无刷风扇控制电路推定的环形板。设有套筒通孔、引线孔、铜过孔、固定柱和示意走线。没有原厂板图。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "board"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "无刷电机驱动器示意",
+        "name": "无刷电机驱动器示意",
+        "subtitle": "无刷电机驱动器示意",
+        "title": "无刷电机驱动器示意",
+        "description": "用 SOIC-8 封装示意板背控制器接收 PWM、换相并反馈转速。实装型号、引脚和字版没有同版拆解。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "hall",
+        "part": "hall",
+        "label": "霍尔检测示意",
+        "name": "霍尔检测示意",
+        "subtitle": "霍尔检测示意",
+        "title": "霍尔检测示意",
+        "description": "在磁环下方用 SOT-23 示意转子位置感测。量产机可能采用其他检测方式，元件位置和封装未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "passives",
+        "part": "passives",
+        "label": "电阻、电容和焊点",
+        "name": "电阻、电容和焊点",
+        "subtitle": "电阻、电容和焊点",
+        "title": "电阻、电容和焊点",
+        "description": "以 0603 阻容示意供电滤波、偏置和信号调理。元件数量和电气参数未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "solder-joints",
+        "part": "solder-joints",
+        "label": "电源引线焊端",
+        "name": "电源引线焊端",
+        "subtitle": "电源引线焊端",
+        "title": "电源引线焊端",
+        "description": "四个通孔落在理线槽后方。孔与焊锡按四线接口示意，线序未核实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "board-studs",
+        "part": "board-studs",
+        "label": "驱动板支柱",
+        "name": "驱动板支柱",
+        "subtitle": "驱动板支柱",
+        "title": "驱动板支柱",
+        "description": "三处绝缘柱与板孔相配，保持板背器件与底盘之间的安装空间。数量按内部结构推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "base"
+      },
+      {
+        "id": "internal-leads",
+        "part": "internal-leads",
+        "label": "线槽内四根引线",
+        "name": "线槽内四根引线",
+        "subtitle": "线槽内四根引线",
+        "title": "线槽内四根引线",
+        "description": "从机外看，四根并列线从电机座向左上角引出。线槽与压扣相配，靠近焊点处的路径是推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "main-lead",
+        "part": "main-lead",
+        "label": "编织调速线",
+        "name": "编织调速线",
+        "subtitle": "编织调速线",
+        "title": "编织调速线",
+        "description": "拆机照片中的长段覆黑色编织层，两端露出扁平绝缘线。示意理线后的姿态，未按外露段推算线材总长。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "split-lead",
+        "part": "split-lead",
+        "label": "扁线短尾与分支",
+        "name": "扁线短尾与分支",
+        "subtitle": "扁线短尾与分支",
+        "title": "扁线短尾与分支",
+        "description": "拆扇近照显示四线短尾贴近护套端，另一侧延伸至编织段。分线点、配线顺序和热缩位置为推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "pwm-plug",
+        "part": "pwm-plug",
+        "label": "4 针 PWM 母头",
+        "name": "4 针 PWM 母头",
+        "subtitle": "4 针 PWM 母头",
+        "title": "4 针 PWM 母头",
+        "description": "后部风扇通过独立四针 PWM 线接入原配集线器。线端按公件的四个压接簧片和偏置导向筋建模，孔中心节距 2.54 mm。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "chain-pin",
+        "part": "chain-pin",
+        "label": "短尾护套针座",
+        "name": "短尾护套针座",
+        "subtitle": "短尾护套针座",
+        "title": "短尾护套针座",
+        "description": "按 V180 拆机照可见护套和配合母头建模。公件保留 1、2、4 号位，转速反馈位按常见串联接法留空。实装针位未核实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      }
+    ],
+    "scope": "HAF II 500 黑色原配后排风扇，标称 180 × 180 × 40 mm。约 165 mm 专用孔距是照片换算值，不能作为开孔图。叶尖约 1 mm、轴向截面和进风侧逆时针旋转按外形推定。厂商确认双滚珠，内部轴系、磁路、六槽线包和电路为同类结构示意。端子分支接法和线长未核实，铭牌未移植二维码及批次。",
+    "width": 198.92384,
+    "height": 180.00001,
+    "depth": 40,
+    "missing": [],
+    "dies": []
+  }
+}

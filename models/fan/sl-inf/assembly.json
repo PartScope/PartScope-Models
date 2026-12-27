@@ -1,0 +1,110 @@
+{
+  "name": "UNI FAN SL-INF 120 Reverse",
+  "info": {
+    "diameter": 120,
+    "nominal": 25,
+    "pitch": 105,
+    "thickness": 25,
+    "reverse": true,
+    "inlet": [
+      0,
+      0,
+      -1
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "exit": [
+      60,
+      0,
+      0
+    ],
+    "exitAxis": [
+      1,
+      0,
+      0
+    ],
+    "slide": true,
+    "linkPitch": 120,
+    "limit": 4,
+    "ratedAmps": 0.18,
+    "ledRated": 0.6,
+    "source": "https://lian-li.com/product/uni-fan-sl-infinity-reverse-blade/",
+    "wireLengthNote": "有线反叶版每只 12 V 电机 0.18 A，另接 5 V 灯光 0.60 A。按说明书沿滑槽从接触端装入可换向供电模块，外形与出线口依图估计。原线长度和转速回传次序待核。",
+    "removableKeys": [
+      "key-top",
+      "key-bottom"
+    ],
+    "exitGrade": "inferred",
+    "ampBasis": "rated",
+    "radius": 1.9,
+    "lead": {
+      "rail": {
+        "family": "UF-RSLIN120-1B",
+        "pitch": 120,
+        "limit": 4,
+        "ledAmps": 0.6,
+        "adapter": {
+          "center": [
+            63.3,
+            0,
+            0
+          ],
+          "size": [
+            6.6,
+            27.9,
+            20.4
+          ],
+          "outlets": [
+            {
+              "at": [
+                65.3,
+                -13.95,
+                0
+              ],
+              "axis": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "at": [
+                65.3,
+                13.95,
+                0
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "source": "https://drive.google.com/file/d/1vzfj3jvPqgxKCPvEM5KEERgsLmuz42SR/view?usp=sharing",
+          "grade": "inferred",
+          "contacts": {
+            "count": 6,
+            "pitch": 2.54,
+            "y": 1.8,
+            "width": 9.5
+          },
+          "latches": [
+            {
+              "y": 11.4,
+              "neck": 4.4,
+              "head": 6.5
+            },
+            {
+              "y": -7.7,
+              "neck": 5.1,
+              "head": 7.2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

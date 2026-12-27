@@ -1,0 +1,233 @@
+{
+  "id": "p12-max",
+  "name": "P12 Max · 液态轴承",
+  "brand": "ARCTIC",
+  "cn": "北极",
+  "type": 5,
+  "sample": "FDB 规格页",
+  "variant": "液态 · FDB",
+  "family": "ACFAN00280A",
+  "url": "https://www.arctic.de/media/3d/1d/c2/1705490814/Spec_Sheet_P12_Max_EN.pdf",
+  "sourceLabel": "ARCTIC · FDB 规格书",
+  "evidence": [
+    [
+      "同料号 · 初版规格书",
+      "https://cdn.thefpsreview.com/wp-content/uploads/2023/03/Spec_Sheet_P12_Max_EN.pdf",
+      "对照轴承栏和起转参数，商品编号相同。"
+    ],
+    [
+      "HWCooling · 五叶封环和背架",
+      "https://www.hwcooling.net/en/arctic-p12-max-five-blades-pushed-to-the-limit-review/"
+    ],
+    [
+      "双滚珠样本 · 拆出转子与定子",
+      "https://note.com/kurouto_monet/n/n9bcbb2cdd8ed",
+      "只作旧版结构对照。新版绕组没有拆解佐证。"
+    ],
+    [
+      "产品页 · 当前转速区间",
+      "https://www.arctic.de/en/P12-Max/ACFAN00280A/",
+      "网页另列 400–3300 rpm、低于 2% 停转。此处按选中版本的 PDF 展示。"
+    ]
+  ],
+  "home": [
+    -0.36,
+    0.28,
+    -0.162
+  ],
+  "fit": [
+    171,
+    159,
+    189,
+    252,
+    12
+  ],
+  "tags": [
+    "120 mm",
+    "25 mm 厚",
+    "液态轴承 FDB"
+  ],
+  "specId": "ACFAN00280A",
+  "diameter": "120 mm",
+  "bearing": "液态轴承 FDB",
+  "orientation": "正叶",
+  "bladeCount": "5 片",
+  "bladeDepth": "25 mm",
+  "rgb": false,
+  "blades": 5,
+  "targets": {
+    "impeller": 1,
+    "motor": 0,
+    "bearing": 6
+  },
+  "insights": [
+    [
+      1,
+      "叶型",
+      "五叶一体封环",
+      "正面进风"
+    ],
+    [
+      6,
+      "轴承剖面",
+      "液态轴承 FDB",
+      "内部推定"
+    ]
+  ],
+  "parts": [
+    [
+      "电机",
+      "绕组形状推定",
+      "未见该版绕组拆解，线圈数仅作示意。控制板、漆包线圈和叠片铁芯分层装配，匝数与小元件布局为推定。"
+    ],
+    [
+      "叶轮",
+      "五叶一体封环",
+      "叶尖连成刚性圆环，叶片和圆环整体旋转。观察圆环和静止导风框间的缝隙。"
+    ],
+    [
+      "减振垫",
+      "嵌入式减振垫",
+      "安装孔距 105 × 105 mm。安装孔、角垫与框体有独立轮廓。"
+    ],
+    [
+      "背架",
+      "十字支臂与导线槽",
+      "支臂负责固定电机和引出电源。此面为出风侧。"
+    ],
+    [
+      "PWM 接头",
+      "4-pin PWM",
+      "四根并列黑色独立芯线，末端接 4 针母座。接口保留导轨和防反插凸缘。"
+    ],
+    [
+      "进气框",
+      "圆筒形风道和薄壁加强筋",
+      "框内可见独立的旋转封环，导风筒、扇框和角垫固定。"
+    ],
+    [
+      "轴承剖面",
+      "液态轴承 FDB · 剖面",
+      "滑动轴套内侧以油膜支撑旋转轴芯。可切换至同料号双滚珠版对照。 内部尺寸为结构示意。"
+    ]
+  ],
+  "detail": [
+    {
+      "title": "绕组形状推定",
+      "gradeText": "结构示意",
+      "provisional": true
+    },
+    {
+      "title": "五叶一体封环",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "嵌入式减振垫",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "十字支臂与导线槽",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "4-pin PWM",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "圆筒形风道和薄壁加强筋",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "液态轴承 FDB · 剖面",
+      "gradeText": "结构示意",
+      "provisional": true
+    }
+  ],
+  "specs": [
+    [
+      "结构与安装",
+      [
+        [
+          "产品料号",
+          "ACFAN00280A",
+          3
+        ],
+        [
+          "外框尺寸",
+          "120 × 120 mm",
+          5
+        ],
+        [
+          "厚度",
+          "25 mm",
+          5
+        ],
+        [
+          "孔距",
+          "105 mm",
+          2
+        ],
+        [
+          "叶片",
+          "5 片 · 正叶",
+          1
+        ],
+        [
+          "轴承",
+          "液态轴承 FDB",
+          6
+        ]
+      ]
+    ],
+    [
+      "额定性能",
+      [
+        [
+          "转速范围",
+          "200–3300 rpm · <5% 停转",
+          1
+        ],
+        [
+          "最大风量",
+          "81.04 CFM",
+          1
+        ],
+        [
+          "最大静压",
+          "4.35 mmH₂O",
+          5
+        ],
+        [
+          "噪声",
+          "0.6 sone"
+        ]
+      ]
+    ],
+    [
+      "供电与连接",
+      [
+        [
+          "电源",
+          "12 V · 0.29 A",
+          0
+        ],
+        [
+          "连接器",
+          "4-pin PWM",
+          4
+        ],
+        [
+          "固定线长",
+          "400 mm",
+          4
+        ]
+      ]
+    ]
+  ],
+  "note": "同料号存在轴承变更。按规格页区分样本，各渠道库存无法仅凭 ACFAN00280A 判断。 叶型按正面照片拟合，扭角和叶厚估算。"
+}

@@ -1,0 +1,138 @@
+{
+  "name": "NF-A12x25 G2 PWM",
+  "info": {
+    "diameter": 120,
+    "thickness": 27,
+    "nominal": 25,
+    "pitch": 105,
+    "center": [
+      -7.2,
+      6.635,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "blade-8",
+          "blade-9",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle"
+        ],
+        "center": [
+          -7.2,
+          6.635,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1800,
+        "sign": 1
+      }
+    ],
+    "padIds": [
+      "pad-front-1",
+      "pad-back-1",
+      "pad-front-2",
+      "pad-back-2",
+      "pad-front-3",
+      "pad-back-3",
+      "pad-front-4",
+      "pad-back-4",
+      "na-avg1"
+    ],
+    "fitHidden": [
+      "na-avg1",
+      "lead",
+      "pwm",
+      "label-ppa",
+      "label-ppb"
+    ],
+    "modules": {
+      "label": "出风侧减振件",
+      "default": "corners",
+      "options": [
+        {
+          "id": "corners",
+          "label": "四角减振垫",
+          "ids": [
+            "pad-back-1",
+            "pad-back-2",
+            "pad-back-3",
+            "pad-back-4"
+          ]
+        },
+        {
+          "id": "gasket",
+          "label": "NA-AVG1 密封垫",
+          "ids": [
+            "na-avg1"
+          ]
+        }
+      ]
+    },
+    "exit": [
+      -33.7,
+      -53.365,
+      -10.55
+    ],
+    "exitAxis": [
+      0,
+      -1,
+      0
+    ],
+    "wireLength": 200,
+    "extensionLength": 300,
+    "exitGrade": "model",
+    "source": "https://www.noctua.at/en/products/nf-a12x25-g2-pwm/specifications",
+    "amps": 0.15,
+    "ampBasis": "maximum",
+    "wireLengthNote": "G2 PWM 12 V 单只。原线 200 mm，接随附 NA-EC1 后共 500 mm。NA-YC1 为独立 Y 分线器。",
+    "pairedLabels": {
+      "default": [
+        "label"
+      ],
+      "PPA": [
+        "label-ppa"
+      ],
+      "PPB": [
+        "label-ppb"
+      ]
+    },
+    "pairedAmps": {
+      "PPA": 0.14,
+      "PPB": 0.16
+    },
+    "pairedAmpsSource": "https://basic-tutorials.com/reviews/hardware-reviews/noctua-nf-a12x25-g2/",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  }
+}

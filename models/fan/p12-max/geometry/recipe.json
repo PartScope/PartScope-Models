@@ -1,0 +1,82 @@
+{
+  "engine": "partscope/recipe@1",
+  "id": "p12-max",
+  "category": "fan",
+  "inputs": {
+    "kind": "fan",
+    "size": [
+      120,
+      120
+    ],
+    "fan": {
+      "id": "p12-max",
+      "name": "P12 Max · 液态轴承",
+      "brand": "ARCTIC",
+      "cn": "北极",
+      "sku": "ACFAN00280A",
+      "family": "ACFAN00280A",
+      "variant": "液态 · FDB",
+      "sample": "FDB 规格页",
+      "shape": "arctic",
+      "bearing": "液态轴承 FDB",
+      "url": "https://www.arctic.de/media/3d/1d/c2/1705490814/Spec_Sheet_P12_Max_EN.pdf",
+      "sourceLabel": "ARCTIC · FDB 规格书",
+      "evidence": [
+        [
+          "同料号 · 初版规格书",
+          "https://cdn.thefpsreview.com/wp-content/uploads/2023/03/Spec_Sheet_P12_Max_EN.pdf",
+          "对照轴承栏和起转参数，商品编号相同。"
+        ],
+        [
+          "HWCooling · 五叶封环和背架",
+          "https://www.hwcooling.net/en/arctic-p12-max-five-blades-pushed-to-the-limit-review/"
+        ],
+        [
+          "双滚珠样本 · 拆出转子与定子",
+          "https://note.com/kurouto_monet/n/n9bcbb2cdd8ed",
+          "只作旧版结构对照。新版绕组没有拆解佐证。"
+        ],
+        [
+          "产品页 · 当前转速区间",
+          "https://www.arctic.de/en/P12-Max/ACFAN00280A/",
+          "网页另列 400–3300 rpm、低于 2% 停转。此处按选中版本的 PDF 展示。"
+        ]
+      ],
+      "count": 5,
+      "hub": 20.8,
+      "tip": 55.12,
+      "band": 56.23,
+      "wall": 56.92,
+      "operating": 3300,
+      "flow": 81.04,
+      "pressure": 4.35,
+      "noise": "0.6 sone",
+      "cable": 400,
+      "radial": 4,
+      "rating": "12 V · 0.29 A",
+      "plug": "4-pin PWM",
+      "pad": "嵌入式减振垫",
+      "arm": "十字支臂与导线槽",
+      "extra": "滑动轴套内侧以油膜支撑旋转轴芯。可切换至同料号双滚珠版对照。",
+      "motor": "绕组形状推定",
+      "blade": "五叶一体封环",
+      "aero": "叶尖连成刚性圆环，叶片和圆环整体旋转。观察圆环和静止导风框间的缝隙。",
+      "shell": "圆筒形风道和薄壁加强筋",
+      "edge": "框内可见独立的旋转封环，导风筒、扇框和角垫固定。",
+      "wire": "四根并列黑色独立芯线，末端接 4 针母座。接口保留导轨和防反插凸缘。",
+      "stop": "200–3300 rpm · <5% 停转",
+      "note": "同料号存在轴承变更。按规格页区分样本，各渠道库存无法仅凭 ACFAN00280A 判断。",
+      "width": 120,
+      "height": 120,
+      "depth": 25,
+      "pitch": 105
+    },
+    "rotorViews": [
+      1,
+      5
+    ],
+    "castingUrl": "pkg:/geometry/casting.json"
+  },
+  "stock": {},
+  "textures": {}
+}

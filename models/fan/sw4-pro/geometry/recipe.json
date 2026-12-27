@@ -1,0 +1,86 @@
+{
+  "engine": "partscope/recipe@1",
+  "id": "sw4-pro",
+  "category": "fan",
+  "inputs": {
+    "kind": "fan",
+    "size": [
+      140,
+      140
+    ],
+    "fan": {
+      "id": "sw4-pro",
+      "name": "Silent Wings Pro 4 140mm PWM",
+      "brand": "be quiet!",
+      "cn": "德商德静界",
+      "sku": "BL099",
+      "shape": "wings",
+      "url": "https://www.bequiet.com/en-us/products/silent-wings-pro-4-140mm-pwm",
+      "width": 140,
+      "pitch": 124.5,
+      "evidence": [
+        [
+          "HWCooling · BL099 正反面及扇叶波纹",
+          "https://www.hwcooling.net/en/bequiet-silent-wings-pro-4-bl099-a-140mm-sovereign-review/"
+        ],
+        [
+          "be quiet! · 速度开关说明",
+          "https://www.igorslab.de/wp-content/uploads/2022/07/Press-Briefing-Silent-Wings-4-EN.pdf#page=10"
+        ],
+        [
+          "Club386 · 可拆式边角",
+          "https://www.club386.com/be-quiet-silent-wings-pro-4-140mm-pwm-review/"
+        ]
+      ],
+      "count": 7,
+      "hub": 25.71,
+      "tip": 65.1,
+      "wall": 65.84,
+      "operating": 2400,
+      "flow": 97.4,
+      "pressure": 3.64,
+      "noise": "36.8 dB(A)",
+      "radial": 6,
+      "bearing": "液态轴承 FDB",
+      "rating": "12 V",
+      "plug": "4-pin PWM",
+      "cable": 500,
+      "sample": "140 mm · 黑色",
+      "motor": "三相 · 6 极",
+      "blade": "七片波纹叶",
+      "pad": "冷排用快拆角座",
+      "arm": "弧形支臂与三档开关",
+      "extra": "金属定子、六组绕组与液态轴套同心布置。沟槽表示油膜工作位置，内壁形状为示意。",
+      "aero": "140 mm 版本为七叶，叶面凸纹随弧度延伸。转动时可观察波纹在掠射光下的反光。",
+      "shell": "漏斗形进气框",
+      "edge": "气流从圆滑入口进入收窄的内框，四角座可从扣合处拆下。",
+      "wire": "500 mm 编织线末端是加长握柄。背面 M、HS、UHS 开关限制最高转速。",
+      "stop": "最高 2400 rpm",
+      "modes": [
+        [
+          "M",
+          1100
+        ],
+        [
+          "HS",
+          1900
+        ],
+        [
+          "UHS",
+          2400
+        ]
+      ],
+      "note": "采用随附冷排角座，另两组安装角未装上。风量与静压对应 UHS 档。",
+      "height": 140,
+      "depth": 25
+    },
+    "rotorViews": [
+      1,
+      5,
+      7
+    ],
+    "castingUrl": "pkg:/geometry/casting.json"
+  },
+  "stock": {},
+  "textures": {}
+}

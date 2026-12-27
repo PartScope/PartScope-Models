@@ -1,0 +1,30 @@
+{
+  "schema": "partscope/model@1",
+  "id": "p12-max",
+  "version": "1.1.1",
+  "name": "P12 Max · 液态轴承",
+  "brand": "ARCTIC",
+  "category": "fan",
+  "scope": "public",
+  "adapter": "recipe",
+  "order": 95,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "geometry/recipe.json",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json"
+  },
+  "sha256": {
+    "assembly.json": "4bcb690fdc82b2a94357175f94fee985457439638363f61f8a0913613101d4f3",
+    "cover.webp": "f5a7d1d78e9319b4ef970aeb7404410649731cde7e3550f1d88831bfc2c36d59",
+    "credits.json": "d09d9aae67080c1714988f2dd79fd8686bc4e7d7ae4ede3c47150650685825fd",
+    "geometry/casting.json": "099debe7819a14f46cbd2c8f7b903baec10f9493008670db87d99072fe11410c",
+    "geometry/recipe.json": "b4f0f494d59d36b3e914ca9d71034329977b7aecafd01f34fad185346f53d251",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "bbd00a990f75eb1d802b5c62d0231c3a27833a55b33003aca86b87ed262f7a97",
+    "product.json": "955bd846c76969ee4079a77ed811952838c109ee39058627e569eac8d6bfa59c",
+    "sources.json": "af01dd582ac7f36e16428cd3301df45b10a7f728c8b6d77fd961695ac07e32b7"
+  }
+}

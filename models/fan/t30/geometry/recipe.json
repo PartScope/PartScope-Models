@@ -1,0 +1,89 @@
+{
+  "engine": "partscope/recipe@1",
+  "id": "t30",
+  "category": "fan",
+  "inputs": {
+    "kind": "fan",
+    "size": [
+      120,
+      120
+    ],
+    "fan": {
+      "id": "t30",
+      "name": "T30-120",
+      "brand": "Phanteks",
+      "cn": "追风者",
+      "sku": "PH-F120T30_BG",
+      "shape": "vapo",
+      "url": "https://phanteks.com/product/t30-120/",
+      "evidence": [
+        [
+          "原厂 · 前后视图与档位表",
+          "https://phanteks.com/product/t30-120/",
+          "峰值按 Advanced 档。背面选择开关用于限制最高转速。"
+        ],
+        [
+          "XFastest · 背面拨片与串接线",
+          "https://news.xfastest.com/phanteks-t30-120-%E9%A2%A8%E6%89%87-3000-rpm-%E9%AB%98%E8%BD%89%E9%80%9F%E3%80%813-%E6%AA%94%E4%BD%8D%E8%87%AA%E7%94%B1%E5%88%87%E6%8F%9B/"
+        ]
+      ],
+      "count": 7,
+      "hub": 23.1,
+      "tip": 55.27,
+      "wall": 55.77,
+      "operating": 3000,
+      "flow": 100.9,
+      "pressure": 7.37,
+      "noise": "39.7 dB(A)",
+      "radial": 6,
+      "bearing": "VAPO",
+      "rating": "12 V · 0.41 A",
+      "plug": "PWM 串接",
+      "cable": 130,
+      "sample": "30 mm · 单只",
+      "depth": 30,
+      "motor": "三相 · 6 极",
+      "blade": "玻纤 LCP 七叶",
+      "pad": "双层法兰减振贴",
+      "arm": "背架与三档开关",
+      "extra": "三相电机围绕 VAPO 轴承布置。磁力悬浮结构以功能剖面展示，内部槽形和磁路为推定。",
+      "aero": "叶片弦宽与扭角沿半径变化，较深的叶片占用 30 mm 框体。叶尖到框体名义间隙 0.5 mm。",
+      "shell": "30 mm 双层风道",
+      "edge": "前后法兰之间露出中部加强环和安装柱，角垫落在沉台内。",
+      "wire": "短线分出 4 针 PWM 输入和串接公头，串接端省去测速针。随附 500 mm 延长线单独收纳。",
+      "stop": "0–3000 rpm",
+      "modes": [
+        [
+          "Hybrid",
+          1200,
+          40.3,
+          1.27
+        ],
+        [
+          "Performance",
+          2000,
+          67,
+          3.3
+        ],
+        [
+          "Advanced",
+          3000,
+          100.9,
+          7.37
+        ]
+      ],
+      "note": "三档风量、静压取自厂商分档表。30 mm 框体装在冷排上时，需另行核对螺丝长度。",
+      "width": 120,
+      "height": 120,
+      "pitch": 105
+    },
+    "rotorViews": [
+      1,
+      5,
+      7
+    ],
+    "castingUrl": "pkg:/geometry/casting.json"
+  },
+  "stock": {},
+  "textures": {}
+}
