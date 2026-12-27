@@ -27,11 +27,15 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: PartScope/PartScope
-          ref: 34bcbadf7868bbbb36b5f81889dbbf8467358e38
+          ref: a36833bb0a13827aff5a4d4131ffa6d245e81957
           path: application
           persist-credentials: false
       - run: npm ci --prefix application --no-audit --no-fund
       - run: npm run test:contract
+        env:
+          PARTSCOPE_APP: application
+      - name: Load the staged registry in Chrome and reload offline
+        run: node tests/reader.mjs
         env:
           PARTSCOPE_APP: application
       - run: npm run bundle

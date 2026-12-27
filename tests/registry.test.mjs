@@ -16,6 +16,7 @@ import {
   digest,
 } from '../tools/source.mjs'
 import { build } from '../tools/catalog.mjs'
+import { card } from '../tools/directory.mjs'
 
 function workspace(t) {
   const dir = mkdtempSync(join(tmpdir(), 'partscope-registry-'))
@@ -77,6 +78,9 @@ test('registry lists only reachable, content-addressed resources and can be deco
   const items = discover()
   const subset = [...new Map(items.map((item) => [item.doc.adapter, item])).values()]
   const { entries, details, sizes } = build(subset, dir)
+  const page = readFileSync(join(dir, 'index.html'), 'utf8')
+  assert.equal(page.match(/<article>/g)?.length, entries.length)
+  assert.ok(readFileSync(join(dir, 'directory.css')).length > 0)
   const products = JSON.parse(gunzipSync(readFileSync(join(dir, details))))
   assert.equal(products.length, subset.length)
   const all = new Set([details])
@@ -84,6 +88,12 @@ test('registry lists only reachable, content-addressed resources and can be deco
     assert.equal(entry.id, products[i].id)
     assert.equal(entry.version, products[i]._bundle.version)
     assert.ok(entry.resources.includes(entry.cover))
+    assert.ok(entry.resources.includes(entry.credits))
+    assert.ok(page.includes('href="https://partscope-app.pages.dev/#' + entry.id + '"'))
+    assert.ok(page.includes('href="#' + entry.category + '"'))
+    assert.ok(page.includes('/tree/main/models/' + entry.category + '/' + entry.id + '"'))
+    assert.ok(page.includes('href="' + entry.credits + '"'))
+    assert.ok(page.includes('src="' + entry.cover + '"'))
     for (const url of entry.resources) all.add(url)
   }
   assert.deepEqual([...all].sort(), Object.keys(sizes).sort())
@@ -93,4 +103,18 @@ test('registry lists only reachable, content-addressed resources and can be deco
     assert.equal(data.length, sizes[url])
   }
   assert.equal(JSON.stringify(products).includes('pkg:/'), false)
+})
+test('the model directory treats contributed product names as plain text', () => {
+  const html = card({
+    category: 'cpu',
+    id: 'fixture',
+    name: 'A & B <img src=x>',
+    brand: 'A"\'B',
+    version: '2.0.0',
+    cover: './objects/preview.webp',
+    credits: './objects/credits.json',
+  })
+  assert.ok(html.includes('A &amp; B &lt;img src=x&gt;'))
+  assert.ok(html.includes('A&quot;&#39;B'))
+  assert.equal(html.match(/<img /g)?.length, 1)
 })

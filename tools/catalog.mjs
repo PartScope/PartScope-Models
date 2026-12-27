@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
+import { directory } from './directory.mjs'
 import { gzipSync } from 'node:zlib'
 import { join, extname } from 'node:path'
 import { digest, maxAsset, put, readSource, requireThat } from './source.mjs'
@@ -117,7 +118,7 @@ export function build(items, target) {
     sizes,
   }
   const index = Buffer.from(JSON.stringify(catalog))
-  const count = Object.keys(sizes).length + 4
+  const count = Object.keys(sizes).length + 5
   requireThat(index.length <= 4 * 1024 * 1024 && count <= 20000, 'Pages site limit exceeded')
   put(join(target, 'catalog.json'), index)
   put(
@@ -128,7 +129,7 @@ export function build(items, target) {
       '  Cross-Origin-Resource-Policy: cross-origin',
       '  X-Content-Type-Options: nosniff',
       '  Referrer-Policy: no-referrer',
-      "  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'; base-uri 'none'",
+      "  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'",
       '/objects/*',
       '  Cache-Control: public, max-age=31536000, immutable, no-transform',
       '/catalog.json',
@@ -140,12 +141,7 @@ export function build(items, target) {
     join(target, '404.html'),
     '<!doctype html><meta charset="utf-8"><title>Missing model</title><h1>404</h1><a href="/catalog.json">PartScope catalog</a>',
   )
-  put(
-    join(target, 'index.html'),
-    '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PartScope Models</title><main><h1>PartScope Models</h1><p>' +
-      entries.length +
-      ' 款公开硬件模型 · CC BY-SA 4.0</p><p><a href="/catalog.json">读取图鉴索引</a> · <a href="https://github.com/PartScope/PartScope-Models">模型、署名与授权</a> · <a href="https://github.com/PartScope/PartScope">装机工具源码</a></p></main></html>',
-  )
+  directory(entries, target)
   const all = Object.values(sizes)
   console.log(
     JSON.stringify({

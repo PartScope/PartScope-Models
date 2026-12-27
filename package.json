@@ -21,7 +21,7 @@
     "unpack": "node tools/models.mjs unpack",
     "pack": "node tools/models.mjs pack",
     "bundle": "node tools/models.mjs bundle",
-    "test:contract": "node tools/verify-contract.mjs"
+    "test:contract": "node tests/contribution.mjs && node tools/verify-contract.mjs"
   },
   "dependencies": {
     "yazl": "3.3.1"
