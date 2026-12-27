@@ -1,0 +1,696 @@
+{
+  "id": "s990-2tb-bare",
+  "name": "Samsung 990 PRO 2TB · 标准裸板",
+  "type": 4,
+  "brand": "Samsung",
+  "form": "M.2",
+  "cn": "三星",
+  "sku": "MZ-V9P2T0BW",
+  "tags": [
+    "M.2 2280",
+    "2 TB",
+    "拆解样品"
+  ],
+  "keywords": [
+    "M.2 2280 · 2 TB · 盒装无散热器版",
+    "MZ-V9P2T0BW",
+    "拆解样品",
+    "Samsung",
+    "TLC",
+    "PCIe 4.0 ×4",
+    "2 TB",
+    "M.2",
+    "三星",
+    "2280",
+    "M Key",
+    "无散热器"
+  ],
+  "assembly": {
+    "id": "s990-2tb-bare",
+    "rev": 6,
+    "manufacturer": "Samsung",
+    "name": "Samsung 990 PRO 2TB · 标准裸板",
+    "sku": "MZ-V9P2T0BW",
+    "variant": "M.2 2280 · 2 TB · 盒装无散热器版",
+    "category": "ssd",
+    "hash": "c241df9ab1b5a341ae59d361ff9c9856590e74c25079ae571d3c2773cc1cbaf8",
+    "exterior": false,
+    "cover": "pkg:/cover.webp",
+    "width": 80,
+    "height": 22,
+    "depth": 2.15,
+    "areas": [
+      {
+        "id": "interface",
+        "name": "M.2 · M Key",
+        "subtitle": "PCIe 4.0 ×4 · NVMe 2.0",
+        "description": "正背两面触片错开半节距，M 键保留缺位。67 个是物理触点总数。",
+        "part": "fingers",
+        "explode": [
+          6,
+          0,
+          0
+        ],
+        "hide": [],
+        "direction": "edge"
+      },
+      {
+        "id": "board",
+        "name": "M.2 2280",
+        "subtitle": "80 × 22 mm · 单面元件",
+        "description": "安装半孔、两处透光圆孔与十个边角小孔均贯通，阻焊和可见小过孔取自本板原片。",
+        "part": "pcb",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "controller",
+        "name": "Pascal 主控",
+        "subtitle": "S4LV008 · PCIe 4.0 ×4",
+        "description": "靠近卡边的方形金属封装。查看原片可识别 S4LV008、H2225 和 PASCAL，定位圆点旁边有独立切角。",
+        "part": "pascal",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "cache",
+        "name": "独立缓存",
+        "subtitle": "2 GB LPDDR4 · K4F6E6S4HM",
+        "description": "单颗缓存位于主控和供电区之间。三星规格表注明 2 TB 型号配备 2 GB LPDDR4，这颗器件的表面刻字分成两行。",
+        "part": "dram",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "flash",
+        "name": "V-NAND 闪存",
+        "subtitle": "2 颗 TLC · K9DVGY8J5D-DCK0",
+        "description": "两枚实物封装都能看清型号。显微图使用三星第七代 512 Gb TLC 试验片作结构对照，不能由外壳推断这片 SSD 内的裸片数量。",
+        "part": "nand1",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "loads",
+        "name": "负载开关",
+        "subtitle": "4 × TI TPS22990 · WSON-10",
+        "description": "四处 RB990 使用同一公共模型，中央散热焊盘旁的 8、9、10 脚共用输出电极。四路负载归属没有板级电路图可证实。",
+        "part": "load1",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "power",
+        "name": "电源管理区",
+        "subtitle": "5 × 5 mm 封装 · 型号待核",
+        "description": "这里能看到一颗黑色方形封装、灰色双端器件和四颗负载开关。微距也未能读出方形封装型号，暂不指定其电路功能。",
+        "part": "pmic",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "passives",
+        "name": "贴片与包边件",
+        "subtitle": "按实物点位逐个安装",
+        "description": "米色和深色小件按照片外形匹配公共库，较大的灰色双端器件保留金属包边。无原理图时不标阻值、电感量或电容量。",
+        "part": "band32_1",
+        "explode": [
+          0,
+          0,
+          2.35
+        ],
+        "hide": [
+          "face"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "face",
+        "name": "990 PRO",
+        "subtitle": "2 TB · 2022.09 无散热器样品",
+        "description": "标准版生产标签。厂商型号 MZ-V9P2T0，板上标注 MZVL72T0HDLB。省略设备独有信息。点击下方芯片可移开标签。",
+        "part": "faceLabel",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "hide": [],
+        "direction": "front"
+      },
+      {
+        "id": "rear",
+        "name": "背面认证标贴",
+        "subtitle": "单面布局 · 无背面芯片",
+        "description": "背面只见阻焊、过孔、丝印和一张认证标贴。实拍仍保留标签，覆盖区不可见。",
+        "part": "rear",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "hide": [],
+        "direction": "back"
+      }
+    ],
+    "scope": "仅对照 2022.09 MZ-V9P2T0 2 TB 裸板样品，按三星数据表 BW 标准版归档。不同于 CW 散热器版。图中可见 MZVL72T0HDLB，零售地区后缀无从用板面核定。厚度与被遮挡结构仅用外形估计。",
+    "phases": [
+      "M.2 开槽与 12 个通孔",
+      "M 键双面触片",
+      "主控、缓存与两颗闪存",
+      "供电区与可辨的贴片件",
+      "正面产品标签与背面丝印"
+    ],
+    "receipt": {
+      "date": "2026-12-24T05:36:17.669Z",
+      "asset": "c241df9ab1b5a341ae59d361ff9c9856590e74c25079ae571d3c2773cc1cbaf8",
+      "witness": "3c6f8dbceb1c3388646821f760470bcd1b47d72b344354b6c2bfb1e6b59ed84d",
+      "instances": 147,
+      "vertices": 9050,
+      "unique": 22,
+      "candidates": 1,
+      "bores": 13,
+      "contacts": 67,
+      "bytes": 7537388,
+      "deviations": [],
+      "gauges": [
+        {
+          "id": "m2",
+          "type": "m2-m",
+          "contacts": 67,
+          "rays": 5647,
+          "keys": [
+            {
+              "y": 17.125,
+              "depth": 3.5,
+              "widths": [
+                1.2,
+                1.2,
+                1.2
+              ]
+            }
+          ],
+          "edge": 19.85,
+          "bevel": 20,
+          "thickness": 0.8,
+          "radius": 1.75,
+          "land": [
+            2.75,
+            4
+          ],
+          "pitch": 0.5,
+          "faces": {
+            "front": {
+              "count": 34,
+              "depth": [
+                2,
+                2
+              ],
+              "visible": [
+                1.73,
+                1.73
+              ],
+              "start": [
+                0.27,
+                0.27
+              ],
+              "width": [
+                0.35,
+                0.35
+              ]
+            },
+            "back": {
+              "count": 33,
+              "depth": [
+                2.5,
+                2.5
+              ],
+              "visible": [
+                2.23,
+                2.23
+              ],
+              "start": [
+                0.27,
+                0.27
+              ],
+              "width": [
+                0.35,
+                0.35
+              ]
+            }
+          },
+          "stagger": 0.25
+        }
+      ]
+    },
+    "report": {
+      "count": 147,
+      "sources": 9,
+      "gauges": 1,
+      "maxError": 0.0919,
+      "microscopy": 2,
+      "registrations": [
+        {
+          "side": "front",
+          "source": "6c60ea2dee6576d493b133483fa70c2058b8cdc08bf3813cb2392f7297296323",
+          "rms": 0.0291,
+          "check": 0.1028,
+          "points": 8
+        },
+        {
+          "side": "back",
+          "source": "e3ad36f885094ad39f310dd86423565e04761111f1fabc045632bf11c295cc19",
+          "rms": 0.0384,
+          "check": 0.0783,
+          "points": 8
+        },
+        {
+          "side": "front",
+          "source": "c5c71da373cb8d1b6b18c9258e4d82e5c93c2f23bfd6a2c5c124ccfdd1dec0f8",
+          "rms": 0.0766,
+          "check": 0.2448,
+          "points": 8
+        }
+      ],
+      "missing": 0,
+      "families": 22,
+      "unobserved": 5
+    },
+    "missing": [
+      {
+        "name": "封装底部",
+        "reason": "未取得 S4LV008、K4F6E6S4HM-BGCJ 或 K9DVGY8J5D-DCK0 对应的厂方球图。无虚构焊球。",
+        "area": "controller"
+      },
+      {
+        "name": "供电管理芯片",
+        "reason": "5 mm 方形封装表面无法读出主 PMIC 的完整型号。RB990 经 TI 核验属于负载开关。",
+        "area": "power"
+      },
+      {
+        "name": "未安装和遮挡的位置",
+        "reason": "不凭成对焊点推断贴装。标签下、封装下、内层布线与局部过孔未获证据。",
+        "area": "board"
+      },
+      {
+        "name": "裸片身份",
+        "reason": "只有第七代三星 TLC 的对照图。外观无法证明本样本具体裸片代码、堆叠层数或各封装的容量分配。",
+        "area": "flash"
+      },
+      {
+        "name": "发售地区",
+        "reason": "产品标贴可确认 MZ-V9P2T0，BW 是数据表标准型归档码，不能据此判断样品出售地区。",
+        "area": "face"
+      }
+    ],
+    "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+    "links": [
+      "https://www.tomshardware.com/reviews/samsung-990-pro-ssd-review",
+      "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf",
+      "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "https://www.ti.com/lit/ds/symlink/tps22990.pdf",
+      "https://pc.watch.impress.co.jp/docs/column/semicon/1315644.html"
+    ],
+    "dies": []
+  },
+  "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf#page=3",
+  "sourceLabel": "Samsung 规格表第 3–4 页",
+  "rotating": false,
+  "spin": null,
+  "selector": null,
+  "rotorViews": [],
+  "evidence": [
+    [
+      "Tom’s Hardware 同批次照片",
+      "https://www.tomshardware.com/reviews/samsung-990-pro-ssd-review"
+    ],
+    [
+      "TI RB990 标记",
+      "https://www.ti.com/lit/ds/symlink/tps22990.pdf#page=27"
+    ],
+    [
+      "第七代对照片",
+      "https://pc.watch.impress.co.jp/docs/column/semicon/1315644.html"
+    ],
+    [
+      "myriad.splitkb.com",
+      "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+    ]
+  ],
+  "note": "仅对照 2022.09 MZ-V9P2T0 2 TB 裸板样品，按三星数据表 BW 标准版归档。不同于 CW 散热器版。图中可见 MZVL72T0HDLB，零售地区后缀无从用板面核定。厚度与被遮挡结构仅用外形估计。",
+  "parts": [
+    [
+      "M.2 · M Key",
+      "PCIe 4.0 ×4 · NVMe 2.0",
+      "正背两面触片错开半节距，M 键保留缺位。67 个是物理触点总数。"
+    ],
+    [
+      "M.2 2280",
+      "80 × 22 mm · 单面元件",
+      "安装半孔、两处透光圆孔与十个边角小孔均贯通，阻焊和可见小过孔取自本板原片。"
+    ],
+    [
+      "Pascal 主控",
+      "S4LV008 · PCIe 4.0 ×4",
+      "靠近卡边的方形金属封装。查看原片可识别 S4LV008、H2225 和 PASCAL，定位圆点旁边有独立切角。"
+    ],
+    [
+      "独立缓存",
+      "2 GB LPDDR4 · K4F6E6S4HM",
+      "单颗缓存位于主控和供电区之间。三星规格表注明 2 TB 型号配备 2 GB LPDDR4，这颗器件的表面刻字分成两行。"
+    ],
+    [
+      "V-NAND 闪存",
+      "2 颗 TLC · K9DVGY8J5D-DCK0",
+      "两枚实物封装都能看清型号。显微图使用三星第七代 512 Gb TLC 试验片作结构对照，不能由外壳推断这片 SSD 内的裸片数量。"
+    ],
+    [
+      "负载开关",
+      "4 × TI TPS22990 · WSON-10",
+      "四处 RB990 使用同一公共模型，中央散热焊盘旁的 8、9、10 脚共用输出电极。四路负载归属没有板级电路图可证实。"
+    ],
+    [
+      "电源管理区",
+      "5 × 5 mm 封装 · 型号待核",
+      "这里能看到一颗黑色方形封装、灰色双端器件和四颗负载开关。微距也未能读出方形封装型号，暂不指定其电路功能。"
+    ],
+    [
+      "贴片与包边件",
+      "按实物点位逐个安装",
+      "米色和深色小件按照片外形匹配公共库，较大的灰色双端器件保留金属包边。无原理图时不标阻值、电感量或电容量。"
+    ],
+    [
+      "990 PRO",
+      "2 TB · 2022.09 无散热器样品",
+      "标准版生产标签。厂商型号 MZ-V9P2T0，板上标注 MZVL72T0HDLB。省略设备独有信息。点击下方芯片可移开标签。"
+    ],
+    [
+      "背面认证标贴",
+      "单面布局 · 无背面芯片",
+      "背面只见阻焊、过孔、丝印和一张认证标贴。实拍仍保留标签，覆盖区不可见。"
+    ]
+  ],
+  "specs": [
+    [
+      "核心规格",
+      [
+        [
+          "产品型号",
+          "MZ-V9P2T0BW"
+        ],
+        [
+          "接口",
+          "PCIe 4.0 ×4 · NVMe 2.0 · M 键",
+          0
+        ],
+        [
+          "外形",
+          "M.2 2280 · 标准裸板版",
+          1
+        ],
+        [
+          "容量",
+          "2 TB · MZ-V9P2T0",
+          8
+        ]
+      ]
+    ],
+    [
+      "用料与性能",
+      [
+        [
+          "主控",
+          "Samsung Pascal · S4LV008",
+          2
+        ],
+        [
+          "闪存",
+          "Samsung V-NAND TLC · 2 颗封装",
+          4
+        ],
+        [
+          "颗粒丝印",
+          "K9DVGY8J5D-DCK0 · SEC 222",
+          4
+        ],
+        [
+          "独立缓存",
+          "2 GB LPDDR4 · K4F6E6S4HM-BGCJ",
+          3
+        ],
+        [
+          "负载开关",
+          "4 × TI TPS22990 · RB990",
+          5
+        ],
+        [
+          "连续读写",
+          "最高 7,450 / 6,900 MB/s"
+        ],
+        [
+          "写入寿命",
+          "1,200 TBW"
+        ]
+      ]
+    ],
+    [
+      "装配记录",
+      [
+        [
+          "公共模型",
+          "22 个锁定版本"
+        ],
+        [
+          "实物点位",
+          "147 处"
+        ],
+        [
+          "孔位检查",
+          "13 处"
+        ],
+        [
+          "接口触点",
+          "67 个"
+        ],
+        [
+          "标定照片",
+          "3 张"
+        ]
+      ]
+    ]
+  ],
+  "maker": "Samsung",
+  "memory": "Samsung",
+  "cell": "TLC",
+  "bus": "PCIe 4.0 ×4",
+  "capacity": "2 TB",
+  "grade": "拆解样品",
+  "detail": [
+    {
+      "id": "interface",
+      "name": "M.2 · M Key",
+      "subtitle": "PCIe 4.0 ×4 · NVMe 2.0",
+      "description": "正背两面触片错开半节距，M 键保留缺位。67 个是物理触点总数。",
+      "part": "fingers",
+      "explode": [
+        6,
+        0,
+        0
+      ],
+      "hide": [],
+      "direction": "edge",
+      "grade": "observed"
+    },
+    {
+      "id": "board",
+      "name": "M.2 2280",
+      "subtitle": "80 × 22 mm · 单面元件",
+      "description": "安装半孔、两处透光圆孔与十个边角小孔均贯通，阻焊和可见小过孔取自本板原片。",
+      "part": "pcb",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "controller",
+      "name": "Pascal 主控",
+      "subtitle": "S4LV008 · PCIe 4.0 ×4",
+      "description": "靠近卡边的方形金属封装。查看原片可识别 S4LV008、H2225 和 PASCAL，定位圆点旁边有独立切角。",
+      "part": "pascal",
+      "explode": [
+        0,
+        0,
+        5
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "cache",
+      "name": "独立缓存",
+      "subtitle": "2 GB LPDDR4 · K4F6E6S4HM",
+      "description": "单颗缓存位于主控和供电区之间。三星规格表注明 2 TB 型号配备 2 GB LPDDR4，这颗器件的表面刻字分成两行。",
+      "part": "dram",
+      "explode": [
+        0,
+        0,
+        5
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "flash",
+      "name": "V-NAND 闪存",
+      "subtitle": "2 颗 TLC · K9DVGY8J5D-DCK0",
+      "description": "两枚实物封装都能看清型号。显微图使用三星第七代 512 Gb TLC 试验片作结构对照，不能由外壳推断这片 SSD 内的裸片数量。",
+      "part": "nand1",
+      "explode": [
+        0,
+        0,
+        6
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "loads",
+      "name": "负载开关",
+      "subtitle": "4 × TI TPS22990 · WSON-10",
+      "description": "四处 RB990 使用同一公共模型，中央散热焊盘旁的 8、9、10 脚共用输出电极。四路负载归属没有板级电路图可证实。",
+      "part": "load1",
+      "explode": [
+        0,
+        0,
+        4
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "power",
+      "name": "电源管理区",
+      "subtitle": "5 × 5 mm 封装 · 型号待核",
+      "description": "这里能看到一颗黑色方形封装、灰色双端器件和四颗负载开关。微距也未能读出方形封装型号，暂不指定其电路功能。",
+      "part": "pmic",
+      "explode": [
+        0,
+        0,
+        4
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "passives",
+      "name": "贴片与包边件",
+      "subtitle": "按实物点位逐个安装",
+      "description": "米色和深色小件按照片外形匹配公共库，较大的灰色双端器件保留金属包边。无原理图时不标阻值、电感量或电容量。",
+      "part": "band32_1",
+      "explode": [
+        0,
+        0,
+        2.35
+      ],
+      "hide": [
+        "face"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "face",
+      "name": "990 PRO",
+      "subtitle": "2 TB · 2022.09 无散热器样品",
+      "description": "标准版生产标签。厂商型号 MZ-V9P2T0，板上标注 MZVL72T0HDLB。省略设备独有信息。点击下方芯片可移开标签。",
+      "part": "faceLabel",
+      "explode": [
+        0,
+        0,
+        8
+      ],
+      "hide": [],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "rear",
+      "name": "背面认证标贴",
+      "subtitle": "单面布局 · 无背面芯片",
+      "description": "背面只见阻焊、过孔、丝印和一张认证标贴。实拍仍保留标签，覆盖区不可见。",
+      "part": "rear",
+      "explode": [
+        0,
+        0,
+        -6
+      ],
+      "hide": [],
+      "direction": "back",
+      "grade": "observed"
+    }
+  ]
+}

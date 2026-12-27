@@ -1,0 +1,6969 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "upper-cover"
+      },
+      {
+        "id": "upper-ground"
+      },
+      {
+        "id": "lower-case"
+      },
+      {
+        "id": "mount-ear"
+      },
+      {
+        "id": "label"
+      },
+      {
+        "id": "standoffs"
+      },
+      {
+        "id": "upper-shoulders"
+      },
+      {
+        "id": "screw-1"
+      },
+      {
+        "id": "screw-2"
+      },
+      {
+        "id": "screw-3"
+      },
+      {
+        "id": "fin-1"
+      },
+      {
+        "id": "fin-2"
+      },
+      {
+        "id": "fin-3"
+      },
+      {
+        "id": "fin-4"
+      },
+      {
+        "id": "fin-5"
+      },
+      {
+        "id": "fin-6"
+      },
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "edge-1c"
+      },
+      {
+        "id": "edge-routing"
+      },
+      {
+        "id": "foil-top"
+      },
+      {
+        "id": "silk-top"
+      },
+      {
+        "id": "foil-bottom"
+      },
+      {
+        "id": "silk-bottom"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "tim-controller"
+      },
+      {
+        "id": "nand-1"
+      },
+      {
+        "id": "tim-nand-1"
+      },
+      {
+        "id": "nand-2"
+      },
+      {
+        "id": "tim-nand-2"
+      },
+      {
+        "id": "nand-3"
+      },
+      {
+        "id": "tim-nand-3"
+      },
+      {
+        "id": "nand-4"
+      },
+      {
+        "id": "tim-nand-4"
+      },
+      {
+        "id": "nand-5"
+      },
+      {
+        "id": "tim-nand-5"
+      },
+      {
+        "id": "nand-6"
+      },
+      {
+        "id": "tim-nand-6"
+      },
+      {
+        "id": "nand-7"
+      },
+      {
+        "id": "tim-nand-7"
+      },
+      {
+        "id": "nand-8"
+      },
+      {
+        "id": "tim-nand-8"
+      },
+      {
+        "id": "dram-1"
+      },
+      {
+        "id": "tim-dram-1"
+      },
+      {
+        "id": "dram-2"
+      },
+      {
+        "id": "tim-dram-2"
+      },
+      {
+        "id": "power-main"
+      },
+      {
+        "id": "power-aux"
+      },
+      {
+        "id": "switch-1"
+      },
+      {
+        "id": "switch-2"
+      },
+      {
+        "id": "switch-3"
+      },
+      {
+        "id": "switch-4"
+      },
+      {
+        "id": "switch-5"
+      },
+      {
+        "id": "inductor-1"
+      },
+      {
+        "id": "inductor-2"
+      },
+      {
+        "id": "inductor-3"
+      },
+      {
+        "id": "inductor-4"
+      },
+      {
+        "id": "plp-1"
+      },
+      {
+        "id": "plp-2"
+      },
+      {
+        "id": "plp-3"
+      },
+      {
+        "id": "plp-4"
+      },
+      {
+        "id": "plp-5"
+      },
+      {
+        "id": "plp-6"
+      },
+      {
+        "id": "plp-site"
+      },
+      {
+        "id": "xtal"
+      },
+      {
+        "id": "status"
+      },
+      {
+        "id": "smt-top-pcie"
+      },
+      {
+        "id": "smt-top-memory"
+      },
+      {
+        "id": "smt-top-power"
+      },
+      {
+        "id": "smt-bottom-pcie"
+      },
+      {
+        "id": "smt-bottom-memory"
+      },
+      {
+        "id": "smt-bottom-power"
+      }
+    ],
+    "shots": {
+      "upper-cover": {
+        "main": {
+          "view": "detail",
+          "target": "upper-cover",
+          "frame": [
+            "upper-cover"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "upper-ground": {
+        "main": {
+          "view": "detail",
+          "target": "upper-ground",
+          "frame": [
+            "upper-ground"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "lower-case": {
+        "main": {
+          "view": "detail",
+          "target": "lower-case",
+          "frame": [
+            "lower-case"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "mount-ear": {
+        "main": {
+          "view": "detail",
+          "target": "mount-ear",
+          "frame": [
+            "mount-ear"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "label": {
+        "main": {
+          "view": "detail",
+          "target": "label",
+          "frame": [
+            "label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "standoffs": {
+        "main": {
+          "view": "detail",
+          "target": "standoffs",
+          "frame": [
+            "standoffs"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "upper-shoulders": {
+        "main": {
+          "view": "detail",
+          "target": "upper-shoulders",
+          "frame": [
+            "upper-shoulders"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "screw-1": {
+        "main": {
+          "view": "detail",
+          "target": "screw-1",
+          "frame": [
+            "screw-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "screw-2": {
+        "main": {
+          "view": "detail",
+          "target": "screw-2",
+          "frame": [
+            "screw-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "screw-3": {
+        "main": {
+          "view": "detail",
+          "target": "screw-3",
+          "frame": [
+            "screw-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "fin-1": {
+        "main": {
+          "view": "detail",
+          "target": "fin-1",
+          "frame": [
+            "fin-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fin-2": {
+        "main": {
+          "view": "detail",
+          "target": "fin-2",
+          "frame": [
+            "fin-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fin-3": {
+        "main": {
+          "view": "detail",
+          "target": "fin-3",
+          "frame": [
+            "fin-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fin-4": {
+        "main": {
+          "view": "detail",
+          "target": "fin-4",
+          "frame": [
+            "fin-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fin-5": {
+        "main": {
+          "view": "detail",
+          "target": "fin-5",
+          "frame": [
+            "fin-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fin-6": {
+        "main": {
+          "view": "detail",
+          "target": "fin-6",
+          "frame": [
+            "fin-6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "edge-1c": {
+        "main": {
+          "view": "detail",
+          "target": "edge-1c",
+          "frame": [
+            "edge-1c"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "edge-routing": {
+        "main": {
+          "view": "detail",
+          "target": "edge-routing",
+          "frame": [
+            "edge-routing"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "foil-top": {
+        "main": {
+          "view": "detail",
+          "target": "foil-top",
+          "frame": [
+            "foil-top"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "silk-top": {
+        "main": {
+          "view": "detail",
+          "target": "silk-top",
+          "frame": [
+            "silk-top"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "foil-bottom": {
+        "main": {
+          "view": "detail",
+          "target": "foil-bottom",
+          "frame": [
+            "foil-bottom"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "silk-bottom": {
+        "main": {
+          "view": "detail",
+          "target": "silk-bottom",
+          "frame": [
+            "silk-bottom"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-controller": {
+        "main": {
+          "view": "detail",
+          "target": "tim-controller",
+          "frame": [
+            "tim-controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-1": {
+        "main": {
+          "view": "detail",
+          "target": "nand-1",
+          "frame": [
+            "nand-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-1": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-1",
+          "frame": [
+            "tim-nand-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-2": {
+        "main": {
+          "view": "detail",
+          "target": "nand-2",
+          "frame": [
+            "nand-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-2": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-2",
+          "frame": [
+            "tim-nand-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-3": {
+        "main": {
+          "view": "detail",
+          "target": "nand-3",
+          "frame": [
+            "nand-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-3": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-3",
+          "frame": [
+            "tim-nand-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-4": {
+        "main": {
+          "view": "detail",
+          "target": "nand-4",
+          "frame": [
+            "nand-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-4": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-4",
+          "frame": [
+            "tim-nand-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-5": {
+        "main": {
+          "view": "detail",
+          "target": "nand-5",
+          "frame": [
+            "nand-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-5": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-5",
+          "frame": [
+            "tim-nand-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-6": {
+        "main": {
+          "view": "detail",
+          "target": "nand-6",
+          "frame": [
+            "nand-6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-6": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-6",
+          "frame": [
+            "tim-nand-6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-7": {
+        "main": {
+          "view": "detail",
+          "target": "nand-7",
+          "frame": [
+            "nand-7"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-7": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-7",
+          "frame": [
+            "tim-nand-7"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "nand-8": {
+        "main": {
+          "view": "detail",
+          "target": "nand-8",
+          "frame": [
+            "nand-8"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-nand-8": {
+        "main": {
+          "view": "detail",
+          "target": "tim-nand-8",
+          "frame": [
+            "tim-nand-8"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "dram-1": {
+        "main": {
+          "view": "detail",
+          "target": "dram-1",
+          "frame": [
+            "dram-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-dram-1": {
+        "main": {
+          "view": "detail",
+          "target": "tim-dram-1",
+          "frame": [
+            "tim-dram-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "dram-2": {
+        "main": {
+          "view": "detail",
+          "target": "dram-2",
+          "frame": [
+            "dram-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "tim-dram-2": {
+        "main": {
+          "view": "detail",
+          "target": "tim-dram-2",
+          "frame": [
+            "tim-dram-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1"
+          ]
+        }
+      },
+      "power-main": {
+        "main": {
+          "view": "detail",
+          "target": "power-main",
+          "frame": [
+            "power-main"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "power-aux": {
+        "main": {
+          "view": "detail",
+          "target": "power-aux",
+          "frame": [
+            "power-aux"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "switch-1": {
+        "main": {
+          "view": "detail",
+          "target": "switch-1",
+          "frame": [
+            "switch-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "switch-2": {
+        "main": {
+          "view": "detail",
+          "target": "switch-2",
+          "frame": [
+            "switch-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "switch-3": {
+        "main": {
+          "view": "detail",
+          "target": "switch-3",
+          "frame": [
+            "switch-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "switch-4": {
+        "main": {
+          "view": "detail",
+          "target": "switch-4",
+          "frame": [
+            "switch-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "switch-5": {
+        "main": {
+          "view": "detail",
+          "target": "switch-5",
+          "frame": [
+            "switch-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "inductor-1": {
+        "main": {
+          "view": "detail",
+          "target": "inductor-1",
+          "frame": [
+            "inductor-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "inductor-2": {
+        "main": {
+          "view": "detail",
+          "target": "inductor-2",
+          "frame": [
+            "inductor-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "inductor-3": {
+        "main": {
+          "view": "detail",
+          "target": "inductor-3",
+          "frame": [
+            "inductor-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "inductor-4": {
+        "main": {
+          "view": "detail",
+          "target": "inductor-4",
+          "frame": [
+            "inductor-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-1": {
+        "main": {
+          "view": "detail",
+          "target": "plp-1",
+          "frame": [
+            "plp-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-2": {
+        "main": {
+          "view": "detail",
+          "target": "plp-2",
+          "frame": [
+            "plp-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-3": {
+        "main": {
+          "view": "detail",
+          "target": "plp-3",
+          "frame": [
+            "plp-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-4": {
+        "main": {
+          "view": "detail",
+          "target": "plp-4",
+          "frame": [
+            "plp-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-5": {
+        "main": {
+          "view": "detail",
+          "target": "plp-5",
+          "frame": [
+            "plp-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-6": {
+        "main": {
+          "view": "detail",
+          "target": "plp-6",
+          "frame": [
+            "plp-6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "plp-site": {
+        "main": {
+          "view": "detail",
+          "target": "plp-site",
+          "frame": [
+            "plp-site"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "xtal": {
+        "main": {
+          "view": "detail",
+          "target": "xtal",
+          "frame": [
+            "xtal"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "status": {
+        "main": {
+          "view": "detail",
+          "target": "status",
+          "frame": [
+            "status"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-top-pcie": {
+        "main": {
+          "view": "detail",
+          "target": "smt-top-pcie",
+          "frame": [
+            "smt-top-pcie"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-top-memory": {
+        "main": {
+          "view": "detail",
+          "target": "smt-top-memory",
+          "frame": [
+            "smt-top-memory"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-top-power": {
+        "main": {
+          "view": "detail",
+          "target": "smt-top-power",
+          "frame": [
+            "smt-top-power"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-bottom-pcie": {
+        "main": {
+          "view": "detail",
+          "target": "smt-bottom-pcie",
+          "frame": [
+            "smt-bottom-pcie"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-bottom-memory": {
+        "main": {
+          "view": "detail",
+          "target": "smt-bottom-memory",
+          "frame": [
+            "smt-bottom-memory"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      },
+      "smt-bottom-power": {
+        "main": {
+          "view": "detail",
+          "target": "smt-bottom-power",
+          "frame": [
+            "smt-bottom-power"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper-cover",
+            "upper-ground",
+            "lower-case",
+            "mount-ear",
+            "label",
+            "standoffs",
+            "upper-shoulders",
+            "screw-1",
+            "screw-2",
+            "screw-3",
+            "fin-1",
+            "fin-2",
+            "fin-3",
+            "fin-4",
+            "fin-5",
+            "fin-6",
+            "tim-controller",
+            "tim-nand-1",
+            "tim-nand-2",
+            "tim-nand-3",
+            "tim-nand-4",
+            "tim-nand-5",
+            "tim-nand-6",
+            "tim-nand-7",
+            "tim-nand-8",
+            "tim-dram-1",
+            "tim-dram-2"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "upper-cover": "upper-cover",
+      "upper-ground": "upper-ground",
+      "lower-case": "lower-case",
+      "mount-ear": "mount-ear",
+      "label": "label",
+      "standoffs": "standoffs",
+      "upper-shoulders": "upper-shoulders",
+      "screw-1": "screw-1",
+      "screw-2": "screw-2",
+      "screw-3": "screw-3",
+      "fin-1": "fin-1",
+      "fin-2": "fin-2",
+      "fin-3": "fin-3",
+      "fin-4": "fin-4",
+      "fin-5": "fin-5",
+      "fin-6": "fin-6",
+      "pcb": "pcb",
+      "edge-1c": "edge-1c",
+      "edge-routing": "edge-routing",
+      "foil-top": "foil-top",
+      "silk-top": "silk-top",
+      "foil-bottom": "foil-bottom",
+      "silk-bottom": "silk-bottom",
+      "controller": "controller",
+      "tim-controller": "tim-controller",
+      "nand-1": "nand-1",
+      "tim-nand-1": "tim-nand-1",
+      "nand-2": "nand-2",
+      "tim-nand-2": "tim-nand-2",
+      "nand-3": "nand-3",
+      "tim-nand-3": "tim-nand-3",
+      "nand-4": "nand-4",
+      "tim-nand-4": "tim-nand-4",
+      "nand-5": "nand-5",
+      "tim-nand-5": "tim-nand-5",
+      "nand-6": "nand-6",
+      "tim-nand-6": "tim-nand-6",
+      "nand-7": "nand-7",
+      "tim-nand-7": "tim-nand-7",
+      "nand-8": "nand-8",
+      "tim-nand-8": "tim-nand-8",
+      "dram-1": "dram-1",
+      "tim-dram-1": "tim-dram-1",
+      "dram-2": "dram-2",
+      "tim-dram-2": "tim-dram-2",
+      "power-main": "power-main",
+      "power-aux": "power-aux",
+      "switch-1": "switch-1",
+      "switch-2": "switch-2",
+      "switch-3": "switch-3",
+      "switch-4": "switch-4",
+      "switch-5": "switch-5",
+      "inductor-1": "inductor-1",
+      "inductor-2": "inductor-2",
+      "inductor-3": "inductor-3",
+      "inductor-4": "inductor-4",
+      "plp-1": "plp-1",
+      "plp-2": "plp-2",
+      "plp-3": "plp-3",
+      "plp-4": "plp-4",
+      "plp-5": "plp-5",
+      "plp-6": "plp-6",
+      "plp-site": "plp-site",
+      "xtal": "xtal",
+      "status": "status",
+      "smt-top-pcie": "smt-top-pcie",
+      "smt-top-memory": "smt-top-memory",
+      "smt-top-power": "smt-top-power",
+      "smt-bottom-pcie": "smt-bottom-pcie",
+      "smt-bottom-memory": "smt-bottom-memory",
+      "smt-bottom-power": "smt-bottom-power"
+    },
+    "markers": [
+      {
+        "part": "upper-cover",
+        "owner": "upper-cover",
+        "origin": [
+          56.205,
+          16.875,
+          7.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "upper-ground",
+        "owner": "upper-ground",
+        "origin": [
+          108.705,
+          16.875,
+          7.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "lower-case",
+        "owner": "lower-case",
+        "origin": [
+          60,
+          16.875,
+          -2
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "mount-ear",
+        "owner": "mount-ear",
+        "origin": [
+          115.625,
+          16.875,
+          -2
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "label",
+        "owner": "label",
+        "origin": [
+          53.25,
+          16.86,
+          7.435
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fin-1",
+        "owner": "fin-1",
+        "origin": [
+          56.835,
+          5.988,
+          -7.5
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "controller",
+        "owner": "controller",
+        "origin": [
+          21.87,
+          14.11,
+          0.1070000000000001
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "nand-1",
+        "owner": "nand-1",
+        "origin": [
+          49.12,
+          10.72,
+          0.702
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "dram-1",
+        "owner": "dram-1",
+        "origin": [
+          38.55,
+          26.7,
+          0.8530000000000001
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.75,
+          -0.68,
+          1.33
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.03,
+          -0.11,
+          -1
+        ],
+        "hidden": [
+          "upper-cover",
+          "upper-ground",
+          "lower-case",
+          "mount-ear",
+          "label",
+          "standoffs",
+          "upper-shoulders",
+          "screw-1",
+          "screw-2",
+          "screw-3",
+          "fin-1",
+          "fin-2",
+          "fin-3",
+          "fin-4",
+          "fin-5",
+          "fin-6",
+          "tim-controller",
+          "tim-nand-1",
+          "tim-nand-2",
+          "tim-nand-3",
+          "tim-nand-4",
+          "tim-nand-5",
+          "tim-nand-6",
+          "tim-nand-7",
+          "tim-nand-8",
+          "tim-dram-1",
+          "tim-dram-2"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          -0.65,
+          -1,
+          0.52
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "upper-cover",
+      "part": "upper-cover",
+      "label": "主盖 · 黑色阳极铝与沉台",
+      "name": "主盖 · 黑色阳极铝与沉台",
+      "subtitle": "主盖 · 黑色阳极铝与沉台",
+      "title": "主盖 · 黑色阳极铝与沉台",
+      "description": "同容量 TweakTown 标签面可见黑色盖板、下沉长方铭牌位和尾部导电带。内部台阶、螺柱及细节厚度按 15 mm 内腔推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "upper-ground",
+      "part": "upper-ground",
+      "label": "主盖尾端 · 导电接触面",
+      "name": "主盖尾端 · 导电接触面",
+      "subtitle": "主盖尾端 · 导电接触面",
+      "title": "主盖尾端 · 导电接触面",
+      "description": "同容量正面和装机图见亮色端带。两个螺钉落在金属带内，接地面积依据实拍。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "lower-case",
+      "part": "lower-case",
+      "label": "散热底壳 · 中板与侧导轨",
+      "name": "散热底壳 · 中板与侧导轨",
+      "subtitle": "散热底壳 · 中板与侧导轨",
+      "title": "散热底壳 · 中板与侧导轨",
+      "description": "背面承托 6 条纵向散热鳍。长边留壳体分缝，连接器端开导向口，侧缘局部有银色接地段。内壁轮廓按装配推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "chassis"
+    },
+    {
+      "id": "mount-ear",
+      "part": "mount-ear",
+      "label": "锁扣安装耳 · 双阶通孔",
+      "name": "锁扣安装耳 · 双阶通孔",
+      "subtitle": "锁扣安装耳 · 双阶通孔",
+      "title": "锁扣安装耳 · 双阶通孔",
+      "description": "Micron 图 3 明示两孔直径 2.70、离壳前沿 108.00，W 边到孔心 3.55 和 30.05 mm。照片确认背面扩孔，扩孔 4.70 深 1.20、耳厚 2.20 参考 SFF-TA-1006。无附装机箱拉手。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "label",
+      "part": "label",
+      "label": "覆膜铭牌 · micron 9550",
+      "name": "覆膜铭牌 · micron 9550",
+      "subtitle": "覆膜铭牌 · micron 9550",
+      "title": "覆膜铭牌 · micron 9550",
+      "description": "同款照片的黑色铭牌仅见新字标、9550 与 E1.S SSD | PCIe® NVMe™。按照片重描轮廓，以 Inter 字体重排型号与协议，没有添加容量、生产号和条码。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "standoffs",
+      "part": "standoffs",
+      "label": "板定位 · 螺柱与绝缘肩",
+      "name": "板定位 · 螺柱与绝缘肩",
+      "subtitle": "板定位 · 螺柱与绝缘肩",
+      "title": "板定位 · 螺柱与绝缘肩",
+      "description": "三只螺柱轴线由外壳紧固点下投，第四个定位点参考 7450 E1.S 板角焊环。螺柱与内侧垫圈尺寸为装配推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "upper-shoulders",
+      "part": "upper-shoulders",
+      "label": "压板肩套 · 三点定位",
+      "name": "压板肩套 · 三点定位",
+      "subtitle": "压板肩套 · 三点定位",
+      "title": "压板肩套 · 三点定位",
+      "description": "主盖内的三处环形肩套对准板角金属孔。平面避开侧壁，闭合时端面压至焊环上方。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "screw-1",
+      "part": "screw-1",
+      "label": "盖板紧固螺钉 1 · 内梅花",
+      "name": "盖板紧固螺钉 1 · 内梅花",
+      "subtitle": "盖板紧固螺钉 1 · 内梅花",
+      "title": "盖板紧固螺钉 1 · 内梅花",
+      "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "screw-2",
+      "part": "screw-2",
+      "label": "盖板紧固螺钉 2 · 内梅花",
+      "name": "盖板紧固螺钉 2 · 内梅花",
+      "subtitle": "盖板紧固螺钉 2 · 内梅花",
+      "title": "盖板紧固螺钉 2 · 内梅花",
+      "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "screw-3",
+      "part": "screw-3",
+      "label": "盖板紧固螺钉 3 · 内梅花",
+      "name": "盖板紧固螺钉 3 · 内梅花",
+      "subtitle": "盖板紧固螺钉 3 · 内梅花",
+      "title": "盖板紧固螺钉 3 · 内梅花",
+      "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "fin-1",
+      "part": "fin-1",
+      "label": "纵向散热鳍 1",
+      "name": "纵向散热鳍 1",
+      "subtitle": "纵向散热鳍 1",
+      "title": "纵向散热鳍 1",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-2",
+      "part": "fin-2",
+      "label": "纵向散热鳍 2",
+      "name": "纵向散热鳍 2",
+      "subtitle": "纵向散热鳍 2",
+      "title": "纵向散热鳍 2",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-3",
+      "part": "fin-3",
+      "label": "纵向散热鳍 3",
+      "name": "纵向散热鳍 3",
+      "subtitle": "纵向散热鳍 3",
+      "title": "纵向散热鳍 3",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-4",
+      "part": "fin-4",
+      "label": "纵向散热鳍 4",
+      "name": "纵向散热鳍 4",
+      "subtitle": "纵向散热鳍 4",
+      "title": "纵向散热鳍 4",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-5",
+      "part": "fin-5",
+      "label": "纵向散热鳍 5",
+      "name": "纵向散热鳍 5",
+      "subtitle": "纵向散热鳍 5",
+      "title": "纵向散热鳍 5",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-6",
+      "part": "fin-6",
+      "label": "纵向散热鳍 6",
+      "name": "纵向散热鳍 6",
+      "subtitle": "纵向散热鳍 6",
+      "title": "纵向散热鳍 6",
+      "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "双面 PCB · 阻焊、芯板与定位孔",
+      "name": "双面 PCB · 阻焊、芯板与定位孔",
+      "subtitle": "双面 PCB · 阻焊、芯板与定位孔",
+      "title": "双面 PCB · 阻焊、芯板与定位孔",
+      "description": "卡边露出段为绿色阻焊。板形和排件参考 Micron 7450 E1.S 5.9 mm 的裸板，按本型号 15 mm 壳、三枚外螺钉和尾窗重排。内层叠构、焊盘、走线和定位孔未经同版板图确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "edge-1c",
+      "part": "edge-1c",
+      "label": "E1.S 盘端 · 1C 双面 56 触点",
+      "name": "E1.S 盘端 · 1C 双面 56 触点",
+      "subtitle": "E1.S 盘端 · 1C 双面 56 触点",
+      "title": "E1.S 盘端 · 1C 双面 56 触点",
+      "description": "PCIe 5.0 ×4 单端口。标准件 local.standard-sff-ta-1002-1c@1.0.0 整体绕 Z 旋转 180°，向左插入。正反各 28 位，节距 0.60 mm，舌宽 18.48 mm，镀金厚度包络 1.57 mm。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "edge-routing",
+      "part": "edge-routing",
+      "label": "板边扇出 · 两面走线与过孔",
+      "name": "板边扇出 · 两面走线与过孔",
+      "subtitle": "板边扇出 · 两面走线与过孔",
+      "title": "板边扇出 · 两面走线与过孔",
+      "description": "参考同容量整机露出段可见的绿油和扇出方向，使用公共件实际触片中心。露出段以后只表达铜层起伏和拐角，未恢复电气网表。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "trace"
+    },
+    {
+      "id": "foil-top",
+      "part": "foil-top",
+      "label": "标签侧 · 走线和测试点",
+      "name": "标签侧 · 走线和测试点",
+      "subtitle": "标签侧 · 走线和测试点",
+      "title": "标签侧 · 走线和测试点",
+      "description": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "trace"
+    },
+    {
+      "id": "silk-top",
+      "part": "silk-top",
+      "label": "标签侧 · 印刷定位记号",
+      "name": "标签侧 · 印刷定位记号",
+      "subtitle": "标签侧 · 印刷定位记号",
+      "title": "标签侧 · 印刷定位记号",
+      "description": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "silkscreen"
+    },
+    {
+      "id": "foil-bottom",
+      "part": "foil-bottom",
+      "label": "鳍片侧 · 走线和测试点",
+      "name": "鳍片侧 · 走线和测试点",
+      "subtitle": "鳍片侧 · 走线和测试点",
+      "title": "鳍片侧 · 走线和测试点",
+      "description": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "trace"
+    },
+    {
+      "id": "silk-bottom",
+      "part": "silk-bottom",
+      "label": "鳍片侧 · 印刷定位记号",
+      "name": "鳍片侧 · 印刷定位记号",
+      "subtitle": "鳍片侧 · 印刷定位记号",
+      "title": "鳍片侧 · 印刷定位记号",
+      "description": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "silkscreen"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "Micron 主控 ASIC · 金属均热盖",
+      "name": "Micron 主控 ASIC · 金属均热盖",
+      "subtitle": "Micron 主控 ASIC · 金属均热盖",
+      "title": "Micron 主控 ASIC · 金属均热盖",
+      "description": "9550 资料确认自研 ASIC，评测称 16 通道。依据 7450 企业盘金属盖外形和散热鳍位置推定封装及布置，真实主控短码与封装尺寸未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "tim-controller",
+      "part": "tim-controller",
+      "label": "鳍片侧导热垫 · 主控",
+      "name": "鳍片侧导热垫 · 主控",
+      "subtitle": "鳍片侧导热垫 · 主控",
+      "title": "鳍片侧导热垫 · 主控",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-1",
+      "part": "nand-1",
+      "label": "鳍片侧 · Micron G8 TLC 1",
+      "name": "鳍片侧 · Micron G8 TLC 1",
+      "subtitle": "鳍片侧 · Micron G8 TLC 1",
+      "title": "鳍片侧 · Micron G8 TLC 1",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-1",
+      "part": "tim-nand-1",
+      "label": "鳍片侧导热垫 · 闪存 1",
+      "name": "鳍片侧导热垫 · 闪存 1",
+      "subtitle": "鳍片侧导热垫 · 闪存 1",
+      "title": "鳍片侧导热垫 · 闪存 1",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-2",
+      "part": "nand-2",
+      "label": "鳍片侧 · Micron G8 TLC 2",
+      "name": "鳍片侧 · Micron G8 TLC 2",
+      "subtitle": "鳍片侧 · Micron G8 TLC 2",
+      "title": "鳍片侧 · Micron G8 TLC 2",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-2",
+      "part": "tim-nand-2",
+      "label": "鳍片侧导热垫 · 闪存 2",
+      "name": "鳍片侧导热垫 · 闪存 2",
+      "subtitle": "鳍片侧导热垫 · 闪存 2",
+      "title": "鳍片侧导热垫 · 闪存 2",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-3",
+      "part": "nand-3",
+      "label": "鳍片侧 · Micron G8 TLC 3",
+      "name": "鳍片侧 · Micron G8 TLC 3",
+      "subtitle": "鳍片侧 · Micron G8 TLC 3",
+      "title": "鳍片侧 · Micron G8 TLC 3",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-3",
+      "part": "tim-nand-3",
+      "label": "鳍片侧导热垫 · 闪存 3",
+      "name": "鳍片侧导热垫 · 闪存 3",
+      "subtitle": "鳍片侧导热垫 · 闪存 3",
+      "title": "鳍片侧导热垫 · 闪存 3",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-4",
+      "part": "nand-4",
+      "label": "鳍片侧 · Micron G8 TLC 4",
+      "name": "鳍片侧 · Micron G8 TLC 4",
+      "subtitle": "鳍片侧 · Micron G8 TLC 4",
+      "title": "鳍片侧 · Micron G8 TLC 4",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-4",
+      "part": "tim-nand-4",
+      "label": "鳍片侧导热垫 · 闪存 4",
+      "name": "鳍片侧导热垫 · 闪存 4",
+      "subtitle": "鳍片侧导热垫 · 闪存 4",
+      "title": "鳍片侧导热垫 · 闪存 4",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-5",
+      "part": "nand-5",
+      "label": "标签侧 · Micron G8 TLC 5",
+      "name": "标签侧 · Micron G8 TLC 5",
+      "subtitle": "标签侧 · Micron G8 TLC 5",
+      "title": "标签侧 · Micron G8 TLC 5",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-5",
+      "part": "tim-nand-5",
+      "label": "标签侧导热垫 · 闪存 5",
+      "name": "标签侧导热垫 · 闪存 5",
+      "subtitle": "标签侧导热垫 · 闪存 5",
+      "title": "标签侧导热垫 · 闪存 5",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-6",
+      "part": "nand-6",
+      "label": "标签侧 · Micron G8 TLC 6",
+      "name": "标签侧 · Micron G8 TLC 6",
+      "subtitle": "标签侧 · Micron G8 TLC 6",
+      "title": "标签侧 · Micron G8 TLC 6",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-6",
+      "part": "tim-nand-6",
+      "label": "标签侧导热垫 · 闪存 6",
+      "name": "标签侧导热垫 · 闪存 6",
+      "subtitle": "标签侧导热垫 · 闪存 6",
+      "title": "标签侧导热垫 · 闪存 6",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-7",
+      "part": "nand-7",
+      "label": "标签侧 · Micron G8 TLC 7",
+      "name": "标签侧 · Micron G8 TLC 7",
+      "subtitle": "标签侧 · Micron G8 TLC 7",
+      "title": "标签侧 · Micron G8 TLC 7",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-7",
+      "part": "tim-nand-7",
+      "label": "标签侧导热垫 · 闪存 7",
+      "name": "标签侧导热垫 · 闪存 7",
+      "subtitle": "标签侧导热垫 · 闪存 7",
+      "title": "标签侧导热垫 · 闪存 7",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "nand-8",
+      "part": "nand-8",
+      "label": "标签侧 · Micron G8 TLC 8",
+      "name": "标签侧 · Micron G8 TLC 8",
+      "subtitle": "标签侧 · Micron G8 TLC 8",
+      "title": "标签侧 · Micron G8 TLC 8",
+      "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "tim-nand-8",
+      "part": "tim-nand-8",
+      "label": "标签侧导热垫 · 闪存 8",
+      "name": "标签侧导热垫 · 闪存 8",
+      "subtitle": "标签侧导热垫 · 闪存 8",
+      "title": "标签侧导热垫 · 闪存 8",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "dram-1",
+      "part": "dram-1",
+      "label": "鳍片侧 · Micron DRAM 缓存",
+      "name": "鳍片侧 · Micron DRAM 缓存",
+      "subtitle": "鳍片侧 · Micron DRAM 缓存",
+      "title": "鳍片侧 · Micron DRAM 缓存",
+      "description": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "dram"
+    },
+    {
+      "id": "tim-dram-1",
+      "part": "tim-dram-1",
+      "label": "鳍片侧导热垫 · DRAM",
+      "name": "鳍片侧导热垫 · DRAM",
+      "subtitle": "鳍片侧导热垫 · DRAM",
+      "title": "鳍片侧导热垫 · DRAM",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "dram-2",
+      "part": "dram-2",
+      "label": "标签侧 · Micron DRAM 缓存",
+      "name": "标签侧 · Micron DRAM 缓存",
+      "subtitle": "标签侧 · Micron DRAM 缓存",
+      "title": "标签侧 · Micron DRAM 缓存",
+      "description": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "dram"
+    },
+    {
+      "id": "tim-dram-2",
+      "part": "tim-dram-2",
+      "label": "标签侧导热垫 · DRAM",
+      "name": "标签侧导热垫 · DRAM",
+      "subtitle": "标签侧导热垫 · DRAM",
+      "title": "标签侧导热垫 · DRAM",
+      "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "power-main",
+      "part": "power-main",
+      "label": "鳍片侧 · 多路电源管理 IC",
+      "name": "鳍片侧 · 多路电源管理 IC",
+      "subtitle": "鳍片侧 · 多路电源管理 IC",
+      "title": "鳍片侧 · 多路电源管理 IC",
+      "description": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "power-aux",
+      "part": "power-aux",
+      "label": "标签侧 · 多路电源管理 IC",
+      "name": "标签侧 · 多路电源管理 IC",
+      "subtitle": "标签侧 · 多路电源管理 IC",
+      "title": "标签侧 · 多路电源管理 IC",
+      "description": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "switch-1",
+      "part": "switch-1",
+      "label": "鳍片侧 · 电源开关 1",
+      "name": "鳍片侧 · 电源开关 1",
+      "subtitle": "鳍片侧 · 电源开关 1",
+      "title": "鳍片侧 · 电源开关 1",
+      "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "switch-2",
+      "part": "switch-2",
+      "label": "标签侧 · 电源开关 2",
+      "name": "标签侧 · 电源开关 2",
+      "subtitle": "标签侧 · 电源开关 2",
+      "title": "标签侧 · 电源开关 2",
+      "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "switch-3",
+      "part": "switch-3",
+      "label": "标签侧 · 电源开关 3",
+      "name": "标签侧 · 电源开关 3",
+      "subtitle": "标签侧 · 电源开关 3",
+      "title": "标签侧 · 电源开关 3",
+      "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "switch-4",
+      "part": "switch-4",
+      "label": "标签侧 · 电源开关 4",
+      "name": "标签侧 · 电源开关 4",
+      "subtitle": "标签侧 · 电源开关 4",
+      "title": "标签侧 · 电源开关 4",
+      "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "switch-5",
+      "part": "switch-5",
+      "label": "标签侧 · 电源开关 5",
+      "name": "标签侧 · 电源开关 5",
+      "subtitle": "标签侧 · 电源开关 5",
+      "title": "标签侧 · 电源开关 5",
+      "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "inductor-1",
+      "part": "inductor-1",
+      "label": "鳍片侧 · 屏蔽功率电感 1",
+      "name": "鳍片侧 · 屏蔽功率电感 1",
+      "subtitle": "鳍片侧 · 屏蔽功率电感 1",
+      "title": "鳍片侧 · 屏蔽功率电感 1",
+      "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "inductor"
+    },
+    {
+      "id": "inductor-2",
+      "part": "inductor-2",
+      "label": "标签侧 · 屏蔽功率电感 2",
+      "name": "标签侧 · 屏蔽功率电感 2",
+      "subtitle": "标签侧 · 屏蔽功率电感 2",
+      "title": "标签侧 · 屏蔽功率电感 2",
+      "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "inductor-3",
+      "part": "inductor-3",
+      "label": "标签侧 · 屏蔽功率电感 3",
+      "name": "标签侧 · 屏蔽功率电感 3",
+      "subtitle": "标签侧 · 屏蔽功率电感 3",
+      "title": "标签侧 · 屏蔽功率电感 3",
+      "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "inductor-4",
+      "part": "inductor-4",
+      "label": "标签侧 · 屏蔽功率电感 4",
+      "name": "标签侧 · 屏蔽功率电感 4",
+      "subtitle": "标签侧 · 屏蔽功率电感 4",
+      "title": "标签侧 · 屏蔽功率电感 4",
+      "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "plp-1",
+      "part": "plp-1",
+      "label": "掉电保护 · 储能电容 1",
+      "name": "掉电保护 · 储能电容 1",
+      "subtitle": "掉电保护 · 储能电容 1",
+      "title": "掉电保护 · 储能电容 1",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-2",
+      "part": "plp-2",
+      "label": "掉电保护 · 储能电容 2",
+      "name": "掉电保护 · 储能电容 2",
+      "subtitle": "掉电保护 · 储能电容 2",
+      "title": "掉电保护 · 储能电容 2",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-3",
+      "part": "plp-3",
+      "label": "掉电保护 · 储能电容 3",
+      "name": "掉电保护 · 储能电容 3",
+      "subtitle": "掉电保护 · 储能电容 3",
+      "title": "掉电保护 · 储能电容 3",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-4",
+      "part": "plp-4",
+      "label": "掉电保护 · 储能电容 4",
+      "name": "掉电保护 · 储能电容 4",
+      "subtitle": "掉电保护 · 储能电容 4",
+      "title": "掉电保护 · 储能电容 4",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-5",
+      "part": "plp-5",
+      "label": "掉电保护 · 储能电容 5",
+      "name": "掉电保护 · 储能电容 5",
+      "subtitle": "掉电保护 · 储能电容 5",
+      "title": "掉电保护 · 储能电容 5",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-6",
+      "part": "plp-6",
+      "label": "掉电保护 · 储能电容 6",
+      "name": "掉电保护 · 储能电容 6",
+      "subtitle": "掉电保护 · 储能电容 6",
+      "title": "掉电保护 · 储能电容 6",
+      "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "plp-site",
+      "part": "plp-site",
+      "label": "储能电容预留焊盘",
+      "name": "储能电容预留焊盘",
+      "subtitle": "储能电容预留焊盘",
+      "title": "储能电容预留焊盘",
+      "description": "7450 E1.S 商品图在储能阵列中可见铜色空焊位。推定用于同类布板的阵列选装，9550 预留情况未经证实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pad"
+    },
+    {
+      "id": "xtal",
+      "part": "xtal",
+      "label": "基准时钟 · 屏蔽晶振",
+      "name": "基准时钟 · 屏蔽晶振",
+      "subtitle": "基准时钟 · 屏蔽晶振",
+      "title": "基准时钟 · 屏蔽晶振",
+      "description": "按企业盘控制器时钟需求放置四焊盘陶瓷基底金属封帽，位置、频率和规格尚无本型号原片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "oscillator"
+    },
+    {
+      "id": "status",
+      "part": "status",
+      "label": "尾部双状态灯 · 指示窗",
+      "name": "尾部双状态灯 · 指示窗",
+      "subtitle": "尾部双状态灯 · 指示窗",
+      "title": "尾部双状态灯 · 指示窗",
+      "description": "按 SFF-TA-1006 E1.S 尾部绿、琥珀双指示灯参考位置推断。默认无通电，未模拟机箱灯、灯效或活动时序。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "indicator"
+    },
+    {
+      "id": "smt-top-pcie",
+      "part": "smt-top-pcie",
+      "label": "标签侧 · 主控与链路去耦",
+      "name": "标签侧 · 主控与链路去耦",
+      "subtitle": "标签侧 · 主控与链路去耦",
+      "title": "标签侧 · 主控与链路去耦",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 189 件。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-top-memory",
+      "part": "smt-top-memory",
+      "label": "标签侧 · 存储总线与缓存旁路",
+      "name": "标签侧 · 存储总线与缓存旁路",
+      "subtitle": "标签侧 · 存储总线与缓存旁路",
+      "title": "标签侧 · 存储总线与缓存旁路",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 157 件。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-top-power",
+      "part": "smt-top-power",
+      "label": "标签侧 · 供电、监测与尾端阻容",
+      "name": "标签侧 · 供电、监测与尾端阻容",
+      "subtitle": "标签侧 · 供电、监测与尾端阻容",
+      "title": "标签侧 · 供电、监测与尾端阻容",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 216 件。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-bottom-pcie",
+      "part": "smt-bottom-pcie",
+      "label": "鳍片侧 · 主控与链路去耦",
+      "name": "鳍片侧 · 主控与链路去耦",
+      "subtitle": "鳍片侧 · 主控与链路去耦",
+      "title": "鳍片侧 · 主控与链路去耦",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 78 件。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-bottom-memory",
+      "part": "smt-bottom-memory",
+      "label": "鳍片侧 · 存储总线与缓存旁路",
+      "name": "鳍片侧 · 存储总线与缓存旁路",
+      "subtitle": "鳍片侧 · 存储总线与缓存旁路",
+      "title": "鳍片侧 · 存储总线与缓存旁路",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 166 件。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-bottom-power",
+      "part": "smt-bottom-power",
+      "label": "鳍片侧 · 供电、监测与尾端阻容",
+      "name": "鳍片侧 · 供电、监测与尾端阻容",
+      "subtitle": "鳍片侧 · 供电、监测与尾端阻容",
+      "title": "鳍片侧 · 供电、监测与尾端阻容",
+      "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 148 件。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "smd"
+    }
+  ],
+  "data": {
+    "id": "9550-pro",
+    "hash": "v-c7ff5e3b40a847",
+    "assetId": "v-c7ff5e3b40a847",
+    "dimensions": {
+      "width": 118.75,
+      "height": 33.75,
+      "depth": 15
+    },
+    "triangles": 695306,
+    "components": [
+      {
+        "id": "upper-cover",
+        "name": "主盖 · 黑色阳极铝与沉台",
+        "kind": "cover",
+        "grade": "observed",
+        "detail": "同容量 TweakTown 标签面可见黑色盖板、下沉长方铭牌位和尾部导电带。内部台阶、螺柱及细节厚度按 15 mm 内腔推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          32
+        ],
+        "label": "主盖 · 黑色阳极铝与沉台",
+        "level": "observed",
+        "center": [
+          56.205,
+          16.875,
+          5.64
+        ],
+        "size": [
+          97.41,
+          33.75,
+          3.72
+        ]
+      },
+      {
+        "id": "upper-ground",
+        "name": "主盖尾端 · 导电接触面",
+        "kind": "cover",
+        "grade": "observed",
+        "detail": "同容量正面和装机图见亮色端带。两个螺钉落在金属带内，接地面积依据实拍。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          32
+        ],
+        "label": "主盖尾端 · 导电接触面",
+        "level": "observed",
+        "center": [
+          108.705,
+          16.875,
+          5.64
+        ],
+        "size": [
+          7.59,
+          33.75,
+          3.72
+        ]
+      },
+      {
+        "id": "lower-case",
+        "name": "散热底壳 · 中板与侧导轨",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "背面承托 6 条纵向散热鳍。长边留壳体分缝，连接器端开导向口，侧缘局部有银色接地段。内壁轮廓按装配推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "散热底壳 · 中板与侧导轨",
+        "level": "observed",
+        "center": [
+          60,
+          16.875,
+          0.89
+        ],
+        "size": [
+          105,
+          33.75,
+          5.78
+        ]
+      },
+      {
+        "id": "mount-ear",
+        "name": "锁扣安装耳 · 双阶通孔",
+        "kind": "mount",
+        "grade": "verified",
+        "detail": "Micron 图 3 明示两孔直径 2.70、离壳前沿 108.00，W 边到孔心 3.55 和 30.05 mm。照片确认背面扩孔，扩孔 4.70 深 1.20、耳厚 2.20 参考 SFF-TA-1006。无附装机箱拉手。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "锁扣安装耳 · 双阶通孔",
+        "level": "verified",
+        "center": [
+          115.625,
+          16.875,
+          -0.9
+        ],
+        "size": [
+          6.25,
+          33.75,
+          2.2
+        ]
+      },
+      {
+        "id": "label",
+        "name": "覆膜铭牌 · micron 9550",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "同款照片的黑色铭牌仅见新字标、9550 与 E1.S SSD | PCIe® NVMe™。按照片重描轮廓，以 Inter 字体重排型号与协议，没有添加容量、生产号和条码。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "label": "覆膜铭牌 · micron 9550",
+        "level": "observed",
+        "center": [
+          53.25,
+          16.86,
+          7.337
+        ],
+        "size": [
+          50.06,
+          22.08,
+          0.196
+        ]
+      },
+      {
+        "id": "standoffs",
+        "name": "板定位 · 螺柱与绝缘肩",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "三只螺柱轴线由外壳紧固点下投，第四个定位点参考 7450 E1.S 板角焊环。螺柱与内侧垫圈尺寸为装配推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "板定位 · 螺柱与绝缘肩",
+        "level": "inferred",
+        "center": [
+          58.965,
+          16.715,
+          1.435
+        ],
+        "size": [
+          101.36089,
+          30.3809,
+          4.03
+        ]
+      },
+      {
+        "id": "upper-shoulders",
+        "name": "压板肩套 · 三点定位",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "主盖内的三处环形肩套对准板角金属孔。平面避开侧壁，闭合时端面压至焊环上方。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          32
+        ],
+        "label": "压板肩套 · 三点定位",
+        "level": "inferred",
+        "center": [
+          60.13,
+          16.715,
+          4.902
+        ],
+        "size": [
+          99.01069,
+          30.36069,
+          2.696
+        ]
+      },
+      {
+        "id": "screw-1",
+        "name": "盖板紧固螺钉 1 · 内梅花",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          49
+        ],
+        "label": "盖板紧固螺钉 1 · 内梅花",
+        "level": "observed",
+        "center": [
+          12.48,
+          30.04,
+          3.659
+        ],
+        "size": [
+          2.97045,
+          2.96031,
+          7.478
+        ]
+      },
+      {
+        "id": "screw-2",
+        "name": "盖板紧固螺钉 2 · 内梅花",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          49
+        ],
+        "label": "盖板紧固螺钉 2 · 内梅花",
+        "level": "observed",
+        "center": [
+          106.92,
+          3.39,
+          3.659
+        ],
+        "size": [
+          2.97045,
+          2.96031,
+          7.478
+        ]
+      },
+      {
+        "id": "screw-3",
+        "name": "盖板紧固螺钉 3 · 内梅花",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          49
+        ],
+        "label": "盖板紧固螺钉 3 · 内梅花",
+        "level": "observed",
+        "center": [
+          107.78,
+          30.02,
+          3.659
+        ],
+        "size": [
+          2.97045,
+          2.96031,
+          7.478
+        ]
+      },
+      {
+        "id": "fin-1",
+        "name": "纵向散热鳍 1",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 1",
+        "level": "observed",
+        "center": [
+          56.835,
+          5.988,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "fin-2",
+        "name": "纵向散热鳍 2",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 2",
+        "level": "observed",
+        "center": [
+          56.835,
+          10.372,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "fin-3",
+        "name": "纵向散热鳍 3",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 3",
+        "level": "observed",
+        "center": [
+          56.835,
+          14.714,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "fin-4",
+        "name": "纵向散热鳍 4",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 4",
+        "level": "observed",
+        "center": [
+          56.835,
+          19.065,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "fin-5",
+        "name": "纵向散热鳍 5",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 5",
+        "level": "observed",
+        "center": [
+          56.835,
+          23.39,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "fin-6",
+        "name": "纵向散热鳍 6",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -31
+        ],
+        "label": "纵向散热鳍 6",
+        "level": "observed",
+        "center": [
+          56.835,
+          27.745,
+          -4.75
+        ],
+        "size": [
+          98.47,
+          2.11,
+          5.5
+        ]
+      },
+      {
+        "id": "pcb",
+        "name": "双面 PCB · 阻焊、芯板与定位孔",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "卡边露出段为绿色阻焊。板形和排件参考 Micron 7450 E1.S 5.9 mm 的裸板，按本型号 15 mm 壳、三枚外螺钉和尾窗重排。内层叠构、焊盘、走线和定位孔未经同版板图确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "双面 PCB · 阻焊、芯板与定位孔",
+        "level": "inferred",
+        "center": [
+          59.37,
+          16.8725,
+          2.755
+        ],
+        "size": [
+          103.74,
+          31.055,
+          1.591
+        ]
+      },
+      {
+        "id": "edge-1c",
+        "name": "E1.S 盘端 · 1C 双面 56 触点",
+        "kind": "contact",
+        "grade": "verified",
+        "detail": "PCIe 5.0 ×4 单端口。标准件 local.standard-sff-ta-1002-1c@1.0.0 整体绕 Z 旋转 180°，向左插入。正反各 28 位，节距 0.60 mm，舌宽 18.48 mm，镀金厚度包络 1.57 mm。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "E1.S 盘端 · 1C 双面 56 触点",
+        "level": "verified",
+        "center": [
+          3.75,
+          21.335,
+          2.755
+        ],
+        "size": [
+          7.5,
+          18.48,
+          1.57
+        ]
+      },
+      {
+        "id": "edge-routing",
+        "name": "板边扇出 · 两面走线与过孔",
+        "kind": "trace",
+        "grade": "inferred",
+        "detail": "参考同容量整机露出段可见的绿油和扇出方向，使用公共件实际触片中心。露出段以后只表达铜层起伏和拐角，未恢复电气网表。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "板边扇出 · 两面走线与过孔",
+        "level": "inferred",
+        "center": [
+          7.84352,
+          20.70048,
+          2.755
+        ],
+        "size": [
+          9.68705,
+          17.48305,
+          1.571
+        ]
+      },
+      {
+        "id": "foil-top",
+        "name": "标签侧 · 走线和测试点",
+        "kind": "trace",
+        "grade": "inferred",
+        "detail": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 走线和测试点",
+        "level": "inferred",
+        "center": [
+          59.2791,
+          16.6709,
+          3.5363
+        ],
+        "size": [
+          101.4958,
+          29.3158,
+          0.0344
+        ]
+      },
+      {
+        "id": "silk-top",
+        "name": "标签侧 · 印刷定位记号",
+        "kind": "silkscreen",
+        "grade": "inferred",
+        "detail": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 印刷定位记号",
+        "level": "inferred",
+        "center": [
+          56.11,
+          16.325,
+          3.53875
+        ],
+        "size": [
+          94.466,
+          28.78285,
+          0.0255
+        ]
+      },
+      {
+        "id": "foil-bottom",
+        "name": "鳍片侧 · 走线和测试点",
+        "kind": "trace",
+        "grade": "inferred",
+        "detail": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 走线和测试点",
+        "level": "inferred",
+        "center": [
+          59.2791,
+          16.6709,
+          1.9737
+        ],
+        "size": [
+          101.4958,
+          29.3158,
+          0.0344
+        ]
+      },
+      {
+        "id": "silk-bottom",
+        "name": "鳍片侧 · 印刷定位记号",
+        "kind": "silkscreen",
+        "grade": "inferred",
+        "detail": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 印刷定位记号",
+        "level": "inferred",
+        "center": [
+          56.11,
+          16.325,
+          1.97125
+        ],
+        "size": [
+          94.466,
+          28.78285,
+          0.0255
+        ]
+      },
+      {
+        "id": "controller",
+        "name": "Micron 主控 ASIC · 金属均热盖",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "9550 资料确认自研 ASIC，评测称 16 通道。依据 7450 企业盘金属盖外形和散热鳍位置推定封装及布置，真实主控短码与封装尺寸未公开。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "Micron 主控 ASIC · 金属均热盖",
+        "level": "inferred",
+        "center": [
+          21.87,
+          14.11,
+          1.048
+        ],
+        "size": [
+          19.92,
+          19.92,
+          1.882
+        ]
+      },
+      {
+        "id": "tim-controller",
+        "name": "鳍片侧导热垫 · 主控",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · 主控",
+        "level": "inferred",
+        "center": [
+          21.87,
+          14.11,
+          -0.2395
+        ],
+        "size": [
+          13.48,
+          13.48,
+          0.681
+        ]
+      },
+      {
+        "id": "nand-1",
+        "name": "鳍片侧 · Micron G8 TLC 1",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · Micron G8 TLC 1",
+        "level": "inferred",
+        "center": [
+          49.12,
+          10.72,
+          1.3455
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-1",
+        "name": "鳍片侧导热垫 · 闪存 1",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · 闪存 1",
+        "level": "inferred",
+        "center": [
+          49.12,
+          10.72,
+          0.058
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.276
+        ]
+      },
+      {
+        "id": "nand-2",
+        "name": "鳍片侧 · Micron G8 TLC 2",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · Micron G8 TLC 2",
+        "level": "inferred",
+        "center": [
+          61.82,
+          10.72,
+          1.3455
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-2",
+        "name": "鳍片侧导热垫 · 闪存 2",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · 闪存 2",
+        "level": "inferred",
+        "center": [
+          61.82,
+          10.72,
+          0.058
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.276
+        ]
+      },
+      {
+        "id": "nand-3",
+        "name": "鳍片侧 · Micron G8 TLC 3",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · Micron G8 TLC 3",
+        "level": "inferred",
+        "center": [
+          74.52,
+          10.72,
+          1.3455
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-3",
+        "name": "鳍片侧导热垫 · 闪存 3",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · 闪存 3",
+        "level": "inferred",
+        "center": [
+          74.52,
+          10.72,
+          0.058
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.276
+        ]
+      },
+      {
+        "id": "nand-4",
+        "name": "鳍片侧 · Micron G8 TLC 4",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · Micron G8 TLC 4",
+        "level": "inferred",
+        "center": [
+          87.22,
+          10.72,
+          1.3455
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-4",
+        "name": "鳍片侧导热垫 · 闪存 4",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · 闪存 4",
+        "level": "inferred",
+        "center": [
+          87.22,
+          10.72,
+          0.058
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.276
+        ]
+      },
+      {
+        "id": "nand-5",
+        "name": "标签侧 · Micron G8 TLC 5",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · Micron G8 TLC 5",
+        "level": "inferred",
+        "center": [
+          49.12,
+          10.72,
+          4.1645
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-5",
+        "name": "标签侧导热垫 · 闪存 5",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "label": "标签侧导热垫 · 闪存 5",
+        "level": "inferred",
+        "center": [
+          49.12,
+          10.72,
+          5.532
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.436
+        ]
+      },
+      {
+        "id": "nand-6",
+        "name": "标签侧 · Micron G8 TLC 6",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · Micron G8 TLC 6",
+        "level": "inferred",
+        "center": [
+          61.82,
+          10.72,
+          4.1645
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-6",
+        "name": "标签侧导热垫 · 闪存 6",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "label": "标签侧导热垫 · 闪存 6",
+        "level": "inferred",
+        "center": [
+          61.82,
+          10.72,
+          5.532
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.436
+        ]
+      },
+      {
+        "id": "nand-7",
+        "name": "标签侧 · Micron G8 TLC 7",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · Micron G8 TLC 7",
+        "level": "inferred",
+        "center": [
+          74.52,
+          10.72,
+          4.1645
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-7",
+        "name": "标签侧导热垫 · 闪存 7",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "label": "标签侧导热垫 · 闪存 7",
+        "level": "inferred",
+        "center": [
+          74.52,
+          10.72,
+          5.532
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.436
+        ]
+      },
+      {
+        "id": "nand-8",
+        "name": "标签侧 · Micron G8 TLC 8",
+        "kind": "nand",
+        "grade": "inferred",
+        "detail": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · Micron G8 TLC 8",
+        "level": "inferred",
+        "center": [
+          87.22,
+          10.72,
+          4.1645
+        ],
+        "size": [
+          11.5,
+          13.5,
+          1.287
+        ]
+      },
+      {
+        "id": "tim-nand-8",
+        "name": "标签侧导热垫 · 闪存 8",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "label": "标签侧导热垫 · 闪存 8",
+        "level": "inferred",
+        "center": [
+          87.22,
+          10.72,
+          5.532
+        ],
+        "size": [
+          10.95,
+          12.96,
+          1.436
+        ]
+      },
+      {
+        "id": "dram-1",
+        "name": "鳍片侧 · Micron DRAM 缓存",
+        "kind": "dram",
+        "grade": "inferred",
+        "detail": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · Micron DRAM 缓存",
+        "level": "inferred",
+        "center": [
+          38.55,
+          26.7,
+          1.421
+        ],
+        "size": [
+          12.9,
+          7.3,
+          1.136
+        ]
+      },
+      {
+        "id": "tim-dram-1",
+        "name": "鳍片侧导热垫 · DRAM",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "label": "鳍片侧导热垫 · DRAM",
+        "level": "inferred",
+        "center": [
+          38.55,
+          26.7,
+          0.1335
+        ],
+        "size": [
+          12.49,
+          6.87,
+          1.427
+        ]
+      },
+      {
+        "id": "dram-2",
+        "name": "标签侧 · Micron DRAM 缓存",
+        "kind": "dram",
+        "grade": "inferred",
+        "detail": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · Micron DRAM 缓存",
+        "level": "inferred",
+        "center": [
+          38.55,
+          26.7,
+          4.089
+        ],
+        "size": [
+          12.9,
+          7.3,
+          1.136
+        ]
+      },
+      {
+        "id": "tim-dram-2",
+        "name": "标签侧导热垫 · DRAM",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "label": "标签侧导热垫 · DRAM",
+        "level": "inferred",
+        "center": [
+          38.55,
+          26.7,
+          5.4565
+        ],
+        "size": [
+          12.49,
+          6.87,
+          1.587
+        ]
+      },
+      {
+        "id": "power-main",
+        "name": "鳍片侧 · 多路电源管理 IC",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 多路电源管理 IC",
+        "level": "inferred",
+        "center": [
+          55.45,
+          25.25,
+          1.5075
+        ],
+        "size": [
+          5.79,
+          5.79,
+          0.935
+        ]
+      },
+      {
+        "id": "power-aux",
+        "name": "标签侧 · 多路电源管理 IC",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 多路电源管理 IC",
+        "level": "inferred",
+        "center": [
+          48.3,
+          25.1,
+          4.0025
+        ],
+        "size": [
+          5.79,
+          5.79,
+          0.935
+        ]
+      },
+      {
+        "id": "switch-1",
+        "name": "鳍片侧 · 电源开关 1",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 电源开关 1",
+        "level": "inferred",
+        "center": [
+          99.28,
+          23.93,
+          1.6085
+        ],
+        "size": [
+          3.71,
+          3.71,
+          0.733
+        ]
+      },
+      {
+        "id": "switch-2",
+        "name": "标签侧 · 电源开关 2",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 电源开关 2",
+        "level": "inferred",
+        "center": [
+          70.95,
+          24.65,
+          3.9015
+        ],
+        "size": [
+          3.71,
+          3.71,
+          0.733
+        ]
+      },
+      {
+        "id": "switch-3",
+        "name": "标签侧 · 电源开关 3",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 电源开关 3",
+        "level": "inferred",
+        "center": [
+          100.5,
+          12.46,
+          3.9015
+        ],
+        "size": [
+          3.71,
+          3.71,
+          0.733
+        ]
+      },
+      {
+        "id": "switch-4",
+        "name": "标签侧 · 电源开关 4",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 电源开关 4",
+        "level": "inferred",
+        "center": [
+          34.9,
+          10.33,
+          3.9015
+        ],
+        "size": [
+          3.71,
+          3.71,
+          0.733
+        ]
+      },
+      {
+        "id": "switch-5",
+        "name": "标签侧 · 电源开关 5",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 电源开关 5",
+        "level": "inferred",
+        "center": [
+          85.9,
+          24.44,
+          3.9015
+        ],
+        "size": [
+          3.71,
+          3.71,
+          0.733
+        ]
+      },
+      {
+        "id": "inductor-1",
+        "name": "鳍片侧 · 屏蔽功率电感 1",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 屏蔽功率电感 1",
+        "level": "inferred",
+        "center": [
+          49.2,
+          25.44,
+          1.018
+        ],
+        "size": [
+          4.87368,
+          4.51,
+          1.912
+        ]
+      },
+      {
+        "id": "inductor-2",
+        "name": "标签侧 · 屏蔽功率电感 2",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 屏蔽功率电感 2",
+        "level": "inferred",
+        "center": [
+          55,
+          25.32,
+          4.492
+        ],
+        "size": [
+          4.87368,
+          4.51,
+          1.912
+        ]
+      },
+      {
+        "id": "inductor-3",
+        "name": "标签侧 · 屏蔽功率电感 3",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 屏蔽功率电感 3",
+        "level": "inferred",
+        "center": [
+          61.65,
+          25.32,
+          4.492
+        ],
+        "size": [
+          4.87368,
+          4.51,
+          1.912
+        ]
+      },
+      {
+        "id": "inductor-4",
+        "name": "标签侧 · 屏蔽功率电感 4",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 屏蔽功率电感 4",
+        "level": "inferred",
+        "center": [
+          28.12,
+          10.3,
+          4.492
+        ],
+        "size": [
+          4.87368,
+          4.51,
+          1.912
+        ]
+      },
+      {
+        "id": "plp-1",
+        "name": "掉电保护 · 储能电容 1",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 1",
+        "level": "inferred",
+        "center": [
+          66.6,
+          24.7,
+          0.961
+        ],
+        "size": [
+          4.04,
+          7.41,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-2",
+        "name": "掉电保护 · 储能电容 2",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 2",
+        "level": "inferred",
+        "center": [
+          73.4,
+          22.4,
+          0.961
+        ],
+        "size": [
+          7.41,
+          4.04,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-3",
+        "name": "掉电保护 · 储能电容 3",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 3",
+        "level": "inferred",
+        "center": [
+          73.4,
+          27.3,
+          0.961
+        ],
+        "size": [
+          7.41,
+          4.04,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-4",
+        "name": "掉电保护 · 储能电容 4",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 4",
+        "level": "inferred",
+        "center": [
+          81.5,
+          22.4,
+          0.961
+        ],
+        "size": [
+          7.41,
+          4.04,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-5",
+        "name": "掉电保护 · 储能电容 5",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 5",
+        "level": "inferred",
+        "center": [
+          81.5,
+          27.3,
+          0.961
+        ],
+        "size": [
+          7.41,
+          4.04,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-6",
+        "name": "掉电保护 · 储能电容 6",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "掉电保护 · 储能电容 6",
+        "level": "inferred",
+        "center": [
+          94.7,
+          25.15,
+          0.961
+        ],
+        "size": [
+          4.04,
+          7.41,
+          2.05
+        ]
+      },
+      {
+        "id": "plp-site",
+        "name": "储能电容预留焊盘",
+        "kind": "pad",
+        "grade": "inferred",
+        "detail": "7450 E1.S 商品图在储能阵列中可见铜色空焊位。推定用于同类布板的阵列选装，9550 预留情况未经证实。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "储能电容预留焊盘",
+        "level": "inferred",
+        "center": [
+          88.73,
+          25.31,
+          1.897
+        ],
+        "size": [
+          3.4,
+          8.21,
+          0.178
+        ]
+      },
+      {
+        "id": "xtal",
+        "name": "基准时钟 · 屏蔽晶振",
+        "kind": "oscillator",
+        "grade": "inferred",
+        "detail": "按企业盘控制器时钟需求放置四焊盘陶瓷基底金属封帽，位置、频率和规格尚无本型号原片。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "基准时钟 · 屏蔽晶振",
+        "level": "inferred",
+        "center": [
+          36.04,
+          17.33,
+          1.5555
+        ],
+        "size": [
+          3.19,
+          2.49,
+          0.837
+        ]
+      },
+      {
+        "id": "status",
+        "name": "尾部双状态灯 · 指示窗",
+        "kind": "indicator",
+        "grade": "inferred",
+        "detail": "按 SFF-TA-1006 E1.S 尾部绿、琥珀双指示灯参考位置推断。默认无通电，未模拟机箱灯、灯效或活动时序。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "尾部双状态灯 · 指示窗",
+        "level": "inferred",
+        "center": [
+          110.21,
+          21.96,
+          2.755
+        ],
+        "size": [
+          2.28,
+          2.45,
+          4.134
+        ]
+      },
+      {
+        "id": "smt-top-pcie",
+        "name": "标签侧 · 主控与链路去耦",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 189 件。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 主控与链路去耦",
+        "level": "inferred",
+        "center": [
+          21.303,
+          16.96,
+          3.804
+        ],
+        "size": [
+          23.752,
+          28.118,
+          0.568
+        ]
+      },
+      {
+        "id": "smt-top-memory",
+        "name": "标签侧 · 存储总线与缓存旁路",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 157 件。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 存储总线与缓存旁路",
+        "level": "inferred",
+        "center": [
+          62.799,
+          16.847,
+          3.954
+        ],
+        "size": [
+          58.742,
+          29.012,
+          0.868
+        ]
+      },
+      {
+        "id": "smt-top-power",
+        "name": "标签侧 · 供电、监测与尾端阻容",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 216 件。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "标签侧 · 供电、监测与尾端阻容",
+        "level": "inferred",
+        "center": [
+          76.7455,
+          18.4455,
+          3.954
+        ],
+        "size": [
+          62.475,
+          26.595,
+          0.868
+        ]
+      },
+      {
+        "id": "smt-bottom-pcie",
+        "name": "鳍片侧 · 主控与链路去耦",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 78 件。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 主控与链路去耦",
+        "level": "inferred",
+        "center": [
+          21.303,
+          18.2485,
+          1.706
+        ],
+        "size": [
+          23.752,
+          25.541,
+          0.568
+        ]
+      },
+      {
+        "id": "smt-bottom-memory",
+        "name": "鳍片侧 · 存储总线与缓存旁路",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 166 件。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 存储总线与缓存旁路",
+        "level": "inferred",
+        "center": [
+          62.454,
+          16.847,
+          1.556
+        ],
+        "size": [
+          59.432,
+          29.012,
+          0.868
+        ]
+      },
+      {
+        "id": "smt-bottom-power",
+        "name": "鳍片侧 · 供电、监测与尾端阻容",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 148 件。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "鳍片侧 · 供电、监测与尾端阻容",
+        "level": "inferred",
+        "center": [
+          78.1555,
+          18.2835,
+          1.556
+        ],
+        "size": [
+          59.655,
+          26.271,
+          0.868
+        ]
+      }
+    ],
+    "skill": {
+      "scopeNote": "MTFDLCE7T6THA-1BK1DABYY · 7.68 TB，E1.S 15 mm。包络、孔位和接口按 Micron 9550 图 3 及 SFF-TA-1002/1006，外观据 TweakTown 同容量样品。未取得本料号裸板或批次记录。内部参照 Micron 7450 E1.S 裸板及 7450 M.2 金属盖拟合，双面 4+4 个 G8 封装、2 颗 DRAM、6 只 PLP、主控位置及封装、供电、导热垫、指示灯与布线均为推断。默认仅显示推定 Micron 徽标和定位点，异机短码仅在样片对照中展示。",
+      "hide": [
+        "upper-cover",
+        "upper-ground",
+        "lower-case",
+        "mount-ear",
+        "label",
+        "standoffs",
+        "upper-shoulders",
+        "screw-1",
+        "screw-2",
+        "screw-3",
+        "fin-1",
+        "fin-2",
+        "fin-3",
+        "fin-4",
+        "fin-5",
+        "fin-6",
+        "tim-controller",
+        "tim-nand-1",
+        "tim-nand-2",
+        "tim-nand-3",
+        "tim-nand-4",
+        "tim-nand-5",
+        "tim-nand-6",
+        "tim-nand-7",
+        "tim-nand-8",
+        "tim-dram-1",
+        "tim-dram-2"
+      ],
+      "port": [
+        -0.59,
+        -0.32,
+        0.88
+      ],
+      "focus": [
+        "controller",
+        "dram-1",
+        "nand-1"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "9550-pro",
+    "sku": "MTFDLCE7T6THA-1BK1DABYY",
+    "category": "ssd",
+    "rev": "v-c7ff5e3b40a847",
+    "hash": "v-c7ff5e3b40a847",
+    "areas": [
+      {
+        "id": "upper-cover",
+        "part": "upper-cover",
+        "label": "主盖 · 黑色阳极铝与沉台",
+        "name": "主盖 · 黑色阳极铝与沉台",
+        "subtitle": "主盖 · 黑色阳极铝与沉台",
+        "title": "主盖 · 黑色阳极铝与沉台",
+        "description": "同容量 TweakTown 标签面可见黑色盖板、下沉长方铭牌位和尾部导电带。内部台阶、螺柱及细节厚度按 15 mm 内腔推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "upper-ground",
+        "part": "upper-ground",
+        "label": "主盖尾端 · 导电接触面",
+        "name": "主盖尾端 · 导电接触面",
+        "subtitle": "主盖尾端 · 导电接触面",
+        "title": "主盖尾端 · 导电接触面",
+        "description": "同容量正面和装机图见亮色端带。两个螺钉落在金属带内，接地面积依据实拍。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "lower-case",
+        "part": "lower-case",
+        "label": "散热底壳 · 中板与侧导轨",
+        "name": "散热底壳 · 中板与侧导轨",
+        "subtitle": "散热底壳 · 中板与侧导轨",
+        "title": "散热底壳 · 中板与侧导轨",
+        "description": "背面承托 6 条纵向散热鳍。长边留壳体分缝，连接器端开导向口，侧缘局部有银色接地段。内壁轮廓按装配推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "chassis"
+      },
+      {
+        "id": "mount-ear",
+        "part": "mount-ear",
+        "label": "锁扣安装耳 · 双阶通孔",
+        "name": "锁扣安装耳 · 双阶通孔",
+        "subtitle": "锁扣安装耳 · 双阶通孔",
+        "title": "锁扣安装耳 · 双阶通孔",
+        "description": "Micron 图 3 明示两孔直径 2.70、离壳前沿 108.00，W 边到孔心 3.55 和 30.05 mm。照片确认背面扩孔，扩孔 4.70 深 1.20、耳厚 2.20 参考 SFF-TA-1006。无附装机箱拉手。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "label",
+        "part": "label",
+        "label": "覆膜铭牌 · micron 9550",
+        "name": "覆膜铭牌 · micron 9550",
+        "subtitle": "覆膜铭牌 · micron 9550",
+        "title": "覆膜铭牌 · micron 9550",
+        "description": "同款照片的黑色铭牌仅见新字标、9550 与 E1.S SSD | PCIe® NVMe™。按照片重描轮廓，以 Inter 字体重排型号与协议，没有添加容量、生产号和条码。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "standoffs",
+        "part": "standoffs",
+        "label": "板定位 · 螺柱与绝缘肩",
+        "name": "板定位 · 螺柱与绝缘肩",
+        "subtitle": "板定位 · 螺柱与绝缘肩",
+        "title": "板定位 · 螺柱与绝缘肩",
+        "description": "三只螺柱轴线由外壳紧固点下投，第四个定位点参考 7450 E1.S 板角焊环。螺柱与内侧垫圈尺寸为装配推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "upper-shoulders",
+        "part": "upper-shoulders",
+        "label": "压板肩套 · 三点定位",
+        "name": "压板肩套 · 三点定位",
+        "subtitle": "压板肩套 · 三点定位",
+        "title": "压板肩套 · 三点定位",
+        "description": "主盖内的三处环形肩套对准板角金属孔。平面避开侧壁，闭合时端面压至焊环上方。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "screw-1",
+        "part": "screw-1",
+        "label": "盖板紧固螺钉 1 · 内梅花",
+        "name": "盖板紧固螺钉 1 · 内梅花",
+        "subtitle": "盖板紧固螺钉 1 · 内梅花",
+        "title": "盖板紧固螺钉 1 · 内梅花",
+        "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "screw-2",
+        "part": "screw-2",
+        "label": "盖板紧固螺钉 2 · 内梅花",
+        "name": "盖板紧固螺钉 2 · 内梅花",
+        "subtitle": "盖板紧固螺钉 2 · 内梅花",
+        "title": "盖板紧固螺钉 2 · 内梅花",
+        "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "screw-3",
+        "part": "screw-3",
+        "label": "盖板紧固螺钉 3 · 内梅花",
+        "name": "盖板紧固螺钉 3 · 内梅花",
+        "subtitle": "盖板紧固螺钉 3 · 内梅花",
+        "title": "盖板紧固螺钉 3 · 内梅花",
+        "description": "同款实拍可见 3 个黑色沉头。内梅花槽型、牙距和杆径按相近企业盘拟合，尾部下方螺钉受水印部分遮挡。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "fin-1",
+        "part": "fin-1",
+        "label": "纵向散热鳍 1",
+        "name": "纵向散热鳍 1",
+        "subtitle": "纵向散热鳍 1",
+        "title": "纵向散热鳍 1",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-2",
+        "part": "fin-2",
+        "label": "纵向散热鳍 2",
+        "name": "纵向散热鳍 2",
+        "subtitle": "纵向散热鳍 2",
+        "title": "纵向散热鳍 2",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-3",
+        "part": "fin-3",
+        "label": "纵向散热鳍 3",
+        "name": "纵向散热鳍 3",
+        "subtitle": "纵向散热鳍 3",
+        "title": "纵向散热鳍 3",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-4",
+        "part": "fin-4",
+        "label": "纵向散热鳍 4",
+        "name": "纵向散热鳍 4",
+        "subtitle": "纵向散热鳍 4",
+        "title": "纵向散热鳍 4",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-5",
+        "part": "fin-5",
+        "label": "纵向散热鳍 5",
+        "name": "纵向散热鳍 5",
+        "subtitle": "纵向散热鳍 5",
+        "title": "纵向散热鳍 5",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-6",
+        "part": "fin-6",
+        "label": "纵向散热鳍 6",
+        "name": "纵向散热鳍 6",
+        "subtitle": "纵向散热鳍 6",
+        "title": "纵向散热鳍 6",
+        "description": "TweakTown 散热面俯视与斜视均可见 6 鳍。按照片配准中心距约 4.35 mm。鳍根过渡、顶部圆角和锥度为拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "双面 PCB · 阻焊、芯板与定位孔",
+        "name": "双面 PCB · 阻焊、芯板与定位孔",
+        "subtitle": "双面 PCB · 阻焊、芯板与定位孔",
+        "title": "双面 PCB · 阻焊、芯板与定位孔",
+        "description": "卡边露出段为绿色阻焊。板形和排件参考 Micron 7450 E1.S 5.9 mm 的裸板，按本型号 15 mm 壳、三枚外螺钉和尾窗重排。内层叠构、焊盘、走线和定位孔未经同版板图确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "edge-1c",
+        "part": "edge-1c",
+        "label": "E1.S 盘端 · 1C 双面 56 触点",
+        "name": "E1.S 盘端 · 1C 双面 56 触点",
+        "subtitle": "E1.S 盘端 · 1C 双面 56 触点",
+        "title": "E1.S 盘端 · 1C 双面 56 触点",
+        "description": "PCIe 5.0 ×4 单端口。标准件 local.standard-sff-ta-1002-1c@1.0.0 整体绕 Z 旋转 180°，向左插入。正反各 28 位，节距 0.60 mm，舌宽 18.48 mm，镀金厚度包络 1.57 mm。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "edge-routing",
+        "part": "edge-routing",
+        "label": "板边扇出 · 两面走线与过孔",
+        "name": "板边扇出 · 两面走线与过孔",
+        "subtitle": "板边扇出 · 两面走线与过孔",
+        "title": "板边扇出 · 两面走线与过孔",
+        "description": "参考同容量整机露出段可见的绿油和扇出方向，使用公共件实际触片中心。露出段以后只表达铜层起伏和拐角，未恢复电气网表。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "trace"
+      },
+      {
+        "id": "foil-top",
+        "part": "foil-top",
+        "label": "标签侧 · 走线和测试点",
+        "name": "标签侧 · 走线和测试点",
+        "subtitle": "标签侧 · 走线和测试点",
+        "title": "标签侧 · 走线和测试点",
+        "description": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "trace"
+      },
+      {
+        "id": "silk-top",
+        "part": "silk-top",
+        "label": "标签侧 · 印刷定位记号",
+        "name": "标签侧 · 印刷定位记号",
+        "subtitle": "标签侧 · 印刷定位记号",
+        "title": "标签侧 · 印刷定位记号",
+        "description": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "silkscreen"
+      },
+      {
+        "id": "foil-bottom",
+        "part": "foil-bottom",
+        "label": "鳍片侧 · 走线和测试点",
+        "name": "鳍片侧 · 走线和测试点",
+        "subtitle": "鳍片侧 · 走线和测试点",
+        "title": "鳍片侧 · 走线和测试点",
+        "description": "走线与过孔以板边、焊盘及封装间隙拟合。参照 7450 E1.S 的扇出、引出测试点与电源区分布，无法用作电气连接依据。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "trace"
+      },
+      {
+        "id": "silk-bottom",
+        "part": "silk-bottom",
+        "label": "鳍片侧 · 印刷定位记号",
+        "name": "鳍片侧 · 印刷定位记号",
+        "subtitle": "鳍片侧 · 印刷定位记号",
+        "title": "鳍片侧 · 印刷定位记号",
+        "description": "小型白油定位线和极性角标按器件朝向设置。原版丝印位号及板号不可见，未虚构研发或批次编号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "silkscreen"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "Micron 主控 ASIC · 金属均热盖",
+        "name": "Micron 主控 ASIC · 金属均热盖",
+        "subtitle": "Micron 主控 ASIC · 金属均热盖",
+        "title": "Micron 主控 ASIC · 金属均热盖",
+        "description": "9550 资料确认自研 ASIC，评测称 16 通道。依据 7450 企业盘金属盖外形和散热鳍位置推定封装及布置，真实主控短码与封装尺寸未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "tim-controller",
+        "part": "tim-controller",
+        "label": "鳍片侧导热垫 · 主控",
+        "name": "鳍片侧导热垫 · 主控",
+        "subtitle": "鳍片侧导热垫 · 主控",
+        "title": "鳍片侧导热垫 · 主控",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-1",
+        "part": "nand-1",
+        "label": "鳍片侧 · Micron G8 TLC 1",
+        "name": "鳍片侧 · Micron G8 TLC 1",
+        "subtitle": "鳍片侧 · Micron G8 TLC 1",
+        "title": "鳍片侧 · Micron G8 TLC 1",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-1",
+        "part": "tim-nand-1",
+        "label": "鳍片侧导热垫 · 闪存 1",
+        "name": "鳍片侧导热垫 · 闪存 1",
+        "subtitle": "鳍片侧导热垫 · 闪存 1",
+        "title": "鳍片侧导热垫 · 闪存 1",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-2",
+        "part": "nand-2",
+        "label": "鳍片侧 · Micron G8 TLC 2",
+        "name": "鳍片侧 · Micron G8 TLC 2",
+        "subtitle": "鳍片侧 · Micron G8 TLC 2",
+        "title": "鳍片侧 · Micron G8 TLC 2",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-2",
+        "part": "tim-nand-2",
+        "label": "鳍片侧导热垫 · 闪存 2",
+        "name": "鳍片侧导热垫 · 闪存 2",
+        "subtitle": "鳍片侧导热垫 · 闪存 2",
+        "title": "鳍片侧导热垫 · 闪存 2",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-3",
+        "part": "nand-3",
+        "label": "鳍片侧 · Micron G8 TLC 3",
+        "name": "鳍片侧 · Micron G8 TLC 3",
+        "subtitle": "鳍片侧 · Micron G8 TLC 3",
+        "title": "鳍片侧 · Micron G8 TLC 3",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-3",
+        "part": "tim-nand-3",
+        "label": "鳍片侧导热垫 · 闪存 3",
+        "name": "鳍片侧导热垫 · 闪存 3",
+        "subtitle": "鳍片侧导热垫 · 闪存 3",
+        "title": "鳍片侧导热垫 · 闪存 3",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-4",
+        "part": "nand-4",
+        "label": "鳍片侧 · Micron G8 TLC 4",
+        "name": "鳍片侧 · Micron G8 TLC 4",
+        "subtitle": "鳍片侧 · Micron G8 TLC 4",
+        "title": "鳍片侧 · Micron G8 TLC 4",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-4",
+        "part": "tim-nand-4",
+        "label": "鳍片侧导热垫 · 闪存 4",
+        "name": "鳍片侧导热垫 · 闪存 4",
+        "subtitle": "鳍片侧导热垫 · 闪存 4",
+        "title": "鳍片侧导热垫 · 闪存 4",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-5",
+        "part": "nand-5",
+        "label": "标签侧 · Micron G8 TLC 5",
+        "name": "标签侧 · Micron G8 TLC 5",
+        "subtitle": "标签侧 · Micron G8 TLC 5",
+        "title": "标签侧 · Micron G8 TLC 5",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-5",
+        "part": "tim-nand-5",
+        "label": "标签侧导热垫 · 闪存 5",
+        "name": "标签侧导热垫 · 闪存 5",
+        "subtitle": "标签侧导热垫 · 闪存 5",
+        "title": "标签侧导热垫 · 闪存 5",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-6",
+        "part": "nand-6",
+        "label": "标签侧 · Micron G8 TLC 6",
+        "name": "标签侧 · Micron G8 TLC 6",
+        "subtitle": "标签侧 · Micron G8 TLC 6",
+        "title": "标签侧 · Micron G8 TLC 6",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-6",
+        "part": "tim-nand-6",
+        "label": "标签侧导热垫 · 闪存 6",
+        "name": "标签侧导热垫 · 闪存 6",
+        "subtitle": "标签侧导热垫 · 闪存 6",
+        "title": "标签侧导热垫 · 闪存 6",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-7",
+        "part": "nand-7",
+        "label": "标签侧 · Micron G8 TLC 7",
+        "name": "标签侧 · Micron G8 TLC 7",
+        "subtitle": "标签侧 · Micron G8 TLC 7",
+        "title": "标签侧 · Micron G8 TLC 7",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-7",
+        "part": "tim-nand-7",
+        "label": "标签侧导热垫 · 闪存 7",
+        "name": "标签侧导热垫 · 闪存 7",
+        "subtitle": "标签侧导热垫 · 闪存 7",
+        "title": "标签侧导热垫 · 闪存 7",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "nand-8",
+        "part": "nand-8",
+        "label": "标签侧 · Micron G8 TLC 8",
+        "name": "标签侧 · Micron G8 TLC 8",
+        "subtitle": "标签侧 · Micron G8 TLC 8",
+        "title": "标签侧 · Micron G8 TLC 8",
+        "description": "介质技术为 G8 232 层 TLC。按每包 8 片 1 Tb、两面各四颗演示 7.68 TB 容量条件下的可行堆叠。实际颗数、单包容量、批号和位置待同料号拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "tim-nand-8",
+        "part": "tim-nand-8",
+        "label": "标签侧导热垫 · 闪存 8",
+        "name": "标签侧导热垫 · 闪存 8",
+        "subtitle": "标签侧导热垫 · 闪存 8",
+        "title": "标签侧导热垫 · 闪存 8",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "dram-1",
+        "part": "dram-1",
+        "label": "鳍片侧 · Micron DRAM 缓存",
+        "name": "鳍片侧 · Micron DRAM 缓存",
+        "subtitle": "鳍片侧 · Micron DRAM 缓存",
+        "title": "鳍片侧 · Micron DRAM 缓存",
+        "description": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "dram"
+      },
+      {
+        "id": "tim-dram-1",
+        "part": "tim-dram-1",
+        "label": "鳍片侧导热垫 · DRAM",
+        "name": "鳍片侧导热垫 · DRAM",
+        "subtitle": "鳍片侧导热垫 · DRAM",
+        "title": "鳍片侧导热垫 · DRAM",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "dram-2",
+        "part": "dram-2",
+        "label": "标签侧 · Micron DRAM 缓存",
+        "name": "标签侧 · Micron DRAM 缓存",
+        "subtitle": "标签侧 · Micron DRAM 缓存",
+        "title": "标签侧 · Micron DRAM 缓存",
+        "description": "美光确认 9550 使用 DRAM。模型参考上一代 7450 E1.S 与 M.2 22110 的照片，在主控附近的两面各放一颗。封装方式、颗数、型号和容量均未核实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "dram"
+      },
+      {
+        "id": "tim-dram-2",
+        "part": "tim-dram-2",
+        "label": "标签侧导热垫 · DRAM",
+        "name": "标签侧导热垫 · DRAM",
+        "subtitle": "标签侧导热垫 · DRAM",
+        "title": "标签侧导热垫 · DRAM",
+        "description": "按压缩状态从封装顶面贴至对应金属散热面。厚度和材料颜色由内腔拟合，未见本料号实际垫片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "power-main",
+        "part": "power-main",
+        "label": "鳍片侧 · 多路电源管理 IC",
+        "name": "鳍片侧 · 多路电源管理 IC",
+        "subtitle": "鳍片侧 · 多路电源管理 IC",
+        "title": "鳍片侧 · 多路电源管理 IC",
+        "description": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "power-aux",
+        "part": "power-aux",
+        "label": "标签侧 · 多路电源管理 IC",
+        "name": "标签侧 · 多路电源管理 IC",
+        "subtitle": "标签侧 · 多路电源管理 IC",
+        "title": "标签侧 · 多路电源管理 IC",
+        "description": "同厂 E1.S 板常见方形电源控制器及短距离电感回路。按两面各一颗 QFN 作示意，无法从外观推定原厂供应商。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "switch-1",
+        "part": "switch-1",
+        "label": "鳍片侧 · 电源开关 1",
+        "name": "鳍片侧 · 电源开关 1",
+        "subtitle": "鳍片侧 · 电源开关 1",
+        "title": "鳍片侧 · 电源开关 1",
+        "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "switch-2",
+        "part": "switch-2",
+        "label": "标签侧 · 电源开关 2",
+        "name": "标签侧 · 电源开关 2",
+        "subtitle": "标签侧 · 电源开关 2",
+        "title": "标签侧 · 电源开关 2",
+        "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "switch-3",
+        "part": "switch-3",
+        "label": "标签侧 · 电源开关 3",
+        "name": "标签侧 · 电源开关 3",
+        "subtitle": "标签侧 · 电源开关 3",
+        "title": "标签侧 · 电源开关 3",
+        "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "switch-4",
+        "part": "switch-4",
+        "label": "标签侧 · 电源开关 4",
+        "name": "标签侧 · 电源开关 4",
+        "subtitle": "标签侧 · 电源开关 4",
+        "title": "标签侧 · 电源开关 4",
+        "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "switch-5",
+        "part": "switch-5",
+        "label": "标签侧 · 电源开关 5",
+        "name": "标签侧 · 电源开关 5",
+        "subtitle": "标签侧 · 电源开关 5",
+        "title": "标签侧 · 电源开关 5",
+        "description": "低压开关与监控电路的封装示意，参考企业级 SSD 多路供电和掉电保护功能。未确认供应商和芯片短码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "inductor-1",
+        "part": "inductor-1",
+        "label": "鳍片侧 · 屏蔽功率电感 1",
+        "name": "鳍片侧 · 屏蔽功率电感 1",
+        "subtitle": "鳍片侧 · 屏蔽功率电感 1",
+        "title": "鳍片侧 · 屏蔽功率电感 1",
+        "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "inductor"
+      },
+      {
+        "id": "inductor-2",
+        "part": "inductor-2",
+        "label": "标签侧 · 屏蔽功率电感 2",
+        "name": "标签侧 · 屏蔽功率电感 2",
+        "subtitle": "标签侧 · 屏蔽功率电感 2",
+        "title": "标签侧 · 屏蔽功率电感 2",
+        "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "inductor-3",
+        "part": "inductor-3",
+        "label": "标签侧 · 屏蔽功率电感 3",
+        "name": "标签侧 · 屏蔽功率电感 3",
+        "subtitle": "标签侧 · 屏蔽功率电感 3",
+        "title": "标签侧 · 屏蔽功率电感 3",
+        "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "inductor-4",
+        "part": "inductor-4",
+        "label": "标签侧 · 屏蔽功率电感 4",
+        "name": "标签侧 · 屏蔽功率电感 4",
+        "subtitle": "标签侧 · 屏蔽功率电感 4",
+        "title": "标签侧 · 屏蔽功率电感 4",
+        "description": "参考 7450 E1.S 供电窗口与 M.2 电感外形。实际相数、电感值和封装料号未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "plp-1",
+        "part": "plp-1",
+        "label": "掉电保护 · 储能电容 1",
+        "name": "掉电保护 · 储能电容 1",
+        "subtitle": "掉电保护 · 储能电容 1",
+        "title": "掉电保护 · 储能电容 1",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-2",
+        "part": "plp-2",
+        "label": "掉电保护 · 储能电容 2",
+        "name": "掉电保护 · 储能电容 2",
+        "subtitle": "掉电保护 · 储能电容 2",
+        "title": "掉电保护 · 储能电容 2",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-3",
+        "part": "plp-3",
+        "label": "掉电保护 · 储能电容 3",
+        "name": "掉电保护 · 储能电容 3",
+        "subtitle": "掉电保护 · 储能电容 3",
+        "title": "掉电保护 · 储能电容 3",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-4",
+        "part": "plp-4",
+        "label": "掉电保护 · 储能电容 4",
+        "name": "掉电保护 · 储能电容 4",
+        "subtitle": "掉电保护 · 储能电容 4",
+        "title": "掉电保护 · 储能电容 4",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-5",
+        "part": "plp-5",
+        "label": "掉电保护 · 储能电容 5",
+        "name": "掉电保护 · 储能电容 5",
+        "subtitle": "掉电保护 · 储能电容 5",
+        "title": "掉电保护 · 储能电容 5",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-6",
+        "part": "plp-6",
+        "label": "掉电保护 · 储能电容 6",
+        "name": "掉电保护 · 储能电容 6",
+        "subtitle": "掉电保护 · 储能电容 6",
+        "title": "掉电保护 · 储能电容 6",
+        "description": "9550 具企业掉电保护。按上一代 7450 E1.S 商品图可见的横纵两向储能件重排 6 个低矮聚合物电容。类型、数量、耐压、容量和焊盘仅为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "plp-site",
+        "part": "plp-site",
+        "label": "储能电容预留焊盘",
+        "name": "储能电容预留焊盘",
+        "subtitle": "储能电容预留焊盘",
+        "title": "储能电容预留焊盘",
+        "description": "7450 E1.S 商品图在储能阵列中可见铜色空焊位。推定用于同类布板的阵列选装，9550 预留情况未经证实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pad"
+      },
+      {
+        "id": "xtal",
+        "part": "xtal",
+        "label": "基准时钟 · 屏蔽晶振",
+        "name": "基准时钟 · 屏蔽晶振",
+        "subtitle": "基准时钟 · 屏蔽晶振",
+        "title": "基准时钟 · 屏蔽晶振",
+        "description": "按企业盘控制器时钟需求放置四焊盘陶瓷基底金属封帽，位置、频率和规格尚无本型号原片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "oscillator"
+      },
+      {
+        "id": "status",
+        "part": "status",
+        "label": "尾部双状态灯 · 指示窗",
+        "name": "尾部双状态灯 · 指示窗",
+        "subtitle": "尾部双状态灯 · 指示窗",
+        "title": "尾部双状态灯 · 指示窗",
+        "description": "按 SFF-TA-1006 E1.S 尾部绿、琥珀双指示灯参考位置推断。默认无通电，未模拟机箱灯、灯效或活动时序。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "indicator"
+      },
+      {
+        "id": "smt-top-pcie",
+        "part": "smt-top-pcie",
+        "label": "标签侧 · 主控与链路去耦",
+        "name": "标签侧 · 主控与链路去耦",
+        "subtitle": "标签侧 · 主控与链路去耦",
+        "title": "标签侧 · 主控与链路去耦",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 189 件。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-top-memory",
+        "part": "smt-top-memory",
+        "label": "标签侧 · 存储总线与缓存旁路",
+        "name": "标签侧 · 存储总线与缓存旁路",
+        "subtitle": "标签侧 · 存储总线与缓存旁路",
+        "title": "标签侧 · 存储总线与缓存旁路",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 157 件。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-top-power",
+        "part": "smt-top-power",
+        "label": "标签侧 · 供电、监测与尾端阻容",
+        "name": "标签侧 · 供电、监测与尾端阻容",
+        "subtitle": "标签侧 · 供电、监测与尾端阻容",
+        "title": "标签侧 · 供电、监测与尾端阻容",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 216 件。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-bottom-pcie",
+        "part": "smt-bottom-pcie",
+        "label": "鳍片侧 · 主控与链路去耦",
+        "name": "鳍片侧 · 主控与链路去耦",
+        "subtitle": "鳍片侧 · 主控与链路去耦",
+        "title": "鳍片侧 · 主控与链路去耦",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 78 件。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-bottom-memory",
+        "part": "smt-bottom-memory",
+        "label": "鳍片侧 · 存储总线与缓存旁路",
+        "name": "鳍片侧 · 存储总线与缓存旁路",
+        "subtitle": "鳍片侧 · 存储总线与缓存旁路",
+        "title": "鳍片侧 · 存储总线与缓存旁路",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 166 件。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-bottom-power",
+        "part": "smt-bottom-power",
+        "label": "鳍片侧 · 供电、监测与尾端阻容",
+        "name": "鳍片侧 · 供电、监测与尾端阻容",
+        "subtitle": "鳍片侧 · 供电、监测与尾端阻容",
+        "title": "鳍片侧 · 供电、监测与尾端阻容",
+        "description": "使用 KiCad 公共标准件、下方双焊盘与回流焊锡。按主芯片与供电区空隙排布，点位和元件值未通过电路图确认。 该组共有 148 件。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "smd"
+      }
+    ],
+    "scope": "MTFDLCE7T6THA-1BK1DABYY · 7.68 TB，E1.S 15 mm。包络、孔位和接口按 Micron 9550 图 3 及 SFF-TA-1002/1006，外观据 TweakTown 同容量样品。未取得本料号裸板或批次记录。内部参照 Micron 7450 E1.S 裸板及 7450 M.2 金属盖拟合，双面 4+4 个 G8 封装、2 颗 DRAM、6 只 PLP、主控位置及封装、供电、导热垫、指示灯与布线均为推断。默认仅显示推定 Micron 徽标和定位点，异机短码仅在样片对照中展示。",
+    "width": 118.75,
+    "height": 33.75,
+    "depth": 15,
+    "missing": [],
+    "dies": []
+  }
+}

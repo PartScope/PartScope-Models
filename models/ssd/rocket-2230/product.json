@@ -1,0 +1,619 @@
+{
+  "id": "rocket-2230",
+  "name": "Rocket 2230 1TB",
+  "type": 4,
+  "brand": "Sabrent",
+  "form": "M.2",
+  "cn": "Sabrent",
+  "sku": "SB-2130-1TB",
+  "tags": [
+    "M.2 2230",
+    "1 TB",
+    "拆解样品"
+  ],
+  "keywords": [
+    "PS5021-E21T · Micron B47R · 16DP",
+    "SB-2130-1TB",
+    "拆解样品",
+    "Phison",
+    "Micron",
+    "TLC",
+    "PCIe 4.0 ×4",
+    "1 TB",
+    "M.2",
+    "群联",
+    "美光",
+    "2230",
+    "M Key",
+    "无散热器"
+  ],
+  "assembly": {
+    "id": "rocket-2230",
+    "rev": 7,
+    "manufacturer": "Sabrent",
+    "name": "Rocket 2230 1TB",
+    "sku": "SB-2130-1TB",
+    "variant": "PS5021-E21T · Micron B47R · 16DP",
+    "category": "ssd",
+    "hash": "c505ccd031d0a6898f12ef24d01b6b0c00dfabc5817fc23c825af81602489939",
+    "exterior": false,
+    "cover": "pkg:/cover.webp",
+    "width": 30,
+    "height": 22,
+    "depth": 2.0955,
+    "areas": [
+      {
+        "id": "top",
+        "name": "铜色导热标签",
+        "subtitle": "SB-2130-1TB · 正面",
+        "description": "黑金属色标签覆盖 NAND 和控制器的一部分。保留实物印刷和裁角，材料层厚为外观估计。",
+        "part": "faceLabel",
+        "explode": [
+          0,
+          0,
+          9
+        ],
+        "hide": [],
+        "direction": "front"
+      },
+      {
+        "id": "controller",
+        "name": "Phison PS5021-E21T",
+        "subtitle": "PCIe 4.0 ×4 · 无独立 DRAM",
+        "description": "实物刻印 PS5021-E21-48。控制器管理地址映射、纠错与磨损均衡，连接主机和 NAND。规格页给出 4 个闪存通道、7.5 × 12 mm 的 198 球 FCCSP。实际焊球阵列尚无底视图验证。",
+        "part": "controller",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "hide": [
+          "top"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "flash",
+        "name": "Micron B47R",
+        "subtitle": "176 层 TLC · 单封装 16 Die",
+        "description": "拆解对应 1 TB 版本，单封装内有 16 片 512 Gb 闪存。176 层是单片的存储阵列层数，并非封装里的裸片数量。可切换显微照片查看顶层金属与阵列下 CMOS。",
+        "part": "flash",
+        "explode": [
+          0,
+          0,
+          4.6
+        ],
+        "hide": [
+          "top"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "power",
+        "name": "控制器侧电路",
+        "subtitle": "微距下可见的封装与周边器件",
+        "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+        "part": "ic3",
+        "explode": [
+          0,
+          0,
+          2.5
+        ],
+        "hide": [
+          "top"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "passives",
+        "name": "板缘贴片件",
+        "subtitle": "按裸板照片逐件定位",
+        "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+        "part": "cRight",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "hide": [
+          "top"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "interface",
+        "name": "M.2 M 键",
+        "subtitle": "67 个物理触点 · 双面交错",
+        "description": "正面 34 个，背面 33 个，单面节距 0.50 mm。插入口有双面倒角，M 键槽避开第 59 至 66 位置。此处为机械接触位数，PCIe 实际链路为 ×4。",
+        "part": "fingers",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "hide": [],
+        "direction": "edge"
+      },
+      {
+        "id": "board",
+        "name": "2230 基板",
+        "subtitle": "30 × 22 mm · 单面装配",
+        "description": "保留安装半孔、两面接地环和左下的两个独立小孔。板面丝印来自配准照片，不显示缺少点位资料的内部走线。",
+        "part": "board",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "hide": [
+          "top"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "rear",
+        "name": "背面标签",
+        "subtitle": "型号与合规标识",
+        "description": "背面外观可以核对插入端、固定孔和标签。标签下方无同一块板的揭标原片，隐藏区域不补画走线。",
+        "part": "rearLabel",
+        "explode": [
+          0,
+          0,
+          -5
+        ],
+        "hide": [],
+        "direction": "back"
+      }
+    ],
+    "scope": "对应 Tom’s Hardware 的拆解样品。平面坐标按三张实物照片配准。封装与标签高度为估计，不对未揭标区域建模。",
+    "phases": [
+      "开孔与接地环",
+      "双面金手指",
+      "控制器与闪存",
+      "可见贴片件",
+      "正反标签及接口检查"
+    ],
+    "receipt": {
+      "date": "2026-12-24T05:35:56.965Z",
+      "asset": "c505ccd031d0a6898f12ef24d01b6b0c00dfabc5817fc23c825af81602489939",
+      "witness": "7a44838532871038580749c8651292e5f77a8dafe77e94c8b4462187cddf08b3",
+      "instances": 67,
+      "vertices": 3936,
+      "unique": 15,
+      "candidates": 1,
+      "bores": 3,
+      "contacts": 67,
+      "bytes": 6890668,
+      "deviations": [
+        {
+          "id": "rearLabel",
+          "observed": 4.897,
+          "limit": 5.2,
+          "overlap": 0.303,
+          "note": "按实物保留背标位置。背面元件区边界偏差需复核，未通过机械签核。"
+        }
+      ],
+      "gauges": [
+        {
+          "id": "m2",
+          "type": "m2-m",
+          "contacts": 67,
+          "rays": 5647,
+          "keys": [
+            {
+              "y": 17.125,
+              "depth": 3.5,
+              "widths": [
+                1.2,
+                1.2,
+                1.2
+              ]
+            }
+          ],
+          "edge": 19.85,
+          "bevel": 20,
+          "thickness": 0.8,
+          "radius": 1.75,
+          "land": [
+            2.75,
+            4
+          ],
+          "pitch": 0.5,
+          "faces": {
+            "front": {
+              "count": 34,
+              "depth": [
+                2,
+                2
+              ],
+              "visible": [
+                1.73,
+                1.73
+              ],
+              "start": [
+                0.27,
+                0.27
+              ],
+              "width": [
+                0.35,
+                0.35
+              ]
+            },
+            "back": {
+              "count": 33,
+              "depth": [
+                2.5,
+                2.5
+              ],
+              "visible": [
+                2.23,
+                2.23
+              ],
+              "start": [
+                0.27,
+                0.27
+              ],
+              "width": [
+                0.35,
+                0.35
+              ]
+            }
+          },
+          "stagger": 0.25
+        }
+      ]
+    },
+    "report": {
+      "count": 67,
+      "sources": 8,
+      "gauges": 1,
+      "maxError": 0.2117,
+      "microscopy": 1,
+      "registrations": [
+        {
+          "side": "front",
+          "source": "da2ad121e02371c817f945864a161516eda66c967346008653e4a90fb43dc735",
+          "rms": 0.0303,
+          "check": 0.0806,
+          "points": 10
+        },
+        {
+          "side": "back",
+          "source": "955e5da42d697b7bec0ee068db0f4b061961c2c839149da949f05d4ec95cc20e",
+          "rms": 0.0313,
+          "check": 0.0697,
+          "points": 9
+        },
+        {
+          "side": "front",
+          "source": "a7fbeebe687be0e73804e0ec7b90c22599afcb30e4abfafd62741d9b1109272c",
+          "rms": 0.0332,
+          "check": 0.0391,
+          "points": 9
+        }
+      ],
+      "missing": 0,
+      "families": 15,
+      "unobserved": 4
+    },
+    "missing": [
+      {
+        "name": "背面标签下方",
+        "reason": "未见同一盘揭开背标的照片，隐藏区域留空。"
+      },
+      {
+        "name": "焊球及内层连线",
+        "reason": "无同板点位图和焊球底面图，只保留可见外形。"
+      },
+      {
+        "name": "器件高度与用料批次",
+        "reason": "没有逐件测高资料，按外形等级估计。微距无法确认的料号不标定。"
+      },
+      {
+        "name": "主控显微图",
+        "reason": "尚无可核对的 PS5021-E21T 原始裸片照片，不混用其它主控照片。"
+      }
+    ],
+    "url": "https://www.phison.com/wp-content/uploads/2026/01/CES2021_Consumer_PS5021-E21T.pdf",
+    "links": [
+      "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review",
+      "https://www.techinsights.com/ja/node/34526",
+      "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf",
+      "https://www.phison.com/wp-content/uploads/2026/01/CES2021_Consumer_PS5021-E21T.pdf"
+    ],
+    "dies": []
+  },
+  "url": "https://sabrent.com/products/sb-2130-1tb",
+  "sourceLabel": "Sabrent 产品页",
+  "rotating": false,
+  "spin": null,
+  "selector": null,
+  "rotorViews": [],
+  "evidence": [
+    [
+      "Tom’s Hardware 拆解与微距",
+      "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    ],
+    [
+      "StorageReview 1 TB 规格",
+      "https://www.storagereview.com/review/sabrent-rocket-2230-nvme-ssd-review"
+    ],
+    [
+      "Phison 主控资料",
+      "https://www.phison.com/wp-content/uploads/2026/01/CES2021_Consumer_PS5021-E21T.pdf"
+    ],
+    [
+      "TechInsights 裸片研究",
+      "https://www.techinsights.com/ja/node/34526"
+    ],
+    [
+      "myriad.splitkb.com",
+      "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+    ]
+  ],
+  "note": "对应 Tom’s Hardware 的拆解样品。平面坐标按三张实物照片配准。封装与标签高度为估计，不对未揭标区域建模。",
+  "parts": [
+    [
+      "铜色导热标签",
+      "SB-2130-1TB · 正面",
+      "黑金属色标签覆盖 NAND 和控制器的一部分。保留实物印刷和裁角，材料层厚为外观估计。"
+    ],
+    [
+      "Phison PS5021-E21T",
+      "PCIe 4.0 ×4 · 无独立 DRAM",
+      "实物刻印 PS5021-E21-48。控制器管理地址映射、纠错与磨损均衡，连接主机和 NAND。规格页给出 4 个闪存通道、7.5 × 12 mm 的 198 球 FCCSP。实际焊球阵列尚无底视图验证。"
+    ],
+    [
+      "Micron B47R",
+      "176 层 TLC · 单封装 16 Die",
+      "拆解对应 1 TB 版本，单封装内有 16 片 512 Gb 闪存。176 层是单片的存储阵列层数，并非封装里的裸片数量。可切换显微照片查看顶层金属与阵列下 CMOS。"
+    ],
+    [
+      "控制器侧电路",
+      "微距下可见的封装与周边器件",
+      "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。"
+    ],
+    [
+      "板缘贴片件",
+      "按裸板照片逐件定位",
+      "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。"
+    ],
+    [
+      "M.2 M 键",
+      "67 个物理触点 · 双面交错",
+      "正面 34 个，背面 33 个，单面节距 0.50 mm。插入口有双面倒角，M 键槽避开第 59 至 66 位置。此处为机械接触位数，PCIe 实际链路为 ×4。"
+    ],
+    [
+      "2230 基板",
+      "30 × 22 mm · 单面装配",
+      "保留安装半孔、两面接地环和左下的两个独立小孔。板面丝印来自配准照片，不显示缺少点位资料的内部走线。"
+    ],
+    [
+      "背面标签",
+      "型号与合规标识",
+      "背面外观可以核对插入端、固定孔和标签。标签下方无同一块板的揭标原片，隐藏区域不补画走线。"
+    ]
+  ],
+  "specs": [
+    [
+      "核心规格",
+      [
+        [
+          "产品型号",
+          "SB-2130-1TB"
+        ],
+        [
+          "接口",
+          "PCIe 4.0 ×4 · NVMe · M 键",
+          5
+        ],
+        [
+          "外形",
+          "M.2 2230 · 30 × 22 mm · 单面",
+          6
+        ],
+        [
+          "容量",
+          "1 TB · SB-2130-1TB",
+          0
+        ]
+      ]
+    ],
+    [
+      "用料与性能",
+      [
+        [
+          "主控",
+          "Phison PS5021-E21T · PS5021-E21-48",
+          1
+        ],
+        [
+          "闪存",
+          "Micron B47R · 176 层 TLC",
+          2
+        ],
+        [
+          "封装",
+          "16 × 512 Gb · 单颗 16DP",
+          2
+        ],
+        [
+          "独立缓存",
+          "无独立 DRAM",
+          1
+        ],
+        [
+          "连续读写",
+          "最高 4,750 / 4,300 MB/s"
+        ],
+        [
+          "写入寿命",
+          "600 TBW"
+        ]
+      ]
+    ],
+    [
+      "装配记录",
+      [
+        [
+          "公共模型",
+          "15 个锁定版本"
+        ],
+        [
+          "实物点位",
+          "67 处"
+        ],
+        [
+          "孔位检查",
+          "3 处"
+        ],
+        [
+          "接口触点",
+          "67 个"
+        ],
+        [
+          "标定照片",
+          "3 张"
+        ]
+      ]
+    ]
+  ],
+  "maker": "Phison",
+  "memory": "Micron",
+  "cell": "TLC",
+  "bus": "PCIe 4.0 ×4",
+  "capacity": "1 TB",
+  "grade": "拆解样品",
+  "detail": [
+    {
+      "id": "top",
+      "name": "铜色导热标签",
+      "subtitle": "SB-2130-1TB · 正面",
+      "description": "黑金属色标签覆盖 NAND 和控制器的一部分。保留实物印刷和裁角，材料层厚为外观估计。",
+      "part": "faceLabel",
+      "explode": [
+        0,
+        0,
+        9
+      ],
+      "hide": [],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "controller",
+      "name": "Phison PS5021-E21T",
+      "subtitle": "PCIe 4.0 ×4 · 无独立 DRAM",
+      "description": "实物刻印 PS5021-E21-48。控制器管理地址映射、纠错与磨损均衡，连接主机和 NAND。规格页给出 4 个闪存通道、7.5 × 12 mm 的 198 球 FCCSP。实际焊球阵列尚无底视图验证。",
+      "part": "controller",
+      "explode": [
+        0,
+        0,
+        4
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "flash",
+      "name": "Micron B47R",
+      "subtitle": "176 层 TLC · 单封装 16 Die",
+      "description": "拆解对应 1 TB 版本，单封装内有 16 片 512 Gb 闪存。176 层是单片的存储阵列层数，并非封装里的裸片数量。可切换显微照片查看顶层金属与阵列下 CMOS。",
+      "part": "flash",
+      "explode": [
+        0,
+        0,
+        4.6
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "power",
+      "name": "控制器侧电路",
+      "subtitle": "微距下可见的封装与周边器件",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "part": "ic3",
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "passives",
+      "name": "板缘贴片件",
+      "subtitle": "按裸板照片逐件定位",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "part": "cRight",
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "interface",
+      "name": "M.2 M 键",
+      "subtitle": "67 个物理触点 · 双面交错",
+      "description": "正面 34 个，背面 33 个，单面节距 0.50 mm。插入口有双面倒角，M 键槽避开第 59 至 66 位置。此处为机械接触位数，PCIe 实际链路为 ×4。",
+      "part": "fingers",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "hide": [],
+      "direction": "edge",
+      "grade": "observed"
+    },
+    {
+      "id": "board",
+      "name": "2230 基板",
+      "subtitle": "30 × 22 mm · 单面装配",
+      "description": "保留安装半孔、两面接地环和左下的两个独立小孔。板面丝印来自配准照片，不显示缺少点位资料的内部走线。",
+      "part": "board",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front",
+      "grade": "observed"
+    },
+    {
+      "id": "rear",
+      "name": "背面标签",
+      "subtitle": "型号与合规标识",
+      "description": "背面外观可以核对插入端、固定孔和标签。标签下方无同一块板的揭标原片，隐藏区域不补画走线。",
+      "part": "rearLabel",
+      "explode": [
+        0,
+        0,
+        -5
+      ],
+      "hide": [],
+      "direction": "back",
+      "grade": "observed"
+    }
+  ]
+}

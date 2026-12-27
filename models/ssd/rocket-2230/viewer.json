@@ -1,0 +1,5367 @@
+{
+  "id": "rocket-2230",
+  "rev": 7,
+  "sku": "SB-2130-1TB",
+  "variant": "Tom’s Hardware · 1 TB · PS5021-E21-48 / 02244F · 16DP",
+  "category": "ssd",
+  "steps": [
+    {
+      "key": "evidence",
+      "label": "资料与版次",
+      "state": "done"
+    },
+    {
+      "key": "alignment",
+      "label": "照片配准",
+      "state": "done"
+    },
+    {
+      "key": "inventory",
+      "label": "装配清单",
+      "state": "done"
+    },
+    {
+      "key": "lookup",
+      "label": "公共模型检索",
+      "state": "done"
+    },
+    {
+      "key": "locked",
+      "label": "锁定版本",
+      "state": "done"
+    },
+    {
+      "key": "assembly",
+      "label": "实体装配",
+      "state": "done"
+    },
+    {
+      "key": "mechanical",
+      "label": "接口与碰撞",
+      "state": "done"
+    },
+    {
+      "key": "review",
+      "label": "实物复核",
+      "state": "active"
+    }
+  ],
+  "protocol": "PartScope/factory/2",
+  "stage": 7,
+  "ready": true,
+  "issues": [],
+  "plan": "8d88e683768ff49664589ee830082a0132d0d4f2d062cfed4f26d90c18808013",
+  "report": {
+    "count": 67,
+    "sources": 8,
+    "gauges": 1,
+    "maxError": 0.2117,
+    "microscopy": 1,
+    "registrations": [
+      {
+        "side": "front",
+        "source": "da2ad121e02371c817f945864a161516eda66c967346008653e4a90fb43dc735",
+        "rms": 0.0303,
+        "check": 0.0806,
+        "points": 10
+      },
+      {
+        "side": "back",
+        "source": "955e5da42d697b7bec0ee068db0f4b061961c2c839149da949f05d4ec95cc20e",
+        "rms": 0.0313,
+        "check": 0.0697,
+        "points": 9
+      },
+      {
+        "side": "front",
+        "source": "a7fbeebe687be0e73804e0ec7b90c22599afcb30e4abfafd62741d9b1109272c",
+        "rms": 0.0332,
+        "check": 0.0391,
+        "points": 9
+      }
+    ],
+    "missing": 0,
+    "families": 15,
+    "unobserved": 4
+  },
+  "freeze": {
+    "offset": 0.58475,
+    "depth": 2.0955,
+    "lock": "27cb17c2f26692f64d17adffdf653c9979bb4a4751b2fbe28f8c9bb6c49da1e1",
+    "instances": 67,
+    "versions": 15,
+    "catalog": "8b24a807bfa389b94fc534db7a6bfc89eaf526cf7b88625a13d019cbe181a77e",
+    "restrictions": [
+      "local.mesh-fbga-01d34720a8883f3426@1.0.0",
+      "local.mesh-fbga-2855a8cb0e9d698827@1.0.0",
+      "local.mesh-foil-179bca7d4b6d8b31fb@1.0.0",
+      "local.mesh-foil-3e28618eed6159e2e2@1.0.0",
+      "local.mesh-m2-m-0733f9ce6c3972d96e@1.0.1"
+    ]
+  },
+  "receipt": {
+    "date": "2026-12-24T05:35:56.965Z",
+    "asset": "c505ccd031d0a6898f12ef24d01b6b0c00dfabc5817fc23c825af81602489939",
+    "witness": "7a44838532871038580749c8651292e5f77a8dafe77e94c8b4462187cddf08b3",
+    "instances": 67,
+    "vertices": 3936,
+    "unique": 15,
+    "candidates": 1,
+    "bores": 3,
+    "contacts": 67,
+    "bytes": 6890668,
+    "deviations": [
+      {
+        "id": "rearLabel",
+        "observed": 4.897,
+        "limit": 5.2,
+        "overlap": 0.303,
+        "note": "按实物保留背标位置。背面元件区边界偏差需复核，未通过机械签核。"
+      }
+    ],
+    "gauges": [
+      {
+        "id": "m2",
+        "type": "m2-m",
+        "contacts": 67,
+        "rays": 5647,
+        "keys": [
+          {
+            "y": 17.125,
+            "depth": 3.5,
+            "widths": [
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        ],
+        "edge": 19.85,
+        "bevel": 20,
+        "thickness": 0.8,
+        "radius": 1.75,
+        "land": [
+          2.75,
+          4
+        ],
+        "pitch": 0.5,
+        "faces": {
+          "front": {
+            "count": 34,
+            "depth": [
+              2,
+              2
+            ],
+            "visible": [
+              1.73,
+              1.73
+            ],
+            "start": [
+              0.27,
+              0.27
+            ],
+            "width": [
+              0.35,
+              0.35
+            ]
+          },
+          "back": {
+            "count": 33,
+            "depth": [
+              2.5,
+              2.5
+            ],
+            "visible": [
+              2.23,
+              2.23
+            ],
+            "start": [
+              0.27,
+              0.27
+            ],
+            "width": [
+              0.35,
+              0.35
+            ]
+          }
+        },
+        "stagger": 0.25
+      }
+    ]
+  },
+  "inventory": {
+    "rows": [
+      {
+        "family": "board",
+        "scope": "product",
+        "name": "Rocket 2230 · 开孔基板",
+        "footprint": "rocket-2230-rev16dp-pcb-v2",
+        "size": [
+          30,
+          22,
+          0.8
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-m2-m-0733f9ce6c3972d96e@1.0.1",
+            "title": "Rocket 2230 · 开孔基板",
+            "footprint": "rocket-2230-rev16dp-pcb-v2",
+            "mpn": [],
+            "sha256": "a44cc6cca1a2d5e063dd4a0309aa855f3b05e6d82ad9e60246c5ebccfc9cad44",
+            "license": "private",
+            "source": "local",
+            "size": [
+              29.999999,
+              22,
+              0.8
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "fingers",
+        "scope": "common",
+        "name": "M.2 M · 双面镀金触点",
+        "footprint": "M.2-Edge-M-67P-0.50-Paired-v2",
+        "size": [
+          2.23,
+          18.85,
+          0.8
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-m2-m-8eb0a98158c6c90f1b@1.0.0",
+            "title": "M.2 M · 双面镀金触点",
+            "footprint": "M.2-Edge-M-67P-0.50-Paired-v2",
+            "mpn": [],
+            "sha256": "2d2ef25e7bf02d49bb6f957b58c9f12cc57b6290b5c505dafec241ef4a3fd71d",
+            "license": "author",
+            "source": "local",
+            "size": [
+              2.23,
+              18.849999,
+              0.8
+            ],
+            "pins": 67,
+            "pitch": 0.5
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "controller",
+        "scope": "common",
+        "name": "PS5021-E21T · FCCSP",
+        "footprint": "FCCSP-198-PS5021-E21-48-Sample-CB",
+        "mpn": "PS5021-E21-48",
+        "size": [
+          7.5,
+          12,
+          1.15
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-fbga-01d34720a8883f3426@1.0.0",
+            "title": "PS5021-E21T · FCCSP",
+            "footprint": "FCCSP-198-PS5021-E21-48-Sample-CB",
+            "mpn": [
+              "PS5021-E21-48"
+            ],
+            "sha256": "d15fcdbdf4b79e0a66f7182739da10175ac1fabdb7d097d7119fd11819472e8a",
+            "license": "private",
+            "source": "local",
+            "size": [
+              7.5,
+              12,
+              1.15
+            ],
+            "pins": 198,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "flash",
+        "scope": "common",
+        "name": "B47R · 16DP 封装",
+        "footprint": "B47R-16DP-14x18-TH2230-R1",
+        "size": [
+          14,
+          18,
+          1.15
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-fbga-2855a8cb0e9d698827@1.0.0",
+            "title": "B47R · 16DP 封装",
+            "footprint": "B47R-16DP-14x18-TH2230-R1",
+            "mpn": [],
+            "sha256": "e37e26b71a0d5d5c601f70334a126d9ec20fa86df17dc874a4929eb9ac92ff42",
+            "license": "private",
+            "source": "local",
+            "size": [
+              14,
+              17.999999,
+              1.15
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "topLabel",
+        "scope": "product",
+        "name": "Rocket 2230 · 正面铜色标签",
+        "footprint": "rocket-2230-top-print-1TB",
+        "size": [
+          20.2,
+          18.65,
+          0.075
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-foil-3e28618eed6159e2e2@1.0.0",
+            "title": "Rocket 2230 · 正面铜色标签",
+            "footprint": "rocket-2230-top-print-1TB",
+            "mpn": [],
+            "sha256": "504a7e4b3c2a6ce4493f0c596b61b8ffef627e8efbad151be40ac93ffa32738e",
+            "license": "private",
+            "source": "local",
+            "size": [
+              20.200001,
+              18.649999,
+              0.075
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "rearLabel",
+        "scope": "product",
+        "name": "SB-2130-1TB · 背面标签",
+        "footprint": "rocket-2230-rear-print-1TB",
+        "size": [
+          20.1,
+          20.1,
+          0.062
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-foil-179bca7d4b6d8b31fb@1.0.0",
+            "title": "SB-2130-1TB · 背面标签",
+            "footprint": "rocket-2230-rear-print-1TB",
+            "mpn": [],
+            "sha256": "8dd0605257dcf391812f55866d3ddaedf813e993a2ea0a60ea3a0740aace458e",
+            "license": "private",
+            "source": "local",
+            "size": [
+              20.100001,
+              20.100001,
+              0.062
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "r0201",
+        "scope": "common",
+        "name": "深色双端 · 0201",
+        "footprint": "R_0201_0603Metric",
+        "size": [
+          0.6,
+          0.3,
+          0.23
+        ],
+        "instances": 19,
+        "matches": [
+          {
+            "key": "kicad.r-0201@1.0.0",
+            "title": "贴片电阻 0201 / 0603",
+            "footprint": "R_0201_0603Metric",
+            "mpn": [],
+            "sha256": "958cd350137d67b2e9461ab65768f543256615eea1f91d1d0ae9c69922454f52",
+            "license": "CC-BY-SA-4.0+KiCad",
+            "source": "kicad",
+            "size": [
+              0.6,
+              0.3,
+              0.23
+            ],
+            "pins": 2,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "c0201",
+        "scope": "common",
+        "name": "陶瓷双端 · 0201",
+        "footprint": "C_0201_0603Metric",
+        "size": [
+          0.6,
+          0.3,
+          0.3
+        ],
+        "instances": 20,
+        "matches": [
+          {
+            "key": "kicad.c-0201@1.0.0",
+            "title": "贴片电容 0201 / 0603",
+            "footprint": "C_0201_0603Metric",
+            "mpn": [],
+            "sha256": "4c3dd40caeb692a338548280c64fd406319965066a2e7b3e6f43a371cd4c862d",
+            "license": "CC-BY-SA-4.0+KiCad",
+            "source": "kicad",
+            "size": [
+              0.6,
+              0.3,
+              0.3
+            ],
+            "pins": 2,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "c0402",
+        "scope": "common",
+        "name": "陶瓷双端 · 0402",
+        "footprint": "C_0402_1005Metric",
+        "size": [
+          1,
+          0.5,
+          0.5
+        ],
+        "instances": 11,
+        "matches": [
+          {
+            "key": "kicad.c-0402@1.0.0",
+            "title": "贴片电容 0402 / 1005",
+            "footprint": "C_0402_1005Metric",
+            "mpn": [],
+            "sha256": "37dcd16af33a809e957ee73db58a7132f9364653bd126806559528a0b16046f8",
+            "license": "CC-BY-SA-4.0+KiCad",
+            "source": "kicad",
+            "size": [
+              1,
+              0.5,
+              0.5
+            ],
+            "pins": 2,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "c0603",
+        "scope": "common",
+        "name": "陶瓷双端 · 0603",
+        "footprint": "C_0603_1608Metric",
+        "size": [
+          1.6,
+          0.8,
+          0.8
+        ],
+        "instances": 3,
+        "matches": [
+          {
+            "key": "kicad.c-0603@1.0.0",
+            "title": "贴片电容 0603 / 1608",
+            "footprint": "C_0603_1608Metric",
+            "mpn": [],
+            "sha256": "a5b18ec540e0ecb9667a616a9754c7b68ced1a3a4a1f8a042534ed1b058ca2d9",
+            "license": "CC-BY-SA-4.0+KiCad",
+            "source": "kicad",
+            "size": [
+              1.6,
+              0.8,
+              0.8
+            ],
+            "pins": 2,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "r0402",
+        "scope": "common",
+        "name": "深色双端 · 0402",
+        "footprint": "R_0402_1005Metric",
+        "size": [
+          1,
+          0.5,
+          0.35
+        ],
+        "instances": 2,
+        "matches": [
+          {
+            "key": "kicad.r-0402@1.0.0",
+            "title": "贴片电阻 0402 / 1005",
+            "footprint": "R_0402_1005Metric",
+            "mpn": [],
+            "sha256": "411c6ff91232bd20fff9ffdae673fe2ddcf6745f96266e0674ca8b718b65e4e9",
+            "license": "CC-BY-SA-4.0+KiCad",
+            "source": "kicad",
+            "size": [
+              1,
+              0.5,
+              0.35
+            ],
+            "pins": 2,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "square",
+        "scope": "common",
+        "name": "方形黑色封装 · 3 mm",
+        "footprint": "TH-2230-square-3x3",
+        "size": [
+          3,
+          3,
+          0.75
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-mould-a0f6bd3956aaa93043@1.0.0",
+            "title": "方形黑色封装 · 3 mm",
+            "footprint": "TH-2230-square-3x3",
+            "mpn": [],
+            "sha256": "7a4eb4b65b1448a008932d7da905f23ee9a5f0f0f86669043dc68c3869c9f232",
+            "license": "author",
+            "source": "local",
+            "size": [
+              3,
+              3,
+              0.75
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "molded",
+        "scope": "common",
+        "name": "模塑电源器件 · 2.2 × 1.8",
+        "footprint": "TH-2230-molded-2.2x1.8",
+        "size": [
+          2.2,
+          1.8,
+          0.98
+        ],
+        "instances": 3,
+        "matches": [
+          {
+            "key": "local.mesh-choke-17578a5e0da26d0f21@1.0.0",
+            "title": "模塑电源器件 · 2.2 × 1.8",
+            "footprint": "TH-2230-molded-2.2x1.8",
+            "mpn": [],
+            "sha256": "6661c56dc76c27c652159c943067cb4b03008d7ade94b1d9ed18e3fcc46f6962",
+            "license": "author",
+            "source": "local",
+            "size": [
+              2.2,
+              1.8,
+              0.98
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "small",
+        "scope": "common",
+        "name": "微型黑色封装 · 1.0 × 0.65",
+        "footprint": "TH-2230-small-1x0.65",
+        "size": [
+          1,
+          0.65,
+          0.48
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-mould-245c1800e3b6936b9b@1.0.0",
+            "title": "微型黑色封装 · 1.0 × 0.65",
+            "footprint": "TH-2230-small-1x0.65",
+            "mpn": [],
+            "sha256": "d1c85f45813b07a2847d0a0028e3bc322eb93626a7bcab512573e0a450ac3039",
+            "license": "author",
+            "source": "local",
+            "size": [
+              1,
+              0.65,
+              0.48
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      },
+      {
+        "family": "tiny",
+        "scope": "common",
+        "name": "微型黑色封装 · 0.6 × 0.31",
+        "footprint": "TH-2230-tiny-0.6x0.31",
+        "size": [
+          0.6,
+          0.31,
+          0.27
+        ],
+        "instances": 1,
+        "matches": [
+          {
+            "key": "local.mesh-mould-b96bd680f24d3b312c@1.0.0",
+            "title": "微型黑色封装 · 0.6 × 0.31",
+            "footprint": "TH-2230-tiny-0.6x0.31",
+            "mpn": [],
+            "sha256": "8e33fb867ebffe7de1e60667aa71bec2841742c585bd1884d6258333a7cd863f",
+            "license": "author",
+            "source": "local",
+            "size": [
+              0.6,
+              0.31,
+              0.27
+            ],
+            "pins": null,
+            "pitch": null
+          }
+        ],
+        "rejected": [],
+        "remote": [],
+        "state": "matched"
+      }
+    ],
+    "total": 67,
+    "families": 15,
+    "library": 138,
+    "missing": 0,
+    "suggested": [
+      {
+        "family": "board",
+        "key": "local.mesh-m2-m-0733f9ce6c3972d96e@1.0.1",
+        "sha256": "a44cc6cca1a2d5e063dd4a0309aa855f3b05e6d82ad9e60246c5ebccfc9cad44",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "fingers",
+        "key": "local.mesh-m2-m-8eb0a98158c6c90f1b@1.0.0",
+        "sha256": "2d2ef25e7bf02d49bb6f957b58c9f12cc57b6290b5c505dafec241ef4a3fd71d",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "controller",
+        "key": "local.mesh-fbga-01d34720a8883f3426@1.0.0",
+        "sha256": "d15fcdbdf4b79e0a66f7182739da10175ac1fabdb7d097d7119fd11819472e8a",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "flash",
+        "key": "local.mesh-fbga-2855a8cb0e9d698827@1.0.0",
+        "sha256": "e37e26b71a0d5d5c601f70334a126d9ec20fa86df17dc874a4929eb9ac92ff42",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "topLabel",
+        "key": "local.mesh-foil-3e28618eed6159e2e2@1.0.0",
+        "sha256": "504a7e4b3c2a6ce4493f0c596b61b8ffef627e8efbad151be40ac93ffa32738e",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "rearLabel",
+        "key": "local.mesh-foil-179bca7d4b6d8b31fb@1.0.0",
+        "sha256": "8dd0605257dcf391812f55866d3ddaedf813e993a2ea0a60ea3a0740aace458e",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "r0201",
+        "key": "kicad.r-0201@1.0.0",
+        "sha256": "958cd350137d67b2e9461ab65768f543256615eea1f91d1d0ae9c69922454f52",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "c0201",
+        "key": "kicad.c-0201@1.0.0",
+        "sha256": "4c3dd40caeb692a338548280c64fd406319965066a2e7b3e6f43a371cd4c862d",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "c0402",
+        "key": "kicad.c-0402@1.0.0",
+        "sha256": "37dcd16af33a809e957ee73db58a7132f9364653bd126806559528a0b16046f8",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "c0603",
+        "key": "kicad.c-0603@1.0.0",
+        "sha256": "a5b18ec540e0ecb9667a616a9754c7b68ced1a3a4a1f8a042534ed1b058ca2d9",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "r0402",
+        "key": "kicad.r-0402@1.0.0",
+        "sha256": "411c6ff91232bd20fff9ffdae673fe2ddcf6745f96266e0674ca8b718b65e4e9",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "square",
+        "key": "local.mesh-mould-a0f6bd3956aaa93043@1.0.0",
+        "sha256": "7a4eb4b65b1448a008932d7da905f23ee9a5f0f0f86669043dc68c3869c9f232",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "molded",
+        "key": "local.mesh-choke-17578a5e0da26d0f21@1.0.0",
+        "sha256": "6661c56dc76c27c652159c943067cb4b03008d7ade94b1d9ed18e3fcc46f6962",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "small",
+        "key": "local.mesh-mould-245c1800e3b6936b9b@1.0.0",
+        "sha256": "d1c85f45813b07a2847d0a0028e3bc322eb93626a7bcab512573e0a450ac3039",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      },
+      {
+        "family": "tiny",
+        "key": "local.mesh-mould-b96bd680f24d3b312c@1.0.0",
+        "sha256": "8e33fb867ebffe7de1e60667aa71bec2841742c585bd1884d6258333a7cd863f",
+        "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+      }
+    ]
+  },
+  "locked": [
+    {
+      "family": "board",
+      "key": "local.mesh-m2-m-0733f9ce6c3972d96e@1.0.1",
+      "sha256": "a44cc6cca1a2d5e063dd4a0309aa855f3b05e6d82ad9e60246c5ebccfc9cad44",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "fingers",
+      "key": "local.mesh-m2-m-8eb0a98158c6c90f1b@1.0.0",
+      "sha256": "2d2ef25e7bf02d49bb6f957b58c9f12cc57b6290b5c505dafec241ef4a3fd71d",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "controller",
+      "key": "local.mesh-fbga-01d34720a8883f3426@1.0.0",
+      "sha256": "d15fcdbdf4b79e0a66f7182739da10175ac1fabdb7d097d7119fd11819472e8a",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "flash",
+      "key": "local.mesh-fbga-2855a8cb0e9d698827@1.0.0",
+      "sha256": "e37e26b71a0d5d5c601f70334a126d9ec20fa86df17dc874a4929eb9ac92ff42",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "topLabel",
+      "key": "local.mesh-foil-3e28618eed6159e2e2@1.0.0",
+      "sha256": "504a7e4b3c2a6ce4493f0c596b61b8ffef627e8efbad151be40ac93ffa32738e",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "rearLabel",
+      "key": "local.mesh-foil-179bca7d4b6d8b31fb@1.0.0",
+      "sha256": "8dd0605257dcf391812f55866d3ddaedf813e993a2ea0a60ea3a0740aace458e",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "r0201",
+      "key": "kicad.r-0201@1.0.0",
+      "sha256": "958cd350137d67b2e9461ab65768f543256615eea1f91d1d0ae9c69922454f52",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "c0201",
+      "key": "kicad.c-0201@1.0.0",
+      "sha256": "4c3dd40caeb692a338548280c64fd406319965066a2e7b3e6f43a371cd4c862d",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "c0402",
+      "key": "kicad.c-0402@1.0.0",
+      "sha256": "37dcd16af33a809e957ee73db58a7132f9364653bd126806559528a0b16046f8",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "c0603",
+      "key": "kicad.c-0603@1.0.0",
+      "sha256": "a5b18ec540e0ecb9667a616a9754c7b68ced1a3a4a1f8a042534ed1b058ca2d9",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "r0402",
+      "key": "kicad.r-0402@1.0.0",
+      "sha256": "411c6ff91232bd20fff9ffdae673fe2ddcf6745f96266e0674ca8b718b65e4e9",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "square",
+      "key": "local.mesh-mould-a0f6bd3956aaa93043@1.0.0",
+      "sha256": "7a4eb4b65b1448a008932d7da905f23ee9a5f0f0f86669043dc68c3869c9f232",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "molded",
+      "key": "local.mesh-choke-17578a5e0da26d0f21@1.0.0",
+      "sha256": "6661c56dc76c27c652159c943067cb4b03008d7ade94b1d9ed18e3fcc46f6962",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "small",
+      "key": "local.mesh-mould-245c1800e3b6936b9b@1.0.0",
+      "sha256": "d1c85f45813b07a2847d0a0028e3bc322eb93626a7bcab512573e0a450ac3039",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    },
+    {
+      "family": "tiny",
+      "key": "local.mesh-mould-b96bd680f24d3b312c@1.0.0",
+      "sha256": "8e33fb867ebffe7de1e60667aa71bec2841742c585bd1884d6258333a7cd863f",
+      "reason": "封装、器件身份与测量包络匹配，引用公共库固定版本"
+    }
+  ],
+  "missing": [
+    {
+      "name": "背面标签下方",
+      "reason": "未见同一盘揭开背标的照片，隐藏区域留空。"
+    },
+    {
+      "name": "焊球及内层连线",
+      "reason": "无同板点位图和焊球底面图，只保留可见外形。"
+    },
+    {
+      "name": "器件高度与用料批次",
+      "reason": "没有逐件测高资料，按外形等级估计。微距无法确认的料号不标定。"
+    },
+    {
+      "name": "主控显微图",
+      "reason": "尚无可核对的 PS5021-E21T 原始裸片照片，不混用其它主控照片。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bare",
+      "hash": "da2ad121e02371c817f945864a161516eda66c967346008653e4a90fb43dc735",
+      "role": "front",
+      "note": "原片 · 揭标正面",
+      "registration": {
+        "side": "front",
+        "points": [
+          {
+            "px": [
+              674.97,
+              257.97
+            ],
+            "mm": [
+              0,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1737.16,
+              264.96
+            ],
+            "mm": [
+              26,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1903.03,
+              308.93
+            ],
+            "mm": [
+              30,
+              1.075
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1901.03,
+              1123.3
+            ],
+            "mm": [
+              30,
+              20.925
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1733.16,
+              1165.27
+            ],
+            "mm": [
+              26,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              667.98,
+              1159.28
+            ],
+            "mm": [
+              0,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              669.98,
+              708.62
+            ],
+            "mm": [
+              0,
+              11
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              1783.12,
+              968.42
+            ],
+            "mm": [
+              27.1,
+              17.125
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              715.94,
+              1014.39
+            ],
+            "mm": [
+              1.1,
+              18.42
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              715.94,
+              1115.31
+            ],
+            "mm": [
+              1.1,
+              20.95
+            ],
+            "check": true
+          }
+        ]
+      },
+      "label": "原片 · 揭标正面",
+      "format": "image",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    },
+    {
+      "id": "rear",
+      "hash": "955e5da42d697b7bec0ee068db0f4b061961c2c839149da949f05d4ec95cc20e",
+      "role": "back",
+      "note": "原片 · 背面",
+      "registration": {
+        "side": "back",
+        "points": [
+          {
+            "px": [
+              1753.14,
+              332.6
+            ],
+            "mm": [
+              0,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              926.13,
+              332.6
+            ],
+            "mm": [
+              26,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              796.28,
+              368.79
+            ],
+            "mm": [
+              30,
+              1.075
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              798.41,
+              1001.02
+            ],
+            "mm": [
+              30,
+              20.925
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              926.13,
+              1036.14
+            ],
+            "mm": [
+              26,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1754.2,
+              1037.21
+            ],
+            "mm": [
+              0,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1753.14,
+              685.97
+            ],
+            "mm": [
+              0,
+              11
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              1716.95,
+              923.32
+            ],
+            "mm": [
+              1.1,
+              18.42
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              1718.01,
+              1005.28
+            ],
+            "mm": [
+              1.1,
+              20.95
+            ],
+            "check": true
+          }
+        ]
+      },
+      "label": "原片 · 背面",
+      "format": "image",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    },
+    {
+      "id": "cover",
+      "hash": "a7fbeebe687be0e73804e0ec7b90c22599afcb30e4abfafd62741d9b1109272c",
+      "role": "exterior",
+      "note": "原片 · 铜色标签及正面外形",
+      "registration": {
+        "side": "front",
+        "points": [
+          {
+            "px": [
+              772.96,
+              345.14
+            ],
+            "mm": [
+              0,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1660,
+              347.74
+            ],
+            "mm": [
+              26,
+              0
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1797.66,
+              382.81
+            ],
+            "mm": [
+              30,
+              1.075
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1795.06,
+              1063.34
+            ],
+            "mm": [
+              30,
+              20.925
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              1654.8,
+              1098.41
+            ],
+            "mm": [
+              26,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              771.66,
+              1094.51
+            ],
+            "mm": [
+              0,
+              22
+            ],
+            "check": false
+          },
+          {
+            "px": [
+              771.66,
+              720.48
+            ],
+            "mm": [
+              0,
+              11
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              808.03,
+              973.73
+            ],
+            "mm": [
+              1.1,
+              18.42
+            ],
+            "check": true
+          },
+          {
+            "px": [
+              809.33,
+              1059.45
+            ],
+            "mm": [
+              1.1,
+              20.95
+            ],
+            "check": true
+          }
+        ]
+      },
+      "label": "原片 · 铜色标签及正面外形",
+      "format": "image",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    },
+    {
+      "id": "macroCtrl",
+      "hash": "c77bc0b111b1d3e07b5afeb522a70ed3379647a122d09563ea64ad842ef49258",
+      "role": "detail",
+      "note": "局部 · 控制器与供电",
+      "label": "局部 · 控制器与供电",
+      "format": "image",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    },
+    {
+      "id": "macroNand",
+      "hash": "38a26f7acb45f4dbff30d6c47e42cf6461b0f4928d29800d620591edd24a6614",
+      "role": "detail",
+      "note": "局部 · NAND 封装与丝印",
+      "label": "局部 · NAND 封装与丝印",
+      "format": "image",
+      "width": 2560,
+      "height": 1440,
+      "url": "https://www.tomshardware.com/reviews/sabrent-rocket-2230-ssd-review"
+    },
+    {
+      "id": "optics",
+      "hash": "c2a8235467547d421eb68c1103ce6b450050581ebb669bfcc2bdd6f778a67c1a",
+      "role": "die",
+      "note": "显微 · B47R 顶层金属与 CuA 对照",
+      "label": "显微 · B47R 顶层金属与 CuA 对照",
+      "format": "image",
+      "width": 1024,
+      "height": 669,
+      "url": "https://www.techinsights.com/ja/node/34526"
+    },
+    {
+      "id": "edgeSpec",
+      "hash": "28f04afbf0a19407d59e8810217604a38995a7f308c9951ff765f23d162c6971",
+      "role": "drawing",
+      "note": "PCI Express M.2 1.0 · 图 15–19，表 3、4",
+      "label": "PCI Express M.2 1.0 · 图 15–19，表 3、4",
+      "format": "pdf",
+      "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf",
+      "image": ""
+    },
+    {
+      "id": "e21Spec",
+      "hash": "5eaae248766eafc4619700e78de87fc5fa6cccf62916ff8e4241a40ad0b2d0d4",
+      "role": "datasheet",
+      "note": "Phison PS5021-E21T 规格页 · FCCSP",
+      "label": "Phison PS5021-E21T 规格页 · FCCSP",
+      "format": "pdf",
+      "url": "https://www.phison.com/wp-content/uploads/2026/01/CES2021_Consumer_PS5021-E21T.pdf",
+      "image": ""
+    }
+  ],
+  "finishes": {
+    "6661c56dc76c27c652159c943067cb4b03008d7ade94b1d9ed18e3fcc46f6962": [
+      "ferrite",
+      "nickel"
+    ],
+    "d15fcdbdf4b79e0a66f7182739da10175ac1fabdb7d097d7119fd11819472e8a": [
+      "packageBase",
+      "lid",
+      "lid"
+    ],
+    "e37e26b71a0d5d5c601f70334a126d9ec20fa86df17dc874a4929eb9ac92ff42": [
+      "packageBase",
+      "mould",
+      "mould"
+    ],
+    "8dd0605257dcf391812f55866d3ddaedf813e993a2ea0a60ea3a0740aace458e": [
+      "foil",
+      "ink"
+    ],
+    "504a7e4b3c2a6ce4493f0c596b61b8ffef627e8efbad151be40ac93ffa32738e": [
+      "foil",
+      "ink"
+    ],
+    "a44cc6cca1a2d5e063dd4a0309aa855f3b05e6d82ad9e60246c5ebccfc9cad44": [
+      "hardGold",
+      "mask",
+      "mask",
+      "fr4Cut",
+      "fr4Cut",
+      "fr4",
+      "fr4"
+    ],
+    "2d2ef25e7bf02d49bb6f957b58c9f12cc57b6290b5c505dafec241ef4a3fd71d": [
+      "hardGold"
+    ],
+    "d1c85f45813b07a2847d0a0028e3bc322eb93626a7bcab512573e0a450ac3039": [
+      "mould"
+    ],
+    "7a4eb4b65b1448a008932d7da905f23ee9a5f0f0f86669043dc68c3869c9f232": [
+      "mould"
+    ],
+    "8e33fb867ebffe7de1e60667aa71bec2841742c585bd1884d6258333a7cd863f": [
+      "mould"
+    ]
+  },
+  "components": [
+    {
+      "id": "board",
+      "label": "Rocket 2230 · 开孔基板",
+      "kind": "base",
+      "role": "board",
+      "parent": "",
+      "material": "mask",
+      "side": "front",
+      "marking": "",
+      "center": [
+        15,
+        11,
+        -0.58475
+      ],
+      "size": [
+        29.999999,
+        22,
+        0.8
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 孔径由正反面照片近似测得。无内层布线。",
+      "description": "保留安装半孔、两面接地环和左下的两个独立小孔。板面丝印来自配准照片，不显示缺少点位资料的内部走线。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "fingers",
+      "label": "M.2 M · 双面镀金触点",
+      "kind": "contact",
+      "role": "interface",
+      "parent": "",
+      "material": "gold",
+      "side": "front",
+      "marking": "",
+      "center": [
+        28.615,
+        11,
+        -0.58475
+      ],
+      "size": [
+        2.23,
+        18.849999,
+        0.8
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 使用机械图标称值，未标注未接通触点。",
+      "description": "正面 34 个，背面 33 个，单面节距 0.50 mm。插入口有双面倒角，M 键槽避开第 59 至 66 位置。此处为机械接触位数，PCIe 实际链路为 ×4。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "controller",
+      "label": "PS5021-E21T · FCCSP",
+      "kind": "ic",
+      "role": "controller",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "PS5021-E21-48 · CE2223H · PMU897.002CB",
+      "center": [
+        21.54988,
+        6.51835,
+        0.39025
+      ],
+      "size": [
+        7.5,
+        12,
+        1.15
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 未见底面球图。只表达外部封装，表面取自这批实物，高度为估计。",
+      "description": "实物刻印 PS5021-E21-48。控制器管理地址映射、纠错与磨损均衡，连接主机和 NAND。规格页给出 4 个闪存通道、7.5 × 12 mm 的 198 球 FCCSP。实际焊球阵列尚无底视图验证。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "flash",
+      "label": "B47R · 16DP 封装",
+      "kind": "ic",
+      "role": "flash",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "02244F · 3901116",
+      "center": [
+        10.37142,
+        9.55155,
+        0.39025
+      ],
+      "size": [
+        14,
+        17.999999,
+        1.15
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        4.6
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 外形按照片估计。未见底视球图和本批次截面，未补画焊球或内部堆叠。",
+      "description": "拆解对应 1 TB 版本，单封装内有 16 片 512 Gb 闪存。176 层是单片的存储阵列层数，并非封装里的裸片数量。可切换显微照片查看顶层金属与阵列下 CMOS。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "faceLabel",
+      "label": "Rocket 2230 · 正面铜色标签",
+      "kind": "label",
+      "role": "top",
+      "parent": "",
+      "material": "copper",
+      "side": "front",
+      "marking": "SABRENT ROCKET 1TB",
+      "center": [
+        14.44155,
+        11.08908,
+        1.01025
+      ],
+      "size": [
+        20.200001,
+        18.649999,
+        0.075
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        9
+      ],
+      "level": "observed",
+      "detail": "原片 · 铜色标签及正面外形 · 实体标签按原图裁角，厚度为估计。",
+      "description": "黑金属色标签覆盖 NAND 和控制器的一部分。保留实物印刷和裁角，材料层厚为外观估计。",
+      "proof": "s-a7fbeebe687be0e738"
+    },
+    {
+      "id": "rearLabel",
+      "label": "SB-2130-1TB · 背面标签",
+      "kind": "label",
+      "role": "rear",
+      "parent": "",
+      "material": "paper",
+      "side": "back",
+      "marking": "SB-2130-1TB",
+      "center": [
+        15.05338,
+        11.13629,
+        -1.01675
+      ],
+      "size": [
+        20.100001,
+        20.100001,
+        0.062
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        -5
+      ],
+      "level": "observed",
+      "detail": "原片 · 背面 · 纸层厚度为估计，标识仅限本机参考。",
+      "description": "背面外观可以核对插入端、固定孔和标签。标签下方无同一块板的揭标原片，隐藏区域不补画走线。",
+      "proof": "s-955e5da42d697b7bec"
+    },
+    {
+      "id": "r0201_1",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.41889,
+        0.62508,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_2",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.43606,
+        1.2863,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_3",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        1.30911,
+        4.28901,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_4",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        1.44116,
+        15.1828,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_5",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.44033,
+        14.98125,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_6",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.46052,
+        17.68694,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_7",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.46598,
+        18.41761,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_8",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        4.64278,
+        20.95962,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_9",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        6.29545,
+        20.61967,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_10",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        7.58884,
+        20.89079,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_11",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        11.43222,
+        19.52627,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_12",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        12.85867,
+        19.75992,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_13",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        12.73175,
+        20.97737,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_14",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        13.60682,
+        20.70375,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_15",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.82908,
+        15.99618,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_16",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.60068,
+        19.04023,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_17",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.78682,
+        15.24495,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_18",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.76675,
+        16.36485,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0201_19",
+      "label": "深色双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.15386,
+        21.3298,
+        -0.06975
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_1",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.41873,
+        5.53024,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_2",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.42347,
+        6.16605,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_3",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.42821,
+        6.80173,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_4",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.43542,
+        14.32278,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_5",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.44597,
+        15.73718,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_6",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.42628,
+        16.37113,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_7",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        2.43138,
+        17.05357,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_8",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        3.86472,
+        19.57728,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_9",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        4.52309,
+        19.57284,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_10",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        5.157,
+        19.56857,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_11",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        7.71732,
+        19.67311,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_12",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        8.37533,
+        19.66867,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_13",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        9.00891,
+        19.66439,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_14",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.32825,
+        13.22213,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_15",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.13077,
+        13.23513,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_16",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        21.32435,
+        13.25197,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_17",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        22.39556,
+        13.2452,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_18",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.58439,
+        13.22503,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_19",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.73394,
+        14.14973,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0201_20",
+      "label": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.38097,
+        14.62236,
+        -0.03475
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_1",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.67315,
+        13.97536,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_2",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.67699,
+        14.75507,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_3",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        22.08611,
+        14.85491,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_4",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        18.14798,
+        16.12234,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_5",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        24.00265,
+        13.28368,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_6",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        19.14369,
+        20.64165,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_7",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.23857,
+        20.63418,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_8",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        21.35772,
+        20.69954,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_9",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        22.1361,
+        20.69423,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_10",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        24.12808,
+        20.14581,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0402_11",
+      "label": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        23.66929,
+        20.95097,
+        0.06525
+      ],
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0603_1",
+      "label": "陶瓷双端 · 0603",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        23.93357,
+        14.2586,
+        0.21525
+      ],
+      "size": [
+        1.6,
+        0.8,
+        0.8
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0603 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "c0603_2",
+      "label": "陶瓷双端 · 0603",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        15.54043,
+        20.37438,
+        0.21525
+      ],
+      "size": [
+        1.6,
+        0.8,
+        0.8
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0603 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "cRight",
+      "label": "陶瓷双端 · 0603",
+      "kind": "passive",
+      "role": "passives",
+      "parent": "",
+      "material": "ceramic",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.53163,
+        18.45866,
+        0.21525
+      ],
+      "size": [
+        1.6,
+        0.8,
+        0.8
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0603 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0402_1",
+      "label": "深色双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.69412,
+        13.91397,
+        -0.00975
+      ],
+      "size": [
+        1,
+        0.5,
+        0.35
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "r0402_2",
+      "label": "深色双端 · 0402",
+      "kind": "passive",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.70074,
+        15.35091,
+        -0.00975
+      ],
+      "size": [
+        1,
+        0.5,
+        0.35
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "ic3",
+      "label": "方形黑色封装 · 3 mm",
+      "kind": "ic",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        20.79615,
+        17.55351,
+        0.19025
+      ],
+      "size": [
+        3,
+        3,
+        0.75
+      ],
+      "hotspot": true,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "molded_1",
+      "label": "模塑电源器件 · 2.2 × 1.8",
+      "kind": "power",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        24.18342,
+        15.8639,
+        0.30525
+      ],
+      "size": [
+        2.2,
+        1.8,
+        0.98
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "molded_2",
+      "label": "模塑电源器件 · 2.2 × 1.8",
+      "kind": "power",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        23.82897,
+        18.397,
+        0.30525
+      ],
+      "size": [
+        2.2,
+        1.8,
+        0.98
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "molded_3",
+      "label": "模塑电源器件 · 2.2 × 1.8",
+      "kind": "power",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        17.34126,
+        20.28912,
+        0.30525
+      ],
+      "size": [
+        2.2,
+        1.8,
+        0.98
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "small_1",
+      "label": "微型黑色封装 · 1.0 × 0.65",
+      "kind": "other",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        11.36746,
+        20.8651,
+        0.05525
+      ],
+      "size": [
+        1,
+        0.65,
+        0.48
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    },
+    {
+      "id": "tiny_1",
+      "label": "微型黑色封装 · 0.6 × 0.31",
+      "kind": "other",
+      "role": "power",
+      "parent": "",
+      "material": "resin",
+      "side": "front",
+      "marking": "",
+      "center": [
+        25.56372,
+        20.5007,
+        -0.04975
+      ],
+      "size": [
+        0.6,
+        0.31,
+        0.27
+      ],
+      "hotspot": false,
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "level": "observed",
+      "detail": "原片 · 揭标正面 · 封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "proof": "s-da2ad121e02371c817"
+    }
+  ],
+  "parts": [
+    {
+      "id": "board",
+      "family": "board",
+      "side": "front",
+      "x": 15,
+      "y": 11,
+      "lift": 0,
+      "angle": "0",
+      "area": "board",
+      "proof": "bare",
+      "box": [
+        670.98,
+        258.97,
+        1231.06,
+        903.31
+      ],
+      "phase": 0,
+      "identity": "visible"
+    },
+    {
+      "id": "fingers",
+      "family": "fingers",
+      "side": "front",
+      "x": 28.615,
+      "y": 11,
+      "z": 0,
+      "lift": 0,
+      "angle": "0",
+      "area": "interface",
+      "proof": "bare",
+      "box": [
+        1809.1,
+        328.91,
+        86.93,
+        774.41
+      ],
+      "phase": 1,
+      "identity": "visible"
+    },
+    {
+      "id": "controller",
+      "family": "controller",
+      "side": "front",
+      "x": 21.54988,
+      "y": 6.51835,
+      "lift": 0,
+      "angle": "0",
+      "area": "controller",
+      "proof": "bare",
+      "box": [
+        1396.42,
+        281.95,
+        316.76,
+        495.62
+      ],
+      "phase": 2,
+      "marking": "PS5021-E21-48 · CE2223H · PMU897.002CB",
+      "identity": "marked"
+    },
+    {
+      "id": "flash",
+      "family": "flash",
+      "side": "front",
+      "x": 10.37142,
+      "y": 9.55155,
+      "lift": 0,
+      "angle": "0",
+      "area": "flash",
+      "proof": "bare",
+      "box": [
+        805.87,
+        278.95,
+        580.56,
+        744.43
+      ],
+      "phase": 2,
+      "marking": "02244F · 3901116",
+      "identity": "marked"
+    },
+    {
+      "id": "faceLabel",
+      "family": "topLabel",
+      "side": "front",
+      "x": 14.44155,
+      "y": 11.08908,
+      "z": 1.595,
+      "lift": 0,
+      "angle": "0",
+      "area": "top",
+      "proof": "cover",
+      "box": [
+        918.42,
+        406.18,
+        689.63,
+        637.68
+      ],
+      "phase": 4,
+      "marking": "SABRENT ROCKET 1TB",
+      "identity": "marked"
+    },
+    {
+      "id": "rearLabel",
+      "family": "rearLabel",
+      "side": "back",
+      "x": 15.05338,
+      "y": 11.13629,
+      "z": -0.432,
+      "lift": 0,
+      "angle": "180",
+      "area": "rear",
+      "proof": "rear",
+      "box": [
+        952.74,
+        367.73,
+        641.81,
+        642.87
+      ],
+      "phase": 4,
+      "marking": "SB-2130-1TB",
+      "identity": "marked"
+    },
+    {
+      "id": "r0201_1",
+      "family": "r0201",
+      "side": "front",
+      "x": 2.41889,
+      "y": 0.62508,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        761.11,
+        278.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_2",
+      "family": "r0201",
+      "side": "front",
+      "x": 2.43606,
+      "y": 1.2863,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        761.61,
+        305.38,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_3",
+      "family": "r0201",
+      "side": "front",
+      "x": 1.30911,
+      "y": 4.28901,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        714.64,
+        427.69,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_4",
+      "family": "r0201",
+      "side": "front",
+      "x": 1.44116,
+      "y": 15.1828,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        722.79,
+        867.2,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_5",
+      "family": "r0201",
+      "side": "front",
+      "x": 2.44033,
+      "y": 14.98125,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        757.61,
+        865.35,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_6",
+      "family": "r0201",
+      "side": "front",
+      "x": 2.46052,
+      "y": 17.68694,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        757.61,
+        976.27,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_7",
+      "family": "r0201",
+      "side": "front",
+      "x": 2.46598,
+      "y": 18.41761,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        757.61,
+        1006.24,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_8",
+      "family": "r0201",
+      "side": "front",
+      "x": 4.64278,
+      "y": 20.95962,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        852.19,
+        1105.02,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_9",
+      "family": "r0201",
+      "side": "front",
+      "x": 6.29545,
+      "y": 20.61967,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        913.89,
+        1097.67,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_10",
+      "family": "r0201",
+      "side": "front",
+      "x": 7.58884,
+      "y": 20.89079,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        972.99,
+        1103.02,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_11",
+      "family": "r0201",
+      "side": "front",
+      "x": 11.43222,
+      "y": 19.52627,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1130.97,
+        1048.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_12",
+      "family": "r0201",
+      "side": "front",
+      "x": 12.85867,
+      "y": 19.75992,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1189.43,
+        1058.05,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_13",
+      "family": "r0201",
+      "side": "front",
+      "x": 12.73175,
+      "y": 20.97737,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1183.93,
+        1108.02,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_14",
+      "family": "r0201",
+      "side": "front",
+      "x": 13.60682,
+      "y": 20.70375,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1213.76,
+        1103.17,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_15",
+      "family": "r0201",
+      "side": "front",
+      "x": 18.82908,
+      "y": 15.99618,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1435.24,
+        905.17,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_16",
+      "family": "r0201",
+      "side": "front",
+      "x": 18.60068,
+      "y": 19.04023,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1425.25,
+        1030.08,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_17",
+      "family": "r0201",
+      "side": "front",
+      "x": 25.78682,
+      "y": 15.24495,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1721.02,
+        876.19,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_18",
+      "family": "r0201",
+      "side": "front",
+      "x": 25.76675,
+      "y": 16.36485,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1720.02,
+        922.16,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0201_19",
+      "family": "r0201",
+      "side": "front",
+      "x": 25.15386,
+      "y": 21.3298,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1687.9,
+        1132.15,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_1",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.41873,
+      "y": 5.53024,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        759.61,
+        478.65,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_2",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.42347,
+      "y": 6.16605,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        759.61,
+        504.63,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_3",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.42821,
+      "y": 6.80173,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        759.61,
+        530.61,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_4",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.43542,
+      "y": 14.32278,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        757.61,
+        838.37,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_5",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.44597,
+      "y": 15.73718,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        757.61,
+        896.33,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_6",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.42628,
+      "y": 16.37113,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        756.61,
+        922.31,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_7",
+      "family": "c0201",
+      "side": "front",
+      "x": 2.43138,
+      "y": 17.05357,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        756.61,
+        950.29,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_8",
+      "family": "c0201",
+      "side": "front",
+      "x": 3.86472,
+      "y": 19.57728,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        820.71,
+        1048.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_9",
+      "family": "c0201",
+      "side": "front",
+      "x": 4.52309,
+      "y": 19.57284,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        847.69,
+        1048.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_10",
+      "family": "c0201",
+      "side": "front",
+      "x": 5.157,
+      "y": 19.56857,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        873.67,
+        1048.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_11",
+      "family": "c0201",
+      "side": "front",
+      "x": 7.71732,
+      "y": 19.67311,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        978.59,
+        1053.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_12",
+      "family": "c0201",
+      "side": "front",
+      "x": 8.37533,
+      "y": 19.66867,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1005.57,
+        1053.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_13",
+      "family": "c0201",
+      "side": "front",
+      "x": 9.00891,
+      "y": 19.66439,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1031.55,
+        1053.06,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_14",
+      "family": "c0201",
+      "side": "front",
+      "x": 18.32825,
+      "y": 13.22213,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1409.11,
+        797.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_15",
+      "family": "c0201",
+      "side": "front",
+      "x": 20.13077,
+      "y": 13.23513,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1483.05,
+        798.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_16",
+      "family": "c0201",
+      "side": "front",
+      "x": 21.32435,
+      "y": 13.25197,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1532.02,
+        799.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_17",
+      "family": "c0201",
+      "side": "front",
+      "x": 22.39556,
+      "y": 13.2452,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1575.98,
+        799.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_18",
+      "family": "c0201",
+      "side": "front",
+      "x": 25.58439,
+      "y": 13.22503,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1706.88,
+        799.4,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_19",
+      "family": "c0201",
+      "side": "front",
+      "x": 25.73394,
+      "y": 14.14973,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1719.02,
+        831.23,
+        12.29,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0201_20",
+      "family": "c0201",
+      "side": "front",
+      "x": 20.38097,
+      "y": 14.62236,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1493.05,
+        855.36,
+        24.58,
+        12.29
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_1",
+      "family": "c0402",
+      "side": "front",
+      "x": 18.67315,
+      "y": 13.97536,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1414.91,
+        824.28,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_2",
+      "family": "c0402",
+      "side": "front",
+      "x": 18.67699,
+      "y": 14.75507,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1414.91,
+        856.26,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_3",
+      "family": "c0402",
+      "side": "front",
+      "x": 22.08611,
+      "y": 14.85491,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1565.04,
+        851.01,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_4",
+      "family": "c0402",
+      "side": "front",
+      "x": 18.14798,
+      "y": 16.12234,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1403.17,
+        901.97,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_5",
+      "family": "c0402",
+      "side": "front",
+      "x": 24.00265,
+      "y": 13.28368,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1633.74,
+        797.3,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_6",
+      "family": "c0402",
+      "side": "front",
+      "x": 19.14369,
+      "y": 20.64165,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1443.13,
+        1087.83,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_7",
+      "family": "c0402",
+      "side": "front",
+      "x": 20.23857,
+      "y": 20.63418,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1488.1,
+        1087.83,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_8",
+      "family": "c0402",
+      "side": "front",
+      "x": 21.35772,
+      "y": 20.69954,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1534.06,
+        1090.83,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_9",
+      "family": "c0402",
+      "side": "front",
+      "x": 22.1361,
+      "y": 20.69423,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1566.04,
+        1090.83,
+        20.48,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_10",
+      "family": "c0402",
+      "side": "front",
+      "x": 24.12808,
+      "y": 20.14581,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1637.74,
+        1079.09,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0402_11",
+      "family": "c0402",
+      "side": "front",
+      "x": 23.66929,
+      "y": 20.95097,
+      "lift": 0,
+      "angle": "0",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1618.75,
+        1112.06,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0603_1",
+      "family": "c0603",
+      "side": "front",
+      "x": 23.93357,
+      "y": 14.2586,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1618.45,
+        831.13,
+        65.55,
+        32.77
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "c0603_2",
+      "family": "c0603",
+      "side": "front",
+      "x": 15.54043,
+      "y": 20.37438,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1289.1,
+        1063.55,
+        32.77,
+        65.55
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "cRight",
+      "family": "c0603",
+      "side": "front",
+      "x": 25.53163,
+      "y": 18.45866,
+      "lift": 0,
+      "angle": "90",
+      "area": "passives",
+      "proof": "bare",
+      "box": [
+        1699.79,
+        987.61,
+        32.77,
+        65.55
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0402_1",
+      "family": "r0402",
+      "side": "front",
+      "x": 20.69412,
+      "y": 13.91397,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1497.84,
+        822.29,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "r0402_2",
+      "family": "r0402",
+      "side": "front",
+      "x": 20.70074,
+      "y": 15.35091,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1497.84,
+        881.24,
+        40.97,
+        20.48
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "ic3",
+      "family": "square",
+      "side": "front",
+      "x": 20.79615,
+      "y": 17.55351,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1460.37,
+        920.46,
+        122.91,
+        122.91
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "molded_1",
+      "family": "molded",
+      "side": "front",
+      "x": 24.18342,
+      "y": 15.8639,
+      "lift": 0,
+      "angle": "0",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1616.15,
+        876.59,
+        90.13,
+        73.74
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "molded_2",
+      "family": "molded",
+      "side": "front",
+      "x": 23.82897,
+      "y": 18.397,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1609.36,
+        972.32,
+        73.74,
+        90.13
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "molded_3",
+      "family": "molded",
+      "side": "front",
+      "x": 17.34126,
+      "y": 20.28912,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1342.56,
+        1048.26,
+        73.74,
+        90.13
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "small_1",
+      "family": "small",
+      "side": "front",
+      "x": 11.36746,
+      "y": 20.8651,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1120.81,
+        1094.83,
+        26.63,
+        40.97
+      ],
+      "phase": 3,
+      "identity": "visible"
+    },
+    {
+      "id": "tiny_1",
+      "family": "tiny",
+      "side": "front",
+      "x": 25.56372,
+      "y": 20.5007,
+      "lift": 0,
+      "angle": "90",
+      "area": "power",
+      "proof": "bare",
+      "box": [
+        1710.82,
+        1092.03,
+        12.7,
+        24.58
+      ],
+      "phase": 3,
+      "identity": "visible"
+    }
+  ],
+  "families": [
+    {
+      "id": "board",
+      "name": "Rocket 2230 · 开孔基板",
+      "kind": "base",
+      "material": "mask",
+      "scope": "product",
+      "group": "other",
+      "mount": "other",
+      "footprint": "rocket-2230-rev16dp-pcb-v2",
+      "size": [
+        30,
+        22,
+        0.8
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "揭标后板边轮廓与焊盘，两个左下镀孔均在背面复见。",
+          "box": [
+            670.98,
+            258.97,
+            1231.06,
+            903.31
+          ]
+        },
+        {
+          "source": "edgeSpec",
+          "page": 38,
+          "detail": "图 15 与图 16，按 22 × 30 mm 的 M.2 2230 实物校准，卡边镀层之间为 0.80 mm。 卡边阻焊开窗由铣边至正背触片终止线。"
+        },
+        {
+          "source": "rear",
+          "detail": "背面双孔与固定环位置。",
+          "box": [
+            796.28,
+            331.54,
+            957.92,
+            705.67
+          ]
+        }
+      ],
+      "limitations": "孔径由正反面照片近似测得。无内层布线。"
+    },
+    {
+      "id": "fingers",
+      "name": "M.2 M · 双面镀金触点",
+      "kind": "contact",
+      "material": "gold",
+      "scope": "common",
+      "group": "connector",
+      "mount": "other",
+      "footprint": "M.2-Edge-M-67P-0.50-Paired-v2",
+      "pitch": 0.5,
+      "pins": 67,
+      "size": [
+        2.23,
+        18.85,
+        0.8
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "edgeSpec",
+          "page": 42,
+          "detail": "图 16–19，M 键位、两面的触点阵列和实际引脚数。"
+        },
+        {
+          "source": "edgeSpec",
+          "page": 39,
+          "detail": "图 16、17 从卡边前缘至触片内端量取 2.00 / 2.50 mm。两面前端退让 0.27 mm，可见镀层长 1.73 / 2.23 mm。"
+        }
+      ],
+      "limitations": "使用机械图标称值，未标注未接通触点。"
+    },
+    {
+      "id": "controller",
+      "name": "PS5021-E21T · FCCSP",
+      "kind": "ic",
+      "material": "resin",
+      "scope": "common",
+      "group": "semiconductor",
+      "mount": "smd",
+      "footprint": "FCCSP-198-PS5021-E21-48-Sample-CB",
+      "mpn": "PS5021-E21-48",
+      "pins": 198,
+      "size": [
+        7.5,
+        12,
+        1.15
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "macroCtrl",
+          "detail": "封装白色上盖与 PHISON / PS5021-E21-48 / CE2223H / PMU897.002CB。",
+          "box": [
+            956,
+            419,
+            811,
+            499
+          ]
+        },
+        {
+          "source": "e21Spec",
+          "page": 1,
+          "detail": "封装名、球数、长宽来自控制器规格表。"
+        }
+      ],
+      "limitations": "未见底面球图。只表达外部封装，表面取自这批实物，高度为估计。"
+    },
+    {
+      "id": "flash",
+      "name": "B47R · 16DP 封装",
+      "kind": "ic",
+      "material": "resin",
+      "scope": "common",
+      "group": "semiconductor",
+      "mount": "smd",
+      "footprint": "B47R-16DP-14x18-TH2230-R1",
+      "size": [
+        14,
+        18,
+        1.15
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "macroNand",
+          "detail": "封装点标、表面刻印。单颗外形，不能由照片推断球位。",
+          "box": [
+            794,
+            294,
+            1138,
+            877
+          ]
+        },
+        {
+          "source": "bare",
+          "detail": "单颗封装轮廓，尺寸按揭标原片比对。",
+          "box": [
+            805.87,
+            278.95,
+            580.56,
+            744.43
+          ]
+        }
+      ],
+      "limitations": "外形按照片估计。未见底视球图和本批次截面，未补画焊球或内部堆叠。"
+    },
+    {
+      "id": "topLabel",
+      "name": "Rocket 2230 · 正面铜色标签",
+      "kind": "label",
+      "material": "copper",
+      "scope": "product",
+      "group": "other",
+      "mount": "other",
+      "footprint": "rocket-2230-top-print-1TB",
+      "size": [
+        20.2,
+        18.65,
+        0.075
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "cover",
+          "detail": "完整正面标签、火箭图形、文字与铜色图案。",
+          "box": [
+            918.42,
+            406.18,
+            689.63,
+            637.68
+          ]
+        }
+      ],
+      "limitations": "实体标签按原图裁角，厚度为估计。"
+    },
+    {
+      "id": "rearLabel",
+      "name": "SB-2130-1TB · 背面标签",
+      "kind": "label",
+      "material": "paper",
+      "scope": "product",
+      "group": "other",
+      "mount": "other",
+      "footprint": "rocket-2230-rear-print-1TB",
+      "size": [
+        20.1,
+        20.1,
+        0.062
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "rear",
+          "detail": "背面完整标签，使用实物型号和印刷位置。",
+          "box": [
+            952.74,
+            367.73,
+            641.81,
+            642.87
+          ]
+        }
+      ],
+      "limitations": "纸层厚度为估计，标识仅限本机参考。"
+    },
+    {
+      "id": "r0201",
+      "name": "深色双端 · 0201",
+      "kind": "passive",
+      "material": "resin",
+      "scope": "common",
+      "group": "resistor",
+      "mount": "smd",
+      "footprint": "R_0201_0603Metric",
+      "pins": 2,
+      "size": [
+        0.6,
+        0.3,
+        0.23
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "裸板微距下有明确的双端电极和独立本体，逐个记录中心与方向。",
+          "box": [
+            761.11,
+            278.4,
+            24.58,
+            12.29
+          ]
+        }
+      ],
+      "limitations": "仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。"
+    },
+    {
+      "id": "c0201",
+      "name": "陶瓷双端 · 0201",
+      "kind": "passive",
+      "material": "ceramic",
+      "scope": "common",
+      "group": "capacitor",
+      "mount": "smd",
+      "footprint": "C_0201_0603Metric",
+      "pins": 2,
+      "size": [
+        0.6,
+        0.3,
+        0.3
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "裸板微距下有明确的双端电极和独立本体，逐个记录中心与方向。",
+          "box": [
+            759.61,
+            478.65,
+            24.58,
+            12.29
+          ]
+        }
+      ],
+      "limitations": "仅核对 0201 级外形。无电路图，不据外观认定电气型号或数值。"
+    },
+    {
+      "id": "c0402",
+      "name": "陶瓷双端 · 0402",
+      "kind": "passive",
+      "material": "ceramic",
+      "scope": "common",
+      "group": "capacitor",
+      "mount": "smd",
+      "footprint": "C_0402_1005Metric",
+      "pins": 2,
+      "size": [
+        1,
+        0.5,
+        0.5
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "裸板微距下有明确的双端电极和独立本体，逐个记录中心与方向。",
+          "box": [
+            1414.91,
+            824.28,
+            40.97,
+            20.48
+          ]
+        }
+      ],
+      "limitations": "仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。"
+    },
+    {
+      "id": "c0603",
+      "name": "陶瓷双端 · 0603",
+      "kind": "passive",
+      "material": "ceramic",
+      "scope": "common",
+      "group": "capacitor",
+      "mount": "smd",
+      "footprint": "C_0603_1608Metric",
+      "pins": 2,
+      "size": [
+        1.6,
+        0.8,
+        0.8
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "裸板微距下有明确的双端电极和独立本体，逐个记录中心与方向。",
+          "box": [
+            1618.45,
+            831.13,
+            65.55,
+            32.77
+          ]
+        }
+      ],
+      "limitations": "仅核对 0603 级外形。无电路图，不据外观认定电气型号或数值。"
+    },
+    {
+      "id": "r0402",
+      "name": "深色双端 · 0402",
+      "kind": "passive",
+      "material": "resin",
+      "scope": "common",
+      "group": "resistor",
+      "mount": "smd",
+      "footprint": "R_0402_1005Metric",
+      "pins": 2,
+      "size": [
+        1,
+        0.5,
+        0.35
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "裸板微距下有明确的双端电极和独立本体，逐个记录中心与方向。",
+          "box": [
+            1497.84,
+            822.29,
+            40.97,
+            20.48
+          ]
+        }
+      ],
+      "limitations": "仅核对 0402 级外形。无电路图，不据外观认定电气型号或数值。"
+    },
+    {
+      "id": "square",
+      "name": "方形黑色封装 · 3 mm",
+      "kind": "ic",
+      "material": "resin",
+      "scope": "common",
+      "group": "semiconductor",
+      "mount": "smd",
+      "footprint": "TH-2230-square-3x3",
+      "size": [
+        3,
+        3,
+        0.75
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "可见独立深色本体。根据两张实物照判定外形和方向，无法核实电气功能。",
+          "box": [
+            1460.37,
+            920.46,
+            122.91,
+            122.91
+          ]
+        }
+      ],
+      "limitations": "封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。"
+    },
+    {
+      "id": "molded",
+      "name": "模塑电源器件 · 2.2 × 1.8",
+      "kind": "power",
+      "material": "resin",
+      "scope": "common",
+      "group": "inductor",
+      "mount": "smd",
+      "footprint": "TH-2230-molded-2.2x1.8",
+      "size": [
+        2.2,
+        1.8,
+        0.98
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "可见独立深色本体。根据两张实物照判定外形和方向，无法核实电气功能。",
+          "box": [
+            1616.15,
+            876.59,
+            90.13,
+            73.74
+          ]
+        }
+      ],
+      "limitations": "封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。"
+    },
+    {
+      "id": "small",
+      "name": "微型黑色封装 · 1.0 × 0.65",
+      "kind": "other",
+      "material": "resin",
+      "scope": "common",
+      "group": "other",
+      "mount": "smd",
+      "footprint": "TH-2230-small-1x0.65",
+      "size": [
+        1,
+        0.65,
+        0.48
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "可见独立深色本体。根据两张实物照判定外形和方向，无法核实电气功能。",
+          "box": [
+            1120.81,
+            1094.83,
+            26.63,
+            40.97
+          ]
+        }
+      ],
+      "limitations": "封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。"
+    },
+    {
+      "id": "tiny",
+      "name": "微型黑色封装 · 0.6 × 0.31",
+      "kind": "other",
+      "material": "resin",
+      "scope": "common",
+      "group": "other",
+      "mount": "smd",
+      "footprint": "TH-2230-tiny-0.6x0.31",
+      "size": [
+        0.6,
+        0.31,
+        0.27
+      ],
+      "tolerance": [
+        0.08,
+        0.08,
+        0.12
+      ],
+      "evidence": [
+        {
+          "source": "bare",
+          "detail": "可见独立深色本体。根据两张实物照判定外形和方向，无法核实电气功能。",
+          "box": [
+            1710.82,
+            1092.03,
+            12.7,
+            24.58
+          ]
+        }
+      ],
+      "limitations": "封装厚度估计。本体无清晰标识，电气参数、料号和底面焊盘未知。"
+    }
+  ],
+  "areas": [
+    {
+      "id": "top",
+      "name": "铜色导热标签",
+      "subtitle": "SB-2130-1TB · 正面",
+      "description": "黑金属色标签覆盖 NAND 和控制器的一部分。保留实物印刷和裁角，材料层厚为外观估计。",
+      "part": "faceLabel",
+      "explode": [
+        0,
+        0,
+        9
+      ],
+      "hide": [],
+      "direction": "front"
+    },
+    {
+      "id": "controller",
+      "name": "Phison PS5021-E21T",
+      "subtitle": "PCIe 4.0 ×4 · 无独立 DRAM",
+      "description": "实物刻印 PS5021-E21-48。控制器管理地址映射、纠错与磨损均衡，连接主机和 NAND。规格页给出 4 个闪存通道、7.5 × 12 mm 的 198 球 FCCSP。实际焊球阵列尚无底视图验证。",
+      "part": "controller",
+      "explode": [
+        0,
+        0,
+        4
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front"
+    },
+    {
+      "id": "flash",
+      "name": "Micron B47R",
+      "subtitle": "176 层 TLC · 单封装 16 Die",
+      "description": "拆解对应 1 TB 版本，单封装内有 16 片 512 Gb 闪存。176 层是单片的存储阵列层数，并非封装里的裸片数量。可切换显微照片查看顶层金属与阵列下 CMOS。",
+      "part": "flash",
+      "explode": [
+        0,
+        0,
+        4.6
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front"
+    },
+    {
+      "id": "power",
+      "name": "控制器侧电路",
+      "subtitle": "微距下可见的封装与周边器件",
+      "description": "该区域可见一枚方形黑色封装、三枚深色模塑器件及阻容件。现有资料无法读取其中的型号，保留实物位置，不指定电源轨和料号。",
+      "part": "ic3",
+      "explode": [
+        0,
+        0,
+        2.5
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front"
+    },
+    {
+      "id": "passives",
+      "name": "板缘贴片件",
+      "subtitle": "按裸板照片逐件定位",
+      "description": "浅色陶瓷与深色双端封装按测得的外形复用公共模型。未焊接的空焊盘保留在板面，不添加器件。未测容值、阻值和网络。",
+      "part": "cRight",
+      "explode": [
+        0,
+        0,
+        2.4
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front"
+    },
+    {
+      "id": "interface",
+      "name": "M.2 M 键",
+      "subtitle": "67 个物理触点 · 双面交错",
+      "description": "正面 34 个，背面 33 个，单面节距 0.50 mm。插入口有双面倒角，M 键槽避开第 59 至 66 位置。此处为机械接触位数，PCIe 实际链路为 ×4。",
+      "part": "fingers",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "hide": [],
+      "direction": "edge"
+    },
+    {
+      "id": "board",
+      "name": "2230 基板",
+      "subtitle": "30 × 22 mm · 单面装配",
+      "description": "保留安装半孔、两面接地环和左下的两个独立小孔。板面丝印来自配准照片，不显示缺少点位资料的内部走线。",
+      "part": "board",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "hide": [
+        "top"
+      ],
+      "direction": "front"
+    },
+    {
+      "id": "rear",
+      "name": "背面标签",
+      "subtitle": "型号与合规标识",
+      "description": "背面外观可以核对插入端、固定孔和标签。标签下方无同一块板的揭标原片，隐藏区域不补画走线。",
+      "part": "rearLabel",
+      "explode": [
+        0,
+        0,
+        -5
+      ],
+      "hide": [],
+      "direction": "back"
+    }
+  ],
+  "phases": [
+    "开孔与接地环",
+    "双面金手指",
+    "控制器与闪存",
+    "可见贴片件",
+    "正反标签及接口检查"
+  ],
+  "zones": [
+    {
+      "id": "hole0",
+      "name": "安装半孔",
+      "kind": "bore",
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "d": 5,
+      "angle": 0,
+      "r": 1.745,
+      "allowed": [],
+      "reason": "裸板、背面及正面标签原片可见，禁止元件侵入。",
+      "proof": "bare"
+    },
+    {
+      "id": "hole1",
+      "name": "板缘通孔 1",
+      "kind": "bore",
+      "x": 1.126,
+      "y": 18.455,
+      "z": 0,
+      "d": 5,
+      "angle": 0,
+      "r": 0.427,
+      "allowed": [],
+      "reason": "裸板、背面及正面标签原片可见，禁止元件侵入。",
+      "proof": "bare"
+    },
+    {
+      "id": "hole2",
+      "name": "板缘通孔 2",
+      "kind": "bore",
+      "x": 1.126,
+      "y": 20.976,
+      "z": 0,
+      "d": 5,
+      "angle": 0,
+      "r": 0.424,
+      "allowed": [],
+      "reason": "裸板、背面及正面标签原片可见，禁止元件侵入。",
+      "proof": "bare"
+    }
+  ],
+  "scope": "对应 Tom’s Hardware 的拆解样品。平面坐标按三张实物照片配准。封装与标签高度为估计，不对未揭标区域建模。",
+  "size": [
+    30,
+    22
+  ],
+  "thickness": 0.8
+}

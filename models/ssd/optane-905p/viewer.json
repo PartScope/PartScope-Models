@@ -1,0 +1,3582 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "upper"
+      },
+      {
+        "id": "lower"
+      },
+      {
+        "id": "front-label"
+      },
+      {
+        "id": "model-label"
+      },
+      {
+        "id": "reg-label"
+      },
+      {
+        "id": "lid-screws"
+      },
+      {
+        "id": "pcb-screws"
+      },
+      {
+        "id": "tim-fins"
+      },
+      {
+        "id": "tim-label"
+      },
+      {
+        "id": "tim-direct"
+      },
+      {
+        "id": "tim-controller"
+      },
+      {
+        "id": "tim-strips"
+      },
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "u2"
+      },
+      {
+        "id": "j2-lands"
+      },
+      {
+        "id": "xpoint-u1600"
+      },
+      {
+        "id": "xpoint-u1500"
+      },
+      {
+        "id": "xpoint-u1400"
+      },
+      {
+        "id": "xpoint-u1300"
+      },
+      {
+        "id": "xpoint-u1200"
+      },
+      {
+        "id": "xpoint-u1100"
+      },
+      {
+        "id": "xpoint-u1000"
+      },
+      {
+        "id": "xpoint-u1602"
+      },
+      {
+        "id": "xpoint-u1502"
+      },
+      {
+        "id": "xpoint-u1402"
+      },
+      {
+        "id": "xpoint-u1302"
+      },
+      {
+        "id": "xpoint-u1202"
+      },
+      {
+        "id": "xpoint-u1102"
+      },
+      {
+        "id": "xpoint-u1002"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "supply"
+      },
+      {
+        "id": "pmic"
+      },
+      {
+        "id": "u4"
+      },
+      {
+        "id": "u3"
+      },
+      {
+        "id": "q350"
+      },
+      {
+        "id": "aux"
+      },
+      {
+        "id": "oscillator"
+      },
+      {
+        "id": "reservoir"
+      },
+      {
+        "id": "passives-a"
+      },
+      {
+        "id": "passives-b"
+      },
+      {
+        "id": "pcb-test"
+      }
+    ],
+    "shots": {
+      "upper": {
+        "main": {
+          "view": "detail",
+          "target": "upper",
+          "frame": [
+            "upper"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "lower": {
+        "main": {
+          "view": "detail",
+          "target": "lower",
+          "frame": [
+            "lower"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "front-label": {
+        "main": {
+          "view": "detail",
+          "target": "front-label",
+          "frame": [
+            "front-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "model-label": {
+        "main": {
+          "view": "detail",
+          "target": "model-label",
+          "frame": [
+            "model-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "reg-label": {
+        "main": {
+          "view": "detail",
+          "target": "reg-label",
+          "frame": [
+            "reg-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "lid-screws": {
+        "main": {
+          "view": "detail",
+          "target": "lid-screws",
+          "frame": [
+            "lid-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "pcb-screws": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-screws",
+          "frame": [
+            "pcb-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "tim-fins": {
+        "main": {
+          "view": "detail",
+          "target": "tim-fins",
+          "frame": [
+            "tim-fins"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "tim-label": {
+        "main": {
+          "view": "detail",
+          "target": "tim-label",
+          "frame": [
+            "tim-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "tim-direct": {
+        "main": {
+          "view": "detail",
+          "target": "tim-direct",
+          "frame": [
+            "tim-direct"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "tim-controller": {
+        "main": {
+          "view": "detail",
+          "target": "tim-controller",
+          "frame": [
+            "tim-controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-strips"
+          ]
+        }
+      },
+      "tim-strips": {
+        "main": {
+          "view": "detail",
+          "target": "tim-strips",
+          "frame": [
+            "tim-strips"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller"
+          ]
+        }
+      },
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "u2": {
+        "main": {
+          "view": "detail",
+          "target": "u2",
+          "frame": [
+            "u2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "j2-lands": {
+        "main": {
+          "view": "detail",
+          "target": "j2-lands",
+          "frame": [
+            "j2-lands"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1600": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1600",
+          "frame": [
+            "xpoint-u1600"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1500": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1500",
+          "frame": [
+            "xpoint-u1500"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1400": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1400",
+          "frame": [
+            "xpoint-u1400"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1300": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1300",
+          "frame": [
+            "xpoint-u1300"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1200": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1200",
+          "frame": [
+            "xpoint-u1200"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1100": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1100",
+          "frame": [
+            "xpoint-u1100"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1000": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1000",
+          "frame": [
+            "xpoint-u1000"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1602": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1602",
+          "frame": [
+            "xpoint-u1602"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1502": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1502",
+          "frame": [
+            "xpoint-u1502"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1402": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1402",
+          "frame": [
+            "xpoint-u1402"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1302": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1302",
+          "frame": [
+            "xpoint-u1302"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1202": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1202",
+          "frame": [
+            "xpoint-u1202"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1102": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1102",
+          "frame": [
+            "xpoint-u1102"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "xpoint-u1002": {
+        "main": {
+          "view": "detail",
+          "target": "xpoint-u1002",
+          "frame": [
+            "xpoint-u1002"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "supply": {
+        "main": {
+          "view": "detail",
+          "target": "supply",
+          "frame": [
+            "supply"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "pmic": {
+        "main": {
+          "view": "detail",
+          "target": "pmic",
+          "frame": [
+            "pmic"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "u4": {
+        "main": {
+          "view": "detail",
+          "target": "u4",
+          "frame": [
+            "u4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "u3": {
+        "main": {
+          "view": "detail",
+          "target": "u3",
+          "frame": [
+            "u3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "q350": {
+        "main": {
+          "view": "detail",
+          "target": "q350",
+          "frame": [
+            "q350"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "aux": {
+        "main": {
+          "view": "detail",
+          "target": "aux",
+          "frame": [
+            "aux"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "oscillator": {
+        "main": {
+          "view": "detail",
+          "target": "oscillator",
+          "frame": [
+            "oscillator"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "reservoir": {
+        "main": {
+          "view": "detail",
+          "target": "reservoir",
+          "frame": [
+            "reservoir"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "passives-a": {
+        "main": {
+          "view": "detail",
+          "target": "passives-a",
+          "frame": [
+            "passives-a"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "passives-b": {
+        "main": {
+          "view": "detail",
+          "target": "passives-b",
+          "frame": [
+            "passives-b"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      },
+      "pcb-test": {
+        "main": {
+          "view": "detail",
+          "target": "pcb-test",
+          "frame": [
+            "pcb-test"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "upper",
+            "lower",
+            "front-label",
+            "model-label",
+            "reg-label",
+            "lid-screws",
+            "pcb-screws",
+            "tim-fins",
+            "tim-label",
+            "tim-direct",
+            "tim-controller",
+            "tim-strips"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "upper": "upper",
+      "lower": "lower",
+      "front-label": "front-label",
+      "model-label": "model-label",
+      "reg-label": "reg-label",
+      "lid-screws": "lid-screws",
+      "pcb-screws": "pcb-screws",
+      "tim-fins": "tim-fins",
+      "tim-label": "tim-label",
+      "tim-direct": "tim-direct",
+      "tim-controller": "tim-controller",
+      "tim-strips": "tim-strips",
+      "pcb": "pcb",
+      "u2": "u2",
+      "j2-lands": "j2-lands",
+      "xpoint-u1600": "xpoint-u1600",
+      "xpoint-u1500": "xpoint-u1500",
+      "xpoint-u1400": "xpoint-u1400",
+      "xpoint-u1300": "xpoint-u1300",
+      "xpoint-u1200": "xpoint-u1200",
+      "xpoint-u1100": "xpoint-u1100",
+      "xpoint-u1000": "xpoint-u1000",
+      "xpoint-u1602": "xpoint-u1602",
+      "xpoint-u1502": "xpoint-u1502",
+      "xpoint-u1402": "xpoint-u1402",
+      "xpoint-u1302": "xpoint-u1302",
+      "xpoint-u1202": "xpoint-u1202",
+      "xpoint-u1102": "xpoint-u1102",
+      "xpoint-u1002": "xpoint-u1002",
+      "controller": "controller",
+      "supply": "supply",
+      "pmic": "pmic",
+      "u4": "u4",
+      "u3": "u3",
+      "q350": "q350",
+      "aux": "aux",
+      "oscillator": "oscillator",
+      "reservoir": "reservoir",
+      "passives-a": "passives-a",
+      "passives-b": "passives-b",
+      "pcb-test": "pcb-test"
+    },
+    "markers": [
+      {
+        "part": "upper",
+        "owner": "upper",
+        "origin": [
+          34.928,
+          50.375,
+          7.47875
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "lower",
+        "owner": "lower",
+        "origin": [
+          34.92425,
+          50.375,
+          -7.47875
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "front-label",
+        "owner": "front-label",
+        "origin": [
+          34.928,
+          10.76,
+          7.453749999999999
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "model-label",
+        "owner": "model-label",
+        "origin": [
+          61.073,
+          78.075,
+          -7.44025
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "reg-label",
+        "owner": "reg-label",
+        "origin": [
+          8.783,
+          78.075,
+          -7.44025
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "xpoint-u1400",
+        "owner": "xpoint-u1400",
+        "origin": [
+          42.81019,
+          78.53602,
+          -3.4122500000000002
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "controller",
+        "owner": "controller",
+        "origin": [
+          37.70892,
+          51.84353,
+          -4.28725
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.3,
+          -0.6,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "hidden": [
+          "upper",
+          "lower",
+          "front-label",
+          "model-label",
+          "reg-label",
+          "lid-screws",
+          "pcb-screws",
+          "tim-fins",
+          "tim-label",
+          "tim-direct",
+          "tim-controller",
+          "tim-strips"
+        ],
+        "direction": [
+          0.08,
+          -0.21,
+          -1
+        ],
+        "yaw": 170
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.46,
+          -1,
+          0.73
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "upper",
+      "part": "upper",
+      "label": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+      "name": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+      "subtitle": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+      "title": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+      "description": "按正视 3dd4 和 HEXUS 480 GB 斜照定出十排柱与九条长鳍、横筋和端肩。双层立柱与铣边均为立体结构。壳厚和内台按板间距推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "lower",
+      "part": "lower",
+      "label": "底壳 · M3 安装孔与散热阵列",
+      "name": "底壳 · M3 安装孔与散热阵列",
+      "subtitle": "底壳 · M3 安装孔与散热阵列",
+      "title": "底壳 · M3 安装孔与散热阵列",
+      "description": "依据 BenchLife 与 HEXUS 480 GB 实拍复原八列柱、14 条长筋和插口肩。按 SFF-8201 表 3-1 设置侧、底各四个 M3 孔，孔口和内螺纹细节为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "front-label",
+      "part": "front-label",
+      "label": "Intel® Optane™ SSD 905P · 发纹铭板",
+      "name": "Intel® Optane™ SSD 905P · 发纹铭板",
+      "subtitle": "Intel® Optane™ SSD 905P · 发纹铭板",
+      "title": "Intel® Optane™ SSD 905P · 发纹铭板",
+      "description": "正面品牌字按 3dd4 原图排版，按实际位置固定在插头一端，字面向盘尾阅读。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "model-label",
+      "part": "model-label",
+      "label": "SSDPE21D480GA · 480GB 背贴",
+      "name": "SSDPE21D480GA · 480GB 背贴",
+      "subtitle": "SSDPE21D480GA · 480GB 背贴",
+      "title": "SSDPE21D480GA · 480GB 背贴",
+      "description": "采用 BenchLife 样盘 SA J60250-102、FW 0435 与注册字样。二维码内容、序列号和未显示的额定值不补造。M3 是套装码后缀。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "reg-label",
+      "part": "reg-label",
+      "label": "合规标志与总线标志",
+      "name": "合规标志与总线标志",
+      "subtitle": "合规标志与总线标志",
+      "title": "合规标志与总线标志",
+      "description": "按背标两个台阶的避孔位置重排白色标志与字母，微小轮廓按照片估绘。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "lid-screws",
+      "part": "lid-screws",
+      "label": "铭牌下的六瓣紧固件",
+      "name": "铭牌下的六瓣紧固件",
+      "subtitle": "铭牌下的六瓣紧固件",
+      "title": "铭牌下的六瓣紧固件",
+      "description": "前部两个镀铜大孔清晰可见，螺钉按同系 U.2 驱动器的铭牌下固定方式推断。复用工坊镀镍六瓣头。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "pcb-screws",
+      "part": "pcb-screws",
+      "label": "板尾六瓣压紧件",
+      "name": "板尾六瓣压紧件",
+      "subtitle": "板尾六瓣压紧件",
+      "title": "板尾六瓣压紧件",
+      "description": "与实拆照上板尾两处铜色定位点对应，按限位支座和螺钉压紧示意。螺纹规格和数量未取得原厂装配图。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "tim-fins",
+      "part": "tim-fins",
+      "label": "蓝色导热界面 · 鳍片侧 7 处",
+      "name": "蓝色导热界面 · 鳍片侧 7 处",
+      "subtitle": "蓝色导热界面 · 鳍片侧 7 处",
+      "title": "蓝色导热界面 · 鳍片侧 7 处",
+      "description": "依据拆解 7147 所见的覆盖范围，逐一贴合七颗介质。以压实状态绘制，厚度为装配估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "tim-label",
+      "part": "tim-label",
+      "label": "蓝色导热界面 · 主控侧 4 处薄垫",
+      "name": "蓝色导热界面 · 主控侧 4 处薄垫",
+      "subtitle": "蓝色导热界面 · 主控侧 4 处薄垫",
+      "title": "蓝色导热界面 · 主控侧 4 处薄垫",
+      "description": "7146 的七处蓝色界面按原始胶迹外廓估绘。四处与两条灰色衬层相接，已剥离区域用可见样片的压缩外形补齐。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "tim-direct",
+      "part": "tim-direct",
+      "label": "蓝色导热界面 · 主控侧 3 处厚垫",
+      "name": "蓝色导热界面 · 主控侧 3 处厚垫",
+      "subtitle": "蓝色导热界面 · 主控侧 3 处厚垫",
+      "title": "蓝色导热界面 · 主控侧 3 处厚垫",
+      "description": "7146 中 U1000、U1300、U1400 位于两条灰色衬层覆盖范围外。按压合后的壳内净空补足其厚度。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "tim-controller",
+      "part": "tim-controller",
+      "label": "SLL3D 均热盖导热界面",
+      "name": "SLL3D 均热盖导热界面",
+      "subtitle": "SLL3D 均热盖导热界面",
+      "title": "SLL3D 均热盖导热界面",
+      "description": "同容量 U.2 评测明确所有芯片均有热界面，金属盖边缘可见蓝色残留。压缩厚度按内表面净距估算。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "tim-strips",
+      "part": "tim-strips",
+      "label": "灰色导热衬条 · 两段",
+      "name": "灰色导热衬条 · 两段",
+      "subtitle": "灰色导热衬条 · 两段",
+      "title": "灰色导热衬条 · 两段",
+      "description": "7146 右侧及左侧的灰色条形层跨越数个胶点，材质和用途按受压痕迹推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "H53121-100 · 双面深蓝阻焊板",
+      "name": "H53121-100 · 双面深蓝阻焊板",
+      "subtitle": "H53121-100 · 双面深蓝阻焊板",
+      "title": "H53121-100 · 双面深蓝阻焊板",
+      "description": "依据 3DNews 480 GB U.2 两张实拆图配准。板尾为 PB# H53121-100 / CS SFF FAB1 VER00。层厚 1.32 mm、埋层和部分定位孔按板壳关系估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "u2",
+      "part": "u2",
+      "label": "U.2 · SFF-8639 盘端插头",
+      "name": "U.2 · SFF-8639 盘端插头",
+      "subtitle": "U.2 · SFF-8639 盘端插头",
+      "title": "U.2 · SFF-8639 盘端插头",
+      "description": "PCIe 3.0 ×4、NVMe。按 SFF-TA-8639 的 28 + 40 个触点方向装配。S1 在小 X 侧，P15 在大 X 侧，焊脚朝板底。复用 2.0.0，焊脚折形为同类样片估计。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "j2-lands",
+      "part": "j2-lands",
+      "label": "J2 · 68 个双排焊盘和导向耳",
+      "name": "J2 · 68 个双排焊盘和导向耳",
+      "subtitle": "J2 · 68 个双排焊盘和导向耳",
+      "title": "J2 · 68 个双排焊盘和导向耳",
+      "description": "与 v2.0.0 公件对应，双排中心 y=7.979 / 10.496，后脚与焊盘基准面相接。真实铜箔端长、锡量与孔型不详。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "contacts"
+    },
+    {
+      "id": "xpoint-u1600",
+      "part": "xpoint-u1600",
+      "label": "U1600 · Intel 3D XPoint",
+      "name": "U1600 · Intel 3D XPoint",
+      "subtitle": "U1600 · Intel 3D XPoint",
+      "title": "U1600 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1600 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1500",
+      "part": "xpoint-u1500",
+      "label": "U1500 · Intel 3D XPoint",
+      "name": "U1500 · Intel 3D XPoint",
+      "subtitle": "U1500 · Intel 3D XPoint",
+      "title": "U1500 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1500 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1400",
+      "part": "xpoint-u1400",
+      "label": "U1400 · Intel 3D XPoint",
+      "name": "U1400 · Intel 3D XPoint",
+      "subtitle": "U1400 · Intel 3D XPoint",
+      "title": "U1400 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1400 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1300",
+      "part": "xpoint-u1300",
+      "label": "U1300 · Intel 3D XPoint",
+      "name": "U1300 · Intel 3D XPoint",
+      "subtitle": "U1300 · Intel 3D XPoint",
+      "title": "U1300 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1300 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1200",
+      "part": "xpoint-u1200",
+      "label": "U1200 · Intel 3D XPoint",
+      "name": "U1200 · Intel 3D XPoint",
+      "subtitle": "U1200 · Intel 3D XPoint",
+      "title": "U1200 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1200 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1100",
+      "part": "xpoint-u1100",
+      "label": "U1100 · Intel 3D XPoint",
+      "name": "U1100 · Intel 3D XPoint",
+      "subtitle": "U1100 · Intel 3D XPoint",
+      "title": "U1100 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1100 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1000",
+      "part": "xpoint-u1000",
+      "label": "U1000 · Intel 3D XPoint",
+      "name": "U1000 · Intel 3D XPoint",
+      "subtitle": "U1000 · Intel 3D XPoint",
+      "title": "U1000 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1000 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1602",
+      "part": "xpoint-u1602",
+      "label": "U1602 · Intel 3D XPoint",
+      "name": "U1602 · Intel 3D XPoint",
+      "subtitle": "U1602 · Intel 3D XPoint",
+      "title": "U1602 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1602 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1502",
+      "part": "xpoint-u1502",
+      "label": "U1502 · Intel 3D XPoint",
+      "name": "U1502 · Intel 3D XPoint",
+      "subtitle": "U1502 · Intel 3D XPoint",
+      "title": "U1502 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1502 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1402",
+      "part": "xpoint-u1402",
+      "label": "U1402 · Intel 3D XPoint",
+      "name": "U1402 · Intel 3D XPoint",
+      "subtitle": "U1402 · Intel 3D XPoint",
+      "title": "U1402 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1402 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1302",
+      "part": "xpoint-u1302",
+      "label": "U1302 · Intel 3D XPoint",
+      "name": "U1302 · Intel 3D XPoint",
+      "subtitle": "U1302 · Intel 3D XPoint",
+      "title": "U1302 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1302 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1202",
+      "part": "xpoint-u1202",
+      "label": "U1202 · Intel 3D XPoint",
+      "name": "U1202 · Intel 3D XPoint",
+      "subtitle": "U1202 · Intel 3D XPoint",
+      "title": "U1202 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1202 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1102",
+      "part": "xpoint-u1102",
+      "label": "U1102 · Intel 3D XPoint",
+      "name": "U1102 · Intel 3D XPoint",
+      "subtitle": "U1102 · Intel 3D XPoint",
+      "title": "U1102 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1102 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "xpoint-u1002",
+      "part": "xpoint-u1002",
+      "label": "U1002 · Intel 3D XPoint",
+      "name": "U1002 · Intel 3D XPoint",
+      "subtitle": "U1002 · Intel 3D XPoint",
+      "title": "U1002 · Intel 3D XPoint",
+      "description": "实拆可见的七对介质之一。U1002 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "memory"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "Intel SLL3D · 七通道主控",
+      "name": "Intel SLL3D · 七通道主控",
+      "subtitle": "Intel SLL3D · 七通道主控",
+      "title": "Intel SLL3D · 七通道主控",
+      "description": "7146 可读 EAU10E23、SLL3D 和左下定位点。按该盘重建镀镍帽、台阶、基板及外缘焊球。该版无独立 DRAM 或 SLC 缓存。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "supply",
+      "part": "supply",
+      "label": "L51、L53、L58 · 功率电感",
+      "name": "L51、L53、L58 · 功率电感",
+      "subtitle": "L51、L53、L58 · 功率电感",
+      "title": "L51、L53、L58 · 功率电感",
+      "description": "主控侧两枚灰色方形磁性器件刻 R68 / 703 / C9D。靠近插头的 L58 标 N8。端子包边、厚度及内部电气规格未测。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "inductor"
+    },
+    {
+      "id": "pmic",
+      "part": "pmic",
+      "label": "U50 · 电源管理芯片",
+      "name": "U50 · 电源管理芯片",
+      "subtitle": "U50 · 电源管理芯片",
+      "title": "U50 · 电源管理芯片",
+      "description": "480 GB 原片 7146 上下左右各见 17 个焊端，右上为板印定位角。胶下仅露 62、2P。RT5062 来自 P4800X 对照，未核实本盘完整型号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pmic"
+    },
+    {
+      "id": "u4",
+      "part": "u4",
+      "label": "U4 · 辅助小封装",
+      "name": "U4 · 辅助小封装",
+      "subtitle": "U4 · 辅助小封装",
+      "title": "U4 · 辅助小封装",
+      "description": "7146 上下各 4 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "u3",
+      "part": "u3",
+      "label": "U3 · 温度监测候选",
+      "name": "U3 · 温度监测候选",
+      "subtitle": "U3 · 温度监测候选",
+      "title": "U3 · 温度监测候选",
+      "description": "7146 上下各 3 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "q350",
+      "part": "q350",
+      "label": "CR50 · 八焊端器件",
+      "name": "CR50 · 八焊端器件",
+      "subtitle": "CR50 · 八焊端器件",
+      "title": "CR50 · 八焊端器件",
+      "description": "7147 丝印为 CR50，上下各 4 个短焊端，定位角在右下。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "aux",
+      "part": "aux",
+      "label": "板上辅助控制和监测器件",
+      "name": "板上辅助控制和监测器件",
+      "subtitle": "板上辅助控制和监测器件",
+      "title": "板上辅助控制和监测器件",
+      "description": "7147 上 Q400 上 1 下 2，U402 左 2 右 3，CR401、CR402 各为上 1 下 1。Q50、Q51、Q52 仅据露出锡边定位，底部触点未知。U403、Q403 为未装焊位。封装高度和具体型号未测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "oscillator",
+      "part": "oscillator",
+      "label": "时钟参考元件",
+      "name": "时钟参考元件",
+      "subtitle": "时钟参考元件",
+      "title": "时钟参考元件",
+      "description": "7147 的纵向电源区旁有金属盖陶瓷封装，外形符合时钟参考件。频率和内部振荡方式未辨认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "oscillator"
+    },
+    {
+      "id": "reservoir",
+      "part": "reservoir",
+      "label": "两枚有极性电容 · 47 D70",
+      "name": "两枚有极性电容 · 47 D70",
+      "subtitle": "两枚有极性电容 · 47 D70",
+      "title": "两枚有极性电容 · 47 D70",
+      "description": "按 7147 拆解两枚极性元件的直向与斜置复原，保留白色极性带及可读字。未将它们指定为企业级掉电保护阵列。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "passives-a",
+      "part": "passives-a",
+      "label": "背面贴片网络 · 时钟及去耦",
+      "name": "背面贴片网络 · 时钟及去耦",
+      "subtitle": "背面贴片网络 · 时钟及去耦",
+      "title": "背面贴片网络 · 时钟及去耦",
+      "description": "参照 7147 供电与 BGA 背面电容分布，复用 KiCad 0201 至 1206。密集区及封装档位由外形估计，未假定器件值。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "passives-b",
+      "part": "passives-b",
+      "label": "主控侧贴片网络 · 滤波及端接",
+      "name": "主控侧贴片网络 · 滤波及端接",
+      "subtitle": "主控侧贴片网络 · 滤波及端接",
+      "title": "主控侧贴片网络 · 滤波及端接",
+      "description": "参照 7146 供电滤波区及介质引出。复用 KiCad 标准阻容，焊盘按照片位置重建。数量、阻值和网络未逐一通断测量。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "pcb-test",
+      "part": "pcb-test",
+      "label": "测试触点、空焊位与多排过孔",
+      "name": "测试触点、空焊位与多排过孔",
+      "subtitle": "测试触点、空焊位与多排过孔",
+      "title": "测试触点、空焊位与多排过孔",
+      "description": "J1、J5、J6、J402 至 J410 及主控扇出点按实物定位，包含空焊区域。铜面用暖色金属和锡面区分。微小过孔、焊盘节距属比例估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "contacts"
+    }
+  ],
+  "data": {
+    "id": "optane-905p",
+    "hash": "v-6cadb945f6154f",
+    "assetId": "v-6cadb945f6154f",
+    "dimensions": {
+      "width": 69.85,
+      "height": 100.45,
+      "depth": 15
+    },
+    "triangles": 519004,
+    "components": [
+      {
+        "id": "upper",
+        "name": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "按正视 3dd4 和 HEXUS 480 GB 斜照定出十排柱与九条长鳍、横筋和端肩。双层立柱与铣边均为立体结构。壳厚和内台按板间距推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          39
+        ],
+        "label": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "level": "observed",
+        "center": [
+          34.928,
+          50.375,
+          2.68725
+        ],
+        "size": [
+          69.85,
+          100.15,
+          9.583
+        ]
+      },
+      {
+        "id": "lower",
+        "name": "底壳 · M3 安装孔与散热阵列",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "依据 BenchLife 与 HEXUS 480 GB 实拍复原八列柱、14 条长筋和插口肩。按 SFF-8201 表 3-1 设置侧、底各四个 M3 孔，孔口和内螺纹细节为推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -38
+        ],
+        "label": "底壳 · M3 安装孔与散热阵列",
+        "level": "observed",
+        "center": [
+          34.92425,
+          50.375,
+          -3.48175
+        ],
+        "size": [
+          69.8545,
+          100.14,
+          7.994
+        ]
+      },
+      {
+        "id": "front-label",
+        "name": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "正面品牌字按 3dd4 原图排版，按实际位置固定在插头一端，字面向盘尾阅读。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          46
+        ],
+        "label": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "level": "observed",
+        "center": [
+          34.928,
+          10.76,
+          7.369
+        ],
+        "size": [
+          65.58999,
+          18.25,
+          0.1695
+        ]
+      },
+      {
+        "id": "model-label",
+        "name": "SSDPE21D480GA · 480GB 背贴",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "采用 BenchLife 样盘 SA J60250-102、FW 0435 与注册字样。二维码内容、序列号和未显示的额定值不补造。M3 是套装码后缀。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "label": "SSDPE21D480GA · 480GB 背贴",
+        "level": "observed",
+        "center": [
+          61.073,
+          78.075,
+          -7.3915
+        ],
+        "size": [
+          12.492,
+          41.962,
+          0.0975
+        ]
+      },
+      {
+        "id": "reg-label",
+        "name": "合规标志与总线标志",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按背标两个台阶的避孔位置重排白色标志与字母，微小轮廓按照片估绘。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "label": "合规标志与总线标志",
+        "level": "observed",
+        "center": [
+          8.783,
+          78.075,
+          -7.3915
+        ],
+        "size": [
+          12.492,
+          41.962,
+          0.0975
+        ]
+      },
+      {
+        "id": "lid-screws",
+        "name": "铭牌下的六瓣紧固件",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "前部两个镀铜大孔清晰可见，螺钉按同系 U.2 驱动器的铭牌下固定方式推断。复用工坊镀镍六瓣头。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          53
+        ],
+        "label": "铭牌下的六瓣紧固件",
+        "level": "inferred",
+        "center": [
+          34.898,
+          6.55,
+          2.15035
+        ],
+        "size": [
+          63.35038,
+          3.86038,
+          9.8308
+        ]
+      },
+      {
+        "id": "pcb-screws",
+        "name": "板尾六瓣压紧件",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "与实拆照上板尾两处铜色定位点对应，按限位支座和螺钉压紧示意。螺纹规格和数量未取得原厂装配图。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          10
+        ],
+        "label": "板尾六瓣压紧件",
+        "level": "inferred",
+        "center": [
+          33.873,
+          96.18,
+          -2.107
+        ],
+        "size": [
+          60.76038,
+          3.86038,
+          3.5855
+        ]
+      },
+      {
+        "id": "tim-fins",
+        "name": "蓝色导热界面 · 鳍片侧 7 处",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "依据拆解 7147 所见的覆盖范围，逐一贴合七颗介质。以压实状态绘制，厚度为装配估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          15
+        ],
+        "label": "蓝色导热界面 · 鳍片侧 7 处",
+        "level": "observed",
+        "center": [
+          33.92433,
+          61.15941,
+          0.76275
+        ],
+        "size": [
+          61.75527,
+          50.65987,
+          0.756
+        ]
+      },
+      {
+        "id": "tim-label",
+        "name": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "7146 的七处蓝色界面按原始胶迹外廓估绘。四处与两条灰色衬层相接，已剥离区域用可见样片的压缩外形补齐。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -15
+        ],
+        "label": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "level": "observed",
+        "center": [
+          34.18812,
+          68.11774,
+          -3.87475
+        ],
+        "size": [
+          61.21635,
+          37.29148,
+          0.877
+        ]
+      },
+      {
+        "id": "tim-direct",
+        "name": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "7146 中 U1000、U1300、U1400 位于两条灰色衬层覆盖范围外。按压合后的壳内净空补足其厚度。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -15
+        ],
+        "label": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "level": "observed",
+        "center": [
+          26.34387,
+          61.71787,
+          -4.11875
+        ],
+        "size": [
+          45.38264,
+          49.93629,
+          1.365
+        ]
+      },
+      {
+        "id": "tim-controller",
+        "name": "SLL3D 均热盖导热界面",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "同容量 U.2 评测明确所有芯片均有热界面，金属盖边缘可见蓝色残留。压缩厚度按内表面净距估算。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -15
+        ],
+        "label": "SLL3D 均热盖导热界面",
+        "level": "observed",
+        "center": [
+          37.70892,
+          51.84353,
+          -4.55125
+        ],
+        "size": [
+          18.14,
+          18.14,
+          0.496
+        ]
+      },
+      {
+        "id": "tim-strips",
+        "name": "灰色导热衬条 · 两段",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "7146 右侧及左侧的灰色条形层跨越数个胶点，材质和用途按受压痕迹推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -21
+        ],
+        "label": "灰色导热衬条 · 两段",
+        "level": "observed",
+        "center": [
+          34.9755,
+          68.11,
+          -4.57325
+        ],
+        "size": [
+          62.195,
+          35.2,
+          0.47
+        ]
+      },
+      {
+        "id": "pcb",
+        "name": "H53121-100 · 双面深蓝阻焊板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "依据 3DNews 480 GB U.2 两张实拆图配准。板尾为 PB# H53121-100 / CS SFF FAB1 VER00。层厚 1.32 mm、埋层和部分定位孔按板壳关系估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "H53121-100 · 双面深蓝阻焊板",
+        "level": "observed",
+        "center": [
+          34.928,
+          51.262,
+          -1.52125
+        ],
+        "size": [
+          65.73001,
+          95.52401,
+          1.36
+        ]
+      },
+      {
+        "id": "u2",
+        "name": "U.2 · SFF-8639 盘端插头",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "PCIe 3.0 ×4、NVMe。按 SFF-TA-8639 的 28 + 40 个触点方向装配。S1 在小 X 侧，P15 在大 X 侧，焊脚朝板底。复用 2.0.0，焊脚折形为同类样片估计。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U.2 · SFF-8639 盘端插头",
+        "level": "verified",
+        "center": [
+          39.728,
+          6.075,
+          -4.75625
+        ],
+        "size": [
+          42.73,
+          12.15,
+          5.05
+        ]
+      },
+      {
+        "id": "j2-lands",
+        "name": "J2 · 68 个双排焊盘和导向耳",
+        "kind": "contacts",
+        "grade": "inferred",
+        "detail": "与 v2.0.0 公件对应，双排中心 y=7.979 / 10.496，后脚与焊盘基准面相接。真实铜箔端长、锡量与孔型不详。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "J2 · 68 个双排焊盘和导向耳",
+        "level": "inferred",
+        "center": [
+          39.728,
+          9.8725,
+          -2.239
+        ],
+        "size": [
+          40.734,
+          4.617,
+          0.1155
+        ]
+      },
+      {
+        "id": "xpoint-u1600",
+        "name": "U1600 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1600 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1600 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          58.56085,
+          77.14175,
+          -2.80532
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1500",
+        "name": "U1500 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1500 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1500 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          58.5713,
+          57.622,
+          -2.80532
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1400",
+        "name": "U1400 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1400 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1400 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          42.81019,
+          78.53602,
+          -2.80532
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1300",
+        "name": "U1300 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1300 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1300 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          27.22874,
+          76.98683,
+          -2.80532
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1200",
+        "name": "U1200 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1200 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1200 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.39908,
+          78.61348,
+          -2.80532
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1100",
+        "name": "U1100 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1100 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1100 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.79994,
+          58.93881,
+          -2.80532
+        ],
+        "size": [
+          18.254,
+          14.214,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1000",
+        "name": "U1000 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1000 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1000 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.87254,
+          42.90472,
+          -2.80532
+        ],
+        "size": [
+          18.254,
+          14.214,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1602",
+        "name": "U1602 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1602 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1602 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          58.30863,
+          76.58442,
+          -0.23718
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1502",
+        "name": "U1502 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1502 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1502 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          58.35696,
+          57.30917,
+          -0.23718
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1402",
+        "name": "U1402 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1402 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1402 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          42.52769,
+          78.04934,
+          -0.23718
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1302",
+        "name": "U1302 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1302 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1302 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          26.98632,
+          76.50732,
+          -0.23718
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1202",
+        "name": "U1202 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1202 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1202 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.12804,
+          77.97224,
+          -0.23718
+        ],
+        "size": [
+          14.214,
+          18.254,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1102",
+        "name": "U1102 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1102 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1102 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.4867,
+          58.31149,
+          -0.23718
+        ],
+        "size": [
+          18.254,
+          14.214,
+          1.21386
+        ]
+      },
+      {
+        "id": "xpoint-u1002",
+        "name": "U1002 · Intel 3D XPoint",
+        "kind": "memory",
+        "grade": "observed",
+        "detail": "实拆可见的七对介质之一。U1002 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U1002 · Intel 3D XPoint",
+        "level": "observed",
+        "center": [
+          11.52692,
+          42.27448,
+          -0.23718
+        ],
+        "size": [
+          18.254,
+          14.214,
+          1.21386
+        ]
+      },
+      {
+        "id": "controller",
+        "name": "Intel SLL3D · 七通道主控",
+        "kind": "controller",
+        "grade": "observed",
+        "detail": "7146 可读 EAU10E23、SLL3D 和左下定位点。按该盘重建镀镍帽、台阶、基板及外缘焊球。该版无独立 DRAM 或 SLC 缓存。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "Intel SLL3D · 七通道主控",
+        "level": "observed",
+        "center": [
+          37.70892,
+          51.84353,
+          -3.24282
+        ],
+        "size": [
+          23.41,
+          23.41,
+          2.08886
+        ]
+      },
+      {
+        "id": "supply",
+        "name": "L51、L53、L58 · 功率电感",
+        "kind": "inductor",
+        "grade": "observed",
+        "detail": "主控侧两枚灰色方形磁性器件刻 R68 / 703 / C9D。靠近插头的 L58 标 N8。端子包边、厚度及内部电气规格未测。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "L51、L53、L58 · 功率电感",
+        "level": "observed",
+        "center": [
+          19.82404,
+          23.03481,
+          -3.353
+        ],
+        "size": [
+          19.21554,
+          19.73808,
+          2.3485
+        ]
+      },
+      {
+        "id": "pmic",
+        "name": "U50 · 电源管理芯片",
+        "kind": "pmic",
+        "grade": "inferred",
+        "detail": "480 GB 原片 7146 上下左右各见 17 个焊端，右上为板印定位角。胶下仅露 62、2P。RT5062 来自 P4800X 对照，未核实本盘完整型号。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U50 · 电源管理芯片",
+        "level": "inferred",
+        "center": [
+          18.46043,
+          24.44229,
+          -2.63275
+        ],
+        "size": [
+          8.86,
+          8.88,
+          0.903
+        ]
+      },
+      {
+        "id": "u4",
+        "name": "U4 · 辅助小封装",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "7146 上下各 4 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U4 · 辅助小封装",
+        "level": "inferred",
+        "center": [
+          60.67388,
+          42.54067,
+          -2.50975
+        ],
+        "size": [
+          3.83,
+          2.12,
+          0.657
+        ]
+      },
+      {
+        "id": "u3",
+        "name": "U3 · 温度监测候选",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "7146 上下各 3 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "U3 · 温度监测候选",
+        "level": "inferred",
+        "center": [
+          25.20856,
+          37.72269,
+          -2.45325
+        ],
+        "size": [
+          2.24,
+          1.54,
+          0.544
+        ]
+      },
+      {
+        "id": "q350",
+        "name": "CR50 · 八焊端器件",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "7147 丝印为 CR50，上下各 4 个短焊端，定位角在右下。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "CR50 · 八焊端器件",
+        "level": "inferred",
+        "center": [
+          20.71456,
+          14.63377,
+          -0.48475
+        ],
+        "size": [
+          3.294,
+          3.01,
+          0.753
+        ]
+      },
+      {
+        "id": "aux",
+        "name": "板上辅助控制和监测器件",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "7147 上 Q400 上 1 下 2，U402 左 2 右 3，CR401、CR402 各为上 1 下 1。Q50、Q51、Q52 仅据露出锡边定位，底部触点未知。U403、Q403 为未装焊位。封装高度和具体型号未测。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "板上辅助控制和监测器件",
+        "level": "inferred",
+        "center": [
+          36.32063,
+          50.59452,
+          -0.233
+        ],
+        "size": [
+          51.52546,
+          83.45254,
+          1.2575
+        ]
+      },
+      {
+        "id": "oscillator",
+        "name": "时钟参考元件",
+        "kind": "oscillator",
+        "grade": "inferred",
+        "detail": "7147 的纵向电源区旁有金属盖陶瓷封装，外形符合时钟参考件。频率和内部振荡方式未辨认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "时钟参考元件",
+        "level": "inferred",
+        "center": [
+          25.30824,
+          36.3377,
+          -0.45075
+        ],
+        "size": [
+          3.16,
+          3.79,
+          0.764
+        ]
+      },
+      {
+        "id": "reservoir",
+        "name": "两枚有极性电容 · 47 D70",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "按 7147 拆解两枚极性元件的直向与斜置复原，保留白色极性带及可读字。未将它们指定为企业级掉电保护阵列。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "两枚有极性电容 · 47 D70",
+        "level": "observed",
+        "center": [
+          7.31339,
+          23.94478,
+          0.144
+        ],
+        "size": [
+          8.32428,
+          17.88804,
+          2.0075
+        ]
+      },
+      {
+        "id": "passives-a",
+        "name": "背面贴片网络 · 时钟及去耦",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "参照 7147 供电与 BGA 背面电容分布，复用 KiCad 0201 至 1206。密集区及封装档位由外形估计，未假定器件值。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "背面贴片网络 · 时钟及去耦",
+        "level": "inferred",
+        "center": [
+          34.7425,
+          49.99763,
+          -0.04475
+        ],
+        "size": [
+          62.60312,
+          90.71907,
+          1.635
+        ]
+      },
+      {
+        "id": "passives-b",
+        "name": "主控侧贴片网络 · 滤波及端接",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "参照 7146 供电滤波区及介质引出。复用 KiCad 标准阻容，焊盘按照片位置重建。数量、阻值和网络未逐一通断测量。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "主控侧贴片网络 · 滤波及端接",
+        "level": "inferred",
+        "center": [
+          35.42133,
+          50.11221,
+          -2.99775
+        ],
+        "size": [
+          63.41869,
+          66.69912,
+          1.635
+        ]
+      },
+      {
+        "id": "pcb-test",
+        "name": "测试触点、空焊位与多排过孔",
+        "kind": "contacts",
+        "grade": "observed",
+        "detail": "J1、J5、J6、J402 至 J410 及主控扇出点按实物定位，包含空焊区域。铜面用暖色金属和锡面区分。微小过孔、焊盘节距属比例估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "测试触点、空焊位与多排过孔",
+        "level": "observed",
+        "center": [
+          35.44476,
+          50.6088,
+          -1.52125
+        ],
+        "size": [
+          62.64156,
+          94.58242,
+          1.516
+        ]
+      }
+    ],
+    "skill": {
+      "scopeNote": "Intel PCN 117626-00 第 3 页对照 MM# 959526，订购码 SSDPE21D480GAM3，盘体 SSDPE21D480GA。按 480 GB U.2 实拍建壳，外廓采用 SFF-8201 的宽 69.85、总长 100.45、高 15 mm。背贴采用 BenchLife 的 SA J60250-102 样本，双面板与主控字版依据 3DNews 同容量拆解 PB# H53121-100，未证实与套装同批。两面各 7 个 3D XPoint 封装，合计 35 枚裸片，无独立 DRAM。蓝胶遮字，29P 共同前缀与版式为同代推断，16/64 GB 及 RT5062 长料号只在明确标注的样片对照显示。U50 四边各 17 个焊端取自 480 GB 原片。Q50 至 Q52 底部接点未知。小器件尺寸、引线形状、壳内固定、压缩层厚及不可见线路依照片推定。未复制个体码，未将两枚 47 D70 判成企业级 PLP，不含随盒转接线。",
+      "hide": [
+        "upper",
+        "lower",
+        "front-label",
+        "model-label",
+        "reg-label",
+        "lid-screws",
+        "pcb-screws",
+        "tim-fins",
+        "tim-label",
+        "tim-direct",
+        "tim-controller",
+        "tim-strips"
+      ],
+      "port": [
+        0.165,
+        1,
+        -0.374
+      ],
+      "focus": [
+        "controller",
+        "xpoint-u1400"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "optane-905p",
+    "sku": "SSDPE21D480GAM3",
+    "category": "ssd",
+    "rev": "v-6cadb945f6154f",
+    "hash": "v-6cadb945f6154f",
+    "areas": [
+      {
+        "id": "upper",
+        "part": "upper",
+        "label": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "name": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "subtitle": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "title": "上盖 · 9 条纵鳍和 125 枚交错方柱",
+        "description": "按正视 3dd4 和 HEXUS 480 GB 斜照定出十排柱与九条长鳍、横筋和端肩。双层立柱与铣边均为立体结构。壳厚和内台按板间距推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "lower",
+        "part": "lower",
+        "label": "底壳 · M3 安装孔与散热阵列",
+        "name": "底壳 · M3 安装孔与散热阵列",
+        "subtitle": "底壳 · M3 安装孔与散热阵列",
+        "title": "底壳 · M3 安装孔与散热阵列",
+        "description": "依据 BenchLife 与 HEXUS 480 GB 实拍复原八列柱、14 条长筋和插口肩。按 SFF-8201 表 3-1 设置侧、底各四个 M3 孔，孔口和内螺纹细节为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "front-label",
+        "part": "front-label",
+        "label": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "name": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "subtitle": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "title": "Intel® Optane™ SSD 905P · 发纹铭板",
+        "description": "正面品牌字按 3dd4 原图排版，按实际位置固定在插头一端，字面向盘尾阅读。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "model-label",
+        "part": "model-label",
+        "label": "SSDPE21D480GA · 480GB 背贴",
+        "name": "SSDPE21D480GA · 480GB 背贴",
+        "subtitle": "SSDPE21D480GA · 480GB 背贴",
+        "title": "SSDPE21D480GA · 480GB 背贴",
+        "description": "采用 BenchLife 样盘 SA J60250-102、FW 0435 与注册字样。二维码内容、序列号和未显示的额定值不补造。M3 是套装码后缀。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "reg-label",
+        "part": "reg-label",
+        "label": "合规标志与总线标志",
+        "name": "合规标志与总线标志",
+        "subtitle": "合规标志与总线标志",
+        "title": "合规标志与总线标志",
+        "description": "按背标两个台阶的避孔位置重排白色标志与字母，微小轮廓按照片估绘。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "lid-screws",
+        "part": "lid-screws",
+        "label": "铭牌下的六瓣紧固件",
+        "name": "铭牌下的六瓣紧固件",
+        "subtitle": "铭牌下的六瓣紧固件",
+        "title": "铭牌下的六瓣紧固件",
+        "description": "前部两个镀铜大孔清晰可见，螺钉按同系 U.2 驱动器的铭牌下固定方式推断。复用工坊镀镍六瓣头。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "pcb-screws",
+        "part": "pcb-screws",
+        "label": "板尾六瓣压紧件",
+        "name": "板尾六瓣压紧件",
+        "subtitle": "板尾六瓣压紧件",
+        "title": "板尾六瓣压紧件",
+        "description": "与实拆照上板尾两处铜色定位点对应，按限位支座和螺钉压紧示意。螺纹规格和数量未取得原厂装配图。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "tim-fins",
+        "part": "tim-fins",
+        "label": "蓝色导热界面 · 鳍片侧 7 处",
+        "name": "蓝色导热界面 · 鳍片侧 7 处",
+        "subtitle": "蓝色导热界面 · 鳍片侧 7 处",
+        "title": "蓝色导热界面 · 鳍片侧 7 处",
+        "description": "依据拆解 7147 所见的覆盖范围，逐一贴合七颗介质。以压实状态绘制，厚度为装配估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "tim-label",
+        "part": "tim-label",
+        "label": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "name": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "subtitle": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "title": "蓝色导热界面 · 主控侧 4 处薄垫",
+        "description": "7146 的七处蓝色界面按原始胶迹外廓估绘。四处与两条灰色衬层相接，已剥离区域用可见样片的压缩外形补齐。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "tim-direct",
+        "part": "tim-direct",
+        "label": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "name": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "subtitle": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "title": "蓝色导热界面 · 主控侧 3 处厚垫",
+        "description": "7146 中 U1000、U1300、U1400 位于两条灰色衬层覆盖范围外。按压合后的壳内净空补足其厚度。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "tim-controller",
+        "part": "tim-controller",
+        "label": "SLL3D 均热盖导热界面",
+        "name": "SLL3D 均热盖导热界面",
+        "subtitle": "SLL3D 均热盖导热界面",
+        "title": "SLL3D 均热盖导热界面",
+        "description": "同容量 U.2 评测明确所有芯片均有热界面，金属盖边缘可见蓝色残留。压缩厚度按内表面净距估算。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "tim-strips",
+        "part": "tim-strips",
+        "label": "灰色导热衬条 · 两段",
+        "name": "灰色导热衬条 · 两段",
+        "subtitle": "灰色导热衬条 · 两段",
+        "title": "灰色导热衬条 · 两段",
+        "description": "7146 右侧及左侧的灰色条形层跨越数个胶点，材质和用途按受压痕迹推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "H53121-100 · 双面深蓝阻焊板",
+        "name": "H53121-100 · 双面深蓝阻焊板",
+        "subtitle": "H53121-100 · 双面深蓝阻焊板",
+        "title": "H53121-100 · 双面深蓝阻焊板",
+        "description": "依据 3DNews 480 GB U.2 两张实拆图配准。板尾为 PB# H53121-100 / CS SFF FAB1 VER00。层厚 1.32 mm、埋层和部分定位孔按板壳关系估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "u2",
+        "part": "u2",
+        "label": "U.2 · SFF-8639 盘端插头",
+        "name": "U.2 · SFF-8639 盘端插头",
+        "subtitle": "U.2 · SFF-8639 盘端插头",
+        "title": "U.2 · SFF-8639 盘端插头",
+        "description": "PCIe 3.0 ×4、NVMe。按 SFF-TA-8639 的 28 + 40 个触点方向装配。S1 在小 X 侧，P15 在大 X 侧，焊脚朝板底。复用 2.0.0，焊脚折形为同类样片估计。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "j2-lands",
+        "part": "j2-lands",
+        "label": "J2 · 68 个双排焊盘和导向耳",
+        "name": "J2 · 68 个双排焊盘和导向耳",
+        "subtitle": "J2 · 68 个双排焊盘和导向耳",
+        "title": "J2 · 68 个双排焊盘和导向耳",
+        "description": "与 v2.0.0 公件对应，双排中心 y=7.979 / 10.496，后脚与焊盘基准面相接。真实铜箔端长、锡量与孔型不详。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "contacts"
+      },
+      {
+        "id": "xpoint-u1600",
+        "part": "xpoint-u1600",
+        "label": "U1600 · Intel 3D XPoint",
+        "name": "U1600 · Intel 3D XPoint",
+        "subtitle": "U1600 · Intel 3D XPoint",
+        "title": "U1600 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1600 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1500",
+        "part": "xpoint-u1500",
+        "label": "U1500 · Intel 3D XPoint",
+        "name": "U1500 · Intel 3D XPoint",
+        "subtitle": "U1500 · Intel 3D XPoint",
+        "title": "U1500 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1500 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1400",
+        "part": "xpoint-u1400",
+        "label": "U1400 · Intel 3D XPoint",
+        "name": "U1400 · Intel 3D XPoint",
+        "subtitle": "U1400 · Intel 3D XPoint",
+        "title": "U1400 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1400 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1300",
+        "part": "xpoint-u1300",
+        "label": "U1300 · Intel 3D XPoint",
+        "name": "U1300 · Intel 3D XPoint",
+        "subtitle": "U1300 · Intel 3D XPoint",
+        "title": "U1300 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1300 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1200",
+        "part": "xpoint-u1200",
+        "label": "U1200 · Intel 3D XPoint",
+        "name": "U1200 · Intel 3D XPoint",
+        "subtitle": "U1200 · Intel 3D XPoint",
+        "title": "U1200 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1200 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1100",
+        "part": "xpoint-u1100",
+        "label": "U1100 · Intel 3D XPoint",
+        "name": "U1100 · Intel 3D XPoint",
+        "subtitle": "U1100 · Intel 3D XPoint",
+        "title": "U1100 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1100 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1000",
+        "part": "xpoint-u1000",
+        "label": "U1000 · Intel 3D XPoint",
+        "name": "U1000 · Intel 3D XPoint",
+        "subtitle": "U1000 · Intel 3D XPoint",
+        "title": "U1000 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1000 位于SLL3D 一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1602",
+        "part": "xpoint-u1602",
+        "label": "U1602 · Intel 3D XPoint",
+        "name": "U1602 · Intel 3D XPoint",
+        "subtitle": "U1602 · Intel 3D XPoint",
+        "title": "U1602 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1602 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1502",
+        "part": "xpoint-u1502",
+        "label": "U1502 · Intel 3D XPoint",
+        "name": "U1502 · Intel 3D XPoint",
+        "subtitle": "U1502 · Intel 3D XPoint",
+        "title": "U1502 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1502 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1402",
+        "part": "xpoint-u1402",
+        "label": "U1402 · Intel 3D XPoint",
+        "name": "U1402 · Intel 3D XPoint",
+        "subtitle": "U1402 · Intel 3D XPoint",
+        "title": "U1402 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1402 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1302",
+        "part": "xpoint-u1302",
+        "label": "U1302 · Intel 3D XPoint",
+        "name": "U1302 · Intel 3D XPoint",
+        "subtitle": "U1302 · Intel 3D XPoint",
+        "title": "U1302 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1302 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1202",
+        "part": "xpoint-u1202",
+        "label": "U1202 · Intel 3D XPoint",
+        "name": "U1202 · Intel 3D XPoint",
+        "subtitle": "U1202 · Intel 3D XPoint",
+        "title": "U1202 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1202 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1102",
+        "part": "xpoint-u1102",
+        "label": "U1102 · Intel 3D XPoint",
+        "name": "U1102 · Intel 3D XPoint",
+        "subtitle": "U1102 · Intel 3D XPoint",
+        "title": "U1102 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1102 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "xpoint-u1002",
+        "part": "xpoint-u1002",
+        "label": "U1002 · Intel 3D XPoint",
+        "name": "U1002 · Intel 3D XPoint",
+        "subtitle": "U1002 · Intel 3D XPoint",
+        "title": "U1002 · Intel 3D XPoint",
+        "description": "实拆可见的七对介质之一。U1002 位于鳍片一面，定位点依照片定向。35 枚裸片的具体落位未证实。默认印同代共同前缀，切换后才显示对照字版。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "memory"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "Intel SLL3D · 七通道主控",
+        "name": "Intel SLL3D · 七通道主控",
+        "subtitle": "Intel SLL3D · 七通道主控",
+        "title": "Intel SLL3D · 七通道主控",
+        "description": "7146 可读 EAU10E23、SLL3D 和左下定位点。按该盘重建镀镍帽、台阶、基板及外缘焊球。该版无独立 DRAM 或 SLC 缓存。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "supply",
+        "part": "supply",
+        "label": "L51、L53、L58 · 功率电感",
+        "name": "L51、L53、L58 · 功率电感",
+        "subtitle": "L51、L53、L58 · 功率电感",
+        "title": "L51、L53、L58 · 功率电感",
+        "description": "主控侧两枚灰色方形磁性器件刻 R68 / 703 / C9D。靠近插头的 L58 标 N8。端子包边、厚度及内部电气规格未测。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "inductor"
+      },
+      {
+        "id": "pmic",
+        "part": "pmic",
+        "label": "U50 · 电源管理芯片",
+        "name": "U50 · 电源管理芯片",
+        "subtitle": "U50 · 电源管理芯片",
+        "title": "U50 · 电源管理芯片",
+        "description": "480 GB 原片 7146 上下左右各见 17 个焊端，右上为板印定位角。胶下仅露 62、2P。RT5062 来自 P4800X 对照，未核实本盘完整型号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pmic"
+      },
+      {
+        "id": "u4",
+        "part": "u4",
+        "label": "U4 · 辅助小封装",
+        "name": "U4 · 辅助小封装",
+        "subtitle": "U4 · 辅助小封装",
+        "title": "U4 · 辅助小封装",
+        "description": "7146 上下各 4 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "u3",
+        "part": "u3",
+        "label": "U3 · 温度监测候选",
+        "name": "U3 · 温度监测候选",
+        "subtitle": "U3 · 温度监测候选",
+        "title": "U3 · 温度监测候选",
+        "description": "7146 上下各 3 个焊端，定位角在右上。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "q350",
+        "part": "q350",
+        "label": "CR50 · 八焊端器件",
+        "name": "CR50 · 八焊端器件",
+        "subtitle": "CR50 · 八焊端器件",
+        "title": "CR50 · 八焊端器件",
+        "description": "7147 丝印为 CR50，上下各 4 个短焊端，定位角在右下。按 480 GB 同盘原片方向安装，料号与功能未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "aux",
+        "part": "aux",
+        "label": "板上辅助控制和监测器件",
+        "name": "板上辅助控制和监测器件",
+        "subtitle": "板上辅助控制和监测器件",
+        "title": "板上辅助控制和监测器件",
+        "description": "7147 上 Q400 上 1 下 2，U402 左 2 右 3，CR401、CR402 各为上 1 下 1。Q50、Q51、Q52 仅据露出锡边定位，底部触点未知。U403、Q403 为未装焊位。封装高度和具体型号未测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "oscillator",
+        "part": "oscillator",
+        "label": "时钟参考元件",
+        "name": "时钟参考元件",
+        "subtitle": "时钟参考元件",
+        "title": "时钟参考元件",
+        "description": "7147 的纵向电源区旁有金属盖陶瓷封装，外形符合时钟参考件。频率和内部振荡方式未辨认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "oscillator"
+      },
+      {
+        "id": "reservoir",
+        "part": "reservoir",
+        "label": "两枚有极性电容 · 47 D70",
+        "name": "两枚有极性电容 · 47 D70",
+        "subtitle": "两枚有极性电容 · 47 D70",
+        "title": "两枚有极性电容 · 47 D70",
+        "description": "按 7147 拆解两枚极性元件的直向与斜置复原，保留白色极性带及可读字。未将它们指定为企业级掉电保护阵列。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "passives-a",
+        "part": "passives-a",
+        "label": "背面贴片网络 · 时钟及去耦",
+        "name": "背面贴片网络 · 时钟及去耦",
+        "subtitle": "背面贴片网络 · 时钟及去耦",
+        "title": "背面贴片网络 · 时钟及去耦",
+        "description": "参照 7147 供电与 BGA 背面电容分布，复用 KiCad 0201 至 1206。密集区及封装档位由外形估计，未假定器件值。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "passives-b",
+        "part": "passives-b",
+        "label": "主控侧贴片网络 · 滤波及端接",
+        "name": "主控侧贴片网络 · 滤波及端接",
+        "subtitle": "主控侧贴片网络 · 滤波及端接",
+        "title": "主控侧贴片网络 · 滤波及端接",
+        "description": "参照 7146 供电滤波区及介质引出。复用 KiCad 标准阻容，焊盘按照片位置重建。数量、阻值和网络未逐一通断测量。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "pcb-test",
+        "part": "pcb-test",
+        "label": "测试触点、空焊位与多排过孔",
+        "name": "测试触点、空焊位与多排过孔",
+        "subtitle": "测试触点、空焊位与多排过孔",
+        "title": "测试触点、空焊位与多排过孔",
+        "description": "J1、J5、J6、J402 至 J410 及主控扇出点按实物定位，包含空焊区域。铜面用暖色金属和锡面区分。微小过孔、焊盘节距属比例估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "contacts"
+      }
+    ],
+    "scope": "Intel PCN 117626-00 第 3 页对照 MM# 959526，订购码 SSDPE21D480GAM3，盘体 SSDPE21D480GA。按 480 GB U.2 实拍建壳，外廓采用 SFF-8201 的宽 69.85、总长 100.45、高 15 mm。背贴采用 BenchLife 的 SA J60250-102 样本，双面板与主控字版依据 3DNews 同容量拆解 PB# H53121-100，未证实与套装同批。两面各 7 个 3D XPoint 封装，合计 35 枚裸片，无独立 DRAM。蓝胶遮字，29P 共同前缀与版式为同代推断，16/64 GB 及 RT5062 长料号只在明确标注的样片对照显示。U50 四边各 17 个焊端取自 480 GB 原片。Q50 至 Q52 底部接点未知。小器件尺寸、引线形状、壳内固定、压缩层厚及不可见线路依照片推定。未复制个体码，未将两枚 47 D70 判成企业级 PLP，不含随盒转接线。",
+    "width": 69.85,
+    "height": 100.45,
+    "depth": 15,
+    "missing": [],
+    "dies": []
+  }
+}
