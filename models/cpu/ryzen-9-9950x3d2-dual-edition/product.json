@@ -1,0 +1,449 @@
+{
+  "id": "ryzen-9-9950x3d2-dual-edition",
+  "type": 1,
+  "sku": "9950X3D2",
+  "name": "AMD Ryzen 9 9950X3D2 Dual Edition",
+  "brand": "AMD",
+  "cn": "锐龙 9 9950X3D2 双缓存版",
+  "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+  "chip": "Zen 5",
+  "socket": "AM5",
+  "form": "FC-OLGA",
+  "memory": "DDR5",
+  "tags": [
+    "Zen 5",
+    "16 核 32 线程",
+    "192 MB L3",
+    "双 3D V-Cache",
+    "AM5"
+  ],
+  "specs": [
+    [
+      "型号与封装",
+      [
+        [
+          "架构",
+          "Zen 5 · Granite Ridge"
+        ],
+        [
+          "接口",
+          "AM5 · 1,718 触盘",
+          2
+        ],
+        [
+          "载板",
+          "40 × 40 mm",
+          0
+        ],
+        [
+          "盒装 OPN",
+          "100-100001978WOF"
+        ],
+        [
+          "散片 OPN",
+          "100-000001978",
+          10
+        ],
+        [
+          "发布日",
+          "2026 年 4 月 22 日"
+        ]
+      ]
+    ],
+    [
+      "计算与缓存",
+      [
+        [
+          "核心 / 线程",
+          "16 核 / 32 线程"
+        ],
+        [
+          "基础 / 最高加速",
+          "4.3 / 5.6 GHz"
+        ],
+        [
+          "左计算组",
+          "8 核 · 32 MB 原生 L3",
+          16
+        ],
+        [
+          "左组附加缓存",
+          "64 MB",
+          15
+        ],
+        [
+          "右计算组",
+          "8 核 · 32 MB 原生 L3",
+          19
+        ],
+        [
+          "右组附加缓存",
+          "64 MB",
+          18
+        ],
+        [
+          "L1 / L2",
+          "1,280 KB / 16 MB"
+        ],
+        [
+          "L3 总容量",
+          "192 MB"
+        ],
+        [
+          "默认 TDP",
+          "200 W"
+        ],
+        [
+          "最高工作温度",
+          "95 °C"
+        ]
+      ]
+    ],
+    [
+      "制程与连接",
+      [
+        [
+          "计算芯粒",
+          "TSMC 4 nm FinFET"
+        ],
+        [
+          "I/O 芯粒",
+          "TSMC 6 nm FinFET",
+          13
+        ],
+        [
+          "PCI Express",
+          "5.0 · 共 28 条 / 可用 24 条"
+        ],
+        [
+          "内存",
+          "双通道 DDR5，最高 256 GB"
+        ],
+        [
+          "两条内存",
+          "DDR5-5600"
+        ],
+        [
+          "四条内存",
+          "DDR5-3600"
+        ],
+        [
+          "集成图形",
+          "Radeon Graphics · 2 CU，2200 MHz"
+        ]
+      ]
+    ],
+    [
+      "拆解观察",
+      [
+        [
+          "热扩散盖",
+          "镀镍铜 · 八处支脚",
+          10
+        ],
+        [
+          "热界面",
+          "三处独立钎焊区 · 推定",
+          11
+        ],
+        [
+          "左翼去耦岛",
+          "同款去盖照片配准",
+          5
+        ],
+        [
+          "右翼去耦岛",
+          "同款去盖照片配准",
+          8
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "AM5 有机载板",
+      "AM5 有机载板",
+      "40 × 40 mm。两处偏心定位槽与左上金三角确定安装方向。正面可见点由去盖照片取样，仅显示表面差异。浅色切边和双面阻焊分层建模，内部导体走线、基板叠层及 1.16 mm 厚度属推定。"
+    ],
+    [
+      "金三角与光学标记",
+      "金三角与光学标记",
+      "正面左上角和背面右上角的金三角相互对应，开盖后还可看到右侧两枚圆形标记和左下方一枚方形标记。微点由实拍亮度差取样，没有赋予信号名。"
+    ],
+    [
+      "1,718 枚镀金触盘",
+      "1,718 枚镀金触盘",
+      "两组各 859 枚扁平镀金触盘。沿读字方向看，行内节距为 0.94 mm，同组行距为 0.81 mm，奇偶行错开 0.47 mm。背面对照照片逐点配准，保留中央分隔和上下缺位。边角半径、开窗尺寸及厚度按照片估算，未分配电气信号。"
+    ],
+    [
+      "左上排 · 正面去耦岛",
+      "左上排 · 正面去耦岛",
+      "去盖照片中这一组可见约 16 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "左下排 · 正面去耦岛",
+      "左下排 · 正面去耦岛",
+      "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "左侧翼 · 正面去耦岛",
+      "左侧翼 · 正面去耦岛",
+      "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右上排 · 正面去耦岛",
+      "右上排 · 正面去耦岛",
+      "去盖照片中这一组可见约 10 处带端帽的贴装件和 6 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右下排 · 正面去耦岛",
+      "右下排 · 正面去耦岛",
+      "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右侧翼 · 正面去耦岛",
+      "右侧翼 · 正面去耦岛",
+      "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "八处盖脚粘合层",
+      "八处盖脚粘合层",
+      "四个转角和四条边设有支承部。依据同平台去盖残留位置，按八个落点制作独立胶层。原料配方、胶量和 0.115 mm 的装配厚度均为估计。"
+    ],
+    [
+      "镀镍铜散热盖",
+      "镀镍铜散热盖",
+      "八处外伸支承形成有台阶的轮廓。顶部圆形定位凹点、品牌图形和型号以 AKIBA 同型号 CF 2544PGY 样本为准，个体序号留白。打开后可查看盖底腔体、足部及三处热接触区。盖板厚度与腔深按 AM5 同封装剖面估算。"
+    ],
+    [
+      "三处钎焊界面",
+      "三处钎焊界面",
+      "金属界面层只落在 I/O 芯粒及两组计算芯粒的背硅金属化表面。结合 AM5 同封装去盖资料推算约 0.175 mm。打开热盖时同步卸下此层，露出三处镜面。"
+    ],
+    [
+      "I/O · 倒装接合",
+      "I/O · 倒装接合",
+      "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。"
+    ],
+    [
+      "I/O 芯粒 · 6 nm",
+      "I/O 芯粒 · 6 nm",
+      "单独的 I/O 芯粒位于两颗 CCD 上方，承载内存控制器、PCIe、显示和 Radeon 图形功能。上表面为平整金属化背面。芯片位置来自去盖照片，厚度和表层构造按同封装推定。"
+    ],
+    [
+      "左组 · 倒装接合",
+      "左组 · 倒装接合",
+      "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。"
+    ],
+    [
+      "左组 · 64 MB 下置缓存",
+      "左组 · 64 MB 下置缓存",
+      "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。"
+    ],
+    [
+      "左组 · Zen 5 计算芯粒",
+      "左组 · Zen 5 计算芯粒",
+      "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。"
+    ],
+    [
+      "右组 · 倒装接合",
+      "右组 · 倒装接合",
+      "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。"
+    ],
+    [
+      "右组 · 64 MB 下置缓存",
+      "右组 · 64 MB 下置缓存",
+      "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。"
+    ],
+    [
+      "右组 · Zen 5 计算芯粒",
+      "右组 · Zen 5 计算芯粒",
+      "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。"
+    ]
+  ],
+  "note": "采用 AKIBA 的 CF 2544PGY 同款顶盖样本，序号遮挡处留白。HardZone 与 CoolPC 背照交叉验证 1,718 个接触盘，正面去耦位置和芯粒朝向取自 Thermal Grizzly 去盖图。官方确认双组 3D V-Cache。总厚约 5.78 mm、芯粒细分厚度、底填、焊点、胶脚与热盖底腔按同代资料估算。显微图采用同代 9600X 芯粒对照，独立缓存仅展示结构示意。",
+  "evidence": [
+    [
+      "AMD · 3D V-Cache 技术",
+      "https://www.amd.com/en/products/processors/technologies/3d-v-cache.html",
+      ""
+    ],
+    [
+      "AKIBA · 热盖与激光字版",
+      "https://akiba-pc.watch.impress.co.jp/docs/parts_review/cpu_benchmark/2104109.html",
+      ""
+    ],
+    [
+      "HardZone · 正背面样本",
+      "https://hardzone.es/reviews/procesadores/amd-ryzen-9-9950x3d2/",
+      ""
+    ],
+    [
+      "CoolPC · 同版接触区复验",
+      "https://www.coolpc.tw/tw/shop/cpu/ryzen-9950x3d2-coolpc/",
+      ""
+    ],
+    [
+      "Thermal Grizzly · 同款开盖照片",
+      "https://www.thermal-grizzly.com/en/amd-tg-delidded-cpu/s-tg-del-cpu-006",
+      ""
+    ],
+    [
+      "LOTES · AM5 触点与间距，第 56 页",
+      "https://kaztech.jp/wp-content/uploads/2024/05/Lotes-socket-introduction_E1_230131-1.pdf#page=56",
+      ""
+    ],
+    [
+      "WikiChip · AM5 封装与外形",
+      "https://chipswiki.org/Amd/packages/am5",
+      ""
+    ],
+    [
+      "ComputerBase · 双 CCD 缓存拆分",
+      "https://www.computerbase.de/artikel/prozessoren/amd-ryzen-9-9950x3d2-dual-edition-test.97029/",
+      ""
+    ],
+    [
+      "Puget Systems · 缓存层序",
+      "https://www.pugetsystems.com/labs/articles/AMD-Ryzen-9-9950X3D2-Dual-Edition-Review/",
+      ""
+    ],
+    [
+      "同代 9800X3D · 截面分析参照",
+      "https://www.tomshardware.com/pc-components/cpus/amd-3d-v-cache-teardown-suggests-the-majority-of-the-ryzen-7-9800x3d-is-occupied-by-dummy-silicon",
+      ""
+    ],
+    [
+      "Nemez · Granite Ridge 功能分区参照",
+      "https://www.nemez.net/die/",
+      ""
+    ],
+    [
+      "FritzchensFritz · Granite Ridge CCD 显微对照，5×",
+      "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly@5xExt.jpg",
+      "Wikimedia Commons 的 3840 像素宽版本，CC0。样片为 Ryzen 5 9600X，仅对照同代计算芯粒的物理区划，不代替本品显微实拍。"
+    ],
+    [
+      "FritzchensFritz · Granite Ridge CCD 偏振显微对照，20×",
+      "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_9600X_DSCx16_CCD_poly@20xPol_FullHQ.jpg",
+      "Wikimedia Commons 的 3840 像素宽版本，CC0。9600X 样片辅助辨认原生 L3 和八个物理核心区域，不代表其启用状态。"
+    ],
+    [
+      "FritzchensFritz · Granite Ridge I/O 芯粒显微对照",
+      "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx17_IOD_poly@5xExt.jpg",
+      "Wikimedia Commons 的 3840 像素宽版本，CC0。取自同代 9600X，仅对照物理结构。各接口边界依据 Nemez 注释估计。"
+    ]
+  ],
+  "keywords": [
+    "9950X3D2"
+  ],
+  "scripted": true,
+  "trial": false,
+  "rotating": false,
+  "assembly": {
+    "id": "ryzen-9-9950x3d2-dual-edition",
+    "sku": "9950X3D2",
+    "category": "cpu",
+    "rev": "v-29779ca24d0942",
+    "hash": "v-29779ca24d0942",
+    "scope": "采用 AKIBA 的 CF 2544PGY 同款顶盖样本，序号遮挡处留白。HardZone 与 CoolPC 背照交叉验证 1,718 个接触盘，正面去耦位置和芯粒朝向取自 Thermal Grizzly 去盖图。官方确认双组 3D V-Cache。总厚约 5.78 mm、芯粒细分厚度、底填、焊点、胶脚与热盖底腔按同代资料估算。显微图采用同代 9600X 芯粒对照，独立缓存仅展示结构示意。",
+    "width": 40,
+    "height": 40,
+    "depth": 5.776,
+    "missing": [],
+    "dies": [],
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate"
+      },
+      {
+        "id": "fiducials",
+        "part": "fiducials"
+      },
+      {
+        "id": "lands",
+        "part": "lands"
+      },
+      {
+        "id": "north-l",
+        "part": "north-l"
+      },
+      {
+        "id": "south-l",
+        "part": "south-l"
+      },
+      {
+        "id": "flank-l",
+        "part": "flank-l"
+      },
+      {
+        "id": "north-r",
+        "part": "north-r"
+      },
+      {
+        "id": "south-r",
+        "part": "south-r"
+      },
+      {
+        "id": "flank-r",
+        "part": "flank-r"
+      },
+      {
+        "id": "gasket",
+        "part": "gasket"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs"
+      },
+      {
+        "id": "tim",
+        "part": "tim"
+      },
+      {
+        "id": "joint-io",
+        "part": "joint-io"
+      },
+      {
+        "id": "iod",
+        "part": "iod"
+      },
+      {
+        "id": "joint-l",
+        "part": "joint-l"
+      },
+      {
+        "id": "sram-l",
+        "part": "sram-l"
+      },
+      {
+        "id": "ccd-l",
+        "part": "ccd-l"
+      },
+      {
+        "id": "joint-r",
+        "part": "joint-r"
+      },
+      {
+        "id": "sram-r",
+        "part": "sram-r"
+      },
+      {
+        "id": "ccd-r",
+        "part": "ccd-r"
+      }
+    ]
+  },
+  "modelReview": {
+    "frame": 3,
+    "parts": 20,
+    "grades": {
+      "verified": 5,
+      "observed": 10,
+      "inferred": 5
+    },
+    "highlight": "两张同款背面照片分别核对 1,718 个焊盘和 20 个缺位。开盖可查看两颗 CCD、下置缓存与 I/O 芯粒。",
+    "limit": "层厚、胶脚与热盖底腔为估计。显微图来自同代 9600X，对应缓存层使用标明性质的功能示意。"
+  }
+}

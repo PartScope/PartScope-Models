@@ -1,0 +1,2356 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "datum"
+      },
+      {
+        "id": "surface"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "rounds"
+      },
+      {
+        "id": "rear-w-upper"
+      },
+      {
+        "id": "rear-w-lower"
+      },
+      {
+        "id": "rear-e-upper"
+      },
+      {
+        "id": "rear-e-lower"
+      },
+      {
+        "id": "edge-10"
+      },
+      {
+        "id": "edge-5"
+      },
+      {
+        "id": "rim-ws"
+      },
+      {
+        "id": "rim-es"
+      },
+      {
+        "id": "rim-s"
+      },
+      {
+        "id": "rim-wn"
+      },
+      {
+        "id": "rim-en"
+      },
+      {
+        "id": "rim-n"
+      },
+      {
+        "id": "corner"
+      },
+      {
+        "id": "seal"
+      },
+      {
+        "id": "ihs"
+      },
+      {
+        "id": "emib"
+      },
+      {
+        "id": "tim"
+      },
+      {
+        "id": "attach-io-n"
+      },
+      {
+        "id": "io-n"
+      },
+      {
+        "id": "attach-compute-n"
+      },
+      {
+        "id": "compute-n"
+      },
+      {
+        "id": "attach-compute-s"
+      },
+      {
+        "id": "compute-s"
+      },
+      {
+        "id": "attach-io-s"
+      },
+      {
+        "id": "io-s"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "datum": {
+        "main": {
+          "view": "detail",
+          "target": "datum",
+          "frame": [
+            "datum"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "surface": {
+        "main": {
+          "view": "detail",
+          "target": "surface",
+          "frame": [
+            "surface"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rounds": {
+        "main": {
+          "view": "detail",
+          "target": "rounds",
+          "frame": [
+            "rounds"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rear-w-upper": {
+        "main": {
+          "view": "detail",
+          "target": "rear-w-upper",
+          "frame": [
+            "rear-w-upper"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rear-w-lower": {
+        "main": {
+          "view": "detail",
+          "target": "rear-w-lower",
+          "frame": [
+            "rear-w-lower"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rear-e-upper": {
+        "main": {
+          "view": "detail",
+          "target": "rear-e-upper",
+          "frame": [
+            "rear-e-upper"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rear-e-lower": {
+        "main": {
+          "view": "detail",
+          "target": "rear-e-lower",
+          "frame": [
+            "rear-e-lower"
+          ],
+          "direction": [
+            0.09,
+            -0.22,
+            -1
+          ],
+          "fit": 1.31,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "edge-10": {
+        "main": {
+          "view": "detail",
+          "target": "edge-10",
+          "frame": [
+            "edge-10"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "edge-5": {
+        "main": {
+          "view": "detail",
+          "target": "edge-5",
+          "frame": [
+            "edge-5"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-ws": {
+        "main": {
+          "view": "detail",
+          "target": "rim-ws",
+          "frame": [
+            "rim-ws"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-es": {
+        "main": {
+          "view": "detail",
+          "target": "rim-es",
+          "frame": [
+            "rim-es"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-s": {
+        "main": {
+          "view": "detail",
+          "target": "rim-s",
+          "frame": [
+            "rim-s"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-wn": {
+        "main": {
+          "view": "detail",
+          "target": "rim-wn",
+          "frame": [
+            "rim-wn"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-en": {
+        "main": {
+          "view": "detail",
+          "target": "rim-en",
+          "frame": [
+            "rim-en"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "rim-n": {
+        "main": {
+          "view": "detail",
+          "target": "rim-n",
+          "frame": [
+            "rim-n"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "corner": {
+        "main": {
+          "view": "detail",
+          "target": "corner",
+          "frame": [
+            "corner"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "seal": {
+        "main": {
+          "view": "detail",
+          "target": "seal",
+          "frame": [
+            "seal"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            -0.38,
+            0.06,
+            1.23
+          ],
+          "fit": 1.21,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "emib": {
+        "main": {
+          "view": "detail",
+          "target": "emib",
+          "frame": [
+            "emib"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "io-n",
+            "compute-n",
+            "compute-s",
+            "io-s",
+            "attach-io-n",
+            "attach-compute-n",
+            "attach-compute-s",
+            "attach-io-s"
+          ],
+          "lit": []
+        }
+      },
+      "tim": {
+        "main": {
+          "view": "detail",
+          "target": "tim",
+          "frame": [
+            "tim"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "attach-io-n": {
+        "main": {
+          "view": "detail",
+          "target": "attach-io-n",
+          "frame": [
+            "attach-io-n"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "io-n",
+            "compute-n",
+            "compute-s",
+            "io-s"
+          ],
+          "lit": []
+        }
+      },
+      "io-n": {
+        "main": {
+          "view": "detail",
+          "target": "io-n",
+          "frame": [
+            "io-n"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "attach-compute-n": {
+        "main": {
+          "view": "detail",
+          "target": "attach-compute-n",
+          "frame": [
+            "attach-compute-n"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "io-n",
+            "compute-n",
+            "compute-s",
+            "io-s"
+          ],
+          "lit": []
+        }
+      },
+      "compute-n": {
+        "main": {
+          "view": "detail",
+          "target": "compute-n",
+          "frame": [
+            "compute-n"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "attach-compute-s": {
+        "main": {
+          "view": "detail",
+          "target": "attach-compute-s",
+          "frame": [
+            "attach-compute-s"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "io-n",
+            "compute-n",
+            "compute-s",
+            "io-s"
+          ],
+          "lit": []
+        }
+      },
+      "compute-s": {
+        "main": {
+          "view": "detail",
+          "target": "compute-s",
+          "frame": [
+            "compute-s"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "attach-io-s": {
+        "main": {
+          "view": "detail",
+          "target": "attach-io-s",
+          "frame": [
+            "attach-io-s"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "io-n",
+            "compute-n",
+            "compute-s",
+            "io-s"
+          ],
+          "lit": []
+        }
+      },
+      "io-s": {
+        "main": {
+          "view": "detail",
+          "target": "io-s",
+          "frame": [
+            "io-s"
+          ],
+          "direction": [
+            0.13,
+            -0.27,
+            1
+          ],
+          "fit": 1.31,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "datum": "datum",
+      "surface": "surface",
+      "lands": "lands",
+      "rounds": "rounds",
+      "rear-w-upper": "rear-w-upper",
+      "rear-w-lower": "rear-w-lower",
+      "rear-e-upper": "rear-e-upper",
+      "rear-e-lower": "rear-e-lower",
+      "edge-10": "edge-10",
+      "edge-5": "edge-5",
+      "rim-ws": "rim-ws",
+      "rim-es": "rim-es",
+      "rim-s": "rim-s",
+      "rim-wn": "rim-wn",
+      "rim-en": "rim-en",
+      "rim-n": "rim-n",
+      "corner": "corner",
+      "seal": "seal",
+      "ihs": "ihs",
+      "emib": "emib",
+      "tim": "tim",
+      "attach-io-n": "attach-io-n",
+      "io-n": "io-n",
+      "attach-compute-n": "attach-compute-n",
+      "compute-n": "compute-n",
+      "attach-compute-s": "attach-compute-s",
+      "compute-s": "compute-s",
+      "attach-io-s": "attach-io-s",
+      "io-s": "io-s"
+    },
+    "markers": [
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          44.12,
+          16.85,
+          2.466
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "io-n",
+        "owner": "io-n",
+        "origin": [
+          28.83,
+          17.38,
+          0.05299999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "compute-n",
+        "owner": "compute-n",
+        "origin": [
+          28.192,
+          29.84,
+          0.05299999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.39,
+          0.06,
+          1.17
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.008,
+          -0.033,
+          1
+        ],
+        "hidden": [
+          "ihs",
+          "seal",
+          "tim"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          1,
+          -0.31,
+          0.318
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "E2A 有机载板",
+      "name": "E2A 有机载板",
+      "subtitle": "E2A 有机载板",
+      "title": "E2A 有机载板",
+      "description": "正读热盖时长边竖直，左右各有一处防呆缺口。外形为 56.5 × 77.5 mm。双面阻焊、浅色芯层与切边按同封装样本分层表现。约 1.38 mm 的厚度、表层埋桥腔和边缘层叠为估计，不提供电路网表。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "datum",
+      "part": "datum",
+      "label": "Pin 1 与识别点",
+      "name": "Pin 1 与识别点",
+      "subtitle": "Pin 1 与识别点",
+      "title": "Pin 1 与识别点",
+      "description": "正面左下与背照右下为同一基准角。下窗 E2 字样见 6767P 与 6776P 对照。边缘三处露金点、下窗基准以及双去耦岛两端的四个小圆点按同族样片定位，和工作触盘分开计数。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "surface",
+      "part": "surface",
+      "label": "边缘扇出与覆层",
+      "name": "边缘扇出与覆层",
+      "subtitle": "边缘扇出与覆层",
+      "title": "边缘扇出与覆层",
+      "description": "按 Intel 封装图边缘可见的明暗变化提取微点，并沿可见线带方向勾出扇出和盖脚落区边界。微点密度及形状只作表层工艺示意，不表示实际过孔数量或信号走向。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "surface"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "4,710 枚镀金触盘",
+      "name": "4,710 枚镀金触盘",
+      "subtitle": "4,710 枚镀金触盘",
+      "title": "4,710 枚镀金触盘",
+      "description": "两张 E2A 处理器背照分别识别出 2,391 和 2,319 个长圆角工作盘。行内节距 0.9398 mm，相邻排交错 0.4699 mm，排距 0.81389 mm。保留双窗、中间桥带和外围缺位。接触面高度与倒角据同封装照片估计，无电气针号。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "rounds",
+      "part": "rounds",
+      "label": "外围与窗边圆盘",
+      "name": "外围与窗边圆盘",
+      "subtitle": "外围与窗边圆盘",
+      "title": "外围与窗边圆盘",
+      "description": "双背照另可分出 349 个圆形金面，集中在顶底边、两窗边缘和缺口附近。单独建模便于对照形状，不把这些圆点计入 4,710 个工作触盘，未赋予测试或信号功能。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "rear-w-upper",
+      "part": "rear-w-upper",
+      "label": "左上短阵列",
+      "name": "左上短阵列",
+      "subtitle": "左上短阵列",
+      "title": "左上短阵列",
+      "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rear-w-lower",
+      "part": "rear-w-lower",
+      "label": "左下长阵列",
+      "name": "左下长阵列",
+      "subtitle": "左下长阵列",
+      "title": "左下长阵列",
+      "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rear-e-upper",
+      "part": "rear-e-upper",
+      "label": "右上短阵列",
+      "name": "右上短阵列",
+      "subtitle": "右上短阵列",
+      "title": "右上短阵列",
+      "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rear-e-lower",
+      "part": "rear-e-lower",
+      "label": "右下长阵列",
+      "name": "右下长阵列",
+      "subtitle": "右下长阵列",
+      "title": "右下长阵列",
+      "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-10",
+      "part": "edge-10",
+      "label": "上窗 · 10 枚边缘器件",
+      "name": "上窗 · 10 枚边缘器件",
+      "subtitle": "上窗 · 10 枚边缘器件",
+      "title": "上窗 · 10 枚边缘器件",
+      "description": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 10 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-5",
+      "part": "edge-5",
+      "label": "下窗 · 5 枚边缘器件",
+      "name": "下窗 · 5 枚边缘器件",
+      "subtitle": "下窗 · 5 枚边缘器件",
+      "title": "下窗 · 5 枚边缘器件",
+      "description": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 5 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-ws",
+      "part": "rim-ws",
+      "label": "西南 · 计算区旁路",
+      "name": "西南 · 计算区旁路",
+      "subtitle": "西南 · 计算区旁路",
+      "title": "西南 · 计算区旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 106 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-es",
+      "part": "rim-es",
+      "label": "东南 · 计算区旁路",
+      "name": "东南 · 计算区旁路",
+      "subtitle": "东南 · 计算区旁路",
+      "title": "东南 · 计算区旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 93 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-s",
+      "part": "rim-s",
+      "label": "南侧 · I/O 旁路",
+      "name": "南侧 · I/O 旁路",
+      "subtitle": "南侧 · I/O 旁路",
+      "title": "南侧 · I/O 旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 105 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-wn",
+      "part": "rim-wn",
+      "label": "西北 · 计算区旁路",
+      "name": "西北 · 计算区旁路",
+      "subtitle": "西北 · 计算区旁路",
+      "title": "西北 · 计算区旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 102 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-en",
+      "part": "rim-en",
+      "label": "东北 · 计算区旁路",
+      "name": "东北 · 计算区旁路",
+      "subtitle": "东北 · 计算区旁路",
+      "title": "东北 · 计算区旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 79 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "rim-n",
+      "part": "rim-n",
+      "label": "北侧 · I/O 旁路",
+      "name": "北侧 · I/O 旁路",
+      "subtitle": "北侧 · I/O 旁路",
+      "title": "北侧 · I/O 旁路",
+      "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "corner",
+      "part": "corner",
+      "label": "右上角封装件",
+      "name": "右上角封装件",
+      "subtitle": "右上角封装件",
+      "title": "右上角封装件",
+      "description": "Intel 工作站封装示意图右上角有一块深色小型封装。按可见包络表现六面树脂层和支承底面，位置、内部结构、具体功能及丝印尚无量产实拍可核。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "seal",
+      "part": "seal",
+      "label": "盖脚粘合层",
+      "name": "盖脚粘合层",
+      "subtitle": "盖脚粘合层",
+      "title": "盖脚粘合层",
+      "description": "在盖脚下分段铺设约 0.145 mm 胶层。沿长边避开防呆槽和去耦件。具体胶型、连续性和截面按承力及密封需要估算。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "gasket"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "镀镍铜热扩散盖",
+      "name": "镀镍铜热扩散盖",
+      "subtitle": "镀镍铜热扩散盖",
+      "title": "镀镍铜热扩散盖",
+      "description": "上层接触面和下层承力裙边有不同的转角、缺口与台阶。对照 E2A 样片正视轮廓，内底腔、脚厚与槽深推定。刻字中的 698X、SRWQ6、E2A 来自 Intel 产品和订货资料，排版参照同代样片，批次和个体码留白。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ihs"
+    },
+    {
+      "id": "emib",
+      "part": "emib",
+      "label": "EMIB · 三处跨片边界",
+      "name": "EMIB · 三处跨片边界",
+      "subtitle": "EMIB · 三处跨片边界",
+      "title": "EMIB · 三处跨片边界",
+      "description": "Intel 的模块架构通过基板内嵌硅桥把相邻芯粒的高速互连延伸至下一片。这里将每条跨片边界画成嵌入式剖面带，分别连接 I/O 与计算片、两颗计算片。带宽、实际硅桥数量、端子和封装走线未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bridge"
+    },
+    {
+      "id": "tim",
+      "part": "tim",
+      "label": "四块导热界面",
+      "name": "四块导热界面",
+      "subtitle": "四块导热界面",
+      "title": "四块导热界面",
+      "description": "每片背面金属化层经薄界面把热量传给镀镍铜盖。按四个投影划开，避开硅片边缘和上盖下的被动件。约 0.14 mm 的厚度及材料色泽为估计，未核定本型号的焊料配方。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "tim"
+    },
+    {
+      "id": "attach-io-n",
+      "part": "attach-io-n",
+      "label": "北侧 I/O 芯粒 · 倒装接合",
+      "name": "北侧 I/O 芯粒 · 倒装接合",
+      "subtitle": "北侧 I/O 芯粒 · 倒装接合",
+      "title": "北侧 I/O 芯粒 · 倒装接合",
+      "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "joint"
+    },
+    {
+      "id": "io-n",
+      "part": "io-n",
+      "label": "北侧 I/O 芯粒",
+      "name": "北侧 I/O 芯粒",
+      "subtitle": "北侧 I/O 芯粒",
+      "title": "北侧 I/O 芯粒",
+      "description": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "attach-compute-n",
+      "part": "attach-compute-n",
+      "label": "北侧计算芯粒 · 倒装接合",
+      "name": "北侧计算芯粒 · 倒装接合",
+      "subtitle": "北侧计算芯粒 · 倒装接合",
+      "title": "北侧计算芯粒 · 倒装接合",
+      "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "joint"
+    },
+    {
+      "id": "compute-n",
+      "part": "compute-n",
+      "label": "北侧计算芯粒",
+      "name": "北侧计算芯粒",
+      "subtitle": "北侧计算芯粒",
+      "title": "北侧计算芯粒",
+      "description": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "attach-compute-s",
+      "part": "attach-compute-s",
+      "label": "南侧计算芯粒 · 倒装接合",
+      "name": "南侧计算芯粒 · 倒装接合",
+      "subtitle": "南侧计算芯粒 · 倒装接合",
+      "title": "南侧计算芯粒 · 倒装接合",
+      "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "joint"
+    },
+    {
+      "id": "compute-s",
+      "part": "compute-s",
+      "label": "南侧计算芯粒",
+      "name": "南侧计算芯粒",
+      "subtitle": "南侧计算芯粒",
+      "title": "南侧计算芯粒",
+      "description": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "attach-io-s",
+      "part": "attach-io-s",
+      "label": "南侧 I/O 芯粒 · 倒装接合",
+      "name": "南侧 I/O 芯粒 · 倒装接合",
+      "subtitle": "南侧 I/O 芯粒 · 倒装接合",
+      "title": "南侧 I/O 芯粒 · 倒装接合",
+      "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "joint"
+    },
+    {
+      "id": "io-s",
+      "part": "io-s",
+      "label": "南侧 I/O 芯粒",
+      "name": "南侧 I/O 芯粒",
+      "subtitle": "南侧 I/O 芯粒",
+      "title": "南侧 I/O 芯粒",
+      "description": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    }
+  ],
+  "data": {
+    "id": "xeon-698x",
+    "hash": "v-ba286a02758a49",
+    "assetId": "v-ba286a02758a49",
+    "dimensions": {
+      "width": 56.5,
+      "height": 77.5,
+      "depth": 4.95
+    },
+    "triangles": 1759494,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "E2A 有机载板",
+        "label": "E2A 有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "正读热盖时长边竖直，左右各有一处防呆缺口。外形为 56.5 × 77.5 mm。双面阻焊、浅色芯层与切边按同封装样本分层表现。约 1.38 mm 的厚度、表层埋桥腔和边缘层叠为估计，不提供电路网表。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          28.25,
+          38.75,
+          -1.447
+        ],
+        "size": [
+          56.5,
+          77.5,
+          1.38
+        ]
+      },
+      {
+        "id": "datum",
+        "name": "Pin 1 与识别点",
+        "label": "Pin 1 与识别点",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "正面左下与背照右下为同一基准角。下窗 E2 字样见 6767P 与 6776P 对照。边缘三处露金点、下窗基准以及双去耦岛两端的四个小圆点按同族样片定位，和工作触盘分开计数。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          28.223,
+          38.827,
+          -1.4485
+        ],
+        "size": [
+          55.526,
+          76.466,
+          1.419
+        ]
+      },
+      {
+        "id": "surface",
+        "name": "边缘扇出与覆层",
+        "label": "边缘扇出与覆层",
+        "kind": "surface",
+        "grade": "inferred",
+        "detail": "按 Intel 封装图边缘可见的明暗变化提取微点，并沿可见线带方向勾出扇出和盖脚落区边界。微点密度及形状只作表层工艺示意，不表示实际过孔数量或信号走向。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.202,
+          38.59335,
+          -0.75
+        ],
+        "size": [
+          55.335,
+          75.8849,
+          0.014
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "4,710 枚镀金触盘",
+        "label": "4,710 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "两张 E2A 处理器背照分别识别出 2,391 和 2,319 个长圆角工作盘。行内节距 0.9398 mm，相邻排交错 0.4699 mm，排距 0.81389 mm。保留双窗、中间桥带和外围缺位。接触面高度与倒角据同封装照片估计，无电气针号。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          28.25,
+          38.75,
+          -2.155
+        ],
+        "size": [
+          54.8705,
+          73.67432,
+          0.036
+        ]
+      },
+      {
+        "id": "rounds",
+        "name": "外围与窗边圆盘",
+        "label": "外围与窗边圆盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "双背照另可分出 349 个圆形金面，集中在顶底边、两窗边缘和缺口附近。单独建模便于对照形状，不把这些圆点计入 4,710 个工作触盘，未赋予测试或信号功能。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          28.25,
+          38.75,
+          -2.155
+        ],
+        "size": [
+          55.5223,
+          76.81188,
+          0.036
+        ]
+      },
+      {
+        "id": "rear-w-upper",
+        "name": "左上短阵列",
+        "label": "左上短阵列",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          22.134,
+          32.6985,
+          -2.306
+        ],
+        "size": [
+          3.538,
+          7.565,
+          0.338
+        ]
+      },
+      {
+        "id": "rear-w-lower",
+        "name": "左下长阵列",
+        "label": "左下长阵列",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          22.134,
+          46.875,
+          -2.306
+        ],
+        "size": [
+          3.538,
+          12.788,
+          0.338
+        ]
+      },
+      {
+        "id": "rear-e-upper",
+        "name": "右上短阵列",
+        "label": "右上短阵列",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          34.366,
+          32.6985,
+          -2.306
+        ],
+        "size": [
+          3.538,
+          7.565,
+          0.338
+        ]
+      },
+      {
+        "id": "rear-e-lower",
+        "name": "右下长阵列",
+        "label": "右下长阵列",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          -8.3
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          34.366,
+          46.875,
+          -2.306
+        ],
+        "size": [
+          3.538,
+          12.788,
+          0.338
+        ]
+      },
+      {
+        "id": "edge-10",
+        "name": "上窗 · 10 枚边缘器件",
+        "label": "上窗 · 10 枚边缘器件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 10 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          37.1015,
+          1.88,
+          -0.3215
+        ],
+        "size": [
+          12.656,
+          1.998,
+          0.871
+        ]
+      },
+      {
+        "id": "edge-5",
+        "name": "下窗 · 5 枚边缘器件",
+        "label": "下窗 · 5 枚边缘器件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 5 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          33.859,
+          75.64,
+          -0.3215
+        ],
+        "size": [
+          6.171,
+          1.998,
+          0.871
+        ]
+      },
+      {
+        "id": "rim-ws",
+        "name": "西南 · 计算区旁路",
+        "label": "西南 · 计算区旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 106 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          9.484,
+          54.00005,
+          -0.488
+        ],
+        "size": [
+          3.7534,
+          29.4849,
+          0.538
+        ]
+      },
+      {
+        "id": "rim-es",
+        "name": "东南 · 计算区旁路",
+        "label": "东南 · 计算区旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 93 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          45.76465,
+          52.6912,
+          -0.488
+        ],
+        "size": [
+          3.7919,
+          27.171,
+          0.538
+        ]
+      },
+      {
+        "id": "rim-s",
+        "name": "南侧 · I/O 旁路",
+        "label": "南侧 · I/O 旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 105 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          27.7936,
+          67.46045,
+          -0.488
+        ],
+        "size": [
+          32.3,
+          4.2903,
+          0.538
+        ]
+      },
+      {
+        "id": "rim-wn",
+        "name": "西北 · 计算区旁路",
+        "label": "西北 · 计算区旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 102 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          9.7123,
+          24.4067,
+          -0.488
+        ],
+        "size": [
+          4.1116,
+          28.7536,
+          0.538
+        ]
+      },
+      {
+        "id": "rim-en",
+        "name": "东北 · 计算区旁路",
+        "label": "东北 · 计算区旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 79 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          46.027,
+          28.2395,
+          -0.488
+        ],
+        "size": [
+          3.3952,
+          22.047,
+          0.538
+        ]
+      },
+      {
+        "id": "rim-n",
+        "name": "北侧 · I/O 旁路",
+        "label": "北侧 · I/O 旁路",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          27.86415,
+          11.1936,
+          -0.488
+        ],
+        "size": [
+          32.3935,
+          2.3786,
+          0.538
+        ]
+      },
+      {
+        "id": "corner",
+        "name": "右上角封装件",
+        "label": "右上角封装件",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "Intel 工作站封装示意图右上角有一块深色小型封装。按可见包络表现六面树脂层和支承底面，位置、内部结构、具体功能及丝印尚无量产实拍可核。",
+        "explode": [
+          0,
+          0,
+          3.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          49.98,
+          11.91,
+          -0.4815
+        ],
+        "size": [
+          3.1,
+          3.08,
+          0.551
+        ]
+      },
+      {
+        "id": "seal",
+        "name": "盖脚粘合层",
+        "label": "盖脚粘合层",
+        "kind": "gasket",
+        "grade": "inferred",
+        "detail": "在盖脚下分段铺设约 0.145 mm 胶层。沿长边避开防呆槽和去耦件。具体胶型、连续性和截面按承力及密封需要估算。",
+        "explode": [
+          0,
+          0,
+          48.2
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.25,
+          38.675,
+          -0.6845
+        ],
+        "size": [
+          53.403,
+          68.653,
+          0.145
+        ]
+      },
+      {
+        "id": "ihs",
+        "name": "镀镍铜热扩散盖",
+        "label": "镀镍铜热扩散盖",
+        "kind": "ihs",
+        "grade": "inferred",
+        "detail": "上层接触面和下层承力裙边有不同的转角、缺口与台阶。对照 E2A 样片正视轮廓，内底腔、脚厚与槽深推定。刻字中的 698X、SRWQ6、E2A 来自 Intel 产品和订货资料，排版参照同代样片，批次和个体码留白。",
+        "explode": [
+          0,
+          0,
+          57.95
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.195,
+          38.76,
+          0.9315
+        ],
+        "size": [
+          55.81,
+          76.8,
+          3.087
+        ]
+      },
+      {
+        "id": "emib",
+        "name": "EMIB · 三处跨片边界",
+        "label": "EMIB · 三处跨片边界",
+        "kind": "bridge",
+        "grade": "inferred",
+        "detail": "Intel 的模块架构通过基板内嵌硅桥把相邻芯粒的高速互连延伸至下一片。这里将每条跨片边界画成嵌入式剖面带，分别连接 I/O 与计算片、两颗计算片。带宽、实际硅桥数量、端子和封装走线未公开。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.25,
+          38.75,
+          -0.8205
+        ],
+        "size": [
+          24.134,
+          36.879,
+          0.127
+        ]
+      },
+      {
+        "id": "tim",
+        "name": "四块导热界面",
+        "label": "四块导热界面",
+        "kind": "tim",
+        "grade": "inferred",
+        "detail": "每片背面金属化层经薄界面把热量传给镀镍铜盖。按四个投影划开，避开硅片边缘和上盖下的被动件。约 0.14 mm 的厚度及材料色泽为估计，未核定本型号的焊料配方。",
+        "explode": [
+          0,
+          0,
+          39.9
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.19,
+          38.75,
+          0.123
+        ],
+        "size": [
+          31.366,
+          49.246,
+          0.14
+        ]
+      },
+      {
+        "id": "attach-io-n",
+        "name": "北侧 I/O 芯粒 · 倒装接合",
+        "label": "北侧 I/O 芯粒 · 倒装接合",
+        "kind": "joint",
+        "grade": "inferred",
+        "detail": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "explode": [
+          0,
+          0,
+          11.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.83,
+          17.38,
+          -0.7
+        ],
+        "size": [
+          30.642,
+          7.033,
+          0.114
+        ]
+      },
+      {
+        "id": "io-n",
+        "name": "北侧 I/O 芯粒",
+        "label": "北侧 I/O 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "explode": [
+          0,
+          0,
+          24.6
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.83,
+          17.38,
+          -0.295
+        ],
+        "size": [
+          30.51,
+          6.93,
+          0.696
+        ]
+      },
+      {
+        "id": "attach-compute-n",
+        "name": "北侧计算芯粒 · 倒装接合",
+        "label": "北侧计算芯粒 · 倒装接合",
+        "kind": "joint",
+        "grade": "inferred",
+        "detail": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "explode": [
+          0,
+          0,
+          11.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.192,
+          29.84,
+          -0.7
+        ],
+        "size": [
+          29.182,
+          17.723,
+          0.114
+        ]
+      },
+      {
+        "id": "compute-n",
+        "name": "北侧计算芯粒",
+        "label": "北侧计算芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "explode": [
+          0,
+          0,
+          24.6
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.192,
+          29.84,
+          -0.295
+        ],
+        "size": [
+          29.05,
+          17.62,
+          0.696
+        ]
+      },
+      {
+        "id": "attach-compute-s",
+        "name": "南侧计算芯粒 · 倒装接合",
+        "label": "南侧计算芯粒 · 倒装接合",
+        "kind": "joint",
+        "grade": "inferred",
+        "detail": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "explode": [
+          0,
+          0,
+          11.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.192,
+          47.66,
+          -0.7
+        ],
+        "size": [
+          29.182,
+          17.723,
+          0.114
+        ]
+      },
+      {
+        "id": "compute-s",
+        "name": "南侧计算芯粒",
+        "label": "南侧计算芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "explode": [
+          0,
+          0,
+          24.6
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.192,
+          47.66,
+          -0.295
+        ],
+        "size": [
+          29.05,
+          17.62,
+          0.696
+        ]
+      },
+      {
+        "id": "attach-io-s",
+        "name": "南侧 I/O 芯粒 · 倒装接合",
+        "label": "南侧 I/O 芯粒 · 倒装接合",
+        "kind": "joint",
+        "grade": "inferred",
+        "detail": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "explode": [
+          0,
+          0,
+          11.7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          27.55,
+          60.12,
+          -0.7
+        ],
+        "size": [
+          30.642,
+          7.033,
+          0.114
+        ]
+      },
+      {
+        "id": "io-s",
+        "name": "南侧 I/O 芯粒",
+        "label": "南侧 I/O 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "explode": [
+          0,
+          0,
+          24.6
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          27.55,
+          60.12,
+          -0.295
+        ],
+        "size": [
+          30.51,
+          6.93,
+          0.696
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cpu",
+      "scopeNote": "Intel ARK 确认 698X、SRWQ6、E2A 及规格。未取得 698X 高清双面与开盖实拍。外形、字版位置与触盘按同封装 XCC 样片，首行参考同代 658X。刻字用近似字体，批次与个体码留空。背面两张照片均检出 4,710 个工作盘和 349 个另列圆盘。双计算、双 I/O 构型见 Intel 封装资料，芯粒尺寸、基板层厚、去耦、底填、热界面及盖脚为结构估计。显微入口提供功能示意。",
+      "hide": [
+        "ihs",
+        "seal",
+        "tim"
+      ],
+      "port": [
+        0.009,
+        -1,
+        0.139
+      ],
+      "focus": [
+        "io-n",
+        "compute-n"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "xeon-698x",
+    "sku": "698X",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-ba286a02758a49",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "E2A 有机载板",
+        "name": "E2A 有机载板",
+        "subtitle": "E2A 有机载板",
+        "title": "E2A 有机载板",
+        "description": "正读热盖时长边竖直，左右各有一处防呆缺口。外形为 56.5 × 77.5 mm。双面阻焊、浅色芯层与切边按同封装样本分层表现。约 1.38 mm 的厚度、表层埋桥腔和边缘层叠为估计，不提供电路网表。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "datum",
+        "part": "datum",
+        "label": "Pin 1 与识别点",
+        "name": "Pin 1 与识别点",
+        "subtitle": "Pin 1 与识别点",
+        "title": "Pin 1 与识别点",
+        "description": "正面左下与背照右下为同一基准角。下窗 E2 字样见 6767P 与 6776P 对照。边缘三处露金点、下窗基准以及双去耦岛两端的四个小圆点按同族样片定位，和工作触盘分开计数。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "surface",
+        "part": "surface",
+        "label": "边缘扇出与覆层",
+        "name": "边缘扇出与覆层",
+        "subtitle": "边缘扇出与覆层",
+        "title": "边缘扇出与覆层",
+        "description": "按 Intel 封装图边缘可见的明暗变化提取微点，并沿可见线带方向勾出扇出和盖脚落区边界。微点密度及形状只作表层工艺示意，不表示实际过孔数量或信号走向。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "surface"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "4,710 枚镀金触盘",
+        "name": "4,710 枚镀金触盘",
+        "subtitle": "4,710 枚镀金触盘",
+        "title": "4,710 枚镀金触盘",
+        "description": "两张 E2A 处理器背照分别识别出 2,391 和 2,319 个长圆角工作盘。行内节距 0.9398 mm，相邻排交错 0.4699 mm，排距 0.81389 mm。保留双窗、中间桥带和外围缺位。接触面高度与倒角据同封装照片估计，无电气针号。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "rounds",
+        "part": "rounds",
+        "label": "外围与窗边圆盘",
+        "name": "外围与窗边圆盘",
+        "subtitle": "外围与窗边圆盘",
+        "title": "外围与窗边圆盘",
+        "description": "双背照另可分出 349 个圆形金面，集中在顶底边、两窗边缘和缺口附近。单独建模便于对照形状，不把这些圆点计入 4,710 个工作触盘，未赋予测试或信号功能。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "rear-w-upper",
+        "part": "rear-w-upper",
+        "label": "左上短阵列",
+        "name": "左上短阵列",
+        "subtitle": "左上短阵列",
+        "title": "左上短阵列",
+        "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rear-w-lower",
+        "part": "rear-w-lower",
+        "label": "左下长阵列",
+        "name": "左下长阵列",
+        "subtitle": "左下长阵列",
+        "title": "左下长阵列",
+        "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rear-e-upper",
+        "part": "rear-e-upper",
+        "label": "右上短阵列",
+        "name": "右上短阵列",
+        "subtitle": "右上短阵列",
+        "title": "右上短阵列",
+        "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 48 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rear-e-lower",
+        "part": "rear-e-lower",
+        "label": "右下长阵列",
+        "name": "右下长阵列",
+        "subtitle": "右下长阵列",
+        "title": "右下长阵列",
+        "description": "背面双窗的分组与方位来自 6776P 及 Q462 对照样片，中心三列纵向排列，两翼横向贴装，短组与长组靠中缝各有一个转向器件。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-10",
+        "part": "edge-10",
+        "label": "上窗 · 10 枚边缘器件",
+        "name": "上窗 · 10 枚边缘器件",
+        "subtitle": "上窗 · 10 枚边缘器件",
+        "title": "上窗 · 10 枚边缘器件",
+        "description": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 10 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-5",
+        "part": "edge-5",
+        "label": "下窗 · 5 枚边缘器件",
+        "name": "下窗 · 5 枚边缘器件",
+        "subtitle": "下窗 · 5 枚边缘器件",
+        "title": "下窗 · 5 枚边缘器件",
+        "description": "两张 E2A 实物对照与 Intel 873642 封装图上的短边开窗均可数。沿长轴贴装，参照 0603 公件端帽与陶瓷体，对图示外形作比例拟合。本组 5 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-ws",
+        "part": "rim-ws",
+        "label": "西南 · 计算区旁路",
+        "name": "西南 · 计算区旁路",
+        "subtitle": "西南 · 计算区旁路",
+        "title": "西南 · 计算区旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 106 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-es",
+        "part": "rim-es",
+        "label": "东南 · 计算区旁路",
+        "name": "东南 · 计算区旁路",
+        "subtitle": "东南 · 计算区旁路",
+        "title": "东南 · 计算区旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 93 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-s",
+        "part": "rim-s",
+        "label": "南侧 · I/O 旁路",
+        "name": "南侧 · I/O 旁路",
+        "subtitle": "南侧 · I/O 旁路",
+        "title": "南侧 · I/O 旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 105 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-wn",
+        "part": "rim-wn",
+        "label": "西北 · 计算区旁路",
+        "name": "西北 · 计算区旁路",
+        "subtitle": "西北 · 计算区旁路",
+        "title": "西北 · 计算区旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 102 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-en",
+        "part": "rim-en",
+        "label": "东北 · 计算区旁路",
+        "name": "东北 · 计算区旁路",
+        "subtitle": "东北 · 计算区旁路",
+        "title": "东北 · 计算区旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 79 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "rim-n",
+        "part": "rim-n",
+        "label": "北侧 · I/O 旁路",
+        "name": "北侧 · I/O 旁路",
+        "subtitle": "北侧 · I/O 旁路",
+        "title": "北侧 · I/O 旁路",
+        "description": "以 Intel 工作站发布图的原始像素带配准正面小件。较大件和较小件分别以 0402 和 0201 公件近似，回流焊脚单独建模。本组 81 个。698X 的逐件料号、容值与批次差异未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "corner",
+        "part": "corner",
+        "label": "右上角封装件",
+        "name": "右上角封装件",
+        "subtitle": "右上角封装件",
+        "title": "右上角封装件",
+        "description": "Intel 工作站封装示意图右上角有一块深色小型封装。按可见包络表现六面树脂层和支承底面，位置、内部结构、具体功能及丝印尚无量产实拍可核。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "seal",
+        "part": "seal",
+        "label": "盖脚粘合层",
+        "name": "盖脚粘合层",
+        "subtitle": "盖脚粘合层",
+        "title": "盖脚粘合层",
+        "description": "在盖脚下分段铺设约 0.145 mm 胶层。沿长边避开防呆槽和去耦件。具体胶型、连续性和截面按承力及密封需要估算。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "gasket"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "镀镍铜热扩散盖",
+        "name": "镀镍铜热扩散盖",
+        "subtitle": "镀镍铜热扩散盖",
+        "title": "镀镍铜热扩散盖",
+        "description": "上层接触面和下层承力裙边有不同的转角、缺口与台阶。对照 E2A 样片正视轮廓，内底腔、脚厚与槽深推定。刻字中的 698X、SRWQ6、E2A 来自 Intel 产品和订货资料，排版参照同代样片，批次和个体码留白。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ihs"
+      },
+      {
+        "id": "emib",
+        "part": "emib",
+        "label": "EMIB · 三处跨片边界",
+        "name": "EMIB · 三处跨片边界",
+        "subtitle": "EMIB · 三处跨片边界",
+        "title": "EMIB · 三处跨片边界",
+        "description": "Intel 的模块架构通过基板内嵌硅桥把相邻芯粒的高速互连延伸至下一片。这里将每条跨片边界画成嵌入式剖面带，分别连接 I/O 与计算片、两颗计算片。带宽、实际硅桥数量、端子和封装走线未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bridge"
+      },
+      {
+        "id": "tim",
+        "part": "tim",
+        "label": "四块导热界面",
+        "name": "四块导热界面",
+        "subtitle": "四块导热界面",
+        "title": "四块导热界面",
+        "description": "每片背面金属化层经薄界面把热量传给镀镍铜盖。按四个投影划开，避开硅片边缘和上盖下的被动件。约 0.14 mm 的厚度及材料色泽为估计，未核定本型号的焊料配方。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "tim"
+      },
+      {
+        "id": "attach-io-n",
+        "part": "attach-io-n",
+        "label": "北侧 I/O 芯粒 · 倒装接合",
+        "name": "北侧 I/O 芯粒 · 倒装接合",
+        "subtitle": "北侧 I/O 芯粒 · 倒装接合",
+        "title": "北侧 I/O 芯粒 · 倒装接合",
+        "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "joint"
+      },
+      {
+        "id": "io-n",
+        "part": "io-n",
+        "label": "北侧 I/O 芯粒",
+        "name": "北侧 I/O 芯粒",
+        "subtitle": "北侧 I/O 芯粒",
+        "title": "北侧 I/O 芯粒",
+        "description": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "attach-compute-n",
+        "part": "attach-compute-n",
+        "label": "北侧计算芯粒 · 倒装接合",
+        "name": "北侧计算芯粒 · 倒装接合",
+        "subtitle": "北侧计算芯粒 · 倒装接合",
+        "title": "北侧计算芯粒 · 倒装接合",
+        "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "joint"
+      },
+      {
+        "id": "compute-n",
+        "part": "compute-n",
+        "label": "北侧计算芯粒",
+        "name": "北侧计算芯粒",
+        "subtitle": "北侧计算芯粒",
+        "title": "北侧计算芯粒",
+        "description": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "attach-compute-s",
+        "part": "attach-compute-s",
+        "label": "南侧计算芯粒 · 倒装接合",
+        "name": "南侧计算芯粒 · 倒装接合",
+        "subtitle": "南侧计算芯粒 · 倒装接合",
+        "title": "南侧计算芯粒 · 倒装接合",
+        "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "joint"
+      },
+      {
+        "id": "compute-s",
+        "part": "compute-s",
+        "label": "南侧计算芯粒",
+        "name": "南侧计算芯粒",
+        "subtitle": "南侧计算芯粒",
+        "title": "南侧计算芯粒",
+        "description": "XCC 的两颗 Intel 3 计算芯粒共同提供 86 个性能核和 172 个线程。三级缓存总计 336 MB。内存控制器位于计算侧，封装支持八通道内存。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "attach-io-s",
+        "part": "attach-io-s",
+        "label": "南侧 I/O 芯粒 · 倒装接合",
+        "name": "南侧 I/O 芯粒 · 倒装接合",
+        "subtitle": "南侧 I/O 芯粒 · 倒装接合",
+        "title": "南侧 I/O 芯粒 · 倒装接合",
+        "description": "填料承托芯粒、缓解热膨胀应力。侧边留出两个短截面显示局部凸点、焊盘与硅边的关系。根据倒装工艺绘制示意，不复刻未经披露的焊球矩阵或互连点位。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "joint"
+      },
+      {
+        "id": "io-s",
+        "part": "io-s",
+        "label": "南侧 I/O 芯粒",
+        "name": "南侧 I/O 芯粒",
+        "subtitle": "南侧 I/O 芯粒",
+        "title": "南侧 I/O 芯粒",
+        "description": "XCC 采用两片独立 I/O 芯粒。PCI Express 与片内数据交换由 I/O 结构承接，全封装最多 128 条 PCIe 5.0。698X 为单路，不开放多路 UPI。位置和外形按 Intel 873642 的双片封装图配准。上表面为背面金属化接触区，功能划分见示意图。未推断屏蔽位置或单片资源数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      }
+    ],
+    "scope": "Intel ARK 确认 698X、SRWQ6、E2A 及规格。未取得 698X 高清双面与开盖实拍。外形、字版位置与触盘按同封装 XCC 样片，首行参考同代 658X。刻字用近似字体，批次与个体码留空。背面两张照片均检出 4,710 个工作盘和 349 个另列圆盘。双计算、双 I/O 构型见 Intel 封装资料，芯粒尺寸、基板层厚、去耦、底填、热界面及盖脚为结构估计。显微入口提供功能示意。",
+    "width": 56.5,
+    "height": 77.5,
+    "depth": 4.95,
+    "missing": [],
+    "dies": []
+  }
+}

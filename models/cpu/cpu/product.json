@@ -1,0 +1,476 @@
+{
+  "id": "cpu",
+  "type": 1,
+  "sku": "Ryzen 7 9800X3D",
+  "name": "Ryzen 7 9800X3D",
+  "brand": "AMD",
+  "cn": "超威",
+  "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+  "chip": "Zen 5",
+  "socket": "AM5",
+  "form": "FC-OLGA",
+  "memory": "DDR5",
+  "tags": [
+    "AM5",
+    "Zen 5",
+    "8 核 16 线程",
+    "96 MB L3",
+    "3D V-Cache",
+    "DDR5"
+  ],
+  "specs": [
+    [
+      "计算与缓存",
+      [
+        [
+          "核心 / 线程",
+          "8 核 / 16 线程",
+          17
+        ],
+        [
+          "基础频率",
+          "4.7 GHz"
+        ],
+        [
+          "最高加速频率",
+          "5.2 GHz"
+        ],
+        [
+          "一级缓存",
+          "640 KB"
+        ],
+        [
+          "二级缓存",
+          "8 MB"
+        ],
+        [
+          "三级缓存",
+          "96 MB",
+          15
+        ],
+        [
+          "原生 L3",
+          "32 MB",
+          17
+        ],
+        [
+          "下置 3D V-Cache",
+          "第二代 · 64 MB",
+          15
+        ],
+        [
+          "默认 TDP",
+          "120 W"
+        ],
+        [
+          "最高工作温度",
+          "95 °C"
+        ]
+      ]
+    ],
+    [
+      "平台与封装",
+      [
+        [
+          "插座",
+          "AM5 · 1,718 个接触盘",
+          2
+        ],
+        [
+          "载板",
+          "40 × 40 mm",
+          0
+        ],
+        [
+          "架构",
+          "Zen 5 · Granite Ridge"
+        ],
+        [
+          "计算芯粒",
+          "TSMC 4 nm FinFET",
+          17
+        ],
+        [
+          "I/O 芯粒",
+          "TSMC 6 nm FinFET",
+          12
+        ],
+        [
+          "盒装 OPN",
+          "100-100001084WOF"
+        ],
+        [
+          "散片 OPN",
+          "100-000001084",
+          10
+        ],
+        [
+          "发布日期",
+          "2024 年 11 月 7 日"
+        ]
+      ]
+    ],
+    [
+      "内存与图形",
+      [
+        [
+          "内存类型",
+          "双通道 DDR5 UDIMM"
+        ],
+        [
+          "最大容量",
+          "256 GB"
+        ],
+        [
+          "两条 / 四条内存",
+          "DDR5-5600 / DDR5-3600"
+        ],
+        [
+          "PCI Express",
+          "5.0 · 共 28 条，可用 24 条",
+          12
+        ],
+        [
+          "集成图形",
+          "AMD Radeon Graphics · 2 CU",
+          12
+        ],
+        [
+          "图形频率",
+          "2,200 MHz"
+        ]
+      ]
+    ],
+    [
+      "封装观察",
+      [
+        [
+          "顶盖",
+          "镀镍铜 · 八处开窗",
+          10
+        ],
+        [
+          "定位",
+          "金三角与两处偏心缺口",
+          1
+        ],
+        [
+          "计算组热界面",
+          "独立钎焊层",
+          18
+        ],
+        [
+          "I/O 热界面",
+          "独立钎焊层",
+          13
+        ],
+        [
+          "垂直互连",
+          "混合键合",
+          16
+        ],
+        [
+          "正面去耦岛",
+          "六组封装贴装区",
+          5
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "AM5 有机载板",
+      "AM5 有机载板",
+      "40 × 40 mm 方形载板，上下边各有一个偏心半圆槽。左下未安装第二颗计算芯粒，保留去盖照片中可见的覆铜色差。基板约厚 1.16 mm，切边层次为示意。只复刻实拍可见的表面纹理，未推断内部电路。"
+    ],
+    [
+      "金三角、基板字符与对位标记",
+      "金三角、基板字符与对位标记",
+      "正视左上、翻背后右上为金三角。上方两枚圆标和右下方一枚方标见去盖原片。左侧 33050 Y 以 Coolaler 同件照片复核。中央小矩阵仅取去盖原片轮廓。微点与覆铜差异仅表示可见的表面形态。"
+    ],
+    [
+      "AM5 · 1,718 枚镀金触盘",
+      "AM5 · 1,718 枚镀金触盘",
+      "两区各 859 盘。相邻排相距 0.81 mm，同排中心相距 0.94 mm，奇偶排交错半个节距。背照中有盘和空位均逐点核对，中央通道不放器件。这里只呈现接触面，电气信号未标注。"
+    ],
+    [
+      "左上排 · 正面去耦岛",
+      "左上排 · 正面去耦岛",
+      "去盖照片中这一组可见16 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "左下排 · 正面去耦岛",
+      "左下排 · 正面去耦岛",
+      "去盖照片中这一组可见10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "左侧翼 · 正面去耦岛",
+      "左侧翼 · 正面去耦岛",
+      "去盖照片中这一组可见53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右上排 · 正面去耦岛",
+      "右上排 · 正面去耦岛",
+      "去盖照片中这一组可见10 处带端帽的贴装件和 6 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右下排 · 正面去耦岛",
+      "右下排 · 正面去耦岛",
+      "去盖照片中这一组可见10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "右侧翼 · 正面去耦岛",
+      "右侧翼 · 正面去耦岛",
+      "去盖照片中这一组可见53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。"
+    ],
+    [
+      "八处粘接胶",
+      "八处粘接胶",
+      "按同平台去盖后的支承印迹重建八处落脚。四角弯曲，四边中间各有一处窄胶条。胶层厚度约 0.115 mm，材质配方与挤胶边缘按装配关系推定。"
+    ],
+    [
+      "一体式镀镍铜散热盖",
+      "一体式镀镍铜散热盖",
+      "八个开窗给表面元件留出空间。外缘向下形成台阶和八个支承，底腔容纳上方 I/O 芯粒和右下计算叠层。顶盖字版及编号取自 Coolaler 实拍的 CF 2428PGY 评测样片。腔体深度、胶脚和支承底面按 AM5 装配关系估算。"
+    ],
+    [
+      "I/O · 倒装接合与底填",
+      "I/O · 倒装接合与底填",
+      "外围黑色底填缓冲载板和硅片之间的热应力。I/O 芯粒通过凸点接入有机载板。图中只展开周边的一圈代表性 C4 凸点。球数、间距与底填截面均为示意。"
+    ],
+    [
+      "I/O 芯粒 · 6 nm",
+      "I/O 芯粒 · 6 nm",
+      "上方较大的长方形芯粒连接双通道 DDR5、PCIe 和计算芯粒，另含两组 Radeon 图形计算单元。位置按去盖照片配准。镜面下的金属层与硅片厚度取工程近似。"
+    ],
+    [
+      "I/O · 钎焊热界面",
+      "I/O · 钎焊热界面",
+      "这块金属热界面位于上方 I/O 芯粒与热盖底面之间。开盖时将其一并移去，避免遮住背硅。实物拆解证实焊接方式，焊层厚度、边缘形状和成分为估计。"
+    ],
+    [
+      "计算组 · 倒装接合与底填",
+      "计算组 · 倒装接合与底填",
+      "外围黑色底填缓冲载板和硅片之间的热应力。计算组的电源与互连经过下层缓存一侧再连接到有机载板。图中只展开周边的一圈代表性 C4 凸点。球数、间距与底填截面均为示意。"
+    ],
+    [
+      "下置 3D V-Cache · 64 MB",
+      "下置 3D V-Cache · 64 MB",
+      "64 MB 的 SRAM 位于计算层和有机载板之间。它与上层 CCD 的 32 MB 原生三级缓存合计 96 MB。按同型号截面报道，缓存芯片每侧比 CCD 多伸出约 0.05 mm。细分厚度为估算。"
+    ],
+    [
+      "混合键合界面",
+      "混合键合界面",
+      "这层连接上方的计算晶体与下方的缓存晶体。两片在制造时永久结合，拆分仅用于解释层序。按截面资料表现氧化物和导体结构，约 0.003 mm 的厚度及层内分区为估值。"
+    ],
+    [
+      "Zen 5 计算芯粒 · 8 核",
+      "Zen 5 计算芯粒 · 8 核",
+      "右下这一组包含 8 核 16 线程、每核 1 MB L2 和共享的 32 MB 原生 L3。第二代设计把附加缓存放在计算层下方，热量可经背硅向上导出。外侧为抛光背面，显微入口展示同代电路对照。"
+    ],
+    [
+      "计算组 · 钎焊热界面",
+      "计算组 · 钎焊热界面",
+      "这块金属热界面位于右下计算叠层与热盖底面之间。开盖时将其一并移去，避免遮住背硅。实物拆解证实焊接方式，焊层厚度、边缘形状和成分为估计。"
+    ]
+  ],
+  "note": "以 Coolaler 的 CF 2428PGY 评测样片重绘顶盖。原价屋左侧背照和两张 AM5 商品照用于触盘配准，Thermal Grizzly 同型号去盖照用于表面贴装与晶体位置。右下计算芯粒与 64 MB 下置缓存分层展示，左下留空。公开剖面只约束厚度量级，约 5.78 mm 的包络、底腔、粘接胶、钎焊层、凸点与底填均含推断。显微原片来自同代 9600X，缓存层使用结构示意。",
+  "evidence": [
+    [
+      "AMD · 3D V-Cache 技术",
+      "https://www.amd.com/en/products/processors/technologies/3d-v-cache.html",
+      ""
+    ],
+    [
+      "Coolaler · 同件正面和两张掠光照片",
+      "https://www.coolaler.com/forums/threads/amd-ryzen-7-9800x3d-2nd-gen-3d-v-cache-jia-shen-kan-you-xi-xin-ba-zhu-lian-shou-asus-x870e-hero-gskill-ddr5-8000li-ke-core-ultra-9-285k.387169/",
+      ""
+    ],
+    [
+      "PC Gamer · 同款批次与顶面质感",
+      "https://www.pcgamer.com/hardware/processors/amd-ryzen-7-9800x3d-review/",
+      ""
+    ],
+    [
+      "CoolPC 原价屋 · 左侧 9800X3D 正背面",
+      "https://coolpc.tw/tw/shop/cpu/ryzen-9800x3d-gaming/",
+      ""
+    ],
+    [
+      "Televizor · 接触区对照",
+      "https://televizor-msk.ru/product/protsessor-amd-ryzen-7-9800x3d-am5-oem-100-000001084",
+      "商品图仅用于 AM5 接触区配准，不证明具体样片。"
+    ],
+    [
+      "Rozetka PCS · 背面触盘复核",
+      "https://hard.rozetka.com.ua/ua/466906954/p466906954/",
+      "商品图仅用于 AM5 接触区配准，不证明具体样片。"
+    ],
+    [
+      "Thermal Grizzly · 9800X3D 去盖照片",
+      "https://www.thermal-grizzly.com/en/amd-tg-delidded-cpu/s-tg-del-cpu-001",
+      ""
+    ],
+    [
+      "3DM 硬件 · 同型号去盖斜视",
+      "https://3c.3dmgame.com/show-52-20010-1.html",
+      ""
+    ],
+    [
+      "LOTES · AM5 触点与间距，第 56 页",
+      "https://kaztech.jp/wp-content/uploads/2024/05/Lotes-socket-introduction_E1_230131-1.pdf#page=56",
+      ""
+    ],
+    [
+      "ChipsWiki · AM5 封装外形",
+      "https://chipswiki.org/Amd/packages/am5",
+      ""
+    ],
+    [
+      "Chips and Cheese · 第二代缓存与供电",
+      "https://chipsandcheese.com/p/amds-9800x3d-2nd-generation-v-cache",
+      ""
+    ],
+    [
+      "Tom’s Hardware · 同型号晶体堆叠剖面",
+      "https://www.tomshardware.com/pc-components/cpus/amd-3d-v-cache-teardown-suggests-the-majority-of-the-ryzen-7-9800x3d-is-occupied-by-dummy-silicon",
+      ""
+    ],
+    [
+      "Tom’s Hardware · 9800X3D 拆解及缓存层原片",
+      "https://www.tomshardware.com/pc-components/cpus/ryzen-7-9800x3d-gutted-to-get-a-look-inside-amds-gaming-champion-die-shot-reveals-cpu-cores-and-3d-v-cache",
+      ""
+    ],
+    [
+      "同平台 AM5 · 热盖厚度量级参照",
+      "https://www.tomshardware.com/news/grinding-off-ryzen-7000-ihs-seemingly-lowers-temps-by-10-degrees-celsius",
+      ""
+    ],
+    [
+      "Nemez · Granite Ridge 裸片功能区",
+      "https://www.nemez.net/die/",
+      ""
+    ],
+    [
+      "AMD · 处理器详细规格",
+      "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3D.html",
+      "只用于核验可查字段，引脚定义需另找依据。"
+    ],
+    [
+      "AMD · 官方规格",
+      "https://shop-us-en.amd.com/amd-ryzen-7-9800x3d-processor/",
+      ""
+    ],
+    [
+      "FritzchensFritz · Zen 5 CCD 5×",
+      "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly@5xExt.jpg",
+      "Ryzen 5 9600X 样本，Wikimedia Commons CC0。同代八核物理版图，仅作对照。不推断样片中已开启的核心编号。"
+    ],
+    [
+      "FritzchensFritz · Zen 5 CCD 20× 偏振",
+      "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_9600X_DSCx16_CCD_poly@20xPol_FullHQ.jpg",
+      "Ryzen 5 9600X 样本，Wikimedia Commons CC0。同代 CCD 偏振显微对照，不能代替 9800X3D 的缓存照片。"
+    ],
+    [
+      "FritzchensFritz · Granite Ridge IOD",
+      "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx17_IOD_poly@5xExt.jpg",
+      "Ryzen 5 9600X 样本，Wikimedia Commons CC0。同代 I/O 芯粒显微对照。"
+    ]
+  ],
+  "keywords": [
+    "Ryzen 7 9800X3D"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "assembly": {
+    "id": "cpu",
+    "sku": "Ryzen 7 9800X3D",
+    "category": "cpu",
+    "rev": "2.0.0",
+    "hash": "v-009bf15a3f524c",
+    "scope": "以 Coolaler 的 CF 2428PGY 评测样片重绘顶盖。原价屋左侧背照和两张 AM5 商品照用于触盘配准，Thermal Grizzly 同型号去盖照用于表面贴装与晶体位置。右下计算芯粒与 64 MB 下置缓存分层展示，左下留空。公开剖面只约束厚度量级，约 5.78 mm 的包络、底腔、粘接胶、钎焊层、凸点与底填均含推断。显微原片来自同代 9600X，缓存层使用结构示意。",
+    "width": 40,
+    "height": 40,
+    "depth": 5.776,
+    "missing": [],
+    "dies": [],
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate"
+      },
+      {
+        "id": "fiducials",
+        "part": "fiducials"
+      },
+      {
+        "id": "lands",
+        "part": "lands"
+      },
+      {
+        "id": "north-l",
+        "part": "north-l"
+      },
+      {
+        "id": "south-l",
+        "part": "south-l"
+      },
+      {
+        "id": "flank-l",
+        "part": "flank-l"
+      },
+      {
+        "id": "north-r",
+        "part": "north-r"
+      },
+      {
+        "id": "south-r",
+        "part": "south-r"
+      },
+      {
+        "id": "flank-r",
+        "part": "flank-r"
+      },
+      {
+        "id": "gasket",
+        "part": "gasket"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs"
+      },
+      {
+        "id": "joint-io",
+        "part": "joint-io"
+      },
+      {
+        "id": "iod",
+        "part": "iod"
+      },
+      {
+        "id": "tim-io",
+        "part": "tim-io"
+      },
+      {
+        "id": "joint-cpu",
+        "part": "joint-cpu"
+      },
+      {
+        "id": "sram",
+        "part": "sram"
+      },
+      {
+        "id": "hybrid",
+        "part": "hybrid"
+      },
+      {
+        "id": "ccd",
+        "part": "ccd"
+      },
+      {
+        "id": "tim-cpu",
+        "part": "tim-cpu"
+      }
+    ]
+  }
+}

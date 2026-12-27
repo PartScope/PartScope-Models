@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "epyc-9996",
+  "version": "1.1.2",
+  "name": "AMD EPYC 9996",
+  "brand": "AMD",
+  "category": "cpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "9129f82e852c1fc0be6359979dbda65d0d13437de4a345fd6e76c9943b733cf7",
+    "cover.webp": "58db84cb6b89b66d1460816b89427eaebc675eecc7dc6c470b5417f427ddb09c",
+    "credits.json": "ebec937881772d5e4dcd53923aa96ff075789f578697f2dbb902d08a412dfe81",
+    "fit.glb.br": "895ee1d92bd91cd5f2f503a112a74a9fee3966456e099bddff8bf829c06cef59",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "f57bd9e2d764cd8e42c781c3d6d61cf11639e0f5d802d793324c775955406e9d",
+    "product.glb.br": "f3c933dc066ea79e65bc1152846c90d715dd78b0b1e771435acd089986605511",
+    "product.json": "88fee93d6bef1f81fda88da73420294be5e91bfba25ce62b6d14b6ec727835e3",
+    "sources.json": "74d00200db9982e6b59c9160d894c365b6c9f6aa6690cea21a5736cfa93d0a88",
+    "viewer.json": "42e3120b013318bab8ce446ab43e5fc0d3a719bde8c802929ba383e8071e097b"
+  }
+}

@@ -1,0 +1,1787 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "marks"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "rim-discs"
+      },
+      {
+        "id": "upper-lsc"
+      },
+      {
+        "id": "middle-lsc"
+      },
+      {
+        "id": "lower-lsc"
+      },
+      {
+        "id": "edge-left"
+      },
+      {
+        "id": "edge-right"
+      },
+      {
+        "id": "fanout"
+      },
+      {
+        "id": "bond"
+      },
+      {
+        "id": "base"
+      },
+      {
+        "id": "bumps"
+      },
+      {
+        "id": "compute"
+      },
+      {
+        "id": "io"
+      },
+      {
+        "id": "soc"
+      },
+      {
+        "id": "graphics"
+      },
+      {
+        "id": "north-fill"
+      },
+      {
+        "id": "south-fill"
+      },
+      {
+        "id": "tim"
+      },
+      {
+        "id": "seal"
+      },
+      {
+        "id": "ihs"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "marks": {
+        "main": {
+          "view": "detail",
+          "target": "marks",
+          "frame": [
+            "marks"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rim-discs": {
+        "main": {
+          "view": "detail",
+          "target": "rim-discs",
+          "frame": [
+            "rim-discs"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "upper-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "upper-lsc",
+          "frame": [
+            "upper-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "middle-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "middle-lsc",
+          "frame": [
+            "middle-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "lower-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "lower-lsc",
+          "frame": [
+            "lower-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "edge-left": {
+        "main": {
+          "view": "detail",
+          "target": "edge-left",
+          "frame": [
+            "edge-left"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "edge-right": {
+        "main": {
+          "view": "detail",
+          "target": "edge-right",
+          "frame": [
+            "edge-right"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "fanout": {
+        "main": {
+          "view": "detail",
+          "target": "fanout",
+          "frame": [
+            "fanout"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "bond": {
+        "main": {
+          "view": "detail",
+          "target": "bond",
+          "frame": [
+            "bond"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill",
+            "bumps",
+            "base"
+          ],
+          "lit": []
+        }
+      },
+      "base": {
+        "main": {
+          "view": "detail",
+          "target": "base",
+          "frame": [
+            "base"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill",
+            "bumps"
+          ],
+          "lit": []
+        }
+      },
+      "bumps": {
+        "main": {
+          "view": "detail",
+          "target": "bumps",
+          "frame": [
+            "bumps"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill"
+          ],
+          "lit": []
+        }
+      },
+      "compute": {
+        "main": {
+          "view": "detail",
+          "target": "compute",
+          "frame": [
+            "compute"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "io": {
+        "main": {
+          "view": "detail",
+          "target": "io",
+          "frame": [
+            "io"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "soc": {
+        "main": {
+          "view": "detail",
+          "target": "soc",
+          "frame": [
+            "soc"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "graphics": {
+        "main": {
+          "view": "detail",
+          "target": "graphics",
+          "frame": [
+            "graphics"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "north-fill": {
+        "main": {
+          "view": "detail",
+          "target": "north-fill",
+          "frame": [
+            "north-fill"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "south-fill": {
+        "main": {
+          "view": "detail",
+          "target": "south-fill",
+          "frame": [
+            "south-fill"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "tim": {
+        "main": {
+          "view": "detail",
+          "target": "tim",
+          "frame": [
+            "tim"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "seal": {
+        "main": {
+          "view": "detail",
+          "target": "seal",
+          "frame": [
+            "seal"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            -0.344,
+            0.037,
+            1.134
+          ],
+          "fit": 1.22,
+          "hidden": [],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "marks": "marks",
+      "lands": "lands",
+      "rim-discs": "rim-discs",
+      "upper-lsc": "upper-lsc",
+      "middle-lsc": "middle-lsc",
+      "lower-lsc": "lower-lsc",
+      "edge-left": "edge-left",
+      "edge-right": "edge-right",
+      "fanout": "fanout",
+      "bond": "bond",
+      "base": "base",
+      "bumps": "bumps",
+      "compute": "compute",
+      "io": "io",
+      "soc": "soc",
+      "graphics": "graphics",
+      "north-fill": "north-fill",
+      "south-fill": "south-fill",
+      "tim": "tim",
+      "seal": "seal",
+      "ihs": "ihs"
+    },
+    "markers": [
+      {
+        "part": "upper-lsc",
+        "owner": "upper-lsc",
+        "origin": [
+          20.96,
+          16.4,
+          -2.2905
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "middle-lsc",
+        "owner": "middle-lsc",
+        "origin": [
+          18.969,
+          16.18,
+          -2.4905000000000004
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          18.75,
+          22.2035,
+          2.4905
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.31,
+          0.043,
+          1.24
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.015,
+          -0.039,
+          1
+        ],
+        "hidden": [
+          "ihs",
+          "tim",
+          "seal"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.94,
+          -0.42,
+          0.362
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "双面有机载板",
+      "name": "双面有机载板",
+      "subtitle": "双面有机载板",
+      "title": "双面有机载板",
+      "description": "从热盖上方正读，载板宽 37.5 mm、高 45 mm。上下边靠右各一处定位槽。以两套同版正背实拍标定，切边露出较浅的层压芯。基板厚度与内部层数未实测，按斜照的层次表现。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "marks",
+      "part": "marks",
+      "label": "定位三角和光学基准",
+      "name": "定位三角和光学基准",
+      "subtitle": "定位三角和光学基准",
+      "title": "定位三角和光学基准",
+      "description": "定位角在正面左下，翻看背面时出现在右下。四周标记独立于工作盘，中央无源区的两个对角圆点用于核对翻面方向。左上和热盖的两处矩阵标记直接提取自 L434G632 样本，右侧 03077 仅对应这件样本。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "1,851 枚镀金触盘",
+      "name": "1,851 枚镀金触盘",
+      "subtitle": "1,851 枚镀金触盘",
+      "title": "1,851 枚镀金触盘",
+      "description": "44 列、54 行、0.8 mm 节距。两张同版背照独立校准，工作区均数出 1,851 枚斜圆角触盘和 525 处空位。斜切方向、中心偏置去耦岛与不对称缺位均保留。触盘朝向插座，不含主板侧弹片和电气编号。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "rim-discs",
+      "part": "rim-discs",
+      "label": "侧缘 105 枚圆形金盘",
+      "name": "侧缘 105 枚圆形金盘",
+      "subtitle": "侧缘 105 枚圆形金盘",
+      "title": "侧缘 105 枚圆形金盘",
+      "description": "从背面看，左侧 54 枚、右侧 51 枚，右下为定位角留空。两侧圆盘与内部 1,851 枚斜盘分组，两张背照相符。没有依据标定这些圆盘的电气用途。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "upper-lsc",
+      "part": "upper-lsc",
+      "label": "背面上部 · 密集小件",
+      "name": "背面上部 · 密集小件",
+      "subtitle": "背面上部 · 密集小件",
+      "title": "背面上部 · 密集小件",
+      "description": "两套 225F 实拍可区分本组 71 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "middle-lsc",
+      "part": "middle-lsc",
+      "label": "背面上部 · 大型去耦件",
+      "name": "背面上部 · 大型去耦件",
+      "subtitle": "背面上部 · 大型去耦件",
+      "title": "背面上部 · 大型去耦件",
+      "description": "两套 225F 实拍可区分本组 17 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "lower-lsc",
+      "part": "lower-lsc",
+      "label": "背面下部 · 错列去耦件",
+      "name": "背面下部 · 错列去耦件",
+      "subtitle": "背面下部 · 错列去耦件",
+      "title": "背面下部 · 错列去耦件",
+      "description": "两套 225F 实拍可区分本组 32 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-left",
+      "part": "edge-left",
+      "label": "正面左侧 · 三组边缘电容",
+      "name": "正面左侧 · 三组边缘电容",
+      "subtitle": "正面左侧 · 三组边缘电容",
+      "title": "正面左侧 · 三组边缘电容",
+      "description": "两套 225F 实拍可区分本组 10 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-right",
+      "part": "edge-right",
+      "label": "正面右下 · 一对边缘电容",
+      "name": "正面右下 · 一对边缘电容",
+      "subtitle": "正面右下 · 一对边缘电容",
+      "title": "正面右下 · 一对边缘电容",
+      "description": "两套 225F 实拍可区分本组 2 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "fanout",
+      "part": "fanout",
+      "label": "阻焊层下的扇出线带",
+      "name": "阻焊层下的扇出线带",
+      "subtitle": "阻焊层下的扇出线带",
+      "title": "阻焊层下的扇出线带",
+      "description": "两张正面实拍可见的边缘斜线带与同代 B0 参考照片对应。开盖区的走线节距和过孔分布仅表示表层工艺，不表示已知的信号路径。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "surface"
+    },
+    {
+      "id": "bond",
+      "part": "bond",
+      "label": "封装焊合与底填",
+      "name": "封装焊合与底填",
+      "subtitle": "封装焊合与底填",
+      "title": "封装焊合与底填",
+      "description": "基础片倒装至有机基板，焊合层周围用树脂底填包覆。外圈焊点为工艺剖面示意，节距和数量不代表实际网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "base",
+      "part": "base",
+      "label": "Foveros 基础芯粒",
+      "name": "Foveros 基础芯粒",
+      "subtitle": "Foveros 基础芯粒",
+      "title": "Foveros 基础芯粒",
+      "description": "承托上层计算、SoC、I/O 和独立硅块，细间距互连在此扇出并向下到达封装基板。结构依据 Intel 832586 和同封装开盖对照，厚度及局部金属层按比例复原。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "bumps",
+      "part": "bumps",
+      "label": "片间微凸点与底填",
+      "name": "片间微凸点与底填",
+      "subtitle": "片间微凸点与底填",
+      "title": "片间微凸点与底填",
+      "description": "分区覆盖各个芯粒的倒装接触面。只表示 Foveros 的接合位置与堆叠关系，局部微凸点放大展示。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "compute",
+      "part": "compute",
+      "label": "计算芯粒 · 6P + 4E",
+      "name": "计算芯粒 · 6P + 4E",
+      "subtitle": "计算芯粒 · 6P + 4E",
+      "title": "计算芯粒 · 6P + 4E",
+      "description": "本样本 SRQD2 使用 B0 大计算芯粒。8P + 16E 是母片规格，225F 启用 6 个 Lion Cove 性能核和 4 个 Skymont 能效核，10 线程，共 22 MB L2 和 20 MB 共享三级缓存。计算芯粒由台积电 N3B 制造。未取得具体熔断位置。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "io",
+      "part": "io",
+      "label": "I/O 芯粒",
+      "name": "I/O 芯粒",
+      "subtitle": "I/O 芯粒",
+      "title": "I/O 芯粒",
+      "description": "同代 B0 样本中位于计算片左侧、上填充片下方，承载部分外部高速接口与收发器。225F 对外合计最多 24 条 PCIe 通道，具体通道分配取决于主板。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "soc",
+      "part": "soc",
+      "label": "SoC 芯粒",
+      "name": "SoC 芯粒",
+      "subtitle": "SoC 芯粒",
+      "title": "SoC 芯粒",
+      "description": "负责内存控制、片间互连和平台服务。Intel AI Boost NPU 峰值为 13 TOPS。物理边界、片区方向参照同为 B0 的 285K 显微对照。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "graphics",
+      "part": "graphics",
+      "label": "图形区 · F 型号停用",
+      "name": "图形区 · F 型号停用",
+      "subtitle": "图形区 · F 型号停用",
+      "title": "图形区 · F 型号停用",
+      "description": "Intel 的 225F 规格为 0 个可用 Xe 核心、0 路显示，没有核显输出。按同代 B0 封装保留这块占位硅体。未取得 225F 的去层照片，不能判定该区域是否保留完整图形电路。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "north-fill",
+      "part": "north-fill",
+      "label": "上缘填充硅片",
+      "name": "上缘填充硅片",
+      "subtitle": "上缘填充硅片",
+      "title": "上缘填充硅片",
+      "description": "同布局开盖照显示 I/O 芯粒上方有一块独立的填充片。该硅体补齐相邻芯粒的高度，便于共同接触热盖。未向它分配计算功能。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "south-fill",
+      "part": "south-fill",
+      "label": "底角填充硅片",
+      "name": "底角填充硅片",
+      "subtitle": "底角填充硅片",
+      "title": "底角填充硅片",
+      "description": "由同代显微对照右下窄片判断。用于保持外形与热接触面连续，未知的内部细节不做标记。 投影参考同母片样本，厚度为层序估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "tim",
+      "part": "tim",
+      "label": "热盖下的导热界面",
+      "name": "热盖下的导热界面",
+      "subtitle": "热盖下的导热界面",
+      "title": "热盖下的导热界面",
+      "description": "覆盖各片背面，通向热盖底腔。面积按同代开盖对照限制在硅面范围。材质、厚度和分片间隙为工程估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "seal",
+      "part": "seal",
+      "label": "热盖周边胶层",
+      "name": "热盖周边胶层",
+      "subtitle": "热盖周边胶层",
+      "title": "热盖周边胶层",
+      "description": "按同代开盖照的胶迹沿长边与短边铺设，保留排气断口。侧边载板和贴片件不封死。胶型、胶宽和实际厚度未测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "gasket"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "镀镍铜热扩散盖",
+      "name": "镀镍铜热扩散盖",
+      "subtitle": "镀镍铜热扩散盖",
+      "title": "镀镍铜热扩散盖",
+      "description": "铭文来自 SRQD2 / B0 盒装 225F。上缘双框、型号和左下定位三角按实物重排。L434G632 为所示样本的批次。短边与正面下缘一侧有斜切角，双侧耳用于扣具施力。盖腔、足高与曲率按同代开盖及侧照推定，工作面距金盘 4.464 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ihs"
+    }
+  ],
+  "data": {
+    "id": "core-ultra-5-225f",
+    "hash": "v-ca72315dea4848",
+    "assetId": "v-ca72315dea4848",
+    "dimensions": {
+      "width": 37.5,
+      "height": 45,
+      "depth": 4.981
+    },
+    "triangles": 597210,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "双面有机载板",
+        "label": "双面有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "从热盖上方正读，载板宽 37.5 mm、高 45 mm。上下边靠右各一处定位槽。以两套同版正背实拍标定，切边露出较浅的层压芯。基板厚度与内部层数未实测，按斜照的层次表现。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.3645
+        ],
+        "size": [
+          37.5,
+          45,
+          1.17
+        ]
+      },
+      {
+        "id": "marks",
+        "name": "定位三角和光学基准",
+        "label": "定位三角和光学基准",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "定位角在正面左下，翻看背面时出现在右下。四周标记独立于工作盘，中央无源区的两个对角圆点用于核对翻面方向。左上和热盖的两处矩阵标记直接提取自 L434G632 样本，右侧 03077 仅对应这件样本。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.665,
+          22.5995,
+          -1.3655
+        ],
+        "size": [
+          36.64,
+          44.061,
+          1.21
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "1,851 枚镀金触盘",
+        "label": "1,851 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "44 列、54 行、0.8 mm 节距。两张同版背照独立校准，工作区均数出 1,851 枚斜圆角触盘和 525 处空位。斜切方向、中心偏置去耦岛与不对称缺位均保留。触盘朝向插座，不含主板侧弹片和电气编号。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.9675
+        ],
+        "size": [
+          35.08512,
+          43.08,
+          0.036
+        ]
+      },
+      {
+        "id": "rim-discs",
+        "name": "侧缘 105 枚圆形金盘",
+        "label": "侧缘 105 枚圆形金盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "从背面看，左侧 54 枚、右侧 51 枚，右下为定位角留空。两侧圆盘与内部 1,851 枚斜盘分组，两张背照相符。没有依据标定这些圆盘的电气用途。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.9675
+        ],
+        "size": [
+          36.57,
+          42.96134,
+          0.036
+        ]
+      },
+      {
+        "id": "upper-lsc",
+        "name": "背面上部 · 密集小件",
+        "label": "背面上部 · 密集小件",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "两套 225F 实拍可区分本组 71 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          20.96,
+          16.4,
+          -2.12
+        ],
+        "size": [
+          7.479,
+          11.216,
+          0.341
+        ]
+      },
+      {
+        "id": "middle-lsc",
+        "name": "背面上部 · 大型去耦件",
+        "label": "背面上部 · 大型去耦件",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "两套 225F 实拍可区分本组 17 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.969,
+          16.18,
+          -2.22
+        ],
+        "size": [
+          8.827,
+          10.705,
+          0.541
+        ]
+      },
+      {
+        "id": "lower-lsc",
+        "name": "背面下部 · 错列去耦件",
+        "label": "背面下部 · 错列去耦件",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "两套 225F 实拍可区分本组 32 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          19.33225,
+          27.95925,
+          -2.22
+        ],
+        "size": [
+          10.2605,
+          10.9775,
+          0.541
+        ]
+      },
+      {
+        "id": "edge-left",
+        "name": "正面左侧 · 三组边缘电容",
+        "label": "正面左侧 · 三组边缘电容",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "两套 225F 实拍可区分本组 10 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "explode": [
+          0,
+          0,
+          3.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          1.91,
+          24.655,
+          -0.479
+        ],
+        "size": [
+          1.311,
+          33.192,
+          0.601
+        ]
+      },
+      {
+        "id": "edge-right",
+        "name": "正面右下 · 一对边缘电容",
+        "label": "正面右下 · 一对边缘电容",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "两套 225F 实拍可区分本组 2 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "explode": [
+          0,
+          0,
+          3.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          35.47,
+          40.095,
+          -0.529
+        ],
+        "size": [
+          1.102,
+          1.372,
+          0.501
+        ]
+      },
+      {
+        "id": "fanout",
+        "name": "阻焊层下的扇出线带",
+        "label": "阻焊层下的扇出线带",
+        "kind": "surface",
+        "grade": "inferred",
+        "detail": "两张正面实拍可见的边缘斜线带与同代 B0 参考照片对应。开盖区的走线节距和过孔分布仅表示表层工艺，不表示已知的信号路径。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.82136,
+          23.30579,
+          -1.3635
+        ],
+        "size": [
+          35.86372,
+          39.84161,
+          1.182
+        ]
+      },
+      {
+        "id": "bond",
+        "name": "封装焊合与底填",
+        "label": "封装焊合与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "基础片倒装至有机基板，焊合层周围用树脂底填包覆。外圈焊点为工艺剖面示意，节距和数量不代表实际网络。",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.51,
+          21.55,
+          -0.6645
+        ],
+        "size": [
+          13.164,
+          26.71,
+          0.23
+        ]
+      },
+      {
+        "id": "base",
+        "name": "Foveros 基础芯粒",
+        "label": "Foveros 基础芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "承托上层计算、SoC、I/O 和独立硅块，细间距互连在此扇出并向下到达封装基板。结构依据 Intel 832586 和同封装开盖对照，厚度及局部金属层按比例复原。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.51,
+          21.553,
+          -0.5395
+        ],
+        "size": [
+          11.69,
+          25.336,
+          0.21
+        ]
+      },
+      {
+        "id": "bumps",
+        "name": "片间微凸点与底填",
+        "label": "片间微凸点与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "分区覆盖各个芯粒的倒装接触面。只表示 Foveros 的接合位置与堆叠关系，局部微凸点放大展示。",
+        "explode": [
+          0,
+          0,
+          7.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.519,
+          21.556,
+          -0.409
+        ],
+        "size": [
+          11.298,
+          24.976,
+          0.051
+        ]
+      },
+      {
+        "id": "compute",
+        "name": "计算芯粒 · 6P + 4E",
+        "label": "计算芯粒 · 6P + 4E",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "本样本 SRQD2 使用 B0 大计算芯粒。8P + 16E 是母片规格，225F 启用 6 个 Lion Cove 性能核和 4 个 Skymont 能效核，10 线程，共 22 MB L2 和 20 MB 共享三级缓存。计算芯粒由台积电 N3B 制造。未取得具体熔断位置。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          20.861,
+          16.285,
+          -0.099
+        ],
+        "size": [
+          7.682,
+          14.52,
+          0.569
+        ]
+      },
+      {
+        "id": "io",
+        "name": "I/O 芯粒",
+        "label": "I/O 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "同代 B0 样本中位于计算片左侧、上填充片下方，承载部分外部高速接口与收发器。225F 对外合计最多 24 条 PCIe 通道，具体通道分配取决于主板。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          15.4
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          15.42,
+          19.2175,
+          -0.099
+        ],
+        "size": [
+          3.056,
+          8.655,
+          0.569
+        ]
+      },
+      {
+        "id": "soc",
+        "name": "SoC 芯粒",
+        "label": "SoC 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "负责内存控制、片间互连和平台服务。Intel AI Boost NPU 峰值为 13 TOPS。物理边界、片区方向参照同为 B0 的 285K 显微对照。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.297,
+          27.608,
+          -0.099
+        ],
+        "size": [
+          10.81,
+          7.98,
+          0.569
+        ]
+      },
+      {
+        "id": "graphics",
+        "name": "图形区 · F 型号停用",
+        "label": "图形区 · F 型号停用",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "Intel 的 225F 规格为 0 个可用 Xe 核心、0 路显示，没有核显输出。按同代 B0 封装保留这块占位硅体。未取得 225F 的去层照片，不能判定该区域是否保留完整图形电路。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          10.9
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.89,
+          32.88,
+          -0.099
+        ],
+        "size": [
+          10.228,
+          2.414,
+          0.569
+        ]
+      },
+      {
+        "id": "north-fill",
+        "name": "上缘填充硅片",
+        "label": "上缘填充硅片",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "同布局开盖照显示 I/O 芯粒上方有一块独立的填充片。该硅体补齐相邻芯粒的高度，便于共同接触热盖。未向它分配计算功能。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          15.362,
+          11.922,
+          -0.099
+        ],
+        "size": [
+          3.172,
+          5.794,
+          0.569
+        ]
+      },
+      {
+        "id": "south-fill",
+        "name": "底角填充硅片",
+        "label": "底角填充硅片",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "由同代显微对照右下窄片判断。用于保持外形与热接触面连续，未知的内部细节不做标记。 投影参考同母片样本，厚度为层序估计。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          24.669,
+          32.88,
+          -0.099
+        ],
+        "size": [
+          1.186,
+          2.414,
+          0.569
+        ]
+      },
+      {
+        "id": "tim",
+        "name": "热盖下的导热界面",
+        "label": "热盖下的导热界面",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "覆盖各片背面，通向热盖底腔。面积按同代开盖对照限制在硅面范围。材质、厚度和分片间隙为工程估计。",
+        "explode": [
+          0,
+          0,
+          23.5
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.519,
+          21.556,
+          0.277
+        ],
+        "size": [
+          11.376,
+          24.952,
+          0.183
+        ]
+      },
+      {
+        "id": "seal",
+        "name": "热盖周边胶层",
+        "label": "热盖周边胶层",
+        "kind": "gasket",
+        "grade": "inferred",
+        "detail": "按同代开盖照的胶迹沿长边与短边铺设，保留排气断口。侧边载板和贴片件不封死。胶型、胶宽和实际厚度未测。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.74825,
+          22.1915,
+          -0.703
+        ],
+        "size": [
+          29.7875,
+          40.899,
+          0.153
+        ]
+      },
+      {
+        "id": "ihs",
+        "name": "镀镍铜热扩散盖",
+        "label": "镀镍铜热扩散盖",
+        "kind": "ihs",
+        "grade": "observed",
+        "detail": "铭文来自 SRQD2 / B0 盒装 225F。上缘双框、型号和左下定位三角按实物重排。L434G632 为所示样本的批次。短边与正面下缘一侧有斜切角，双侧耳用于扣具施力。盖腔、足高与曲率按同代开盖及侧照推定，工作面距金盘 4.464 mm。",
+        "explode": [
+          0,
+          0,
+          32
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.2035,
+          0.932
+        ],
+        "size": [
+          35.938,
+          41.867,
+          3.117
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cpu",
+      "scopeNote": "盒装 225F，SRQD2 / B0，铭文与矩阵标记仅对应 ExtremeComp 所示 L434G632 样本。另有 SRVF9 / A0 盒装版本。两组同型号照片用于定位、计盘和去耦分组。工作盘 1,851 枚，外缘另有 105 枚圆盘。B0 样本启用 6P + 4E，没有核显输出。未获 225F 同版开盖和去层实拍，按同代 B0 大片的 285K 对照布置，封装内厚度、热盖底腔、互连与图形位置为估计，屏蔽坐标未知。",
+      "hide": [
+        "ihs",
+        "tim",
+        "seal"
+      ],
+      "port": [
+        0.03,
+        -1,
+        0.142
+      ],
+      "focus": [
+        "middle-lsc",
+        "upper-lsc"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "core-ultra-5-225f",
+    "sku": "Core Ultra 5 225F",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-ca72315dea4848",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "双面有机载板",
+        "name": "双面有机载板",
+        "subtitle": "双面有机载板",
+        "title": "双面有机载板",
+        "description": "从热盖上方正读，载板宽 37.5 mm、高 45 mm。上下边靠右各一处定位槽。以两套同版正背实拍标定，切边露出较浅的层压芯。基板厚度与内部层数未实测，按斜照的层次表现。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "marks",
+        "part": "marks",
+        "label": "定位三角和光学基准",
+        "name": "定位三角和光学基准",
+        "subtitle": "定位三角和光学基准",
+        "title": "定位三角和光学基准",
+        "description": "定位角在正面左下，翻看背面时出现在右下。四周标记独立于工作盘，中央无源区的两个对角圆点用于核对翻面方向。左上和热盖的两处矩阵标记直接提取自 L434G632 样本，右侧 03077 仅对应这件样本。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "1,851 枚镀金触盘",
+        "name": "1,851 枚镀金触盘",
+        "subtitle": "1,851 枚镀金触盘",
+        "title": "1,851 枚镀金触盘",
+        "description": "44 列、54 行、0.8 mm 节距。两张同版背照独立校准，工作区均数出 1,851 枚斜圆角触盘和 525 处空位。斜切方向、中心偏置去耦岛与不对称缺位均保留。触盘朝向插座，不含主板侧弹片和电气编号。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "rim-discs",
+        "part": "rim-discs",
+        "label": "侧缘 105 枚圆形金盘",
+        "name": "侧缘 105 枚圆形金盘",
+        "subtitle": "侧缘 105 枚圆形金盘",
+        "title": "侧缘 105 枚圆形金盘",
+        "description": "从背面看，左侧 54 枚、右侧 51 枚，右下为定位角留空。两侧圆盘与内部 1,851 枚斜盘分组，两张背照相符。没有依据标定这些圆盘的电气用途。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "upper-lsc",
+        "part": "upper-lsc",
+        "label": "背面上部 · 密集小件",
+        "name": "背面上部 · 密集小件",
+        "subtitle": "背面上部 · 密集小件",
+        "title": "背面上部 · 密集小件",
+        "description": "两套 225F 实拍可区分本组 71 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "middle-lsc",
+        "part": "middle-lsc",
+        "label": "背面上部 · 大型去耦件",
+        "name": "背面上部 · 大型去耦件",
+        "subtitle": "背面上部 · 大型去耦件",
+        "title": "背面上部 · 大型去耦件",
+        "description": "两套 225F 实拍可区分本组 17 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "lower-lsc",
+        "part": "lower-lsc",
+        "label": "背面下部 · 错列去耦件",
+        "name": "背面下部 · 错列去耦件",
+        "subtitle": "背面下部 · 错列去耦件",
+        "title": "背面下部 · 错列去耦件",
+        "description": "两套 225F 实拍可区分本组 32 处。由两张背面照片独立配准，横、竖向元件与空位分开。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-left",
+        "part": "edge-left",
+        "label": "正面左侧 · 三组边缘电容",
+        "name": "正面左侧 · 三组边缘电容",
+        "subtitle": "正面左侧 · 三组边缘电容",
+        "title": "正面左侧 · 三组边缘电容",
+        "description": "两套 225F 实拍可区分本组 10 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-right",
+        "part": "edge-right",
+        "label": "正面右下 · 一对边缘电容",
+        "name": "正面右下 · 一对边缘电容",
+        "subtitle": "正面右下 · 一对边缘电容",
+        "title": "正面右下 · 一对边缘电容",
+        "description": "两套 225F 实拍可区分本组 2 处。与同侧的热盖轮廓保持间隙，端帽和两个回流焊点单独表现。用标准片容外形比照实物投影调整尺寸。精确器件类型、料号和容值未取得。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "fanout",
+        "part": "fanout",
+        "label": "阻焊层下的扇出线带",
+        "name": "阻焊层下的扇出线带",
+        "subtitle": "阻焊层下的扇出线带",
+        "title": "阻焊层下的扇出线带",
+        "description": "两张正面实拍可见的边缘斜线带与同代 B0 参考照片对应。开盖区的走线节距和过孔分布仅表示表层工艺，不表示已知的信号路径。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "surface"
+      },
+      {
+        "id": "bond",
+        "part": "bond",
+        "label": "封装焊合与底填",
+        "name": "封装焊合与底填",
+        "subtitle": "封装焊合与底填",
+        "title": "封装焊合与底填",
+        "description": "基础片倒装至有机基板，焊合层周围用树脂底填包覆。外圈焊点为工艺剖面示意，节距和数量不代表实际网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "base",
+        "part": "base",
+        "label": "Foveros 基础芯粒",
+        "name": "Foveros 基础芯粒",
+        "subtitle": "Foveros 基础芯粒",
+        "title": "Foveros 基础芯粒",
+        "description": "承托上层计算、SoC、I/O 和独立硅块，细间距互连在此扇出并向下到达封装基板。结构依据 Intel 832586 和同封装开盖对照，厚度及局部金属层按比例复原。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "bumps",
+        "part": "bumps",
+        "label": "片间微凸点与底填",
+        "name": "片间微凸点与底填",
+        "subtitle": "片间微凸点与底填",
+        "title": "片间微凸点与底填",
+        "description": "分区覆盖各个芯粒的倒装接触面。只表示 Foveros 的接合位置与堆叠关系，局部微凸点放大展示。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "compute",
+        "part": "compute",
+        "label": "计算芯粒 · 6P + 4E",
+        "name": "计算芯粒 · 6P + 4E",
+        "subtitle": "计算芯粒 · 6P + 4E",
+        "title": "计算芯粒 · 6P + 4E",
+        "description": "本样本 SRQD2 使用 B0 大计算芯粒。8P + 16E 是母片规格，225F 启用 6 个 Lion Cove 性能核和 4 个 Skymont 能效核，10 线程，共 22 MB L2 和 20 MB 共享三级缓存。计算芯粒由台积电 N3B 制造。未取得具体熔断位置。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "io",
+        "part": "io",
+        "label": "I/O 芯粒",
+        "name": "I/O 芯粒",
+        "subtitle": "I/O 芯粒",
+        "title": "I/O 芯粒",
+        "description": "同代 B0 样本中位于计算片左侧、上填充片下方，承载部分外部高速接口与收发器。225F 对外合计最多 24 条 PCIe 通道，具体通道分配取决于主板。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "soc",
+        "part": "soc",
+        "label": "SoC 芯粒",
+        "name": "SoC 芯粒",
+        "subtitle": "SoC 芯粒",
+        "title": "SoC 芯粒",
+        "description": "负责内存控制、片间互连和平台服务。Intel AI Boost NPU 峰值为 13 TOPS。物理边界、片区方向参照同为 B0 的 285K 显微对照。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "graphics",
+        "part": "graphics",
+        "label": "图形区 · F 型号停用",
+        "name": "图形区 · F 型号停用",
+        "subtitle": "图形区 · F 型号停用",
+        "title": "图形区 · F 型号停用",
+        "description": "Intel 的 225F 规格为 0 个可用 Xe 核心、0 路显示，没有核显输出。按同代 B0 封装保留这块占位硅体。未取得 225F 的去层照片，不能判定该区域是否保留完整图形电路。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "north-fill",
+        "part": "north-fill",
+        "label": "上缘填充硅片",
+        "name": "上缘填充硅片",
+        "subtitle": "上缘填充硅片",
+        "title": "上缘填充硅片",
+        "description": "同布局开盖照显示 I/O 芯粒上方有一块独立的填充片。该硅体补齐相邻芯粒的高度，便于共同接触热盖。未向它分配计算功能。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "south-fill",
+        "part": "south-fill",
+        "label": "底角填充硅片",
+        "name": "底角填充硅片",
+        "subtitle": "底角填充硅片",
+        "title": "底角填充硅片",
+        "description": "由同代显微对照右下窄片判断。用于保持外形与热接触面连续，未知的内部细节不做标记。 投影参考同母片样本，厚度为层序估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "tim",
+        "part": "tim",
+        "label": "热盖下的导热界面",
+        "name": "热盖下的导热界面",
+        "subtitle": "热盖下的导热界面",
+        "title": "热盖下的导热界面",
+        "description": "覆盖各片背面，通向热盖底腔。面积按同代开盖对照限制在硅面范围。材质、厚度和分片间隙为工程估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "seal",
+        "part": "seal",
+        "label": "热盖周边胶层",
+        "name": "热盖周边胶层",
+        "subtitle": "热盖周边胶层",
+        "title": "热盖周边胶层",
+        "description": "按同代开盖照的胶迹沿长边与短边铺设，保留排气断口。侧边载板和贴片件不封死。胶型、胶宽和实际厚度未测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "gasket"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "镀镍铜热扩散盖",
+        "name": "镀镍铜热扩散盖",
+        "subtitle": "镀镍铜热扩散盖",
+        "title": "镀镍铜热扩散盖",
+        "description": "铭文来自 SRQD2 / B0 盒装 225F。上缘双框、型号和左下定位三角按实物重排。L434G632 为所示样本的批次。短边与正面下缘一侧有斜切角，双侧耳用于扣具施力。盖腔、足高与曲率按同代开盖及侧照推定，工作面距金盘 4.464 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ihs"
+      }
+    ],
+    "scope": "盒装 225F，SRQD2 / B0，铭文与矩阵标记仅对应 ExtremeComp 所示 L434G632 样本。另有 SRVF9 / A0 盒装版本。两组同型号照片用于定位、计盘和去耦分组。工作盘 1,851 枚，外缘另有 105 枚圆盘。B0 样本启用 6P + 4E，没有核显输出。未获 225F 同版开盖和去层实拍，按同代 B0 大片的 285K 对照布置，封装内厚度、热盖底腔、互连与图形位置为估计，屏蔽坐标未知。",
+    "width": 37.5,
+    "height": 45,
+    "depth": 4.981,
+    "missing": [],
+    "dies": []
+  }
+}

@@ -1,0 +1,2450 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "alignment"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "island"
+      },
+      {
+        "id": "island-marks"
+      },
+      {
+        "id": "caps-n"
+      },
+      {
+        "id": "caps-s"
+      },
+      {
+        "id": "caps-w"
+      },
+      {
+        "id": "caps-e"
+      },
+      {
+        "id": "c4"
+      },
+      {
+        "id": "rdl"
+      },
+      {
+        "id": "efb-east"
+      },
+      {
+        "id": "efb-west"
+      },
+      {
+        "id": "fabric"
+      },
+      {
+        "id": "attach"
+      },
+      {
+        "id": "ccd-1"
+      },
+      {
+        "id": "ccd-2"
+      },
+      {
+        "id": "ccd-3"
+      },
+      {
+        "id": "ccd-4"
+      },
+      {
+        "id": "ccd-5"
+      },
+      {
+        "id": "ccd-6"
+      },
+      {
+        "id": "ccd-7"
+      },
+      {
+        "id": "ccd-8"
+      },
+      {
+        "id": "iod-a"
+      },
+      {
+        "id": "iod-b"
+      },
+      {
+        "id": "edge-s"
+      },
+      {
+        "id": "edge-n"
+      },
+      {
+        "id": "tim"
+      },
+      {
+        "id": "seal"
+      },
+      {
+        "id": "ihs"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach",
+            "efb-east",
+            "efb-west",
+            "fabric",
+            "rdl",
+            "c4",
+            "caps-n",
+            "caps-s",
+            "caps-w",
+            "caps-e"
+          ],
+          "lit": []
+        }
+      },
+      "alignment": {
+        "main": {
+          "view": "detail",
+          "target": "alignment",
+          "frame": [
+            "alignment"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.093,
+            -0.17,
+            -1
+          ],
+          "fit": 1.41,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "island": {
+        "main": {
+          "view": "detail",
+          "target": "island",
+          "frame": [
+            "island"
+          ],
+          "direction": [
+            0.093,
+            -0.17,
+            -1
+          ],
+          "fit": 1.75,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "island-marks": {
+        "main": {
+          "view": "detail",
+          "target": "island-marks",
+          "frame": [
+            "island-marks"
+          ],
+          "direction": [
+            0.093,
+            -0.17,
+            -1
+          ],
+          "fit": 1.41,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "caps-n": {
+        "main": {
+          "view": "detail",
+          "target": "caps-n",
+          "frame": [
+            "caps-n"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "caps-s": {
+        "main": {
+          "view": "detail",
+          "target": "caps-s",
+          "frame": [
+            "caps-s"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "caps-w": {
+        "main": {
+          "view": "detail",
+          "target": "caps-w",
+          "frame": [
+            "caps-w"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "caps-e": {
+        "main": {
+          "view": "detail",
+          "target": "caps-e",
+          "frame": [
+            "caps-e"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "c4": {
+        "main": {
+          "view": "detail",
+          "target": "c4",
+          "frame": [
+            "c4"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach",
+            "efb-east",
+            "efb-west",
+            "fabric",
+            "rdl"
+          ],
+          "lit": []
+        }
+      },
+      "rdl": {
+        "main": {
+          "view": "detail",
+          "target": "rdl",
+          "frame": [
+            "rdl"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach",
+            "efb-east",
+            "efb-west",
+            "fabric"
+          ],
+          "lit": []
+        }
+      },
+      "efb-east": {
+        "main": {
+          "view": "detail",
+          "target": "efb-east",
+          "frame": [
+            "efb-east"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach"
+          ],
+          "lit": []
+        }
+      },
+      "efb-west": {
+        "main": {
+          "view": "detail",
+          "target": "efb-west",
+          "frame": [
+            "efb-west"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach"
+          ],
+          "lit": []
+        }
+      },
+      "fabric": {
+        "main": {
+          "view": "detail",
+          "target": "fabric",
+          "frame": [
+            "fabric"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s",
+            "attach"
+          ],
+          "lit": []
+        }
+      },
+      "attach": {
+        "main": {
+          "view": "detail",
+          "target": "attach",
+          "frame": [
+            "attach"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim",
+            "ccd-1",
+            "ccd-2",
+            "ccd-3",
+            "ccd-4",
+            "ccd-5",
+            "ccd-6",
+            "ccd-7",
+            "ccd-8",
+            "iod-a",
+            "iod-b",
+            "edge-n",
+            "edge-s"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-1": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-1",
+          "frame": [
+            "ccd-1"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-2": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-2",
+          "frame": [
+            "ccd-2"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-3": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-3",
+          "frame": [
+            "ccd-3"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-4": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-4",
+          "frame": [
+            "ccd-4"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-5": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-5",
+          "frame": [
+            "ccd-5"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-6": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-6",
+          "frame": [
+            "ccd-6"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-7": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-7",
+          "frame": [
+            "ccd-7"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-8": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-8",
+          "frame": [
+            "ccd-8"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "iod-a": {
+        "main": {
+          "view": "detail",
+          "target": "iod-a",
+          "frame": [
+            "iod-a"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "iod-b": {
+        "main": {
+          "view": "detail",
+          "target": "iod-b",
+          "frame": [
+            "iod-b"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "edge-s": {
+        "main": {
+          "view": "detail",
+          "target": "edge-s",
+          "frame": [
+            "edge-s"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "edge-n": {
+        "main": {
+          "view": "detail",
+          "target": "edge-n",
+          "frame": [
+            "edge-n"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs",
+            "seal",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "tim": {
+        "main": {
+          "view": "detail",
+          "target": "tim",
+          "frame": [
+            "tim"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "seal": {
+        "main": {
+          "view": "detail",
+          "target": "seal",
+          "frame": [
+            "seal"
+          ],
+          "direction": [
+            0.212,
+            -0.31,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            0.095,
+            -0.244,
+            1
+          ],
+          "fit": 1.41,
+          "hidden": [],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "alignment": "alignment",
+      "lands": "lands",
+      "island": "island",
+      "island-marks": "island-marks",
+      "caps-n": "caps-n",
+      "caps-s": "caps-s",
+      "caps-w": "caps-w",
+      "caps-e": "caps-e",
+      "c4": "c4",
+      "rdl": "rdl",
+      "efb-east": "efb-east",
+      "efb-west": "efb-west",
+      "fabric": "fabric",
+      "attach": "attach",
+      "ccd-1": "ccd-1",
+      "ccd-2": "ccd-2",
+      "ccd-3": "ccd-3",
+      "ccd-4": "ccd-4",
+      "ccd-5": "ccd-5",
+      "ccd-6": "ccd-6",
+      "ccd-7": "ccd-7",
+      "ccd-8": "ccd-8",
+      "iod-a": "iod-a",
+      "iod-b": "iod-b",
+      "edge-s": "edge-s",
+      "edge-n": "edge-n",
+      "tim": "tim",
+      "seal": "seal",
+      "ihs": "ihs"
+    },
+    "markers": [
+      {
+        "part": "ccd-1",
+        "owner": "ccd-1",
+        "origin": [
+          23.68,
+          22.37,
+          0.04199999999999998
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "iod-b",
+        "owner": "iod-b",
+        "origin": [
+          40,
+          48.835,
+          0.04199999999999998
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          66,
+          59,
+          3.002
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.599,
+          -0.674,
+          1.046
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.059,
+          -0.154,
+          1.094
+        ],
+        "hidden": [
+          "ihs",
+          "seal",
+          "tim"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.237,
+          -1,
+          0.471
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "SP7 有机载板",
+      "name": "SP7 有机载板",
+      "subtitle": "SP7 有机载板",
+      "title": "SP7 有机载板",
+      "description": "正面横 80 × 纵 76 mm，左下金三角定向。上、下阻焊与封装切边分层，约 1.44 mm 厚度和内部层序由封装结构估算。依据 AMD 平台尺寸与 SP7 实拍对齐。未获得布线图，未标注内部信号。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "alignment",
+      "part": "alignment",
+      "label": "金三角与对位标记",
+      "name": "金三角与对位标记",
+      "subtitle": "金三角与对位标记",
+      "title": "金三角与对位标记",
+      "description": "从正面读字时三角在左下，翻到背面后出现在右下。两颗上角圆点和右下小方点取自同平台去盖照，背角小环与菱形参照展品。未给测试点分配电气功能。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "7,536 枚镀金触盘",
+      "name": "7,536 枚镀金触盘",
+      "subtitle": "7,536 枚镀金触盘",
+      "title": "7,536 枚镀金触盘",
+      "description": "处理器背面的四个接触区各含 1,884 枚触盘，中央十字形空区和边缘缺口留空。GIGABYTE 确认 SP7 触点总数，位置基于 9686F 清晰背照与 SP7 展品交叉配准。相邻触盘近距约 0.90 mm，镀层、开窗和尺寸按照片估算。没有针脚信号表。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "island",
+      "part": "island",
+      "label": "背面去耦岛 · 47 件",
+      "name": "背面去耦岛 · 47 件",
+      "subtitle": "背面去耦岛 · 47 件",
+      "title": "背面去耦岛 · 47 件",
+      "description": "SP7 展品和 9686F 背照的中心区均可辨出五列七件，边上两列各六件，错开半行。按这两张参照放置 47 颗无字贴片、端帽及焊脚。9996 个体的封装、容值和物料清单待核。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "island-marks",
+      "part": "island-marks",
+      "label": "中心双环与空焊位",
+      "name": "中心双环与空焊位",
+      "subtitle": "中心双环与空焊位",
+      "title": "中心双环与空焊位",
+      "description": "从背面看，左上与右下有金属环，另两个对角各有一对细小焊点。依据 Venice SP7 展品和 9686F 复原外观，不能据此指定测试电压或电气用途。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mark"
+    },
+    {
+      "id": "caps-n",
+      "part": "caps-n",
+      "label": "上侧去耦带 · 85 件",
+      "name": "上侧去耦带 · 85 件",
+      "subtitle": "上侧去耦带 · 85 件",
+      "title": "上侧去耦带 · 85 件",
+      "description": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "caps-s",
+      "part": "caps-s",
+      "label": "下侧去耦带 · 85 件",
+      "name": "下侧去耦带 · 85 件",
+      "subtitle": "下侧去耦带 · 85 件",
+      "title": "下侧去耦带 · 85 件",
+      "description": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。下沿反光与遮挡部分按另一视角和对边补齐。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "caps-w",
+      "part": "caps-w",
+      "label": "左侧去耦带 · 56 件",
+      "name": "左侧去耦带 · 56 件",
+      "subtitle": "左侧去耦带 · 56 件",
+      "title": "左侧去耦带 · 56 件",
+      "description": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "caps-e",
+      "part": "caps-e",
+      "label": "右侧去耦带 · 56 件",
+      "name": "右侧去耦带 · 56 件",
+      "subtitle": "右侧去耦带 · 56 件",
+      "title": "右侧去耦带 · 56 件",
+      "description": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "c4",
+      "part": "c4",
+      "label": "倒装焊点与底填",
+      "name": "倒装焊点与底填",
+      "subtitle": "倒装焊点与底填",
+      "title": "倒装焊点与底填",
+      "description": "基板与上方扇出层之间有焊点及底部填充。只在周缘展示代表性凸点，中央用连续底填表示。没有同版球位图或剖面，间距、数量和层高不可用于制造。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "rdl",
+      "part": "rdl",
+      "label": "扇出层与桥槽",
+      "name": "扇出层与桥槽",
+      "subtitle": "扇出层与桥槽",
+      "title": "扇出层与桥槽",
+      "description": "八颗 CCD 紧贴两颗 I/O 芯粒，AMD 使用 2.5D 封装缩短数据路径。此件展示再布线承载面、桥接槽和窄边。承载层厚度与槽尺寸是按去盖轮廓估算的剖面示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "efb-east",
+      "part": "efb-east",
+      "label": "右翼扇出桥",
+      "name": "右翼扇出桥",
+      "subtitle": "右翼扇出桥",
+      "title": "右翼扇出桥",
+      "description": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "efb-west",
+      "part": "efb-west",
+      "label": "左翼扇出桥",
+      "name": "左翼扇出桥",
+      "subtitle": "左翼扇出桥",
+      "title": "左翼扇出桥",
+      "description": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "fabric",
+      "part": "fabric",
+      "label": "双 IOD 互连截面",
+      "name": "双 IOD 互连截面",
+      "subtitle": "双 IOD 互连截面",
+      "title": "双 IOD 互连截面",
+      "description": "两颗 IOD 之间通过低延迟 Infinity Fabric Link 交换数据。图中在相邻短边下方放置桥接截面说明互连位置。桥的实际分段和布线未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "attach",
+      "part": "attach",
+      "label": "芯粒微接合层",
+      "name": "芯粒微接合层",
+      "subtitle": "芯粒微接合层",
+      "title": "芯粒微接合层",
+      "description": "芯粒电路侧朝向桥接与扇出层，散热侧朝向热盖。这里以分片接合膜、间隙与边缘底填说明层序。未取得同片微凸点坐标，未画入引脚连接。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "ccd-1",
+      "part": "ccd-1",
+      "label": "左上 CCD 1",
+      "name": "左上 CCD 1",
+      "subtitle": "左上 CCD 1",
+      "title": "左上 CCD 1",
+      "description": "左上 CCD 1 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-2",
+      "part": "ccd-2",
+      "label": "左中上 CCD 2",
+      "name": "左中上 CCD 2",
+      "subtitle": "左中上 CCD 2",
+      "title": "左中上 CCD 2",
+      "description": "左中上 CCD 2 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-3",
+      "part": "ccd-3",
+      "label": "左中下 CCD 3",
+      "name": "左中下 CCD 3",
+      "subtitle": "左中下 CCD 3",
+      "title": "左中下 CCD 3",
+      "description": "左中下 CCD 3 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-4",
+      "part": "ccd-4",
+      "label": "左下 CCD 4",
+      "name": "左下 CCD 4",
+      "subtitle": "左下 CCD 4",
+      "title": "左下 CCD 4",
+      "description": "左下 CCD 4 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-5",
+      "part": "ccd-5",
+      "label": "右上 CCD 5",
+      "name": "右上 CCD 5",
+      "subtitle": "右上 CCD 5",
+      "title": "右上 CCD 5",
+      "description": "右上 CCD 5 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-6",
+      "part": "ccd-6",
+      "label": "右中上 CCD 6",
+      "name": "右中上 CCD 6",
+      "subtitle": "右中上 CCD 6",
+      "title": "右中上 CCD 6",
+      "description": "右中上 CCD 6 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-7",
+      "part": "ccd-7",
+      "label": "右中下 CCD 7",
+      "name": "右中下 CCD 7",
+      "subtitle": "右中下 CCD 7",
+      "title": "右中下 CCD 7",
+      "description": "右中下 CCD 7 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-8",
+      "part": "ccd-8",
+      "label": "右下 CCD 8",
+      "name": "右下 CCD 8",
+      "subtitle": "右下 CCD 8",
+      "title": "右下 CCD 8",
+      "description": "右下 CCD 8 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "iod-a",
+      "part": "iod-a",
+      "label": "上方 I/O 芯粒",
+      "name": "上方 I/O 芯粒",
+      "subtitle": "上方 I/O 芯粒",
+      "title": "上方 I/O 芯粒",
+      "description": "两块相同的 I/O 芯粒反向布置。上方接入 CCD 1、2、5、6。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "iod-b",
+      "part": "iod-b",
+      "label": "下方 I/O 芯粒",
+      "name": "下方 I/O 芯粒",
+      "subtitle": "下方 I/O 芯粒",
+      "title": "下方 I/O 芯粒",
+      "description": "两块相同的 I/O 芯粒反向布置。下方接入 CCD 3、4、7、8。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "edge-s",
+      "part": "edge-s",
+      "label": "下缘四块窄片",
+      "name": "下缘四块窄片",
+      "subtitle": "下缘四块窄片",
+      "title": "下缘四块窄片",
+      "description": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "support"
+    },
+    {
+      "id": "edge-n",
+      "part": "edge-n",
+      "label": "上缘四块窄片",
+      "name": "上缘四块窄片",
+      "subtitle": "上缘四块窄片",
+      "title": "上缘四块窄片",
+      "description": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "support"
+    },
+    {
+      "id": "tim",
+      "part": "tim",
+      "label": "十处芯粒热界面",
+      "name": "十处芯粒热界面",
+      "subtitle": "十处芯粒热界面",
+      "title": "十处芯粒热界面",
+      "description": "按八片 CCD 与双 IOD 的有效接触区独立铺设，移盖后可单独隐藏。这里展示约 0.108 mm 厚的传热层，原装导热材料、形状和润湿范围未获同型号剖面确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interface"
+    },
+    {
+      "id": "seal",
+      "part": "seal",
+      "label": "底缘粘合层",
+      "name": "底缘粘合层",
+      "subtitle": "底缘粘合层",
+      "title": "底缘粘合层",
+      "description": "SP7 展品外围有粘合边界。沿盖脚底面放置浅色基板上的深色胶道，避开器件和定位角。断口、胶量和 0.115 mm 厚度属于外观估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "adhesive"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "EPYC 9996 散热盖",
+      "name": "EPYC 9996 散热盖",
+      "subtitle": "EPYC 9996 散热盖",
+      "title": "EPYC 9996 散热盖",
+      "description": "按 StorageReview 手中这颗 EPYC 9996 的 2629SSK 字版绘制，散片号 100-000001041。实物外缘有两级轮廓、上下内收的中央槽和四个大圆角。镀镍铜结构、底腔与盖脚截面依据去盖照片估算，个体追溯号未转写。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ihs"
+    }
+  ],
+  "data": {
+    "id": "epyc-9996",
+    "hash": "v-04c5590117664a",
+    "assetId": "v-04c5590117664a",
+    "dimensions": {
+      "width": 80,
+      "height": 76,
+      "depth": 6.028
+    },
+    "triangles": 972202,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "SP7 有机载板",
+        "label": "SP7 有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "正面横 80 × 纵 76 mm，左下金三角定向。上、下阻焊与封装切边分层，约 1.44 mm 厚度和内部层序由封装结构估算。依据 AMD 平台尺寸与 SP7 实拍对齐。未获得布线图，未标注内部信号。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          40,
+          38,
+          -1.758
+        ],
+        "size": [
+          80,
+          76,
+          1.44
+        ]
+      },
+      {
+        "id": "alignment",
+        "name": "金三角与对位标记",
+        "label": "金三角与对位标记",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "从正面读字时三角在左下，翻到背面后出现在右下。两颗上角圆点和右下小方点取自同平台去盖照，背角小环与菱形参照展品。未给测试点分配电气功能。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          39.97567,
+          37.99933,
+          -1.758
+        ],
+        "size": [
+          79.01133,
+          75.08133,
+          1.486
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "7,536 枚镀金触盘",
+        "label": "7,536 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "处理器背面的四个接触区各含 1,884 枚触盘，中央十字形空区和边缘缺口留空。GIGABYTE 确认 SP7 触点总数，位置基于 9686F 清晰背照与 SP7 展品交叉配准。相邻触盘近距约 0.90 mm，镀层、开窗和尺寸按照片估算。没有针脚信号表。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -6.2
+        ],
+        "level": "observed",
+        "center": [
+          40,
+          38,
+          -2.495
+        ],
+        "size": [
+          77.286,
+          73.712,
+          0.034
+        ]
+      },
+      {
+        "id": "island",
+        "name": "背面去耦岛 · 47 件",
+        "label": "背面去耦岛 · 47 件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "SP7 展品和 9686F 背照的中心区均可辨出五列七件，边上两列各六件，错开半行。按这两张参照放置 47 颗无字贴片、端帽及焊脚。9996 个体的封装、容值和物料清单待核。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -4.2
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -2.746
+        ],
+        "size": [
+          9.432,
+          13.295,
+          0.536
+        ]
+      },
+      {
+        "id": "island-marks",
+        "name": "中心双环与空焊位",
+        "label": "中心双环与空焊位",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "从背面看，左上与右下有金属环，另两个对角各有一对细小焊点。依据 Venice SP7 展品和 9686F 复原外观，不能据此指定测试电压或电气用途。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -2.3
+        ],
+        "level": "observed",
+        "center": [
+          40,
+          38,
+          -2.4925
+        ],
+        "size": [
+          10.434,
+          13.594,
+          0.029
+        ]
+      },
+      {
+        "id": "caps-n",
+        "name": "上侧去耦带 · 85 件",
+        "label": "上侧去耦带 · 85 件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          10.125,
+          -0.77
+        ],
+        "size": [
+          53.112,
+          3.675,
+          0.536
+        ]
+      },
+      {
+        "id": "caps-s",
+        "name": "下侧去耦带 · 85 件",
+        "label": "下侧去耦带 · 85 件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。下沿反光与遮挡部分按另一视角和对边补齐。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          65.875,
+          -0.77
+        ],
+        "size": [
+          53.112,
+          3.675,
+          0.536
+        ]
+      },
+      {
+        "id": "caps-w",
+        "name": "左侧去耦带 · 56 件",
+        "label": "左侧去耦带 · 56 件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "level": "inferred",
+        "center": [
+          11.275,
+          38,
+          -0.77
+        ],
+        "size": [
+          2.362,
+          49.385,
+          0.536
+        ]
+      },
+      {
+        "id": "caps-e",
+        "name": "右侧去耦带 · 56 件",
+        "label": "右侧去耦带 · 56 件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "level": "inferred",
+        "center": [
+          68.725,
+          38,
+          -0.77
+        ],
+        "size": [
+          2.362,
+          49.385,
+          0.536
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "倒装焊点与底填",
+        "label": "倒装焊点与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "基板与上方扇出层之间有焊点及底部填充。只在周缘展示代表性凸点，中央用连续底填表示。没有同版球位图或剖面，间距、数量和层高不可用于制造。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.48
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -0.953
+        ],
+        "size": [
+          51.76,
+          50.02,
+          0.17
+        ]
+      },
+      {
+        "id": "rdl",
+        "name": "扇出层与桥槽",
+        "label": "扇出层与桥槽",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "八颗 CCD 紧贴两颗 I/O 芯粒，AMD 使用 2.5D 封装缩短数据路径。此件展示再布线承载面、桥接槽和窄边。承载层厚度与槽尺寸是按去盖轮廓估算的剖面示意。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          6.48
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -0.748
+        ],
+        "size": [
+          50.91,
+          49.27,
+          0.24
+        ]
+      },
+      {
+        "id": "efb-east",
+        "name": "右翼扇出桥",
+        "label": "右翼扇出桥",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          9.25
+        ],
+        "level": "inferred",
+        "center": [
+          48.205,
+          38,
+          -0.71
+        ],
+        "size": [
+          2.63,
+          39.75,
+          0.164
+        ]
+      },
+      {
+        "id": "efb-west",
+        "name": "左翼扇出桥",
+        "label": "左翼扇出桥",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          9.25
+        ],
+        "level": "inferred",
+        "center": [
+          31.795,
+          38,
+          -0.71
+        ],
+        "size": [
+          2.63,
+          39.75,
+          0.164
+        ]
+      },
+      {
+        "id": "fabric",
+        "name": "双 IOD 互连截面",
+        "label": "双 IOD 互连截面",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "两颗 IOD 之间通过低延迟 Infinity Fabric Link 交换数据。图中在相邻短边下方放置桥接截面说明互连位置。桥的实际分段和布线未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          9.25
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -0.71
+        ],
+        "size": [
+          12.87,
+          1.63,
+          0.164
+        ]
+      },
+      {
+        "id": "attach",
+        "name": "芯粒微接合层",
+        "label": "芯粒微接合层",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "芯粒电路侧朝向桥接与扇出层，散热侧朝向热盖。这里以分片接合膜、间隙与边缘底填说明层序。未取得同片微凸点坐标，未画入引脚连接。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          12.5
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -0.597
+        ],
+        "size": [
+          48.689,
+          46.71,
+          0.062
+        ]
+      },
+      {
+        "id": "ccd-1",
+        "name": "左上 CCD 1",
+        "label": "左上 CCD 1",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "左上 CCD 1 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          23.68,
+          22.37,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-2",
+        "name": "左中上 CCD 2",
+        "label": "左中上 CCD 2",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "左中上 CCD 2 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          23.68,
+          32.79,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-3",
+        "name": "左中下 CCD 3",
+        "label": "左中下 CCD 3",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "左中下 CCD 3 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          23.68,
+          43.21,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-4",
+        "name": "左下 CCD 4",
+        "label": "左下 CCD 4",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "左下 CCD 4 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          23.68,
+          53.63,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-5",
+        "name": "右上 CCD 5",
+        "label": "右上 CCD 5",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "右上 CCD 5 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          56.32,
+          22.37,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-6",
+        "name": "右中上 CCD 6",
+        "label": "右中上 CCD 6",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "右中上 CCD 6 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          56.32,
+          32.79,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-7",
+        "name": "右中下 CCD 7",
+        "label": "右中下 CCD 7",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "右中下 CCD 7 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          56.32,
+          43.21,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "ccd-8",
+        "name": "右下 CCD 8",
+        "label": "右下 CCD 8",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "右下 CCD 8 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          23.6
+        ],
+        "level": "verified",
+        "center": [
+          56.32,
+          53.63,
+          -0.262
+        ],
+        "size": [
+          16,
+          10.16,
+          0.608
+        ]
+      },
+      {
+        "id": "iod-a",
+        "name": "上方 I/O 芯粒",
+        "label": "上方 I/O 芯粒",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "两块相同的 I/O 芯粒反向布置。上方接入 CCD 1、2、5、6。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          18.75
+        ],
+        "level": "verified",
+        "center": [
+          40,
+          27.165,
+          -0.262
+        ],
+        "size": [
+          16.19,
+          21.39,
+          0.608
+        ]
+      },
+      {
+        "id": "iod-b",
+        "name": "下方 I/O 芯粒",
+        "label": "下方 I/O 芯粒",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "两块相同的 I/O 芯粒反向布置。下方接入 CCD 3、4、7、8。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          18.75
+        ],
+        "level": "verified",
+        "center": [
+          40,
+          48.835,
+          -0.262
+        ],
+        "size": [
+          16.19,
+          21.39,
+          0.608
+        ]
+      },
+      {
+        "id": "edge-s",
+        "name": "下缘四块窄片",
+        "label": "下缘四块窄片",
+        "kind": "support",
+        "grade": "inferred",
+        "detail": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          18.75
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          60.57,
+          -0.275
+        ],
+        "size": [
+          14.94,
+          1.52,
+          0.582
+        ]
+      },
+      {
+        "id": "edge-n",
+        "name": "上缘四块窄片",
+        "label": "上缘四块窄片",
+        "kind": "support",
+        "grade": "inferred",
+        "detail": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          18.75
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          15.43,
+          -0.275
+        ],
+        "size": [
+          14.94,
+          1.52,
+          0.582
+        ]
+      },
+      {
+        "id": "tim",
+        "name": "十处芯粒热界面",
+        "label": "十处芯粒热界面",
+        "kind": "interface",
+        "grade": "inferred",
+        "detail": "按八片 CCD 与双 IOD 的有效接触区独立铺设，移盖后可单独隐藏。这里展示约 0.108 mm 厚的传热层，原装导热材料、形状和润湿范围未获同型号剖面确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          36.5
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          0.096
+        ],
+        "size": [
+          48.385,
+          42.805,
+          0.108
+        ]
+      },
+      {
+        "id": "seal",
+        "name": "底缘粘合层",
+        "label": "底缘粘合层",
+        "kind": "adhesive",
+        "grade": "inferred",
+        "detail": "SP7 展品外围有粘合边界。沿盖脚底面放置浅色基板上的深色胶道，避开器件和定位角。断口、胶量和 0.115 mm 厚度属于外观估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          46.5
+        ],
+        "level": "inferred",
+        "center": [
+          40,
+          38,
+          -0.9805
+        ],
+        "size": [
+          73.38,
+          70.78,
+          0.115
+        ]
+      },
+      {
+        "id": "ihs",
+        "name": "EPYC 9996 散热盖",
+        "label": "EPYC 9996 散热盖",
+        "kind": "ihs",
+        "grade": "observed",
+        "detail": "按 StorageReview 手中这颗 EPYC 9996 的 2629SSK 字版绘制，散片号 100-000001041。实物外缘有两级轮廓、上下内收的中央槽和四个大圆角。镀镍铜结构、底腔与盖脚截面依据去盖照片估算，个体追溯号未转写。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          77.5
+        ],
+        "level": "observed",
+        "center": [
+          40,
+          38,
+          1.0455
+        ],
+        "size": [
+          76.26,
+          72.28,
+          3.937
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cpu",
+      "scopeNote": "热盖字版取自 StorageReview 的 EPYC 9996 样本。7,536 枚触盘与背面中心岛参照同平台 9686F 和 SP7 展品，未获 9996 背照及电气图。AMD 确认八颗 32 核 Zen 6c 与双 IOD。芯粒投影、四边去耦参照去盖展品，约 6.03 mm 的总厚、盖内腔、界面、桥接和焊点层序属推定。芯粒功能区为自绘示意。",
+      "hide": [
+        "ihs",
+        "seal",
+        "tim"
+      ],
+      "port": [
+        -0.032,
+        -1,
+        0.185
+      ],
+      "focus": [
+        "ccd-1",
+        "iod-b"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "epyc-9996",
+    "sku": "100-000001041",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-04c5590117664a",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "SP7 有机载板",
+        "name": "SP7 有机载板",
+        "subtitle": "SP7 有机载板",
+        "title": "SP7 有机载板",
+        "description": "正面横 80 × 纵 76 mm，左下金三角定向。上、下阻焊与封装切边分层，约 1.44 mm 厚度和内部层序由封装结构估算。依据 AMD 平台尺寸与 SP7 实拍对齐。未获得布线图，未标注内部信号。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "alignment",
+        "part": "alignment",
+        "label": "金三角与对位标记",
+        "name": "金三角与对位标记",
+        "subtitle": "金三角与对位标记",
+        "title": "金三角与对位标记",
+        "description": "从正面读字时三角在左下，翻到背面后出现在右下。两颗上角圆点和右下小方点取自同平台去盖照，背角小环与菱形参照展品。未给测试点分配电气功能。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "7,536 枚镀金触盘",
+        "name": "7,536 枚镀金触盘",
+        "subtitle": "7,536 枚镀金触盘",
+        "title": "7,536 枚镀金触盘",
+        "description": "处理器背面的四个接触区各含 1,884 枚触盘，中央十字形空区和边缘缺口留空。GIGABYTE 确认 SP7 触点总数，位置基于 9686F 清晰背照与 SP7 展品交叉配准。相邻触盘近距约 0.90 mm，镀层、开窗和尺寸按照片估算。没有针脚信号表。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "island",
+        "part": "island",
+        "label": "背面去耦岛 · 47 件",
+        "name": "背面去耦岛 · 47 件",
+        "subtitle": "背面去耦岛 · 47 件",
+        "title": "背面去耦岛 · 47 件",
+        "description": "SP7 展品和 9686F 背照的中心区均可辨出五列七件，边上两列各六件，错开半行。按这两张参照放置 47 颗无字贴片、端帽及焊脚。9996 个体的封装、容值和物料清单待核。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "island-marks",
+        "part": "island-marks",
+        "label": "中心双环与空焊位",
+        "name": "中心双环与空焊位",
+        "subtitle": "中心双环与空焊位",
+        "title": "中心双环与空焊位",
+        "description": "从背面看，左上与右下有金属环，另两个对角各有一对细小焊点。依据 Venice SP7 展品和 9686F 复原外观，不能据此指定测试电压或电气用途。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mark"
+      },
+      {
+        "id": "caps-n",
+        "part": "caps-n",
+        "label": "上侧去耦带 · 85 件",
+        "name": "上侧去耦带 · 85 件",
+        "subtitle": "上侧去耦带 · 85 件",
+        "title": "上侧去耦带 · 85 件",
+        "description": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "caps-s",
+        "part": "caps-s",
+        "label": "下侧去耦带 · 85 件",
+        "name": "下侧去耦带 · 85 件",
+        "subtitle": "下侧去耦带 · 85 件",
+        "title": "下侧去耦带 · 85 件",
+        "description": "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。下沿反光与遮挡部分按另一视角和对边补齐。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "caps-w",
+        "part": "caps-w",
+        "label": "左侧去耦带 · 56 件",
+        "name": "左侧去耦带 · 56 件",
+        "subtitle": "左侧去耦带 · 56 件",
+        "title": "左侧去耦带 · 56 件",
+        "description": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "caps-e",
+        "part": "caps-e",
+        "label": "右侧去耦带 · 56 件",
+        "name": "右侧去耦带 · 56 件",
+        "subtitle": "右侧去耦带 · 56 件",
+        "title": "右侧去耦带 · 56 件",
+        "description": "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "c4",
+        "part": "c4",
+        "label": "倒装焊点与底填",
+        "name": "倒装焊点与底填",
+        "subtitle": "倒装焊点与底填",
+        "title": "倒装焊点与底填",
+        "description": "基板与上方扇出层之间有焊点及底部填充。只在周缘展示代表性凸点，中央用连续底填表示。没有同版球位图或剖面，间距、数量和层高不可用于制造。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "rdl",
+        "part": "rdl",
+        "label": "扇出层与桥槽",
+        "name": "扇出层与桥槽",
+        "subtitle": "扇出层与桥槽",
+        "title": "扇出层与桥槽",
+        "description": "八颗 CCD 紧贴两颗 I/O 芯粒，AMD 使用 2.5D 封装缩短数据路径。此件展示再布线承载面、桥接槽和窄边。承载层厚度与槽尺寸是按去盖轮廓估算的剖面示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "efb-east",
+        "part": "efb-east",
+        "label": "右翼扇出桥",
+        "name": "右翼扇出桥",
+        "subtitle": "右翼扇出桥",
+        "title": "右翼扇出桥",
+        "description": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "efb-west",
+        "part": "efb-west",
+        "label": "左翼扇出桥",
+        "name": "左翼扇出桥",
+        "subtitle": "左翼扇出桥",
+        "title": "左翼扇出桥",
+        "description": "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "fabric",
+        "part": "fabric",
+        "label": "双 IOD 互连截面",
+        "name": "双 IOD 互连截面",
+        "subtitle": "双 IOD 互连截面",
+        "title": "双 IOD 互连截面",
+        "description": "两颗 IOD 之间通过低延迟 Infinity Fabric Link 交换数据。图中在相邻短边下方放置桥接截面说明互连位置。桥的实际分段和布线未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "attach",
+        "part": "attach",
+        "label": "芯粒微接合层",
+        "name": "芯粒微接合层",
+        "subtitle": "芯粒微接合层",
+        "title": "芯粒微接合层",
+        "description": "芯粒电路侧朝向桥接与扇出层，散热侧朝向热盖。这里以分片接合膜、间隙与边缘底填说明层序。未取得同片微凸点坐标，未画入引脚连接。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "ccd-1",
+        "part": "ccd-1",
+        "label": "左上 CCD 1",
+        "name": "左上 CCD 1",
+        "subtitle": "左上 CCD 1",
+        "title": "左上 CCD 1",
+        "description": "左上 CCD 1 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-2",
+        "part": "ccd-2",
+        "label": "左中上 CCD 2",
+        "name": "左中上 CCD 2",
+        "subtitle": "左中上 CCD 2",
+        "title": "左中上 CCD 2",
+        "description": "左中上 CCD 2 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-3",
+        "part": "ccd-3",
+        "label": "左中下 CCD 3",
+        "name": "左中下 CCD 3",
+        "subtitle": "左中下 CCD 3",
+        "title": "左中下 CCD 3",
+        "description": "左中下 CCD 3 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-4",
+        "part": "ccd-4",
+        "label": "左下 CCD 4",
+        "name": "左下 CCD 4",
+        "subtitle": "左下 CCD 4",
+        "title": "左下 CCD 4",
+        "description": "左下 CCD 4 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-5",
+        "part": "ccd-5",
+        "label": "右上 CCD 5",
+        "name": "右上 CCD 5",
+        "subtitle": "右上 CCD 5",
+        "title": "右上 CCD 5",
+        "description": "右上 CCD 5 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-6",
+        "part": "ccd-6",
+        "label": "右中上 CCD 6",
+        "name": "右中上 CCD 6",
+        "subtitle": "右中上 CCD 6",
+        "title": "右中上 CCD 6",
+        "description": "右中上 CCD 6 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-7",
+        "part": "ccd-7",
+        "label": "右中下 CCD 7",
+        "name": "右中下 CCD 7",
+        "subtitle": "右中下 CCD 7",
+        "title": "右中下 CCD 7",
+        "description": "右中下 CCD 7 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-8",
+        "part": "ccd-8",
+        "label": "右下 CCD 8",
+        "name": "右下 CCD 8",
+        "subtitle": "右下 CCD 8",
+        "title": "右下 CCD 8",
+        "description": "右下 CCD 8 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "iod-a",
+        "part": "iod-a",
+        "label": "上方 I/O 芯粒",
+        "name": "上方 I/O 芯粒",
+        "subtitle": "上方 I/O 芯粒",
+        "title": "上方 I/O 芯粒",
+        "description": "两块相同的 I/O 芯粒反向布置。上方接入 CCD 1、2、5、6。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "iod-b",
+        "part": "iod-b",
+        "label": "下方 I/O 芯粒",
+        "name": "下方 I/O 芯粒",
+        "subtitle": "下方 I/O 芯粒",
+        "title": "下方 I/O 芯粒",
+        "description": "两块相同的 I/O 芯粒反向布置。下方接入 CCD 3、4、7、8。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "edge-s",
+        "part": "edge-s",
+        "label": "下缘四块窄片",
+        "name": "下缘四块窄片",
+        "subtitle": "下缘四块窄片",
+        "title": "下缘四块窄片",
+        "description": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "support"
+      },
+      {
+        "id": "edge-n",
+        "part": "edge-n",
+        "label": "上缘四块窄片",
+        "name": "上缘四块窄片",
+        "subtitle": "上缘四块窄片",
+        "title": "上缘四块窄片",
+        "description": "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "support"
+      },
+      {
+        "id": "tim",
+        "part": "tim",
+        "label": "十处芯粒热界面",
+        "name": "十处芯粒热界面",
+        "subtitle": "十处芯粒热界面",
+        "title": "十处芯粒热界面",
+        "description": "按八片 CCD 与双 IOD 的有效接触区独立铺设，移盖后可单独隐藏。这里展示约 0.108 mm 厚的传热层，原装导热材料、形状和润湿范围未获同型号剖面确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interface"
+      },
+      {
+        "id": "seal",
+        "part": "seal",
+        "label": "底缘粘合层",
+        "name": "底缘粘合层",
+        "subtitle": "底缘粘合层",
+        "title": "底缘粘合层",
+        "description": "SP7 展品外围有粘合边界。沿盖脚底面放置浅色基板上的深色胶道，避开器件和定位角。断口、胶量和 0.115 mm 厚度属于外观估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "adhesive"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "EPYC 9996 散热盖",
+        "name": "EPYC 9996 散热盖",
+        "subtitle": "EPYC 9996 散热盖",
+        "title": "EPYC 9996 散热盖",
+        "description": "按 StorageReview 手中这颗 EPYC 9996 的 2629SSK 字版绘制，散片号 100-000001041。实物外缘有两级轮廓、上下内收的中央槽和四个大圆角。镀镍铜结构、底腔与盖脚截面依据去盖照片估算，个体追溯号未转写。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ihs"
+      }
+    ],
+    "scope": "热盖字版取自 StorageReview 的 EPYC 9996 样本。7,536 枚触盘与背面中心岛参照同平台 9686F 和 SP7 展品，未获 9996 背照及电气图。AMD 确认八颗 32 核 Zen 6c 与双 IOD。芯粒投影、四边去耦参照去盖展品，约 6.03 mm 的总厚、盖内腔、界面、桥接和焊点层序属推定。芯粒功能区为自绘示意。",
+    "width": 80,
+    "height": 76,
+    "depth": 6.028,
+    "missing": [],
+    "dies": []
+  }
+}

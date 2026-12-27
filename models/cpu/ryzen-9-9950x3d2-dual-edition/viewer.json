@@ -1,0 +1,1615 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "fiducials"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "north-l"
+      },
+      {
+        "id": "south-l"
+      },
+      {
+        "id": "flank-l"
+      },
+      {
+        "id": "north-r"
+      },
+      {
+        "id": "south-r"
+      },
+      {
+        "id": "flank-r"
+      },
+      {
+        "id": "gasket"
+      },
+      {
+        "id": "ihs"
+      },
+      {
+        "id": "tim"
+      },
+      {
+        "id": "joint-io"
+      },
+      {
+        "id": "iod"
+      },
+      {
+        "id": "joint-l"
+      },
+      {
+        "id": "sram-l"
+      },
+      {
+        "id": "ccd-l"
+      },
+      {
+        "id": "joint-r"
+      },
+      {
+        "id": "sram-r"
+      },
+      {
+        "id": "ccd-r"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "fiducials": {
+        "main": {
+          "view": "detail",
+          "target": "fiducials",
+          "frame": [
+            "fiducials"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.12,
+            -0.25,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "north-l": {
+        "main": {
+          "view": "detail",
+          "target": "north-l",
+          "frame": [
+            "north-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "south-l": {
+        "main": {
+          "view": "detail",
+          "target": "south-l",
+          "frame": [
+            "south-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "flank-l": {
+        "main": {
+          "view": "detail",
+          "target": "flank-l",
+          "frame": [
+            "flank-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "north-r": {
+        "main": {
+          "view": "detail",
+          "target": "north-r",
+          "frame": [
+            "north-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "south-r": {
+        "main": {
+          "view": "detail",
+          "target": "south-r",
+          "frame": [
+            "south-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "flank-r": {
+        "main": {
+          "view": "detail",
+          "target": "flank-r",
+          "frame": [
+            "flank-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "gasket": {
+        "main": {
+          "view": "detail",
+          "target": "gasket",
+          "frame": [
+            "gasket"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            0.1,
+            -0.28,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "tim": {
+        "main": {
+          "view": "detail",
+          "target": "tim",
+          "frame": [
+            "tim"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "joint-io": {
+        "main": {
+          "view": "detail",
+          "target": "joint-io",
+          "frame": [
+            "joint-io"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim",
+            "ccd-l",
+            "ccd-r",
+            "sram-l",
+            "sram-r",
+            "iod"
+          ],
+          "lit": []
+        }
+      },
+      "iod": {
+        "main": {
+          "view": "detail",
+          "target": "iod",
+          "frame": [
+            "iod"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "joint-l": {
+        "main": {
+          "view": "detail",
+          "target": "joint-l",
+          "frame": [
+            "joint-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim",
+            "ccd-l",
+            "ccd-r",
+            "sram-l",
+            "sram-r",
+            "iod"
+          ],
+          "lit": []
+        }
+      },
+      "sram-l": {
+        "main": {
+          "view": "detail",
+          "target": "sram-l",
+          "frame": [
+            "sram-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim",
+            "ccd-l"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-l": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-l",
+          "frame": [
+            "ccd-l"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      },
+      "joint-r": {
+        "main": {
+          "view": "detail",
+          "target": "joint-r",
+          "frame": [
+            "joint-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim",
+            "ccd-l",
+            "ccd-r",
+            "sram-l",
+            "sram-r",
+            "iod"
+          ],
+          "lit": []
+        }
+      },
+      "sram-r": {
+        "main": {
+          "view": "detail",
+          "target": "sram-r",
+          "frame": [
+            "sram-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim",
+            "ccd-r"
+          ],
+          "lit": []
+        }
+      },
+      "ccd-r": {
+        "main": {
+          "view": "detail",
+          "target": "ccd-r",
+          "frame": [
+            "ccd-r"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim"
+          ],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "fiducials": "fiducials",
+      "lands": "lands",
+      "north-l": "north-l",
+      "south-l": "south-l",
+      "flank-l": "flank-l",
+      "north-r": "north-r",
+      "south-r": "south-r",
+      "flank-r": "flank-r",
+      "gasket": "gasket",
+      "ihs": "ihs",
+      "tim": "tim",
+      "joint-io": "joint-io",
+      "iod": "iod",
+      "joint-l": "joint-l",
+      "sram-l": "sram-l",
+      "ccd-l": "ccd-l",
+      "joint-r": "joint-r",
+      "sram-r": "sram-r",
+      "ccd-r": "ccd-r"
+    },
+    "markers": [
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          20,
+          20,
+          2.888
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "ccd-l",
+        "owner": "ccd-l",
+        "origin": [
+          15.396,
+          28.98,
+          -0.794
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.39,
+          -0.57,
+          1.22
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.045,
+          -0.11,
+          1
+        ],
+        "hidden": [
+          "ihs",
+          "gasket",
+          "tim"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.4,
+          -1,
+          0.59
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "AM5 有机载板",
+      "name": "AM5 有机载板",
+      "subtitle": "AM5 有机载板",
+      "title": "AM5 有机载板",
+      "description": "40 × 40 mm。两处偏心定位槽与左上金三角确定安装方向。正面可见点由去盖照片取样，仅显示表面差异。浅色切边和双面阻焊分层建模，内部导体走线、基板叠层及 1.16 mm 厚度属推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "fiducials",
+      "part": "fiducials",
+      "label": "金三角与光学标记",
+      "name": "金三角与光学标记",
+      "subtitle": "金三角与光学标记",
+      "title": "金三角与光学标记",
+      "description": "正面左上角和背面右上角的金三角相互对应，开盖后还可看到右侧两枚圆形标记和左下方一枚方形标记。微点由实拍亮度差取样，没有赋予信号名。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "1,718 枚镀金触盘",
+      "name": "1,718 枚镀金触盘",
+      "subtitle": "1,718 枚镀金触盘",
+      "title": "1,718 枚镀金触盘",
+      "description": "两组各 859 枚扁平镀金触盘。沿读字方向看，行内节距为 0.94 mm，同组行距为 0.81 mm，奇偶行错开 0.47 mm。背面对照照片逐点配准，保留中央分隔和上下缺位。边角半径、开窗尺寸及厚度按照片估算，未分配电气信号。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "north-l",
+      "part": "north-l",
+      "label": "左上排 · 正面去耦岛",
+      "name": "左上排 · 正面去耦岛",
+      "subtitle": "左上排 · 正面去耦岛",
+      "title": "左上排 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 16 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "south-l",
+      "part": "south-l",
+      "label": "左下排 · 正面去耦岛",
+      "name": "左下排 · 正面去耦岛",
+      "subtitle": "左下排 · 正面去耦岛",
+      "title": "左下排 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "flank-l",
+      "part": "flank-l",
+      "label": "左侧翼 · 正面去耦岛",
+      "name": "左侧翼 · 正面去耦岛",
+      "subtitle": "左侧翼 · 正面去耦岛",
+      "title": "左侧翼 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "north-r",
+      "part": "north-r",
+      "label": "右上排 · 正面去耦岛",
+      "name": "右上排 · 正面去耦岛",
+      "subtitle": "右上排 · 正面去耦岛",
+      "title": "右上排 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 10 处带端帽的贴装件和 6 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "south-r",
+      "part": "south-r",
+      "label": "右下排 · 正面去耦岛",
+      "name": "右下排 · 正面去耦岛",
+      "subtitle": "右下排 · 正面去耦岛",
+      "title": "右下排 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "flank-r",
+      "part": "flank-r",
+      "label": "右侧翼 · 正面去耦岛",
+      "name": "右侧翼 · 正面去耦岛",
+      "subtitle": "右侧翼 · 正面去耦岛",
+      "title": "右侧翼 · 正面去耦岛",
+      "description": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "gasket",
+      "part": "gasket",
+      "label": "八处盖脚粘合层",
+      "name": "八处盖脚粘合层",
+      "subtitle": "八处盖脚粘合层",
+      "title": "八处盖脚粘合层",
+      "description": "四个转角和四条边设有支承部。依据同平台去盖残留位置，按八个落点制作独立胶层。原料配方、胶量和 0.115 mm 的装配厚度均为估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "adhesive"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "镀镍铜散热盖",
+      "name": "镀镍铜散热盖",
+      "subtitle": "镀镍铜散热盖",
+      "title": "镀镍铜散热盖",
+      "description": "八处外伸支承形成有台阶的轮廓。顶部圆形定位凹点、品牌图形和型号以 AKIBA 同型号 CF 2544PGY 样本为准，个体序号留白。打开后可查看盖底腔体、足部及三处热接触区。盖板厚度与腔深按 AM5 同封装剖面估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ihs"
+    },
+    {
+      "id": "tim",
+      "part": "tim",
+      "label": "三处钎焊界面",
+      "name": "三处钎焊界面",
+      "subtitle": "三处钎焊界面",
+      "title": "三处钎焊界面",
+      "description": "金属界面层只落在 I/O 芯粒及两组计算芯粒的背硅金属化表面。结合 AM5 同封装去盖资料推算约 0.175 mm。打开热盖时同步卸下此层，露出三处镜面。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "tim"
+    },
+    {
+      "id": "joint-io",
+      "part": "joint-io",
+      "label": "I/O · 倒装接合",
+      "name": "I/O · 倒装接合",
+      "subtitle": "I/O · 倒装接合",
+      "title": "I/O · 倒装接合",
+      "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "iod",
+      "part": "iod",
+      "label": "I/O 芯粒 · 6 nm",
+      "name": "I/O 芯粒 · 6 nm",
+      "subtitle": "I/O 芯粒 · 6 nm",
+      "title": "I/O 芯粒 · 6 nm",
+      "description": "单独的 I/O 芯粒位于两颗 CCD 上方，承载内存控制器、PCIe、显示和 Radeon 图形功能。上表面为平整金属化背面。芯片位置来自去盖照片，厚度和表层构造按同封装推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "joint-l",
+      "part": "joint-l",
+      "label": "左组 · 倒装接合",
+      "name": "左组 · 倒装接合",
+      "subtitle": "左组 · 倒装接合",
+      "title": "左组 · 倒装接合",
+      "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "sram-l",
+      "part": "sram-l",
+      "label": "左组 · 64 MB 下置缓存",
+      "name": "左组 · 64 MB 下置缓存",
+      "subtitle": "左组 · 64 MB 下置缓存",
+      "title": "左组 · 64 MB 下置缓存",
+      "description": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-l",
+      "part": "ccd-l",
+      "label": "左组 · Zen 5 计算芯粒",
+      "name": "左组 · Zen 5 计算芯粒",
+      "subtitle": "左组 · Zen 5 计算芯粒",
+      "title": "左组 · Zen 5 计算芯粒",
+      "description": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "joint-r",
+      "part": "joint-r",
+      "label": "右组 · 倒装接合",
+      "name": "右组 · 倒装接合",
+      "subtitle": "右组 · 倒装接合",
+      "title": "右组 · 倒装接合",
+      "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "sram-r",
+      "part": "sram-r",
+      "label": "右组 · 64 MB 下置缓存",
+      "name": "右组 · 64 MB 下置缓存",
+      "subtitle": "右组 · 64 MB 下置缓存",
+      "title": "右组 · 64 MB 下置缓存",
+      "description": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "ccd-r",
+      "part": "ccd-r",
+      "label": "右组 · Zen 5 计算芯粒",
+      "name": "右组 · Zen 5 计算芯粒",
+      "subtitle": "右组 · Zen 5 计算芯粒",
+      "title": "右组 · Zen 5 计算芯粒",
+      "description": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    }
+  ],
+  "data": {
+    "id": "ryzen-9-9950x3d2-dual-edition",
+    "hash": "v-29779ca24d0942",
+    "assetId": "v-29779ca24d0942",
+    "dimensions": {
+      "width": 40,
+      "height": 40,
+      "depth": 5.776
+    },
+    "triangles": 323552,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "AM5 有机载板",
+        "label": "AM5 有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "40 × 40 mm。两处偏心定位槽与左上金三角确定安装方向。正面可见点由去盖照片取样，仅显示表面差异。浅色切边和双面阻焊分层建模，内部导体走线、基板叠层及 1.16 mm 厚度属推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          -2.274
+        ],
+        "size": [
+          40,
+          40,
+          1.16
+        ]
+      },
+      {
+        "id": "fiducials",
+        "name": "金三角与光学标记",
+        "label": "金三角与光学标记",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "正面左上角和背面右上角的金三角相互对应，开盖后还可看到右侧两枚圆形标记和左下方一枚方形标记。微点由实拍亮度差取样，没有赋予信号名。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          19.9341,
+          19.94797,
+          -2.274
+        ],
+        "size": [
+          39.0082,
+          39.03594,
+          1.208
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "1,718 枚镀金触盘",
+        "label": "1,718 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "两组各 859 枚扁平镀金触盘。沿读字方向看，行内节距为 0.94 mm，同组行距为 0.81 mm，奇偶行错开 0.47 mm。背面对照照片逐点配准，保留中央分隔和上下缺位。边角半径、开窗尺寸及厚度按照片估算，未分配电气信号。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -3.35
+        ],
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          -2.871
+        ],
+        "size": [
+          37.294,
+          35.894,
+          0.034
+        ]
+      },
+      {
+        "id": "north-l",
+        "name": "左上排 · 正面去耦岛",
+        "label": "左上排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 16 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          13.15,
+          7.7,
+          -1.40445
+        ],
+        "size": [
+          10.66,
+          4.16,
+          0.5789
+        ]
+      },
+      {
+        "id": "south-l",
+        "name": "左下排 · 正面去耦岛",
+        "label": "左下排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          13.2,
+          36,
+          -1.40445
+        ],
+        "size": [
+          8.15,
+          3.92,
+          0.5789
+        ]
+      },
+      {
+        "id": "flank-l",
+        "name": "左侧翼 · 正面去耦岛",
+        "label": "左侧翼 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          6.53,
+          20.86716,
+          -1.40445
+        ],
+        "size": [
+          10.88,
+          23.01432,
+          0.5789
+        ]
+      },
+      {
+        "id": "north-r",
+        "name": "右上排 · 正面去耦岛",
+        "label": "右上排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 10 处带端帽的贴装件和 6 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          26.85,
+          7.7,
+          -1.40445
+        ],
+        "size": [
+          10.66,
+          4.16,
+          0.5789
+        ]
+      },
+      {
+        "id": "south-r",
+        "name": "右下排 · 正面去耦岛",
+        "label": "右下排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          26.8,
+          36,
+          -1.40445
+        ],
+        "size": [
+          8.15,
+          3.92,
+          0.5789
+        ]
+      },
+      {
+        "id": "flank-r",
+        "name": "右侧翼 · 正面去耦岛",
+        "label": "右侧翼 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "level": "observed",
+        "center": [
+          33.47,
+          20.86716,
+          -1.40445
+        ],
+        "size": [
+          10.88,
+          23.01432,
+          0.5789
+        ]
+      },
+      {
+        "id": "gasket",
+        "name": "八处盖脚粘合层",
+        "label": "八处盖脚粘合层",
+        "kind": "adhesive",
+        "grade": "inferred",
+        "detail": "四个转角和四条边设有支承部。依据同平台去盖残留位置，按八个落点制作独立胶层。原料配方、胶量和 0.115 mm 的装配厚度均为估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          20.2
+        ],
+        "level": "inferred",
+        "center": [
+          20,
+          20,
+          -1.6365
+        ],
+        "size": [
+          37.208,
+          37.208,
+          0.115
+        ]
+      },
+      {
+        "id": "ihs",
+        "name": "镀镍铜散热盖",
+        "label": "镀镍铜散热盖",
+        "kind": "ihs",
+        "grade": "observed",
+        "detail": "八处外伸支承形成有台阶的轮廓。顶部圆形定位凹点、品牌图形和型号以 AKIBA 同型号 CF 2544PGY 样本为准，个体序号留白。打开后可查看盖底腔体、足部及三处热接触区。盖板厚度与腔深按 AM5 同封装剖面估算。左右压肩与对应支脚按同款照片及共用 AM5 压框配准，接合尺寸为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          24.3
+        ],
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          0.6545
+        ],
+        "size": [
+          37.82,
+          37.82,
+          4.467
+        ]
+      },
+      {
+        "id": "tim",
+        "name": "三处钎焊界面",
+        "label": "三处钎焊界面",
+        "kind": "tim",
+        "grade": "inferred",
+        "detail": "金属界面层只落在 I/O 芯粒及两组计算芯粒的背硅金属化表面。结合 AM5 同封装去盖资料推算约 0.175 mm。打开热盖时同步卸下此层，露出三处镜面。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          15.85
+        ],
+        "level": "inferred",
+        "center": [
+          20.056,
+          22.33375,
+          -0.7105
+        ],
+        "size": [
+          18.217,
+          20.9375,
+          0.167
+        ]
+      },
+      {
+        "id": "joint-io",
+        "name": "I/O · 倒装接合",
+        "label": "I/O · 倒装接合",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.95
+        ],
+        "level": "inferred",
+        "center": [
+          20.105,
+          16.64,
+          -1.644
+        ],
+        "size": [
+          13.21,
+          10.4,
+          0.1
+        ]
+      },
+      {
+        "id": "iod",
+        "name": "I/O 芯粒 · 6 nm",
+        "label": "I/O 芯粒 · 6 nm",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "单独的 I/O 芯粒位于两颗 CCD 上方，承载内存控制器、PCIe、显示和 Radeon 图形功能。上表面为平整金属化背面。芯片位置来自去盖照片，厚度和表层构造按同封装推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          8.4
+        ],
+        "level": "verified",
+        "center": [
+          20.105,
+          16.64,
+          -1.194
+        ],
+        "size": [
+          12.52,
+          9.71,
+          0.8
+        ]
+      },
+      {
+        "id": "joint-l",
+        "name": "左组 · 倒装接合",
+        "label": "左组 · 倒装接合",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.95
+        ],
+        "level": "inferred",
+        "center": [
+          15.285,
+          28.98,
+          -1.644
+        ],
+        "size": [
+          9.523,
+          8.493,
+          0.1
+        ]
+      },
+      {
+        "id": "sram-l",
+        "name": "左组 · 64 MB 下置缓存",
+        "label": "左组 · 64 MB 下置缓存",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          6.45
+        ],
+        "level": "verified",
+        "center": [
+          15.396,
+          28.98,
+          -1.5825
+        ],
+        "size": [
+          9.157,
+          7.905,
+          0.023
+        ]
+      },
+      {
+        "id": "ccd-l",
+        "name": "左组 · Zen 5 计算芯粒",
+        "label": "左组 · Zen 5 计算芯粒",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          10.35
+        ],
+        "level": "verified",
+        "center": [
+          15.396,
+          28.98,
+          -1.1825
+        ],
+        "size": [
+          9.057,
+          7.805,
+          0.777
+        ]
+      },
+      {
+        "id": "joint-r",
+        "name": "右组 · 倒装接合",
+        "label": "右组 · 倒装接合",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.95
+        ],
+        "level": "inferred",
+        "center": [
+          24.827,
+          28.98,
+          -1.644
+        ],
+        "size": [
+          9.523,
+          8.493,
+          0.1
+        ]
+      },
+      {
+        "id": "sram-r",
+        "name": "右组 · 64 MB 下置缓存",
+        "label": "右组 · 64 MB 下置缓存",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          6.45
+        ],
+        "level": "verified",
+        "center": [
+          24.716,
+          28.98,
+          -1.5825
+        ],
+        "size": [
+          9.157,
+          7.905,
+          0.023
+        ]
+      },
+      {
+        "id": "ccd-r",
+        "name": "右组 · Zen 5 计算芯粒",
+        "label": "右组 · Zen 5 计算芯粒",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          10.35
+        ],
+        "level": "verified",
+        "center": [
+          24.716,
+          28.98,
+          -1.1825
+        ],
+        "size": [
+          9.057,
+          7.805,
+          0.777
+        ]
+      }
+    ],
+    "skill": {
+      "scopeNote": "采用 AKIBA 的 CF 2544PGY 同款顶盖样本，序号遮挡处留白。HardZone 与 CoolPC 背照交叉验证 1,718 个接触盘，正面去耦位置和芯粒朝向取自 Thermal Grizzly 去盖图。官方确认双组 3D V-Cache。总厚约 5.78 mm、芯粒细分厚度、底填、焊点、胶脚与热盖底腔按同代资料估算。显微图采用同代 9600X 芯粒对照，独立缓存仅展示结构示意。",
+      "hide": [
+        "ihs",
+        "gasket",
+        "tim"
+      ],
+      "port": [
+        0.012,
+        -1,
+        0.132
+      ],
+      "focus": [
+        "ccd-l"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "ryzen-9-9950x3d2-dual-edition",
+    "sku": "9950X3D2",
+    "category": "cpu",
+    "rev": "v-29779ca24d0942",
+    "hash": "v-29779ca24d0942",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "AM5 有机载板",
+        "name": "AM5 有机载板",
+        "subtitle": "AM5 有机载板",
+        "title": "AM5 有机载板",
+        "description": "40 × 40 mm。两处偏心定位槽与左上金三角确定安装方向。正面可见点由去盖照片取样，仅显示表面差异。浅色切边和双面阻焊分层建模，内部导体走线、基板叠层及 1.16 mm 厚度属推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "fiducials",
+        "part": "fiducials",
+        "label": "金三角与光学标记",
+        "name": "金三角与光学标记",
+        "subtitle": "金三角与光学标记",
+        "title": "金三角与光学标记",
+        "description": "正面左上角和背面右上角的金三角相互对应，开盖后还可看到右侧两枚圆形标记和左下方一枚方形标记。微点由实拍亮度差取样，没有赋予信号名。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "1,718 枚镀金触盘",
+        "name": "1,718 枚镀金触盘",
+        "subtitle": "1,718 枚镀金触盘",
+        "title": "1,718 枚镀金触盘",
+        "description": "两组各 859 枚扁平镀金触盘。沿读字方向看，行内节距为 0.94 mm，同组行距为 0.81 mm，奇偶行错开 0.47 mm。背面对照照片逐点配准，保留中央分隔和上下缺位。边角半径、开窗尺寸及厚度按照片估算，未分配电气信号。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "north-l",
+        "part": "north-l",
+        "label": "左上排 · 正面去耦岛",
+        "name": "左上排 · 正面去耦岛",
+        "subtitle": "左上排 · 正面去耦岛",
+        "title": "左上排 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 16 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "south-l",
+        "part": "south-l",
+        "label": "左下排 · 正面去耦岛",
+        "name": "左下排 · 正面去耦岛",
+        "subtitle": "左下排 · 正面去耦岛",
+        "title": "左下排 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "flank-l",
+        "part": "flank-l",
+        "label": "左侧翼 · 正面去耦岛",
+        "name": "左侧翼 · 正面去耦岛",
+        "subtitle": "左侧翼 · 正面去耦岛",
+        "title": "左侧翼 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "north-r",
+        "part": "north-r",
+        "label": "右上排 · 正面去耦岛",
+        "name": "右上排 · 正面去耦岛",
+        "subtitle": "右上排 · 正面去耦岛",
+        "title": "右上排 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 10 处带端帽的贴装件和 6 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "south-r",
+        "part": "south-r",
+        "label": "右下排 · 正面去耦岛",
+        "name": "右下排 · 正面去耦岛",
+        "subtitle": "右下排 · 正面去耦岛",
+        "title": "右下排 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 10 处带端帽的贴装件。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "flank-r",
+        "part": "flank-r",
+        "label": "右侧翼 · 正面去耦岛",
+        "name": "右侧翼 · 正面去耦岛",
+        "subtitle": "右侧翼 · 正面去耦岛",
+        "title": "右侧翼 · 正面去耦岛",
+        "description": "去盖照片中这一组可见约 53 处带端帽的贴装件和 8 处裸露焊位。排列按 Thermal Grizzly 同款样本配准。采用 0402 外形和独立的焊料层，具体电容值、内部接线及涂层厚度未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "gasket",
+        "part": "gasket",
+        "label": "八处盖脚粘合层",
+        "name": "八处盖脚粘合层",
+        "subtitle": "八处盖脚粘合层",
+        "title": "八处盖脚粘合层",
+        "description": "四个转角和四条边设有支承部。依据同平台去盖残留位置，按八个落点制作独立胶层。原料配方、胶量和 0.115 mm 的装配厚度均为估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "adhesive"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "镀镍铜散热盖",
+        "name": "镀镍铜散热盖",
+        "subtitle": "镀镍铜散热盖",
+        "title": "镀镍铜散热盖",
+        "description": "八处外伸支承形成有台阶的轮廓。顶部圆形定位凹点、品牌图形和型号以 AKIBA 同型号 CF 2544PGY 样本为准，个体序号留白。打开后可查看盖底腔体、足部及三处热接触区。盖板厚度与腔深按 AM5 同封装剖面估算。左右压肩与对应支脚按同款照片及共用 AM5 压框配准，接合尺寸为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ihs"
+      },
+      {
+        "id": "tim",
+        "part": "tim",
+        "label": "三处钎焊界面",
+        "name": "三处钎焊界面",
+        "subtitle": "三处钎焊界面",
+        "title": "三处钎焊界面",
+        "description": "金属界面层只落在 I/O 芯粒及两组计算芯粒的背硅金属化表面。结合 AM5 同封装去盖资料推算约 0.175 mm。打开热盖时同步卸下此层，露出三处镜面。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "tim"
+      },
+      {
+        "id": "joint-io",
+        "part": "joint-io",
+        "label": "I/O · 倒装接合",
+        "name": "I/O · 倒装接合",
+        "subtitle": "I/O · 倒装接合",
+        "title": "I/O · 倒装接合",
+        "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "iod",
+        "part": "iod",
+        "label": "I/O 芯粒 · 6 nm",
+        "name": "I/O 芯粒 · 6 nm",
+        "subtitle": "I/O 芯粒 · 6 nm",
+        "title": "I/O 芯粒 · 6 nm",
+        "description": "单独的 I/O 芯粒位于两颗 CCD 上方，承载内存控制器、PCIe、显示和 Radeon 图形功能。上表面为平整金属化背面。芯片位置来自去盖照片，厚度和表层构造按同封装推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "joint-l",
+        "part": "joint-l",
+        "label": "左组 · 倒装接合",
+        "name": "左组 · 倒装接合",
+        "subtitle": "左组 · 倒装接合",
+        "title": "左组 · 倒装接合",
+        "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "sram-l",
+        "part": "sram-l",
+        "label": "左组 · 64 MB 下置缓存",
+        "name": "左组 · 64 MB 下置缓存",
+        "subtitle": "左组 · 64 MB 下置缓存",
+        "title": "左组 · 64 MB 下置缓存",
+        "description": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-l",
+        "part": "ccd-l",
+        "label": "左组 · Zen 5 计算芯粒",
+        "name": "左组 · Zen 5 计算芯粒",
+        "subtitle": "左组 · Zen 5 计算芯粒",
+        "title": "左组 · Zen 5 计算芯粒",
+        "description": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "joint-r",
+        "part": "joint-r",
+        "label": "右组 · 倒装接合",
+        "name": "右组 · 倒装接合",
+        "subtitle": "右组 · 倒装接合",
+        "title": "右组 · 倒装接合",
+        "description": "芯粒通过 C4 凸点与有机基板连接，外围底填用于分散热应力。只展示边缘代表性凸点和底填结构，数量、位置及高度均为剖面示意，不能据此判断焊球或电源引脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "sram-r",
+        "part": "sram-r",
+        "label": "右组 · 64 MB 下置缓存",
+        "name": "右组 · 64 MB 下置缓存",
+        "subtitle": "右组 · 64 MB 下置缓存",
+        "title": "右组 · 64 MB 下置缓存",
+        "description": "每颗计算芯粒下方各有一片 64 MB 3D V-Cache。该层与对应 CCD 内的 32 MB 共同构成一组 96 MB L3。厚度、金属布线层和四周约 0.05 mm 的伸边借鉴 9800X3D 同代截面，仅解释堆叠关系。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "ccd-r",
+        "part": "ccd-r",
+        "label": "右组 · Zen 5 计算芯粒",
+        "name": "右组 · Zen 5 计算芯粒",
+        "subtitle": "右组 · Zen 5 计算芯粒",
+        "title": "右组 · Zen 5 计算芯粒",
+        "description": "8 个 Zen 5 核心、16 线程，各核心配 1 MB L2，组内共享 32 MB 原生 L3。计算层在额外缓存上方。开盖见到的是金属化背硅，显微层另用同代样片解释电路。支撑硅和有源层厚度为工程推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      }
+    ],
+    "scope": "采用 AKIBA 的 CF 2544PGY 同款顶盖样本，序号遮挡处留白。HardZone 与 CoolPC 背照交叉验证 1,718 个接触盘，正面去耦位置和芯粒朝向取自 Thermal Grizzly 去盖图。官方确认双组 3D V-Cache。总厚约 5.78 mm、芯粒细分厚度、底填、焊点、胶脚与热盖底腔按同代资料估算。显微图采用同代 9600X 芯粒对照，独立缓存仅展示结构示意。",
+    "width": 40,
+    "height": 40,
+    "depth": 5.776,
+    "missing": [],
+    "dies": []
+  }
+}

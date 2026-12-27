@@ -1,0 +1,514 @@
+{
+  "id": "epyc-9996",
+  "type": 1,
+  "sku": "100-000001041",
+  "name": "AMD EPYC 9996",
+  "brand": "AMD",
+  "cn": "霄龙 9996",
+  "url": "https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9996.html",
+  "chip": "Zen 6c",
+  "socket": "SP7",
+  "form": "LGA7536",
+  "memory": "DDR5",
+  "tags": [
+    "Venice Dense",
+    "256 核 512 线程",
+    "1,024 MB L3",
+    "16 通道 DDR5",
+    "SP7"
+  ],
+  "specs": [
+    [
+      "型号与封装",
+      [
+        [
+          "系列",
+          "EPYC 9006 · Venice Dense"
+        ],
+        [
+          "散片号",
+          "100-000001041",
+          29
+        ],
+        [
+          "接口",
+          "SP7 · 7,536 触盘",
+          2
+        ],
+        [
+          "载板",
+          "80 × 76 mm",
+          0
+        ],
+        [
+          "平台",
+          "单路或双路"
+        ],
+        [
+          "默认 TDP",
+          "600 W"
+        ],
+        [
+          "可配置 TDP",
+          "400–600 W"
+        ]
+      ]
+    ],
+    [
+      "计算与缓存",
+      [
+        [
+          "架构",
+          "Zen 6c · 2 nm"
+        ],
+        [
+          "核心 / 线程",
+          "256 核 / 512 线程"
+        ],
+        [
+          "基础 / 最高加速",
+          "2.55 / 4.1 GHz"
+        ],
+        [
+          "计算芯粒",
+          "8 片，每片 32 核",
+          15
+        ],
+        [
+          "每核 L2",
+          "1 MB"
+        ],
+        [
+          "每组共享 L3",
+          "128 MB · 每片一组",
+          19
+        ],
+        [
+          "L3 总量",
+          "1,024 MB"
+        ]
+      ]
+    ],
+    [
+      "内存与互连",
+      [
+        [
+          "I/O 芯粒",
+          "2 片，每片 8 个内存通道",
+          23
+        ],
+        [
+          "内存",
+          "16 通道 DDR5"
+        ],
+        [
+          "RDIMM",
+          "最高 8,000 MT/s"
+        ],
+        [
+          "MRDIMM",
+          "最高 12,800 MT/s"
+        ],
+        [
+          "单路 PCIe",
+          "PCIe 6.0 ×96",
+          24
+        ],
+        [
+          "双路整机 PCIe",
+          "平台合计至多 128 条"
+        ],
+        [
+          "封装互连",
+          "2.5D · 扇出桥截面示意",
+          12
+        ]
+      ]
+    ],
+    [
+      "拆解参照",
+      [
+        [
+          "热盖",
+          "实拍样本 2629SSK",
+          29
+        ],
+        [
+          "热界面",
+          "十处接触区 · 推定",
+          27
+        ],
+        [
+          "正面去耦",
+          "按去盖展品配准",
+          5
+        ],
+        [
+          "背面去耦",
+          "47 件 · SP7 样本参照",
+          3
+        ],
+        [
+          "触盘位置",
+          "参照 9686F 与 SP7 展品",
+          2
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "SP7 有机载板",
+      "SP7 有机载板",
+      "正面横 80 × 纵 76 mm，左下金三角定向。上、下阻焊与封装切边分层，约 1.44 mm 厚度和内部层序由封装结构估算。依据 AMD 平台尺寸与 SP7 实拍对齐。未获得布线图，未标注内部信号。"
+    ],
+    [
+      "金三角与对位标记",
+      "金三角与对位标记",
+      "从正面读字时三角在左下，翻到背面后出现在右下。两颗上角圆点和右下小方点取自同平台去盖照，背角小环与菱形参照展品。未给测试点分配电气功能。"
+    ],
+    [
+      "7,536 枚镀金触盘",
+      "7,536 枚镀金触盘",
+      "处理器背面的四个接触区各含 1,884 枚触盘，中央十字形空区和边缘缺口留空。GIGABYTE 确认 SP7 触点总数，位置基于 9686F 清晰背照与 SP7 展品交叉配准。相邻触盘近距约 0.90 mm，镀层、开窗和尺寸按照片估算。没有针脚信号表。"
+    ],
+    [
+      "背面去耦岛 · 47 件",
+      "背面去耦岛 · 47 件",
+      "SP7 展品和 9686F 背照的中心区均可辨出五列七件，边上两列各六件，错开半行。按这两张参照放置 47 颗无字贴片、端帽及焊脚。9996 个体的封装、容值和物料清单待核。"
+    ],
+    [
+      "中心双环与空焊位",
+      "中心双环与空焊位",
+      "从背面看，左上与右下有金属环，另两个对角各有一对细小焊点。依据 Venice SP7 展品和 9686F 复原外观，不能据此指定测试电压或电气用途。"
+    ],
+    [
+      "上侧去耦带 · 85 件",
+      "上侧去耦带 · 85 件",
+      "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。"
+    ],
+    [
+      "下侧去耦带 · 85 件",
+      "下侧去耦带 · 85 件",
+      "依据 SP7 去盖展样，外排 42 处、内排 43 处，沿长边错开半格。下沿反光与遮挡部分按另一视角和对边补齐。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。"
+    ],
+    [
+      "左侧去耦带 · 56 件",
+      "左侧去耦带 · 56 件",
+      "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。"
+    ],
+    [
+      "右侧去耦带 · 56 件",
+      "右侧去耦带 · 56 件",
+      "依据 SP7 去盖展样，两列各 28 处，端电极沿竖直方向。采用与影像尺度相符的 0402 标准外形。9996 实装料值、具体封装和焊脚轮廓未获物料表。"
+    ],
+    [
+      "倒装焊点与底填",
+      "倒装焊点与底填",
+      "基板与上方扇出层之间有焊点及底部填充。只在周缘展示代表性凸点，中央用连续底填表示。没有同版球位图或剖面，间距、数量和层高不可用于制造。"
+    ],
+    [
+      "扇出层与桥槽",
+      "扇出层与桥槽",
+      "八颗 CCD 紧贴两颗 I/O 芯粒，AMD 使用 2.5D 封装缩短数据路径。此件展示再布线承载面、桥接槽和窄边。承载层厚度与槽尺寸是按去盖轮廓估算的剖面示意。"
+    ],
+    [
+      "右翼扇出桥",
+      "右翼扇出桥",
+      "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。"
+    ],
+    [
+      "左翼扇出桥",
+      "左翼扇出桥",
+      "每片 CCD 都与邻近 IOD 相连。依 AMD 的 Elevated Fanout Bridge 资料，在四处接缝下方分别做出短距桥接截面。实际桥片总数、尺寸、金属化区域和键合点排列未公开。"
+    ],
+    [
+      "双 IOD 互连截面",
+      "双 IOD 互连截面",
+      "两颗 IOD 之间通过低延迟 Infinity Fabric Link 交换数据。图中在相邻短边下方放置桥接截面说明互连位置。桥的实际分段和布线未公开。"
+    ],
+    [
+      "芯粒微接合层",
+      "芯粒微接合层",
+      "芯粒电路侧朝向桥接与扇出层，散热侧朝向热盖。这里以分片接合膜、间隙与边缘底填说明层序。未取得同片微凸点坐标，未画入引脚连接。"
+    ],
+    [
+      "左上 CCD 1",
+      "左上 CCD 1",
+      "左上 CCD 1 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "左中上 CCD 2",
+      "左中上 CCD 2",
+      "左中上 CCD 2 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "左中下 CCD 3",
+      "左中下 CCD 3",
+      "左中下 CCD 3 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "左下 CCD 4",
+      "左下 CCD 4",
+      "左下 CCD 4 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "右上 CCD 5",
+      "右上 CCD 5",
+      "右上 CCD 5 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "右中上 CCD 6",
+      "右中上 CCD 6",
+      "右中上 CCD 6 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入上方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "右中下 CCD 7",
+      "右中下 CCD 7",
+      "右中下 CCD 7 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "右下 CCD 8",
+      "右下 CCD 8",
+      "右下 CCD 8 启用 32 个 Zen 6c 核心，可同时运行 64 个线程。每核配 1 MB L2，单个 CCX 共享 128 MB L3。通过 GMI 接入下方 I/O 芯粒。AMD 确认组成，硅片投影参考 SP7 长芯粒展品，厚度推定。"
+    ],
+    [
+      "上方 I/O 芯粒",
+      "上方 I/O 芯粒",
+      "两块相同的 I/O 芯粒反向布置。上方接入 CCD 1、2、5、6。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。"
+    ],
+    [
+      "下方 I/O 芯粒",
+      "下方 I/O 芯粒",
+      "两块相同的 I/O 芯粒反向布置。下方接入 CCD 3、4、7、8。每片管理八个 DDR5 通道，并承担 PCIe 6.0、CXL 3.1 与 Infinity Fabric 互连。单片边界取自 SP7 展品，厚度与有源层截面为推定。"
+    ],
+    [
+      "下缘四块窄片",
+      "下缘四块窄片",
+      "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。"
+    ],
+    [
+      "上缘四块窄片",
+      "上缘四块窄片",
+      "Venice SP7 去盖近照中，I/O 芯粒外端沿短边可见四个独立窄区。按展品放置，具体用料和作用没有确证，不计入计算核心、缓存或 I/O 数量。"
+    ],
+    [
+      "十处芯粒热界面",
+      "十处芯粒热界面",
+      "按八片 CCD 与双 IOD 的有效接触区独立铺设，移盖后可单独隐藏。这里展示约 0.108 mm 厚的传热层，原装导热材料、形状和润湿范围未获同型号剖面确认。"
+    ],
+    [
+      "底缘粘合层",
+      "底缘粘合层",
+      "SP7 展品外围有粘合边界。沿盖脚底面放置浅色基板上的深色胶道，避开器件和定位角。断口、胶量和 0.115 mm 厚度属于外观估计。"
+    ],
+    [
+      "EPYC 9996 散热盖",
+      "EPYC 9996 散热盖",
+      "按 StorageReview 手中这颗 EPYC 9996 的 2629SSK 字版绘制，散片号 100-000001041。实物外缘有两级轮廓、上下内收的中央槽和四个大圆角。镀镍铜结构、底腔与盖脚截面依据去盖照片估算，个体追溯号未转写。"
+    ]
+  ],
+  "note": "热盖字版取自 StorageReview 的 EPYC 9996 样本。7,536 枚触盘与背面中心岛参照同平台 9686F 和 SP7 展品，未获 9996 背照及电气图。AMD 确认八颗 32 核 Zen 6c 与双 IOD。芯粒投影、四边去耦参照去盖展品，约 6.03 mm 的总厚、盖内腔、界面、桥接和焊点层序属推定。芯粒功能区为自绘示意。",
+  "evidence": [
+    [
+      "AMD · EPYC 9006 架构手册第 6–8 页",
+      "https://docs.amd.com/api/khub/documents/erxSLln6OQx26yZNNjGVzw/content#page=6",
+      ""
+    ],
+    [
+      "StorageReview · 9996 实拍与双 IOD 分析",
+      "https://www.storagereview.com/review/amd-epyc-venice-sp7-review",
+      ""
+    ],
+    [
+      "ServeTheHome · SP7 展示样片去盖及背照",
+      "https://www.servethehome.com/amd-takes-the-lid-off-of-next-gen-epyc-9006-venice-as-zen-6-comes-to-servers/",
+      ""
+    ],
+    [
+      "ServeTheHome · SP7 同平台 9686F 触盘参照",
+      "https://www.servethehome.com/amd-epyc-9006-results-are-here-and-amd-delivers-a-knockout-part-deux/4/",
+      ""
+    ],
+    [
+      "GIGABYTE · MD25-CG0 插座规格",
+      "https://download.gigabyte.com/FileList/DataSheet/GIGABYTE%20MD25-CG0%20%28Rev.%201.x%29_datasheet.pdf?v=8fee9bc40b66da516c18f00bd5a4d7bd",
+      ""
+    ],
+    [
+      "AMD · SP7 外形与尺寸发布页",
+      "https://cdn.mos.cms.futurecdn.net/QZupd9HQSPciNhrFiUApRC.jpg",
+      ""
+    ],
+    [
+      "AMD · 扇出桥说明页",
+      "https://cdn.mos.cms.futurecdn.net/gzPfDY7rMmjT8T6i4FfMQC.jpg",
+      ""
+    ],
+    [
+      "Chips and Cheese · AMD 设计负责人谈 Zen 6c",
+      "https://chipsandcheese.com/p/talking-venice-with-mahesh-subramony",
+      ""
+    ],
+    [
+      "TECH+ · Venice 两款封装尺寸",
+      "https://news.mynavi.jp/techplus/article/20261112-5306951/",
+      ""
+    ],
+    [
+      "AMD 经 Tom’s Hardware · SP7 平台",
+      "https://www.tomshardware.com/pc-components/cpus/amd-zen-6-epyc-venice-deep-dive-and-benchmarking-dual-epyc-9996-with-1-024-threads-delivers-up-to-93-percent-performance-gain-gen-on-gen-9686f-outclasses-nvidias-vera",
+      "AMD 发布会载明 76 × 80 mm 和平台规格。该尺寸用于大面配准，未标注厚度或机械公差。"
+    ],
+    [
+      "AMD 文档 73202 Rev. 1.0 · EPYC 9006 架构",
+      "https://docs.amd.com/api/khub/documents/erxSLln6OQx26yZNNjGVzw/content",
+      "第 6–8 页图 2-2、2-4、2-5，单 CCX、32 个启用核心共享 128 MB L3，两颗相同的 IOD 相互连接。"
+    ],
+    [
+      "ServeTheHome · EPYC 9686F 同封装正面",
+      "https://www.servethehome.com/amd-epyc-9006-results-are-here-and-amd-delivers-a-knockout-part-deux/",
+      "用于正交校核双阶轮廓、缺口及标识比例。9686F 为不同产品，不转移文字、批号和内部配置。"
+    ]
+  ],
+  "keywords": [
+    "100-000001041"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "assembly": {
+    "id": "epyc-9996",
+    "sku": "100-000001041",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-04c5590117664a",
+    "scope": "热盖字版取自 StorageReview 的 EPYC 9996 样本。7,536 枚触盘与背面中心岛参照同平台 9686F 和 SP7 展品，未获 9996 背照及电气图。AMD 确认八颗 32 核 Zen 6c 与双 IOD。芯粒投影、四边去耦参照去盖展品，约 6.03 mm 的总厚、盖内腔、界面、桥接和焊点层序属推定。芯粒功能区为自绘示意。",
+    "width": 80,
+    "height": 76,
+    "depth": 6.028,
+    "missing": [],
+    "dies": [],
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate"
+      },
+      {
+        "id": "alignment",
+        "part": "alignment"
+      },
+      {
+        "id": "lands",
+        "part": "lands"
+      },
+      {
+        "id": "island",
+        "part": "island"
+      },
+      {
+        "id": "island-marks",
+        "part": "island-marks"
+      },
+      {
+        "id": "caps-n",
+        "part": "caps-n"
+      },
+      {
+        "id": "caps-s",
+        "part": "caps-s"
+      },
+      {
+        "id": "caps-w",
+        "part": "caps-w"
+      },
+      {
+        "id": "caps-e",
+        "part": "caps-e"
+      },
+      {
+        "id": "c4",
+        "part": "c4"
+      },
+      {
+        "id": "rdl",
+        "part": "rdl"
+      },
+      {
+        "id": "efb-east",
+        "part": "efb-east"
+      },
+      {
+        "id": "efb-west",
+        "part": "efb-west"
+      },
+      {
+        "id": "fabric",
+        "part": "fabric"
+      },
+      {
+        "id": "attach",
+        "part": "attach"
+      },
+      {
+        "id": "ccd-1",
+        "part": "ccd-1"
+      },
+      {
+        "id": "ccd-2",
+        "part": "ccd-2"
+      },
+      {
+        "id": "ccd-3",
+        "part": "ccd-3"
+      },
+      {
+        "id": "ccd-4",
+        "part": "ccd-4"
+      },
+      {
+        "id": "ccd-5",
+        "part": "ccd-5"
+      },
+      {
+        "id": "ccd-6",
+        "part": "ccd-6"
+      },
+      {
+        "id": "ccd-7",
+        "part": "ccd-7"
+      },
+      {
+        "id": "ccd-8",
+        "part": "ccd-8"
+      },
+      {
+        "id": "iod-a",
+        "part": "iod-a"
+      },
+      {
+        "id": "iod-b",
+        "part": "iod-b"
+      },
+      {
+        "id": "edge-s",
+        "part": "edge-s"
+      },
+      {
+        "id": "edge-n",
+        "part": "edge-n"
+      },
+      {
+        "id": "tim",
+        "part": "tim"
+      },
+      {
+        "id": "seal",
+        "part": "seal"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs"
+      }
+    ]
+  }
+}
