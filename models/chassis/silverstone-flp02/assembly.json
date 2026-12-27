@@ -1,0 +1,6616 @@
+{
+  "name": "FLP02",
+  "info": {
+    "storage": {
+      "version": 1,
+      "note": "三块独立仿软驱盖后为通窗。控制器按出厂第四格布置。最上格受长顶排限制。两层前托可拆，后部两托板与下仓两块硬盘分别计位。",
+      "bays": [
+        {
+          "id": "odd1",
+          "label": "5.25 英寸外露位 1",
+          "formats": [
+            "5.25"
+          ],
+          "owner": "odd-upper",
+          "note": "安装随箱 U 形小支架，280 / 360 顶排禁用。须有后侧螺孔。190 mm 为 ATX 条件估算，SSI-CEB 或大接头需复核，机尾束线另计。",
+          "fanSlots": [
+            "top-120-3",
+            "top-140-2",
+            "top-160-2"
+          ],
+          "rails": [
+            "roof280",
+            "roof360"
+          ],
+          "external": true,
+          "side": true,
+          "maxDepth": 190,
+          "maxWidth": 146.78,
+          "stack": "front",
+          "order": 1,
+          "pitch": 41.3,
+          "aperture": 41.3,
+          "bridge": "open",
+          "bridgeNote": "三格连续开口。C122–136 可见两侧冲压舌、前方卡槽，无横跨开口的隔桥。跨位模块仍须核实其后排螺孔。",
+          "placements": {
+            "5.25": {
+              "owner": "odd-upper",
+              "at": [
+                231.005,
+                193.9,
+                0
+              ],
+              "along": [
+                0,
+                0,
+                -1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [
+                "odd-clip",
+                "odd-clip-screws"
+              ],
+              "hide": [
+                "blank-1",
+                "cam-1",
+                "latch-1"
+              ]
+            }
+          }
+        },
+        {
+          "id": "odd2",
+          "label": "5.25 英寸外露位 2",
+          "formats": [
+            "5.25"
+          ],
+          "owner": "odd-cage",
+          "note": "取下独立盖板。须有后侧螺孔。190 mm 为 ATX 条件估算，SSI-CEB 或大接头需复核，机尾束线另计。",
+          "rails": [],
+          "external": true,
+          "side": true,
+          "maxDepth": 190,
+          "maxWidth": 146.78,
+          "stack": "front",
+          "order": 2,
+          "pitch": 41.3,
+          "aperture": 41.3,
+          "bridge": "open",
+          "bridgeNote": "三格连续开口。C122–136 可见两侧冲压舌、前方卡槽，无横跨开口的隔桥。跨位模块仍须核实其后排螺孔。",
+          "placements": {
+            "5.25": {
+              "owner": "odd-cage",
+              "at": [
+                231.005,
+                152.6,
+                0
+              ],
+              "along": [
+                0,
+                0,
+                -1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": [
+                "blank-2",
+                "cam-2",
+                "latch-2"
+              ]
+            }
+          }
+        },
+        {
+          "id": "odd3",
+          "label": "5.25 英寸外露位 3",
+          "formats": [
+            "5.25"
+          ],
+          "owner": "odd-cage",
+          "note": "取下独立盖板。须有后侧螺孔。190 mm 为 ATX 条件估算，SSI-CEB 或大接头需复核，机尾束线另计。",
+          "rails": [],
+          "external": true,
+          "side": true,
+          "maxDepth": 190,
+          "maxWidth": 146.78,
+          "stack": "front",
+          "order": 3,
+          "pitch": 41.3,
+          "aperture": 41.3,
+          "bridge": "open",
+          "bridgeNote": "三格连续开口。C122–136 可见两侧冲压舌、前方卡槽，无横跨开口的隔桥。跨位模块仍须核实其后排螺孔。",
+          "placements": {
+            "5.25": {
+              "owner": "odd-cage",
+              "at": [
+                231.005,
+                111.3,
+                0
+              ],
+              "along": [
+                0,
+                0,
+                -1
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": [
+                "blank-3",
+                "cam-3",
+                "latch-3"
+              ]
+            }
+          }
+        },
+        {
+          "id": "combo1",
+          "label": "前方组合托盘 · 上",
+          "formats": [
+            "3.5",
+            "2.5"
+          ],
+          "owner": "combo-high",
+          "note": "按底孔固定，每层两种规格共用。卡长超过 279 时先移除。",
+          "side": false,
+          "maxHeight": 29.4,
+          "maxDepth": 150,
+          "placements": {
+            "2.5": {
+              "refDepth": 100,
+              "overhang": {
+                "SATA": 2.3,
+                "U.2": 2.6
+              },
+              "owner": "combo-high",
+              "at": [
+                114.005,
+                -38.6,
+                0
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            },
+            "3.5": {
+              "owner": "combo-high",
+              "at": [
+                114.005,
+                -38.6,
+                0
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "ssd1",
+          "label": "背面 2.5 英寸托板 1",
+          "formats": [
+            "2.5"
+          ],
+          "owner": "ssd-1",
+          "note": "盘底朝内、接头朝电源仓，先拆托板再锁盘。",
+          "side": false,
+          "maxHeight": 15,
+          "maxDepth": 102,
+          "placements": {
+            "2.5": {
+              "refDepth": 100,
+              "overhang": {
+                "SATA": 2.3,
+                "U.2": 2.6
+              },
+              "owner": "ssd-1",
+              "at": [
+                -157.995,
+                -48.8,
+                -90.665
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "lower1",
+          "label": "下仓 3.5 英寸笼 · 上",
+          "formats": [
+            "3.5"
+          ],
+          "owner": "psu-basket",
+          "note": "背线侧抽出盘笼，锁两侧凹孔后复位，长电源另核插头。",
+          "side": true,
+          "maxHeight": 26.2,
+          "maxDepth": 149,
+          "placements": {
+            "3.5": {
+              "owner": "psu-basket",
+              "at": [
+                109.505,
+                -181.35,
+                -11
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "combo2",
+          "label": "前方组合托盘 · 下",
+          "formats": [
+            "3.5",
+            "2.5"
+          ],
+          "owner": "combo-low",
+          "note": "按底孔固定，每层两种规格共用。卡长超过 279 时先移除。",
+          "side": false,
+          "maxHeight": 29.4,
+          "maxDepth": 150,
+          "placements": {
+            "2.5": {
+              "refDepth": 100,
+              "overhang": {
+                "SATA": 2.3,
+                "U.2": 2.6
+              },
+              "owner": "combo-low",
+              "at": [
+                114.005,
+                -90.6,
+                0
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            },
+            "3.5": {
+              "owner": "combo-low",
+              "at": [
+                114.005,
+                -90.6,
+                0
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "ssd2",
+          "label": "背面 2.5 英寸托板 2",
+          "formats": [
+            "2.5"
+          ],
+          "owner": "ssd-2",
+          "note": "盘底朝内、接头朝电源仓，先拆托板再锁盘。",
+          "side": false,
+          "maxHeight": 15,
+          "maxDepth": 102,
+          "placements": {
+            "2.5": {
+              "refDepth": 100,
+              "overhang": {
+                "SATA": 2.3,
+                "U.2": 2.6
+              },
+              "owner": "ssd-2",
+              "at": [
+                -75.995,
+                -48.8,
+                -90.665
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "lower2",
+          "label": "下仓 3.5 英寸笼 · 下",
+          "formats": [
+            "3.5"
+          ],
+          "owner": "psu-basket",
+          "note": "背线侧抽出盘笼，锁两侧凹孔后复位，长电源另核插头。",
+          "side": true,
+          "maxHeight": 26.2,
+          "maxDepth": 149,
+          "placements": {
+            "3.5": {
+              "owner": "psu-basket",
+              "at": [
+                109.505,
+                -211.35,
+                -11
+              ],
+              "along": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        }
+      ]
+    },
+    "routing": {
+      "version": 1,
+      "zones": [
+        {
+          "id": "floor-return",
+          "owner": "psu-deck",
+          "label": "电源前端至盘笼的收线区",
+          "role": "slack",
+          "at": [
+            8.005,
+            -179,
+            -44
+          ],
+          "size": [
+            78,
+            59,
+            90
+          ]
+        },
+        {
+          "id": "back-return",
+          "owner": "mother-tray",
+          "label": "下仓绕向背板",
+          "role": "channel",
+          "at": [
+            6.005,
+            -138,
+            -98
+          ],
+          "size": [
+            76,
+            50,
+            17
+          ]
+        },
+        {
+          "id": "spine",
+          "owner": "mother-tray",
+          "label": "两竖窗右侧背束",
+          "role": "channel",
+          "at": [
+            19.005,
+            31,
+            -99.5
+          ],
+          "size": [
+            35,
+            232,
+            16
+          ]
+        },
+        {
+          "id": "header",
+          "owner": "mother-tray",
+          "label": "背板上横区",
+          "role": "channel",
+          "at": [
+            -64.995,
+            187,
+            -99
+          ],
+          "size": [
+            161,
+            38,
+            16
+          ]
+        },
+        {
+          "id": "eps-window",
+          "owner": "grommet-eps",
+          "label": "机尾 CPU 供电横窗",
+          "role": "window",
+          "at": [
+            -151.995,
+            204,
+            -83.5
+          ],
+          "size": [
+            50.14,
+            23.34,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -151.995,
+              204,
+              -83.96
+            ],
+            "size": [
+              50.14,
+              23.34,
+              4.5
+            ]
+          }
+        },
+        {
+          "id": "aux-window",
+          "owner": "grommet-aux",
+          "label": "顶板靠前横窗",
+          "role": "window",
+          "at": [
+            -26.495,
+            204,
+            -83.5
+          ],
+          "size": [
+            50.14,
+            23.34,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -26.495,
+              204,
+              -83.96
+            ],
+            "size": [
+              50.14,
+              23.34,
+              4.5
+            ]
+          }
+        },
+        {
+          "id": "main-window",
+          "owner": "grommet-main",
+          "label": "上竖窗",
+          "role": "window",
+          "at": [
+            40.005,
+            94,
+            -83.5
+          ],
+          "size": [
+            23.74,
+            91.14,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              40.005,
+              94,
+              -83.96
+            ],
+            "size": [
+              23.74,
+              91.14,
+              4.5
+            ]
+          }
+        },
+        {
+          "id": "sub-window",
+          "owner": "grommet-sub",
+          "label": "下竖窗",
+          "role": "window",
+          "at": [
+            42.505,
+            -53,
+            -83.5
+          ],
+          "size": [
+            19.96,
+            91.14,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              42.505,
+              -53,
+              -83.96
+            ],
+            "size": [
+              19.96,
+              91.14,
+              4.5
+            ]
+          }
+        },
+        {
+          "id": "psu-hole",
+          "owner": "psu-deck",
+          "label": "卡下方电源仓穿线窗",
+          "role": "window",
+          "at": [
+            -46.995,
+            -131.5,
+            7
+          ],
+          "size": [
+            84,
+            20,
+            21
+          ],
+          "axis": 1,
+          "gate": {
+            "at": [
+              -46.995,
+              -131.975,
+              7
+            ],
+            "size": [
+              84,
+              4,
+              21
+            ]
+          }
+        },
+        {
+          "id": "card-bend",
+          "owner": "psu-deck",
+          "label": "卡下方的理线区",
+          "role": "channel",
+          "at": [
+            -64.995,
+            -72,
+            56
+          ],
+          "size": [
+            84,
+            72,
+            72
+          ]
+        },
+        {
+          "id": "pump-rear",
+          "owner": "tail",
+          "label": "尾扇前方留管弯",
+          "role": "channel",
+          "at": [
+            -148.995,
+            107,
+            52
+          ],
+          "size": [
+            81,
+            104,
+            89
+          ]
+        },
+        {
+          "id": "pump-front",
+          "owner": "roof-rails",
+          "label": "内存上方至前水室",
+          "role": "channel",
+          "at": [
+            -10.995,
+            129,
+            49
+          ],
+          "size": [
+            111,
+            88,
+            88
+          ]
+        },
+        {
+          "id": "tie-bridge-1",
+          "label": "托盘压桥 1",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              27.205,
+              161.4,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            27.205,
+            161.4,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-2",
+          "label": "托盘压桥 2",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              51.705,
+              161.4,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            51.705,
+            161.4,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-3",
+          "label": "托盘压桥 3",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              32.305,
+              9.65,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            32.305,
+            9.65,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-4",
+          "label": "托盘压桥 4",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              51.605,
+              9.65,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            51.605,
+            9.65,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-5",
+          "label": "托盘压桥 5",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -28.095,
+              -120,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -28.095,
+            -120,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-6",
+          "label": "托盘压桥 6",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -121.645,
+              -120,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -121.645,
+            -120,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-7",
+          "label": "托盘压桥 7",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -193.245,
+              -120,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -193.245,
+            -120,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-8",
+          "label": "托盘压桥 8",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -205.395,
+              -10.7,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -205.395,
+            -10.7,
+            -99.1
+          ],
+          "size": [
+            8.5,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-9",
+          "label": "托盘压桥 9",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -205.395,
+              151.9,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -205.395,
+            151.9,
+            -99.1
+          ],
+          "size": [
+            8.5,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-10",
+          "label": "托盘压桥 10",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -12.445,
+              72.9,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -12.445,
+            72.9,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-11",
+          "label": "托盘压桥 11",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -13.595,
+              -19,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -13.595,
+            -19,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-12",
+          "label": "托盘压桥 12",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 0,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -130.895,
+              178.1,
+              -85.64
+            ],
+            "size": [
+              10.04,
+              3.18,
+              2.4
+            ],
+            "axis": 1,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -130.895,
+            178.1,
+            -99.1
+          ],
+          "size": [
+            5,
+            14,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-13",
+          "label": "托盘压桥 13",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 0,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              44.205,
+              192.2,
+              -85.64
+            ],
+            "size": [
+              10.04,
+              3.18,
+              2.4
+            ],
+            "axis": 1,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            44.205,
+            192.2,
+            -99.1
+          ],
+          "size": [
+            5,
+            14,
+            18
+          ]
+        },
+        {
+          "id": "tie-bridge-14",
+          "label": "托盘压桥 14",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              179.105,
+              -92.8,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            179.105,
+            -92.8,
+            -93.8
+          ],
+          "size": [
+            12,
+            5,
+            10
+          ]
+        },
+        {
+          "id": "tie-bridge-15",
+          "label": "托盘压桥 15",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              179.105,
+              148.4,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            179.105,
+            148.4,
+            -93.8
+          ],
+          "size": [
+            12,
+            5,
+            10
+          ]
+        },
+        {
+          "id": "tie-bridge-16",
+          "label": "托盘压桥 16",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              179.105,
+              27.8,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            179.105,
+            27.8,
+            -93.8
+          ],
+          "size": [
+            12,
+            5,
+            10
+          ]
+        },
+        {
+          "id": "tie-bridge-17",
+          "label": "托盘压桥 17",
+          "owner": "tie-loops",
+          "role": "anchor",
+          "axis": 1,
+          "style": "bridge",
+          "thickness": 0.74,
+          "tieSlot": {
+            "at": [
+              -12.445,
+              161.4,
+              -85.64
+            ],
+            "size": [
+              3.18,
+              10.04,
+              2.4
+            ],
+            "axis": 0,
+            "maxWidth": 10.04,
+            "maxThickness": 2.02
+          },
+          "at": [
+            -12.445,
+            161.4,
+            -99.1
+          ],
+          "size": [
+            14,
+            5,
+            18
+          ]
+        },
+        {
+          "id": "rear-trunk",
+          "label": "24 针纵窗外侧束线区",
+          "owner": "mother-tray",
+          "role": "channel",
+          "axis": 1,
+          "branch": true,
+          "at": [
+            34.5,
+            22,
+            -99.7
+          ],
+          "size": [
+            36,
+            261,
+            20
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "id": "eps-high",
+          "label": "从后上方横窗接入 CPU",
+          "family": "eps",
+          "via": [
+            "back-return",
+            "spine",
+            "header",
+            "eps-window"
+          ],
+          "steps": [
+            "电源模组线先从下仓前端绕到背板，线束沿竖孔外侧向上。",
+            "在 CPU 背窗上方转向机尾。穿过横窗后先插供电，再送入顶排。背侧镜头有局部遮挡。"
+          ],
+          "evidence": [
+            "shu-eps",
+            "shu-back",
+            "shu-slack",
+            "tiger-back"
+          ]
+        },
+        {
+          "id": "eps-short",
+          "label": "由 CPU 旁穿回机尾横窗",
+          "family": "eps",
+          "via": [
+            "eps-window"
+          ],
+          "steps": [
+            "从机尾上横窗回到板侧，线束较短时另核背板直达路线。"
+          ],
+          "evidence": [
+            "shu-eps"
+          ]
+        },
+        {
+          "id": "atx-main",
+          "label": "竖直收线后转主板右缘",
+          "family": "atx",
+          "via": [
+            "back-return",
+            "spine",
+            "main-window"
+          ],
+          "steps": [
+            "预留 24 针插头的转弯半径，把背线束固定在上竖窗外侧。",
+            "从上竖窗回主板。宽板会占用部分窗宽，避免压住插座扣具。"
+          ],
+          "evidence": [
+            "shu-atx",
+            "shu-trunk",
+            "tiger-back"
+          ]
+        },
+        {
+          "id": "atx-short",
+          "label": "主板右侧上竖窗短径",
+          "family": "atx",
+          "via": [
+            "main-window"
+          ],
+          "steps": [
+            "在接头处留直线段，穿回上竖窗后核对线长及右侧板。"
+          ],
+          "evidence": [
+            "shu-atx",
+            "shu-back"
+          ]
+        },
+        {
+          "id": "card-feed",
+          "label": "从卡下沿回到电源仓",
+          "family": "gpu",
+          "via": [
+            "psu-hole",
+            "card-bend"
+          ],
+          "steps": [
+            "先确认显卡辅助供电接头出线方向，预留直段。",
+            "从显卡外侧向下弯，绕开支撑柱后穿过仓盖。显卡背壳与侧板合盖空间需另核。"
+          ],
+          "evidence": [
+            "shu-gpu",
+            "shu-support",
+            "aken-gpu"
+          ]
+        },
+        {
+          "id": "blower-mb",
+          "label": "集线板信号线绕主板右缘",
+          "family": "pwm",
+          "via": [
+            "main-window",
+            "spine"
+          ],
+          "steps": [
+            "F20、P20 指定 MB 信号头接主板风扇口。实拍只见共用扎束区，具体信号线按托盘空隙试排。",
+            "先接主板端及集线板端，风扇转速回传插头接红色 FAN1。"
+          ],
+          "evidence": [
+            "aken-empty",
+            "tiger-back"
+          ]
+        },
+        {
+          "id": "loop-front",
+          "label": "从内存上方向前部水室回转",
+          "family": "hose",
+          "via": [
+            "pump-front"
+          ],
+          "when": {
+            "rail": [
+              "roof120",
+              "roof140",
+              "roof240",
+              "roof280",
+              "roof360"
+            ],
+            "flipRail": false
+          },
+          "steps": [
+            "软管从内存上方绕过，靠机头一端回到顶排。",
+            "两管分别验弯曲与盖板净空。安装长排时先让出最上方光驱位。"
+          ],
+          "evidence": [
+            "shu-pipe"
+          ]
+        },
+        {
+          "id": "loop-aft",
+          "label": "后扇前方向后水室回转",
+          "family": "hose",
+          "via": [
+            "pump-rear"
+          ],
+          "when": {
+            "rail": [
+              "roof120",
+              "roof140",
+              "roof240",
+              "roof280",
+              "roof360"
+            ],
+            "flipRail": true
+          },
+          "steps": [
+            "顶排水室接头朝机尾，后扇前给两根软管各留回转空间。",
+            "检查泵盖及尾扇净空。弯头内侧在视频中被遮挡。"
+          ],
+          "evidence": [
+            "aken-roof",
+            "aken-final"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "shu-eps",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "CPU 背窗上方线束向机尾转弯，穿过后上方横孔。主板端针脚在正面遮挡。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 352,
+          "end": 355
+        },
+        {
+          "id": "shu-back",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "整束背线全景，右上孔与左上孔分流。底仓近电源端收余线。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 373,
+          "end": 374.6
+        },
+        {
+          "id": "shu-slack",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "电源前余线在底仓折回，未铺到 SSD 托板上。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 367,
+          "end": 371
+        },
+        {
+          "id": "tiger-back",
+          "url": "https://www.bilibili.com/video/BV1XtkfB4Ejg/",
+          "build": "9700X / NITRO B850A / RX 9070 XT",
+          "author": "Tiger5G",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "黑色束线在托盘双竖穿线孔旁下行，右侧 CPU 背窗顶部有另一束。多个线头被遮挡。",
+          "layout": "塔式风冷，三格填满和前端控制器",
+          "start": 176,
+          "end": 177.5
+        },
+        {
+          "id": "shu-atx",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "partial",
+          "note": "主板右侧横接 24 针，白色独立包网线向右从上竖孔转背面。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 316,
+          "end": 319
+        },
+        {
+          "id": "shu-trunk",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "背面沿两只竖护套外缘拉直，下行至 PSU 舱。可见线梳与束线点。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 343,
+          "end": 349
+        },
+        {
+          "id": "shu-gpu",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "显卡电源端多根白线经线梳向下，穿入电源仓盖板窗口。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 292,
+          "end": 295
+        },
+        {
+          "id": "shu-support",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "卡边竖支柱留在原位，显卡供电从其后方沿卡边向下折。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 331,
+          "end": 334
+        },
+        {
+          "id": "aken-gpu",
+          "url": "https://www.bilibili.com/video/BV1VSzDB8Ect/",
+          "build": "9950X / X870-H / 5090D",
+          "author": "有梦想的阿肯老师",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "显卡供电从卡身外侧往下绕，前端双用盘托已让位。",
+          "layout": "上置 360，前托与顶格侧架拆除",
+          "start": 569,
+          "end": 573
+        },
+        {
+          "id": "aken-empty",
+          "url": "https://www.bilibili.com/video/BV1VSzDB8Ect/",
+          "build": "9950X / X870-H / 5090D",
+          "author": "有梦想的阿肯老师",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "partial",
+          "note": "背侧空箱，前置端线束由顶部前角折至竖孔外侧，交叉收在主梁。",
+          "layout": "上置 360，前托与顶格侧架拆除",
+          "start": 329,
+          "end": 332
+        },
+        {
+          "id": "shu-pipe",
+          "url": "https://www.bilibili.com/video/BV1iPQMBVEvP/",
+          "build": "270K Plus / Z890 APEX / 5060 Ti",
+          "author": "我是机叔",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "从冷头向右前上方弯至顶排，避开内存并在上侧架处避让。",
+          "layout": "上置 360，白色定制线，保留前盘托",
+          "start": 304,
+          "end": 309
+        },
+        {
+          "id": "aken-roof",
+          "url": "https://www.bilibili.com/video/BV1VSzDB8Ect/",
+          "build": "9950X / X870-H / 5090D",
+          "author": "有梦想的阿肯老师",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "partial",
+          "note": "顶排横向送入，水室的软管端在机尾方向。接头和末端曲率被手遮住。",
+          "layout": "上置 360，前托与顶格侧架拆除",
+          "start": 452,
+          "end": 455
+        },
+        {
+          "id": "aken-final",
+          "url": "https://www.bilibili.com/video/BV1VSzDB8Ect/",
+          "build": "9950X / X870-H / 5090D",
+          "author": "有梦想的阿肯老师",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "partial",
+          "note": "运行状态冷头左侧至机尾顶排的短弯，镜头不覆盖接头内侧。",
+          "layout": "上置 360，前托与顶格侧架拆除",
+          "start": 625,
+          "end": 628
+        }
+      ],
+      "passages": [
+        {
+          "id": "deck-hole-0",
+          "label": "电源仓后窄口",
+          "owner": "psu-deck",
+          "role": "window",
+          "axis": 1,
+          "gate": {
+            "at": [
+              -176.995,
+              -131.975,
+              -68
+            ],
+            "size": [
+              49,
+              4,
+              13
+            ]
+          },
+          "at": [
+            -176.995,
+            -131.975,
+            -68
+          ],
+          "size": [
+            49,
+            15,
+            13
+          ]
+        },
+        {
+          "id": "deck-hole-1",
+          "label": "电源仓中窄口",
+          "owner": "psu-deck",
+          "role": "window",
+          "axis": 1,
+          "gate": {
+            "at": [
+              -81.995,
+              -131.975,
+              -68
+            ],
+            "size": [
+              44,
+              4,
+              13
+            ]
+          },
+          "at": [
+            -81.995,
+            -131.975,
+            -68
+          ],
+          "size": [
+            44,
+            15,
+            13
+          ]
+        },
+        {
+          "id": "deck-hole-2",
+          "label": "电源仓前窄口",
+          "owner": "psu-deck",
+          "role": "window",
+          "axis": 1,
+          "gate": {
+            "at": [
+              6.005,
+              -131.975,
+              -66
+            ],
+            "size": [
+              32,
+              4,
+              17
+            ]
+          },
+          "at": [
+            6.005,
+            -131.975,
+            -66
+          ],
+          "size": [
+            32,
+            15,
+            17
+          ]
+        },
+        {
+          "id": "deck-hole-3",
+          "label": "电源仓前方长窗",
+          "owner": "psu-deck",
+          "role": "window",
+          "axis": 1,
+          "gate": {
+            "at": [
+              102.005,
+              -131.975,
+              6
+            ],
+            "size": [
+              63.5,
+              4,
+              30
+            ]
+          },
+          "at": [
+            102.005,
+            -131.975,
+            6
+          ],
+          "size": [
+            63.5,
+            15,
+            30
+          ]
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -222.595,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          -192.795,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -192.795,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          -178.995,
+          29,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -192.795,
+          158.5,
+          -84.42
+        ],
+        "max": [
+          -178.995,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -178.995,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          -124.995,
+          29,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -178.995,
+          158.5,
+          -84.42
+        ],
+        "max": [
+          -124.995,
+          190.4,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -178.995,
+          217.6,
+          -84.42
+        ],
+        "max": [
+          -124.995,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -124.995,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          -53.495,
+          29,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -124.995,
+          158.5,
+          -84.42
+        ],
+        "max": [
+          -53.495,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -53.495,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          -17.095,
+          29,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -53.495,
+          158.5,
+          -84.42
+        ],
+        "max": [
+          -17.095,
+          190.4,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -53.495,
+          217.6,
+          -84.42
+        ],
+        "max": [
+          -17.095,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -17.095,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          0.505,
+          190.4,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          -17.095,
+          217.6,
+          -84.42
+        ],
+        "max": [
+          0.505,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          0.505,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          26.205,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          26.205,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          30.595,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          26.205,
+          141.5,
+          -84.42
+        ],
+        "max": [
+          30.595,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          30.595,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          35.405,
+          -100.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          35.405,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          53.805,
+          -125.475,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          35.405,
+          -122.525,
+          -84.42
+        ],
+        "max": [
+          53.805,
+          -100.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          30.595,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          34.63,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          34.63,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          34.63,
+          21.775,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          34.63,
+          24.725,
+          -84.42
+        ],
+        "max": [
+          34.63,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          50.78,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          53.805,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          50.78,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          50.78,
+          21.775,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          50.78,
+          24.725,
+          -84.42
+        ],
+        "max": [
+          50.78,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          34.63,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          50.78,
+          21.775,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          34.63,
+          24.725,
+          -84.42
+        ],
+        "max": [
+          50.78,
+          30.625,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          34.63,
+          33.575,
+          -84.42
+        ],
+        "max": [
+          50.78,
+          46.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          30.595,
+          141.5,
+          -84.42
+        ],
+        "max": [
+          35.605,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          35.605,
+          141.5,
+          -84.42
+        ],
+        "max": [
+          53.805,
+          178.175,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          35.605,
+          181.125,
+          -84.42
+        ],
+        "max": [
+          53.805,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          53.805,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          54.415,
+          -125.475,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          53.805,
+          -122.525,
+          -84.42
+        ],
+        "max": [
+          54.415,
+          -100.5,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          53.805,
+          -5.5,
+          -84.42
+        ],
+        "max": [
+          54.415,
+          178.175,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          53.805,
+          181.125,
+          -84.42
+        ],
+        "max": [
+          54.415,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          66.605,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          86.605,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          144.605,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          162.205,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          171.605,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          172.14,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          162.205,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          171.605,
+          -125.475,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          162.205,
+          -122.525,
+          -84.42
+        ],
+        "max": [
+          171.605,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          86.605,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          144.605,
+          -125.475,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          86.605,
+          -122.525,
+          -84.42
+        ],
+        "max": [
+          144.605,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          66.405,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          66.605,
+          178.175,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          54.415,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          66.405,
+          -125.475,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          54.415,
+          -122.525,
+          -84.42
+        ],
+        "max": [
+          66.405,
+          178.175,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          54.415,
+          181.125,
+          -84.42
+        ],
+        "max": [
+          66.605,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          172.14,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          192.35,
+          215.835,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          172.14,
+          232.165,
+          -84.42
+        ],
+        "max": [
+          192.35,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "mother-tray",
+        "label": "主板托盘",
+        "min": [
+          192.35,
+          -131.5,
+          -84.42
+        ],
+        "max": [
+          197.505,
+          234,
+          -83.5
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -222.935,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -203.995,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -203.995,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -149.995,
+          -131.5,
+          -77
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -203.995,
+          -132.45,
+          -59
+        ],
+        "max": [
+          -149.995,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -149.995,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -106.495,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -106.495,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -92.995,
+          -131.5,
+          -77
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -106.495,
+          -132.45,
+          -59
+        ],
+        "max": [
+          -92.995,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -92.995,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -57.495,
+          -131.5,
+          -77
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -92.995,
+          -132.45,
+          -59
+        ],
+        "max": [
+          -57.495,
+          -131.5,
+          -7
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -92.995,
+          -132.45,
+          21
+        ],
+        "max": [
+          -57.495,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -57.495,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -12.495,
+          -131.5,
+          -7
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -57.495,
+          -132.45,
+          21
+        ],
+        "max": [
+          -12.495,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -12.495,
+          -132.45,
+          -84
+        ],
+        "max": [
+          -0.995,
+          -131.5,
+          -77
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -12.495,
+          -132.45,
+          -55
+        ],
+        "max": [
+          -0.995,
+          -131.5,
+          -7
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -12.495,
+          -132.45,
+          21
+        ],
+        "max": [
+          -0.995,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -0.995,
+          -132.45,
+          -84
+        ],
+        "max": [
+          24.505,
+          -131.5,
+          -77
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          -0.995,
+          -132.45,
+          -55
+        ],
+        "max": [
+          24.505,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          24.505,
+          -132.45,
+          -84
+        ],
+        "max": [
+          67.755,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          67.755,
+          -132.45,
+          -84
+        ],
+        "max": [
+          136.255,
+          -131.5,
+          -11.5
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          67.755,
+          -132.45,
+          23.5
+        ],
+        "max": [
+          136.255,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          136.255,
+          -132.45,
+          -84
+        ],
+        "max": [
+          174.205,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          174.205,
+          -132.45,
+          -84
+        ],
+        "max": [
+          197.485,
+          -131.5,
+          -64.91
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓盖",
+        "min": [
+          174.205,
+          -132.45,
+          64.91
+        ],
+        "max": [
+          197.485,
+          -131.5,
+          99.56
+        ]
+      },
+      {
+        "owner": "psu-deck",
+        "label": "电源仓外壁",
+        "min": [
+          -222.895,
+          -219.1,
+          98.55
+        ],
+        "max": [
+          197.455,
+          -132.47,
+          99.55
+        ]
+      },
+      {
+        "owner": "reg-shell",
+        "label": "第四格风扇控制器",
+        "min": [
+          93.015,
+          50.02,
+          -73.25
+        ],
+        "max": [
+          231.205,
+          89.92,
+          73.25
+        ]
+      },
+      {
+        "owner": "hub-pcb",
+        "label": "风扇集线板及端子",
+        "min": [
+          80.125,
+          55,
+          -33
+        ],
+        "max": [
+          93.005,
+          85,
+          53
+        ]
+      },
+      {
+        "owner": "ssd-1",
+        "label": "背置盘托",
+        "min": [
+          -195.115,
+          -104.33,
+          -90.665
+        ],
+        "max": [
+          -120.875,
+          9.9,
+          -84.425
+        ]
+      },
+      {
+        "owner": "ssd-2",
+        "label": "背置盘托",
+        "min": [
+          -113.115,
+          -104.33,
+          -90.665
+        ],
+        "max": [
+          -38.875,
+          9.9,
+          -84.425
+        ]
+      },
+      {
+        "owner": "psu-basket",
+        "label": "下仓硬盘架",
+        "min": [
+          56.005,
+          -230.6,
+          -88.1
+        ],
+        "max": [
+          163.005,
+          -141,
+          66
+        ]
+      },
+      {
+        "owner": "combo-high",
+        "label": "前组合托盘",
+        "min": [
+          60.505,
+          -39.56,
+          -84
+        ],
+        "max": [
+          167.505,
+          -15.8,
+          83.55
+        ]
+      },
+      {
+        "owner": "combo-low",
+        "label": "前组合托盘",
+        "min": [
+          60.505,
+          -91.56,
+          -84
+        ],
+        "max": [
+          167.505,
+          -67.8,
+          83.55
+        ]
+      },
+      {
+        "owner": "odd-cage",
+        "label": "连续光驱侧壁",
+        "min": [
+          72.505,
+          49.65,
+          -74.39
+        ],
+        "max": [
+          197.545,
+          172.77,
+          -73.39
+        ]
+      },
+      {
+        "owner": "odd-upper",
+        "label": "顶格光驱侧壁",
+        "min": [
+          72.505,
+          173.41,
+          -80.57
+        ],
+        "max": [
+          197.505,
+          232.69,
+          -79.57
+        ]
+      },
+      {
+        "owner": "odd-cage",
+        "label": "连续光驱侧壁",
+        "min": [
+          72.505,
+          49.65,
+          73.39
+        ],
+        "max": [
+          197.545,
+          172.77,
+          74.39
+        ]
+      },
+      {
+        "owner": "odd-upper",
+        "label": "顶格光驱侧壁",
+        "min": [
+          72.505,
+          173.41,
+          79.57
+        ],
+        "max": [
+          197.505,
+          232.69,
+          80.57
+        ]
+      },
+      {
+        "owner": "gpu-brace",
+        "label": "显卡支撑柱",
+        "min": [
+          -44.995,
+          -130,
+          80
+        ],
+        "max": [
+          -23.995,
+          8.6,
+          90.16
+        ]
+      },
+      {
+        "owner": "grommet-eps",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          -184.595,
+          184.8,
+          -85.77
+        ],
+        "max": [
+          -119.395,
+          192.13,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-eps",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          -184.595,
+          192.13,
+          -85.77
+        ],
+        "max": [
+          -177.265,
+          215.87,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-eps",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          -184.595,
+          215.87,
+          -85.77
+        ],
+        "max": [
+          -119.395,
+          223.2,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-eps",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          -126.725,
+          192.13,
+          -85.77
+        ],
+        "max": [
+          -119.395,
+          215.87,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-aux",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          -59.095,
+          184.8,
+          -85.77
+        ],
+        "max": [
+          6.105,
+          192.13,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-aux",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          -59.095,
+          192.13,
+          -85.77
+        ],
+        "max": [
+          -51.765,
+          215.87,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-aux",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          -59.095,
+          215.87,
+          -85.77
+        ],
+        "max": [
+          6.105,
+          223.2,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-aux",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          -1.225,
+          192.13,
+          -85.77
+        ],
+        "max": [
+          6.105,
+          215.87,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-main",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          20.605,
+          40.9,
+          -85.77
+        ],
+        "max": [
+          59.405,
+          48.23,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-main",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          20.605,
+          48.23,
+          -85.77
+        ],
+        "max": [
+          27.935,
+          139.77,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-main",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          20.605,
+          139.77,
+          -85.77
+        ],
+        "max": [
+          59.405,
+          147.1,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-main",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          52.075,
+          48.23,
+          -85.77
+        ],
+        "max": [
+          59.405,
+          139.77,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-sub",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          25.195,
+          -106.1,
+          -85.77
+        ],
+        "max": [
+          59.815,
+          -98.77,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-sub",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          25.195,
+          -98.77,
+          -85.77
+        ],
+        "max": [
+          32.325,
+          -7.23,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-sub",
+        "label": "开缝护套 · 双唇上下缘",
+        "min": [
+          25.195,
+          -7.23,
+          -85.77
+        ],
+        "max": [
+          59.815,
+          0.1,
+          -82.15
+        ]
+      },
+      {
+        "owner": "grommet-sub",
+        "label": "开缝护套 · 双唇左右缘",
+        "min": [
+          52.685,
+          -98.77,
+          -85.77
+        ],
+        "max": [
+          59.815,
+          -7.23,
+          -82.15
+        ]
+      },
+      {
+        "owner": "front-posts",
+        "label": "背面立柱压边",
+        "min": [
+          176.335,
+          -218.96,
+          -101.16
+        ],
+        "max": [
+          197.675,
+          226.17,
+          -100.16
+        ]
+      },
+      {
+        "owner": "rear-posts",
+        "label": "背面立柱压边",
+        "min": [
+          -222.985,
+          -218.96,
+          -101.16
+        ],
+        "max": [
+          -209.695,
+          226.17,
+          -100.16
+        ]
+      },
+      {
+        "owner": "ssd-1",
+        "label": "背置盘托下舌",
+        "min": [
+          -170.385,
+          -109.24,
+          -89.59
+        ],
+        "max": [
+          -145.605,
+          -104.26,
+          -82.595
+        ]
+      },
+      {
+        "owner": "ssd-1",
+        "label": "背置盘托手拧锁钉",
+        "min": [
+          -162.9321,
+          0.4629,
+          -94.785
+        ],
+        "max": [
+          -153.0579,
+          10.3371,
+          -89.715
+        ]
+      },
+      {
+        "owner": "ssd-2",
+        "label": "背置盘托下舌",
+        "min": [
+          -88.385,
+          -109.24,
+          -89.59
+        ],
+        "max": [
+          -63.605,
+          -104.26,
+          -82.595
+        ]
+      },
+      {
+        "owner": "ssd-2",
+        "label": "背置盘托手拧锁钉",
+        "min": [
+          -80.9321,
+          0.4629,
+          -94.785
+        ],
+        "max": [
+          -71.0579,
+          10.3371,
+          -89.715
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 1 · 桥脚",
+        "min": [
+          25.955,
+          155.24,
+          -86.86
+        ],
+        "max": [
+          28.455,
+          156.16,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 1 · 桥脚",
+        "min": [
+          25.955,
+          166.64,
+          -86.86
+        ],
+        "max": [
+          28.455,
+          167.56,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 1 · 桥面",
+        "min": [
+          25.935,
+          155.24,
+          -87.6
+        ],
+        "max": [
+          28.475,
+          167.56,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 2 · 桥脚",
+        "min": [
+          50.455,
+          155.24,
+          -86.86
+        ],
+        "max": [
+          52.955,
+          156.16,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 2 · 桥脚",
+        "min": [
+          50.455,
+          166.64,
+          -86.86
+        ],
+        "max": [
+          52.955,
+          167.56,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 2 · 桥面",
+        "min": [
+          50.435,
+          155.24,
+          -87.6
+        ],
+        "max": [
+          52.975,
+          167.56,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 3 · 桥脚",
+        "min": [
+          31.055,
+          3.49,
+          -86.86
+        ],
+        "max": [
+          33.555,
+          4.41,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 3 · 桥脚",
+        "min": [
+          31.055,
+          14.89,
+          -86.86
+        ],
+        "max": [
+          33.555,
+          15.81,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 3 · 桥面",
+        "min": [
+          31.035,
+          3.49,
+          -87.6
+        ],
+        "max": [
+          33.575,
+          15.81,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 4 · 桥脚",
+        "min": [
+          50.355,
+          3.49,
+          -86.86
+        ],
+        "max": [
+          52.855,
+          4.41,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 4 · 桥脚",
+        "min": [
+          50.355,
+          14.89,
+          -86.86
+        ],
+        "max": [
+          52.855,
+          15.81,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 4 · 桥面",
+        "min": [
+          50.335,
+          3.49,
+          -87.6
+        ],
+        "max": [
+          52.875,
+          15.81,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 5 · 桥脚",
+        "min": [
+          -29.345,
+          -126.16,
+          -86.86
+        ],
+        "max": [
+          -26.845,
+          -125.24,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 5 · 桥脚",
+        "min": [
+          -29.345,
+          -114.76,
+          -86.86
+        ],
+        "max": [
+          -26.845,
+          -113.84,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 5 · 桥面",
+        "min": [
+          -29.365,
+          -126.16,
+          -87.6
+        ],
+        "max": [
+          -26.825,
+          -113.84,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 6 · 桥脚",
+        "min": [
+          -122.895,
+          -126.16,
+          -86.86
+        ],
+        "max": [
+          -120.395,
+          -125.24,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 6 · 桥脚",
+        "min": [
+          -122.895,
+          -114.76,
+          -86.86
+        ],
+        "max": [
+          -120.395,
+          -113.84,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 6 · 桥面",
+        "min": [
+          -122.915,
+          -126.16,
+          -87.6
+        ],
+        "max": [
+          -120.375,
+          -113.84,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 7 · 桥脚",
+        "min": [
+          -194.495,
+          -126.16,
+          -86.86
+        ],
+        "max": [
+          -191.995,
+          -125.24,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 7 · 桥脚",
+        "min": [
+          -194.495,
+          -114.76,
+          -86.86
+        ],
+        "max": [
+          -191.995,
+          -113.84,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 7 · 桥面",
+        "min": [
+          -194.515,
+          -126.16,
+          -87.6
+        ],
+        "max": [
+          -191.975,
+          -113.84,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 8 · 桥脚",
+        "min": [
+          -206.645,
+          -16.86,
+          -86.86
+        ],
+        "max": [
+          -204.145,
+          -15.94,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 8 · 桥脚",
+        "min": [
+          -206.645,
+          -5.46,
+          -86.86
+        ],
+        "max": [
+          -204.145,
+          -4.54,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 8 · 桥面",
+        "min": [
+          -206.665,
+          -16.86,
+          -87.6
+        ],
+        "max": [
+          -204.125,
+          -4.54,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 9 · 桥脚",
+        "min": [
+          -206.645,
+          145.74,
+          -86.86
+        ],
+        "max": [
+          -204.145,
+          146.66,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 9 · 桥脚",
+        "min": [
+          -206.645,
+          157.14,
+          -86.86
+        ],
+        "max": [
+          -204.145,
+          158.06,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 9 · 桥面",
+        "min": [
+          -206.665,
+          145.74,
+          -87.6
+        ],
+        "max": [
+          -204.125,
+          158.06,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 10 · 桥脚",
+        "min": [
+          -13.695,
+          66.74,
+          -86.86
+        ],
+        "max": [
+          -11.195,
+          67.66,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 10 · 桥脚",
+        "min": [
+          -13.695,
+          78.14,
+          -86.86
+        ],
+        "max": [
+          -11.195,
+          79.06,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 10 · 桥面",
+        "min": [
+          -13.715,
+          66.74,
+          -87.6
+        ],
+        "max": [
+          -11.175,
+          79.06,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 11 · 桥脚",
+        "min": [
+          -14.845,
+          -25.16,
+          -86.86
+        ],
+        "max": [
+          -12.345,
+          -24.24,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 11 · 桥脚",
+        "min": [
+          -14.845,
+          -13.76,
+          -86.86
+        ],
+        "max": [
+          -12.345,
+          -12.84,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 11 · 桥面",
+        "min": [
+          -14.865,
+          -25.16,
+          -87.6
+        ],
+        "max": [
+          -12.325,
+          -12.84,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 12 · 桥脚",
+        "min": [
+          -137.055,
+          176.85,
+          -86.86
+        ],
+        "max": [
+          -136.135,
+          179.35,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 12 · 桥脚",
+        "min": [
+          -125.655,
+          176.85,
+          -86.86
+        ],
+        "max": [
+          -124.735,
+          179.35,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 12 · 桥面",
+        "min": [
+          -137.055,
+          176.83,
+          -87.6
+        ],
+        "max": [
+          -124.735,
+          179.37,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 13 · 桥脚",
+        "min": [
+          38.045,
+          190.95,
+          -86.86
+        ],
+        "max": [
+          38.965,
+          193.45,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 13 · 桥脚",
+        "min": [
+          49.445,
+          190.95,
+          -86.86
+        ],
+        "max": [
+          50.365,
+          193.45,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 13 · 桥面",
+        "min": [
+          38.045,
+          190.93,
+          -87.6
+        ],
+        "max": [
+          50.365,
+          193.47,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 14 · 桥脚",
+        "min": [
+          177.855,
+          -98.96,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          -98.04,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 14 · 桥脚",
+        "min": [
+          177.855,
+          -87.56,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          -86.64,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 14 · 桥面",
+        "min": [
+          177.835,
+          -98.96,
+          -87.6
+        ],
+        "max": [
+          180.375,
+          -86.64,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 15 · 桥脚",
+        "min": [
+          177.855,
+          142.24,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          143.16,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 15 · 桥脚",
+        "min": [
+          177.855,
+          153.64,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          154.56,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 15 · 桥面",
+        "min": [
+          177.835,
+          142.24,
+          -87.6
+        ],
+        "max": [
+          180.375,
+          154.56,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 16 · 桥脚",
+        "min": [
+          177.855,
+          21.64,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          22.56,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 16 · 桥脚",
+        "min": [
+          177.855,
+          33.04,
+          -86.86
+        ],
+        "max": [
+          180.355,
+          33.96,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 16 · 桥面",
+        "min": [
+          177.835,
+          21.64,
+          -87.6
+        ],
+        "max": [
+          180.375,
+          33.96,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 17 · 桥脚",
+        "min": [
+          -13.695,
+          155.24,
+          -86.86
+        ],
+        "max": [
+          -11.195,
+          156.16,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 17 · 桥脚",
+        "min": [
+          -13.695,
+          166.64,
+          -86.86
+        ],
+        "max": [
+          -11.195,
+          167.56,
+          -84.42
+        ]
+      },
+      {
+        "owner": "tie-loops",
+        "label": "托盘压桥 17 · 桥面",
+        "min": [
+          -13.715,
+          155.24,
+          -87.6
+        ],
+        "max": [
+          -11.175,
+          167.56,
+          -86.86
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          -7.295,
+          -52.5,
+          -86.01
+        ],
+        "max": [
+          1.705,
+          160.5,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          4.03,
+          -95.7,
+          -86.01
+        ],
+        "max": [
+          9.28,
+          -4.3,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          -209.995,
+          21.95,
+          -86.01
+        ],
+        "max": [
+          -205.995,
+          60.45,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          -141.495,
+          -99.3,
+          -86.01
+        ],
+        "max": [
+          -122.495,
+          -96.3,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          -73.995,
+          -99.3,
+          -86.01
+        ],
+        "max": [
+          -45.995,
+          -96.3,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "托盘纵筋与冲压台阶",
+        "min": [
+          182.705,
+          -16,
+          -86.01
+        ],
+        "max": [
+          187.705,
+          142,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "检修窗压边",
+        "min": [
+          -194.045,
+          27.75,
+          -85.48
+        ],
+        "max": [
+          -15.845,
+          29,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "检修窗压边",
+        "min": [
+          -194.045,
+          158.5,
+          -85.48
+        ],
+        "max": [
+          -15.845,
+          159.75,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "检修窗压边",
+        "min": [
+          -194.045,
+          29,
+          -85.48
+        ],
+        "max": [
+          -192.795,
+          158.5,
+          -84.43
+        ]
+      },
+      {
+        "owner": "tray-press",
+        "label": "检修窗压边",
+        "min": [
+          -17.095,
+          29,
+          -85.48
+        ],
+        "max": [
+          -15.845,
+          158.5,
+          -84.43
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "开盖与清空",
+        "steps": [
+          "松开尾端螺钉，从后缘滑脱两侧板。整理前置线束，取出附件盒。",
+          "先决定是否保留第一光驱位。顶置 280 或 360 冷排须让出该位置。"
+        ],
+        "url": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf#page=7",
+        "ref": "P6–9"
+      },
+      {
+        "label": "板、电源与盘架",
+        "steps": [
+          "按实际主板孔距换位铜柱。预穿 CPU 电源线后，再从主板侧放入主板。",
+          "从背线侧送入电源并向机尾贴合，确认风扇朝下。长电源接线前先松开下仓盘笼。"
+        ],
+        "url": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf#page=17",
+        "ref": "P15–17"
+      },
+      {
+        "label": "外露设备与控制面板",
+        "steps": [
+          "按箭头旋转每块仿软驱挡板的拨杆，松锁后向前取下。",
+          "首位先安装小支架。设备从正面送入，两侧后部孔对准后锁紧。控制器保持第四格。",
+          "先插 SATA 供电和信号线。FAN1 回传转速。最后检查开关、锁和风扇调速。"
+        ],
+        "url": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf#page=18",
+        "ref": "P18–25"
+      },
+      {
+        "label": "显卡与散热",
+        "steps": [
+          "松开对应挡片，卡长超过 279 mm 时卸前组合盘托。超过 153 mm 宽时移除防弯架。",
+          "试放冷排，核对含风扇总厚度及管弯。合盖前确认进风网未卡住线束。"
+        ],
+        "url": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf#page=27",
+        "ref": "P9–13、P26–33"
+      }
+    ],
+    "version": 1,
+    "layout": "direct",
+    "revision": "SST-FLP02W",
+    "sideInnerZ": {
+      "positive": 115.1,
+      "negative": -115.1
+    },
+    "size": [
+      472,
+      482,
+      232
+    ],
+    "center": [
+      0.005,
+      6,
+      0
+    ],
+    "formats": [
+      "Mini-ITX",
+      "Micro-ATX",
+      "ATX",
+      "SSI-CEB"
+    ],
+    "maxW": 267,
+    "maxH": 305,
+    "maxAir": 182,
+    "maxGpu": 386,
+    "gpuH": 188,
+    "gpuD": 142.24,
+    "gpuSupport": [],
+    "psuLengthBasis": "published",
+    "maxPsu": 250,
+    "power": [
+      "ATX"
+    ],
+    "topRad": 360,
+    "rearRad": 140,
+    "sideRad": [],
+    "fanSizes": [
+      120,
+      140,
+      160
+    ],
+    "fanPos": "前 2 × 120，后 1 × 120 / 140，顶 3 × 120 或 2 × 140 / 160。前二后一均预装 120。",
+    "desc": "银欣 FLP02 米白立式中塔。三格连续外露 5.25 英寸位，下方为原厂风扇和开关控制器。底置 ATX，七横二竖，默认直插。",
+    "manual": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf",
+    "mounts": {
+      "board": {
+        "at": [
+          -215.495,
+          180.5,
+          -75.9
+        ],
+        "holes": [
+          [
+            -182.475,
+            174.15,
+            -77.5
+          ],
+          [
+            -50.395,
+            174.15,
+            -77.5
+          ],
+          [
+            21.995,
+            174.15,
+            -77.5
+          ],
+          [
+            -205.335,
+            16.67,
+            -77.5
+          ],
+          [
+            -50.395,
+            16.67,
+            -77.5
+          ],
+          [
+            21.995,
+            16.67,
+            -77.5
+          ],
+          [
+            -205.335,
+            -107.79,
+            -77.5
+          ],
+          [
+            -50.395,
+            -107.79,
+            -77.5
+          ],
+          [
+            21.995,
+            -107.79,
+            -77.5
+          ],
+          [
+            -205.335,
+            -29.05,
+            -77.5
+          ],
+          [
+            -50.395,
+            -29.05,
+            -77.5
+          ],
+          [
+            21.995,
+            -29.05,
+            -77.5
+          ],
+          [
+            -50.395,
+            -49.37,
+            -77.5
+          ],
+          [
+            -27.535,
+            -29.05,
+            -77.5
+          ],
+          [
+            -182.475,
+            16.67,
+            -77.5
+          ]
+        ],
+        "io": {
+          "min": [
+            -225.195,
+            22.95,
+            -80.4
+          ],
+          "max": [
+            -222.895,
+            185.05,
+            -31.6
+          ]
+        },
+        "owner": "mother-tray",
+        "trayZ": -83.5,
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          },
+          {
+            "id": "post-5",
+            "seat": 5
+          },
+          {
+            "id": "post-6",
+            "seat": 6
+          },
+          {
+            "id": "post-7",
+            "seat": 7
+          },
+          {
+            "id": "post-8",
+            "seat": 8
+          },
+          {
+            "id": "post-9",
+            "seat": 9
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -218.495,
+          19.9,
+          -65.9
+        ],
+        "lowProfile": false,
+        "slots": 7,
+        "owner": "expansion",
+        "covers": [
+          [
+            "pci-1",
+            "pci-1-bolt"
+          ],
+          [
+            "pci-2",
+            "pci-2-bolt"
+          ],
+          [
+            "pci-3",
+            "pci-3-bolt"
+          ],
+          [
+            "pci-4",
+            "pci-4-bolt"
+          ],
+          [
+            "pci-5",
+            "pci-5-bolt"
+          ],
+          [
+            "pci-6",
+            "pci-6-bolt"
+          ],
+          [
+            "pci-7",
+            "pci-7-bolt"
+          ]
+        ],
+        "receiver": {
+          "version": 1,
+          "profile": "full",
+          "pitch": 20.32,
+          "out": [
+            -1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "across": [
+            0,
+            -1,
+            0
+          ],
+          "sheet": 0.94,
+          "windows": [
+            {
+              "position": 1,
+              "at": [
+                -219.815,
+                10.38,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  16.505,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  3,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  18.46,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-1",
+                "pci-1-bolt"
+              ]
+            },
+            {
+              "position": 2,
+              "at": [
+                -219.815,
+                -9.94,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -3.815,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -17.32,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -1.86,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-2",
+                "pci-2-bolt"
+              ]
+            },
+            {
+              "position": 3,
+              "at": [
+                -219.815,
+                -30.26,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -24.135,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -37.64,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -22.18,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-3",
+                "pci-3-bolt"
+              ]
+            },
+            {
+              "position": 4,
+              "at": [
+                -219.815,
+                -50.58,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -44.455,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -57.96,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -42.5,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-4",
+                "pci-4-bolt"
+              ]
+            },
+            {
+              "position": 5,
+              "at": [
+                -219.815,
+                -70.9,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -64.775,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -78.28,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -62.82,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-5",
+                "pci-5-bolt"
+              ]
+            },
+            {
+              "position": 6,
+              "at": [
+                -219.815,
+                -91.22,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -85.095,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -98.6,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -83.14,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-6",
+                "pci-6-bolt"
+              ]
+            },
+            {
+              "position": 7,
+              "at": [
+                -219.815,
+                -111.54,
+                -20.2
+              ],
+              "width": 18.62,
+              "height": 101.96,
+              "radius": 0.79,
+              "lock": {
+                "at": [
+                  -222.795,
+                  -105.415,
+                  33.185
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.86,
+                "deckThickness": 0.91,
+                "shankRadius": 1.743,
+                "headRadius": 3.82,
+                "bearingZ": 34.02
+              },
+              "guide": {
+                "min": [
+                  -218.58,
+                  -118.92,
+                  -78.66
+                ],
+                "max": [
+                  -216.37,
+                  -103.46,
+                  -77.66
+                ]
+              },
+              "cover": [
+                "pci-7",
+                "pci-7-bolt"
+              ]
+            }
+          ]
+        },
+        "obstructions": [
+          {
+            "id": "front-combo",
+            "label": "前组合盘架",
+            "owners": [
+              "combo-high",
+              "combo-low"
+            ],
+            "bays": [
+              "combo1",
+              "combo2"
+            ],
+            "note": "超过 279 mm 时先清空前方两层 3.5 / 2.5 共用盘托，卸下两盘托。下仓 3.5 笼与背板托不受此限制。",
+            "length": 279
+          },
+          {
+            "id": "brace",
+            "label": "显卡支撑柱",
+            "owners": [
+              "gpu-brace",
+              "gpu-rest"
+            ],
+            "note": "保留防弯柱时显卡宽度限 153 mm，移除后限 188 mm。插头和弯线需单列余量。",
+            "width": 153
+          }
+        ]
+      },
+      "psu": {
+        "at": [
+          -222.995,
+          -186,
+          -1.5
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "owner": "tail",
+        "across": [
+          0,
+          0,
+          1
+        ],
+        "fasteners": {
+          "length": 6,
+          "sheet": 1,
+          "diameter": 3.486,
+          "points": [
+            [
+              45,
+              37
+            ],
+            [
+              -69,
+              27
+            ],
+            [
+              69,
+              -37
+            ],
+            [
+              -69,
+              -37
+            ]
+          ],
+          "thread": "#6-32 UNC",
+          "maxAxisOffset": 0,
+          "axes": [
+            [
+              45,
+              37
+            ],
+            [
+              -69,
+              27
+            ],
+            [
+              69,
+              -37
+            ],
+            [
+              -69,
+              -37
+            ]
+          ]
+        },
+        "inspect": [
+          "skin-right",
+          "bottom-filter",
+          "psu-basket",
+          "ac-bolts"
+        ],
+        "positions": [
+          {
+            "id": "lower",
+            "label": "下仓 · ATX 电源朝底进风",
+            "note": "电源从背线侧送入，风扇向下。模组插头、出线和底仓托架复核余量。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "show": [
+              "ac-bolts"
+            ],
+            "factors": [
+              "ATX"
+            ],
+            "url": "https://www.silverstonetek.com/downloads/Manual/case/Multi-FLP02-Manual.pdf#page=17"
+          }
+        ]
+      },
+      "fans": [
+        {
+          "at": [
+            182.105,
+            -39.4,
+            0
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "intake-frame",
+          "id": "in-a",
+          "label": "前上 120 mm",
+          "size": 120,
+          "pitch": 105,
+          "group": "front",
+          "note": "按 P38 从前部抽出整组风扇架，先核上下两处的厚度差。",
+          "maxThickness": 30,
+          "installedThickness": 25,
+          "installed": [
+            "in-a-frame",
+            "in-a-arms",
+            "in-a-rotor",
+            "in-a-cup",
+            "in-a-shaft",
+            "in-a-motor",
+            "in-a-pcb",
+            "in-a-bolts",
+            "in-a-wire"
+          ],
+          "flow": "intake"
+        },
+        {
+          "at": [
+            182.105,
+            -159.4,
+            0
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "intake-frame",
+          "id": "in-b",
+          "label": "前下 120 mm",
+          "size": 120,
+          "pitch": 105,
+          "group": "front",
+          "note": "按 P38 从前部抽出整组风扇架，先核上下两处的厚度差。",
+          "maxThickness": 43,
+          "installedThickness": 25,
+          "installed": [
+            "in-b-frame",
+            "in-b-arms",
+            "in-b-rotor",
+            "in-b-cup",
+            "in-b-shaft",
+            "in-b-motor",
+            "in-b-pcb",
+            "in-b-bolts",
+            "in-b-wire"
+          ],
+          "flow": "intake"
+        },
+        {
+          "at": [
+            -222.995,
+            109,
+            37.5
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "tail",
+          "id": "out",
+          "label": "后置 120 mm",
+          "size": 120,
+          "pitch": 105,
+          "group": "rear",
+          "note": "与后置冷排共用冲孔板，120 与 140 互斥。",
+          "maxThickness": 35,
+          "installedThickness": 25,
+          "installed": [
+            "out-frame",
+            "out-arms",
+            "out-rotor",
+            "out-cup",
+            "out-shaft",
+            "out-motor",
+            "out-pcb",
+            "out-bolts",
+            "out-wire"
+          ],
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -222.995,
+            109,
+            40.55
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "tail",
+          "hide": [
+            "out-frame",
+            "out-arms",
+            "out-rotor",
+            "out-cup",
+            "out-shaft",
+            "out-motor",
+            "out-pcb",
+            "out-bolts",
+            "out-wire"
+          ],
+          "id": "out140",
+          "label": "后置 140 mm",
+          "size": 140,
+          "pitch": 124.5,
+          "group": "rear",
+          "note": "卸原装后扇，沿 124.5 孔列锁紧，复核顶排水室及 I/O 护甲。",
+          "maxThickness": 35,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -141.995,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "id": "top-120-1",
+          "label": "顶部 120 mm · 1",
+          "size": 120,
+          "pitch": 105,
+          "group": "top",
+          "note": "同一块长槽板共用，复核旁路螺钉。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -21.995,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "id": "top-120-2",
+          "label": "顶部 120 mm · 2",
+          "size": 120,
+          "pitch": 105,
+          "group": "top",
+          "note": "同一块长槽板共用，复核旁路螺钉。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            98.005,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [
+            "odd-upper"
+          ],
+          "id": "top-120-3",
+          "label": "顶部 120 mm · 3",
+          "size": 120,
+          "pitch": 105,
+          "group": "top",
+          "note": "前端扇框须复核第一格光驱与侧架。同一块长槽板共用，复核旁路螺钉。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -91.995,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "id": "top-140-1",
+          "label": "顶部 140 mm · 1",
+          "size": 140,
+          "pitch": 124.5,
+          "group": "top",
+          "note": "同一块长槽板共用，复核旁路螺钉。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            48.005,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [
+            "odd-upper"
+          ],
+          "id": "top-140-2",
+          "label": "顶部 140 mm · 2",
+          "size": 140,
+          "pitch": 124.5,
+          "group": "top",
+          "note": "前端扇框须复核第一格光驱与侧架。同一块长槽板共用，复核旁路螺钉。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -101.995,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "id": "top-160-1",
+          "label": "顶部 160 mm · 1",
+          "size": 160,
+          "pitch": 124.5,
+          "group": "top",
+          "note": "仅按与 140 mm 同孔距扇框建位，须核对外形。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            58.005,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [
+            "odd-upper"
+          ],
+          "id": "top-160-2",
+          "label": "顶部 160 mm · 2",
+          "size": 160,
+          "pitch": 124.5,
+          "group": "top",
+          "note": "前端扇框须复核第一格光驱与侧架。仅按与 140 mm 同孔距扇框建位，须核对外形。",
+          "maxThickness": 53,
+          "flow": "exhaust"
+        }
+      ],
+      "radiators": [
+        {
+          "at": [
+            -141.995,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              0.5500000000000114,
+              133.4
+            ],
+            "sheet": 1.12,
+            "headroom": 7.93,
+            "profile": [
+              [
+                30.5,
+                0
+              ],
+              [
+                30.319213889714305,
+                0.9088731518670883
+              ],
+              [
+                29.80437860531805,
+                1.6793786053180502
+              ],
+              [
+                29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                28.125,
+                2.375
+              ],
+              [
+                -28.125,
+                2.375
+              ],
+              [
+                -29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                -29.80437860531805,
+                1.6793786053180504
+              ],
+              [
+                -30.319213889714305,
+                0.9088731518670885
+              ],
+              [
+                -30.5,
+                2.9085361479749637e-16
+              ],
+              [
+                -30.319213889714305,
+                -0.908873151867088
+              ],
+              [
+                -29.80437860531805,
+                -1.6793786053180502
+              ],
+              [
+                -29.03387315186709,
+                -2.1942138897143053
+              ],
+              [
+                -28.125,
+                -2.375
+              ],
+              [
+                28.125,
+                -2.375
+              ],
+              [
+                29.033873151867088,
+                -2.1942138897143058
+              ],
+              [
+                29.80437860531805,
+                -1.6793786053180508
+              ],
+              [
+                30.319213889714305,
+                -0.9088731518670897
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -34.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -34.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  42.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  42.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  119.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  119.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  196.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  196.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  275.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  275.5,
+                  52.5
+                ]
+              }
+            ],
+            "inspect": [
+              "roof",
+              "top-filter"
+            ],
+            "steps": [
+              "从尾侧松开上罩，向后抽起并取下滤芯。",
+              "先排 CPU 供电，顶排由下往上靠住槽板，外侧交替拧入短螺钉。",
+              "核算水室、风扇和导管余量，装回上盖。"
+            ]
+          },
+          "id": "roof120",
+          "label": "顶部 120 mm",
+          "size": 120,
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "fanIds": [
+            "top-120-1",
+            "top-120-2",
+            "top-120-3",
+            "top-140-1",
+            "top-140-2",
+            "top-160-1",
+            "top-160-2"
+          ],
+          "limit": 53,
+          "maxLength": 161,
+          "maxWidth": 131
+        },
+        {
+          "at": [
+            -91.995,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              -37.94999999999999,
+              71.9
+            ],
+            "sheet": 1.12,
+            "headroom": 7.93,
+            "profile": [
+              [
+                30.5,
+                0
+              ],
+              [
+                30.319213889714305,
+                0.9088731518670883
+              ],
+              [
+                29.80437860531805,
+                1.6793786053180502
+              ],
+              [
+                29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                28.125,
+                2.375
+              ],
+              [
+                -28.125,
+                2.375
+              ],
+              [
+                -29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                -29.80437860531805,
+                1.6793786053180504
+              ],
+              [
+                -30.319213889714305,
+                0.9088731518670885
+              ],
+              [
+                -30.5,
+                2.9085361479749637e-16
+              ],
+              [
+                -30.319213889714305,
+                -0.908873151867088
+              ],
+              [
+                -29.80437860531805,
+                -1.6793786053180502
+              ],
+              [
+                -29.03387315186709,
+                -2.1942138897143053
+              ],
+              [
+                -28.125,
+                -2.375
+              ],
+              [
+                28.125,
+                -2.375
+              ],
+              [
+                29.033873151867088,
+                -2.1942138897143058
+              ],
+              [
+                29.80437860531805,
+                -1.6793786053180508
+              ],
+              [
+                30.319213889714305,
+                -0.9088731518670897
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -84.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -84.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -7.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -7.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  69.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  69.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  146.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  146.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  225.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  225.5,
+                  62.25
+                ]
+              }
+            ],
+            "inspect": [
+              "roof",
+              "top-filter"
+            ],
+            "steps": [
+              "从尾侧松开上罩，向后抽起并取下滤芯。",
+              "先排 CPU 供电，顶排由下往上靠住槽板，外侧交替拧入短螺钉。",
+              "核算水室、风扇和导管余量，装回上盖。"
+            ]
+          },
+          "id": "roof140",
+          "label": "顶部 140 mm",
+          "size": 140,
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "fanIds": [
+            "top-120-1",
+            "top-120-2",
+            "top-120-3",
+            "top-140-1",
+            "top-140-2",
+            "top-160-1",
+            "top-160-2"
+          ],
+          "limit": 53,
+          "maxLength": 184,
+          "maxWidth": 145
+        },
+        {
+          "at": [
+            -81.995,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              0.5500000000000114,
+              13.400000000000006
+            ],
+            "sheet": 1.12,
+            "headroom": 7.93,
+            "profile": [
+              [
+                30.5,
+                0
+              ],
+              [
+                30.319213889714305,
+                0.9088731518670883
+              ],
+              [
+                29.80437860531805,
+                1.6793786053180502
+              ],
+              [
+                29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                28.125,
+                2.375
+              ],
+              [
+                -28.125,
+                2.375
+              ],
+              [
+                -29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                -29.80437860531805,
+                1.6793786053180504
+              ],
+              [
+                -30.319213889714305,
+                0.9088731518670885
+              ],
+              [
+                -30.5,
+                2.9085361479749637e-16
+              ],
+              [
+                -30.319213889714305,
+                -0.908873151867088
+              ],
+              [
+                -29.80437860531805,
+                -1.6793786053180502
+              ],
+              [
+                -29.03387315186709,
+                -2.1942138897143053
+              ],
+              [
+                -28.125,
+                -2.375
+              ],
+              [
+                28.125,
+                -2.375
+              ],
+              [
+                29.033873151867088,
+                -2.1942138897143058
+              ],
+              [
+                29.80437860531805,
+                -1.6793786053180508
+              ],
+              [
+                30.319213889714305,
+                -0.9088731518670897
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -94.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -94.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -17.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -17.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  59.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  59.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  136.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  136.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  215.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  215.5,
+                  52.5
+                ]
+              }
+            ],
+            "inspect": [
+              "roof",
+              "top-filter"
+            ],
+            "steps": [
+              "从尾侧松开上罩，向后抽起并取下滤芯。",
+              "先排 CPU 供电，顶排由下往上靠住槽板，外侧交替拧入短螺钉。",
+              "核算水室、风扇和导管余量，装回上盖。"
+            ]
+          },
+          "id": "roof240",
+          "label": "顶部 240 mm",
+          "size": 240,
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "fanIds": [
+            "top-120-1",
+            "top-120-2",
+            "top-120-3",
+            "top-140-1",
+            "top-140-2",
+            "top-160-1",
+            "top-160-2"
+          ],
+          "limit": 53,
+          "maxLength": 281,
+          "maxWidth": 131
+        },
+        {
+          "at": [
+            -21.995,
+            234,
+            14.25
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [
+            "odd-upper"
+          ],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              -32.44999999999999,
+              49
+            ],
+            "sheet": 1.12,
+            "headroom": 7.93,
+            "profile": [
+              [
+                30.5,
+                0
+              ],
+              [
+                30.319213889714305,
+                0.9088731518670883
+              ],
+              [
+                29.80437860531805,
+                1.6793786053180502
+              ],
+              [
+                29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                28.125,
+                2.375
+              ],
+              [
+                -28.125,
+                2.375
+              ],
+              [
+                -29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                -29.80437860531805,
+                1.6793786053180504
+              ],
+              [
+                -30.319213889714305,
+                0.9088731518670885
+              ],
+              [
+                -30.5,
+                2.9085361479749637e-16
+              ],
+              [
+                -30.319213889714305,
+                -0.908873151867088
+              ],
+              [
+                -29.80437860531805,
+                -1.6793786053180502
+              ],
+              [
+                -29.03387315186709,
+                -2.1942138897143053
+              ],
+              [
+                -28.125,
+                -2.375
+              ],
+              [
+                28.125,
+                -2.375
+              ],
+              [
+                29.033873151867088,
+                -2.1942138897143058
+              ],
+              [
+                29.80437860531805,
+                -1.6793786053180508
+              ],
+              [
+                30.319213889714305,
+                -0.9088731518670897
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -154.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -154.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -77.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -77.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -0.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -0.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  76.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  76.5,
+                  62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  155.5,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  155.5,
+                  62.25
+                ]
+              }
+            ],
+            "inspect": [
+              "roof",
+              "top-filter"
+            ],
+            "steps": [
+              "从尾侧松开上罩，向后抽起并取下滤芯。",
+              "先移除第一格设备和上层侧架，留下挡板。",
+              "先排 CPU 供电，顶排由下往上靠住槽板，外侧交替拧入短螺钉。",
+              "核算水室、风扇和导管余量，装回上盖。"
+            ]
+          },
+          "id": "roof280",
+          "label": "顶部 280 mm",
+          "size": 280,
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "fanIds": [
+            "top-120-1",
+            "top-120-2",
+            "top-120-3",
+            "top-140-1",
+            "top-140-2",
+            "top-160-1",
+            "top-160-2"
+          ],
+          "limit": 53,
+          "maxLength": 335,
+          "maxWidth": 145
+        },
+        {
+          "at": [
+            -21.995,
+            234,
+            24
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-rails",
+          "hide": [
+            "odd-upper"
+          ],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              -0.9499999999999886,
+              17.5
+            ],
+            "sheet": 1.12,
+            "headroom": 7.93,
+            "profile": [
+              [
+                30.5,
+                0
+              ],
+              [
+                30.319213889714305,
+                0.9088731518670883
+              ],
+              [
+                29.80437860531805,
+                1.6793786053180502
+              ],
+              [
+                29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                28.125,
+                2.375
+              ],
+              [
+                -28.125,
+                2.375
+              ],
+              [
+                -29.033873151867088,
+                2.194213889714306
+              ],
+              [
+                -29.80437860531805,
+                1.6793786053180504
+              ],
+              [
+                -30.319213889714305,
+                0.9088731518670885
+              ],
+              [
+                -30.5,
+                2.9085361479749637e-16
+              ],
+              [
+                -30.319213889714305,
+                -0.908873151867088
+              ],
+              [
+                -29.80437860531805,
+                -1.6793786053180502
+              ],
+              [
+                -29.03387315186709,
+                -2.1942138897143053
+              ],
+              [
+                -28.125,
+                -2.375
+              ],
+              [
+                28.125,
+                -2.375
+              ],
+              [
+                29.033873151867088,
+                -2.1942138897143058
+              ],
+              [
+                29.80437860531805,
+                -1.6793786053180508
+              ],
+              [
+                30.319213889714305,
+                -0.9088731518670897
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -154.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -154.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -77.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -77.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -0.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  -0.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  76.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  76.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  155.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "roof-rails",
+                "at": [
+                  155.5,
+                  52.5
+                ]
+              }
+            ],
+            "inspect": [
+              "roof",
+              "top-filter"
+            ],
+            "steps": [
+              "从尾侧松开上罩，向后抽起并取下滤芯。",
+              "先移除第一格设备和上层侧架，留下挡板。",
+              "先排 CPU 供电，顶排由下往上靠住槽板，外侧交替拧入短螺钉。",
+              "核算水室、风扇和导管余量，装回上盖。"
+            ]
+          },
+          "id": "roof360",
+          "label": "顶部 360 mm",
+          "size": 360,
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "fanIds": [
+            "top-120-1",
+            "top-120-2",
+            "top-120-3",
+            "top-140-1",
+            "top-140-2",
+            "top-160-1",
+            "top-160-2"
+          ],
+          "limit": 53,
+          "maxLength": 398,
+          "maxWidth": 131
+        },
+        {
+          "at": [
+            -222.995,
+            109,
+            37.5
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "tail",
+          "hide": [
+            "out-frame",
+            "out-arms",
+            "out-rotor",
+            "out-cup",
+            "out-shaft",
+            "out-motor",
+            "out-pcb",
+            "out-bolts",
+            "out-wire"
+          ],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              -4.35,
+              6.4
+            ],
+            "sheet": 1,
+            "headroom": 12,
+            "profile": [
+              [
+                9.275,
+                0
+              ],
+              [
+                9.154599030086079,
+                0.7601818061623706
+              ],
+              [
+                8.805181806162372,
+                1.4459517206394839
+              ],
+              [
+                8.260951720639484,
+                1.9901818061623706
+              ],
+              [
+                7.575181806162371,
+                2.339599030086078
+              ],
+              [
+                6.815,
+                2.46
+              ],
+              [
+                -6.815,
+                2.46
+              ],
+              [
+                -7.575181806162371,
+                2.339599030086078
+              ],
+              [
+                -8.260951720639484,
+                1.9901818061623706
+              ],
+              [
+                -8.80518180616237,
+                1.445951720639484
+              ],
+              [
+                -9.154599030086079,
+                0.7601818061623709
+              ],
+              [
+                -9.275,
+                3.0126311259024886e-16
+              ],
+              [
+                -9.154599030086079,
+                -0.7601818061623714
+              ],
+              [
+                -8.805181806162372,
+                -1.4459517206394836
+              ],
+              [
+                -8.260951720639484,
+                -1.9901818061623704
+              ],
+              [
+                -7.575181806162371,
+                -2.339599030086078
+              ],
+              [
+                -6.815000000000001,
+                -2.46
+              ],
+              [
+                6.8149999999999995,
+                -2.46
+              ],
+              [
+                7.57518180616237,
+                -2.339599030086078
+              ],
+              [
+                8.260951720639484,
+                -1.990181806162371
+              ],
+              [
+                8.80518180616237,
+                -1.4459517206394845
+              ],
+              [
+                9.154599030086079,
+                -0.7601818061623711
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "tail",
+                "at": [
+                  -52.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  -52.5,
+                  52.5
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  52.5,
+                  -52.5
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  52.5,
+                  52.5
+                ]
+              }
+            ],
+            "inspect": [],
+            "steps": [
+              "移除预装尾扇。",
+              "用后板两组滑孔定位，核对上方水室、I/O 护甲和软管的干涉后再上螺钉。"
+            ]
+          },
+          "id": "tail120",
+          "label": "后置 120 mm",
+          "size": 120,
+          "along": [
+            0,
+            1,
+            0
+          ],
+          "fanIds": [
+            "out",
+            "out140"
+          ],
+          "maxLength": 165,
+          "maxWidth": 130
+        },
+        {
+          "at": [
+            -222.995,
+            109,
+            40.55
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "tail",
+          "hide": [
+            "out-frame",
+            "out-arms",
+            "out-rotor",
+            "out-cup",
+            "out-shaft",
+            "out-motor",
+            "out-pcb",
+            "out-bolts",
+            "out-wire"
+          ],
+          "carrier": {
+            "version": 1,
+            "travel": [
+              2.35,
+              3.24
+            ],
+            "sheet": 1,
+            "headroom": 12,
+            "profile": [
+              [
+                9.275,
+                0
+              ],
+              [
+                9.154599030086079,
+                0.7601818061623706
+              ],
+              [
+                8.805181806162372,
+                1.4459517206394839
+              ],
+              [
+                8.260951720639484,
+                1.9901818061623706
+              ],
+              [
+                7.575181806162371,
+                2.339599030086078
+              ],
+              [
+                6.815,
+                2.46
+              ],
+              [
+                -6.815,
+                2.46
+              ],
+              [
+                -7.575181806162371,
+                2.339599030086078
+              ],
+              [
+                -8.260951720639484,
+                1.9901818061623706
+              ],
+              [
+                -8.80518180616237,
+                1.445951720639484
+              ],
+              [
+                -9.154599030086079,
+                0.7601818061623709
+              ],
+              [
+                -9.275,
+                3.0126311259024886e-16
+              ],
+              [
+                -9.154599030086079,
+                -0.7601818061623714
+              ],
+              [
+                -8.805181806162372,
+                -1.4459517206394836
+              ],
+              [
+                -8.260951720639484,
+                -1.9901818061623704
+              ],
+              [
+                -7.575181806162371,
+                -2.339599030086078
+              ],
+              [
+                -6.815000000000001,
+                -2.46
+              ],
+              [
+                6.8149999999999995,
+                -2.46
+              ],
+              [
+                7.57518180616237,
+                -2.339599030086078
+              ],
+              [
+                8.260951720639484,
+                -1.990181806162371
+              ],
+              [
+                8.80518180616237,
+                -1.4459517206394845
+              ],
+              [
+                9.154599030086079,
+                -0.7601818061623711
+              ]
+            ],
+            "slots": [
+              {
+                "owner": "tail",
+                "at": [
+                  -62.25,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  -62.25,
+                  62.25
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  62.25,
+                  -62.25
+                ]
+              },
+              {
+                "owner": "tail",
+                "at": [
+                  62.25,
+                  62.25
+                ]
+              }
+            ],
+            "inspect": [],
+            "steps": [
+              "移除预装尾扇。",
+              "用后板两组滑孔定位，核对上方水室、I/O 护甲和软管的干涉后再上螺钉。"
+            ]
+          },
+          "id": "tail140",
+          "label": "后置 140 mm",
+          "size": 140,
+          "along": [
+            0,
+            1,
+            0
+          ],
+          "fanIds": [
+            "out",
+            "out140"
+          ],
+          "maxLength": 178,
+          "maxWidth": 140.4
+        }
+      ]
+    },
+    "groups": {
+      "open": [
+        "skin-left"
+      ],
+      "frame": [
+        "skin-left",
+        "skin-right",
+        "roof",
+        "top-filter",
+        "bottom-filter",
+        "bezel",
+        "cheeks",
+        "port-door",
+        "port-shell",
+        "port-board",
+        "io-usb1",
+        "io-usb2",
+        "io-c",
+        "io-audio",
+        "intake",
+        "snowflake",
+        "intake-felt",
+        "blank-1",
+        "cam-1",
+        "latch-1",
+        "blank-2",
+        "cam-2",
+        "latch-2",
+        "blank-3",
+        "cam-3",
+        "latch-3",
+        "lead-usb19",
+        "lead-type-e",
+        "lead-hda",
+        "lead-fpanel",
+        "lead-feedback",
+        "in-a-wire",
+        "in-b-wire",
+        "out-wire",
+        "leaves-eps",
+        "leaves-aux",
+        "leaves-main",
+        "leaves-sub"
+      ],
+      "sideBracket": [],
+      "rearBracket": [
+        "out-frame",
+        "out-arms",
+        "out-rotor",
+        "out-cup",
+        "out-shaft",
+        "out-motor",
+        "out-pcb",
+        "out-bolts",
+        "out-wire"
+      ],
+      "top": [
+        "roof",
+        "top-filter"
+      ],
+      "front": [
+        "bezel",
+        "cheeks",
+        "port-door",
+        "port-shell",
+        "port-board",
+        "io-usb1",
+        "io-usb2",
+        "io-c",
+        "io-audio",
+        "intake",
+        "snowflake",
+        "intake-felt",
+        "blank-1",
+        "cam-1",
+        "latch-1",
+        "blank-2",
+        "cam-2",
+        "latch-2",
+        "blank-3",
+        "cam-3",
+        "latch-3"
+      ],
+      "bottom": [
+        "bottom-filter"
+      ],
+      "power": [
+        "ac-bolts"
+      ],
+      "back": [
+        "skin-right"
+      ],
+      "looseCable": [
+        "lead-usb19",
+        "lead-type-e",
+        "lead-hda",
+        "lead-fpanel",
+        "lead-feedback",
+        "in-a-wire",
+        "in-b-wire",
+        "out-wire",
+        "leaves-eps",
+        "leaves-aux",
+        "leaves-main",
+        "leaves-sub"
+      ]
+    },
+    "notes": [
+      "含脚 494 mm，按 12 mm 脚高推定钢壳高 482 mm。+X 前脸，+Y 顶，+Z 主舱。主板铜柱高、压筋深度与孔位由 F27 双轴配准推定。",
+      "顶部冷排含扇厚度合计上限 53 mm。顶置 280、360 先卸首格支架并清空首格设备。160 只覆盖 124.5 孔距型。水室尺寸和端口弯曲须按实件核对。",
+      "前置上扇厚度不超过 30 mm，下扇不超过 43 mm。后扇拆除后可装 120 或 140 冷排。顶部和后部标称支持不表示两处水室可同时共存。",
+      "光驱架按连续窗建立三格，内净宽保守取 146.78 mm。可移动的控制器保留在出厂第四格。190 mm 为 ATX 条件下设备深度推算，连接器、线弯及宽板需另核。",
+      "前组合托盘占用时显卡限长 279 mm，移除后 386 mm。支架在位限宽 153 mm，拆除后 188 mm。七槽厚度估计 142.24 mm。竖卡需另配延长线，未模拟竖装。",
+      "电源下置朝底进风，AC 直接露出机尾。前方盘架至交流面 279 mm，电源裸深上限 250 mm，长机型另计模组线和插头。背线按实装片段建议，闭盖压缩和走线长度以实测为准。"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "in-a-rotor",
+          "in-a-cup"
+        ],
+        "center": [
+          194.605,
+          -39.4,
+          0
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "ids": [
+          "in-b-rotor",
+          "in-b-cup"
+        ],
+        "center": [
+          194.605,
+          -159.4,
+          0
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "ids": [
+          "out-rotor",
+          "out-cup"
+        ],
+        "center": [
+          -210.495,
+          109,
+          37.5
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ]
+      }
+    ],
+    "markerOrigins": {
+      "bezel": [
+        470.67499,
+        203.00472,
+        -60.57248
+      ],
+      "expansion": [
+        15.71501,
+        292.53065,
+        92.42443
+      ],
+      "out-frame": [
+        13.00549,
+        89.82287,
+        87.63941
+      ],
+      "tail": [
+        12.27,
+        236.2475,
+        99.25
+      ]
+    }
+  },
+  "example": {
+    "chassis": "silverstone-flp02",
+    "board": "rog-crosshair-x670e-gene",
+    "cpu": "ryzen-9-9950x3d2-dual-edition",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "dimmSlot": "DIMMB1",
+    "drive": "s990-2tb-bare",
+    "gpu": "geforce-rtx-5070-fe",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "cooler": "v8-ace-3dhp",
+    "fan": "masterfan-a120-gold",
+    "fanSlot": "in-a",
+    "psuMount": "lower",
+    "bareFan": true,
+    "coolerTurn": 0,
+    "omitCard": false
+  }
+}

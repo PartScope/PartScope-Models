@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "silverstone-flp02",
+  "version": "1.1.5",
+  "name": "FLP02",
+  "brand": "SilverStone",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "f2d7f25d597f4a685570b5f897e265269cd6b6df77692b31d28afa81adaf29ab",
+    "cover.webp": "8c524b79af2a8cd4267c6c4d0ab2bcd331fbd3eeb2ec63c5b6811088896d2723",
+    "credits.json": "51052a22f34de48b5d43ea3a14a5672e564427bb700d022c6e583bcb09a4daf4",
+    "fit.glb.br": "31ba3d026b1398d0c39d7d3fc3fbb31d58c1bddeb97dacce3cbbc6a63b8c293b",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "995c88982f534d9fce8bae2b73303a58812489b53562eb316f454e5676543775",
+    "product.glb.br": "31ba3d026b1398d0c39d7d3fc3fbb31d58c1bddeb97dacce3cbbc6a63b8c293b",
+    "product.json": "b7503499e7f6e1efa9e41351e4ff53addb079af3069c7cbe164689e42703c23e",
+    "sources.json": "01e86afa095fb33a4998bd8bdb2dec2aa75546c3146db1d315b896ceeb2e7027",
+    "viewer.json": "b68f425e24dd574613bcba8fb7f1bc627a6667f3528c2143f92cc842e0d98adf"
+  }
+}
