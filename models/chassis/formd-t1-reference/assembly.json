@@ -1,0 +1,559 @@
+{
+  "name": "T1 Reference",
+  "info": {
+    "rearOptions": [
+      {
+        "id": "upper",
+        "label": "上置",
+        "url": "https://cdn.shopify.com/s/files/1/0829/9839/5198/files/20250415_FT2.1_REFManual_V2_HY_C.pdf?v=1744687965#page=10",
+        "moves": [
+          {
+            "ids": [
+              "rear-bracket"
+            ],
+            "translation": [
+              -329.74,
+              50.82754,
+              0
+            ],
+            "turns": 2
+          },
+          {
+            "ids": [
+              "ac-inlet",
+              "inlet-locks"
+            ],
+            "translation": [
+              0,
+              143.25,
+              0
+            ]
+          },
+          {
+            "ids": [
+              "rear-bracket-locks"
+            ],
+            "translation": [
+              0,
+              -143.25,
+              0
+            ]
+          }
+        ],
+        "fans": [
+          {
+            "at": [
+              -164.07,
+              -12.41123,
+              24.5825
+            ],
+            "into": [
+              1,
+              0,
+              0
+            ],
+            "owner": "rear-bracket",
+            "id": "rear-60-a",
+            "label": "后置 60 · 下位",
+            "size": 60,
+            "pitch": 50
+          },
+          {
+            "at": [
+              -164.07,
+              55.06877,
+              24.5825
+            ],
+            "into": [
+              1,
+              0,
+              0
+            ],
+            "owner": "rear-bracket",
+            "id": "rear-60-b",
+            "label": "后置 60 · 上位",
+            "size": 60,
+            "pitch": 50
+          }
+        ]
+      }
+    ],
+    "version": 1,
+    "layout": "direct",
+    "revision": "V2.1",
+    "sideInnerZ": {
+      "positive": 66.5825,
+      "negative": -65.4175
+    },
+    "size": [
+      335,
+      220,
+      135
+    ],
+    "center": [
+      3.43,
+      1.63877,
+      0.5825
+    ],
+    "formats": [
+      "Mini-ITX",
+      "Deep Mini-ITX",
+      "Mini-DTX"
+    ],
+    "maxAir": 115,
+    "maxGpu": 325,
+    "gpuH": 112,
+    "gpuD": 40.5,
+    "gpuSupport": [
+      "GeForce RTX 4070 FE",
+      "GeForce RTX 5070 FE"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 130,
+    "power": [
+      "SFX",
+      "SFX-L"
+    ],
+    "topRad": 0,
+    "sideRad": [
+      240,
+      280
+    ],
+    "fanSizes": [
+      120,
+      140,
+      60
+    ],
+    "fanPos": "侧面 120 / 140，机尾 60",
+    "desc": "9.95 L 直插式机箱。主板由背侧网板承重，电源悬挂在前上部，标准 ITX 基板右缘至 SFX 外壳名义间距约 15 mm。显卡在下，交流入口可按原厂 P9 下置或 P10 上置。",
+    "manual": "https://cdn.shopify.com/s/files/1/0829/9839/5198/files/20250415_FT2.1_REFManual_V2_HY_C.pdf?v=1744687965",
+    "mounts": {
+      "board": {
+        "at": [
+          -152.07,
+          97.98877,
+          -57.8175
+        ],
+        "holes": [
+          [
+            -119.05,
+            91.63877,
+            -59.4175
+          ],
+          [
+            13.03,
+            91.63877,
+            -59.4175
+          ],
+          [
+            13.03,
+            -65.84123,
+            -59.4175
+          ],
+          [
+            -141.91,
+            -65.84123,
+            -59.4175
+          ]
+        ],
+        "io": {
+          "min": [
+            -164.07,
+            -59.56123,
+            -62.3175
+          ],
+          "max": [
+            -158.37,
+            102.53877,
+            -13.5175
+          ]
+        },
+        "owner": "tray-mesh",
+        "trayZ": -65.4175
+      },
+      "gpu": {
+        "at": [
+          -159.07,
+          -62.61123,
+          -47.8175
+        ],
+        "slots": 2,
+        "owner": "gpu-retainer",
+        "receiver": {
+          "version": 1,
+          "profile": "full",
+          "pitch": 20.32,
+          "out": [
+            -1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "across": [
+            0,
+            -1,
+            0
+          ],
+          "sheet": 5.7,
+          "windows": [
+            {
+              "position": 1,
+              "at": [
+                -161.22,
+                -73.83123,
+                -4.1075
+              ],
+              "height": 100.97,
+              "width": 17.58,
+              "radius": 1.53,
+              "lock": {
+                "at": [
+                  -159.35,
+                  -65.52623,
+                  51.7925
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.41,
+                "deckThickness": 4.73,
+                "shankRadius": 1.487,
+                "headRadius": 2.9,
+                "bearingAt": [
+                  -159.35,
+                  -65.52623,
+                  52.5425
+                ],
+                "grip": [
+                  0,
+                  1.2
+                ],
+                "screws": [
+                  "gpu-retainer-locks"
+                ]
+              },
+              "guide": {
+                "min": [
+                  -155.73,
+                  -79.97123,
+                  -66.9175
+                ],
+                "max": [
+                  -153.05,
+                  -66.25123,
+                  -65.4175
+                ],
+                "radius": 1.21,
+                "owner": "tray-mesh"
+              },
+              "cover": []
+            },
+            {
+              "position": 2,
+              "at": [
+                -161.22,
+                -94.15123,
+                -4.1075
+              ],
+              "height": 100.97,
+              "width": 16.96,
+              "radius": 1.53,
+              "lock": {
+                "at": [
+                  -159.35,
+                  -85.84623,
+                  51.7925
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.41,
+                "deckThickness": 4.73,
+                "shankRadius": 1.487,
+                "headRadius": 2.9,
+                "bearingAt": [
+                  -159.35,
+                  -85.84623,
+                  52.5425
+                ],
+                "grip": [
+                  0,
+                  1.2
+                ],
+                "screws": [
+                  "gpu-retainer-lock-2"
+                ]
+              },
+              "guide": {
+                "min": [
+                  -155.73,
+                  -100.29123,
+                  -66.9175
+                ],
+                "max": [
+                  -153.05,
+                  -86.57123,
+                  -65.4175
+                ],
+                "radius": 1.21,
+                "owner": "tray-mesh"
+              },
+              "cover": []
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          95.43,
+          90.13877,
+          -33.4175
+        ],
+        "into": [
+          0,
+          -1,
+          0
+        ],
+        "owner": "psu-bracket",
+        "across": [
+          1,
+          0,
+          0
+        ]
+      },
+      "fans": [
+        {
+          "at": [
+            -58.57,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-120-a",
+          "label": "侧面 120 · 后部主板侧",
+          "size": 120,
+          "pitch": 105
+        },
+        {
+          "at": [
+            61.43,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-120-b",
+          "label": "侧面 120 · 前部电源侧",
+          "size": 120,
+          "pitch": 105
+        },
+        {
+          "at": [
+            -58.07,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-140-a",
+          "label": "侧面 140 · 后部主板侧",
+          "size": 140,
+          "pitch": 124.5
+        },
+        {
+          "at": [
+            81.93,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-140-b",
+          "label": "侧面 140 · 前部电源侧",
+          "size": 140,
+          "pitch": 124.5
+        },
+        {
+          "at": [
+            -164.07,
+            63.23877,
+            24.5825
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "rear-bracket",
+          "id": "rear-60-a",
+          "label": "后置 60 · 上位",
+          "size": 60,
+          "pitch": 50
+        },
+        {
+          "at": [
+            -164.07,
+            -4.24123,
+            24.5825
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "rear-bracket",
+          "id": "rear-60-b",
+          "label": "后置 60 · 下位",
+          "size": 60,
+          "pitch": 50
+        }
+      ]
+    },
+    "groups": {
+      "open": [
+        "side-mesh"
+      ],
+      "frame": [
+        "side-mesh",
+        "top-panel",
+        "top-thumbs",
+        "side-bracket",
+        "side-rear-locks",
+        "side-front-locks",
+        "side-strut",
+        "strut-locks"
+      ],
+      "sideBracket": [
+        "side-bracket",
+        "side-rear-locks",
+        "side-front-locks",
+        "side-strut",
+        "strut-locks"
+      ],
+      "rearBracket": [
+        "rear-bracket",
+        "rear-bracket-locks",
+        "inlet-locks",
+        "ac-inlet",
+        "ac-lead",
+        "ac-plug"
+      ],
+      "top": [
+        "top-panel",
+        "top-thumbs"
+      ],
+      "front": [
+        "front-upper",
+        "front-lower",
+        "front-rib",
+        "front-switch",
+        "switch-board",
+        "switch-locks",
+        "switch-lead"
+      ],
+      "bottom": [
+        "bottom-panel",
+        "bottom-rail-locks",
+        "bottom-thumbs",
+        "foot-1",
+        "foot-2",
+        "foot-3",
+        "foot-4"
+      ],
+      "power": [
+        "inlet-locks",
+        "ac-inlet",
+        "ac-lead",
+        "ac-plug"
+      ],
+      "back": [
+        "tray-mesh",
+        "standoff-1",
+        "standoff-2",
+        "standoff-3",
+        "standoff-4",
+        "tray-standoff-bolts",
+        "tray-frame-bolts",
+        "tray-psu-bolts",
+        "psu-bracket"
+      ],
+      "looseCable": [
+        "ac-lead",
+        "ac-plug"
+      ]
+    },
+    "notes": [
+      "P9 交流入口默认在下。按 P10 可取下入口和四枚后架螺钉，翻转后架后将入口移至上方同列双孔。入口防错方向保持不变。空箱交流线示意下位路径，上置需重新走线。",
+      "后板双孔节距 20.32 mm，按 P9、P12 和直插挡片折耳定位，显卡从元件侧直插。先卸两枚侧锁，确认底脚进入托盘长孔后再压住折耳。折耳开槽和装配公差需逐卡检查。",
+      "侧网净空以两侧冲孔片的内平面计算，边缘压舌和风扇支架另计。斜向供电口需同时检查插头外沿和走线弯折空间。",
+      "侧扇 120 和 140 共用长孔架，不能叠装。双 140 的示例位置避开下置入口护套。后置双 60 的位置按手册 P11 与 6025 装机实照推定。",
+      "后置双 60 × 25 可与一对侧扇共存。示例 317 × 140 × 55 mm 的侧排及风扇总成会与后扇包络沿机长方向重叠 13 mm，需核对水室。",
+      "开侧板和裸架是观察模式。实物先松手拧螺钉，后移顶底板退出定位舌再取侧网。侧架两端卸钉后沿侧网法向平移取出，前端仍贴座时抬高后端会压住前耳。",
+      "325 × 112 × 40.5 mm 是标称上限，满尺寸长方体会触及前下板内缘，需核对实际折边和切角。原装显卡限厚 40.5 mm。另购扩展套件后厂方列 62 mm，当前模型未装该件。",
+      "风冷上限 115 mm。大型下压散热器应检查侧架、后框中筋、原配风扇角垫及交流入口包胶。240 / 280 为侧排规格，水室及管路单独复核。",
+      "P2、P5、P8 投影配准推定电源偏置。170 mm 主板右缘与 125 mm 电源之间约 15 mm，可保留示例的 5-in-1 竖卡。背面铆钉与托盘余量很小，需要检查制造公差。130 mm 为 SFX-L 机身参考长度。模组线插头、前板开关线及竖卡外伸需另行留空。",
+      "F6 柱顶约高出托盘 6 mm，须复核背部固态和背板。机身前后与侧向装配公差未获原厂数据。",
+      "电源线、前置按钮均示意空箱未接状态。USB-C 线属 Essential Pack。原装没有独立硬盘笼或顶置风扇座。"
+    ],
+    "markerOrigins": {
+      "rear-bracket": [
+        1.83,
+        58.9864,
+        36.0153
+      ],
+      "ac-inlet": [
+        -3.43001,
+        162.9976,
+        27.0027
+      ],
+      "psu-bracket": [
+        209.72295,
+        18.51123,
+        -10.78596
+      ],
+      "side-bracket": [
+        245.6872,
+        14.2737,
+        63.0225
+      ]
+    }
+  },
+  "example": {
+    "chassis": "formd-t1-reference",
+    "board": "mpg-z890i-edge-ti-wifi",
+    "cpu": "225t",
+    "memory": "rog-ddr5-rgb-6000-48gb-24gbx2-20-a513a2c71bed46",
+    "drive": "s990-2tb-bare",
+    "cooler": "l9i",
+    "gpu": "5070fe",
+    "psu": "sf750",
+    "fan": "fan",
+    "fanSlot": "side-120-b",
+    "omitCard": false
+  }
+}

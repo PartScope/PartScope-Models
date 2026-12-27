@@ -1,0 +1,3841 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "side-mesh"
+      },
+      {
+        "id": "tray-mesh"
+      },
+      {
+        "id": "standoff-1"
+      },
+      {
+        "id": "standoff-2"
+      },
+      {
+        "id": "standoff-3"
+      },
+      {
+        "id": "standoff-4"
+      },
+      {
+        "id": "tray-standoff-bolts"
+      },
+      {
+        "id": "tray-frame-bolts"
+      },
+      {
+        "id": "tray-psu-bolts"
+      },
+      {
+        "id": "top-panel"
+      },
+      {
+        "id": "top-thumbs"
+      },
+      {
+        "id": "bottom-panel"
+      },
+      {
+        "id": "bottom-rail-locks"
+      },
+      {
+        "id": "bottom-thumbs"
+      },
+      {
+        "id": "foot-1"
+      },
+      {
+        "id": "foot-2"
+      },
+      {
+        "id": "foot-3"
+      },
+      {
+        "id": "foot-4"
+      },
+      {
+        "id": "front-upper"
+      },
+      {
+        "id": "front-lower"
+      },
+      {
+        "id": "front-rib"
+      },
+      {
+        "id": "rear-panel"
+      },
+      {
+        "id": "rear-rib"
+      },
+      {
+        "id": "gpu-retainer"
+      },
+      {
+        "id": "gpu-retainer-locks"
+      },
+      {
+        "id": "rear-bracket"
+      },
+      {
+        "id": "rear-bracket-locks"
+      },
+      {
+        "id": "inlet-locks"
+      },
+      {
+        "id": "side-bracket"
+      },
+      {
+        "id": "side-rear-locks"
+      },
+      {
+        "id": "side-front-locks"
+      },
+      {
+        "id": "side-strut"
+      },
+      {
+        "id": "strut-locks"
+      },
+      {
+        "id": "psu-bracket"
+      },
+      {
+        "id": "ac-inlet"
+      },
+      {
+        "id": "ac-lead"
+      },
+      {
+        "id": "ac-plug"
+      },
+      {
+        "id": "front-switch"
+      },
+      {
+        "id": "switch-board"
+      },
+      {
+        "id": "switch-locks"
+      },
+      {
+        "id": "switch-lead"
+      },
+      {
+        "id": "gpu-retainer-lock-2"
+      }
+    ],
+    "shots": {
+      "side-mesh": {
+        "main": {
+          "view": "detail",
+          "target": "side-mesh",
+          "frame": [
+            "side-mesh"
+          ],
+          "direction": [
+            0.18,
+            0.12,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-mesh": {
+        "main": {
+          "view": "detail",
+          "target": "tray-mesh",
+          "frame": [
+            "tray-mesh"
+          ],
+          "direction": [
+            -0.22,
+            0.16,
+            -1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "standoff-1": {
+        "main": {
+          "view": "detail",
+          "target": "standoff-1",
+          "frame": [
+            "standoff-1"
+          ],
+          "direction": [
+            0.46,
+            -0.37,
+            1
+          ],
+          "fit": 2,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "ac-lead",
+            "ac-plug",
+            "switch-lead",
+            "psu-bracket"
+          ]
+        }
+      },
+      "standoff-2": {
+        "main": {
+          "view": "detail",
+          "target": "standoff-2",
+          "frame": [
+            "standoff-2"
+          ],
+          "direction": [
+            0.46,
+            -0.37,
+            1
+          ],
+          "fit": 2,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "ac-lead",
+            "ac-plug",
+            "switch-lead",
+            "psu-bracket"
+          ]
+        }
+      },
+      "standoff-3": {
+        "main": {
+          "view": "detail",
+          "target": "standoff-3",
+          "frame": [
+            "standoff-3"
+          ],
+          "direction": [
+            0.46,
+            -0.37,
+            1
+          ],
+          "fit": 2,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "ac-lead",
+            "ac-plug",
+            "switch-lead",
+            "psu-bracket"
+          ]
+        }
+      },
+      "standoff-4": {
+        "main": {
+          "view": "detail",
+          "target": "standoff-4",
+          "frame": [
+            "standoff-4"
+          ],
+          "direction": [
+            0.46,
+            -0.37,
+            1
+          ],
+          "fit": 2,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "ac-lead",
+            "ac-plug",
+            "switch-lead",
+            "psu-bracket"
+          ]
+        }
+      },
+      "tray-standoff-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "tray-standoff-bolts",
+          "frame": [
+            "tray-standoff-bolts"
+          ],
+          "direction": [
+            -0.22,
+            0.16,
+            -1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-frame-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "tray-frame-bolts",
+          "frame": [
+            "tray-frame-bolts"
+          ],
+          "direction": [
+            -0.22,
+            0.16,
+            -1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "tray-psu-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "tray-psu-bolts",
+          "frame": [
+            "tray-psu-bolts"
+          ],
+          "direction": [
+            -0.22,
+            0.16,
+            -1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "top-panel": {
+        "main": {
+          "view": "detail",
+          "target": "top-panel",
+          "frame": [
+            "top-panel"
+          ],
+          "direction": [
+            0.25,
+            1,
+            0.37
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "top-thumbs": {
+        "main": {
+          "view": "detail",
+          "target": "top-thumbs",
+          "frame": [
+            "top-thumbs"
+          ],
+          "direction": [
+            -1,
+            0.16,
+            0.26
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "bottom-panel": {
+        "main": {
+          "view": "detail",
+          "target": "bottom-panel",
+          "frame": [
+            "bottom-panel"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "bottom-rail-locks": {
+        "main": {
+          "view": "detail",
+          "target": "bottom-rail-locks",
+          "frame": [
+            "bottom-rail-locks"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "bottom-thumbs": {
+        "main": {
+          "view": "detail",
+          "target": "bottom-thumbs",
+          "frame": [
+            "bottom-thumbs"
+          ],
+          "direction": [
+            -1,
+            0.16,
+            0.26
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "foot-1": {
+        "main": {
+          "view": "detail",
+          "target": "foot-1",
+          "frame": [
+            "foot-1"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "foot-2": {
+        "main": {
+          "view": "detail",
+          "target": "foot-2",
+          "frame": [
+            "foot-2"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "foot-3": {
+        "main": {
+          "view": "detail",
+          "target": "foot-3",
+          "frame": [
+            "foot-3"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "foot-4": {
+        "main": {
+          "view": "detail",
+          "target": "foot-4",
+          "frame": [
+            "foot-4"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.34
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "front-upper": {
+        "main": {
+          "view": "detail",
+          "target": "front-upper",
+          "frame": [
+            "front-upper"
+          ],
+          "direction": [
+            1,
+            0.19,
+            0.35
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "front-lower": {
+        "main": {
+          "view": "detail",
+          "target": "front-lower",
+          "frame": [
+            "front-lower"
+          ],
+          "direction": [
+            1,
+            0.19,
+            0.35
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "front-rib": {
+        "main": {
+          "view": "detail",
+          "target": "front-rib",
+          "frame": [
+            "front-rib"
+          ],
+          "direction": [
+            -0.86,
+            0.28,
+            0.36
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "rear-bracket",
+            "rear-bracket-locks",
+            "inlet-locks",
+            "ac-inlet",
+            "ac-lead",
+            "ac-plug",
+            "tray-mesh",
+            "standoff-1",
+            "standoff-2",
+            "standoff-3",
+            "standoff-4",
+            "tray-standoff-bolts",
+            "tray-frame-bolts",
+            "tray-psu-bolts",
+            "psu-bracket",
+            "rear-panel",
+            "switch-lead"
+          ]
+        }
+      },
+      "rear-panel": {
+        "main": {
+          "view": "detail",
+          "target": "rear-panel",
+          "frame": [
+            "rear-panel"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "rear-rib": {
+        "main": {
+          "view": "detail",
+          "target": "rear-rib",
+          "frame": [
+            "rear-rib"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "gpu-retainer": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-retainer",
+          "frame": [
+            "gpu-retainer"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "gpu-retainer-locks": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-retainer-locks",
+          "frame": [
+            "gpu-retainer-locks"
+          ],
+          "direction": [
+            -0.46,
+            0.21,
+            1
+          ],
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "rear-bracket": {
+        "main": {
+          "view": "detail",
+          "target": "rear-bracket",
+          "frame": [
+            "rear-bracket"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "rear-bracket-locks": {
+        "main": {
+          "view": "detail",
+          "target": "rear-bracket-locks",
+          "frame": [
+            "rear-bracket-locks"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "inlet-locks": {
+        "main": {
+          "view": "detail",
+          "target": "inlet-locks",
+          "frame": [
+            "inlet-locks"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "side-bracket": {
+        "main": {
+          "view": "detail",
+          "target": "side-bracket",
+          "frame": [
+            "side-bracket"
+          ],
+          "direction": [
+            0.28,
+            0.18,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "side-rear-locks": {
+        "main": {
+          "view": "detail",
+          "target": "side-rear-locks",
+          "frame": [
+            "side-rear-locks"
+          ],
+          "direction": [
+            0.28,
+            0.18,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "side-front-locks": {
+        "main": {
+          "view": "detail",
+          "target": "side-front-locks",
+          "frame": [
+            "side-front-locks"
+          ],
+          "direction": [
+            0.28,
+            0.18,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "side-strut": {
+        "main": {
+          "view": "detail",
+          "target": "side-strut",
+          "frame": [
+            "side-strut"
+          ],
+          "direction": [
+            0.28,
+            0.18,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "strut-locks": {
+        "main": {
+          "view": "detail",
+          "target": "strut-locks",
+          "frame": [
+            "strut-locks"
+          ],
+          "direction": [
+            0.28,
+            0.18,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      },
+      "psu-bracket": {
+        "main": {
+          "view": "detail",
+          "target": "psu-bracket",
+          "frame": [
+            "psu-bracket"
+          ],
+          "direction": [
+            0.32,
+            1,
+            0.58
+          ],
+          "fit": 1.25,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "ac-lead",
+            "ac-plug"
+          ]
+        }
+      },
+      "ac-inlet": {
+        "main": {
+          "view": "detail",
+          "target": "ac-inlet",
+          "frame": [
+            "ac-inlet"
+          ],
+          "direction": [
+            -1,
+            0.17,
+            0.32
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "ac-lead": {
+        "main": {
+          "view": "detail",
+          "target": "ac-lead",
+          "frame": [
+            "ac-lead"
+          ],
+          "direction": [
+            -0.31,
+            0.28,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks"
+          ]
+        }
+      },
+      "ac-plug": {
+        "main": {
+          "view": "detail",
+          "target": "ac-plug",
+          "frame": [
+            "ac-plug"
+          ],
+          "direction": [
+            -0.26,
+            -1,
+            0.29
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks",
+            "psu-bracket",
+            "bottom-panel"
+          ]
+        }
+      },
+      "front-switch": {
+        "main": {
+          "view": "detail",
+          "target": "front-switch",
+          "frame": [
+            "front-switch"
+          ],
+          "direction": [
+            0.29,
+            0.18,
+            1
+          ],
+          "fit": 2.15,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "switch-board": {
+        "main": {
+          "view": "detail",
+          "target": "switch-board",
+          "frame": [
+            "switch-board"
+          ],
+          "direction": [
+            -0.43,
+            0.28,
+            -1
+          ],
+          "fit": 1.43,
+          "lit": [],
+          "hidden": [
+            "tray-mesh",
+            "standoff-1",
+            "standoff-2",
+            "standoff-3",
+            "standoff-4",
+            "tray-standoff-bolts",
+            "tray-frame-bolts",
+            "tray-psu-bolts",
+            "psu-bracket",
+            "top-panel",
+            "top-thumbs",
+            "ac-lead",
+            "ac-plug"
+          ]
+        }
+      },
+      "switch-locks": {
+        "main": {
+          "view": "detail",
+          "target": "switch-locks",
+          "frame": [
+            "switch-locks"
+          ],
+          "direction": [
+            -0.43,
+            0.28,
+            -1
+          ],
+          "fit": 1.43,
+          "lit": [],
+          "hidden": [
+            "tray-mesh",
+            "standoff-1",
+            "standoff-2",
+            "standoff-3",
+            "standoff-4",
+            "tray-standoff-bolts",
+            "tray-frame-bolts",
+            "tray-psu-bolts",
+            "psu-bracket",
+            "top-panel",
+            "top-thumbs",
+            "ac-lead",
+            "ac-plug"
+          ]
+        }
+      },
+      "switch-lead": {
+        "main": {
+          "view": "detail",
+          "target": "switch-lead",
+          "frame": [
+            "switch-lead"
+          ],
+          "direction": [
+            -0.31,
+            0.28,
+            1
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "side-mesh",
+            "top-panel",
+            "top-thumbs",
+            "side-bracket",
+            "side-rear-locks",
+            "side-front-locks",
+            "side-strut",
+            "strut-locks"
+          ]
+        }
+      },
+      "gpu-retainer-lock-2": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-retainer-lock-2",
+          "frame": [
+            "gpu-retainer-lock-2"
+          ],
+          "direction": [
+            -0.46,
+            0.21,
+            1
+          ],
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "side-mesh"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "side-mesh": "side-mesh",
+      "tray-mesh": "tray-mesh",
+      "standoff-1": "standoff-1",
+      "standoff-2": "standoff-2",
+      "standoff-3": "standoff-3",
+      "standoff-4": "standoff-4",
+      "tray-standoff-bolts": "tray-standoff-bolts",
+      "tray-frame-bolts": "tray-frame-bolts",
+      "tray-psu-bolts": "tray-psu-bolts",
+      "top-panel": "top-panel",
+      "top-thumbs": "top-thumbs",
+      "bottom-panel": "bottom-panel",
+      "bottom-rail-locks": "bottom-rail-locks",
+      "bottom-thumbs": "bottom-thumbs",
+      "foot-1": "foot-1",
+      "foot-2": "foot-2",
+      "foot-3": "foot-3",
+      "foot-4": "foot-4",
+      "front-upper": "front-upper",
+      "front-lower": "front-lower",
+      "front-rib": "front-rib",
+      "rear-panel": "rear-panel",
+      "rear-rib": "rear-rib",
+      "gpu-retainer": "gpu-retainer",
+      "gpu-retainer-locks": "gpu-retainer-locks",
+      "rear-bracket": "rear-bracket",
+      "rear-bracket-locks": "rear-bracket-locks",
+      "inlet-locks": "inlet-locks",
+      "side-bracket": "side-bracket",
+      "side-rear-locks": "side-rear-locks",
+      "side-front-locks": "side-front-locks",
+      "side-strut": "side-strut",
+      "strut-locks": "strut-locks",
+      "psu-bracket": "psu-bracket",
+      "ac-inlet": "ac-inlet",
+      "ac-lead": "ac-lead",
+      "ac-plug": "ac-plug",
+      "front-switch": "front-switch",
+      "switch-board": "switch-board",
+      "switch-locks": "switch-locks",
+      "switch-lead": "switch-lead",
+      "gpu-retainer-lock-2": "gpu-retainer-lock-2"
+    },
+    "markers": [
+      {
+        "part": "side-mesh",
+        "owner": "side-mesh",
+        "origin": [
+          168.32999,
+          108.36123,
+          68.0825
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "top-panel",
+        "owner": "top-panel",
+        "origin": [
+          168.205,
+          2.19623,
+          68.062505
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "top-thumbs",
+        "owner": "top-thumbs",
+        "origin": [
+          3.895,
+          2.08623,
+          65.929965
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "inlet-locks",
+        "owner": "inlet-locks",
+        "origin": [
+          2.43,
+          156.21123,
+          63.9825
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "ac-inlet",
+        "owner": "ac-inlet",
+        "origin": [
+          13.64,
+          156.21123,
+          65.5325
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.69,
+          0.41,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.32,
+          0.28,
+          1
+        ],
+        "hidden": [
+          "side-mesh"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.52,
+          0.54,
+          1
+        ],
+        "amount": 1
+      },
+      "frame": {
+        "view": "frame",
+        "direction": [
+          -0.36,
+          0.33,
+          1
+        ],
+        "hidden": [
+          "side-mesh",
+          "top-panel",
+          "top-thumbs",
+          "side-bracket",
+          "side-rear-locks",
+          "side-front-locks",
+          "side-strut",
+          "strut-locks"
+        ]
+      },
+      "rear": {
+        "view": "rear",
+        "direction": [
+          -1,
+          0.08,
+          0.09
+        ]
+      }
+    },
+    "chassis": true
+  },
+  "detail": [
+    {
+      "id": "side-mesh",
+      "part": "side-mesh",
+      "label": "可拆侧网 · 主板元件侧",
+      "name": "可拆侧网 · 主板元件侧",
+      "subtitle": "可拆侧网 · 主板元件侧",
+      "title": "可拆侧网 · 主板元件侧",
+      "description": "P15、16。先退顶底手拧件，松开压边后沿 +Z 取下。原图 89 排，长排 125 孔、短排 124 孔，内外孔沿有切边。孔径、板厚据分件图估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "tray-mesh",
+      "part": "tray-mesh",
+      "label": "承重侧网 · 主板托盘",
+      "name": "承重侧网 · 主板托盘",
+      "subtitle": "承重侧网 · 主板托盘",
+      "title": "承重侧网 · 主板托盘",
+      "description": "P2、5、6。该面承担主板及电源支架。两道长孔接收双槽挡片底脚，按 P5 定位，末端导入量为工程推定。由原图逐孔读取 10,958 个冲孔位置，四柱、端板和电源螺孔处保留实心区。卸主板和电源后才能拆。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "base"
+    },
+    {
+      "id": "standoff-1",
+      "part": "standoff-1",
+      "label": "主板承托柱 1 · F6",
+      "name": "主板承托柱 1 · F6",
+      "subtitle": "主板承托柱 1 · F6",
+      "title": "主板承托柱 1 · F6",
+      "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "standoff-2",
+      "part": "standoff-2",
+      "label": "主板承托柱 2 · F6",
+      "name": "主板承托柱 2 · F6",
+      "subtitle": "主板承托柱 2 · F6",
+      "title": "主板承托柱 2 · F6",
+      "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "standoff-3",
+      "part": "standoff-3",
+      "label": "主板承托柱 3 · F6",
+      "name": "主板承托柱 3 · F6",
+      "subtitle": "主板承托柱 3 · F6",
+      "title": "主板承托柱 3 · F6",
+      "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "standoff-4",
+      "part": "standoff-4",
+      "label": "主板承托柱 4 · F6",
+      "name": "主板承托柱 4 · F6",
+      "subtitle": "主板承托柱 4 · F6",
+      "title": "主板承托柱 4 · F6",
+      "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "tray-standoff-bolts",
+      "part": "tray-standoff-bolts",
+      "label": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+      "name": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+      "subtitle": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+      "title": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+      "description": "P5。先从背网外侧穿入，再旋进四个独立的 F6 双母柱。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "tray-frame-bolts",
+      "part": "tray-frame-bolts",
+      "label": "端板侧锁 · M3 × 4 低圆头 × 4",
+      "name": "端板侧锁 · M3 × 4 低圆头 × 4",
+      "subtitle": "端板侧锁 · M3 × 4 低圆头 × 4",
+      "title": "端板侧锁 · M3 × 4 低圆头 × 4",
+      "description": "P6。四角从背侧横向锁进前后板的槽耳。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "tray-psu-bolts",
+      "part": "tray-psu-bolts",
+      "label": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+      "name": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+      "subtitle": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+      "title": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+      "description": "P5。在托盘上边缘固定电源悬架。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "top-panel",
+      "part": "top-panel",
+      "label": "上盖 · 51 × 19 圆孔阵列",
+      "name": "上盖 · 51 × 19 圆孔阵列",
+      "subtitle": "上盖 · 51 × 19 圆孔阵列",
+      "title": "上盖 · 51 × 19 圆孔阵列",
+      "description": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "top-thumbs",
+      "part": "top-thumbs",
+      "label": "上盖手拧锁 · M3 × 6 手拧 × 2",
+      "name": "上盖手拧锁 · M3 × 6 手拧 × 2",
+      "subtitle": "上盖手拧锁 · M3 × 6 手拧 × 2",
+      "title": "上盖手拧锁 · M3 × 6 手拧 × 2",
+      "description": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "bottom-panel",
+      "part": "bottom-panel",
+      "label": "底盖 · 51 × 19 圆孔阵列",
+      "name": "底盖 · 51 × 19 圆孔阵列",
+      "subtitle": "底盖 · 51 × 19 圆孔阵列",
+      "title": "底盖 · 51 × 19 圆孔阵列",
+      "description": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "bottom-rail-locks",
+      "part": "bottom-rail-locks",
+      "label": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+      "name": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+      "subtitle": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+      "title": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+      "description": "P14。四枚沉头从里向外锁入脚垫，孔位据 P2 无另开孔的 51 × 19 矩阵和四角投影估计。紧固件占用角落四孔。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "bottom-thumbs",
+      "part": "bottom-thumbs",
+      "label": "底盖手拧锁 · M3 × 6 手拧 × 2",
+      "name": "底盖手拧锁 · M3 × 6 手拧 × 2",
+      "subtitle": "底盖手拧锁 · M3 × 6 手拧 × 2",
+      "title": "底盖手拧锁 · M3 × 6 手拧 × 2",
+      "description": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "foot-1",
+      "part": "foot-1",
+      "label": "橡胶脚垫 1",
+      "name": "橡胶脚垫 1",
+      "subtitle": "橡胶脚垫 1",
+      "title": "橡胶脚垫 1",
+      "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "foot-2",
+      "part": "foot-2",
+      "label": "橡胶脚垫 2",
+      "name": "橡胶脚垫 2",
+      "subtitle": "橡胶脚垫 2",
+      "title": "橡胶脚垫 2",
+      "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "foot-3",
+      "part": "foot-3",
+      "label": "橡胶脚垫 3",
+      "name": "橡胶脚垫 3",
+      "subtitle": "橡胶脚垫 3",
+      "title": "橡胶脚垫 3",
+      "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "foot-4",
+      "part": "foot-4",
+      "label": "橡胶脚垫 4",
+      "name": "橡胶脚垫 4",
+      "subtitle": "橡胶脚垫 4",
+      "title": "橡胶脚垫 4",
+      "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "front-upper",
+      "part": "front-upper",
+      "label": "前脸上板 · 阳极氧化铝",
+      "name": "前脸上板 · 阳极氧化铝",
+      "subtitle": "前脸上板 · 阳极氧化铝",
+      "title": "前脸上板 · 阳极氧化铝",
+      "description": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "front-lower",
+      "part": "front-lower",
+      "label": "前脸下板 · 阳极氧化铝",
+      "name": "前脸下板 · 阳极氧化铝",
+      "subtitle": "前脸下板 · 阳极氧化铝",
+      "title": "前脸下板 · 阳极氧化铝",
+      "description": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "front-rib",
+      "part": "front-rib",
+      "label": "前板内横筋与压接舌",
+      "name": "前板内横筋与压接舌",
+      "subtitle": "前板内横筋与压接舌",
+      "title": "前板内横筋与压接舌",
+      "description": "P2、7。横筋跨接两片面板的内侧，顶底定位舌滑入凹槽。筋厚和连接孔深据内侧图推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rear-panel",
+      "part": "rear-panel",
+      "label": "后框 · 直插双槽与 I/O 台阶",
+      "name": "后框 · 直插双槽与 I/O 台阶",
+      "subtitle": "后框 · 直插双槽与 I/O 台阶",
+      "title": "后框 · 直插双槽与 I/O 台阶",
+      "description": "P2、4、6、9、12。两层后框有独立双槽通窗及 I/O 台阶，靠锁座的一端留出折耳入口，底脚由托盘定位。侧螺纹孔和盖板沉台随框保留，台阶深度与入口圆角据投影及插卡复核推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rear-rib",
+      "part": "rear-rib",
+      "label": "后框侧肋 · 接缝与锁孔",
+      "name": "后框侧肋 · 接缝与锁孔",
+      "subtitle": "后框侧肋 · 接缝与锁孔",
+      "title": "后框侧肋 · 接缝与锁孔",
+      "description": "P2、4、6、9。沿侧盖后沿分段，侧架窄耳处各有退让，底梁端另有一层台阶。浅槽深度据外观推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "gpu-retainer",
+      "part": "gpu-retainer",
+      "label": "双槽侧锁座 · 折耳承压面",
+      "name": "双槽侧锁座 · 折耳承压面",
+      "subtitle": "双槽侧锁座 · 折耳承压面",
+      "title": "双槽侧锁座 · 折耳承压面",
+      "description": "P2、9、12、13。两处缺口贯穿上层锁座，侧锁间距 20.32 mm。台面深度按直插卡的折弯边与装配图推算，实际加工尺寸待核。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "gpu-retainer-locks",
+      "part": "gpu-retainer-locks",
+      "label": "第 1 槽侧锁 · M3 × 4 低圆头",
+      "name": "第 1 槽侧锁 · M3 × 4 低圆头",
+      "subtitle": "第 1 槽侧锁 · M3 × 4 低圆头",
+      "title": "第 1 槽侧锁 · M3 × 4 低圆头",
+      "description": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "rear-bracket",
+      "part": "rear-bracket",
+      "label": "后置双扇架 · 可翻转",
+      "name": "后置双扇架 · 可翻转",
+      "subtitle": "后置双扇架 · 可翻转",
+      "title": "后置双扇架 · 可翻转",
+      "description": "P4、9–11、16。一列 16 个小窗，靠入口一列为 15 个，中央 7 个大窗加短窗。当前按 P9 在下侧安装交流入口，P10 翻转本件可选上排同列双孔。后双扇孔距 50 mm 据 6025 装机例和手册推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rear-bracket-locks",
+      "part": "rear-bracket-locks",
+      "label": "后架固定耳 · M3 × 4 低圆头 × 2",
+      "name": "后架固定耳 · M3 × 4 低圆头 × 2",
+      "subtitle": "后架固定耳 · M3 × 4 低圆头 × 2",
+      "title": "后架固定耳 · M3 × 4 低圆头 × 2",
+      "description": "P9、10。两颗低平十字钉从机尾固定与入口相对的这一端。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "inlet-locks",
+      "part": "inlet-locks",
+      "label": "C14 入口沉头 · M3 × 8 沉头 × 2",
+      "name": "C14 入口沉头 · M3 × 8 沉头 × 2",
+      "subtitle": "C14 入口沉头 · M3 × 8 沉头 × 2",
+      "title": "C14 入口沉头 · M3 × 8 沉头 × 2",
+      "description": "P9、10。两颗穿过入口双耳和后架锁入后框。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "side-bracket",
+      "part": "side-bracket",
+      "label": "侧扇架 · 双 120 或双 140",
+      "name": "侧扇架 · 双 120 或双 140",
+      "subtitle": "侧扇架 · 双 120 或双 140",
+      "title": "侧扇架 · 双 120 或双 140",
+      "description": "P2、13 和官方 665 图。后边一对窄耳折向侧网，五个方窗朝开关，顶部三排、下方两排长圆槽。两种扇径共用一架。端耳落差与开关侧退让为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "side-rear-locks",
+      "part": "side-rear-locks",
+      "label": "侧支架后端 · M3 × 5 沉头 × 2",
+      "name": "侧支架后端 · M3 × 5 沉头 × 2",
+      "subtitle": "侧支架后端 · M3 × 5 沉头 × 2",
+      "title": "侧支架后端 · M3 × 5 沉头 × 2",
+      "description": "P13 和 665。窄耳上有锥形沉孔，沉头齐平，内侧锁进后框侧缘。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "side-front-locks",
+      "part": "side-front-locks",
+      "label": "侧支架前端 · M3 × 4 低圆头 × 2",
+      "name": "侧支架前端 · M3 × 4 低圆头 × 2",
+      "subtitle": "侧支架前端 · M3 × 4 低圆头 × 2",
+      "title": "侧支架前端 · M3 × 4 低圆头 × 2",
+      "description": "P2、13。开关侧一列小孔与前框的台阶配合，低圆头压住支架。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "side-strut",
+      "part": "side-strut",
+      "label": "侧向纵梁 · 防扭连接",
+      "name": "侧向纵梁 · 防扭连接",
+      "subtitle": "侧向纵梁 · 防扭连接",
+      "title": "侧向纵梁 · 防扭连接",
+      "description": "P2、13、官方 665 图。连接前框与后框的阶梯长梁。前后段错层搭接，以两端沉头螺钉锁定。长度、交接处和中间孔位为图像估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "strut-locks",
+      "part": "strut-locks",
+      "label": "纵梁锁定 · M3 × 8 沉头 × 2",
+      "name": "纵梁锁定 · M3 × 8 沉头 × 2",
+      "subtitle": "纵梁锁定 · M3 × 8 沉头 × 2",
+      "title": "纵梁锁定 · M3 × 8 沉头 × 2",
+      "description": "P13。前后各一颗，经沉孔旋入端板加强座。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "psu-bracket",
+      "part": "psu-bracket",
+      "label": "SFX 悬挂架 · 交流面朝上",
+      "name": "SFX 悬挂架 · 交流面朝上",
+      "subtitle": "SFX 悬挂架 · 交流面朝上",
+      "title": "SFX 悬挂架 · 交流面朝上",
+      "description": "P2、5、8。横梁第二、第四个圆孔与托盘锁点相接。双臂各有三处开口，主板侧夹臂带长孔耳。进风朝可拆网、模组插头朝下。四枚固定螺钉由电源提供。横梁偏置、折边深度和公差由原图推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "ac-inlet",
+      "part": "ac-inlet",
+      "label": "交流入口 · C14 三极座",
+      "name": "交流入口 · C14 三极座",
+      "subtitle": "交流入口 · C14 三极座",
+      "title": "交流入口 · C14 三极座",
+      "description": "P2、9、10、16。下置，原厂允许上置。两耳沉头固定。三针、针座及插合面保留原尺寸。压板双耳、壳宽及尾部包胶按本机延长线投影估算。后壳高度未标注，依据上下开口与防错接口推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "ac-lead",
+      "part": "ac-lead",
+      "label": "交流延长线 · 空箱理线",
+      "name": "交流延长线 · 空箱理线",
+      "subtitle": "交流延长线 · 空箱理线",
+      "title": "交流延长线 · 空箱理线",
+      "description": "P2、13。后座尾部引线到前部电源上方，弯曲半径、外径、长度和悬置姿态推定。选择电源后须核对其 IEC 开口方向，另行布线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "ac-plug",
+      "part": "ac-plug",
+      "label": "电源侧 C13 低矮弯头",
+      "name": "电源侧 C13 低矮弯头",
+      "subtitle": "电源侧 C13 低矮弯头",
+      "title": "电源侧 C13 低矮弯头",
+      "description": "P2、8、13。三极弯头朝下，端子开口和夹簧按 C13 机械图建模。空箱端头悬置，实际插接深度和侧向绕线随电源端口改变。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "front-switch",
+      "part": "front-switch",
+      "label": "侧按键 · 开机开关帽",
+      "name": "侧按键 · 开机开关帽",
+      "subtitle": "侧按键 · 开机开关帽",
+      "title": "侧按键 · 开机开关帽",
+      "description": "P7。按键与前框开孔之间保留活动缝，内设限位肩及微动柱。平直前脸无印字。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "part"
+    },
+    {
+      "id": "switch-board",
+      "part": "switch-board",
+      "label": "电源开关板及微动",
+      "name": "电源开关板及微动",
+      "subtitle": "电源开关板及微动",
+      "title": "电源开关板及微动",
+      "description": "P2、7。两端螺孔、开关焊片、微动柱及背侧线端按可见位置。未提供触点或防水结构的剖面，隐藏零件尺寸为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "switch-locks",
+      "part": "switch-locks",
+      "label": "开关小板固定 · M3 × 5 沉头 × 2",
+      "name": "开关小板固定 · M3 × 5 沉头 × 2",
+      "subtitle": "开关小板固定 · M3 × 5 沉头 × 2",
+      "title": "开关小板固定 · M3 × 5 沉头 × 2",
+      "description": "P7。由内向外锁进前盖内槽座。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "switch-lead",
+      "part": "switch-lead",
+      "label": "双芯开关线与 2 针插壳",
+      "name": "双芯开关线与 2 针插壳",
+      "subtitle": "双芯开关线与 2 针插壳",
+      "title": "双芯开关线与 2 针插壳",
+      "description": "P2。双芯分线，末端为 2.54 mm 双孔母端。空箱线端收在主板前下方，实际 F_PANEL 线位取决于安装的主板。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "gpu-retainer-lock-2",
+      "part": "gpu-retainer-lock-2",
+      "label": "第 2 槽侧锁 · M3 × 4 低圆头",
+      "name": "第 2 槽侧锁 · M3 × 4 低圆头",
+      "subtitle": "第 2 槽侧锁 · M3 × 4 低圆头",
+      "title": "第 2 槽侧锁 · M3 × 4 低圆头",
+      "description": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    }
+  ],
+  "data": {
+    "id": "formd-t1-reference",
+    "hash": "v-9238bdfd5c964a",
+    "assetId": "v-9238bdfd5c964a",
+    "dimensions": {
+      "width": 335,
+      "height": 220,
+      "depth": 135
+    },
+    "triangles": 2883368,
+    "components": [
+      {
+        "id": "side-mesh",
+        "name": "可拆侧网 · 主板元件侧",
+        "kind": "cover",
+        "explode": [
+          0,
+          0,
+          112
+        ],
+        "detail": "P15、16。先退顶底手拧件，松开压边后沿 +Z 取下。原图 89 排，长排 125 孔、短排 124 孔，内外孔沿有切边。孔径、板厚据分件图估算。",
+        "grade": "observed",
+        "side": "front",
+        "label": "可拆侧网 · 主板元件侧",
+        "level": "observed",
+        "center": [
+          168.32999,
+          108.36123,
+          67.02
+        ],
+        "size": [
+          325.50001,
+          210.44999,
+          2.125
+        ]
+      },
+      {
+        "id": "tray-mesh",
+        "name": "承重侧网 · 主板托盘",
+        "kind": "base",
+        "explode": [
+          0,
+          0,
+          -93
+        ],
+        "detail": "P2、5、6。该面承担主板及电源支架。两道长孔接收双槽挡片底脚，按 P5 定位，末端导入量为工程推定。由原图逐孔读取 10,958 个冲孔位置，四柱、端板和电源螺孔处保留实心区。卸主板和电源后才能拆。",
+        "grade": "observed",
+        "side": "back",
+        "label": "承重侧网 · 主板托盘",
+        "level": "observed",
+        "center": [
+          169.18,
+          108.36123,
+          -65.855
+        ],
+        "size": [
+          327.49,
+          210.44999,
+          2.125
+        ]
+      },
+      {
+        "id": "standoff-1",
+        "name": "主板承托柱 1 · F6",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -44
+        ],
+        "detail": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板承托柱 1 · F6",
+        "level": "observed",
+        "center": [
+          48.45,
+          18.36123,
+          -62.4175
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "standoff-2",
+        "name": "主板承托柱 2 · F6",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -44
+        ],
+        "detail": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板承托柱 2 · F6",
+        "level": "observed",
+        "center": [
+          180.53,
+          18.36123,
+          -62.4175
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "standoff-3",
+        "name": "主板承托柱 3 · F6",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -44
+        ],
+        "detail": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板承托柱 3 · F6",
+        "level": "observed",
+        "center": [
+          180.53,
+          175.84123,
+          -62.4175
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "standoff-4",
+        "name": "主板承托柱 4 · F6",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -44
+        ],
+        "detail": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板承托柱 4 · F6",
+        "level": "observed",
+        "center": [
+          25.59,
+          175.84123,
+          -62.4175
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "tray-standoff-bolts",
+        "name": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -137
+        ],
+        "detail": "P5。先从背网外侧穿入，再旋进四个独立的 F6 双母柱。",
+        "grade": "observed",
+        "side": "back",
+        "label": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "level": "observed",
+        "center": [
+          103.06,
+          97.10123,
+          -65.5125
+        ],
+        "size": [
+          160.74,
+          163.28,
+          5.19
+        ]
+      },
+      {
+        "id": "tray-frame-bolts",
+        "name": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -129
+        ],
+        "detail": "P6。四角从背侧横向锁进前后板的槽耳。",
+        "grade": "observed",
+        "side": "back",
+        "label": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "level": "observed",
+        "center": [
+          169.18,
+          108.36123,
+          -65.5125
+        ],
+        "size": [
+          325.6,
+          191.8,
+          5.19
+        ]
+      },
+      {
+        "id": "tray-psu-bolts",
+        "name": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -127
+        ],
+        "detail": "P5。在托盘上边缘固定电源悬架。",
+        "grade": "observed",
+        "side": "back",
+        "label": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "level": "observed",
+        "center": [
+          248.68,
+          9.86123,
+          -65.5125
+        ],
+        "size": [
+          82.3,
+          5.8,
+          5.19
+        ]
+      },
+      {
+        "id": "top-panel",
+        "name": "上盖 · 51 × 19 圆孔阵列",
+        "kind": "cover",
+        "explode": [
+          0,
+          83,
+          0
+        ],
+        "detail": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+        "grade": "observed",
+        "side": "front",
+        "label": "上盖 · 51 × 19 圆孔阵列",
+        "level": "observed",
+        "center": [
+          168.205,
+          2.19623,
+          0.5825
+        ],
+        "size": [
+          329.55,
+          7.67,
+          134.96001
+        ]
+      },
+      {
+        "id": "top-thumbs",
+        "name": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "kind": "fastener",
+        "explode": [
+          -31,
+          83,
+          0
+        ],
+        "detail": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "level": "inferred",
+        "center": [
+          3.895,
+          2.08623,
+          0.5825
+        ],
+        "size": [
+          11.07001,
+          8.69493,
+          130.69493
+        ]
+      },
+      {
+        "id": "bottom-panel",
+        "name": "底盖 · 51 × 19 圆孔阵列",
+        "kind": "cover",
+        "explode": [
+          0,
+          -77,
+          0
+        ],
+        "detail": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+        "grade": "observed",
+        "side": "front",
+        "label": "底盖 · 51 × 19 圆孔阵列",
+        "level": "observed",
+        "center": [
+          168.205,
+          214.52623,
+          0.5825
+        ],
+        "size": [
+          329.55,
+          7.67,
+          134.96001
+        ]
+      },
+      {
+        "id": "bottom-rail-locks",
+        "name": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -48,
+          0
+        ],
+        "detail": "P14。四枚沉头从里向外锁入脚垫，孔位据 P2 无另开孔的 51 × 19 矩阵和四角投影估计。紧固件占用角落四孔。",
+        "grade": "observed",
+        "side": "front",
+        "label": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "level": "observed",
+        "center": [
+          167.18,
+          218.40423,
+          0.5825
+        ],
+        "size": [
+          302.6,
+          5,
+          110.9
+        ]
+      },
+      {
+        "id": "bottom-thumbs",
+        "name": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "kind": "fastener",
+        "explode": [
+          -31,
+          -83,
+          0
+        ],
+        "detail": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "level": "inferred",
+        "center": [
+          3.895,
+          214.63623,
+          0.5825
+        ],
+        "size": [
+          11.07001,
+          8.69493,
+          130.69493
+        ]
+      },
+      {
+        "id": "foot-1",
+        "name": "橡胶脚垫 1",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -112,
+          0
+        ],
+        "detail": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "橡胶脚垫 1",
+        "level": "inferred",
+        "center": [
+          18.68,
+          220.31123,
+          -52.0675
+        ],
+        "size": [
+          10.39999,
+          3.9,
+          10.4
+        ]
+      },
+      {
+        "id": "foot-2",
+        "name": "橡胶脚垫 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -112,
+          0
+        ],
+        "detail": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "橡胶脚垫 2",
+        "level": "inferred",
+        "center": [
+          18.68,
+          220.31123,
+          53.2325
+        ],
+        "size": [
+          10.39999,
+          3.9,
+          10.4
+        ]
+      },
+      {
+        "id": "foot-3",
+        "name": "橡胶脚垫 3",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -112,
+          0
+        ],
+        "detail": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "橡胶脚垫 3",
+        "level": "inferred",
+        "center": [
+          315.68,
+          220.31123,
+          53.2325
+        ],
+        "size": [
+          10.39999,
+          3.9,
+          10.4
+        ]
+      },
+      {
+        "id": "foot-4",
+        "name": "橡胶脚垫 4",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -112,
+          0
+        ],
+        "detail": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "橡胶脚垫 4",
+        "level": "inferred",
+        "center": [
+          315.68,
+          220.31123,
+          -52.0675
+        ],
+        "size": [
+          10.39999,
+          3.9,
+          10.4
+        ]
+      },
+      {
+        "id": "front-upper",
+        "name": "前脸上板 · 阳极氧化铝",
+        "kind": "cover",
+        "explode": [
+          80,
+          0,
+          0
+        ],
+        "detail": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "前脸上板 · 阳极氧化铝",
+        "level": "observed",
+        "center": [
+          332.28,
+          70.92123,
+          0.5825
+        ],
+        "size": [
+          12.3,
+          145.11999,
+          135.00001
+        ]
+      },
+      {
+        "id": "front-lower",
+        "name": "前脸下板 · 阳极氧化铝",
+        "kind": "cover",
+        "explode": [
+          80,
+          -14,
+          0
+        ],
+        "detail": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "前脸下板 · 阳极氧化铝",
+        "level": "observed",
+        "center": [
+          330.9225,
+          179.26623,
+          0.5825
+        ],
+        "size": [
+          15.015,
+          78.19,
+          135.00001
+        ]
+      },
+      {
+        "id": "front-rib",
+        "name": "前板内横筋与压接舌",
+        "kind": "base",
+        "explode": [
+          56,
+          0,
+          0
+        ],
+        "detail": "P2、7。横筋跨接两片面板的内侧，顶底定位舌滑入凹槽。筋厚和连接孔深据内侧图推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "前板内横筋与压接舌",
+        "level": "inferred",
+        "center": [
+          334.35,
+          108.36123,
+          0.5825
+        ],
+        "size": [
+          6.07001,
+          219.44,
+          125.30001
+        ]
+      },
+      {
+        "id": "rear-panel",
+        "name": "后框 · 直插双槽与 I/O 台阶",
+        "kind": "base",
+        "explode": [
+          -43,
+          0,
+          0
+        ],
+        "detail": "P2、4、6、9、12。两层后框有独立双槽通窗及 I/O 台阶，靠锁座的一端留出折耳入口，底脚由托盘定位。侧螺纹孔和盖板沉台随框保留，台阶深度与入口圆角据投影及插卡复核推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "后框 · 直插双槽与 I/O 台阶",
+        "level": "observed",
+        "center": [
+          8.192505,
+          108.361233,
+          0.3675
+        ],
+        "size": [
+          9.52499,
+          216.06001,
+          131.54999
+        ]
+      },
+      {
+        "id": "rear-rib",
+        "name": "后框侧肋 · 接缝与锁孔",
+        "kind": "base",
+        "explode": [
+          -56,
+          0,
+          6
+        ],
+        "detail": "P2、4、6、9。沿侧盖后沿分段，侧架窄耳处各有退让，底梁端另有一层台阶。浅槽深度据外观推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "后框侧肋 · 接缝与锁孔",
+        "level": "inferred",
+        "center": [
+          4.765,
+          83.25623,
+          65.2375
+        ],
+        "size": [
+          2.67,
+          154.13001,
+          2.23
+        ]
+      },
+      {
+        "id": "gpu-retainer",
+        "name": "双槽侧锁座 · 折耳承压面",
+        "kind": "base",
+        "explode": [
+          -43,
+          0,
+          0
+        ],
+        "detail": "P2、9、12、13。两处缺口贯穿上层锁座，侧锁间距 20.32 mm。台面深度按直插卡的折弯边与装配图推算，实际加工尺寸待核。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "双槽侧锁座 · 折耳承压面",
+        "level": "inferred",
+        "center": [
+          7.790009,
+          192.746233,
+          49.4275
+        ],
+        "size": [
+          8.72,
+          40.27,
+          4.73
+        ]
+      },
+      {
+        "id": "gpu-retainer-locks",
+        "name": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "kind": "fastener",
+        "explode": [
+          -51,
+          0,
+          34
+        ],
+        "detail": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+        "grade": "observed",
+        "side": "front",
+        "label": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "level": "observed",
+        "center": [
+          8.150002,
+          175.526232,
+          51.137499
+        ],
+        "size": [
+          5.8,
+          5.8,
+          5.19
+        ]
+      },
+      {
+        "id": "rear-bracket",
+        "name": "后置双扇架 · 可翻转",
+        "kind": "base",
+        "explode": [
+          -79,
+          0,
+          0
+        ],
+        "detail": "P4、9–11、16。一列 16 个小窗，靠入口一列为 15 个，中央 7 个大窗加短窗。当前按 P9 在下侧安装交流入口，P10 翻转本件可选上排同列双孔。后双扇孔距 50 mm 据 6025 装机例和手册推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "后置双扇架 · 可翻转",
+        "level": "observed",
+        "center": [
+          2.63,
+          79.90123,
+          27.6275
+        ],
+        "size": [
+          1.60001,
+          157.19999,
+          76.77001
+        ]
+      },
+      {
+        "id": "rear-bracket-locks",
+        "name": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "kind": "fastener",
+        "explode": [
+          -110,
+          0,
+          0
+        ],
+        "detail": "P9、10。两颗低平十字钉从机尾固定与入口相对的这一端。",
+        "grade": "observed",
+        "side": "front",
+        "label": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "level": "observed",
+        "center": [
+          3.235,
+          12.96123,
+          40.9825
+        ],
+        "size": [
+          5.19,
+          5.8,
+          46.2
+        ]
+      },
+      {
+        "id": "inlet-locks",
+        "name": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "kind": "fastener",
+        "explode": [
+          -126,
+          -5,
+          0
+        ],
+        "detail": "P9、10。两颗穿过入口双耳和后架锁入后框。",
+        "grade": "observed",
+        "side": "front",
+        "label": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "level": "observed",
+        "center": [
+          2.43,
+          156.21123,
+          40.9825
+        ],
+        "size": [
+          8,
+          5.6,
+          46
+        ]
+      },
+      {
+        "id": "side-bracket",
+        "name": "侧扇架 · 双 120 或双 140",
+        "kind": "base",
+        "explode": [
+          0,
+          0,
+          62
+        ],
+        "detail": "P2、13 和官方 665 图。后边一对窄耳折向侧网，五个方窗朝开关，顶部三排、下方两排长圆槽。两种扇径共用一架。端耳落差与开关侧退让为推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "侧扇架 · 双 120 或双 140",
+        "level": "observed",
+        "center": [
+          169.155,
+          81.97623,
+          64.0275
+        ],
+        "size": [
+          330.39001,
+          139.83001,
+          4.89
+        ]
+      },
+      {
+        "id": "side-rear-locks",
+        "name": "侧支架后端 · M3 × 5 沉头 × 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          84
+        ],
+        "detail": "P13 和 665。窄耳上有锥形沉孔，沉头齐平，内侧锁进后框侧缘。",
+        "grade": "observed",
+        "side": "front",
+        "label": "侧支架后端 · M3 × 5 沉头 × 2",
+        "level": "observed",
+        "center": [
+          7.33,
+          82.48623,
+          63.9725
+        ],
+        "size": [
+          5.6,
+          132.05,
+          5
+        ]
+      },
+      {
+        "id": "side-front-locks",
+        "name": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          84
+        ],
+        "detail": "P2、13。开关侧一列小孔与前框的台阶配合，低圆头压住支架。",
+        "grade": "observed",
+        "side": "front",
+        "label": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "level": "observed",
+        "center": [
+          331.48,
+          81.81123,
+          61.6175
+        ],
+        "size": [
+          5.8,
+          130.8,
+          5.19
+        ]
+      },
+      {
+        "id": "side-strut",
+        "name": "侧向纵梁 · 防扭连接",
+        "kind": "base",
+        "explode": [
+          0,
+          -15,
+          34
+        ],
+        "detail": "P2、13、官方 665 图。连接前框与后框的阶梯长梁。前后段错层搭接，以两端沉头螺钉锁定。长度、交接处和中间孔位为图像估算。",
+        "grade": "observed",
+        "side": "front",
+        "label": "侧向纵梁 · 防扭连接",
+        "level": "observed",
+        "center": [
+          169.285,
+          165.36123,
+          64.8025
+        ],
+        "size": [
+          330.98999,
+          9.42,
+          3.24
+        ]
+      },
+      {
+        "id": "strut-locks",
+        "name": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -15,
+          53
+        ],
+        "detail": "P13。前后各一颗，经沉孔旋入端板加强座。",
+        "grade": "observed",
+        "side": "front",
+        "label": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "level": "observed",
+        "center": [
+          169.405,
+          165.36123,
+          62.4225
+        ],
+        "size": [
+          329.75,
+          5.6,
+          8
+        ]
+      },
+      {
+        "id": "psu-bracket",
+        "name": "SFX 悬挂架 · 交流面朝上",
+        "kind": "base",
+        "explode": [
+          10,
+          27,
+          2
+        ],
+        "detail": "P2、5、8。横梁第二、第四个圆孔与托盘锁点相接。双臂各有三处开口，主板侧夹臂带长孔耳。进风朝可拆网、模组插头朝下。四枚固定螺钉由电源提供。横梁偏置、折边深度和公差由原图推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "SFX 悬挂架 · 交流面朝上",
+        "level": "inferred",
+        "center": [
+          262.93,
+          13.01624,
+          -35.5375
+        ],
+        "size": [
+          124.92,
+          13.65,
+          59.76
+        ]
+      },
+      {
+        "id": "ac-inlet",
+        "name": "交流入口 · C14 三极座",
+        "kind": "socket",
+        "explode": [
+          -115,
+          -5,
+          0
+        ],
+        "detail": "P2、9、10、16。下置，原厂允许上置。两耳沉头固定。三针、针座及插合面保留原尺寸。压板双耳、壳宽及尾部包胶按本机延长线投影估算。后壳高度未标注，依据上下开口与防错接口推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "交流入口 · C14 三极座",
+        "level": "inferred",
+        "center": [
+          13.64,
+          156.21123,
+          40.9825
+        ],
+        "size": [
+          34.14,
+          23,
+          49.1
+        ]
+      },
+      {
+        "id": "ac-lead",
+        "name": "交流延长线 · 空箱理线",
+        "kind": "cable",
+        "explode": [
+          -115,
+          -5,
+          0
+        ],
+        "detail": "P2、13。后座尾部引线到前部电源上方，弯曲半径、外径、长度和悬置姿态推定。选择电源后须核对其 IEC 开口方向，另行布线。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "交流延长线 · 空箱理线",
+        "level": "inferred",
+        "center": [
+          145.51986,
+          82.18892,
+          4.89931
+        ],
+        "size": [
+          229.78094,
+          154.48396,
+          79.02713
+        ]
+      },
+      {
+        "id": "ac-plug",
+        "name": "电源侧 C13 低矮弯头",
+        "kind": "socket",
+        "explode": [
+          -115,
+          -5,
+          0
+        ],
+        "detail": "P2、8、13。三极弯头朝下，端子开口和夹簧按 C13 机械图建模。空箱端头悬置，实际插接深度和侧向绕线随电源端口改变。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "电源侧 C13 低矮弯头",
+        "level": "inferred",
+        "center": [
+          280.555,
+          16.19623,
+          -31.4175
+        ],
+        "size": [
+          40.45,
+          27.53,
+          18.5
+        ]
+      },
+      {
+        "id": "front-switch",
+        "name": "侧按键 · 开机开关帽",
+        "kind": "part",
+        "explode": [
+          87,
+          0,
+          27
+        ],
+        "detail": "P7。按键与前框开孔之间保留活动缝，内设限位肩及微动柱。平直前脸无印字。",
+        "grade": "observed",
+        "side": "front",
+        "label": "侧按键 · 开机开关帽",
+        "level": "observed",
+        "center": [
+          334.32,
+          111.46123,
+          66.175
+        ],
+        "size": [
+          3.62,
+          11.31,
+          3.865
+        ]
+      },
+      {
+        "id": "switch-board",
+        "name": "电源开关板及微动",
+        "kind": "pcb",
+        "explode": [
+          70,
+          0,
+          17
+        ],
+        "detail": "P2、7。两端螺孔、开关焊片、微动柱及背侧线端按可见位置。未提供触点或防水结构的剖面，隐藏零件尺寸为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "电源开关板及微动",
+        "level": "inferred",
+        "center": [
+          334.32,
+          111.46123,
+          62.855
+        ],
+        "size": [
+          6.13,
+          33.42,
+          2.755
+        ]
+      },
+      {
+        "id": "switch-locks",
+        "name": "开关小板固定 · M3 × 5 沉头 × 2",
+        "kind": "fastener",
+        "explode": [
+          71,
+          0,
+          12
+        ],
+        "detail": "P7。由内向外锁进前盖内槽座。",
+        "grade": "observed",
+        "side": "front",
+        "label": "开关小板固定 · M3 × 5 沉头 × 2",
+        "level": "observed",
+        "center": [
+          334.32,
+          111.46123,
+          64.2225
+        ],
+        "size": [
+          5.6,
+          31.6,
+          5
+        ]
+      },
+      {
+        "id": "switch-lead",
+        "name": "双芯开关线与 2 针插壳",
+        "kind": "cable",
+        "explode": [
+          66,
+          0,
+          7
+        ],
+        "detail": "P2。双芯分线，末端为 2.54 mm 双孔母端。空箱线端收在主板前下方，实际 F_PANEL 线位取决于安装的主板。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "双芯开关线与 2 针插壳",
+        "level": "inferred",
+        "center": [
+          261.33126,
+          138.42293,
+          8.82003
+        ],
+        "size": [
+          143.04251,
+          47.7766,
+          105.57507
+        ]
+      },
+      {
+        "id": "gpu-retainer-lock-2",
+        "name": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "kind": "fastener",
+        "explode": [
+          -51,
+          0,
+          34
+        ],
+        "detail": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+        "grade": "observed",
+        "side": "front",
+        "label": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "level": "observed",
+        "center": [
+          8.150002,
+          195.846233,
+          51.137499
+        ],
+        "size": [
+          5.8,
+          5.8,
+          5.19
+        ]
+      }
+    ],
+    "skill": {
+      "category": "chassis",
+      "scopeNote": "FormD T1 Reference V2.1，黑色 CNC 阳极氧化双网、原装双槽、显卡直插，交流入口默认装在机尾下方，P10 可翻转后架改为上置。尺寸与装配次序依据官方规格及 17 页手册，孔列按 P2 原图逐排计数。零售装机照片仅用于核对方向和可见结构。厂方未公布本版生产 CAD。安装手册 P2、5、8 的偏置悬架推算 ITX 板边到 SFX 外壳约 15 mm。板厚、孔径、入口包胶高度、手拧头尺寸、卡脚导入口、折耳压接面、内侧退台、隐藏紧固件细节、脚高和空箱理线为工程推定。电源、风扇及其安装螺钉另配，USB-C 线和扩展套件不随本机。",
+      "hide": [
+        "side-mesh",
+        "top-panel",
+        "top-thumbs",
+        "side-bracket",
+        "side-rear-locks",
+        "side-front-locks",
+        "side-strut",
+        "strut-locks"
+      ],
+      "port": [
+        -1,
+        0.17,
+        0.38
+      ],
+      "focus": [
+        "ac-inlet",
+        "inlet-locks"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "formd-t1-reference",
+    "sku": "T1 REF V2.1",
+    "category": "chassis",
+    "rev": "1.0.4",
+    "hash": "v-9238bdfd5c964a",
+    "areas": [
+      {
+        "id": "side-mesh",
+        "part": "side-mesh",
+        "label": "可拆侧网 · 主板元件侧",
+        "name": "可拆侧网 · 主板元件侧",
+        "subtitle": "可拆侧网 · 主板元件侧",
+        "title": "可拆侧网 · 主板元件侧",
+        "description": "P15、16。先退顶底手拧件，松开压边后沿 +Z 取下。原图 89 排，长排 125 孔、短排 124 孔，内外孔沿有切边。孔径、板厚据分件图估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "tray-mesh",
+        "part": "tray-mesh",
+        "label": "承重侧网 · 主板托盘",
+        "name": "承重侧网 · 主板托盘",
+        "subtitle": "承重侧网 · 主板托盘",
+        "title": "承重侧网 · 主板托盘",
+        "description": "P2、5、6。该面承担主板及电源支架。两道长孔接收双槽挡片底脚，按 P5 定位，末端导入量为工程推定。由原图逐孔读取 10,958 个冲孔位置，四柱、端板和电源螺孔处保留实心区。卸主板和电源后才能拆。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "base"
+      },
+      {
+        "id": "standoff-1",
+        "part": "standoff-1",
+        "label": "主板承托柱 1 · F6",
+        "name": "主板承托柱 1 · F6",
+        "subtitle": "主板承托柱 1 · F6",
+        "title": "主板承托柱 1 · F6",
+        "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "standoff-2",
+        "part": "standoff-2",
+        "label": "主板承托柱 2 · F6",
+        "name": "主板承托柱 2 · F6",
+        "subtitle": "主板承托柱 2 · F6",
+        "title": "主板承托柱 2 · F6",
+        "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "standoff-3",
+        "part": "standoff-3",
+        "label": "主板承托柱 3 · F6",
+        "name": "主板承托柱 3 · F6",
+        "subtitle": "主板承托柱 3 · F6",
+        "title": "主板承托柱 3 · F6",
+        "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "standoff-4",
+        "part": "standoff-4",
+        "label": "主板承托柱 4 · F6",
+        "name": "主板承托柱 4 · F6",
+        "subtitle": "主板承托柱 4 · F6",
+        "title": "主板承托柱 4 · F6",
+        "description": "P3、5。双母柱外端贴合托盘内表面，内端支承 PCB 背面。6 mm 高度为手册 F6，六角对边及表面处理按相近件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "tray-standoff-bolts",
+        "part": "tray-standoff-bolts",
+        "label": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "name": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "subtitle": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "title": "支柱背侧固定 · M3 × 4 低圆头 × 4",
+        "description": "P5。先从背网外侧穿入，再旋进四个独立的 F6 双母柱。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "tray-frame-bolts",
+        "part": "tray-frame-bolts",
+        "label": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "name": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "subtitle": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "title": "端板侧锁 · M3 × 4 低圆头 × 4",
+        "description": "P6。四角从背侧横向锁进前后板的槽耳。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "tray-psu-bolts",
+        "part": "tray-psu-bolts",
+        "label": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "name": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "subtitle": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "title": "电源悬架背侧固定 · M3 × 4 低圆头 × 2",
+        "description": "P5。在托盘上边缘固定电源悬架。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "top-panel",
+        "part": "top-panel",
+        "label": "上盖 · 51 × 19 圆孔阵列",
+        "name": "上盖 · 51 × 19 圆孔阵列",
+        "subtitle": "上盖 · 51 × 19 圆孔阵列",
+        "title": "上盖 · 51 × 19 圆孔阵列",
+        "description": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "top-thumbs",
+        "part": "top-thumbs",
+        "label": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "name": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "subtitle": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "title": "上盖手拧锁 · M3 × 6 手拧 × 2",
+        "description": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "bottom-panel",
+        "part": "bottom-panel",
+        "label": "底盖 · 51 × 19 圆孔阵列",
+        "name": "底盖 · 51 × 19 圆孔阵列",
+        "subtitle": "底盖 · 51 × 19 圆孔阵列",
+        "title": "底盖 · 51 × 19 圆孔阵列",
+        "description": "P2、14–16。每面 969 个直通圆孔，约 5.94 × 5.85 mm 节距。与侧板厚度、边带和孔径分别建模。先松机尾两颗 THUMB-6，再向后移出端盖槽耳。P9 四个螺孔留在后框。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "bottom-rail-locks",
+        "part": "bottom-rail-locks",
+        "label": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "name": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "subtitle": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "title": "底盖脚垫固定 · M3 × 5 沉头 × 4",
+        "description": "P14。四枚沉头从里向外锁入脚垫，孔位据 P2 无另开孔的 51 × 19 矩阵和四角投影估计。紧固件占用角落四孔。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "bottom-thumbs",
+        "part": "bottom-thumbs",
+        "label": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "name": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "subtitle": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "title": "底盖手拧锁 · M3 × 6 手拧 × 2",
+        "description": "P2、16。端盖两角各一枚，轴位为 Z ±61 mm。保留 M3 × 6 螺纹，按手册两端投影估计滚花外径 8.7 mm。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "foot-1",
+        "part": "foot-1",
+        "label": "橡胶脚垫 1",
+        "name": "橡胶脚垫 1",
+        "subtitle": "橡胶脚垫 1",
+        "title": "橡胶脚垫 1",
+        "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "foot-2",
+        "part": "foot-2",
+        "label": "橡胶脚垫 2",
+        "name": "橡胶脚垫 2",
+        "subtitle": "橡胶脚垫 2",
+        "title": "橡胶脚垫 2",
+        "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "foot-3",
+        "part": "foot-3",
+        "label": "橡胶脚垫 3",
+        "name": "橡胶脚垫 3",
+        "subtitle": "橡胶脚垫 3",
+        "title": "橡胶脚垫 3",
+        "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "foot-4",
+        "part": "foot-4",
+        "label": "橡胶脚垫 4",
+        "name": "橡胶脚垫 4",
+        "subtitle": "橡胶脚垫 4",
+        "title": "橡胶脚垫 4",
+        "description": "P2、14。四只脚垫由内侧沉头固定。定位、内孔和高度按原图及官渲估算，未使用改装高脚。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "front-upper",
+        "part": "front-upper",
+        "label": "前脸上板 · 阳极氧化铝",
+        "name": "前脸上板 · 阳极氧化铝",
+        "subtitle": "前脸上板 · 阳极氧化铝",
+        "title": "前脸上板 · 阳极氧化铝",
+        "description": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "front-lower",
+        "part": "front-lower",
+        "label": "前脸下板 · 阳极氧化铝",
+        "name": "前脸下板 · 阳极氧化铝",
+        "subtitle": "前脸下板 · 阳极氧化铝",
+        "title": "前脸下板 · 阳极氧化铝",
+        "description": "官渲 665 正面无字，约 2:1 横向分板。P7 内侧大面积铣空，保留周边内阶、支架耳及装配缝。分缝宽度和铣深据图推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "front-rib",
+        "part": "front-rib",
+        "label": "前板内横筋与压接舌",
+        "name": "前板内横筋与压接舌",
+        "subtitle": "前板内横筋与压接舌",
+        "title": "前板内横筋与压接舌",
+        "description": "P2、7。横筋跨接两片面板的内侧，顶底定位舌滑入凹槽。筋厚和连接孔深据内侧图推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rear-panel",
+        "part": "rear-panel",
+        "label": "后框 · 直插双槽与 I/O 台阶",
+        "name": "后框 · 直插双槽与 I/O 台阶",
+        "subtitle": "后框 · 直插双槽与 I/O 台阶",
+        "title": "后框 · 直插双槽与 I/O 台阶",
+        "description": "P2、4、6、9、12。两层后框有独立双槽通窗及 I/O 台阶，靠锁座的一端留出折耳入口，底脚由托盘定位。侧螺纹孔和盖板沉台随框保留，台阶深度与入口圆角据投影及插卡复核推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rear-rib",
+        "part": "rear-rib",
+        "label": "后框侧肋 · 接缝与锁孔",
+        "name": "后框侧肋 · 接缝与锁孔",
+        "subtitle": "后框侧肋 · 接缝与锁孔",
+        "title": "后框侧肋 · 接缝与锁孔",
+        "description": "P2、4、6、9。沿侧盖后沿分段，侧架窄耳处各有退让，底梁端另有一层台阶。浅槽深度据外观推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "gpu-retainer",
+        "part": "gpu-retainer",
+        "label": "双槽侧锁座 · 折耳承压面",
+        "name": "双槽侧锁座 · 折耳承压面",
+        "subtitle": "双槽侧锁座 · 折耳承压面",
+        "title": "双槽侧锁座 · 折耳承压面",
+        "description": "P2、9、12、13。两处缺口贯穿上层锁座，侧锁间距 20.32 mm。台面深度按直插卡的折弯边与装配图推算，实际加工尺寸待核。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "gpu-retainer-locks",
+        "part": "gpu-retainer-locks",
+        "label": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "name": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "subtitle": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "title": "第 1 槽侧锁 · M3 × 4 低圆头",
+        "description": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "rear-bracket",
+        "part": "rear-bracket",
+        "label": "后置双扇架 · 可翻转",
+        "name": "后置双扇架 · 可翻转",
+        "subtitle": "后置双扇架 · 可翻转",
+        "title": "后置双扇架 · 可翻转",
+        "description": "P4、9–11、16。一列 16 个小窗，靠入口一列为 15 个，中央 7 个大窗加短窗。当前按 P9 在下侧安装交流入口，P10 翻转本件可选上排同列双孔。后双扇孔距 50 mm 据 6025 装机例和手册推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rear-bracket-locks",
+        "part": "rear-bracket-locks",
+        "label": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "name": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "subtitle": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "title": "后架固定耳 · M3 × 4 低圆头 × 2",
+        "description": "P9、10。两颗低平十字钉从机尾固定与入口相对的这一端。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "inlet-locks",
+        "part": "inlet-locks",
+        "label": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "name": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "subtitle": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "title": "C14 入口沉头 · M3 × 8 沉头 × 2",
+        "description": "P9、10。两颗穿过入口双耳和后架锁入后框。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "side-bracket",
+        "part": "side-bracket",
+        "label": "侧扇架 · 双 120 或双 140",
+        "name": "侧扇架 · 双 120 或双 140",
+        "subtitle": "侧扇架 · 双 120 或双 140",
+        "title": "侧扇架 · 双 120 或双 140",
+        "description": "P2、13 和官方 665 图。后边一对窄耳折向侧网，五个方窗朝开关，顶部三排、下方两排长圆槽。两种扇径共用一架。端耳落差与开关侧退让为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "side-rear-locks",
+        "part": "side-rear-locks",
+        "label": "侧支架后端 · M3 × 5 沉头 × 2",
+        "name": "侧支架后端 · M3 × 5 沉头 × 2",
+        "subtitle": "侧支架后端 · M3 × 5 沉头 × 2",
+        "title": "侧支架后端 · M3 × 5 沉头 × 2",
+        "description": "P13 和 665。窄耳上有锥形沉孔，沉头齐平，内侧锁进后框侧缘。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "side-front-locks",
+        "part": "side-front-locks",
+        "label": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "name": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "subtitle": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "title": "侧支架前端 · M3 × 4 低圆头 × 2",
+        "description": "P2、13。开关侧一列小孔与前框的台阶配合，低圆头压住支架。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "side-strut",
+        "part": "side-strut",
+        "label": "侧向纵梁 · 防扭连接",
+        "name": "侧向纵梁 · 防扭连接",
+        "subtitle": "侧向纵梁 · 防扭连接",
+        "title": "侧向纵梁 · 防扭连接",
+        "description": "P2、13、官方 665 图。连接前框与后框的阶梯长梁。前后段错层搭接，以两端沉头螺钉锁定。长度、交接处和中间孔位为图像估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "strut-locks",
+        "part": "strut-locks",
+        "label": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "name": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "subtitle": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "title": "纵梁锁定 · M3 × 8 沉头 × 2",
+        "description": "P13。前后各一颗，经沉孔旋入端板加强座。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "psu-bracket",
+        "part": "psu-bracket",
+        "label": "SFX 悬挂架 · 交流面朝上",
+        "name": "SFX 悬挂架 · 交流面朝上",
+        "subtitle": "SFX 悬挂架 · 交流面朝上",
+        "title": "SFX 悬挂架 · 交流面朝上",
+        "description": "P2、5、8。横梁第二、第四个圆孔与托盘锁点相接。双臂各有三处开口，主板侧夹臂带长孔耳。进风朝可拆网、模组插头朝下。四枚固定螺钉由电源提供。横梁偏置、折边深度和公差由原图推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "ac-inlet",
+        "part": "ac-inlet",
+        "label": "交流入口 · C14 三极座",
+        "name": "交流入口 · C14 三极座",
+        "subtitle": "交流入口 · C14 三极座",
+        "title": "交流入口 · C14 三极座",
+        "description": "P2、9、10、16。下置，原厂允许上置。两耳沉头固定。三针、针座及插合面保留原尺寸。压板双耳、壳宽及尾部包胶按本机延长线投影估算。后壳高度未标注，依据上下开口与防错接口推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "ac-lead",
+        "part": "ac-lead",
+        "label": "交流延长线 · 空箱理线",
+        "name": "交流延长线 · 空箱理线",
+        "subtitle": "交流延长线 · 空箱理线",
+        "title": "交流延长线 · 空箱理线",
+        "description": "P2、13。后座尾部引线到前部电源上方，弯曲半径、外径、长度和悬置姿态推定。选择电源后须核对其 IEC 开口方向，另行布线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "ac-plug",
+        "part": "ac-plug",
+        "label": "电源侧 C13 低矮弯头",
+        "name": "电源侧 C13 低矮弯头",
+        "subtitle": "电源侧 C13 低矮弯头",
+        "title": "电源侧 C13 低矮弯头",
+        "description": "P2、8、13。三极弯头朝下，端子开口和夹簧按 C13 机械图建模。空箱端头悬置，实际插接深度和侧向绕线随电源端口改变。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "front-switch",
+        "part": "front-switch",
+        "label": "侧按键 · 开机开关帽",
+        "name": "侧按键 · 开机开关帽",
+        "subtitle": "侧按键 · 开机开关帽",
+        "title": "侧按键 · 开机开关帽",
+        "description": "P7。按键与前框开孔之间保留活动缝，内设限位肩及微动柱。平直前脸无印字。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "part"
+      },
+      {
+        "id": "switch-board",
+        "part": "switch-board",
+        "label": "电源开关板及微动",
+        "name": "电源开关板及微动",
+        "subtitle": "电源开关板及微动",
+        "title": "电源开关板及微动",
+        "description": "P2、7。两端螺孔、开关焊片、微动柱及背侧线端按可见位置。未提供触点或防水结构的剖面，隐藏零件尺寸为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "switch-locks",
+        "part": "switch-locks",
+        "label": "开关小板固定 · M3 × 5 沉头 × 2",
+        "name": "开关小板固定 · M3 × 5 沉头 × 2",
+        "subtitle": "开关小板固定 · M3 × 5 沉头 × 2",
+        "title": "开关小板固定 · M3 × 5 沉头 × 2",
+        "description": "P7。由内向外锁进前盖内槽座。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "switch-lead",
+        "part": "switch-lead",
+        "label": "双芯开关线与 2 针插壳",
+        "name": "双芯开关线与 2 针插壳",
+        "subtitle": "双芯开关线与 2 针插壳",
+        "title": "双芯开关线与 2 针插壳",
+        "description": "P2。双芯分线，末端为 2.54 mm 双孔母端。空箱线端收在主板前下方，实际 F_PANEL 线位取决于安装的主板。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "gpu-retainer-lock-2",
+        "part": "gpu-retainer-lock-2",
+        "label": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "name": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "subtitle": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "title": "第 2 槽侧锁 · M3 × 4 低圆头",
+        "description": "P12。先松开侧锁，折耳落在台阶上后再压紧。空箱螺钉暂旋在座中，头下预留约 0.75 mm。安装后按折耳厚度调整。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      }
+    ],
+    "scope": "FormD T1 Reference V2.1，黑色 CNC 阳极氧化双网、原装双槽、显卡直插，交流入口默认装在机尾下方，P10 可翻转后架改为上置。尺寸与装配次序依据官方规格及 17 页手册，孔列按 P2 原图逐排计数。零售装机照片仅用于核对方向和可见结构。厂方未公布本版生产 CAD。安装手册 P2、5、8 的偏置悬架推算 ITX 板边到 SFX 外壳约 15 mm。板厚、孔径、入口包胶高度、手拧头尺寸、卡脚导入口、折耳压接面、内侧退台、隐藏紧固件细节、脚高和空箱理线为工程推定。电源、风扇及其安装螺钉另配，USB-C 线和扩展套件不随本机。",
+    "width": 335,
+    "height": 220,
+    "depth": 135,
+    "missing": [],
+    "dies": []
+  },
+  "chassis": {
+    "rearOptions": [
+      {
+        "id": "upper",
+        "label": "上置",
+        "url": "https://cdn.shopify.com/s/files/1/0829/9839/5198/files/20250415_FT2.1_REFManual_V2_HY_C.pdf?v=1744687965#page=10",
+        "moves": [
+          {
+            "ids": [
+              "rear-bracket"
+            ],
+            "translation": [
+              -329.74,
+              50.82754,
+              0
+            ],
+            "turns": 2
+          },
+          {
+            "ids": [
+              "ac-inlet",
+              "inlet-locks"
+            ],
+            "translation": [
+              0,
+              143.25,
+              0
+            ]
+          },
+          {
+            "ids": [
+              "rear-bracket-locks"
+            ],
+            "translation": [
+              0,
+              -143.25,
+              0
+            ]
+          }
+        ],
+        "fans": [
+          {
+            "at": [
+              -164.07,
+              -12.41123,
+              24.5825
+            ],
+            "into": [
+              1,
+              0,
+              0
+            ],
+            "owner": "rear-bracket",
+            "id": "rear-60-a",
+            "label": "后置 60 · 下位",
+            "size": 60,
+            "pitch": 50
+          },
+          {
+            "at": [
+              -164.07,
+              55.06877,
+              24.5825
+            ],
+            "into": [
+              1,
+              0,
+              0
+            ],
+            "owner": "rear-bracket",
+            "id": "rear-60-b",
+            "label": "后置 60 · 上位",
+            "size": 60,
+            "pitch": 50
+          }
+        ]
+      }
+    ],
+    "version": 1,
+    "layout": "direct",
+    "revision": "V2.1",
+    "sideInnerZ": {
+      "positive": 66.5825,
+      "negative": -65.4175
+    },
+    "size": [
+      335,
+      220,
+      135
+    ],
+    "center": [
+      3.43,
+      1.63877,
+      0.5825
+    ],
+    "formats": [
+      "Mini-ITX",
+      "Deep Mini-ITX",
+      "Mini-DTX"
+    ],
+    "maxAir": 115,
+    "maxGpu": 325,
+    "gpuH": 112,
+    "gpuD": 40.5,
+    "gpuSupport": [
+      "GeForce RTX 4070 FE",
+      "GeForce RTX 5070 FE"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 130,
+    "power": [
+      "SFX",
+      "SFX-L"
+    ],
+    "topRad": 0,
+    "sideRad": [
+      240,
+      280
+    ],
+    "fanSizes": [
+      120,
+      140,
+      60
+    ],
+    "fanPos": "侧面 120 / 140，机尾 60",
+    "desc": "9.95 L 直插式机箱。主板由背侧网板承重，电源悬挂在前上部，标准 ITX 基板右缘至 SFX 外壳名义间距约 15 mm。显卡在下，交流入口可按原厂 P9 下置或 P10 上置。",
+    "manual": "https://cdn.shopify.com/s/files/1/0829/9839/5198/files/20250415_FT2.1_REFManual_V2_HY_C.pdf?v=1744687965",
+    "mounts": {
+      "board": {
+        "at": [
+          -152.07,
+          97.98877,
+          -57.8175
+        ],
+        "holes": [
+          [
+            -119.05,
+            91.63877,
+            -59.4175
+          ],
+          [
+            13.03,
+            91.63877,
+            -59.4175
+          ],
+          [
+            13.03,
+            -65.84123,
+            -59.4175
+          ],
+          [
+            -141.91,
+            -65.84123,
+            -59.4175
+          ]
+        ],
+        "io": {
+          "min": [
+            -164.07,
+            -59.56123,
+            -62.3175
+          ],
+          "max": [
+            -158.37,
+            102.53877,
+            -13.5175
+          ]
+        },
+        "owner": "tray-mesh",
+        "trayZ": -65.4175
+      },
+      "gpu": {
+        "at": [
+          -159.07,
+          -62.61123,
+          -47.8175
+        ],
+        "slots": 2,
+        "owner": "gpu-retainer",
+        "receiver": {
+          "version": 1,
+          "profile": "full",
+          "pitch": 20.32,
+          "out": [
+            -1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "across": [
+            0,
+            -1,
+            0
+          ],
+          "sheet": 5.7,
+          "windows": [
+            {
+              "position": 1,
+              "at": [
+                -161.22,
+                -73.83123,
+                -4.1075
+              ],
+              "height": 100.97,
+              "width": 17.58,
+              "radius": 1.53,
+              "lock": {
+                "at": [
+                  -159.35,
+                  -65.52623,
+                  51.7925
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.41,
+                "deckThickness": 4.73,
+                "shankRadius": 1.487,
+                "headRadius": 2.9,
+                "bearingAt": [
+                  -159.35,
+                  -65.52623,
+                  52.5425
+                ],
+                "grip": [
+                  0,
+                  1.2
+                ],
+                "screws": [
+                  "gpu-retainer-locks"
+                ]
+              },
+              "guide": {
+                "min": [
+                  -155.73,
+                  -79.97123,
+                  -66.9175
+                ],
+                "max": [
+                  -153.05,
+                  -66.25123,
+                  -65.4175
+                ],
+                "radius": 1.21,
+                "owner": "tray-mesh"
+              },
+              "cover": []
+            },
+            {
+              "position": 2,
+              "at": [
+                -161.22,
+                -94.15123,
+                -4.1075
+              ],
+              "height": 100.97,
+              "width": 16.96,
+              "radius": 1.53,
+              "lock": {
+                "at": [
+                  -159.35,
+                  -85.84623,
+                  51.7925
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "radius": 1.41,
+                "deckThickness": 4.73,
+                "shankRadius": 1.487,
+                "headRadius": 2.9,
+                "bearingAt": [
+                  -159.35,
+                  -85.84623,
+                  52.5425
+                ],
+                "grip": [
+                  0,
+                  1.2
+                ],
+                "screws": [
+                  "gpu-retainer-lock-2"
+                ]
+              },
+              "guide": {
+                "min": [
+                  -155.73,
+                  -100.29123,
+                  -66.9175
+                ],
+                "max": [
+                  -153.05,
+                  -86.57123,
+                  -65.4175
+                ],
+                "radius": 1.21,
+                "owner": "tray-mesh"
+              },
+              "cover": []
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          95.43,
+          90.13877,
+          -33.4175
+        ],
+        "into": [
+          0,
+          -1,
+          0
+        ],
+        "owner": "psu-bracket",
+        "across": [
+          1,
+          0,
+          0
+        ]
+      },
+      "fans": [
+        {
+          "at": [
+            -58.57,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-120-a",
+          "label": "侧面 120 · 后部主板侧",
+          "size": 120,
+          "pitch": 105
+        },
+        {
+          "at": [
+            61.43,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-120-b",
+          "label": "侧面 120 · 前部电源侧",
+          "size": 120,
+          "pitch": 105
+        },
+        {
+          "at": [
+            -58.07,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-140-a",
+          "label": "侧面 140 · 后部主板侧",
+          "size": 140,
+          "pitch": 124.5
+        },
+        {
+          "at": [
+            81.93,
+            27.73877,
+            61.5825
+          ],
+          "into": [
+            0,
+            0,
+            -1
+          ],
+          "owner": "side-bracket",
+          "id": "side-140-b",
+          "label": "侧面 140 · 前部电源侧",
+          "size": 140,
+          "pitch": 124.5
+        },
+        {
+          "at": [
+            -164.07,
+            63.23877,
+            24.5825
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "rear-bracket",
+          "id": "rear-60-a",
+          "label": "后置 60 · 上位",
+          "size": 60,
+          "pitch": 50
+        },
+        {
+          "at": [
+            -164.07,
+            -4.24123,
+            24.5825
+          ],
+          "into": [
+            1,
+            0,
+            0
+          ],
+          "owner": "rear-bracket",
+          "id": "rear-60-b",
+          "label": "后置 60 · 下位",
+          "size": 60,
+          "pitch": 50
+        }
+      ]
+    },
+    "groups": {
+      "open": [
+        "side-mesh"
+      ],
+      "frame": [
+        "side-mesh",
+        "top-panel",
+        "top-thumbs",
+        "side-bracket",
+        "side-rear-locks",
+        "side-front-locks",
+        "side-strut",
+        "strut-locks"
+      ],
+      "sideBracket": [
+        "side-bracket",
+        "side-rear-locks",
+        "side-front-locks",
+        "side-strut",
+        "strut-locks"
+      ],
+      "rearBracket": [
+        "rear-bracket",
+        "rear-bracket-locks",
+        "inlet-locks",
+        "ac-inlet",
+        "ac-lead",
+        "ac-plug"
+      ],
+      "top": [
+        "top-panel",
+        "top-thumbs"
+      ],
+      "front": [
+        "front-upper",
+        "front-lower",
+        "front-rib",
+        "front-switch",
+        "switch-board",
+        "switch-locks",
+        "switch-lead"
+      ],
+      "bottom": [
+        "bottom-panel",
+        "bottom-rail-locks",
+        "bottom-thumbs",
+        "foot-1",
+        "foot-2",
+        "foot-3",
+        "foot-4"
+      ],
+      "power": [
+        "inlet-locks",
+        "ac-inlet",
+        "ac-lead",
+        "ac-plug"
+      ],
+      "back": [
+        "tray-mesh",
+        "standoff-1",
+        "standoff-2",
+        "standoff-3",
+        "standoff-4",
+        "tray-standoff-bolts",
+        "tray-frame-bolts",
+        "tray-psu-bolts",
+        "psu-bracket"
+      ],
+      "looseCable": [
+        "ac-lead",
+        "ac-plug"
+      ]
+    },
+    "notes": [
+      "P9 交流入口默认在下。按 P10 可取下入口和四枚后架螺钉，翻转后架后将入口移至上方同列双孔。入口防错方向保持不变。空箱交流线示意下位路径，上置需重新走线。",
+      "后板双孔节距 20.32 mm，按 P9、P12 和直插挡片折耳定位，显卡从元件侧直插。先卸两枚侧锁，确认底脚进入托盘长孔后再压住折耳。折耳开槽和装配公差需逐卡检查。",
+      "侧网净空以两侧冲孔片的内平面计算，边缘压舌和风扇支架另计。斜向供电口需同时检查插头外沿和走线弯折空间。",
+      "侧扇 120 和 140 共用长孔架，不能叠装。双 140 的示例位置避开下置入口护套。后置双 60 的位置按手册 P11 与 6025 装机实照推定。",
+      "后置双 60 × 25 可与一对侧扇共存。示例 317 × 140 × 55 mm 的侧排及风扇总成会与后扇包络沿机长方向重叠 13 mm，需核对水室。",
+      "开侧板和裸架是观察模式。实物先松手拧螺钉，后移顶底板退出定位舌再取侧网。侧架两端卸钉后沿侧网法向平移取出，前端仍贴座时抬高后端会压住前耳。",
+      "325 × 112 × 40.5 mm 是标称上限，满尺寸长方体会触及前下板内缘，需核对实际折边和切角。原装显卡限厚 40.5 mm。另购扩展套件后厂方列 62 mm，当前模型未装该件。",
+      "风冷上限 115 mm。大型下压散热器应检查侧架、后框中筋、原配风扇角垫及交流入口包胶。240 / 280 为侧排规格，水室及管路单独复核。",
+      "P2、P5、P8 投影配准推定电源偏置。170 mm 主板右缘与 125 mm 电源之间约 15 mm，可保留示例的 5-in-1 竖卡。背面铆钉与托盘余量很小，需要检查制造公差。130 mm 为 SFX-L 机身参考长度。模组线插头、前板开关线及竖卡外伸需另行留空。",
+      "F6 柱顶约高出托盘 6 mm，须复核背部固态和背板。机身前后与侧向装配公差未获原厂数据。",
+      "电源线、前置按钮均示意空箱未接状态。USB-C 线属 Essential Pack。原装没有独立硬盘笼或顶置风扇座。"
+    ],
+    "markerOrigins": {
+      "rear-bracket": [
+        1.83,
+        58.9864,
+        36.0153
+      ],
+      "ac-inlet": [
+        -3.43001,
+        162.9976,
+        27.0027
+      ],
+      "psu-bracket": [
+        209.72295,
+        18.51123,
+        -10.78596
+      ],
+      "side-bracket": [
+        245.6872,
+        14.2737,
+        63.0225
+      ]
+    }
+  }
+}
