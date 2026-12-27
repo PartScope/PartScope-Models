@@ -1,0 +1,306 @@
+{
+  "name": "ROMED4ID-2T",
+  "info": {
+    "socket": "SP3",
+    "shape": "Deep Mini-ITX",
+    "w": 208,
+    "h": 170,
+    "spec": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED4ID-2T",
+    "manual": "https://download.asrock.com/Manual/ROMED4ID-2T.pdf",
+    "qvl": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED4ID-2T",
+    "cpu": {
+      "EPYC 7302P": null
+    },
+    "eps": 2,
+    "minimum": 2,
+    "powerUrl": "https://download.asrock.com/Manual/ROMED4ID-2T.pdf#page=24",
+    "two": [
+      "C1",
+      "D1"
+    ],
+    "type": "DDR4",
+    "positions": 4,
+    "memUrl": "https://download.asrock.com/Manual/ROMED4ID-2T.pdf#page=24",
+    "buffered": true,
+    "peg": "PCIE7",
+    "gen": 4,
+    "slots": [
+      {
+        "name": "M2_1",
+        "origin": "CPU",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280
+        ],
+        "sata": true
+      }
+    ],
+    "diskUrl": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED4ID-2T",
+    "hint": "单个 2280。SlimSAS 需要匹配线束和背板，不能直接接裸 U.2 或 EDSFF。",
+    "four": [
+      "C1",
+      "D1",
+      "G1",
+      "H1"
+    ],
+    "rdimmGB": 64,
+    "mount": {
+      "width": 208,
+      "height": 170,
+      "thickness": 1.758,
+      "holes": [
+        [
+          33,
+          -6.35
+        ],
+        [
+          165,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.65
+        ],
+        [
+          165,
+          -163.65
+        ]
+      ],
+      "io": {
+        "id": "shield",
+        "min": [
+          -3.693,
+          -156.6,
+          -4.775
+        ],
+        "max": [
+          -0.4,
+          2.9,
+          39.335
+        ]
+      },
+      "cpu": {
+        "id": "sp3",
+        "min": [
+          60.5,
+          -106.22,
+          0.114
+        ],
+        "max": [
+          136.1,
+          -47.78,
+          2.854
+        ]
+      },
+      "peg": {
+        "id": "pcie7",
+        "min": [
+          42.6,
+          -166.673,
+          -0.013
+        ],
+        "max": [
+          131.6,
+          -157.847,
+          11.174
+        ]
+      },
+      "outliers": [
+        {
+          "id": "sp3-back",
+          "min": [
+            44.948,
+            -117.014,
+            -4.467
+          ],
+          "max": [
+            151.652,
+            -36.986,
+            -1.622
+          ]
+        },
+        {
+          "id": "shield",
+          "min": [
+            -3.693,
+            -156.6,
+            -4.775
+          ],
+          "max": [
+            -0.4,
+            2.9,
+            39.335
+          ]
+        },
+        {
+          "id": "lan-bolts",
+          "min": [
+            7.482,
+            -115.418,
+            -4.225
+          ],
+          "max": [
+            29.418,
+            -75.732,
+            4.777
+          ]
+        },
+        {
+          "id": "vr-bolts",
+          "min": [
+            169.832,
+            -117.468,
+            -4.225
+          ],
+          "max": [
+            177.368,
+            -36.532,
+            4.777
+          ]
+        },
+        {
+          "id": "filter-w",
+          "min": [
+            24.8945,
+            -166.1109,
+            -3.652
+          ],
+          "max": [
+            139.6019,
+            -12.2995,
+            -1.633
+          ]
+        },
+        {
+          "id": "filter-e",
+          "min": [
+            154.3965,
+            -107.6089,
+            -3.652
+          ],
+          "max": [
+            177.5029,
+            -48.9185,
+            -1.633
+          ]
+        }
+      ],
+      "compactThickness": 1.735
+    },
+    "rules": {
+      "frame": {
+        "seats": {
+          "pcie7": {
+            "at": [
+              87.1,
+              162.26,
+              4.167
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.384,
+                5.184
+              ],
+              "pcbZ": -0.016,
+              "floor": [
+                3.384,
+                3.384
+              ],
+              "peak": [
+                7.784,
+                7.784
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 3,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.384,
+                      5.184
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.384,
+                      5.184
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.47345,
+                      5.184
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "pcie7",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.47345
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.384,
+                      5.184
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.384,
+                      5.184
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "pcie7",
+        "position": 1,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 4,
+        "url": "https://www.asrockrack.com/general/productdetail.asp?Model=ROMED4ID-2T",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 1 个后窗的槽中心距板顶 162.26 mm。卡边基准高度 4.167 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ]
+  }
+}

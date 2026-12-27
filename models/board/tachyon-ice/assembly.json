@@ -1,0 +1,685 @@
+{
+  "name": "Z890 AORUS TACHYON DUO X ICE",
+  "info": {
+    "socket": "LGA1851",
+    "shape": "E-ATX",
+    "w": 285,
+    "h": 305,
+    "spec": "https://www.gigabyte.com/Motherboard/Z890-AORUS-TACHYON-DUO-X-ICE/sp",
+    "manual": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf",
+    "qvl": "https://www.aorus.com/gr/motherboards/z890-aorus-tachyon-duo-x-ice/support/cpu-support",
+    "cpu": {
+      "Core Ultra 9 285K": "F1"
+    },
+    "eps": 2,
+    "minimum": null,
+    "powerUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=9",
+    "one": [
+      "DDR5_A"
+    ],
+    "two": [
+      "DDR5_A",
+      "DDR5_B"
+    ],
+    "singleOptions": [
+      [
+        "DDR5_A"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "DDR5_A",
+        "DDR5_B"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": 256,
+    "positions": 2,
+    "memUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=8",
+    "buffered": false,
+    "peg": "PCIEX16",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M2A_CPU",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2280,
+          2580,
+          22110,
+          25110
+        ]
+      },
+      {
+        "name": "M2B_CPU",
+        "origin": "CPU",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          2580,
+          22110,
+          25110
+        ]
+      },
+      {
+        "name": "M2P_SB",
+        "origin": "Z890",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M2M_SB",
+        "origin": "Z890",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ],
+        "sata": true
+      }
+    ],
+    "diskUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=4",
+    "hint": "M2B_CPU，PCIe 4.0 ×4。仅 M2M_SB 另支持 M.2 SATA。",
+    "gpuShare": [],
+    "rules": {
+      "rotatePackage": true,
+      "frame": {
+        "seats": {
+          "PCIEX16": {
+            "at": [
+              87.1,
+              182.58,
+              4.134
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.351,
+                5.151
+              ],
+              "pcbZ": -0.049,
+              "floor": [
+                3.351,
+                3.351
+              ],
+              "peak": [
+                7.751,
+                7.751
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 1,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.88225,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "wires",
+                      "id": "Z890",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.88225
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.50088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.50088
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "shroud",
+                      "id": "Z890",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.42957
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX16",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "PCIEX8": {
+            "at": [
+              87.1,
+              263.86,
+              4.134
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.351,
+                5.151
+              ],
+              "pcbZ": -0.049,
+              "floor": [
+                3.351,
+                3.351
+              ],
+              "peak": [
+                7.751,
+                7.751
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 1,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX8",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX8",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIEX8",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.50088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX8",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.50088
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.70088,
+                      5.151
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "PCIEX8",
+                      "ranges": [
+                        [
+                          3.351,
+                          3.70088
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "PCIEX16",
+        "position": 2,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 5,
+        "uses": [
+          "gpu",
+          "nvme"
+        ],
+        "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-TACHYON-DUO-X-ICE/sp",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.134 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "PCIEX8",
+        "position": 6,
+        "mechanical": 16,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "sharesPrimary": 8,
+        "uses": [
+          "gpu",
+          "nvme"
+        ],
+        "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-TACHYON-DUO-X-ICE/sp",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 6 个后窗的槽中心距板顶 263.86 mm。卡边基准高度 4.134 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ],
+    "mount": {
+      "width": 285,
+      "height": 305,
+      "thickness": 1.744,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          165.1,
+          -6.35
+        ],
+        [
+          237.49,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ],
+        [
+          237.49,
+          -163.83
+        ],
+        [
+          10.16,
+          -288.29
+        ],
+        [
+          165.1,
+          -288.29
+        ],
+        [
+          237.49,
+          -288.29
+        ]
+      ],
+      "io": {
+        "id": "IO_SHIELD",
+        "min": [
+          -5.141,
+          -159.1,
+          -3.629
+        ],
+        "max": [
+          -0.655,
+          -0.9,
+          39.931
+        ]
+      },
+      "cpu": {
+        "id": "LGA1851",
+        "min": [
+          109.645,
+          -110.08,
+          0.041
+        ],
+        "max": [
+          158.915,
+          -67.22,
+          3.266
+        ]
+      },
+      "peg": {
+        "id": "PCIEX16",
+        "min": [
+          36.9085,
+          -189.1,
+          -0.003
+        ],
+        "max": [
+          148.9105,
+          -176.06,
+          11.902
+        ]
+      },
+      "outliers": [
+        {
+          "id": "ATX24",
+          "min": [
+            263.49,
+            -238.7935,
+            -2.884
+          ],
+          "max": [
+            286.101,
+            -187.2065,
+            11.114
+          ]
+        },
+        {
+          "id": "SATA3_45",
+          "min": [
+            270.475,
+            -276.931,
+            -2.884
+          ],
+          "max": [
+            286.538,
+            -259.809,
+            14.928
+          ]
+        },
+        {
+          "id": "SATA3_67",
+          "min": [
+            270.475,
+            -259.454,
+            -2.884
+          ],
+          "max": [
+            286.538,
+            -242.332,
+            14.928
+          ]
+        },
+        {
+          "id": "TBT_40G",
+          "min": [
+            274.637,
+            -139.974,
+            0.178
+          ],
+          "max": [
+            286.347,
+            -129.784,
+            6.248
+          ]
+        },
+        {
+          "id": "AUDIO",
+          "min": [
+            -3.516,
+            -154.9986,
+            -2.884
+          ],
+          "max": [
+            18.03,
+            -140.1574,
+            35.092
+          ]
+        },
+        {
+          "id": "IO_SHIELD",
+          "min": [
+            -5.141,
+            -159.1,
+            -3.629
+          ],
+          "max": [
+            -0.655,
+            -0.9,
+            39.931
+          ]
+        },
+        {
+          "id": "DB_SENSE",
+          "min": [
+            278.071,
+            -283.351,
+            0.146
+          ],
+          "max": [
+            285.317,
+            -277.175,
+            4.794
+          ]
+        },
+        {
+          "id": "DB_SENSE_CAP",
+          "min": [
+            279.78,
+            -282.478,
+            1.005
+          ],
+          "max": [
+            285.157,
+            -278.048,
+            3.935
+          ]
+        },
+        {
+          "id": "VRM",
+          "min": [
+            -4.734,
+            -174.544,
+            0.174
+          ],
+          "max": [
+            168.917,
+            3.915,
+            38.558
+          ]
+        },
+        {
+          "id": "VRM_LID",
+          "min": [
+            -4.377,
+            -174.026,
+            38.768
+          ],
+          "max": [
+            130.47,
+            3.651,
+            39.978
+          ]
+        },
+        {
+          "id": "BACK_PLATE",
+          "min": [
+            98.934,
+            -115.631,
+            -5.225
+          ],
+          "max": [
+            169.626,
+            -61.669,
+            3.096
+          ]
+        },
+        {
+          "id": "CPU_REAR",
+          "min": [
+            120.125,
+            -95.8885,
+            -4.345
+          ],
+          "max": [
+            148.7602,
+            -78.8605,
+            -1.791
+          ]
+        },
+        {
+          "id": "PEG_BRACES",
+          "min": [
+            35.6633,
+            -193.507,
+            -4.266
+          ],
+          "max": [
+            135.3233,
+            -174.113,
+            -0.003
+          ]
+        }
+      ],
+      "compactThickness": 1.744
+    }
+  }
+}

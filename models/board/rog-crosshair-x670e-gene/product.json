@@ -1,0 +1,2402 @@
+{
+  "id": "rog-crosshair-x670e-gene",
+  "type": 0,
+  "sku": "ROG CROSSHAIR X670E GENE",
+  "name": "ROG CROSSHAIR X670E GENE",
+  "brand": "ASUS",
+  "cn": "华硕",
+  "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/spec/",
+  "chip": "X670E",
+  "socket": "AM5",
+  "tags": [
+    "X670E",
+    "AM5",
+    "Micro-ATX",
+    "DDR5",
+    "Wi-Fi 6E"
+  ],
+  "specs": [
+    [
+      "平台与尺寸",
+      [
+        [
+          "处理器",
+          "Ryzen 9000 / 8000 / 7000",
+          11
+        ],
+        [
+          "插座",
+          "AM5 · 1718 触点",
+          11
+        ],
+        [
+          "芯片组",
+          "AMD X670 · 两枚 PROM21",
+          121
+        ],
+        [
+          "板型",
+          "Micro-ATX · 244 × 244 mm",
+          7
+        ],
+        [
+          "固定孔",
+          "机箱七孔，扣具 54 × 90 mm",
+          4
+        ],
+        [
+          "内存",
+          "2 × DDR5 · 96 GB · EXPO",
+          1
+        ],
+        [
+          "内存类型",
+          "无缓冲 ECC 和非 ECC",
+          1
+        ]
+      ]
+    ],
+    [
+      "扩展与存储",
+      [
+        [
+          "显卡槽",
+          "第一挡 · 最高 Gen5 ×16",
+          22
+        ],
+        [
+          "短槽",
+          "第四挡 · Gen4 ×1",
+          23
+        ],
+        [
+          "限速开关",
+          "Auto、Gen4、Gen3",
+          63
+        ],
+        [
+          "M.2",
+          "板上 1 个，立卡 2 个",
+          0
+        ],
+        [
+          "板上 M.2",
+          "CPU · 最高 Gen5 ×4 · 2242 至 2280",
+          66
+        ],
+        [
+          "GEN-Z.2_1",
+          "CPU · 最高 Gen5 ×4 · 2242 至 22110",
+          75
+        ],
+        [
+          "GEN-Z.2_2",
+          "X670 · Gen4 ×4 · 2242 至 22110",
+          77
+        ],
+        [
+          "SATA",
+          "4 × 6 Gb/s · 两个方向",
+          2
+        ]
+      ]
+    ],
+    [
+      "后窗与板内 I/O",
+      [
+        [
+          "后窗",
+          "10 个 USB、两组天线和 PS/2",
+          111
+        ],
+        [
+          "USB4",
+          "双 Type-C · JHL8540 · 40 Gb/s",
+          125
+        ],
+        [
+          "图像输出",
+          "EC1、EC2 需处理器图像信号",
+          92
+        ],
+        [
+          "有线网络",
+          "Intel I225-V · 2.5 GbE",
+          127
+        ],
+        [
+          "无线网络",
+          "Wi-Fi 6E · BT 5.3",
+          105
+        ],
+        [
+          "音频",
+          "ALC4080 · 五个模拟口及光纤",
+          139
+        ],
+        [
+          "耳放",
+          "Savitech SV3H712",
+          140
+        ],
+        [
+          "前置 Type-C",
+          "20 Gb/s · 最高 60 W",
+          40
+        ],
+        [
+          "前置 USB",
+          "双 5 Gb/s、四个 USB 2.0",
+          6
+        ]
+      ]
+    ],
+    [
+      "供电与调校",
+      [
+        [
+          "主供电",
+          "24 针 ATX",
+          28
+        ],
+        [
+          "处理器供电",
+          "2 × 8 针 EPS",
+          26
+        ],
+        [
+          "辅助供电",
+          "PD_12V_PWR 六针",
+          29
+        ],
+        [
+          "供电级",
+          "上排 10 组与左侧 10 组",
+          112
+        ],
+        [
+          "风扇及泵",
+          "7 × 4 针，每口 1 A",
+          30
+        ],
+        [
+          "灯光",
+          "2 × 5 V ARGB、1 × 12 V RGB",
+          37
+        ],
+        [
+          "诊断",
+          "Q-Code 与 Q-LED",
+          64
+        ],
+        [
+          "测量",
+          "ProbeIt 十二测点",
+          9
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "三个 M.2 盘位",
+      "三个 M.2 盘位",
+      "板上 M.2 与 GEN-Z.2_1 由处理器提供，GEN-Z.2_2 经 X670。板上最大 2280，立卡两面均到 22110。拆去立卡后仅板上盘位可用。装回立卡前请先拔下 CPU_OPT 和 AIO_PUMP 上的线。"
+    ],
+    [
+      "DDR5 · 双槽双通道",
+      "DDR5 · 双槽双通道",
+      "每通道一槽。靠 CPU 的是 DIMM_A，外侧为 DIMM_B。支持 ECC 或非 ECC 无缓冲 DDR5，当前规格总上限 96 GB。单条可用任一槽。EXPO 和高频取决于处理器、内存及 BIOS。"
+    ],
+    [
+      "SATA · 侧插及直插",
+      "SATA · 侧插及直插",
+      "四口均由 X670 提供，每口 6 Gb/s。1、2 位于右缘双层侧插口，3、4 为底边直插口。手册未注明与三处 NVMe 互斥。"
+    ],
+    [
+      "PCIe · 两个插槽",
+      "PCIe · 两个插槽",
+      "第一挡由处理器提供，第四挡为芯片组 ×1。单击对应插槽查看其链路与上限。"
+    ],
+    [
+      "机箱固定孔 · 7 处",
+      "机箱固定孔 · 7 处",
+      "244 × 244 mm 的 microATX 板。手册第 55 页可核对七处机箱螺丝，另有 AM5 扣条 54 × 90 mm 四孔。"
+    ],
+    [
+      "后窗 · 板内一侧",
+      "后窗 · 板内一侧",
+      "移开左侧供电装甲和屏蔽罩，露出 JHL8540、I225-V 与 AX210NGW。"
+    ],
+    [
+      "USB · 后置十口与前置七口",
+      "USB · 后置十口与前置七口",
+      "后置共十口。四个红色 Type-A 接 CPU，另外两口 10 Gb/s 位于网口下方。两枚 USB4 单独经 JHL8540，黑色双口为 USB 2.0。板内接口可再扩展七口。"
+    ],
+    [
+      "ROG CROSSHAIR X670E GENE · 244 × 244 mm",
+      "ROG CROSSHAIR X670E GENE · 244 × 244 mm",
+      "microATX 双面黑色阻焊。以华硕手册第 55 页七个机箱孔和同款 R1.03 正面校正。板厚取 1.8 mm，铜线仅示意表面纹理，未获取内层布线。"
+    ],
+    [
+      "机箱及散热器孔环",
+      "机箱及散热器孔环",
+      "七处机箱安装孔双侧均有导电环，八处 AM5 固定孔分属扣具及加载框，另有散热器紧固孔。次要孔径按图像估计。"
+    ],
+    [
+      "ProbeIt · 十二点电压测量",
+      "ProbeIt · 十二点电压测量",
+      "手册第 36 页分作 6 + 3 + 3 个测点。区分 VCORE、VSOC、内存电压、待机电源和 GND。示意孔径按照片估算，不作为接线图。"
+    ],
+    [
+      "SupremeFX 隔离带",
+      "SupremeFX 隔离带",
+      "按背面金色边界与正面电池旁折线配准。声卡与数字区分离，未复刻内部走线。"
+    ],
+    [
+      "AM5 · LGA1718 触针座",
+      "AM5 · LGA1718 触针座",
+      "采用工坊 AM5 双区触点集合，1718 枚独立斜簧，每枚均有肩部、悬臂和回折接触峰。空座中央保留分界，去耦电容在背板开窗内。支持 Ryzen 7000、8000 和 9000 系列，具体型号按 CPU 支持表。"
+    ],
+    [
+      "AM5 加载框与压杆",
+      "AM5 加载框与压杆",
+      "黑镍加载片留中央窗口及两侧压肩，顶边双铰链、底边凸轮和右侧弹性压杆。压片板形依同款照片，四颗内螺丝间距 43 × 60 mm。"
+    ],
+    [
+      "AM5 原装上扣条",
+      "AM5 原装上扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装上扣条 · 两颗十字螺丝",
+      "原装上扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 原装下扣条",
+      "AM5 原装下扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装下扣条 · 两颗十字螺丝",
+      "原装下扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 防尘盖 · FOR THOSE WHO DARE",
+      "AM5 防尘盖 · FOR THOSE WHO DARE",
+      "黑色注塑保护盖与同版斜线标签。取盖时保留压框、载体和锁杆。警示小字仅重排可辨行。"
+    ],
+    [
+      "AM5 承力背板与绝缘片",
+      "AM5 承力背板与绝缘片",
+      "钢制背板附绝缘片，四个原厂冷头螺柱和四个 ILM 固定点分开。换装背板复用式散热器时保留钢板及原有弹片窗口。孔深和绝缘层厚度按同款照片估算。"
+    ],
+    [
+      "背窗去耦阵列",
+      "背窗去耦阵列",
+      "承力板中央圆角方孔内六列不同方向的贴片电容与焊盘。按照片定位密集带，不标未经测量的容值。"
+    ],
+    [
+      "DIMM_A · DDR5 单边锁扣",
+      "DIMM_A · DDR5 单边锁扣",
+      "单通道一个插座。手册第 19 页允许 A 或 B 单条以及 A+B 成对安装。黑色 288 触点 SMT 母座，顶端单边扣。槽高与弹簧曲面按工坊 UDIMM 配合件估计。"
+    ],
+    [
+      "DIMM_B · DDR5 单边锁扣",
+      "DIMM_B · DDR5 单边锁扣",
+      "单通道一个插座。手册第 19 页允许 A 或 B 单条以及 A+B 成对安装。黑色 288 触点 SMT 母座，顶端单边扣。槽高与弹簧曲面按工坊 UDIMM 配合件估计。"
+    ],
+    [
+      "PCIEX16 · 主显卡槽",
+      "PCIEX16 · 主显卡槽",
+      "板面印 PCIEX16，手册配置表标为 PCIEX16_1。首挡直连处理器，Ryzen 9000/7000 支持 PCIe 5.0 ×16。Ryzen 8000 为 Gen4 ×8 或 ×4。钢罩开口与 164 枚弹片按 CEM 公件校正。"
+    ],
+    [
+      "PCIEX1 · PCIe 4.0 ×1 开尾槽",
+      "PCIEX1 · PCIe 4.0 ×1 开尾槽",
+      "第四挡，芯片组提供 Gen4 ×1，非第二个显卡长槽。两排各 18 个触点，尾端留开放缺口，不能据此推定长卡与散热器的避让空间。"
+    ],
+    [
+      "PCIe 快拆尾扣与枢轴",
+      "PCIe 快拆尾扣与枢轴",
+      "双侧尾闸围住显卡锁舌，中央留空。向右连接拉索，按压解锁时枢轴转动。内部复位弹簧结构为推断。"
+    ],
+    [
+      "PCIe Slot Q-Release 按键与拉索",
+      "PCIe Slot Q-Release 按键与拉索",
+      "按键通过板面拉索连接长槽尾扣。手册第 61 页提示托住显卡后解锁。外管和弯曲路径按同款照片估算，固定端与机箱孔不同。"
+    ],
+    [
+      "ATX_12V_1 · 八针 ProCool II",
+      "ATX_12V_1 · 八针 ProCool II",
+      "手册第 23 页。两组 8 针 +12 V，至少接入一组。4.2 mm 节距公件按上边方向翻转，外加金属强化壁。供电线须用 CPU EPS。"
+    ],
+    [
+      "ATX_12V_2 · 八针 ProCool II",
+      "ATX_12V_2 · 八针 ProCool II",
+      "手册第 23 页。两组 8 针 +12 V，至少接入一组。4.2 mm 节距公件按上边方向翻转，外加金属强化壁。供电线须用 CPU EPS。"
+    ],
+    [
+      "ATX_PWR · 24 针主供电",
+      "ATX_PWR · 24 针主供电",
+      "右缘直插，2 × 12 实心针。4.2 mm 节距，方腔与削角腔防错，卡扣朝板边。背面保留通孔焊脚。"
+    ],
+    [
+      "PD_12V_PWR · 6 针辅助供电",
+      "PD_12V_PWR · 6 针辅助供电",
+      "使用 PCIe 六针线。向前置 USB-C 提供最高 60 W 快充所需辅助电源，未连接时前置供电最高 27 W。"
+    ],
+    [
+      "CPU_FAN · 4 针风扇口",
+      "CPU_FAN · 4 针风扇口",
+      "CPU 主风扇，Q-Fan 调速，与 CPU_OPT 同属 A 组。每口上限 1 A / 12 W。主板正面从左往右为 FAN PWM、FAN IN、FAN PWR、GND。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "CPU_OPT · 4 针风扇口",
+      "CPU_OPT · 4 针风扇口",
+      "CPU 副风扇，与 CPU_FAN 同属 A 组。安装 GEN-Z.2 前先拔下风扇插头，装卡后接回。每口上限 1 A / 12 W。主板正面从左往右为 FAN PWM、FAN IN、FAN PWR、GND。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "AIO_PUMP · 4 针风扇口",
+      "AIO_PUMP · 4 针风扇口",
+      "一体水冷泵，默认全速。安装 GEN-Z.2 前先拔下水泵插头，装卡后接回。每口上限 1 A / 12 W。主板正面从左往右为 FAN PWM、FAN IN、FAN PWR、GND。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "FS_FAN1 · 4 针风扇口",
+      "FS_FAN1 · 4 针风扇口",
+      "白色全速口，位于前置 Type-E 下方。导向筋朝板顶，与另两处全速口相反。每口上限 1 A / 12 W。主板正面从左往右为 FAN PWM、FAN IN、FAN PWR、GND。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "FS_FAN2 · 4 针风扇口",
+      "FS_FAN2 · 4 针风扇口",
+      "白色全速口，位于主显卡槽上方。每口上限 1 A / 12 W。主板正面从左往右为 GND、FAN PWR、FAN IN、FAN PWM。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "FS_FAN3 · 4 针风扇口",
+      "FS_FAN3 · 4 针风扇口",
+      "白色全速口，位于底角超频开关旁。每口上限 1 A / 12 W。主板正面从左往右为 GND、FAN PWR、FAN IN、FAN PWM。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "CHA_FANP · 4 针风扇口",
+      "CHA_FANP · 4 针风扇口",
+      "机箱风扇，手册标注 Q-Fan 独立控制。每口上限 1 A / 12 W。主板正面从左往右为 GND、FAN PWR、FAN IN、FAN PWM。导向筋朝向按手册第 22 页与正面图，轮廓依兼容母座估算。"
+    ],
+    [
+      "ADD GEN2_1 · 5 V 侧向 ARGB",
+      "ADD GEN2_1 · 5 V 侧向 ARGB",
+      "照片显示上缘三针接口水平向板外，缺脚在左起第二格。第 30 页，两口合计最多 500 颗，5 V 可寻址灯带。"
+    ],
+    [
+      "ADD GEN2_2 · 5 V ARGB",
+      "ADD GEN2_2 · 5 V ARGB",
+      "下缘直插，5 V / Data / 空位 / GND。第 30 页给出 3 A 限值与两口合计 500 颗。"
+    ],
+    [
+      "Aura RGB · 12 V 模拟灯带",
+      "Aura RGB · 12 V 模拟灯带",
+      "12 V、G、R、B 四针，手册第 32 页上限 3 A。不同于 5 V ARGB 接头。"
+    ],
+    [
+      "前置 Type-E · USB 20 Gb/s",
+      "前置 Type-E · USB 20 Gb/s",
+      "USB 3.2 Gen 2×2 前置 Type-C 接头，20 个触点。PD 60 W 需额外接入 PD_12V_PWR，否则最高 27 W。"
+    ],
+    [
+      "前置 USB 3.2 Gen 1 · 19 针",
+      "前置 USB 3.2 Gen 1 · 19 针",
+      "侧向双排带缺针与插头定位槽，面向机箱走线侧。扩展前置 USB 10、11 两个 5 Gb/s 端口。"
+    ],
+    [
+      "SATA6G_1 · 侧向双层 SATA",
+      "SATA6G_1 · 侧向双层 SATA",
+      "由 X670 提供的独立 6 Gb/s SATA 口。侧向叠座，层位按照片与编号推定。手册允许 SATA RAID 0 / 1 / 10。"
+    ],
+    [
+      "SATA6G_2 · 侧向双层 SATA",
+      "SATA6G_2 · 侧向双层 SATA",
+      "由 X670 提供的独立 6 Gb/s SATA 口。侧向叠座，层位按照片与编号推定。手册允许 SATA RAID 0 / 1 / 10。"
+    ],
+    [
+      "SATA6G_3 · 垂直 SATA",
+      "SATA6G_3 · 垂直 SATA",
+      "由 X670 提供的独立 6 Gb/s SATA 口。板底直出，注意线束与显卡厚度。手册允许 SATA RAID 0 / 1 / 10。"
+    ],
+    [
+      "SATA6G_4 · 垂直 SATA",
+      "SATA6G_4 · 垂直 SATA",
+      "由 X670 提供的独立 6 Gb/s SATA 口。板底直出，注意线束与显卡厚度。手册允许 SATA RAID 0 / 1 / 10。"
+    ],
+    [
+      "AAFP · 前置高清音频",
+      "AAFP · 前置高清音频",
+      "前置音频 10-1 针，第 8 位缺针。通过独立音频区连接耳机和麦克风。"
+    ],
+    [
+      "F_PANEL · 机箱系统面板",
+      "F_PANEL · 机箱系统面板",
+      "电源开关、复位、PLED 和硬盘指示。手册第 40 页，10-1 针带方向位。"
+    ],
+    [
+      "USB_P8_9 · USB 2.0 直插双口",
+      "USB_P8_9 · USB 2.0 直插双口",
+      "底边直出双排 10-1 针，扩展两口 USB 2.0。"
+    ],
+    [
+      "USB_1617 · 侧向 USB 2.0 双口",
+      "USB_1617 · 侧向 USB 2.0 双口",
+      "右下角朝板外的弯针座。10-1 针，扩展 USB 16、17 两个 480 Mb/s 接口。"
+    ],
+    [
+      "T_SENSOR · 温度探头",
+      "T_SENSOR · 温度探头",
+      "两针外置热敏电阻输入，靠近 ProbeIt 测点。"
+    ],
+    [
+      "80_LIGHT_BAR · 数码管开关",
+      "80_LIGHT_BAR · 数码管开关",
+      "手册第 29 页，用跳线设置 Q-Code LED。"
+    ],
+    [
+      "OSC_SENSE · ROG True Voltician",
+      "OSC_SENSE · ROG True Voltician",
+      "测量卡的 CPU 电压波动采样口，手册第 35 页。"
+    ],
+    [
+      "RSVD_2 · 保留排针",
+      "RSVD_2 · 保留排针",
+      "保留给华硕授权维修人员，正常运行勿改变。排针数由同版正面估计。"
+    ],
+    [
+      "LN2_MODE · 液氮模式跳线",
+      "LN2_MODE · 液氮模式跳线",
+      "手册第 34 页给出三针跳线，正常使用保持出厂位置。"
+    ],
+    [
+      "START · 板载按钮",
+      "START · 板载按钮",
+      "板载启动按钮。接通电源后，白色顶面与透明外环可辨。"
+    ],
+    [
+      "FLEX KEY · 板载按钮",
+      "FLEX KEY · 板载按钮",
+      "默认复位，固件可设置为 Aura 开关、Safe Boot 或进入 BIOS。"
+    ],
+    [
+      "ReTry · 板载按钮",
+      "ReTry · 板载按钮",
+      "重新尝试上次开机设置。"
+    ],
+    [
+      "Safe Boot · 板载按钮",
+      "Safe Boot · 板载按钮",
+      "以安全参数重新进入 BIOS，保留原超频设定供调整。"
+    ],
+    [
+      "BCLK+ · 板载按钮",
+      "BCLK+ · 板载按钮",
+      "BCLK 运行时超频加键，需在 BIOS 开启对应功能。"
+    ],
+    [
+      "BCLK− · 板载按钮",
+      "BCLK− · 板载按钮",
+      "BCLK 运行时超频减键，需在 BIOS 开启对应功能。"
+    ],
+    [
+      "Slow Mode · 拨码开关",
+      "Slow Mode · 拨码开关",
+      "极低温测试时降低处理器速度。"
+    ],
+    [
+      "RSVD_1 · 拨码开关",
+      "RSVD_1 · 拨码开关",
+      "保留给华硕授权人员，默认关闭。"
+    ],
+    [
+      "Alteration Mode · PCIe 信号选择",
+      "Alteration Mode · PCIe 信号选择",
+      "手册第 31 页。CPU 显卡链路在 Auto、Gen4 和 Gen3 间切换，第一档绿灯，第二档黄灯。不会重新分配通道数量。"
+    ],
+    [
+      "Q-Code · 双位诊断显示",
+      "Q-Code · 双位诊断显示",
+      "上电自检的双位十六进制诊断显示。保留独立七段、小数点、面罩及焊脚。当前为未点亮灯段的展示状态，不代表真实故障码。"
+    ],
+    [
+      "Q-LED 与接口状态灯",
+      "Q-LED 与接口状态灯",
+      "CPU、DRAM、VGA、开机设备诊断灯与硬盘活动、电源检测指示。区分于可调 Aura 灯区。"
+    ],
+    [
+      "M.2 · 板载直连 NVMe",
+      "M.2 · 板载直连 NVMe",
+      "Key M 母座，板面标 M.2 (SOCKET3)。支持 2242、2260、2280，7000 / 9000 系列为 PCIe 5.0 ×4，8000 系列为 PCIe 4.0 ×4。与主显卡槽独立。"
+    ],
+    [
+      "板载 M.2 底板与下导热片",
+      "板载 M.2 底板与下导热片",
+      "可见蓝色保护膜下方的散热底板。按安装孔位分段开孔，SSD 下侧导热层与固定柱分件。"
+    ],
+    [
+      "板载 M.2 下垫 · 保护膜",
+      "板载 M.2 下垫 · 保护膜",
+      "拆装视角保留蓝色出厂防护膜。装盘前需按手册撕除，并按单面或双面 SSD 选择支撑。"
+    ],
+    [
+      "M.2 Q-Latch 与定位孔",
+      "M.2 Q-Latch 与定位孔",
+      "三处长度基准采用同一插接起点。42、60 mm 为备选安装孔，80 mm 位装有旋转扣。"
+    ],
+    [
+      "板载 M.2 上垫",
+      "板载 M.2 上垫",
+      "热垫贴于散热器底面，交互中随上盖移开。展示为未装 SSD 的出厂状态。"
+    ],
+    [
+      "板载 M.2 可拆铝甲",
+      "板载 M.2 可拆铝甲",
+      "左侧两颗螺钉之间跨过纽扣电池。铝甲上边低于 PCIe 卡扣，右端的三条斜切与 PCH 护板对齐。"
+    ],
+    [
+      "板载散热器 · 两枚十字螺钉",
+      "板载散热器 · 两枚十字螺钉",
+      "嵌入圆形沉孔的深色螺钉。卸下后可移开散热器。"
+    ],
+    [
+      "GEN-Z.2 专用插槽与双端锁扣",
+      "GEN-Z.2 专用插槽与双端锁扣",
+      "专有双缺口接口，位于 DIMM_B 与 24 针之间。侧面对齐 ROG GEN-Z.2 卡的分段金手指。两端锁扣独立于内存座，不能安装内存。"
+    ],
+    [
+      "ROG GEN-Z.2 · 双面 NVMe 立卡",
+      "ROG GEN-Z.2 · 双面 NVMe 立卡",
+      "同款 R1.01 立卡印有 GEN5 和 GEN4。双面三段金手指、非对称凹口、端部安装翼与四组长度孔按 60 / 80 / 110 间距配准。触片约 30 + 16 + 24 对，属光学估计，未取得私有引脚表。"
+    ],
+    [
+      "GEN-Z.2_1 · Gen5 · 右面",
+      "GEN-Z.2_1 · Gen5 · 右面",
+      "面向主供电的一面，印 GEN5，处理器直连。9000/7000 为 Gen5 ×4，8700/8600 为 Gen4 ×4，8500/8300 为 Gen4 ×2。支持 2242 到 22110。"
+    ],
+    [
+      "GEN-Z.2_1 · 定位柱与免工具固定",
+      "GEN-Z.2_1 · 定位柱与免工具固定",
+      "四个固定长度位置。可拆螺柱按 2280 预装，其余位置保留螺纹沉孔。"
+    ],
+    [
+      "GEN-Z.2_2 · Gen4 · 内存侧",
+      "GEN-Z.2_2 · Gen4 · 内存侧",
+      "靠内存一面，印 GEN4，连接 X670 芯片组，PCIe 4.0 ×4。支持 2242、2260、2280、22110。"
+    ],
+    [
+      "GEN-Z.2_2 · 定位柱与免工具固定",
+      "GEN-Z.2_2 · 定位柱与免工具固定",
+      "四个固定长度位置。可拆螺柱按 2280 预装，其余位置保留螺纹沉孔。"
+    ],
+    [
+      "立卡 · 背衬与缓冲圈",
+      "立卡 · 背衬与缓冲圈",
+      "M.2_PAD 标识与裸卡走线按同款拆解双面对应。这里仅保留缓冲圈位置，实际贴附按 SSD 厚度选择。"
+    ],
+    [
+      "GEN-Z.2_1 · 导热垫",
+      "GEN-Z.2_1 · 导热垫",
+      "上层散热垫安装在对应盖板内侧。保留浅蓝色防尘膜，装盘前按说明撕去。"
+    ],
+    [
+      "GEN-Z.2_1 · 外侧热管版",
+      "GEN-Z.2_1 · 外侧热管版",
+      "朝向主供电的热管式铝甲。斜槽与两颗沉孔螺丝正对 Gen5 字面，顶部独立折弯鳍片连到 U 形热管。"
+    ],
+    [
+      "GEN-Z.2_1 · 沉头螺钉",
+      "GEN-Z.2_1 · 沉头螺钉",
+      "锁紧立卡铝板，拆下后可以取下对应盖板。"
+    ],
+    [
+      "GEN-Z.2_2 · 导热垫",
+      "GEN-Z.2_2 · 导热垫",
+      "上层散热垫安装在对应盖板内侧。保留浅蓝色防尘膜，装盘前按说明撕去。"
+    ],
+    [
+      "GEN-Z.2_2 · 内侧平盖",
+      "GEN-Z.2_2 · 内侧平盖",
+      "朝 DIMM_B 的 Gen4 铝甲。两端与中部保留沉头螺钉，内外铝甲高度和沉槽不同。"
+    ],
+    [
+      "GEN-Z.2_2 · 沉头螺钉",
+      "GEN-Z.2_2 · 沉头螺钉",
+      "锁紧立卡铝板，拆下后可以取下对应盖板。"
+    ],
+    [
+      "GEN-Z.2 · U 形热管与叠片",
+      "GEN-Z.2 · U 形热管与叠片",
+      "实拍外侧双面叠片与末端翻弯。翅片数量按可见周期拟合，回流管线在外壳内的路径为推定。"
+    ],
+    [
+      "Clear CMOS",
+      "Clear CMOS",
+      "清除设置按键。带开关金属边框和圆箭头标识。"
+    ],
+    [
+      "USB BIOS FlashBack",
+      "USB BIOS FlashBack",
+      "配合 23 号 USB 2.0 口使用。白框为 BIOS 专用标识。"
+    ],
+    [
+      "PS/2 · 键盘或鼠标",
+      "PS/2 · 键盘或鼠标",
+      "绿色与紫色分区的 mini-DIN 6 插口。开孔顺序按官方后视图，六个圆孔带金属簧片及中央防呆。"
+    ],
+    [
+      "USB 22 / 23 · 黑色 Type-A",
+      "USB 22 / 23 · 黑色 Type-A",
+      "两口 USB 2.0。下方 23 号端口有 BIOS 白框标记，用作 USB BIOS FlashBack。"
+    ],
+    [
+      "USB 3 / 4 · Type-A ×2",
+      "USB 3 / 4 · Type-A ×2",
+      "两层红舌 USB 3.2 Gen 2，单口标称 10 Gb/s。手册 2-24，编号 3 和 4。"
+    ],
+    [
+      "EC1 · USB4 Type-C",
+      "EC1 · USB4 Type-C",
+      "USB4 双口控制器的第 1 个 Type-C 端口，单口最高 40 Gb/s，可用集成显卡的 DisplayPort 信号。手册 2-24。"
+    ],
+    [
+      "USB 20 / 21 · Type-A ×2",
+      "USB 20 / 21 · Type-A ×2",
+      "两层红舌 USB 3.2 Gen 2，单口标称 10 Gb/s。手册 2-24，编号 20 和 21。"
+    ],
+    [
+      "EC2 · USB4 Type-C",
+      "EC2 · USB4 Type-C",
+      "USB4 双口控制器的第 2 个 Type-C 端口，单口最高 40 Gb/s，可用集成显卡的 DisplayPort 信号。手册 2-24。"
+    ],
+    [
+      "Intel 2.5G · RJ45",
+      "Intel 2.5G · RJ45",
+      "板载 2.5GbE，八条镀金簧片、卡扣槽与两枚状态灯，支持 10/100/1000/2500 Mb/s。"
+    ],
+    [
+      "USB 19 · Type-A",
+      "USB 19 · Type-A",
+      "网口下方的红舌 Type-A，USB 3.2 Gen 2，最高 10 Gb/s。"
+    ],
+    [
+      "C18 · Type-C",
+      "C18 · Type-C",
+      "网口下层的 Type-C，USB 3.2 Gen 2，最高 10 Gb/s。另两座 EC1 / EC2 支持 USB4。"
+    ],
+    [
+      "中置 / 低音炮 · 3.5 mm",
+      "中置 / 低音炮 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 2-25。"
+    ],
+    [
+      "后置 · 3.5 mm",
+      "后置 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 2-25。"
+    ],
+    [
+      "线路输入 · 3.5 mm",
+      "线路输入 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 2-25。"
+    ],
+    [
+      "前置 / 线路输出 · 3.5 mm",
+      "前置 / 线路输出 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 2-25。"
+    ],
+    [
+      "麦克风 · 3.5 mm",
+      "麦克风 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 2-25。"
+    ],
+    [
+      "光纤 S/PDIF OUT",
+      "光纤 S/PDIF OUT",
+      "方形光纤数字输出，具有铰接式防尘挡片、拨簧和内部发光端。"
+    ],
+    [
+      "E-Key · 无线模块竖插座",
+      "E-Key · 无线模块竖插座",
+      "AX210NGW 的 2230 竖插 M.2 座。按 E-Key 位置 1–23 和 32–75 分两侧建触片，防呆舌在槽内。"
+    ],
+    [
+      "Intel AX210NGW · Wi-Fi 6E",
+      "Intel AX210NGW · Wi-Fi 6E",
+      "手册附录 A-9 标识 AX210NGW。2×2 Wi-Fi 6E 与蓝牙共卡，WLAN 走 PCIe，蓝牙走 USB。具体板上器件布局按 2230 封装拟合。"
+    ],
+    [
+      "AX210 · 基带与射频",
+      "AX210 · 基带与射频",
+      "无线模块内主芯片、射频及外围封装的体积示意。未取得本卡去罩微距和可辨批次。"
+    ],
+    [
+      "无线卡 · 金属屏蔽片",
+      "无线卡 · 金属屏蔽片",
+      "镀镍壳与型号贴纸。可移开查看内部器件。"
+    ],
+    [
+      "Wi-Fi 6E · 双天线端子",
+      "Wi-Fi 6E · 双天线端子",
+      "两座镀金同轴天线接口。螺纹、六角防松块、介质和铜芯分层。"
+    ],
+    [
+      "双路同轴线",
+      "双路同轴线",
+      "连接两处射频插座与天线螺纹头。线长及壳内走向按可容空间估计。"
+    ],
+    [
+      "Wi-Fi 6E · 不锈钢外罩",
+      "Wi-Fi 6E · 不锈钢外罩",
+      "竖插卡的外部屏蔽罩。独立于 I/O 挡板，拆卸后可以观察射频走线与 2230 插座。"
+    ],
+    [
+      "集成 I/O 挡板",
+      "集成 I/O 挡板",
+      "垂直 PCB 左边。按官方正视图校准 22 个主孔和两处 LAN 灯孔。第一、二组红色 USB-A 叠座下方为 EC1、EC2，网口下的 Type-C 为 C18。"
+    ],
+    [
+      "上排 · 整合功率级",
+      "上排 · 整合功率级",
+      "两组各十个器件。Hardwareluxx 记录 16 路核心与 2 路图形均用 SiC850A，另 2 路 SoC 用 ISL99390。近照可核实 SiC850A，逐相归属未公开，部分封装保留空白。"
+    ],
+    [
+      "上排 · 封闭合金电感",
+      "上排 · 封闭合金电感",
+      "按裸板配准的十枚铝灰色方形电感。宽约 6.8 mm，沿端子方向约 11.2 mm。两侧引出片与锡座分色。"
+    ],
+    [
+      "上排 · 滤波电容与取样网络",
+      "上排 · 滤波电容与取样网络",
+      "靠外侧为低矮的 56 字样聚合物封装，旁边是驱动阻容。背面低 ESR 滤波阵列另设分件。"
+    ],
+    [
+      "左排 · 整合功率级",
+      "左排 · 整合功率级",
+      "两组各十个器件。Hardwareluxx 记录 16 路核心与 2 路图形均用 SiC850A，另 2 路 SoC 用 ISL99390。近照可核实 SiC850A，逐相归属未公开，部分封装保留空白。"
+    ],
+    [
+      "左排 · 封闭合金电感",
+      "左排 · 封闭合金电感",
+      "按裸板配准的十枚铝灰色方形电感。宽约 6.8 mm，沿端子方向约 11.2 mm。两侧引出片与锡座分色。"
+    ],
+    [
+      "左排 · 滤波电容与取样网络",
+      "左排 · 滤波电容与取样网络",
+      "靠外侧为低矮的 56 字样聚合物封装，旁边是驱动阻容。背面低 ESR 滤波阵列另设分件。"
+    ],
+    [
+      "VRM · 固态电容",
+      "VRM · 固态电容",
+      "靠 AM5 西侧的七枚黑色圆柱，另有 I/O 侧、内存侧及辅助电源旁的输入和滤波电容。按同款裸板读取高度与横向间距。"
+    ],
+    [
+      "AM5 · 低矮去耦与驱动",
+      "AM5 · 低矮去耦与驱动",
+      "输入输出之间额外的低剖面去耦电容、FET 与贴片阵列。未确认闭环相序。"
+    ],
+    [
+      "DIGI+ ASP2205 · 背面 PWM",
+      "DIGI+ ASP2205 · 背面 PWM",
+      "定位于双 EPS 背后，实物可辨 DIGI+、EPU 及 ASP2205。外侧低矮去耦与取样网络分别建模。"
+    ],
+    [
+      "AMD X670 · PROM21 A · 左",
+      "AMD X670 · PROM21 A · 左",
+      "双芯片组中第 1 颗封装。同板去甲图可核对独立绿基板、倒装裸晶和周围电容。逻辑链路依 X670 级联关系，图中代号按物理左右区分，哪颗是上游未经同版点位图证实。"
+    ],
+    [
+      "PROM21 A · 导热垫",
+      "PROM21 A · 导热垫",
+      "在裸芯与铝甲底部独立接触台之间。垫片厚度按拆解比例预估，不能作为替换规格。"
+    ],
+    [
+      "AMD X670 · PROM21 B · 右",
+      "AMD X670 · PROM21 B · 右",
+      "双芯片组中第 2 颗封装。同板去甲图可核对独立绿基板、倒装裸晶和周围电容。逻辑链路依 X670 级联关系，图中代号按物理左右区分，哪颗是上游未经同版点位图证实。"
+    ],
+    [
+      "PROM21 B · 导热垫",
+      "PROM21 B · 导热垫",
+      "在裸芯与铝甲底部独立接触台之间。垫片厚度按拆解比例预估，不能作为替换规格。"
+    ],
+    [
+      "Intel JHL8540 · 双口 USB4",
+      "Intel JHL8540 · 双口 USB4",
+      "左上 I/O 下的 Intel JHL8540。连接 EC1 / EC2 两个 40 Gb/s Type-C，支持 DP 输出。主机侧 PCIe 3.0 ×4 为控制器规格，板内经过哪颗 PROM21 尚未证实。"
+    ],
+    [
+      "Type-C 管理与时钟",
+      "Type-C 管理与时钟",
+      "双 USB4 端口附近的控制 IC、晶振与配套供电。封装外形可见，功能按位置推定，未填写不清晰的料号。"
+    ],
+    [
+      "Intel I225-V · 2.5GbE",
+      "Intel I225-V · 2.5GbE",
+      "芯片上盖可辨 Intel 与 SLNMH，后置 RJ45 上限 2.5 Gb/s。同款裸板图位于 I/O 南部，靠近无线模块的天线侧。"
+    ],
+    [
+      "PHISON PS7101-51 · 立卡侧",
+      "PHISON PS7101-51 · 立卡侧",
+      "实拍可见的高速信号调理封装。依近照恢复厂牌及型号，不将其视作切换器，具体连接对象及 PCB 内层次序未获公开图纸验证。"
+    ],
+    [
+      "PHISON PS7101-51 · 主槽侧",
+      "PHISON PS7101-51 · 主槽侧",
+      "实拍可见的高速信号调理封装。依近照恢复厂牌及型号，不将其视作切换器，具体连接对象及 PCB 内层次序未获公开图纸验证。"
+    ],
+    [
+      "nuvoton · Super I/O",
+      "nuvoton · Super I/O",
+      "四边鸥翼引脚监控器，位于 PCIEX1 与板载 M.2 之间。nuvoton 厂牌可读，型号后三行未作猜测。"
+    ],
+    [
+      "ASUS TPU · 调校控制器",
+      "ASUS TPU · 调校控制器",
+      "位于两枚 X670 封装之间偏下方。四边鸥翼引脚，TPU 字标根据去甲照校准。"
+    ],
+    [
+      "BIOS · 256 Mb SPI Flash",
+      "BIOS · 256 Mb SPI Flash",
+      "主插槽上方印有 BIOS 标记的八脚封装。256 Mb Flash ROM，支持 USB BIOS FlashBack。批次和供应商未核实。"
+    ],
+    [
+      "时钟发生与参考晶振",
+      "时钟发生与参考晶振",
+      "外部时钟发生器和金属封装参考晶振。按可见外围位置示意，不据此反推超频网络或芯片型号。"
+    ],
+    [
+      "USB-C · 供电与协议控制",
+      "USB-C · 供电与协议控制",
+      "主供电口旁的 PD / QC 前置 Type-C 供电区。六针辅助输入支持最高 60 W，不接为最高 27 W。芯片型号未读出。"
+    ],
+    [
+      "维护与调校 MCU",
+      "维护与调校 MCU",
+      "底部按键侧的小型控制封装及 24 针边缘的维护器件。可见封装与焊盘，芯片身份及信号网络尚待核实。"
+    ],
+    [
+      "RTC 电池座",
+      "RTC 电池座",
+      "M.2 散热盖下的横向 CR2032 纽扣电池。电池仓带正极侧簧、开口和底片。"
+    ],
+    [
+      "CR2032 · 3 V",
+      "CR2032 · 3 V",
+      "纽扣电池在第一块散热甲下方，正极朝上。环压边、绝缘层和同心微纹独立表面，厂牌未读出。"
+    ],
+    [
+      "SupremeFX · 音频电容",
+      "SupremeFX · 音频电容",
+      "八枚金色套管音频电容。按同款去甲照交错排列在编解码器与电池之间，顶部留散热甲空隙。"
+    ],
+    [
+      "SupremeFX ALC4080 · USB 音频编解码",
+      "SupremeFX ALC4080 · USB 音频编解码",
+      "USB 连接的 7.1 声道 ALC4080。官方规格确认型号，金属屏蔽片下的具体封装定位为推定。"
+    ],
+    [
+      "Savitech SV3H712 · 耳机放大",
+      "Savitech SV3H712 · 耳机放大",
+      "官方确认耳放型号，按音频分区可见 QFN 轮廓拟合位置，保留未辨识引脚标记。"
+    ],
+    [
+      "SupremeFX · 独立金属屏蔽罩",
+      "SupremeFX · 独立金属屏蔽罩",
+      "薄壁镀镍罩包围 ALC4080。壳沿弯折固定在音频分区，平顶镭雕 SupremeFX 字样。"
+    ],
+    [
+      "供电 · 两组相变导热垫",
+      "供电 · 两组相变导热垫",
+      "四片独立热垫接触两排功率级与电感。厚度由上下台阶间距拟合，没有依据据此选购替换垫片。"
+    ],
+    [
+      "供电 · 铣削接触台与热管",
+      "供电 · 铣削接触台与热管",
+      "两排功率级之间以弯管联通。底面台阶在 DrMOS 与高电感之间过渡，隐藏段曲率按可用空间估计。"
+    ],
+    [
+      "VRM · 安装柱及隔圈",
+      "VRM · 安装柱及隔圈",
+      "两组铝甲螺柱在 PCB 与厚铝底座间形成支点，背面的十字锁紧螺钉另分。"
+    ],
+    [
+      "VRM · 左侧五槽铣削件",
+      "VRM · 左侧五槽铣削件",
+      "左侧大面积散热体，五组斜向贯穿光槽、靠处理器侧台阶和外缘细筋分开建模。"
+    ],
+    [
+      "VRM · 顶边五道斜槽",
+      "VRM · 顶边五道斜槽",
+      "EPS 右端的散热块延伸到板边外，两个端头、四道窄鳍、铣削槽底以及细亮边组成阶梯。右侧为 CPU_FAN 及机箱固定孔留空。"
+    ],
+    [
+      "Aura · 灯板与侧发光 LED",
+      "Aura · 灯板与侧发光 LED",
+      "在 BACKIO_LED 可见排布和五道灯窗之间拟合光板。上电演示采用由紫到蓝的单区照明，发光单元间距及灯珠总数未经固件资料核实。"
+    ],
+    [
+      "Aura · 磨砂扩散条",
+      "Aura · 磨砂扩散条",
+      "同款开机照可见五根斜切灯窗。底面为连续导光体，表层设置真实发光材质与透光护层，分区仅作效果演示。"
+    ],
+    [
+      "CROSSHAIR · 后窗一体护罩",
+      "CROSSHAIR · 后窗一体护罩",
+      "后窗金属顶盖与电源散热块分离。斜切上角为左上机箱孔让位，侧面回边和立式支撑在 I/O 插口上方。"
+    ],
+    [
+      "CROSSHAIR · 镜面镶嵌",
+      "CROSSHAIR · 镜面镶嵌",
+      "按正视图校准字形和 95 个菱形反射单元。每枚有镜面顶面和暗色底托，反光随角度变化。"
+    ],
+    [
+      "X670 · 双接触台",
+      "X670 · 双接触台",
+      "两处单独的热传导台接触 PROM21 垫片。向左架空音频电容，向右避让前置 USB 19 针和侧向 SATA。"
+    ],
+    [
+      "X670 · 斜槽铝甲",
+      "X670 · 斜槽铝甲",
+      "跨越双芯片的阶梯式黑色铝甲。三道机加工槽与板载 M.2 盖板连续，次级台阶朝主板底边内收。"
+    ],
+    [
+      "GENE · FOR THOSE WHO DARE",
+      "GENE · FOR THOSE WHO DARE",
+      "两层反射面和实物轮廓铭刻。左侧为 GENE 与 ROG 眼，右侧为银色点阵眼。"
+    ],
+    [
+      "散热装甲 · 背面紧固螺钉",
+      "散热装甲 · 背面紧固螺钉",
+      "背部十字槽螺钉按同款后视定位。散热甲卸下时向背面移出，机箱支柱孔始终留空。"
+    ],
+    [
+      "外围调节、时钟与接口 IC",
+      "外围调节、时钟与接口 IC",
+      "按同款正面、裸板和背面封装外形，恢复音频、Type-C、电源、芯片组边缘与后侧的小控制器和电源管。型号及管脚定义不明，位置按附近器件拟合。"
+    ],
+    [
+      "正面 · 细阻容、焊垫和灯珠",
+      "正面 · 细阻容、焊垫和灯珠",
+      "位置参考同款正视图小焊端检测、裸板分组和密集区域，避开机箱固定孔。密集区域保留节距和大致体量，非逐料号 BOM。"
+    ],
+    [
+      "背面 · 供电阻容阵列",
+      "背面 · 供电阻容阵列",
+      "对照背面近照中的宽体低剖面滤波器、MLCC 阵列和取样器件按行配准。器件极性和实际容量不由外观推定。"
+    ],
+    [
+      "背面 · 贴片与焊端",
+      "背面 · 贴片与焊端",
+      "背视原图经七孔单应性配准，按高频焊端簇与已知安装件筛去重复点。微型贴片朝向、焊球与阻容类别按照片估计。"
+    ],
+    [
+      "背面 · 型号及识别区",
+      "背面 · 型号及识别区",
+      "保留横向系列名与无线模块型号、法规丝印外形。序列号、条码和印刷日期因批次差异省略。"
+    ],
+    [
+      "正面 · 板号与接口丝印",
+      "正面 · 板号与接口丝印",
+      "R1.03 与 LGA1718 依官方正视图。插座、排针和超频区域的丝印采用同版字形与 TrueType 矢量字膜。"
+    ],
+    [
+      "阻焊下的表层线纹",
+      "阻焊下的表层线纹",
+      "双面走线微浮雕。以可见过孔带、扇出方向与边缘约束生成示意纹理。精确内层铜线未公开，交互通道另按主板逻辑展示。"
+    ]
+  ],
+  "note": "ASUS ROG CROSSHAIR X670E GENE，microATX 244 × 244 mm。按华硕 R1.03 正视图、E21171 第二版手册及同款拆解照配准。默认展示随附 ROG GEN-Z.2，可单独移除。隐蔽结构、部分 IC 身份及层高为估计。没有同版点位与铜层文件，通道示意不指认未公开的 MUX 或 PROM21 具体末级归属。",
+  "evidence": [
+    [
+      "华硕 ROG CROSSHAIR X670E GENE · E21171 第二版手册",
+      "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf",
+      "第 16 页布局，第 19–43 页各接口、电源和控制键，第 55 页 7 孔，第 61–63 页 GEN-Z.2，第 68 页后窗。"
+    ],
+    [
+      "华硕 · 正面七孔定标，内存、PCIe 与板面排印",
+      "https://dlcdnwebimgs.asus.com/gain/5FB76C32-7A59-4A9A-8BB5-56A1FF3BDC9F",
+      "ROG CROSSHAIR X670E GENE 同款，正面七孔定标，内存、PCIe 与板面排印。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/gallery/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · 左侧 VRM、散热甲接缝和导光",
+      "https://dlcdnwebimgs.asus.com/gain/02D52404-F6AB-466B-9524-FF046321190B",
+      "ROG CROSSHAIR X670E GENE 同款，左侧 VRM、散热甲接缝和导光。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/gallery/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · I/O 后窗正视与端口颜色",
+      "https://dlcdnwebimgs.asus.com/gain/C098F32A-7A11-4C13-9FBB-755C0FCB62E3",
+      "ROG CROSSHAIR X670E GENE 同款，I/O 后窗正视与端口颜色。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/gallery/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · I/O 斜视及 ProCool II 外框",
+      "https://dlcdnwebimgs.asus.com/gain/F7B1D3F7-827E-419F-B958-834502CDAEF7",
+      "ROG CROSSHAIR X670E GENE 同款，I/O 斜视及 ProCool II 外框。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/gallery/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · 散热片、灯窗和 CPU 压框",
+      "https://dlcdnwebimgs.asus.com/gain/C8B1D139-E46D-43B2-A021-276A85139527",
+      "ROG CROSSHAIR X670E GENE 同款，散热片、灯窗和 CPU 压框。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/gallery/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · VRM、M.2 与芯片组散热器层级",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/cooling/heatsink.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，VRM、M.2 与芯片组散热器层级。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · GEN-Z.2 双面盘方向",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/connectivity/rog-gen-z.2.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 双面盘方向。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · 后窗标识与板上接口",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/spec/connectivity.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，后窗标识与板上接口。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · 板载 M.2 导热与锁扣",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/connectivity/m.2-slot.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，板载 M.2 导热与锁扣。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · SupremeFX 板边与电容",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/connectivity/supreme/supreme-pd.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，SupremeFX 板边与电容。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "华硕 · Aura 灯窗",
+      "https://dlcdnwebimgs.asus.com/files/media/9ACDB5EF-642B-4F33-B590-3C4EFC8E2CB2/v1/img/personalize/aura/aura-pd.png",
+      "ROG CROSSHAIR X670E GENE 同款，Aura 灯窗。原文 https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 整板斜视",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/decent_stack_tn/asus_rog_crosshair_x670e_gene_review_002_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，整板斜视。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 正面装甲分段与亮纹",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/zippy_waterloop_6f/asus_rog_crosshair_x670e_gene_review_005_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，正面装甲分段与亮纹。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 热垫覆面与热管",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/sturdy_specs_kp/asus_rog_crosshair_x670e_gene_review_006_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，热垫覆面与热管。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 拆甲供电与插座保护盖",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/best_process_lz/asus_rog_crosshair_x670e_gene_review_007_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，拆甲供电与插座保护盖。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 双内存和 GEN-Z.2 座",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/zippy_analyst_4q/asus_rog_crosshair_x670e_gene_review_008_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，双内存和 GEN-Z.2 座。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 双 PROM21、Nuvoton、TPU 与 PCB 下区",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/golden_theorem_2s/asus_rog_crosshair_x670e_gene_review_009_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，双 PROM21、Nuvoton、TPU 与 PCB 下区。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · SATA、USB 与右置排针",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/cozy_case_ru/asus_rog_crosshair_x670e_gene_review_010_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，SATA、USB 与右置排针。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · I/O 正视",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/steady_foundry_ov/asus_rog_crosshair_x670e_gene_review_011_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，I/O 正视。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 电池、音频隔离线与电容",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/merry_shader_cg/asus_rog_crosshair_x670e_gene_review_012_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，电池、音频隔离线与电容。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · GEN-Z.2 热管侧",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/regal_performance_eb/asus_rog_crosshair_x670e_gene_review_013_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 热管侧。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · GEN-Z.2 标签侧",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/softer_security_ht/asus_rog_crosshair_x670e_gene_review_014_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 标签侧。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · GEN-Z.2 裸卡反面",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/good_modding_8z/asus_rog_crosshair_x670e_gene_review_015_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 裸卡反面。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · GEN-Z.2 裸卡正面",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/devout_blockchain_k5/asus_rog_crosshair_x670e_gene_review_016_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 裸卡正面。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 热管侧导热垫",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/finest_web_jl/asus_rog_crosshair_x670e_gene_review_017_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，热管侧导热垫。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Hardwareluxx · 背甲导热垫",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/handy_frontend_fz/asus_rog_crosshair_x670e_gene_review_018_1920px.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背甲导热垫。原文 https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · 正面全板",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/06.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，正面全板。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · Slot Q-Release 静止",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/07_1.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，Slot Q-Release 静止。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · Slot Q-Release 压下",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/07_2.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，Slot Q-Release 压下。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · M.2 与 PCH 连续斜槽",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/09.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，M.2 与 PCH 连续斜槽。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · M.2 底板与快拆位",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/11.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，M.2 底板与快拆位。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · GEN-Z.2 竖装",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/13.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，GEN-Z.2 竖装。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · PHISON 器件近照，GEN-Z.2 旁",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/13_2.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，PHISON 器件近照，GEN-Z.2 旁。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · PHISON 器件近照，显卡槽旁",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/13_3.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，PHISON 器件近照，显卡槽旁。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · 顶边双电源",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/15.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，顶边双电源。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · 裸板上部含 JHL8540 和功率级",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/16.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，裸板上部含 JHL8540 和功率级。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · SiC850A 刻字",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/17.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，SiC850A 刻字。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · I225-V 近照",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/19.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，I225-V 近照。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · 声卡与板底开关",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/20.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，声卡与板底开关。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · 背面七孔、背板、焊脚和小 IC",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/20_2.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背面七孔、背板、焊脚和小 IC。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · I/O 挡板与音频排列",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/21.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，I/O 挡板与音频排列。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "GECID · JHL8540 近照",
+      "https://ru.gecid.com/data/mboard/202210121200-66644/img/23.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，JHL8540 近照。原文 https://ru.gecid.com/mboard/asus_rog_crosshair_x670e_gene/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 背板及阻容区",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-4.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背板及阻容区。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · Q-Release 拉索与压键",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-10.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，Q-Release 拉索与压键。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · Start、Flex、ReTry 与 Safe Boot",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-13.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，Start、Flex、ReTry 与 Safe Boot。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · PCIe 档位选择",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-14.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，PCIe 档位选择。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 底边排针",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-15.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，底边排针。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · ProbeIt 通孔",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-16.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，ProbeIt 通孔。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 背板减重孔与螺柱",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-20.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背板减重孔与螺柱。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 背面控制线束与贴片",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-21.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背面控制线束与贴片。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 背面 ASP2205 放大",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-23.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背面 ASP2205 放大。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Overclocking · 通电导光窗与层次",
+      "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-28.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，通电导光窗与层次。原文 https://en.overclocking.com/review-rog-crosshair-x670e-gene-from-asus/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Tech Critter · 背面独立交叉验证",
+      "https://www.tech-critter.com/wp-content/uploads/2022/09/ASUS-ROG-CROSSHAIR-X670E-GENE-11.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，背面独立交叉验证。原文 https://www.tech-critter.com/rog-crosshair-x670e-gene-hands-on-overview/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Tech Critter · 正面电源与插座",
+      "https://www.tech-critter.com/wp-content/uploads/2022/09/ASUS-ROG-CROSSHAIR-X670E-GENE-5.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，正面电源与插座。原文 https://www.tech-critter.com/rog-crosshair-x670e-gene-hands-on-overview/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Tech Critter · 下半部装甲和控制",
+      "https://www.tech-critter.com/wp-content/uploads/2022/09/ASUS-ROG-CROSSHAIR-X670E-GENE-6.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，下半部装甲和控制。原文 https://www.tech-critter.com/rog-crosshair-x670e-gene-hands-on-overview/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ],
+    [
+      "Tech Critter · 后置挡板",
+      "https://www.tech-critter.com/wp-content/uploads/2022/09/ASUS-ROG-CROSSHAIR-X670E-GENE-12.jpg",
+      "ROG CROSSHAIR X670E GENE 同款，后置挡板。原文 https://www.tech-critter.com/rog-crosshair-x670e-gene-hands-on-overview/ 。可辨部分用于定标，不用于确认其他样本的批号。"
+    ]
+  ],
+  "keywords": [
+    "ROG CROSSHAIR X670E GENE"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "boardFit": {
+    "width": 244,
+    "height": 244,
+    "thickness": 1.8,
+    "holes": [
+      [
+        33.02,
+        -6.35
+      ],
+      [
+        165.1,
+        -6.35
+      ],
+      [
+        237.49,
+        -6.35
+      ],
+      [
+        10.16,
+        -163.83
+      ],
+      [
+        237.49,
+        -163.83
+      ],
+      [
+        10.16,
+        -209.55
+      ],
+      [
+        165.1,
+        -229.87
+      ]
+    ],
+    "io": {
+      "id": "IO_PLATE",
+      "min": [
+        -4.872,
+        -153.599,
+        -4.29
+      ],
+      "max": [
+        -2.986,
+        5.201,
+        43.55
+      ]
+    },
+    "cpu": {
+      "id": "AM5",
+      "min": [
+        103.54,
+        -117.77,
+        0.04
+      ],
+      "max": [
+        154.54,
+        -65.27,
+        4.81
+      ]
+    },
+    "peg": {
+      "id": "PCIEX16_1",
+      "min": [
+        42.41,
+        -166.514,
+        -3.048
+      ],
+      "max": [
+        131.81,
+        -158.046,
+        11.381
+      ]
+    },
+    "outliers": [
+      {
+        "id": "CPU_BACK",
+        "min": [
+          96.78,
+          -143.82,
+          -5.658
+        ],
+        "max": [
+          161.3,
+          -39.22,
+          2.357
+        ]
+      },
+      {
+        "id": "ATX_PWR",
+        "min": [
+          233.355,
+          -119.13,
+          -3.49
+        ],
+        "max": [
+          244.855,
+          -66.93,
+          12.832
+        ]
+      },
+      {
+        "id": "PD_12V_PWR",
+        "min": [
+          233.355,
+          -134.44,
+          -3.49
+        ],
+        "max": [
+          244.855,
+          -120.04,
+          12.832
+        ]
+      },
+      {
+        "id": "U32G1_1011",
+        "min": [
+          228.538,
+          -194.495,
+          -3.22
+        ],
+        "max": [
+          244.16,
+          -171.085,
+          9.205
+        ]
+      },
+      {
+        "id": "SATA6G_1",
+        "min": [
+          228.818,
+          -212.368,
+          -3.02
+        ],
+        "max": [
+          245.18,
+          -196.212,
+          7.065
+        ]
+      },
+      {
+        "id": "SATA6G_2",
+        "min": [
+          226.398,
+          -212.368,
+          -3.02
+        ],
+        "max": [
+          245.18,
+          -196.212,
+          13.475
+        ]
+      },
+      {
+        "id": "GENZ_CARD",
+        "min": [
+          210.082,
+          -147.5,
+          3.98
+        ],
+        "max": [
+          212.778,
+          -19.35,
+          56.08
+        ]
+      },
+      {
+        "id": "M2_2",
+        "min": [
+          212.235,
+          -140.685,
+          13.94
+        ],
+        "max": [
+          217.72,
+          -132.545,
+          36.54
+        ]
+      },
+      {
+        "id": "GZ_BOSS_1",
+        "min": [
+          212.251,
+          -96.0378,
+          22.8156
+        ],
+        "max": [
+          217.581,
+          -23.3,
+          27.6643
+        ]
+      },
+      {
+        "id": "M2_3",
+        "min": [
+          205.14,
+          -140.685,
+          28.27
+        ],
+        "max": [
+          210.625,
+          -132.545,
+          50.87
+        ]
+      },
+      {
+        "id": "GZ_BOSS_2",
+        "min": [
+          205.279,
+          -96.0378,
+          37.1457
+        ],
+        "max": [
+          210.609,
+          -23.3,
+          41.9943
+        ]
+      },
+      {
+        "id": "GZ_INNER",
+        "min": [
+          209.483,
+          -87.67,
+          22.06
+        ],
+        "max": [
+          213.377,
+          -20.205,
+          52.335
+        ]
+      },
+      {
+        "id": "GZ_PAD_1",
+        "min": [
+          217.684,
+          -130.375,
+          15.535
+        ],
+        "max": [
+          218.786,
+          -31.825,
+          34.945
+        ]
+      },
+      {
+        "id": "GZ_SINK_1",
+        "min": [
+          212.444,
+          -138.74,
+          15.36
+        ],
+        "max": [
+          222.574,
+          -22.66,
+          64.27
+        ]
+      },
+      {
+        "id": "GZ_FIX_1",
+        "min": [
+          212.291,
+          -110.697,
+          43.133
+        ],
+        "max": [
+          221.724,
+          -54.573,
+          48.887
+        ]
+      },
+      {
+        "id": "GZ_PAD_2",
+        "min": [
+          204.074,
+          -130.375,
+          29.865
+        ],
+        "max": [
+          205.176,
+          -31.825,
+          49.275
+        ]
+      },
+      {
+        "id": "GZ_SINK_2",
+        "min": [
+          201.73,
+          -140.36,
+          15.869
+        ],
+        "max": [
+          210.416,
+          -24.12,
+          58.18
+        ]
+      },
+      {
+        "id": "GZ_FIX_2",
+        "min": [
+          202.058,
+          -125.767,
+          23.123
+        ],
+        "max": [
+          210.569,
+          -36.373,
+          55.837
+        ]
+      },
+      {
+        "id": "GZ_COOLER",
+        "min": [
+          205.89,
+          -152.4187,
+          37.4783
+        ],
+        "max": [
+          219.1894,
+          -25.52,
+          69.5558
+        ]
+      },
+      {
+        "id": "ANTENNA",
+        "min": [
+          -10.385,
+          -119.182,
+          5.195
+        ],
+        "max": [
+          0.252,
+          -110.636,
+          35.854
+        ]
+      },
+      {
+        "id": "RF_HOOD",
+        "min": [
+          -3.4289,
+          -120.786,
+          0.184
+        ],
+        "max": [
+          27.5305,
+          -109.032,
+          39.936
+        ]
+      },
+      {
+        "id": "IO_PLATE",
+        "min": [
+          -4.872,
+          -153.599,
+          -4.29
+        ],
+        "max": [
+          -2.986,
+          5.201,
+          43.55
+        ]
+      },
+      {
+        "id": "VRM_W",
+        "min": [
+          45.998,
+          -148.06,
+          9.738
+        ],
+        "max": [
+          79.229,
+          -12.148,
+          36.129
+        ]
+      },
+      {
+        "id": "ROG_COVER",
+        "min": [
+          -3.204,
+          -156.437,
+          27.575
+        ],
+        "max": [
+          45.532,
+          10.226,
+          43.434
+        ]
+      },
+      {
+        "id": "CROSSHAIR",
+        "min": [
+          1.361,
+          -151.4798,
+          43.409
+        ],
+        "max": [
+          40.8349,
+          0.1344,
+          43.592
+        ]
+      },
+      {
+        "id": "COOLER_FIX",
+        "min": [
+          41.932,
+          -228.3632,
+          -3.985
+        ],
+        "max": [
+          225.358,
+          -14.0498,
+          2.021
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "id": "rog-crosshair-x670e-gene",
+    "engine": "glb",
+    "references": [
+      [
+        "华硕 · 规格与 CPU 分档",
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/spec/"
+      ],
+      [
+        "CPU 与最低 BIOS 支持表",
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/helpdesk_qvl_cpu/"
+      ],
+      [
+        "华硕 · 立卡安装注意事项",
+        "https://www.asus.com/me-en/support/faq/1048824/"
+      ],
+      [
+        "Hardwareluxx · 端口来源和立卡双面",
+        "https://www.hardwareluxx.de/index.php/artikel/hardware/mainboards/62910-asus-rog-crosshair-x670e-gene-im-test-das-mini-apex-fuer-den-sockel-am5.html?start=2"
+      ],
+      [
+        "TechPowerUp · X670 级联架构",
+        "https://www.techpowerup.com/295394/amd-zen-4-socket-am5-explained-pcie-lanes-chipsets-connectivity"
+      ],
+      [
+        "Intel · JHL8540 的主机接口",
+        "https://www.intel.com/content/www/us/en/products/sku/193684/intel-jhl8540-thunderbolt-4-controller/specifications.html"
+      ],
+      [
+        "Intel · I225-V",
+        "https://www.intel.com/content/www/us/en/products/sku/184676/intel-ethernet-controller-i225v/specifications.html"
+      ],
+      [
+        "Intel · AX210 系统接口",
+        "https://www.intel.com/content/www/us/en/products/sku/204836/intel-wifi-6e-ax210-gig/specifications.html"
+      ],
+      [
+        "手册 16 · 板面位置",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=16"
+      ],
+      [
+        "手册 18 · AM5 插座",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=18"
+      ],
+      [
+        "手册 19 · DDR5",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=19"
+      ],
+      [
+        "手册 21 · PCIe",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=21"
+      ],
+      [
+        "手册 22 · 风扇与泵",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=22"
+      ],
+      [
+        "手册 23 · 电源",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=23"
+      ],
+      [
+        "手册 24 · 板上 NVMe",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=24"
+      ],
+      [
+        "手册 25 · GEN-Z.2",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=25"
+      ],
+      [
+        "手册 26 · SATA",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=26"
+      ],
+      [
+        "手册 27 · 前面板 USB",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=27"
+      ],
+      [
+        "手册 31 · PCIe 限速",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=31"
+      ],
+      [
+        "手册 36 · 测点",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=36"
+      ],
+      [
+        "手册 55 · 安装孔",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=55"
+      ],
+      [
+        "手册 61 · 显卡快拆",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=61"
+      ],
+      [
+        "手册 62 · 立卡装卸",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=62"
+      ],
+      [
+        "手册 68 · 后窗编号",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=68"
+      ],
+      [
+        "手册 69 · 音频定义",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=69"
+      ],
+      [
+        "手册 87 · AX210NGW",
+        "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=87"
+      ]
+    ],
+    "evidence": [
+      [
+        "华硕 · 正面七孔定标，内存、PCIe 与板面排印",
+        "https://dlcdnwebimgs.asus.com/gain/5FB76C32-7A59-4A9A-8BB5-56A1FF3BDC9F"
+      ],
+      [
+        "华硕 · I/O 后窗正视与端口颜色",
+        "https://dlcdnwebimgs.asus.com/gain/C098F32A-7A11-4C13-9FBB-755C0FCB62E3"
+      ],
+      [
+        "华硕 · 散热片、灯窗和 CPU 压框",
+        "https://dlcdnwebimgs.asus.com/gain/C8B1D139-E46D-43B2-A021-276A85139527"
+      ],
+      [
+        "GECID · 背面七孔、背板、焊脚和小 IC",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/20_2.jpg"
+      ],
+      [
+        "Hardwareluxx · 双 PROM21、Nuvoton、TPU 与 PCB 下区",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/golden_theorem_2s/asus_rog_crosshair_x670e_gene_review_009_1920px.jpg"
+      ],
+      [
+        "Hardwareluxx · GEN-Z.2 裸卡反面",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/good_modding_8z/asus_rog_crosshair_x670e_gene_review_015_1920px.jpg"
+      ],
+      [
+        "Hardwareluxx · GEN-Z.2 裸卡正面",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Feb/devout_blockchain_k5/asus_rog_crosshair_x670e_gene_review_016_1920px.jpg"
+      ],
+      [
+        "GECID · 裸板上部含 JHL8540 和功率级",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/16.jpg"
+      ],
+      [
+        "GECID · SiC850A 刻字",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/17.jpg"
+      ],
+      [
+        "GECID · I225-V 近照",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/19.jpg"
+      ],
+      [
+        "GECID · JHL8540 近照",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/23.jpg"
+      ],
+      [
+        "GECID · PHISON 器件近照，GEN-Z.2 旁",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/13_2.jpg"
+      ],
+      [
+        "GECID · PHISON 器件近照，显卡槽旁",
+        "https://ru.gecid.com/data/mboard/202210121200-66644/img/13_3.jpg"
+      ],
+      [
+        "Overclocking · 背面 ASP2205 放大",
+        "https://overclocking.com/wp-content/medias/2022/09/asus-rog-x670e-crosshair-gene-overclocking-23.jpg"
+      ]
+    ],
+    "targets": {
+      "cpu": "AM5",
+      "pch": "PCH_A",
+      "pch2": "PCH_B",
+      "ram": "DDR5",
+      "peg": "PCIEX16_1",
+      "lower": "PCIEX1",
+      "pcie": "PCIE",
+      "m2all": "M2",
+      "m1": "M2_1",
+      "m2": "M2_2",
+      "m3": "M2_3",
+      "genz": "GENZ_CARD",
+      "sata": "SATA",
+      "usb4": "JHL",
+      "lan": "LAN",
+      "wifi": "WIFI",
+      "wifiSlot": "E_KEY",
+      "antenna": "ANTENNA",
+      "bt": "WIFI",
+      "audio": "AUDIO",
+      "sio": "SIO",
+      "io": "IO_PLATE",
+      "ioBack": "IO_BACK",
+      "back": "CPU_BACK",
+      "mounts": "MOUNTS"
+    },
+    "parts": [
+      {
+        "id": "M2"
+      },
+      {
+        "id": "DDR5"
+      },
+      {
+        "id": "SATA"
+      },
+      {
+        "id": "PCIE"
+      },
+      {
+        "id": "MOUNTS"
+      },
+      {
+        "id": "IO_BACK"
+      },
+      {
+        "id": "USB"
+      },
+      {
+        "id": "PCB"
+      },
+      {
+        "id": "EYELETS"
+      },
+      {
+        "id": "PROBEIT"
+      },
+      {
+        "id": "ISOLATION"
+      },
+      {
+        "id": "AM5"
+      },
+      {
+        "id": "ILM"
+      },
+      {
+        "id": "AM5_CLIP_TOP"
+      },
+      {
+        "id": "AM5_SCREWS_TOP"
+      },
+      {
+        "id": "AM5_CLIP_BOTTOM"
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM"
+      },
+      {
+        "id": "CAP"
+      },
+      {
+        "id": "CPU_BACK"
+      },
+      {
+        "id": "CPU_WINDOW"
+      },
+      {
+        "id": "DIMM_A"
+      },
+      {
+        "id": "DIMM_B"
+      },
+      {
+        "id": "PCIEX16_1"
+      },
+      {
+        "id": "PCIEX1"
+      },
+      {
+        "id": "PEG_LOCK"
+      },
+      {
+        "id": "Q_RELEASE"
+      },
+      {
+        "id": "ATX_12V_1"
+      },
+      {
+        "id": "ATX_12V_2"
+      },
+      {
+        "id": "ATX_PWR"
+      },
+      {
+        "id": "PD_12V_PWR"
+      },
+      {
+        "id": "CPU_FAN"
+      },
+      {
+        "id": "CPU_OPT"
+      },
+      {
+        "id": "AIO_PUMP"
+      },
+      {
+        "id": "FS_FAN1"
+      },
+      {
+        "id": "FS_FAN2"
+      },
+      {
+        "id": "FS_FAN3"
+      },
+      {
+        "id": "CHA_FANP"
+      },
+      {
+        "id": "ADD_GEN2_1"
+      },
+      {
+        "id": "ADD_GEN2_2"
+      },
+      {
+        "id": "RGB_HEADER"
+      },
+      {
+        "id": "U32G2X2_C6"
+      },
+      {
+        "id": "U32G1_1011"
+      },
+      {
+        "id": "SATA6G_1"
+      },
+      {
+        "id": "SATA6G_2"
+      },
+      {
+        "id": "SATA6G_3"
+      },
+      {
+        "id": "SATA6G_4"
+      },
+      {
+        "id": "AAFP"
+      },
+      {
+        "id": "F_PANEL"
+      },
+      {
+        "id": "USB_P8_9"
+      },
+      {
+        "id": "USB_1617"
+      },
+      {
+        "id": "T_SENSOR"
+      },
+      {
+        "id": "LIGHT80"
+      },
+      {
+        "id": "OSC_SENSE"
+      },
+      {
+        "id": "RSVD_2"
+      },
+      {
+        "id": "LN2_MODE"
+      },
+      {
+        "id": "START"
+      },
+      {
+        "id": "FLEXKEY"
+      },
+      {
+        "id": "RETRY_BUTTON"
+      },
+      {
+        "id": "SAFE_BOOT"
+      },
+      {
+        "id": "BCLK_PLUS"
+      },
+      {
+        "id": "BCLK_MINUS"
+      },
+      {
+        "id": "SLOW_MODE"
+      },
+      {
+        "id": "RSVD_1"
+      },
+      {
+        "id": "ALTERATION"
+      },
+      {
+        "id": "Q_CODE"
+      },
+      {
+        "id": "Q_LED"
+      },
+      {
+        "id": "M2_1"
+      },
+      {
+        "id": "M2_BASE"
+      },
+      {
+        "id": "M2_PAD_BOTTOM"
+      },
+      {
+        "id": "M2_BOSS"
+      },
+      {
+        "id": "M2_PAD_TOP"
+      },
+      {
+        "id": "M2_COVER"
+      },
+      {
+        "id": "M2_SCREWS"
+      },
+      {
+        "id": "GENZ_SOCKET"
+      },
+      {
+        "id": "GENZ_CARD"
+      },
+      {
+        "id": "M2_2"
+      },
+      {
+        "id": "GZ_BOSS_1"
+      },
+      {
+        "id": "M2_3"
+      },
+      {
+        "id": "GZ_BOSS_2"
+      },
+      {
+        "id": "GZ_INNER"
+      },
+      {
+        "id": "GZ_PAD_1"
+      },
+      {
+        "id": "GZ_SINK_1"
+      },
+      {
+        "id": "GZ_FIX_1"
+      },
+      {
+        "id": "GZ_PAD_2"
+      },
+      {
+        "id": "GZ_SINK_2"
+      },
+      {
+        "id": "GZ_FIX_2"
+      },
+      {
+        "id": "GZ_COOLER"
+      },
+      {
+        "id": "CLR_CMOS"
+      },
+      {
+        "id": "FLASHBACK"
+      },
+      {
+        "id": "PS2"
+      },
+      {
+        "id": "USB_2223"
+      },
+      {
+        "id": "U32G2_34"
+      },
+      {
+        "id": "USB4_EC1"
+      },
+      {
+        "id": "U32G2_2021"
+      },
+      {
+        "id": "USB4_EC2"
+      },
+      {
+        "id": "RJ45"
+      },
+      {
+        "id": "U32G2_19"
+      },
+      {
+        "id": "U32G2_C18"
+      },
+      {
+        "id": "JACK_CSUB"
+      },
+      {
+        "id": "JACK_REAR"
+      },
+      {
+        "id": "JACK_LINE_IN"
+      },
+      {
+        "id": "JACK_LINE_OUT"
+      },
+      {
+        "id": "JACK_MIC"
+      },
+      {
+        "id": "SPDIF"
+      },
+      {
+        "id": "E_KEY"
+      },
+      {
+        "id": "WIFI"
+      },
+      {
+        "id": "WIFI_SOC"
+      },
+      {
+        "id": "WIFI_SHIELD"
+      },
+      {
+        "id": "ANTENNA"
+      },
+      {
+        "id": "WIFI_RF"
+      },
+      {
+        "id": "RF_HOOD"
+      },
+      {
+        "id": "IO_PLATE"
+      },
+      {
+        "id": "MOS_N"
+      },
+      {
+        "id": "IND_N"
+      },
+      {
+        "id": "V_INPUT_N"
+      },
+      {
+        "id": "MOS_W"
+      },
+      {
+        "id": "IND_W"
+      },
+      {
+        "id": "V_INPUT_W"
+      },
+      {
+        "id": "POLY"
+      },
+      {
+        "id": "V_SOCKET"
+      },
+      {
+        "id": "PWM"
+      },
+      {
+        "id": "PCH_A"
+      },
+      {
+        "id": "PCH_PAD_A"
+      },
+      {
+        "id": "PCH_B"
+      },
+      {
+        "id": "PCH_PAD_B"
+      },
+      {
+        "id": "JHL"
+      },
+      {
+        "id": "TCPC"
+      },
+      {
+        "id": "LAN"
+      },
+      {
+        "id": "RDR_E"
+      },
+      {
+        "id": "RDR_S"
+      },
+      {
+        "id": "SIO"
+      },
+      {
+        "id": "TPU"
+      },
+      {
+        "id": "BIOS"
+      },
+      {
+        "id": "CLOCK"
+      },
+      {
+        "id": "PD"
+      },
+      {
+        "id": "MCU"
+      },
+      {
+        "id": "RTC"
+      },
+      {
+        "id": "CR2032"
+      },
+      {
+        "id": "AUDIO_CAP"
+      },
+      {
+        "id": "AUDIO"
+      },
+      {
+        "id": "AMP"
+      },
+      {
+        "id": "SUPREMEFX"
+      },
+      {
+        "id": "VRM_PAD"
+      },
+      {
+        "id": "VRM_SPINE"
+      },
+      {
+        "id": "VRM_BOSS"
+      },
+      {
+        "id": "VRM_W"
+      },
+      {
+        "id": "VRM_N"
+      },
+      {
+        "id": "AURA_BOARD"
+      },
+      {
+        "id": "AURA_GUIDE"
+      },
+      {
+        "id": "ROG_COVER"
+      },
+      {
+        "id": "CROSSHAIR"
+      },
+      {
+        "id": "X670_BASE"
+      },
+      {
+        "id": "X670_SINK"
+      },
+      {
+        "id": "GENE"
+      },
+      {
+        "id": "COOLER_FIX"
+      },
+      {
+        "id": "SMALL_IC"
+      },
+      {
+        "id": "FRONT_RC"
+      },
+      {
+        "id": "BACK_VRM"
+      },
+      {
+        "id": "BACK_RC"
+      },
+      {
+        "id": "BACK_TEXT"
+      },
+      {
+        "id": "PCB_LEGEND"
+      },
+      {
+        "id": "PCB_ROUTE"
+      }
+    ]
+  }
+}
