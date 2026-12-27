@@ -55,4 +55,12 @@ jobs:
         run: |
           cd release
           sha256sum --check SHA256SUMS
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "PartScope Models $GITHUB_REF_NAME" --notes "每款硬件对应一个 .psmodel 文件。可按需下载，核对 SHA256SUMS 后在本机 PartScope 模型包页面导入。原创模型 CC BY-SA 4.0，第三方署名见包内 credits.json 与 licenses/。" *.psmodel SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "PartScope Models $GITHUB_REF_NAME" --notes-file - *.psmodel SHA256SUMS <<'NOTES'
+          ## Individual model packages
+
+          [Browse models](https://partscope-models.madtom.us/?lang=en). Download the `.psmodel` files you need, compare them with `SHA256SUMS`, then open **Packages** in the [local PartScope app](https://github.com/PartScope/PartScope/releases/latest). Original models use CC BY-SA 4.0. See `credits.json` and `licenses/` in each package for attribution.
+
+          ## 独立模型包
+
+          [浏览模型库](https://partscope-models.madtom.us/zh?lang=zh-CN)。按需下载对应的 `.psmodel`，核对 `SHA256SUMS` 后在[本机 PartScope](https://github.com/PartScope/PartScope/releases/latest) 的「模型包」页面导入。原创模型采用 CC BY-SA 4.0，第三方署名见包内 `credits.json` 与 `licenses/`。
+          NOTES

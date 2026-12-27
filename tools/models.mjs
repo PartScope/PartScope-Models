@@ -13,7 +13,6 @@ import { createHash } from 'node:crypto'
 import { pipeline } from 'node:stream/promises'
 import { modelArchive } from './archive.mjs'
 import { root, readSource, discover, requireThat, pack, unpack, put } from './source.mjs'
-import { build } from './catalog.mjs'
 
 async function bundle(item, target) {
   const { manifest, files } = readSource(item)
@@ -48,6 +47,8 @@ if (command === 'pack') {
     console.log('Verified ' + selected.length + ' public packages.')
   } else if (command === 'build') {
     requireThat(!id, 'Publish a complete index. Use verify for individual models.')
+    // A single-model checkout has no catalog artwork or translation tables.
+    const { build } = await import('./catalog.mjs')
     const dir = mkdtempSync(join(root, '.build-'))
     const dist = join(root, 'dist')
     try {
