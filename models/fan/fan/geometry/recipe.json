@@ -1,0 +1,100 @@
+{
+  "engine": "partscope/recipe@1",
+  "id": "fan",
+  "category": "fan",
+  "inputs": {
+    "kind": "fan",
+    "size": [
+      120,
+      120
+    ],
+    "fan": {
+      "id": "fan",
+      "name": "NF-A12x25 PWM",
+      "brand": "Noctua",
+      "cn": "猫头鹰",
+      "sku": "NF-A12x25 PWM",
+      "shape": "sterrox",
+      "installedDepth": 27,
+      "url": "https://www.noctua.at/en/products/nf-a12x25-pwm/specifications",
+      "evidence": [
+        [
+          "Noctua · 尺寸、电机、PWM 曲线",
+          "https://cdn.noctua.at/media/72046e88/Noctua%20NF-A12x25%20PWM%20Specification.pdf?download=true#page=2",
+          "第 2–4 页给出尺寸、材料、4 极 4 槽单相电机和引脚，第 6 页给出占空比标定点。"
+        ],
+        [
+          "HWCooling · 叶型、导流筋和背架",
+          "https://www.hwcooling.net/en/noctua-nf-a12x25-pwm-the-most-fine-tuned-fan-of-its-kind/"
+        ],
+        [
+          "接头与防振垫 · 微距",
+          "https://tech-legend.com/reviews/noctua-nf-a12x25-pwm/2/"
+        ]
+      ],
+      "count": 9,
+      "hub": 25.78,
+      "tip": 55.32,
+      "wall": 55.82,
+      "operating": 2000,
+      "flow": 60.09,
+      "pressure": 2.34,
+      "noise": "22.6 dB(A)",
+      "radial": 4,
+      "bearing": "SSO2",
+      "rating": "12 V · 0.14 A",
+      "plug": "4-pin PWM",
+      "cable": 200,
+      "sample": "初代 · 棕色",
+      "pads": 1,
+      "motor": "单相 · 4 极 4 槽",
+      "blade": "Sterrox® 九叶",
+      "pad": "双面硅胶防振垫",
+      "arm": "米色支架与背标",
+      "extra": "SSO2 采用后置磁体辅助稳定转轴。切开轴套可看轴芯、金属套筒和后部磁体的相对位置。",
+      "aero": "LCP GF30 叶片吸力面有三道导流筋。尖端和阶梯框内壁留有 0.5 mm 名义间隙。",
+      "shell": "阶梯式进气口",
+      "edge": "环形台阶逐级收口。内壁微结构、两侧法兰和卡扣式角垫各自独立。",
+      "wire": "黑线接地，黄线 12 V，绿线测速，蓝线 PWM。20 cm 为风扇自带线，未接延长线。",
+      "stop": "0–2000 rpm",
+      "note": "120 × 120 × 25 mm 为裸框。装上两面防振垫总厚度为 27 mm。",
+      "curve": [
+        [
+          "停转",
+          0
+        ],
+        [
+          "20%",
+          460
+        ],
+        [
+          "40%",
+          930
+        ],
+        [
+          "60%",
+          1330
+        ],
+        [
+          "80%",
+          1680
+        ],
+        [
+          "100%",
+          2000
+        ]
+      ],
+      "width": 120,
+      "height": 120,
+      "depth": 25,
+      "pitch": 105
+    },
+    "rotorViews": [
+      1,
+      5
+    ],
+    "castingUrl": "pkg:/geometry/casting.json"
+  },
+  "stock": {},
+  "textures": {}
+}

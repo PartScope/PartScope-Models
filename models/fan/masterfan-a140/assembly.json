@@ -1,0 +1,179 @@
+{
+  "name": "MasterFan A140",
+  "info": {
+    "diameter": 140,
+    "thickness": 35.0209,
+    "nominal": 30,
+    "pitch": 124.5,
+    "center": [
+      -14.303,
+      0,
+      -0.4258
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "rotor-shell",
+          "hub-medallion",
+          "steel-cup",
+          "magnet",
+          "balance-compound",
+          "spindle",
+          "shaft-clip"
+        ],
+        "center": [
+          -14.303,
+          0,
+          -0.4258
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1900,
+        "sign": 1
+      }
+    ],
+    "guard": {
+      "ids": [
+        "guard-rings",
+        "guard-stays"
+      ],
+      "depth": 5.0209
+    },
+    "fitHidden": [
+      "through-bolts",
+      "locking-nuts",
+      "braided-lead",
+      "chain-lead",
+      "pwm-plug",
+      "chain-pin"
+    ],
+    "holes": [
+      [
+        47.947,
+        62.25,
+        -0.4258
+      ],
+      [
+        -76.553,
+        62.25,
+        -0.4258
+      ],
+      [
+        -76.553,
+        -62.25,
+        -0.4258
+      ],
+      [
+        47.947,
+        -62.25,
+        -0.4258
+      ]
+    ],
+    "exit": [
+      55.697,
+      24.8,
+      -12.3258
+    ],
+    "power": "4-Pin PWM · 12 V",
+    "spec": "https://www.coolermaster.com/en-us/products/masterfan-a-series.html",
+    "note": "主体 30 mm，进风面护网另高约 5 mm。机箱安装请保留护网空间。出线从进风面右上引出。示意螺栓和线束不参与装机占位。",
+    "exitAxis": [
+      1,
+      0,
+      0
+    ],
+    "exitGrade": "model",
+    "source": "https://www.coolermaster.com/en-us/products/masterfan-a-series.html",
+    "ratedAmps": 0.15,
+    "ampBasis": "rated",
+    "safetyCurrent": 1,
+    "radius": 1.56,
+    "wireLengthNote": "MFZ-P4NA-19NPK-R1。12 V 额定 0.15 A，安全电流 1 A 单列。线束图为示意，主线长度与串接回传待核。"
+  },
+  "finishes": {
+    "version": 1,
+    "default": "aluminium",
+    "options": [
+      {
+        "id": "aluminium",
+        "label": "铝原色",
+        "swatch": "#c7c7c8",
+        "materials": {},
+        "url": "https://store.coolermaster.eu/products/masterfan-a140"
+      },
+      {
+        "id": "gold",
+        "label": "金色",
+        "swatch": "#eac379",
+        "materials": {
+          "a140-blade": {
+            "color": "#eac379",
+            "metalness": 0.91,
+            "roughness": 0.298
+          },
+          "a140-bright": {
+            "color": "#f5dca5",
+            "metalness": 0.98,
+            "roughness": 0.223
+          },
+          "a140-raisedRim": {
+            "color": "#ffedbe",
+            "metalness": 0.88,
+            "roughness": 0.227
+          },
+          "a140-turned": {
+            "color": "#edc779",
+            "metalness": 0.97,
+            "roughness": 0.3
+          },
+          "a140-letters": {
+            "color": "#795225",
+            "metalness": 0.92,
+            "roughness": 0.256
+          },
+          "a140-aluminium": {
+            "color": "#2c2d32",
+            "metalness": 0.74,
+            "roughness": 0.37
+          },
+          "a140-cast": {
+            "color": "#303136",
+            "metalness": 0.69,
+            "roughness": 0.39
+          },
+          "a140-polish": {
+            "color": "#4a4c50",
+            "metalness": 0.87,
+            "roughness": 0.27
+          },
+          "a140-sideMark": {
+            "color": "#606268",
+            "metalness": 0.91,
+            "roughness": 0.26
+          },
+          "a140-sideRim": {
+            "color": "#858387",
+            "metalness": 0.85,
+            "roughness": 0.243
+          }
+        },
+        "preview": true
+      }
+    ]
+  }
+}

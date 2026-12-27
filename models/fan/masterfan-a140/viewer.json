@@ -1,0 +1,4433 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "guard-rings"
+      },
+      {
+        "id": "hub-medallion"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "pad-in-1"
+      },
+      {
+        "id": "pad-in-2"
+      },
+      {
+        "id": "pad-in-3"
+      },
+      {
+        "id": "pad-in-4"
+      },
+      {
+        "id": "pad-out-1"
+      },
+      {
+        "id": "pad-out-2"
+      },
+      {
+        "id": "pad-out-3"
+      },
+      {
+        "id": "pad-out-4"
+      },
+      {
+        "id": "motor-tray"
+      },
+      {
+        "id": "outlet-braces"
+      },
+      {
+        "id": "wire-arm"
+      },
+      {
+        "id": "motor-leads"
+      },
+      {
+        "id": "motor-label"
+      },
+      {
+        "id": "blade-2"
+      },
+      {
+        "id": "blade-3"
+      },
+      {
+        "id": "blade-4"
+      },
+      {
+        "id": "blade-5"
+      },
+      {
+        "id": "blade-6"
+      },
+      {
+        "id": "blade-7"
+      },
+      {
+        "id": "rotor-shell"
+      },
+      {
+        "id": "guard-stays"
+      },
+      {
+        "id": "through-bolts"
+      },
+      {
+        "id": "locking-nuts"
+      },
+      {
+        "id": "steel-cup"
+      },
+      {
+        "id": "magnet"
+      },
+      {
+        "id": "balance-compound"
+      },
+      {
+        "id": "spindle"
+      },
+      {
+        "id": "shaft-clip"
+      },
+      {
+        "id": "bearing-front"
+      },
+      {
+        "id": "balls-front"
+      },
+      {
+        "id": "seal-front"
+      },
+      {
+        "id": "bearing-back"
+      },
+      {
+        "id": "balls-back"
+      },
+      {
+        "id": "seal-back"
+      },
+      {
+        "id": "preload"
+      },
+      {
+        "id": "laminations"
+      },
+      {
+        "id": "bobbin"
+      },
+      {
+        "id": "windings"
+      },
+      {
+        "id": "motor-board"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "hall-sensor"
+      },
+      {
+        "id": "board-components"
+      },
+      {
+        "id": "power-joints"
+      },
+      {
+        "id": "braided-lead"
+      },
+      {
+        "id": "chain-lead"
+      },
+      {
+        "id": "pwm-plug"
+      },
+      {
+        "id": "chain-pin"
+      }
+    ],
+    "shots": {
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "guard-rings": {
+        "main": {
+          "view": "detail",
+          "target": "guard-rings",
+          "frame": [
+            "guard-rings"
+          ],
+          "direction": [
+            -0.44,
+            -0.52,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.2,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "hub-medallion": {
+        "main": {
+          "view": "detail",
+          "target": "hub-medallion",
+          "frame": [
+            "hub-medallion"
+          ],
+          "direction": [
+            -0.25,
+            -0.18,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            -1,
+            0.11,
+            0.27
+          ],
+          "yaw": 0,
+          "fit": 1.22,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "pad-in-1": {
+        "main": {
+          "view": "detail",
+          "target": "pad-in-1",
+          "frame": [
+            "pad-in-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-in-2": {
+        "main": {
+          "view": "detail",
+          "target": "pad-in-2",
+          "frame": [
+            "pad-in-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-in-3": {
+        "main": {
+          "view": "detail",
+          "target": "pad-in-3",
+          "frame": [
+            "pad-in-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-in-4": {
+        "main": {
+          "view": "detail",
+          "target": "pad-in-4",
+          "frame": [
+            "pad-in-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-out-1": {
+        "main": {
+          "view": "detail",
+          "target": "pad-out-1",
+          "frame": [
+            "pad-out-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-out-2": {
+        "main": {
+          "view": "detail",
+          "target": "pad-out-2",
+          "frame": [
+            "pad-out-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-out-3": {
+        "main": {
+          "view": "detail",
+          "target": "pad-out-3",
+          "frame": [
+            "pad-out-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pad-out-4": {
+        "main": {
+          "view": "detail",
+          "target": "pad-out-4",
+          "frame": [
+            "pad-out-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "motor-tray": {
+        "main": {
+          "view": "detail",
+          "target": "motor-tray",
+          "frame": [
+            "motor-tray"
+          ],
+          "direction": [
+            -0.13,
+            -0.21,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.27,
+          "lit": [],
+          "hidden": [
+            "motor-label"
+          ]
+        }
+      },
+      "outlet-braces": {
+        "main": {
+          "view": "detail",
+          "target": "outlet-braces",
+          "frame": [
+            "outlet-braces"
+          ],
+          "direction": [
+            0.03,
+            -0.29,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.24,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "wire-arm": {
+        "main": {
+          "view": "detail",
+          "target": "wire-arm",
+          "frame": [
+            "wire-arm"
+          ],
+          "direction": [
+            0.03,
+            -0.29,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.24,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "motor-leads": {
+        "main": {
+          "view": "detail",
+          "target": "motor-leads",
+          "frame": [
+            "motor-leads"
+          ],
+          "direction": [
+            0.03,
+            -0.29,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.24,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "motor-label": {
+        "main": {
+          "view": "detail",
+          "target": "motor-label",
+          "frame": [
+            "motor-label"
+          ],
+          "direction": [
+            0.03,
+            -0.29,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.24,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "blade-2": {
+        "main": {
+          "view": "detail",
+          "target": "blade-2",
+          "frame": [
+            "blade-2"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "blade-3": {
+        "main": {
+          "view": "detail",
+          "target": "blade-3",
+          "frame": [
+            "blade-3"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "blade-4": {
+        "main": {
+          "view": "detail",
+          "target": "blade-4",
+          "frame": [
+            "blade-4"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "blade-5": {
+        "main": {
+          "view": "detail",
+          "target": "blade-5",
+          "frame": [
+            "blade-5"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "blade-6": {
+        "main": {
+          "view": "detail",
+          "target": "blade-6",
+          "frame": [
+            "blade-6"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "blade-7": {
+        "main": {
+          "view": "detail",
+          "target": "blade-7",
+          "frame": [
+            "blade-7"
+          ],
+          "direction": [
+            -0.41,
+            -0.53,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts"
+          ]
+        }
+      },
+      "rotor-shell": {
+        "main": {
+          "view": "detail",
+          "target": "rotor-shell",
+          "frame": [
+            "rotor-shell"
+          ],
+          "direction": [
+            0.53,
+            -0.48,
+            0.84
+          ],
+          "yaw": 0,
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "through-bolts",
+            "hub-medallion"
+          ]
+        }
+      },
+      "guard-stays": {
+        "main": {
+          "view": "detail",
+          "target": "guard-stays",
+          "frame": [
+            "guard-stays"
+          ],
+          "direction": [
+            -0.44,
+            -0.52,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.2,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "through-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "through-bolts",
+          "frame": [
+            "through-bolts"
+          ],
+          "direction": [
+            0.37,
+            -0.35,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.17,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "locking-nuts": {
+        "main": {
+          "view": "detail",
+          "target": "locking-nuts",
+          "frame": [
+            "locking-nuts"
+          ],
+          "direction": [
+            0.03,
+            -0.29,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.24,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "steel-cup": {
+        "main": {
+          "view": "detail",
+          "target": "steel-cup",
+          "frame": [
+            "steel-cup"
+          ],
+          "direction": [
+            -0.37,
+            -0.55,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "motor-board",
+            "power-joints",
+            "controller",
+            "board-components",
+            "windings",
+            "bobbin",
+            "laminations",
+            "magnet"
+          ]
+        }
+      },
+      "magnet": {
+        "main": {
+          "view": "detail",
+          "target": "magnet",
+          "frame": [
+            "magnet"
+          ],
+          "direction": [
+            -0.17,
+            -0.2,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "motor-board",
+            "power-joints",
+            "controller",
+            "board-components",
+            "windings",
+            "bobbin",
+            "laminations"
+          ]
+        }
+      },
+      "balance-compound": {
+        "main": {
+          "view": "detail",
+          "target": "balance-compound",
+          "frame": [
+            "balance-compound"
+          ],
+          "direction": [
+            -0.17,
+            -0.2,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "motor-board",
+            "power-joints",
+            "controller",
+            "board-components",
+            "windings",
+            "bobbin",
+            "laminations"
+          ]
+        }
+      },
+      "spindle": {
+        "main": {
+          "view": "detail",
+          "target": "spindle",
+          "frame": [
+            "spindle"
+          ],
+          "direction": [
+            0.54,
+            -0.89,
+            0.29
+          ],
+          "yaw": 0,
+          "fit": 1.36,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "shaft-clip",
+            "through-bolts",
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "windings",
+            "bobbin",
+            "laminations",
+            "bearing-back",
+            "balls-back",
+            "seal-back",
+            "bearing-front",
+            "balls-front",
+            "seal-front",
+            "motor-board",
+            "power-joints",
+            "controller",
+            "board-components",
+            "hall-sensor",
+            "preload"
+          ]
+        }
+      },
+      "shaft-clip": {
+        "main": {
+          "view": "detail",
+          "target": "shaft-clip",
+          "frame": [
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.27,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.35,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "spindle",
+            "bearing-back",
+            "balls-back",
+            "seal-back"
+          ]
+        }
+      },
+      "bearing-front": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-front",
+          "frame": [
+            "bearing-front"
+          ],
+          "direction": [
+            0.14,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "seal-front"
+          ]
+        }
+      },
+      "balls-front": {
+        "main": {
+          "view": "detail",
+          "target": "balls-front",
+          "frame": [
+            "balls-front"
+          ],
+          "direction": [
+            0.14,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "seal-front"
+          ]
+        }
+      },
+      "seal-front": {
+        "main": {
+          "view": "detail",
+          "target": "seal-front",
+          "frame": [
+            "seal-front"
+          ],
+          "direction": [
+            0.14,
+            -0.25,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.44,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "bearing-back": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-back",
+          "frame": [
+            "bearing-back"
+          ],
+          "direction": [
+            0.16,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "spindle",
+            "seal-back"
+          ]
+        }
+      },
+      "balls-back": {
+        "main": {
+          "view": "detail",
+          "target": "balls-back",
+          "frame": [
+            "balls-back"
+          ],
+          "direction": [
+            0.16,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "spindle",
+            "seal-back"
+          ]
+        }
+      },
+      "seal-back": {
+        "main": {
+          "view": "detail",
+          "target": "seal-back",
+          "frame": [
+            "seal-back"
+          ],
+          "direction": [
+            0.16,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.44,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "spindle"
+          ]
+        }
+      },
+      "preload": {
+        "main": {
+          "view": "detail",
+          "target": "preload",
+          "frame": [
+            "preload"
+          ],
+          "direction": [
+            0.56,
+            -0.83,
+            -0.32
+          ],
+          "yaw": 169,
+          "fit": 1.35,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads",
+            "bearing-back",
+            "balls-back",
+            "seal-back",
+            "bearing-front",
+            "balls-front",
+            "seal-front",
+            "motor-board",
+            "power-joints",
+            "controller",
+            "board-components",
+            "hall-sensor",
+            "windings",
+            "bobbin",
+            "laminations"
+          ]
+        }
+      },
+      "laminations": {
+        "main": {
+          "view": "detail",
+          "target": "laminations",
+          "frame": [
+            "laminations"
+          ],
+          "direction": [
+            -0.46,
+            -0.39,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "windings"
+          ]
+        }
+      },
+      "bobbin": {
+        "main": {
+          "view": "detail",
+          "target": "bobbin",
+          "frame": [
+            "bobbin"
+          ],
+          "direction": [
+            -0.46,
+            -0.39,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "windings"
+          ]
+        }
+      },
+      "windings": {
+        "main": {
+          "view": "detail",
+          "target": "windings",
+          "frame": [
+            "windings"
+          ],
+          "direction": [
+            -0.36,
+            -0.41,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.34,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "motor-board": {
+        "main": {
+          "view": "detail",
+          "target": "motor-board",
+          "frame": [
+            "motor-board"
+          ],
+          "direction": [
+            0.16,
+            -0.35,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.5,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.09,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads"
+          ]
+        }
+      },
+      "hall-sensor": {
+        "main": {
+          "view": "detail",
+          "target": "hall-sensor",
+          "frame": [
+            "hall-sensor"
+          ],
+          "direction": [
+            -0.11,
+            -0.32,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.6,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts",
+            "windings",
+            "bobbin",
+            "laminations"
+          ]
+        }
+      },
+      "board-components": {
+        "main": {
+          "view": "detail",
+          "target": "board-components",
+          "frame": [
+            "board-components"
+          ],
+          "direction": [
+            0.09,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads"
+          ]
+        }
+      },
+      "power-joints": {
+        "main": {
+          "view": "detail",
+          "target": "power-joints",
+          "frame": [
+            "power-joints"
+          ],
+          "direction": [
+            0.09,
+            -0.24,
+            -1
+          ],
+          "yaw": 169,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": [
+            "motor-tray",
+            "motor-label",
+            "shaft-clip",
+            "outlet-braces",
+            "wire-arm",
+            "motor-leads"
+          ]
+        }
+      },
+      "braided-lead": {
+        "main": {
+          "view": "detail",
+          "target": "braided-lead",
+          "frame": [
+            "braided-lead"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "chain-lead": {
+        "main": {
+          "view": "detail",
+          "target": "chain-lead",
+          "frame": [
+            "chain-lead"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "guard-rings",
+            "guard-stays",
+            "impeller",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "rotor-shell",
+            "hub-medallion",
+            "steel-cup",
+            "magnet",
+            "balance-compound",
+            "spindle",
+            "shaft-clip",
+            "through-bolts"
+          ]
+        }
+      },
+      "pwm-plug": {
+        "main": {
+          "view": "detail",
+          "target": "pwm-plug",
+          "frame": [
+            "pwm-plug"
+          ],
+          "direction": [
+            0.27,
+            -1,
+            0.32
+          ],
+          "yaw": 0,
+          "fit": 1.45,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "chain-pin": {
+        "main": {
+          "view": "detail",
+          "target": "chain-pin",
+          "frame": [
+            "chain-pin"
+          ],
+          "direction": [
+            0.42,
+            1,
+            0.42
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": [],
+          "hidden": []
+        }
+      }
+    },
+    "pick": {
+      "impeller": "impeller",
+      "guard-rings": "guard-rings",
+      "hub-medallion": "hub-medallion",
+      "fan-frame": "fan-frame",
+      "pad-in-1": "pad-in-1",
+      "pad-in-2": "pad-in-2",
+      "pad-in-3": "pad-in-3",
+      "pad-in-4": "pad-in-4",
+      "pad-out-1": "pad-out-1",
+      "pad-out-2": "pad-out-2",
+      "pad-out-3": "pad-out-3",
+      "pad-out-4": "pad-out-4",
+      "motor-tray": "motor-tray",
+      "outlet-braces": "outlet-braces",
+      "wire-arm": "wire-arm",
+      "motor-leads": "motor-leads",
+      "motor-label": "motor-label",
+      "blade-2": "blade-2",
+      "blade-3": "blade-3",
+      "blade-4": "blade-4",
+      "blade-5": "blade-5",
+      "blade-6": "blade-6",
+      "blade-7": "blade-7",
+      "rotor-shell": "rotor-shell",
+      "guard-stays": "guard-stays",
+      "through-bolts": "through-bolts",
+      "locking-nuts": "locking-nuts",
+      "steel-cup": "steel-cup",
+      "magnet": "magnet",
+      "balance-compound": "balance-compound",
+      "spindle": "spindle",
+      "shaft-clip": "shaft-clip",
+      "bearing-front": "bearing-front",
+      "balls-front": "balls-front",
+      "seal-front": "seal-front",
+      "bearing-back": "bearing-back",
+      "balls-back": "balls-back",
+      "seal-back": "seal-back",
+      "preload": "preload",
+      "laminations": "laminations",
+      "bobbin": "bobbin",
+      "windings": "windings",
+      "motor-board": "motor-board",
+      "controller": "controller",
+      "hall-sensor": "hall-sensor",
+      "board-components": "board-components",
+      "power-joints": "power-joints",
+      "braided-lead": "braided-lead",
+      "chain-lead": "chain-lead",
+      "pwm-plug": "pwm-plug",
+      "chain-pin": "chain-pin"
+    },
+    "markers": [
+      {
+        "part": "impeller",
+        "owner": "impeller",
+        "origin": [
+          60.39284,
+          22.97126,
+          7.72764
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "guard-rings",
+        "owner": "guard-rings",
+        "origin": [
+          110.13845,
+          41.89475,
+          17.5942
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "hub-medallion",
+        "owner": "hub-medallion",
+        "origin": [
+          79.00863,
+          84.41682,
+          12.5742
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "bearing-front",
+        "owner": "bearing-front",
+        "origin": [
+          73.58,
+          70,
+          8.6832
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "laminations",
+        "owner": "laminations",
+        "origin": [
+          82.27597,
+          83.16437,
+          3.3642
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "windings",
+        "owner": "windings",
+        "origin": [
+          61.13402,
+          60.4924,
+          4.5842
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "motor-board",
+        "owner": "motor-board",
+        "origin": [
+          48.92511,
+          73.71607,
+          -8.1258
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.58,
+          0.23,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.12,
+          -0.12,
+          -1
+        ],
+        "yaw": 176
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          -0.21,
+          -0.26,
+          1
+        ],
+        "hidden": [
+          "guard-rings",
+          "guard-stays",
+          "impeller",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "rotor-shell",
+          "hub-medallion",
+          "steel-cup",
+          "magnet",
+          "balance-compound",
+          "spindle",
+          "shaft-clip",
+          "through-bolts"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.97,
+          -0.64,
+          0.49
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "铝合金曲面叶片 · 1/7",
+      "name": "铝合金曲面叶片 · 1/7",
+      "subtitle": "铝合金曲面叶片 · 1/7",
+      "title": "铝合金曲面叶片 · 1/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "guard-rings",
+      "part": "guard-rings",
+      "label": "七圈钢丝防护网",
+      "name": "七圈钢丝防护网",
+      "subtitle": "七圈钢丝防护网",
+      "title": "七圈钢丝防护网",
+      "description": "按原厂图库 006 的七道黑色钢圈与四处折返撑丝重建。进风侧网架高出约 5 mm。模型拆罩功能仅供观察，实装按厂家要求安装护网。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "hub-medallion",
+      "part": "hub-medallion",
+      "label": "暗银轴盖与双层厂标",
+      "name": "暗银轴盖与双层厂标",
+      "subtitle": "暗银轴盖与双层厂标",
+      "title": "暗银轴盖与双层厂标",
+      "description": "同心车纹底面与高反射轮廓分层。品牌标志按官网矢量轮廓重建，深色字身与亮边框各自倒圆。与叶轮同轴旋转。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "喷砂铝框、四角柱与侧壁厂标",
+      "name": "喷砂铝框、四角柱与侧壁厂标",
+      "subtitle": "喷砂铝框、四角柱与侧壁厂标",
+      "title": "喷砂铝框、四角柱与侧壁厂标",
+      "description": "原厂 A140 正侧视图显示上下法兰、四角柱及内收的风道。主体标称 140 × 140 × 30 mm，四孔按正视图配准为 124.5 mm 方阵。内径与导线缺口深度推定。两个侧面随筒壁弧度铸出厂标。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "pad-in-1",
+      "part": "pad-in-1",
+      "label": "进风侧 · 右上角垫",
+      "name": "进风侧 · 右上角垫",
+      "subtitle": "进风侧 · 右上角垫",
+      "title": "进风侧 · 右上角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-in-2",
+      "part": "pad-in-2",
+      "label": "进风侧 · 左上角垫",
+      "name": "进风侧 · 左上角垫",
+      "subtitle": "进风侧 · 左上角垫",
+      "title": "进风侧 · 左上角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-in-3",
+      "part": "pad-in-3",
+      "label": "进风侧 · 左下角垫",
+      "name": "进风侧 · 左下角垫",
+      "subtitle": "进风侧 · 左下角垫",
+      "title": "进风侧 · 左下角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-in-4",
+      "part": "pad-in-4",
+      "label": "进风侧 · 右下角垫",
+      "name": "进风侧 · 右下角垫",
+      "subtitle": "进风侧 · 右下角垫",
+      "title": "进风侧 · 右下角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-out-1",
+      "part": "pad-out-1",
+      "label": "出风侧 · 右上角垫",
+      "name": "出风侧 · 右上角垫",
+      "subtitle": "出风侧 · 右上角垫",
+      "title": "出风侧 · 右上角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-out-2",
+      "part": "pad-out-2",
+      "label": "出风侧 · 左上角垫",
+      "name": "出风侧 · 左上角垫",
+      "subtitle": "出风侧 · 左上角垫",
+      "title": "出风侧 · 左上角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-out-3",
+      "part": "pad-out-3",
+      "label": "出风侧 · 左下角垫",
+      "name": "出风侧 · 左下角垫",
+      "subtitle": "出风侧 · 左下角垫",
+      "title": "出风侧 · 左下角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "pad-out-4",
+      "part": "pad-out-4",
+      "label": "出风侧 · 右下角垫",
+      "name": "出风侧 · 右下角垫",
+      "subtitle": "出风侧 · 右下角垫",
+      "title": "出风侧 · 右下角垫",
+      "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "motor-tray",
+      "part": "motor-tray",
+      "label": "铝合金后托盘与轴承座",
+      "name": "铝合金后托盘与轴承座",
+      "subtitle": "铝合金后托盘与轴承座",
+      "title": "铝合金后托盘与轴承座",
+      "description": "中央托盘与四根窄弯臂和一根宽线托连成一体。托盘外形参照 A140 FC，内侧槽深和轴承座形状由 A 系列分解图推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "base"
+    },
+    {
+      "id": "outlet-braces",
+      "part": "outlet-braces",
+      "label": "出风侧四根弧形支臂",
+      "name": "出风侧四根弧形支臂",
+      "subtitle": "出风侧四根弧形支臂",
+      "title": "出风侧四根弧形支臂",
+      "description": "A140 正面叶隙及 A140 FC 出风侧均能看见弯曲支臂。按背面照片四个重复扇区拟合窄臂中心与渐变宽度，翼形截面为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "wire-arm",
+      "part": "wire-arm",
+      "label": "右上走线臂和压线卡",
+      "name": "右上走线臂和压线卡",
+      "subtitle": "右上走线臂和压线卡",
+      "title": "右上走线臂和压线卡",
+      "description": "在进风面右上方，宽支臂提供向出风侧敞开的线槽。根据标准版原厂图缺口及同尺寸 FC 背面重建两处压线卡。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "motor-leads",
+      "part": "motor-leads",
+      "label": "出风面四根绝缘芯线",
+      "name": "出风面四根绝缘芯线",
+      "subtitle": "出风面四根绝缘芯线",
+      "title": "出风面四根绝缘芯线",
+      "description": "四芯经铜焊端接入驱动板，沿双卡扣线槽向右侧穿出。实际线序和内部接点未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "motor-label",
+      "part": "motor-label",
+      "label": "背面型号铭牌",
+      "name": "背面型号铭牌",
+      "subtitle": "背面型号铭牌",
+      "title": "背面型号铭牌",
+      "description": "A140 FC 实物后标使用 MasterFan A140。按共同型号、厂标和黑底蓝紫色带重排。标准版的标签电气行、认证标志与批次未核实，保留空白。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "blade-2",
+      "part": "blade-2",
+      "label": "铝合金曲面叶片 · 2/7",
+      "name": "铝合金曲面叶片 · 2/7",
+      "subtitle": "铝合金曲面叶片 · 2/7",
+      "title": "铝合金曲面叶片 · 2/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-3",
+      "part": "blade-3",
+      "label": "铝合金曲面叶片 · 3/7",
+      "name": "铝合金曲面叶片 · 3/7",
+      "subtitle": "铝合金曲面叶片 · 3/7",
+      "title": "铝合金曲面叶片 · 3/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-4",
+      "part": "blade-4",
+      "label": "铝合金曲面叶片 · 4/7",
+      "name": "铝合金曲面叶片 · 4/7",
+      "subtitle": "铝合金曲面叶片 · 4/7",
+      "title": "铝合金曲面叶片 · 4/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-5",
+      "part": "blade-5",
+      "label": "铝合金曲面叶片 · 5/7",
+      "name": "铝合金曲面叶片 · 5/7",
+      "subtitle": "铝合金曲面叶片 · 5/7",
+      "title": "铝合金曲面叶片 · 5/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-6",
+      "part": "blade-6",
+      "label": "铝合金曲面叶片 · 6/7",
+      "name": "铝合金曲面叶片 · 6/7",
+      "subtitle": "铝合金曲面叶片 · 6/7",
+      "title": "铝合金曲面叶片 · 6/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-7",
+      "part": "blade-7",
+      "label": "铝合金曲面叶片 · 7/7",
+      "name": "铝合金曲面叶片 · 7/7",
+      "subtitle": "铝合金曲面叶片 · 7/7",
+      "title": "铝合金曲面叶片 · 7/7",
+      "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "rotor-shell",
+      "part": "rotor-shell",
+      "label": "一体铝轮毂与转杯",
+      "name": "一体铝轮毂与转杯",
+      "subtitle": "一体铝轮毂与转杯",
+      "title": "一体铝轮毂与转杯",
+      "description": "前视图轮毂外径约 52 mm，亮切边沿轴盖外缘收口。叶根嵌入轮毂。内缘台阶、杯壁和配合深度按外转子结构推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "guard-stays",
+      "part": "guard-stays",
+      "label": "四道折弯撑丝与 U 形螺钉耳",
+      "name": "四道折弯撑丝与 U 形螺钉耳",
+      "subtitle": "四道折弯撑丝与 U 形螺钉耳",
+      "title": "四道折弯撑丝与 U 形螺钉耳",
+      "description": "由角孔引出的双线在最外一圈向轴心抬高，单线延伸到内圈。原厂 004 和 008 侧视对照用于检查高度和压持位置。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "through-bolts",
+      "part": "through-bolts",
+      "label": "四枚长穿心螺钉",
+      "name": "四枚长穿心螺钉",
+      "subtitle": "四枚长穿心螺钉",
+      "title": "四枚长穿心螺钉",
+      "description": "按同尺寸 FC 附件图的长螺钉示意夹装关系。四个长杆越过护网耳与孔柱。螺纹、真实长度和头型未获同版机械图。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "locking-nuts",
+      "part": "locking-nuts",
+      "label": "四枚出风侧方螺母",
+      "name": "四枚出风侧方螺母",
+      "subtitle": "四枚出风侧方螺母",
+      "title": "四枚出风侧方螺母",
+      "description": "按同系列附件图示意方螺母。装机连接冷排时由冷排长螺钉接替，实际螺纹须按散热器确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "steel-cup",
+      "part": "steel-cup",
+      "label": "外转子导磁钢杯",
+      "name": "外转子导磁钢杯",
+      "subtitle": "外转子导磁钢杯",
+      "title": "外转子导磁钢杯",
+      "description": "依据外转子电机的回磁路径推定薄钢杯，套在铝轮毂内壁与磁环之间。杯口厚度、冲压台阶和压配量并无A140 实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "magnet",
+      "part": "magnet",
+      "label": "环形永磁转子",
+      "name": "环形永磁转子",
+      "subtitle": "环形永磁转子",
+      "title": "环形永磁转子",
+      "description": "永磁环随轮毂旋转，和定子齿顶形成环状气隙。磁极数与具体材料未核实，模型不画虚构分极线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "balance-compound",
+      "part": "balance-compound",
+      "label": "磁环下沿平衡胶示意",
+      "name": "磁环下沿平衡胶示意",
+      "subtitle": "磁环下沿平衡胶示意",
+      "title": "磁环下沿平衡胶示意",
+      "description": "高速外转子需要控制不平衡量，按常见配平方式标出内缘胶点。未取得同版配平工艺、角位置或质量数据。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "spindle",
+      "part": "spindle",
+      "label": "不锈钢主轴与压配头",
+      "name": "不锈钢主轴与压配头",
+      "subtitle": "不锈钢主轴与压配头",
+      "title": "不锈钢主轴与压配头",
+      "description": "主轴贯穿两组滚动轴承并随转子转动。轴径约 4 mm、轴肩和尾槽均为结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "shaft-clip",
+      "part": "shaft-clip",
+      "label": "主轴止退卡簧",
+      "name": "主轴止退卡簧",
+      "subtitle": "主轴止退卡簧",
+      "title": "主轴止退卡簧",
+      "description": "根据双滚珠轴系的轴向定位需求推定尾槽卡簧，拆解时沿出风侧取下。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "bearing-front",
+      "part": "bearing-front",
+      "label": "进风侧滚珠轴承 · 套圈",
+      "name": "进风侧滚珠轴承 · 套圈",
+      "subtitle": "进风侧滚珠轴承 · 套圈",
+      "title": "进风侧滚珠轴承 · 套圈",
+      "description": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "balls-front",
+      "part": "balls-front",
+      "label": "进风侧滚珠与保持架",
+      "name": "进风侧滚珠与保持架",
+      "subtitle": "进风侧滚珠与保持架",
+      "title": "进风侧滚珠与保持架",
+      "description": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "seal-front",
+      "part": "seal-front",
+      "label": "进风侧轴承防尘盖",
+      "name": "进风侧轴承防尘盖",
+      "subtitle": "进风侧轴承防尘盖",
+      "title": "进风侧轴承防尘盖",
+      "description": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "bearing-back",
+      "part": "bearing-back",
+      "label": "出风侧滚珠轴承 · 套圈",
+      "name": "出风侧滚珠轴承 · 套圈",
+      "subtitle": "出风侧滚珠轴承 · 套圈",
+      "title": "出风侧滚珠轴承 · 套圈",
+      "description": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "balls-back",
+      "part": "balls-back",
+      "label": "出风侧滚珠与保持架",
+      "name": "出风侧滚珠与保持架",
+      "subtitle": "出风侧滚珠与保持架",
+      "title": "出风侧滚珠与保持架",
+      "description": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "seal-back",
+      "part": "seal-back",
+      "label": "出风侧轴承防尘盖",
+      "name": "出风侧轴承防尘盖",
+      "subtitle": "出风侧轴承防尘盖",
+      "title": "出风侧轴承防尘盖",
+      "description": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "preload",
+      "part": "preload",
+      "label": "后轴承预压弹簧",
+      "name": "后轴承预压弹簧",
+      "subtitle": "后轴承预压弹簧",
+      "title": "后轴承预压弹簧",
+      "description": "参考同类双滚珠电机的弹簧位置。通过压缩保持轴向预紧，簧径、圈数与弹性常数未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "laminations",
+      "part": "laminations",
+      "label": "六齿叠片定子",
+      "name": "六齿叠片定子",
+      "subtitle": "六齿叠片定子",
+      "title": "六齿叠片定子",
+      "description": "厂商评测指南第 12 页示意六个绕线齿。模型按三相六槽组织齿靴、齿轭和独立薄片。A140 量产的叠片厚度与磁极数未证实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "bobbin",
+      "part": "bobbin",
+      "label": "绝缘骨架与绕线挡肩",
+      "name": "绝缘骨架与绕线挡肩",
+      "subtitle": "绝缘骨架与绕线挡肩",
+      "title": "绝缘骨架与绕线挡肩",
+      "description": "在铁芯和漆包线间设置上下绝缘骨架与挡肩，避免绕组与叠片锐边直接接触。按同类无刷电机推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "windings",
+      "part": "windings",
+      "label": "六组铜漆包线绕组",
+      "name": "六组铜漆包线绕组",
+      "subtitle": "六组铜漆包线绕组",
+      "title": "六组铜漆包线绕组",
+      "description": "依原厂示意图的六束绕组，按三相分组建模。每个绕组用三层连续螺旋绕过齿部，线径、匝数及端头跨接为示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "motor-board",
+      "part": "motor-board",
+      "label": "环形驱动板与焊盘",
+      "name": "环形驱动板与焊盘",
+      "subtitle": "环形驱动板与焊盘",
+      "title": "环形驱动板与焊盘",
+      "description": "评测指南第 12 页展示小型驱动板。驱动器朝向按同系列样本推定。按此构建带镀孔、绕组焊盘、引线和阻焊层的环板。走线为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "三相无刷驱动 IC 示意",
+      "name": "三相无刷驱动 IC 示意",
+      "subtitle": "三相无刷驱动 IC 示意",
+      "title": "三相无刷驱动 IC 示意",
+      "description": "驱动元件藏在后托盘内，未见标准版裸板照片。复用库中 5 mm QFN-32 表达换相、功率驱动与转速控制，实际芯片、封装和脚位均未确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "hall-sensor",
+      "part": "hall-sensor",
+      "label": "转子位置检测示意",
+      "name": "转子位置检测示意",
+      "subtitle": "转子位置检测示意",
+      "title": "转子位置检测示意",
+      "description": "在磁环下方布置三引脚霍尔元件，说明一种常用的位置检测方式。实际量产方案也可能集成检测或采用无感换相。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "board-components",
+      "part": "board-components",
+      "label": "滤波和信号调理元件",
+      "name": "滤波和信号调理元件",
+      "subtitle": "滤波和信号调理元件",
+      "title": "滤波和信号调理元件",
+      "description": "驱动器周围的去耦电容、电阻、焊锡与测试焊盘示意。数量和器件参数未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "power-joints",
+      "part": "power-joints",
+      "label": "四线焊端与引线焊锡",
+      "name": "四线焊端与引线焊锡",
+      "subtitle": "四线焊端与引线焊锡",
+      "title": "四线焊端与引线焊锡",
+      "description": "与电机线束对应的四处焊接端。焊盘和线序位置依据支臂出口作示意。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "braided-lead",
+      "part": "braided-lead",
+      "label": "PWM 编织主线",
+      "name": "PWM 编织主线",
+      "subtitle": "PWM 编织主线",
+      "title": "PWM 编织主线",
+      "description": "按同尺寸 FC 实拍的黑色编织套、端头热缩管和四芯线重建。主线弧长参考同系约 100 mm，标准版长度和弯折半径未核实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "chain-lead",
+      "part": "chain-lead",
+      "label": "串联回线与分支",
+      "name": "串联回线与分支",
+      "subtitle": "串联回线与分支",
+      "title": "串联回线与分支",
+      "description": "同系实物可见第二段编织线。以三芯分支示意相邻风扇的供电和 PWM 控制，未核实本版测速端走线。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "pwm-plug",
+      "part": "pwm-plug",
+      "label": "PWM 4 针主板母头",
+      "name": "PWM 4 针主板母头",
+      "subtitle": "PWM 4 针主板母头",
+      "title": "PWM 4 针主板母头",
+      "description": "四个独立簧片与塑料防呆筋，复用 2.54 mm 节距线端母座。电源、地、转速反馈和 PWM 共用此线束。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "chain-pin",
+      "part": "chain-pin",
+      "label": "PWM 串联端子与防呆护套",
+      "name": "PWM 串联端子与防呆护套",
+      "subtitle": "PWM 串联端子与防呆护套",
+      "title": "PWM 串联端子与防呆护套",
+      "description": "参照同尺寸 FC 的串接头造型。四位中测速位留空示意避免多路并联，实际线序和内部走线未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    }
+  ],
+  "data": {
+    "id": "masterfan-a140",
+    "hash": "v-5e581ea81f6c4e",
+    "assetId": "v-5e581ea81f6c4e",
+    "dimensions": {
+      "width": 168.606,
+      "height": 140,
+      "depth": 39.19029
+    },
+    "triangles": 988512,
+    "components": [
+      {
+        "id": "impeller",
+        "label": "铝合金曲面叶片 · 1/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          57.75935,
+          31.60396,
+          1.13899
+        ],
+        "size": [
+          67.01808,
+          47.41784,
+          19.23398
+        ]
+      },
+      {
+        "id": "guard-rings",
+        "label": "七圈钢丝防护网",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "按原厂图库 006 的七道黑色钢圈与四处折返撑丝重建。进风侧网架高出约 5 mm。模型拆罩功能仅供观察，实装按厂家要求安装护网。",
+        "explode": [
+          0,
+          0,
+          147
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          70,
+          70,
+          17.4842
+        ],
+        "size": [
+          127.50199,
+          127.48717,
+          1.502
+        ]
+      },
+      {
+        "id": "hub-medallion",
+        "label": "暗银轴盖与双层厂标",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "同心车纹底面与高反射轮廓分层。品牌标志按官网矢量轮廓重建，深色字身与亮边框各自倒圆。与叶轮同轴旋转。",
+        "explode": [
+          0,
+          0,
+          118
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          70,
+          70,
+          12.3337
+        ],
+        "size": [
+          42.354,
+          42.354,
+          0.719
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "label": "喷砂铝框、四角柱与侧壁厂标",
+        "kind": "base",
+        "grade": "observed",
+        "detail": "原厂 A140 正侧视图显示上下法兰、四角柱及内收的风道。主体标称 140 × 140 × 30 mm，四孔按正视图配准为 124.5 mm 方阵。内径与导线缺口深度推定。两个侧面随筒壁弧度铸出厂标。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          70,
+          70,
+          -0.4258
+        ],
+        "size": [
+          140,
+          140,
+          29.642
+        ]
+      },
+      {
+        "id": "pad-in-1",
+        "label": "进风侧 · 右上角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          10.27125,
+          10.27125,
+          22
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          120.34799,
+          19.65201,
+          14.3052
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-in-2",
+        "label": "进风侧 · 左上角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          -10.271249999999998,
+          10.271250000000002,
+          22
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          19.65201,
+          19.65201,
+          14.3052
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-in-3",
+        "label": "进风侧 · 左下角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          -10.271250000000002,
+          -10.271249999999998,
+          22
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          19.65201,
+          120.34799,
+          14.3052
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-in-4",
+        "label": "进风侧 · 右下角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          10.271249999999998,
+          -10.271250000000002,
+          22
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          120.34799,
+          120.34799,
+          14.3052
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-out-1",
+        "label": "出风侧 · 右上角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          10.27125,
+          10.27125,
+          -23
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          120.34799,
+          19.65201,
+          -15.1568
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-out-2",
+        "label": "出风侧 · 左上角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          -10.271249999999998,
+          10.271250000000002,
+          -23
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          19.65201,
+          19.65201,
+          -15.1568
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-out-3",
+        "label": "出风侧 · 左下角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          -10.271250000000002,
+          -10.271249999999998,
+          -23
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          19.65201,
+          120.34799,
+          -15.1568
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "pad-out-4",
+        "label": "出风侧 · 右下角垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "explode": [
+          10.271249999999998,
+          -10.271250000000002,
+          -23
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          120.34799,
+          120.34799,
+          -15.1568
+        ],
+        "size": [
+          35.14402,
+          35.14402,
+          0.538
+        ]
+      },
+      {
+        "id": "motor-tray",
+        "label": "铝合金后托盘与轴承座",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "中央托盘与四根窄弯臂和一根宽线托连成一体。托盘外形参照 A140 FC，内侧槽深和轴承座形状由 A 系列分解图推定。",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -2.9558
+        ],
+        "size": [
+          51.84004,
+          51.84004,
+          23.84
+        ]
+      },
+      {
+        "id": "outlet-braces",
+        "label": "出风侧四根弧形支臂",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "A140 正面叶隙及 A140 FC 出风侧均能看见弯曲支臂。按背面照片四个重复扇区拟合窄臂中心与渐变宽度，翼形截面为推定。",
+        "explode": [
+          0,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          63.84575,
+          69.22602,
+          -12.5843
+        ],
+        "size": [
+          125.35146,
+          133.33437,
+          4.623
+        ]
+      },
+      {
+        "id": "wire-arm",
+        "label": "右上走线臂和压线卡",
+        "kind": "guard",
+        "grade": "inferred",
+        "detail": "在进风面右上方，宽支臂提供向出风侧敞开的线槽。根据标准版原厂图缺口及同尺寸 FC 背面重建两处压线卡。",
+        "explode": [
+          0,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          110.76174,
+          49.90177,
+          -12.6083
+        ],
+        "size": [
+          45.0755,
+          21.62525,
+          4.565
+        ]
+      },
+      {
+        "id": "motor-leads",
+        "label": "出风面四根绝缘芯线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "四芯经铜焊端接入驱动板，沿双卡扣线槽向右侧穿出。实际线序和内部接点未知。",
+        "explode": [
+          0,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          112.77663,
+          51.15712,
+          -11.78196
+        ],
+        "size": [
+          54.44675,
+          19.35458,
+          4.64357
+        ]
+      },
+      {
+        "id": "motor-label",
+        "label": "背面型号铭牌",
+        "kind": "guard",
+        "grade": "inferred",
+        "detail": "A140 FC 实物后标使用 MasterFan A140。按共同型号、厂标和黑底蓝紫色带重排。标准版的标签电气行、认证标志与批次未核实，保留空白。",
+        "explode": [
+          0,
+          0,
+          -60
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -14.9788
+        ],
+        "size": [
+          42.26,
+          42.26,
+          0.178
+        ]
+      },
+      {
+        "id": "blade-2",
+        "label": "铝合金曲面叶片 · 2/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          38.41359,
+          55.75056,
+          1.13899
+        ],
+        "size": [
+          66.62709,
+          45.03795,
+          19.23398
+        ]
+      },
+      {
+        "id": "blade-3",
+        "label": "铝合金曲面叶片 · 3/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          31.84142,
+          88.65332,
+          1.13899
+        ],
+        "size": [
+          38.25021,
+          72.08222,
+          19.23398
+        ]
+      },
+      {
+        "id": "blade-4",
+        "label": "铝合金曲面叶片 · 4/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          65.82658,
+          104.46822,
+          1.13899
+        ],
+        "size": [
+          52.23811,
+          60.85672,
+          19.23398
+        ]
+      },
+      {
+        "id": "blade-5",
+        "label": "铝合金曲面叶片 · 5/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          94.15114,
+          104.95855,
+          1.13899
+        ],
+        "size": [
+          73.73526,
+          31.22953,
+          19.23398
+        ]
+      },
+      {
+        "id": "blade-6",
+        "label": "铝合金曲面叶片 · 6/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          107.11431,
+          65.10291,
+          1.13899
+        ],
+        "size": [
+          55.02003,
+          59.5027,
+          19.23398
+        ]
+      },
+      {
+        "id": "blade-7",
+        "label": "铝合金曲面叶片 · 7/7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          94.68621,
+          41.51026,
+          1.13899
+        ],
+        "size": [
+          37.90297,
+          71.79456,
+          19.23398
+        ]
+      },
+      {
+        "id": "rotor-shell",
+        "label": "一体铝轮毂与转杯",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "前视图轮毂外径约 52 mm，亮切边沿轴盖外缘收口。叶根嵌入轮毂。内缘台阶、杯壁和配合深度按外转子结构推定。",
+        "explode": [
+          0,
+          0,
+          103
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          70,
+          70,
+          1.9767
+        ],
+        "size": [
+          52,
+          52,
+          21.225
+        ]
+      },
+      {
+        "id": "guard-stays",
+        "label": "四道折弯撑丝与 U 形螺钉耳",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "由角孔引出的双线在最外一圈向轴心抬高，单线延伸到内圈。原厂 004 和 008 侧视对照用于检查高度和压持位置。",
+        "explode": [
+          0,
+          0,
+          147
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          70,
+          70,
+          17.08139
+        ],
+        "size": [
+          131.39233,
+          131.39233,
+          5.02751
+        ]
+      },
+      {
+        "id": "through-bolts",
+        "label": "四枚长穿心螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "按同尺寸 FC 附件图的长螺钉示意夹装关系。四个长杆越过护网耳与孔柱。螺纹、真实长度和头型未获同版机械图。",
+        "explode": [
+          0,
+          0,
+          174
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -0.65047
+        ],
+        "size": [
+          131.86,
+          131.84547,
+          37.88935
+        ]
+      },
+      {
+        "id": "locking-nuts",
+        "label": "四枚出风侧方螺母",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "按同系列附件图示意方螺母。装机连接冷排时由冷排长螺钉接替，实际螺纹须按散热器确认。",
+        "explode": [
+          0,
+          0,
+          -49
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          69.86085,
+          69.9232,
+          -17.0758
+        ],
+        "size": [
+          132.93087,
+          133.05557,
+          3.24
+        ]
+      },
+      {
+        "id": "steel-cup",
+        "label": "外转子导磁钢杯",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "依据外转子电机的回磁路径推定薄钢杯，套在铝轮毂内壁与磁环之间。杯口厚度、冲压台阶和压配量并无A140 实测。",
+        "explode": [
+          0,
+          0,
+          80
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          0.4542
+        ],
+        "size": [
+          47.82,
+          47.82,
+          17.68
+        ]
+      },
+      {
+        "id": "magnet",
+        "label": "环形永磁转子",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "永磁环随轮毂旋转，和定子齿顶形成环状气隙。磁极数与具体材料未核实，模型不画虚构分极线。",
+        "explode": [
+          0,
+          0,
+          62
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          0.3792
+        ],
+        "size": [
+          45.896,
+          45.896,
+          13.95
+        ]
+      },
+      {
+        "id": "balance-compound",
+        "label": "磁环下沿平衡胶示意",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "高速外转子需要控制不平衡量，按常见配平方式标出内缘胶点。未取得同版配平工艺、角位置或质量数据。",
+        "explode": [
+          0,
+          0,
+          62
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          50.24199,
+          61.35594,
+          -6.7458
+        ],
+        "size": [
+          2.39341,
+          4.26667,
+          0.41
+        ]
+      },
+      {
+        "id": "spindle",
+        "label": "不锈钢主轴与压配头",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "主轴贯穿两组滚动轴承并随转子转动。轴径约 4 mm、轴肩和尾槽均为结构示意。",
+        "explode": [
+          0,
+          0,
+          58
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -0.8858
+        ],
+        "size": [
+          9,
+          8.98981,
+          25.52
+        ]
+      },
+      {
+        "id": "shaft-clip",
+        "label": "主轴止退卡簧",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "根据双滚珠轴系的轴向定位需求推定尾槽卡簧，拆解时沿出风侧取下。",
+        "explode": [
+          0,
+          0,
+          -43.62
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          69.89672,
+          70,
+          -12.8108
+        ],
+        "size": [
+          6.01344,
+          6.21998,
+          0.27
+        ]
+      },
+      {
+        "id": "bearing-front",
+        "label": "进风侧滚珠轴承 · 套圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+        "explode": [
+          0,
+          0,
+          28
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          6.7142
+        ],
+        "size": [
+          9.962,
+          9.95302,
+          4.05
+        ]
+      },
+      {
+        "id": "balls-front",
+        "label": "进风侧滚珠与保持架",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+        "explode": [
+          0,
+          0,
+          28
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          69.99124,
+          70,
+          6.61689
+        ],
+        "size": [
+          8.51956,
+          8.55357,
+          1.78936
+        ]
+      },
+      {
+        "id": "seal-front",
+        "label": "进风侧轴承防尘盖",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+        "explode": [
+          0,
+          0,
+          38
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          8.5002
+        ],
+        "size": [
+          8.512,
+          8.50108,
+          0.238
+        ]
+      },
+      {
+        "id": "bearing-back",
+        "label": "出风侧滚珠轴承 · 套圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -10.2558
+        ],
+        "size": [
+          9.962,
+          9.95302,
+          4.05
+        ]
+      },
+      {
+        "id": "balls-back",
+        "label": "出风侧滚珠与保持架",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          69.99124,
+          70,
+          -10.35311
+        ],
+        "size": [
+          8.51956,
+          8.55357,
+          1.78936
+        ]
+      },
+      {
+        "id": "seal-back",
+        "label": "出风侧轴承防尘盖",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+        "explode": [
+          0,
+          0,
+          -43.29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -12.0418
+        ],
+        "size": [
+          8.512,
+          8.50108,
+          0.238
+        ]
+      },
+      {
+        "id": "preload",
+        "label": "后轴承预压弹簧",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "参考同类双滚珠电机的弹簧位置。通过压缩保持轴向预紧，簧径、圈数与弹性常数未知。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -5.38616
+        ],
+        "size": [
+          7.24,
+          7.24,
+          5.48072
+        ]
+      },
+      {
+        "id": "laminations",
+        "label": "六齿叠片定子",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "厂商评测指南第 12 页示意六个绕线齿。模型按三相六槽组织齿靴、齿轭和独立薄片。A140 量产的叠片厚度与磁极数未证实。",
+        "explode": [
+          0,
+          0,
+          15
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          0.1942
+        ],
+        "size": [
+          38.26793,
+          38.27288,
+          6.432
+        ]
+      },
+      {
+        "id": "bobbin",
+        "label": "绝缘骨架与绕线挡肩",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "在铁芯和漆包线间设置上下绝缘骨架与挡肩，避免绕组与叠片锐边直接接触。按同类无刷电机推定。",
+        "explode": [
+          0,
+          0,
+          15
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          0.1942
+        ],
+        "size": [
+          32.08769,
+          32.02513,
+          10.234
+        ]
+      },
+      {
+        "id": "windings",
+        "label": "六组铜漆包线绕组",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "依原厂示意图的六束绕组，按三相分组建模。每个绕组用三层连续螺旋绕过齿部，线径、匝数及端头跨接为示意。",
+        "explode": [
+          0,
+          0,
+          15
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -1.55246
+        ],
+        "size": [
+          31.75451,
+          30.98047,
+          13.13667
+        ]
+      },
+      {
+        "id": "motor-board",
+        "label": "环形驱动板与焊盘",
+        "kind": "base",
+        "grade": "inferred",
+        "detail": "评测指南第 12 页展示小型驱动板。驱动器朝向按同系列样本推定。按此构建带镀孔、绕组焊盘、引线和阻焊层的环板。走线为功能示意。",
+        "explode": [
+          0,
+          0,
+          -5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          70,
+          70,
+          -10.1058
+        ],
+        "size": [
+          45.59403,
+          45.57985,
+          4.54
+        ]
+      },
+      {
+        "id": "controller",
+        "label": "三相无刷驱动 IC 示意",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "驱动元件藏在后托盘内，未见标准版裸板照片。复用库中 5 mm QFN-32 表达换相、功率驱动与转速控制，实际芯片、封装和脚位均未确认。",
+        "explode": [
+          -9,
+          0,
+          -15
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          57.2,
+          70,
+          -9.8788
+        ],
+        "size": [
+          5.372,
+          5.372,
+          1.018
+        ]
+      },
+      {
+        "id": "hall-sensor",
+        "label": "转子位置检测示意",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "在磁环下方布置三引脚霍尔元件，说明一种常用的位置检测方式。实际量产方案也可能集成检测或采用无感换相。",
+        "explode": [
+          10,
+          0,
+          1
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          62.29043,
+          50.95929,
+          -7.65205
+        ],
+        "size": [
+          3.28356,
+          3.41726,
+          0.9615
+        ]
+      },
+      {
+        "id": "board-components",
+        "label": "滤波和信号调理元件",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "驱动器周围的去耦电容、电阻、焊锡与测试焊盘示意。数量和器件参数未知。",
+        "explode": [
+          0,
+          -8,
+          -11
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          66.81879,
+          69.40273,
+          -9.7478
+        ],
+        "size": [
+          27.36226,
+          27.34659,
+          0.802
+        ]
+      },
+      {
+        "id": "power-joints",
+        "label": "四线焊端与引线焊锡",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "与电机线束对应的四处焊接端。焊盘和线序位置依据支臂出口作示意。",
+        "explode": [
+          0,
+          -4,
+          -8
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          86.68156,
+          59.16654,
+          -8.99523
+        ],
+        "size": [
+          2.66993,
+          3.57193,
+          2.01886
+        ]
+      },
+      {
+        "id": "braided-lead",
+        "label": "PWM 编织主线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按同尺寸 FC 实拍的黑色编织套、端头热缩管和四芯线重建。主线弧长参考同系约 100 mm，标准版长度和弯折半径未核实。",
+        "explode": [
+          8,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          146.88991,
+          84.54354,
+          -10.86029
+        ],
+        "size": [
+          13.86389,
+          82.23261,
+          6.42598
+        ]
+      },
+      {
+        "id": "chain-lead",
+        "label": "串联回线与分支",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "同系实物可见第二段编织线。以三芯分支示意相邻风扇的供电和 PWM 控制，未核实本版测速端走线。",
+        "explode": [
+          9,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          156.01133,
+          94.0189,
+          -8.1156
+        ],
+        "size": [
+          21.6803,
+          62.6179,
+          5.23939
+        ]
+      },
+      {
+        "id": "pwm-plug",
+        "label": "PWM 4 针主板母头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "四个独立簧片与塑料防呆筋，复用 2.54 mm 节距线端母座。电源、地、转速反馈和 PWM 共用此线束。",
+        "explode": [
+          8,
+          -15,
+          -29
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          149.45,
+          130.2,
+          -9.1758
+        ],
+        "size": [
+          10.8,
+          12.7,
+          5.822
+        ]
+      },
+      {
+        "id": "chain-pin",
+        "label": "PWM 串联端子与防呆护套",
+        "kind": "connector",
+        "grade": "inferred",
+        "detail": "参照同尺寸 FC 的串接头造型。四位中测速位留空示意避免多路并联，实际线序和内部走线未知。",
+        "explode": [
+          9,
+          14,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          162.45,
+          56.2,
+          -7.1758
+        ],
+        "size": [
+          12.312,
+          14.67,
+          8.026
+        ]
+      }
+    ],
+    "skill": {
+      "category": "fan",
+      "scopeNote": "标准版 MFZ-P4NA-19NPK-R1，铝原色。金色属于配色预览。厂标 140 × 140 × 30 mm 为扇框，护网另高约 5 mm。厂商评测指南第 10 页注明径向间隙 0.6 mm。轴向扭角、逆时针旋向、孔径和紧固示意由照片推定。后托盘和线束参考同尺寸 FC，背标只保留共用文字。六槽定子、磁路、轴承细节和驱动板按系列分解图推定。实际 IC 料号、磁极数、标准版线长及螺纹未核实。拆网仅用于模型观察。",
+      "hide": [
+        "guard-rings",
+        "guard-stays",
+        "impeller",
+        "blade-2",
+        "blade-3",
+        "blade-4",
+        "blade-5",
+        "blade-6",
+        "blade-7",
+        "rotor-shell",
+        "hub-medallion",
+        "steel-cup",
+        "magnet",
+        "balance-compound",
+        "spindle",
+        "shaft-clip",
+        "through-bolts"
+      ],
+      "defaultHidden": [
+        "through-bolts",
+        "locking-nuts"
+      ],
+      "port": "left",
+      "focus": [
+        "windings",
+        "laminations",
+        "bearing-front",
+        "motor-board"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "impeller",
+      "blade-2",
+      "blade-3",
+      "blade-4",
+      "blade-5",
+      "blade-6",
+      "blade-7",
+      "rotor-shell",
+      "hub-medallion",
+      "steel-cup",
+      "magnet",
+      "balance-compound",
+      "spindle",
+      "shaft-clip"
+    ],
+    "shafts": {
+      "impeller": [
+        70,
+        70
+      ],
+      "blade-2": [
+        70,
+        70
+      ],
+      "blade-3": [
+        70,
+        70
+      ],
+      "blade-4": [
+        70,
+        70
+      ],
+      "blade-5": [
+        70,
+        70
+      ],
+      "blade-6": [
+        70,
+        70
+      ],
+      "blade-7": [
+        70,
+        70
+      ],
+      "rotor-shell": [
+        70,
+        70
+      ],
+      "hub-medallion": [
+        70,
+        70
+      ],
+      "steel-cup": [
+        70,
+        70
+      ],
+      "magnet": [
+        70,
+        70
+      ],
+      "balance-compound": [
+        70,
+        70
+      ],
+      "spindle": [
+        70,
+        70
+      ],
+      "shaft-clip": [
+        70,
+        70
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "rotor-shell",
+          "hub-medallion",
+          "steel-cup",
+          "magnet",
+          "balance-compound",
+          "spindle",
+          "shaft-clip"
+        ],
+        "center": [
+          -14.303,
+          0,
+          -0.4258
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1900,
+        "sign": 1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "masterfan-a140",
+    "sku": "MFZ-P4NA-19NPK-R1",
+    "category": "fan",
+    "rev": "1.0.0",
+    "hash": "v-5e581ea81f6c4e",
+    "areas": [
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "铝合金曲面叶片 · 1/7",
+        "name": "铝合金曲面叶片 · 1/7",
+        "subtitle": "铝合金曲面叶片 · 1/7",
+        "title": "铝合金曲面叶片 · 1/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "guard-rings",
+        "part": "guard-rings",
+        "label": "七圈钢丝防护网",
+        "name": "七圈钢丝防护网",
+        "subtitle": "七圈钢丝防护网",
+        "title": "七圈钢丝防护网",
+        "description": "按原厂图库 006 的七道黑色钢圈与四处折返撑丝重建。进风侧网架高出约 5 mm。模型拆罩功能仅供观察，实装按厂家要求安装护网。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "hub-medallion",
+        "part": "hub-medallion",
+        "label": "暗银轴盖与双层厂标",
+        "name": "暗银轴盖与双层厂标",
+        "subtitle": "暗银轴盖与双层厂标",
+        "title": "暗银轴盖与双层厂标",
+        "description": "同心车纹底面与高反射轮廓分层。品牌标志按官网矢量轮廓重建，深色字身与亮边框各自倒圆。与叶轮同轴旋转。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "喷砂铝框、四角柱与侧壁厂标",
+        "name": "喷砂铝框、四角柱与侧壁厂标",
+        "subtitle": "喷砂铝框、四角柱与侧壁厂标",
+        "title": "喷砂铝框、四角柱与侧壁厂标",
+        "description": "原厂 A140 正侧视图显示上下法兰、四角柱及内收的风道。主体标称 140 × 140 × 30 mm，四孔按正视图配准为 124.5 mm 方阵。内径与导线缺口深度推定。两个侧面随筒壁弧度铸出厂标。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "pad-in-1",
+        "part": "pad-in-1",
+        "label": "进风侧 · 右上角垫",
+        "name": "进风侧 · 右上角垫",
+        "subtitle": "进风侧 · 右上角垫",
+        "title": "进风侧 · 右上角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-in-2",
+        "part": "pad-in-2",
+        "label": "进风侧 · 左上角垫",
+        "name": "进风侧 · 左上角垫",
+        "subtitle": "进风侧 · 左上角垫",
+        "title": "进风侧 · 左上角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-in-3",
+        "part": "pad-in-3",
+        "label": "进风侧 · 左下角垫",
+        "name": "进风侧 · 左下角垫",
+        "subtitle": "进风侧 · 左下角垫",
+        "title": "进风侧 · 左下角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-in-4",
+        "part": "pad-in-4",
+        "label": "进风侧 · 右下角垫",
+        "name": "进风侧 · 右下角垫",
+        "subtitle": "进风侧 · 右下角垫",
+        "title": "进风侧 · 右下角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-out-1",
+        "part": "pad-out-1",
+        "label": "出风侧 · 右上角垫",
+        "name": "出风侧 · 右上角垫",
+        "subtitle": "出风侧 · 右上角垫",
+        "title": "出风侧 · 右上角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-out-2",
+        "part": "pad-out-2",
+        "label": "出风侧 · 左上角垫",
+        "name": "出风侧 · 左上角垫",
+        "subtitle": "出风侧 · 左上角垫",
+        "title": "出风侧 · 左上角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-out-3",
+        "part": "pad-out-3",
+        "label": "出风侧 · 左下角垫",
+        "name": "出风侧 · 左下角垫",
+        "subtitle": "出风侧 · 左下角垫",
+        "title": "出风侧 · 左下角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "pad-out-4",
+        "part": "pad-out-4",
+        "label": "出风侧 · 右下角垫",
+        "name": "出风侧 · 右下角垫",
+        "subtitle": "出风侧 · 右下角垫",
+        "title": "出风侧 · 右下角垫",
+        "description": "角垫内弧沿风道口布置，圆孔露出金属孔肩。按实物分开软垫与承力铝面。分件观察不表示角垫可以无损取下。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "motor-tray",
+        "part": "motor-tray",
+        "label": "铝合金后托盘与轴承座",
+        "name": "铝合金后托盘与轴承座",
+        "subtitle": "铝合金后托盘与轴承座",
+        "title": "铝合金后托盘与轴承座",
+        "description": "中央托盘与四根窄弯臂和一根宽线托连成一体。托盘外形参照 A140 FC，内侧槽深和轴承座形状由 A 系列分解图推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "base"
+      },
+      {
+        "id": "outlet-braces",
+        "part": "outlet-braces",
+        "label": "出风侧四根弧形支臂",
+        "name": "出风侧四根弧形支臂",
+        "subtitle": "出风侧四根弧形支臂",
+        "title": "出风侧四根弧形支臂",
+        "description": "A140 正面叶隙及 A140 FC 出风侧均能看见弯曲支臂。按背面照片四个重复扇区拟合窄臂中心与渐变宽度，翼形截面为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "wire-arm",
+        "part": "wire-arm",
+        "label": "右上走线臂和压线卡",
+        "name": "右上走线臂和压线卡",
+        "subtitle": "右上走线臂和压线卡",
+        "title": "右上走线臂和压线卡",
+        "description": "在进风面右上方，宽支臂提供向出风侧敞开的线槽。根据标准版原厂图缺口及同尺寸 FC 背面重建两处压线卡。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "motor-leads",
+        "part": "motor-leads",
+        "label": "出风面四根绝缘芯线",
+        "name": "出风面四根绝缘芯线",
+        "subtitle": "出风面四根绝缘芯线",
+        "title": "出风面四根绝缘芯线",
+        "description": "四芯经铜焊端接入驱动板，沿双卡扣线槽向右侧穿出。实际线序和内部接点未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "motor-label",
+        "part": "motor-label",
+        "label": "背面型号铭牌",
+        "name": "背面型号铭牌",
+        "subtitle": "背面型号铭牌",
+        "title": "背面型号铭牌",
+        "description": "A140 FC 实物后标使用 MasterFan A140。按共同型号、厂标和黑底蓝紫色带重排。标准版的标签电气行、认证标志与批次未核实，保留空白。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "blade-2",
+        "part": "blade-2",
+        "label": "铝合金曲面叶片 · 2/7",
+        "name": "铝合金曲面叶片 · 2/7",
+        "subtitle": "铝合金曲面叶片 · 2/7",
+        "title": "铝合金曲面叶片 · 2/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-3",
+        "part": "blade-3",
+        "label": "铝合金曲面叶片 · 3/7",
+        "name": "铝合金曲面叶片 · 3/7",
+        "subtitle": "铝合金曲面叶片 · 3/7",
+        "title": "铝合金曲面叶片 · 3/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-4",
+        "part": "blade-4",
+        "label": "铝合金曲面叶片 · 4/7",
+        "name": "铝合金曲面叶片 · 4/7",
+        "subtitle": "铝合金曲面叶片 · 4/7",
+        "title": "铝合金曲面叶片 · 4/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-5",
+        "part": "blade-5",
+        "label": "铝合金曲面叶片 · 5/7",
+        "name": "铝合金曲面叶片 · 5/7",
+        "subtitle": "铝合金曲面叶片 · 5/7",
+        "title": "铝合金曲面叶片 · 5/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-6",
+        "part": "blade-6",
+        "label": "铝合金曲面叶片 · 6/7",
+        "name": "铝合金曲面叶片 · 6/7",
+        "subtitle": "铝合金曲面叶片 · 6/7",
+        "title": "铝合金曲面叶片 · 6/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-7",
+        "part": "blade-7",
+        "label": "铝合金曲面叶片 · 7/7",
+        "name": "铝合金曲面叶片 · 7/7",
+        "subtitle": "铝合金曲面叶片 · 7/7",
+        "title": "铝合金曲面叶片 · 7/7",
+        "description": "按 A140 正投影提取前掠边界。叶根至叶尖逐站改变螺距、弯拱和厚度，外缘半径 64.9 mm。与轮毂联动，分件仅用于看清曲面。轴向轮廓和厚度按原厂斜视推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "rotor-shell",
+        "part": "rotor-shell",
+        "label": "一体铝轮毂与转杯",
+        "name": "一体铝轮毂与转杯",
+        "subtitle": "一体铝轮毂与转杯",
+        "title": "一体铝轮毂与转杯",
+        "description": "前视图轮毂外径约 52 mm，亮切边沿轴盖外缘收口。叶根嵌入轮毂。内缘台阶、杯壁和配合深度按外转子结构推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "guard-stays",
+        "part": "guard-stays",
+        "label": "四道折弯撑丝与 U 形螺钉耳",
+        "name": "四道折弯撑丝与 U 形螺钉耳",
+        "subtitle": "四道折弯撑丝与 U 形螺钉耳",
+        "title": "四道折弯撑丝与 U 形螺钉耳",
+        "description": "由角孔引出的双线在最外一圈向轴心抬高，单线延伸到内圈。原厂 004 和 008 侧视对照用于检查高度和压持位置。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "through-bolts",
+        "part": "through-bolts",
+        "label": "四枚长穿心螺钉",
+        "name": "四枚长穿心螺钉",
+        "subtitle": "四枚长穿心螺钉",
+        "title": "四枚长穿心螺钉",
+        "description": "按同尺寸 FC 附件图的长螺钉示意夹装关系。四个长杆越过护网耳与孔柱。螺纹、真实长度和头型未获同版机械图。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "locking-nuts",
+        "part": "locking-nuts",
+        "label": "四枚出风侧方螺母",
+        "name": "四枚出风侧方螺母",
+        "subtitle": "四枚出风侧方螺母",
+        "title": "四枚出风侧方螺母",
+        "description": "按同系列附件图示意方螺母。装机连接冷排时由冷排长螺钉接替，实际螺纹须按散热器确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "steel-cup",
+        "part": "steel-cup",
+        "label": "外转子导磁钢杯",
+        "name": "外转子导磁钢杯",
+        "subtitle": "外转子导磁钢杯",
+        "title": "外转子导磁钢杯",
+        "description": "依据外转子电机的回磁路径推定薄钢杯，套在铝轮毂内壁与磁环之间。杯口厚度、冲压台阶和压配量并无A140 实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "magnet",
+        "part": "magnet",
+        "label": "环形永磁转子",
+        "name": "环形永磁转子",
+        "subtitle": "环形永磁转子",
+        "title": "环形永磁转子",
+        "description": "永磁环随轮毂旋转，和定子齿顶形成环状气隙。磁极数与具体材料未核实，模型不画虚构分极线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "balance-compound",
+        "part": "balance-compound",
+        "label": "磁环下沿平衡胶示意",
+        "name": "磁环下沿平衡胶示意",
+        "subtitle": "磁环下沿平衡胶示意",
+        "title": "磁环下沿平衡胶示意",
+        "description": "高速外转子需要控制不平衡量，按常见配平方式标出内缘胶点。未取得同版配平工艺、角位置或质量数据。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "spindle",
+        "part": "spindle",
+        "label": "不锈钢主轴与压配头",
+        "name": "不锈钢主轴与压配头",
+        "subtitle": "不锈钢主轴与压配头",
+        "title": "不锈钢主轴与压配头",
+        "description": "主轴贯穿两组滚动轴承并随转子转动。轴径约 4 mm、轴肩和尾槽均为结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "shaft-clip",
+        "part": "shaft-clip",
+        "label": "主轴止退卡簧",
+        "name": "主轴止退卡簧",
+        "subtitle": "主轴止退卡簧",
+        "title": "主轴止退卡簧",
+        "description": "根据双滚珠轴系的轴向定位需求推定尾槽卡簧，拆解时沿出风侧取下。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "bearing-front",
+        "part": "bearing-front",
+        "label": "进风侧滚珠轴承 · 套圈",
+        "name": "进风侧滚珠轴承 · 套圈",
+        "subtitle": "进风侧滚珠轴承 · 套圈",
+        "title": "进风侧滚珠轴承 · 套圈",
+        "description": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "balls-front",
+        "part": "balls-front",
+        "label": "进风侧滚珠与保持架",
+        "name": "进风侧滚珠与保持架",
+        "subtitle": "进风侧滚珠与保持架",
+        "title": "进风侧滚珠与保持架",
+        "description": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "seal-front",
+        "part": "seal-front",
+        "label": "进风侧轴承防尘盖",
+        "name": "进风侧轴承防尘盖",
+        "subtitle": "进风侧轴承防尘盖",
+        "title": "进风侧轴承防尘盖",
+        "description": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "bearing-back",
+        "part": "bearing-back",
+        "label": "出风侧滚珠轴承 · 套圈",
+        "name": "出风侧滚珠轴承 · 套圈",
+        "subtitle": "出风侧滚珠轴承 · 套圈",
+        "title": "出风侧滚珠轴承 · 套圈",
+        "description": "量产资料确认双滚珠结构。按剖面位置示意带滚道的内外圈，每组内外径、滚珠数及游隙均未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "balls-back",
+        "part": "balls-back",
+        "label": "出风侧滚珠与保持架",
+        "name": "出风侧滚珠与保持架",
+        "subtitle": "出风侧滚珠与保持架",
+        "title": "出风侧滚珠与保持架",
+        "description": "按小型深沟球轴承示意滚动体和金属保持架，滚珠分布不作为该型号的制造参数。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "seal-back",
+        "part": "seal-back",
+        "label": "出风侧轴承防尘盖",
+        "name": "出风侧轴承防尘盖",
+        "subtitle": "出风侧轴承防尘盖",
+        "title": "出风侧轴承防尘盖",
+        "description": "盖片隔离滚道和外部颗粒。实际密封型式不明，拆分后可检查滚道、保持架和钢珠。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "preload",
+        "part": "preload",
+        "label": "后轴承预压弹簧",
+        "name": "后轴承预压弹簧",
+        "subtitle": "后轴承预压弹簧",
+        "title": "后轴承预压弹簧",
+        "description": "参考同类双滚珠电机的弹簧位置。通过压缩保持轴向预紧，簧径、圈数与弹性常数未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "laminations",
+        "part": "laminations",
+        "label": "六齿叠片定子",
+        "name": "六齿叠片定子",
+        "subtitle": "六齿叠片定子",
+        "title": "六齿叠片定子",
+        "description": "厂商评测指南第 12 页示意六个绕线齿。模型按三相六槽组织齿靴、齿轭和独立薄片。A140 量产的叠片厚度与磁极数未证实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "bobbin",
+        "part": "bobbin",
+        "label": "绝缘骨架与绕线挡肩",
+        "name": "绝缘骨架与绕线挡肩",
+        "subtitle": "绝缘骨架与绕线挡肩",
+        "title": "绝缘骨架与绕线挡肩",
+        "description": "在铁芯和漆包线间设置上下绝缘骨架与挡肩，避免绕组与叠片锐边直接接触。按同类无刷电机推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "windings",
+        "part": "windings",
+        "label": "六组铜漆包线绕组",
+        "name": "六组铜漆包线绕组",
+        "subtitle": "六组铜漆包线绕组",
+        "title": "六组铜漆包线绕组",
+        "description": "依原厂示意图的六束绕组，按三相分组建模。每个绕组用三层连续螺旋绕过齿部，线径、匝数及端头跨接为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "motor-board",
+        "part": "motor-board",
+        "label": "环形驱动板与焊盘",
+        "name": "环形驱动板与焊盘",
+        "subtitle": "环形驱动板与焊盘",
+        "title": "环形驱动板与焊盘",
+        "description": "评测指南第 12 页展示小型驱动板。驱动器朝向按同系列样本推定。按此构建带镀孔、绕组焊盘、引线和阻焊层的环板。走线为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "三相无刷驱动 IC 示意",
+        "name": "三相无刷驱动 IC 示意",
+        "subtitle": "三相无刷驱动 IC 示意",
+        "title": "三相无刷驱动 IC 示意",
+        "description": "驱动元件藏在后托盘内，未见标准版裸板照片。复用库中 5 mm QFN-32 表达换相、功率驱动与转速控制，实际芯片、封装和脚位均未确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "hall-sensor",
+        "part": "hall-sensor",
+        "label": "转子位置检测示意",
+        "name": "转子位置检测示意",
+        "subtitle": "转子位置检测示意",
+        "title": "转子位置检测示意",
+        "description": "在磁环下方布置三引脚霍尔元件，说明一种常用的位置检测方式。实际量产方案也可能集成检测或采用无感换相。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "board-components",
+        "part": "board-components",
+        "label": "滤波和信号调理元件",
+        "name": "滤波和信号调理元件",
+        "subtitle": "滤波和信号调理元件",
+        "title": "滤波和信号调理元件",
+        "description": "驱动器周围的去耦电容、电阻、焊锡与测试焊盘示意。数量和器件参数未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "power-joints",
+        "part": "power-joints",
+        "label": "四线焊端与引线焊锡",
+        "name": "四线焊端与引线焊锡",
+        "subtitle": "四线焊端与引线焊锡",
+        "title": "四线焊端与引线焊锡",
+        "description": "与电机线束对应的四处焊接端。焊盘和线序位置依据支臂出口作示意。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "braided-lead",
+        "part": "braided-lead",
+        "label": "PWM 编织主线",
+        "name": "PWM 编织主线",
+        "subtitle": "PWM 编织主线",
+        "title": "PWM 编织主线",
+        "description": "按同尺寸 FC 实拍的黑色编织套、端头热缩管和四芯线重建。主线弧长参考同系约 100 mm，标准版长度和弯折半径未核实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "chain-lead",
+        "part": "chain-lead",
+        "label": "串联回线与分支",
+        "name": "串联回线与分支",
+        "subtitle": "串联回线与分支",
+        "title": "串联回线与分支",
+        "description": "同系实物可见第二段编织线。以三芯分支示意相邻风扇的供电和 PWM 控制，未核实本版测速端走线。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "pwm-plug",
+        "part": "pwm-plug",
+        "label": "PWM 4 针主板母头",
+        "name": "PWM 4 针主板母头",
+        "subtitle": "PWM 4 针主板母头",
+        "title": "PWM 4 针主板母头",
+        "description": "四个独立簧片与塑料防呆筋，复用 2.54 mm 节距线端母座。电源、地、转速反馈和 PWM 共用此线束。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "chain-pin",
+        "part": "chain-pin",
+        "label": "PWM 串联端子与防呆护套",
+        "name": "PWM 串联端子与防呆护套",
+        "subtitle": "PWM 串联端子与防呆护套",
+        "title": "PWM 串联端子与防呆护套",
+        "description": "参照同尺寸 FC 的串接头造型。四位中测速位留空示意避免多路并联，实际线序和内部走线未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      }
+    ],
+    "scope": "标准版 MFZ-P4NA-19NPK-R1，铝原色。金色属于配色预览。厂标 140 × 140 × 30 mm 为扇框，护网另高约 5 mm。厂商评测指南第 10 页注明径向间隙 0.6 mm。轴向扭角、逆时针旋向、孔径和紧固示意由照片推定。后托盘和线束参考同尺寸 FC，背标只保留共用文字。六槽定子、磁路、轴承细节和驱动板按系列分解图推定。实际 IC 料号、磁极数、标准版线长及螺纹未核实。拆网仅用于模型观察。",
+    "width": 168.606,
+    "height": 140,
+    "depth": 39.19029,
+    "missing": [],
+    "dies": []
+  }
+}

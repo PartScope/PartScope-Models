@@ -1,0 +1,144 @@
+{
+  "name": "MasterFan A120 GOLD",
+  "info": {
+    "diameter": 120,
+    "thickness": 35.034,
+    "nominal": 30,
+    "pitch": 105,
+    "center": [
+      0,
+      14.303,
+      -0.43234
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "rotor-shell",
+          "hub-medallion",
+          "steel-cup",
+          "magnet",
+          "balance-compound",
+          "spindle",
+          "shaft-clip"
+        ],
+        "center": [
+          0,
+          14.303,
+          -0.43234
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 2500,
+        "sign": 1
+      }
+    ],
+    "guard": {
+      "ids": [
+        "guard-rings",
+        "guard-stays"
+      ],
+      "depth": 5.034
+    },
+    "fitHidden": [
+      "through-bolts",
+      "locking-nuts",
+      "braided-lead",
+      "chain-lead",
+      "pwm-plug",
+      "chain-pin"
+    ],
+    "holes": [
+      [
+        52.5,
+        66.803,
+        -0.43234
+      ],
+      [
+        -52.5,
+        66.803,
+        -0.43234
+      ],
+      [
+        -52.5,
+        -38.197,
+        -0.43234
+      ],
+      [
+        52.5,
+        -38.197,
+        -0.43234
+      ]
+    ],
+    "exit": [
+      23,
+      -45.697,
+      -12.33234
+    ],
+    "power": "4-Pin PWM · 12 V",
+    "spec": "https://www.ithome.com/1/018/406.htm",
+    "note": "扇框厚 30 mm，进风面护网另高约 5 mm。线缆需在机箱内重新布置，长螺钉或冷排用螺钉按安装位选用。",
+    "exitAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exitGrade": "model",
+    "source": "https://www.ithome.com/1/018/406.htm",
+    "ratedAmps": 0.17,
+    "ampBasis": "rated",
+    "radius": 1.56,
+    "wireLengthNote": "按 G360 GOLD 套装的 120 mm 风扇 12 V、2.04 W 核算，单扇 0.17 A。主线长度与串接回传待核。",
+    "ratingSource": "https://24h.pchome.com.tw/prod/DRAE9Z-A900KJZVC",
+    "safetyCurrent": 1
+  },
+  "finishes": {
+    "version": 1,
+    "default": "gold",
+    "options": [
+      {
+        "id": "gold",
+        "label": "金色",
+        "swatch": "#eac379",
+        "materials": {},
+        "url": "https://www.ithome.com/1/018/406.htm"
+      },
+      {
+        "id": "aluminium",
+        "label": "铝原色",
+        "swatch": "#c1c4c8",
+        "materials": {
+          "a120-blade": {
+            "color": "#c3c5c7",
+            "roughness": 0.305,
+            "metalness": 0.94
+          },
+          "a120-bright": {
+            "color": "#e3e6ea",
+            "roughness": 0.223,
+            "metalness": 0.98
+          },
+          "a120-turned": {
+            "color": "#ced0d2",
+            "roughness": 0.31,
+            "metalness": 0.97
+          },
+          "a120-goldMark": {
+            "color": "#676b70",
+            "roughness": 0.245,
+            "metalness": 0.91
+          }
+        },
+        "url": "https://www.coolermaster.com/en-us/products/masterfan-a-series.html"
+      }
+    ]
+  }
+}

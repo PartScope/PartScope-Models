@@ -1,0 +1,229 @@
+{
+  "id": "fan",
+  "name": "NF-A12x25 PWM",
+  "brand": "Noctua",
+  "cn": "猫头鹰",
+  "type": 5,
+  "sample": "初代 · 棕色",
+  "url": "https://www.noctua.at/en/products/nf-a12x25-pwm/specifications",
+  "evidence": [
+    [
+      "Noctua · 尺寸、电机、PWM 曲线",
+      "https://cdn.noctua.at/media/72046e88/Noctua%20NF-A12x25%20PWM%20Specification.pdf?download=true#page=2",
+      "第 2–4 页给出尺寸、材料、4 极 4 槽单相电机和引脚，第 6 页给出占空比标定点。"
+    ],
+    [
+      "HWCooling · 叶型、导流筋和背架",
+      "https://www.hwcooling.net/en/noctua-nf-a12x25-pwm-the-most-fine-tuned-fan-of-its-kind/"
+    ],
+    [
+      "接头与防振垫 · 微距",
+      "https://tech-legend.com/reviews/noctua-nf-a12x25-pwm/2/"
+    ]
+  ],
+  "home": [
+    -0.36,
+    0.28,
+    -0.162
+  ],
+  "fit": [
+    171,
+    159,
+    189,
+    252,
+    12
+  ],
+  "tags": [
+    "120 mm",
+    "25 mm 厚",
+    "SSO2"
+  ],
+  "specId": "NF-A12x25 PWM",
+  "diameter": "120 mm",
+  "bearing": "SSO2",
+  "orientation": "正叶",
+  "bladeCount": "9 片",
+  "bladeDepth": "25 mm",
+  "rgb": false,
+  "blades": 9,
+  "targets": {
+    "impeller": 1,
+    "motor": 0,
+    "bearing": 6
+  },
+  "insights": [
+    [
+      1,
+      "叶型",
+      "Sterrox® 九叶",
+      "正面进风"
+    ],
+    [
+      6,
+      "轴承剖面",
+      "SSO2",
+      "单相 · 4 极 4 槽"
+    ]
+  ],
+  "parts": [
+    [
+      "电机",
+      "单相 · 4 极 4 槽",
+      "定子绕组数按对应资料重建。控制板、漆包线圈和叠片铁芯分层装配，匝数与小元件布局为推定。"
+    ],
+    [
+      "叶轮",
+      "Sterrox® 九叶",
+      "LCP GF30 叶片吸力面有三道导流筋。尖端和阶梯框内壁留有 0.5 mm 名义间隙。"
+    ],
+    [
+      "减振垫",
+      "双面硅胶防振垫",
+      "安装孔距 105 × 105 mm。软垫包住两侧法兰，单侧增厚 1 mm。"
+    ],
+    [
+      "背架",
+      "米色支架与背标",
+      "支臂负责固定电机和引出电源。此面为出风侧。"
+    ],
+    [
+      "PWM 接头",
+      "4-pin PWM",
+      "黑线接地，黄线 12 V，绿线测速，蓝线 PWM。20 cm 为风扇自带线，未接延长线。"
+    ],
+    [
+      "进气框",
+      "阶梯式进气口",
+      "环形台阶逐级收口。内壁微结构、两侧法兰和卡扣式角垫各自独立。"
+    ],
+    [
+      "轴承剖面",
+      "SSO2 · 剖面",
+      "SSO2 采用后置磁体辅助稳定转轴。切开轴套可看轴芯、金属套筒和后部磁体的相对位置。 内部尺寸为结构示意。"
+    ]
+  ],
+  "detail": [
+    {
+      "title": "单相 · 4 极 4 槽",
+      "gradeText": "结构推定",
+      "provisional": false
+    },
+    {
+      "title": "Sterrox® 九叶",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "双面硅胶防振垫",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "米色支架与背标",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "4-pin PWM",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "阶梯式进气口",
+      "gradeText": "照片重建",
+      "provisional": false
+    },
+    {
+      "title": "SSO2 · 剖面",
+      "gradeText": "结构示意",
+      "provisional": true
+    }
+  ],
+  "specs": [
+    [
+      "结构与安装",
+      [
+        [
+          "产品料号",
+          "NF-A12x25 PWM",
+          3
+        ],
+        [
+          "外框尺寸",
+          "120 × 120 mm",
+          5
+        ],
+        [
+          "厚度",
+          "25 mm",
+          5
+        ],
+        [
+          "孔距",
+          "105 mm",
+          2
+        ],
+        [
+          "叶片",
+          "9 片 · 正叶",
+          1
+        ],
+        [
+          "轴承",
+          "SSO2",
+          6
+        ],
+        [
+          "电机",
+          "单相 · 4 极 4 槽",
+          0
+        ]
+      ]
+    ],
+    [
+      "额定性能",
+      [
+        [
+          "转速范围",
+          "0–2000 rpm",
+          1
+        ],
+        [
+          "最大风量",
+          "60.09 CFM",
+          1
+        ],
+        [
+          "最大静压",
+          "2.34 mmH₂O",
+          5
+        ],
+        [
+          "噪声",
+          "22.6 dB(A)"
+        ]
+      ]
+    ],
+    [
+      "供电与连接",
+      [
+        [
+          "电源",
+          "12 V · 0.14 A",
+          0
+        ],
+        [
+          "连接器",
+          "4-pin PWM",
+          4
+        ],
+        [
+          "固定线长",
+          "200 mm",
+          4
+        ]
+      ]
+    ]
+  ],
+  "note": "120 × 120 × 25 mm 为裸框。装上两面防振垫总厚度为 27 mm。 叶型按正面照片拟合，扭角和叶厚估算。"
+}

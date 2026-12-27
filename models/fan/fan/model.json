@@ -1,0 +1,30 @@
+{
+  "schema": "partscope/model@1",
+  "id": "fan",
+  "version": "1.1.1",
+  "name": "NF-A12x25 PWM",
+  "brand": "Noctua",
+  "category": "fan",
+  "scope": "public",
+  "adapter": "recipe",
+  "order": 93,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "geometry/recipe.json",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json"
+  },
+  "sha256": {
+    "assembly.json": "24ce2208d963ba3ad1d6993bcbd8158e138303784e9a43a98a5f6012dabe7685",
+    "cover.webp": "dd6393521aa757e0fd7640473a90231ea567b7d06d112fd76c1fc8688409111f",
+    "credits.json": "37c278d8a2dadfb55dc055e3f48a7d47893615cc892241f372c790d4f8f58e82",
+    "geometry/casting.json": "f970468689d6c4c4088c1ed4ddac8264d4326ca0f93f36f39a5e3c5214241a9b",
+    "geometry/recipe.json": "289ceb970c8747c5e66c3e07e6705bd2460de160b36f3a7fa664016994e57514",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "06794ad7fe6a8143eb88d159e6a190692a2f83cfdc8d6da6138e8ee76723f481",
+    "product.json": "cfcf307c67730c584a0b829261a74783b4fc80b7363d63d912e3672c55d9b037",
+    "sources.json": "7e555d7f033d9f952bead87904dc17ce896fe8c8a19638ed100afe8b6698bd85"
+  }
+}
