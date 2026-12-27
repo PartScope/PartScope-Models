@@ -34,6 +34,10 @@ npm ci
 npm run unpack -- nh-c14s
 ```
 
+## 本机复现下载包
+
+要与某次发布逐字节比对，使用同名标签的模型数据、仓库固定的 Node 版本和 `npm ci`。比较 `packages/` 中单件的 SHA-256 与该版发布页的 `SHA256SUMS`，不要用网页上的压缩几何摘要替代整包摘要。旧版 `v1.0.0` 标签中的工具按本地时区写入 ZIP 时间。使用旧工具复现该版时请在 UTC 时区打包，当前工具已经固定了跨时区的 ZIP 时间。
+
 ## 构建与许可
 
 运行 `npm run verify` 复核清单与资源，`npm run build:cloud` 将匿名可读的静态目录写入 `dist/`。跨仓库验收见[贡献指南](CONTRIBUTING.md)。本仓库使用普通 Git 存储，不需要 Git LFS。

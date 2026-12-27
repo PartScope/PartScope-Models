@@ -11,21 +11,15 @@ import {
 import { join, resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import { pipeline } from 'node:stream/promises'
-import { ZipFile } from 'yazl'
-import { root, readSource, discover, requireThat, serialize, pack, unpack, put } from './source.mjs'
+import { modelArchive } from './archive.mjs'
+import { root, readSource, discover, requireThat, pack, unpack, put } from './source.mjs'
 import { build } from './catalog.mjs'
 
 async function bundle(item, target) {
   const { manifest, files } = readSource(item)
   const base = manifest.id + '-' + manifest.version + '.psmodel'
   const path = join(target, base)
-  const zip = new ZipFile()
-  const work = pipeline(zip.outputStream, createWriteStream(path + '.tmp', { flags: 'wx' }))
-  const opts = { mtime: new Date('2000-01-01T00:00:00Z'), forceDosTimestamp: true, mode: 0o100644 }
-  zip.addBuffer(serialize(manifest), 'manifest.json', opts)
-  for (const [name, record] of files) zip.addBuffer(record.raw, name, opts)
-  zip.end()
-  await work
+  await pipeline(modelArchive(manifest, files), createWriteStream(path + '.tmp', { flags: 'wx' }))
   renameSync(path + '.tmp', path)
   const hash = createHash('sha256')
   for await (const chunk of createReadStream(path)) hash.update(chunk)
