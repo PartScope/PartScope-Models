@@ -307,3 +307,54 @@ code {
     display: none;
   }
 }
+.language {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  padding-block: 10px;
+}
+.row a {
+  white-space: nowrap;
+}
+.links {
+  flex-wrap: wrap;
+}
+@media (max-width: 520px) {
+  .row {
+    gap: 10px;
+  }
+  .row .source {
+    display: none;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 5px;
+  }
+  .brand svg {
+    width: 24px;
+    height: 24px;
+  }
+  .language,
+  a.launch {
+    font-size: 12px;
+  }
+  .launch {
+    padding: 8px 9px;
+  }
+  h2 {
+    font-size: 19px;
+  }
+  .label {
+    gap: 7px;
+  }
+  .label a {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .row {
+    flex-wrap: wrap;
+    height: auto;
+    padding-block: 8px;
+  }
+}

@@ -1,28 +1,30 @@
-name: 模型修正
-description: 结构、位置、材质或装配依据有误。
+name: Correct a model · 模型修正
+description: Geometry, dimensions, materials or fit. 反馈结构、尺寸、材质或装配差异。
 title: "[Model] "
 body:
   - type: markdown
     attributes:
-      value: "内容公开。请去掉真实联系方式、本机路径、账号、设备序列号和无权公开的附件。"
+      value: |
+        English and Chinese are welcome. This issue is public. Remove personal details, serial numbers, local paths and material you cannot share.
+        可用中文或英文填写。内容公开，请去掉个人信息、设备序列号、本机路径和无权公开的附件。
   - type: textarea
     id: field-1
     attributes:
-      label: "型号与版本"
-      description: "给出图鉴链接、ID 或包版本。"
+      label: "Model and revision · 型号与版本"
+      description: "Atlas link, model ID or package version. 给出图鉴链接、ID 或包版本。"
     validations:
       required: true
   - type: textarea
     id: field-2
     attributes:
-      label: "观察到的差异"
-      description: "说明部件、视角、装机位、操作及预期。"
+      label: "Observed difference · 观察到的差异"
+      description: "Identify the part, view, mounting position, steps and expected result. 说明部件、视角、安装位、操作及预期。"
     validations:
       required: true
   - type: textarea
     id: field-3
     attributes:
-      label: "可核对的依据"
-      description: "厂商手册页码、同版实拍、公开装机视频时间点。"
+      label: "Evidence · 核对依据"
+      description: "Link a manual page, a photo of the same revision or a build video timestamp. 提供手册页码、同版实拍或装机视频时间点。"
     validations:
       required: false

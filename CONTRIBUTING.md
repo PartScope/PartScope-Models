@@ -1,17 +1,19 @@
-# 提交模型
+# Contributing a model
 
-先确认完整型号、修订与证据范围。给已有模型报错可直接创建 [Issue](https://github.com/PartScope/PartScope-Models/issues/new/choose)。如要提交文件，请 Fork、从 `main` 新建分支，并将程序和模型两个仓库放在同级目录。分别运行 `npm ci`。若目录名不同，设置环境变量 `PARTSCOPE_APP` 指向程序根目录。
+**English** · [简体中文](CONTRIBUTING.zh-CN.md)
 
-## 修改现有型号
+Start with the exact part number, hardware revision and what you can verify. [Report an issue](https://github.com/PartScope/PartScope-Models/issues/new/choose) if you have a correction or request. To send files, fork this repository and branch from `main`. Check out [PartScope](https://github.com/PartScope/PartScope) alongside `PartScope-Models` and run `npm ci` in each. If the folders have other names, point `PARTSCOPE_APP` to the application root.
+
+## Edit an existing model
 
 ```sh
 npm run unpack -- nh-c14s
 ```
 
-1. 在 `edits/nh-c14s/` 修改解压的 GLB、元数据或配方。模型使用 glTF 坐标，装配参数单位为毫米。更新 `sources.json` 及推断边界，检查图鉴与装机台使用同一坐标系。
-2. 在 `manifest.json` 提升三段式版本号。增减文件时同步清单 `files` 中的路径。不要手改压缩文件摘要。保留原作者、版本、许可及第三方说明，在 `credits.json` 和 `licenses/NOTICE.txt` 中补充署名与改动。
-3. 执行下列命令。默认结果在 `edits/prepared/cooler/nh-c14s/`，已有目录会被拒绝覆盖。可指定另一个空输出根目录。核对清单后，将准备好的**单个型号目录**与 `models/cooler/nh-c14s/` 对齐，检查差异和应移除的旧文件。
-4. 若几何或版本变动影响别的部件，重新试装和测量后再同步关联记录。不得把旧版接触报告批量改为新版本号。
+1. Edit the GLB, metadata or recipe in `edits/nh-c14s/`. Keep glTF coordinates for geometry and millimeters for mounting data. Update `sources.json`, label uncertain dimensions and check alignment in both the atlas and the builder.
+2. Increment the three-part version in `manifest.json` and keep its `files` paths in sync. The packer computes compressed digests. Keep prior authors, revisions, licenses and third-party notices. Add your credit and a description of the changes to `credits.json` and `licenses/NOTICE.txt`.
+3. Run the packer below. It writes to `edits/prepared/cooler/nh-c14s/` by default and refuses to overwrite an existing directory. Review the manifest and compare this **one model folder** with `models/cooler/nh-c14s/` before applying changes. Check for obsolete files.
+4. Refit any affected parts. Repeat the measurements before updating a contact report for a new geometry version.
 
 ```sh
 npm run pack -- edits/nh-c14s
@@ -19,19 +21,23 @@ npm run verify
 npm run bundle -- nh-c14s
 ```
 
-## 新建型号
+## Add a model
 
-按[建模指南](https://github.com/PartScope/PartScope/blob/main/docs/partscope-modeling/SKILL.md)和[程序包格式](https://github.com/PartScope/PartScope/blob/main/docs/model-packages.md)制作一个公开包。在程序仓库执行 `npm run model -- check <解包目录>`。若只有 `.psmodel`，先用 `npm run model -- unpack <文件> --out <新目录>` 解开。
+Follow the [modeling guide](https://github.com/PartScope/PartScope/blob/main/docs/partscope-modeling/SKILL.md) and [package specification](https://github.com/PartScope/PartScope/blob/main/docs/model-packages.md). In the application repository, run `npm run model -- check <directory>` on the unpacked public package. For a `.psmodel` file, run `npm run model -- unpack <file> --out <new-directory>` first.
 
-确认有权按 CC BY-SA 4.0 分享原创内容后，在模型仓库运行以下命令，将参数换成自己的公开署名与改动说明。每项第三方内容用 `--credit` 增加来源、许可和修改说明，并附上必要的许可文件。
+Confirm you can share the original work under CC BY-SA 4.0. In this repository, supply your public author credit and change description.
 
 ```sh
 npm run import -- ../my-model --author "Public name" --changes "Initial model and measured fit" --license CC-BY-SA-4.0
 ```
 
-工具只读输入，复核公开范围，并把普通 GLB 的默认分件与镜头信息写入副本。检查 `edits/prepared/<category>/<id>/` 的素材、许可、来源链接和工位路径，再将这一个目录加入 `models/`。若已有原作者，请保留完整署名与原作链接。工具不能替代授权审查。
+Add a `--credit` for each third-party component, including source, license, changes and any required license files. The importer reads the original, checks public scope and adds default groups and cameras to a copy of a plain GLB. Inspect the files, attribution, evidence links and local path references under `edits/prepared/<category>/<id>/`. Copy only the reviewed directory into `models/`. Retain the original credits and source links.
 
-## 提交前
+## Correct an English label
+
+Choose the relevant file in [locales/en](locales/en/). Each key is the exact original string. Change its value to plain English, preserving identifiers, units, numerical values and any uncertainty. Product names for the website live in `names.json`. Each key must appear in just one file. The build includes only strings present in the selected public models. English descriptions are an optional, content-addressed download and the viewer falls back to the original text. A label correction alone needs no geometry version change.
+
+## Before a pull request
 
 ```sh
 npm run verify
@@ -41,8 +47,8 @@ npm run bundle
 npm run test:installed
 ```
 
-- 全量测试需完整检出模型，并安装相邻程序仓库的依赖。`test:contract` 先用样件验证导入、署名和私有文件排除，再逐件比对本机读入与在线目录。`test:installed` 将 `packages/` 中整批包安装到新临时库，再运行装机测试。测试时 `packages/` 应仅包含当前版本。
-- CI 还会在临时程序副本中用 Chrome 访问本次构建的目录，检查单件按需加载与断网刷新。本机复测请将 `PARTSCOPE_APP` 指向已安装依赖的临时程序副本，完成模型站构建后运行 `node tests/reader.mjs`。这会重建该副本的 `apps/web/dist-public/`，其中的临时地址只供测试。可设 `PS_CHROME=msedge`，用 `PS_ALL=1` 做整库离线回归。
-- 每个存储文件最多 25 MiB，每个未压缩文件最多 384 MiB，单件展开总量最多 768 MiB。保留轻量装机几何的安装面、通孔、包络和可动件。
-- 使用厂商手册和同版拆装作为依据，记录页码或视频时间点。附自制渲染截图、实际验证步骤和无法核实的范围。不得上传无权分发的照片、商标素材、厂商 CAD、可执行程序、客户工程和私有记录。
-- 提交相关型号目录。工具改动请单独说明。不要提交 `edits/`、`dist/`、`packages/`。创建 PR，检查 CI 和维护者意见，合并后主分支更新公开目录。发版标签另行生成独立下载包。
+- Use the full checkout with dependencies installed in both repositories. Contract tests check imports, attribution and exclusions, then compare installed and remote metadata for each model. Keep only current packages in `packages/` for the isolated installation test.
+- CI opens the staged registry and checks on-demand loading and offline reload in Chrome. To reproduce it, set `PARTSCOPE_APP` to a disposable application checkout with dependencies installed. After building the directory, run `node tests/reader.mjs`. This rewrites its `apps/web/dist-public/` with a temporary local URL. Set `PS_CHROME=msedge` for Edge or `PS_ALL=1` for a full offline test.
+- Keep each stored file within 25 MiB, each unpacked file within 384 MiB and each unpacked model within 768 MiB. Preserve mounting surfaces, holes, clearance and moving parts in lightweight meshes.
+- Cite manual pages and timestamps from matching revisions. Include original renders, test steps and remaining uncertainties. Exclude private files, serial numbers, executables and any photos, brand assets, manufacturer CAD or client files you cannot redistribute.
+- Scope the pull request to the relevant model, translations or tooling. Leave out `edits/`, `dist/` and `packages/`. Resolve reviews and pass the required checks. Merging to `main` publishes the online directory. Release tags are managed separately.
