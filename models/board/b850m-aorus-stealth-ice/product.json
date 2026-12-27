@@ -1,0 +1,2389 @@
+{
+  "id": "b850m-aorus-stealth-ice",
+  "type": 0,
+  "sku": "B850M AORUS STEALTH ICE",
+  "name": "B850M AORUS STEALTH ICE",
+  "brand": "GIGABYTE",
+  "cn": "技嘉",
+  "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH-ICE/sp",
+  "chip": "B850",
+  "socket": "AM5",
+  "tags": [
+    "B850",
+    "AM5",
+    "Micro-ATX",
+    "背插",
+    "DDR5",
+    "Wi-Fi 7"
+  ],
+  "specs": [
+    [
+      "平台与尺寸",
+      [
+        [
+          "处理器",
+          "Ryzen 9000 / 8000 / 7000",
+          13
+        ],
+        [
+          "插座",
+          "AM5 · 1718 触点",
+          13
+        ],
+        [
+          "芯片组",
+          "AMD B850",
+          64
+        ],
+        [
+          "板型",
+          "Micro-ATX · 244 × 244 mm",
+          9
+        ],
+        [
+          "机箱要求",
+          "背插开窗，接头在背面",
+          7
+        ],
+        [
+          "固定孔",
+          "机箱八孔，扣具 54 × 90 mm",
+          4
+        ],
+        [
+          "内存",
+          "4 × DDR5 · 256 GB · EXPO / XMP",
+          1
+        ],
+        [
+          "内存类型",
+          "无缓冲非 ECC，最高 8200 MT/s 超频",
+          1
+        ]
+      ]
+    ],
+    [
+      "扩展与存储",
+      [
+        [
+          "主显卡槽",
+          "第一挡 · 最高 Gen5 ×16",
+          26
+        ],
+        [
+          "下方长槽",
+          "第四挡 · Gen4 ×4",
+          27
+        ],
+        [
+          "快拆",
+          "PCIe EZ-Latch Plus",
+          30
+        ],
+        [
+          "M.2",
+          "3 × 2280 · PCIe M-Key",
+          0
+        ],
+        [
+          "M2A_CPU",
+          "CPU · 最高 Gen5 ×4",
+          88
+        ],
+        [
+          "M2B_CPU",
+          "CPU · Gen4 ×4，Phoenix 2 ×2",
+          90
+        ],
+        [
+          "M2C_SB",
+          "B850 · Gen4 ×4",
+          92
+        ],
+        [
+          "SATA",
+          "2 × 6 Gb/s · 背插",
+          2
+        ]
+      ]
+    ],
+    [
+      "I/O 与网络",
+      [
+        [
+          "后窗",
+          "10 个 USB、快插天线和三口音频",
+          136
+        ],
+        [
+          "USB",
+          "后置十口，前置七口",
+          6
+        ],
+        [
+          "显示输出",
+          "DP 1.4 · 4K 144 Hz",
+          119
+        ],
+        [
+          "HDMI",
+          "2.1 TMDS · 4K 60 Hz",
+          120
+        ],
+        [
+          "有线网络",
+          "Realtek RTL8126 · 5 GbE",
+          56
+        ],
+        [
+          "无线网络",
+          "Wi-Fi 7 · BT 5.4",
+          130
+        ],
+        [
+          "音频",
+          "ALC1220 · 7.1 声道",
+          55
+        ],
+        [
+          "前置 Type-C",
+          "USB 3.2 Gen 2 · 10 Gb/s",
+          48
+        ],
+        [
+          "前置 Type-A",
+          "2 × 5 Gb/s、4 × USB 2.0",
+          49
+        ]
+      ]
+    ],
+    [
+      "供电与调校",
+      [
+        [
+          "主供电",
+          "背插 24 针 ATX",
+          32
+        ],
+        [
+          "处理器供电",
+          "背插 8 针 EPS",
+          31
+        ],
+        [
+          "供电级",
+          "8 + 2 + 2 相",
+          8
+        ],
+        [
+          "风扇及泵",
+          "4 × 4 针，每口 2 A",
+          33
+        ],
+        [
+          "灯光",
+          "3 × 5 V ARGB、1 × 12 V RGB",
+          37
+        ],
+        [
+          "侧边灯",
+          "四颗灯珠 · 单区模拟",
+          108
+        ],
+        [
+          "诊断",
+          "CPU、DRAM、VGA、BOOT",
+          137
+        ],
+        [
+          "固件",
+          "512 Mbit · Q-Flash Plus",
+          118
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "M.2 · 三个 2280 盘位",
+      "M.2 · 三个 2280 盘位",
+      "三处均为 PCIe M-Key 2280。M2A_CPU 最高 Gen5 ×4，M2B_CPU 最高 Gen4 ×4，M2C_SB 经 B850 达 Gen4 ×4。Phoenix 2 会将第二槽限制为 ×2。第一槽使用独立散热片，另两槽共用长盖。"
+    ],
+    [
+      "DDR5 · 四槽双通道",
+      "DDR5 · 四槽双通道",
+      "每通道两槽。由近至远依次为 A1、A2、B1、B2，单条先插 A2，两条推荐 A2 和 B2。支持非 ECC 无缓冲 DDR5，单条 64 GB、总计 256 GB。菊花链与 T 型用于比较两种分支方式，本板内层布线未经确认，切换示意不改变硬件。"
+    ],
+    [
+      "SATA · 背插双口",
+      "SATA · 背插双口",
+      "右边缘的 SATA3_0 与 SATA3_1 置于背面。每口 6 Gb/s，经 B850 接入，可组成 RAID 0 或 RAID 1。接线前确认托盘和侧盖空间。"
+    ],
+    [
+      "PCIe · 两条长槽",
+      "PCIe · 两条长槽",
+      "第一挡由 CPU 直连，第四挡的板上 ×16 长槽经 B850 接 ×4。主槽左侧防护框、两处定位扣以及右侧 EZ-Latch 按键分开。"
+    ],
+    [
+      "机箱固定孔 · 8 处",
+      "机箱固定孔 · 8 处",
+      "244 × 244 mm 的 microATX 板。底边两孔需先抬起长盖再装螺丝。AM5 的 54 × 90 mm 扣具孔与 43 × 60 mm 加载框孔独立。"
+    ],
+    [
+      "后窗 · 板内一侧",
+      "后窗 · 板内一侧",
+      "移开供电装甲和屏蔽罩，观察 GL850G、RTL8126、RTL8922AE 无线卡及背靠挡板的各组叠座。"
+    ],
+    [
+      "USB · 后置十口与前置七口",
+      "USB · 后置十口与前置七口",
+      "后窗四个白舌 USB 2.0 来自处理器侧 GL850G，四个蓝舌 5 Gb/s 中 CPU 提供三个，B850 提供一个，说明书未标明蓝口的上下归属。红色 Type-A 和 Type-C 各 10 Gb/s，均来自 B850。背面接头另可转接七口。"
+    ],
+    [
+      "背插接线位置 · 21 件",
+      "背插接线位置 · 21 件",
+      "背面分布 21 个插座或跳线件。顶部 EPS、右侧 ATX、USB-C、风扇、灯光及 SATA，还有下沿机箱接线均需托盘让位。侧盖空间要另计插头和线材弯曲。"
+    ],
+    [
+      "供电 · 8+2+2 相",
+      "供电 · 8+2+2 相",
+      "八颗核心与两颗 SoC 功率级使用 NCP302155R，另两相由分立上下桥构成。按同款拆解归组，板内线路未公开。"
+    ],
+    [
+      "B850M AORUS STEALTH ICE · 244 × 244 mm",
+      "B850M AORUS STEALTH ICE · 244 × 244 mm",
+      "白色双面阻焊的 microATX 主板。背面连接器需要机箱托盘留窗。板厚取 1.8 mm，八处机箱孔和散热紧固点分别建模。底排机箱螺钉须拆下 M.2 共用盖后操作。"
+    ],
+    [
+      "八处机箱孔的焊盘与安装环",
+      "八处机箱孔的焊盘与安装环",
+      "沿每处镀铜通孔安排十片焊盘和环形丝印。八孔为机箱安装孔，AM5、散热甲、盘位固定点不可代用。"
+    ],
+    [
+      "音频模拟区隔离带",
+      "音频模拟区隔离带",
+      "按正面和背面的金色边界分别勾出可见隔离带。板内铜层未公开，不能用作维修点位。"
+    ],
+    [
+      "白色线路板 · 正反丝印",
+      "白色线路板 · 正反丝印",
+      "基于扫描图和局部放大图重排可辨型号、版本、接口名、推荐内存顺序和方向。序列号与细小未知批次未写入。"
+    ],
+    [
+      "AM5 · LGA1718 触针座",
+      "AM5 · LGA1718 触针座",
+      "采用工坊 AM5 双区触点集合，1718 枚独立斜簧，每枚均有肩部、悬臂和回折接触峰。空座中央保留分界，去耦电容在背板开窗内。支持 Ryzen 7000、8000 和 9000 系列，具体型号按 CPU 支持表。"
+    ],
+    [
+      "AM5 加载框与压杆",
+      "AM5 加载框与压杆",
+      "亮银加载片留中央窗口及两侧压肩，顶边双铰链、底边凸轮和右侧弹性压杆。压片板形依同款照片，四颗内螺丝间距 43 × 60 mm。"
+    ],
+    [
+      "AM5 原装上扣条",
+      "AM5 原装上扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装上扣条 · 两颗十字螺丝",
+      "原装上扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 原装下扣条",
+      "AM5 原装下扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装下扣条 · 两颗十字螺丝",
+      "原装下扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 白色防尘盖与 AORUS 标签",
+      "AM5 白色防尘盖与 AORUS 标签",
+      "白色防尘盖顶部有两个插耳，底部为拉片。按原图重排六行英文。拆盖保留压框和原装扣条。"
+    ],
+    [
+      "AM5 承力背板与绝缘片",
+      "AM5 承力背板与绝缘片",
+      "钢制背板附绝缘片，四个原厂冷头螺柱和四个 ILM 固定点分开。换装背板复用式散热器时保留钢板及原有弹片窗口。孔深和绝缘层厚度按同款照片估算。"
+    ],
+    [
+      "背窗去耦电容矩阵",
+      "背窗去耦电容矩阵",
+      "钢制背板的圆角中央窗口内放置多列贴片电容。由原片确认分布方向，未标注未经测量的容量。"
+    ],
+    [
+      "DDR5_A1 · 白色双扣 DDR5 插槽",
+      "DDR5_A1 · 白色双扣 DDR5 插槽",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB 的非 ECC 无缓冲内存。单条优先 A2，成对装入 A2、B2。双扣按同版正视图，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_A2 · 白色双扣 DDR5 插槽",
+      "DDR5_A2 · 白色双扣 DDR5 插槽",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB 的非 ECC 无缓冲内存。单条优先 A2，成对装入 A2、B2。双扣按同版正视图，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_B1 · 白色双扣 DDR5 插槽",
+      "DDR5_B1 · 白色双扣 DDR5 插槽",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB 的非 ECC 无缓冲内存。单条优先 A2，成对装入 A2、B2。双扣按同版正视图，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_B2 · 白色双扣 DDR5 插槽",
+      "DDR5_B2 · 白色双扣 DDR5 插槽",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB 的非 ECC 无缓冲内存。单条优先 A2，成对装入 A2、B2。双扣按同版正视图，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "PCIEX16 · 金属加强主槽",
+      "PCIEX16 · 金属加强主槽",
+      "第一挡，164 弹片，处理器直连。Ryzen 9000 / 7000 支持 PCIe 5.0 ×16，Phoenix 1 和 2 分别为 Gen4 ×8 和 ×4。按手册限显卡或 NVMe SSD。"
+    ],
+    [
+      "PCIEX4 · 第四挡白色长槽",
+      "PCIEX4 · 第四挡白色长槽",
+      "芯片组提供 PCIe 4.0 ×4，机械长度为 ×16。前段按 ×4 配置建 64 个弹片，后部保留绝缘栅格。"
+    ],
+    [
+      "主槽联动锁扣与转轴",
+      "主槽联动锁扣与转轴",
+      "双侧翼夹持显卡锁舌，末端连接金属连杆。铰接内部结构按照片推定。"
+    ],
+    [
+      "PCIEX4 末端卡扣",
+      "PCIEX4 末端卡扣",
+      "白色副槽独立尾扣，不联动主槽的快拆按键。"
+    ],
+    [
+      "PCIe EZ-Latch Plus 快拆传动杆",
+      "PCIe EZ-Latch Plus 快拆传动杆",
+      "按键位于内存插槽下方，连杆沿主槽右侧绕开两个机箱孔。按下时释放主槽尾扣。内部复位构件按图估计。"
+    ],
+    [
+      "12V_2X4 · 单 EPS 8 针背插供电",
+      "12V_2X4 · 单 EPS 8 针背插供电",
+      "顶边背插的一组 EPS12V，卡扣朝向上板边。独立 4.2 mm 双排防错腔、实心针和通孔焊尾。安装时先确认机箱顶部有开口。"
+    ],
+    [
+      "ATX · 24 针主供电",
+      "ATX · 24 针主供电",
+      "背面朝向托盘的双排 24 针主供电。背视图中卡扣向左，即正视图右板边。24 针间距 4.2 mm。插合腔和拨扣余量须由机箱开孔让出。"
+    ],
+    [
+      "CPU_FAN · CPU 风扇",
+      "CPU_FAN · CPU 风扇",
+      "手册第 22 页规定单口上限为 2 A、24 W。4 针，带偏置防错导轨。接线由主板背面进入，挡片靠近右板边。"
+    ],
+    [
+      "CPU_OPT · CPU 风扇或水泵",
+      "CPU_OPT · CPU 风扇或水泵",
+      "手册第 22 页规定单口上限为 2 A、24 W。4 针，带偏置防错导轨。接线由主板背面进入，挡片靠近右板边。"
+    ],
+    [
+      "FAN2_PUMP · 系统风扇或水泵",
+      "FAN2_PUMP · 系统风扇或水泵",
+      "手册第 22 页规定单口上限为 2 A、24 W。4 针，带偏置防错导轨。接线由主板背面进入，挡片靠近右板边。"
+    ],
+    [
+      "SYS_FAN1 · 系统风扇",
+      "SYS_FAN1 · 系统风扇",
+      "手册第 22 页规定单口上限为 2 A、24 W。4 针，带偏置防错导轨。接线由主板背面进入，挡片在下侧。"
+    ],
+    [
+      "ARGB_V2_1 · 5 V ARGB Gen2",
+      "ARGB_V2_1 · 5 V ARGB Gen2",
+      "5 V、数据、空位、地。手册定义 3 A 及至多 256 颗 LED。背插灯条口与板上 DIMM 灯区分开。"
+    ],
+    [
+      "ARGB_V2_2 · 5 V ARGB Gen2",
+      "ARGB_V2_2 · 5 V ARGB Gen2",
+      "5 V、数据、空位、地。手册定义 3 A 及至多 256 颗 LED。背插灯条口与板上 DIMM 灯区分开。"
+    ],
+    [
+      "ARGB_V2_3 · 5 V ARGB Gen2",
+      "ARGB_V2_3 · 5 V ARGB Gen2",
+      "5 V、数据、空位、地。手册定义 3 A 及至多 256 颗 LED。背插灯条口与板上 DIMM 灯区分开。"
+    ],
+    [
+      "LED_C · 12 V RGB",
+      "LED_C · 12 V RGB",
+      "四针 12 V、G、R、B，最大 2 A，手册限定灯带长 2 m。"
+    ],
+    [
+      "F_PANEL · 前面板开关与灯",
+      "F_PANEL · 前面板开关与灯",
+      "手册第 28 页，HD、RES、PLED、PW。双排第 10 位留空，按背视图接线。"
+    ],
+    [
+      "F_AUDIO · 前置音频",
+      "F_AUDIO · 前置音频",
+      "第 8 位留空。机箱 HD AUDIO 接到 ALC1220 模拟音频区。"
+    ],
+    [
+      "FUSB_1 · 前置双 USB 2.0",
+      "FUSB_1 · 前置双 USB 2.0",
+      "双排第 9 位留空，第 10 位 NC，对应芯片组两口 USB 2.0。"
+    ],
+    [
+      "FUSB_2 · 前置双 USB 2.0",
+      "FUSB_2 · 前置双 USB 2.0",
+      "与 FUSB_1 同向，另接两路 USB 2.0。"
+    ],
+    [
+      "SPI_TPM · 安全模块插座",
+      "SPI_TPM · 安全模块插座",
+      "手册第 31 页第 3 位留空。标准件旋转 180° 后，公件的空 10 位置对准本板第 3 位。适配 GC-TPM2.0 SPI V2。"
+    ],
+    [
+      "CLR_CMOS · 清除 CMOS 跳线",
+      "CLR_CMOS · 清除 CMOS 跳线",
+      "CLR_RST 的上排双针，短接仅用于恢复设置。位置依据手册第 31 页。"
+    ],
+    [
+      "RST · 重启跳线",
+      "RST · 重启跳线",
+      "CLR_RST 下排双针用于系统重启，独立于上排的 CMOS 跳线。"
+    ],
+    [
+      "FU3C_10G · 前置 USB-C",
+      "FU3C_10G · 前置 USB-C",
+      "黑色 Type-E 座。芯片组提供一路 10 Gb/s USB 数据连接，前置线在主板背面垂直接入。"
+    ],
+    [
+      "FU3A_5G · 前置双 USB 5 Gb/s",
+      "FU3A_5G · 前置双 USB 5 Gb/s",
+      "USB 3.2 Gen 1，2.0 mm 双排，20 号脚为空，10 号 NC。背插转到机箱双 Type-A。"
+    ],
+    [
+      "SATA3_0 · SATA 6 Gb/s",
+      "SATA3_0 · SATA 6 Gb/s",
+      "B850 提供的独立 SATA 端口。七触片和折角舌片背面朝外。两口可组成 RAID 0 或 1，手册未列 M.2 禁用条件。"
+    ],
+    [
+      "SATA3_1 · SATA 6 Gb/s",
+      "SATA3_1 · SATA 6 Gb/s",
+      "B850 提供的独立 SATA 端口。七触片和折角舌片背面朝外。两口可组成 RAID 0 或 1，手册未列 M.2 禁用条件。"
+    ],
+    [
+      "ESPI_DB 调试排针",
+      "ESPI_DB 调试排针",
+      "正面底边的厂内调试排针。按实物可见针位建模，接口定义未公开。"
+    ],
+    [
+      "LED_DEMO 灯效测试座",
+      "LED_DEMO 灯效测试座",
+      "板底独立白色测试座，不计入用户可接的三只 ARGB 和一只 RGB 口。内针数量由照片估计。"
+    ],
+    [
+      "ITE IT8696E · Super I/O",
+      "ITE IT8696E · Super I/O",
+      "通过 eSPI 与处理器通信，负责板级监测、风扇等低速管理。128 引脚塑封体与定位点按近照重排。"
+    ],
+    [
+      "Realtek ALC1220 · HD Audio",
+      "Realtek ALC1220 · HD Audio",
+      "手册第 6 页显示音频直接挂接 AM5。后窗线路输出与麦克风、光纤 S/PDIF 和前置音频分别追踪。"
+    ],
+    [
+      "Realtek RTL8126 · 5GbE",
+      "Realtek RTL8126 · 5GbE",
+      "B850 下游 PCIe ×1 的 5 Gb/s 有线控制器。后窗红色 RJ45 距端口较近，丝印取同版微距。"
+    ],
+    [
+      "Genesys Logic GL850G · USB 2.0 Hub",
+      "Genesys Logic GL850G · USB 2.0 Hub",
+      "通过处理器的 USB 连接扩展出四个后置白舌片接口，和芯片组上的前置 USB 2.0 分开。"
+    ],
+    [
+      "PI3EQX1002 · USB 信号调理",
+      "PI3EQX1002 · USB 信号调理",
+      "同版微距显示 1002 短码。USB 信号调理的具体端点未公开，不用它推断 PCIe 通道切换。"
+    ],
+    [
+      "Realtek RTS5441S · Type-C 管理",
+      "Realtek RTS5441S · Type-C 管理",
+      "同版拆解的供电管理器，位于后置 USB-C 组附近。电源控制和 USB 数据归属分别核对。"
+    ],
+    [
+      "iTE 辅助控制器",
+      "iTE 辅助控制器",
+      "第二枚小型 iTE 封装靠近主 BIOS，丝印仅辨出 ITE。未把它直接认定为 Q-Flash 或板载灯控。"
+    ],
+    [
+      "M_BIOS · 512 Mbit SPI Flash",
+      "M_BIOS · 512 Mbit SPI Flash",
+      "手册第 11 页标明一枚 512 Mbit 固件存储器。原片可见 GigaDevice 字样，封装短码后缀未核实。"
+    ],
+    [
+      "晶振与时序外围",
+      "晶振与时序外围",
+      "GL850G、网卡与芯片组附近的晶振和时钟外围按可见外形建立。时钟发生器没有可核实独立料号，具体时钟网络为推断。"
+    ],
+    [
+      "音频电容 · 金色三枚",
+      "音频电容 · 金色三枚",
+      "ALC1220 旁三颗金色套筒电解电容，外露位置由卸甲照片核对。"
+    ],
+    [
+      "AMD B850 · 单芯片组",
+      "AMD B850 · 单芯片组",
+      "单颗 B850，位于右下方四孔散热器内。19 mm 绿基板与中央裸晶的比例来自同版扫描。处理器上行 PCIe 4.0 ×4，连接下方长槽、第三盘位、SATA、网络和 USB。"
+    ],
+    [
+      "VRM 输入滤波电容",
+      "VRM 输入滤波电容",
+      "由单个背部 EPS 向上排及左排供能。两组 16 V 铝壳电容按同版原片定位，电容量标识取可读样品。"
+    ],
+    [
+      "输出固态滤波电容",
+      "输出固态滤波电容",
+      "左侧十枚并有两枚偏置，另含上边电容组。按原片重排可辨电压和容值，未补批号。"
+    ],
+    [
+      "左排十枚模压功率电感",
+      "左排十枚模压功率电感",
+      "八枚核心电感与下方两枚辅助电感。相位归属综合同版功率器件和电源分组图，精确网表未公开。"
+    ],
+    [
+      "顶排两枚 SoC 功率电感",
+      "顶排两枚 SoC 功率电感",
+      "顶边两枚长方形电感，对应两颗集成功率级。相位归属按同版照片和控制器功能推定。"
+    ],
+    [
+      "辅助电源驱动和控制网络",
+      "辅助电源驱动和控制网络",
+      "左下两相附近的驱动和上下桥分开，另外两颗控制 IC 由照片确定位置，封装功能尚待点位图验证。"
+    ],
+    [
+      "核心 1 · NCP302155R",
+      "核心 1 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 2 · NCP302155R",
+      "核心 2 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 3 · NCP302155R",
+      "核心 3 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 4 · NCP302155R",
+      "核心 4 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 5 · NCP302155R",
+      "核心 5 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 6 · NCP302155R",
+      "核心 6 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 7 · NCP302155R",
+      "核心 7 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "核心 8 · NCP302155R",
+      "核心 8 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "SoC 1 · NCP302155R",
+      "SoC 1 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "SoC 2 · NCP302155R",
+      "SoC 2 · NCP302155R",
+      "安森美集成驱动和上下桥。八颗位于左排，两颗位于顶部。相位次序按位置编号，未知控制器内部先后。"
+    ],
+    [
+      "辅助相 1 · 4C10N 上桥",
+      "辅助相 1 · 4C10N 上桥",
+      "分立 MOSFET 与 NCP302155R 不同。对应 RT3672EE 的两相辅助电源，位置按左侧末端两组同版图片。"
+    ],
+    [
+      "辅助相 1 · 4C06N 下桥",
+      "辅助相 1 · 4C06N 下桥",
+      "分立 MOSFET 与 NCP302155R 不同。对应 RT3672EE 的两相辅助电源，位置按左侧末端两组同版图片。"
+    ],
+    [
+      "辅助相 2 · 4C10N 上桥",
+      "辅助相 2 · 4C10N 上桥",
+      "分立 MOSFET 与 NCP302155R 不同。对应 RT3672EE 的两相辅助电源，位置按左侧末端两组同版图片。"
+    ],
+    [
+      "辅助相 2 · 4C06N 下桥",
+      "辅助相 2 · 4C06N 下桥",
+      "分立 MOSFET 与 NCP302155R 不同。对应 RT3672EE 的两相辅助电源，位置按左侧末端两组同版图片。"
+    ],
+    [
+      "RT3678BE · 主 PWM",
+      "RT3678BE · 主 PWM",
+      "Richtek，负责核心和 SoC 的 8+2 供电。白色检查点可见。"
+    ],
+    [
+      "RT3672EE · 辅助 PWM",
+      "RT3672EE · 辅助 PWM",
+      "Richtek，负责两相辅助电源。封装的黄色检查点与左下角定位点单独保留。"
+    ],
+    [
+      "内存辅助稳压与保护器件",
+      "内存辅助稳压与保护器件",
+      "上边及 DDR5 右侧稳压器、R15 电感、低压功率封装和滤波电容。角色由所在区域推断，未将它们计入 CPU 的 8+2+2 相。"
+    ],
+    [
+      "芯片组与存储辅助电源",
+      "芯片组与存储辅助电源",
+      "芯片组右侧和 M.2 区域的电感、MOS 和铝聚合物电容。器件料号未读出。"
+    ],
+    [
+      "M2A_CPU · 处理器直连 2280",
+      "M2A_CPU · 处理器直连 2280",
+      "仅 NVMe 2280，Ryzen 9000 / 7000 支持 Gen5 ×4 或 ×2，Phoenix 1 / 2 为 Gen4 ×4 或 ×2。上下散热层及 EZ-Flex 弹性托板。"
+    ],
+    [
+      "M2A_CPU · EZ-Latch Plus",
+      "M2A_CPU · EZ-Latch Plus",
+      "80 mm 定位点，金属定位柱、回位环和黑色免工具卡扣。按手册 26–27 页斜插盘后压平端部。"
+    ],
+    [
+      "M2B_CPU · 第二组处理器直连 2280",
+      "M2B_CPU · 第二组处理器直连 2280",
+      "仅 NVMe 2280，Gen4 ×4 或 ×2。搭配 Phoenix 2 时最多 ×2。与下方 M2C_SB 共用上盖。"
+    ],
+    [
+      "M2B_CPU · EZ-Latch Plus",
+      "M2B_CPU · EZ-Latch Plus",
+      "80 mm 定位点，金属定位柱、回位环和黑色免工具卡扣。按手册 26–27 页斜插盘后压平端部。"
+    ],
+    [
+      "M2C_SB · B850 下游 2280",
+      "M2C_SB · B850 下游 2280",
+      "仅 NVMe 2280，Gen4 ×4 或 ×2，和其他芯片组外设共用上行。移开长盖即可操作。"
+    ],
+    [
+      "M2C_SB · EZ-Latch Plus",
+      "M2C_SB · EZ-Latch Plus",
+      "80 mm 定位点，金属定位柱、回位环和黑色免工具卡扣。按手册 26–27 页斜插盘后压平端部。"
+    ],
+    [
+      "CR2032 · 纽扣电池和电池座",
+      "CR2032 · 纽扣电池和电池座",
+      "位于下方长盖下面，靠近音频区。可拆外圈、止退金属簧与同心拉丝电池盖。正极朝外。"
+    ],
+    [
+      "M.2 EZ-Flex · 独立托板",
+      "M.2 EZ-Flex · 独立托板",
+      "黑色板体跨过螺柱，支承上方 2280 固态盘。顶面薄膜、弹性垫和底板分开，未装盘状态保留保护膜。"
+    ],
+    [
+      "M2A_CPU · 上导热垫",
+      "M2A_CPU · 上导热垫",
+      "黑色长垫在白色上盖背面，拆装时和上盖一起移开。材料压缩量为估计。"
+    ],
+    [
+      "M.2 Thermal Guard L · 独立散热片",
+      "M.2 Thermal Guard L · 独立散热片",
+      "左侧转动 EZ-Latch Click 卡扣，抬起白色盖板。末端薄舌插入右侧金属座。保留正面淡色鹰徽和 M.2 字样。"
+    ],
+    [
+      "M.2 Thermal Guard Ext. · 两条上导热垫",
+      "M.2 Thermal Guard Ext. · 两条上导热垫",
+      "背面两条独立垫片，对应 M2B_CPU 和 M2C_SB。手册说明盘底按单面或双面 SSD 选择厚薄橡胶支撑，未装盘状态不预贴可选垫块。"
+    ],
+    [
+      "芯片组导热接触层",
+      "芯片组导热接触层",
+      "散热器底面有黑色边框与中央导热层，位置与裸晶对齐。层厚取自模型。"
+    ],
+    [
+      "B850 · 四柱独立散热器",
+      "B850 · 四柱独立散热器",
+      "铝制芯片组散热件独立于长盖。右侧长圆窗为三颗电容留空，右端旋扣固定上方整片 M.2 盖。"
+    ],
+    [
+      "下盖 EZ-Latch Click · 快拆旋扣",
+      "下盖 EZ-Latch Click · 快拆旋扣",
+      "位于主板右缘。按手册顺时针旋转后抬起下盖，露出两处 NVMe 盘位和两枚底排机箱孔。"
+    ],
+    [
+      "M.2 Thermal Guard Ext. · 跨槽大盖板",
+      "M.2 Thermal Guard Ext. · 跨槽大盖板",
+      "独立双盘散热盖，中央长孔避让 PCIEX4，右端为旋扣槽。与同版实物一致，安装机箱底排两处螺丝和更换电池时要先取下此盖。"
+    ],
+    [
+      "双色 AORUS 斜刻与 STEALTH 铭牌",
+      "双色 AORUS 斜刻与 STEALTH 铭牌",
+      "沿浅色阳极层与拉丝铝的分界分别排印同一字标。细线纹通过曲线矢量重绘，反光由金属材质产生。"
+    ],
+    [
+      "VRM 热垫 · 两套底部",
+      "VRM 热垫 · 两套底部",
+      "同版拆卸照片显示两块独立铝散热件，下侧分别贴导热垫。保留灰色功率级垫和蓝灰电感垫，压缩量及导热率未复测。"
+    ],
+    [
+      "顶排铝制开槽散热器",
+      "顶排铝制开槽散热器",
+      "正视顶边独立型材，右端可见五道水平槽。扁平延伸件在输入电容上方留出空腔。表面九道平行斜线单独重绘。"
+    ],
+    [
+      "VRM Thermal Armor Advanced · H 形型材",
+      "VRM Thermal Armor Advanced · H 形型材",
+      "左侧独立 H 形截面。双接触面分别压在 MOS 和电感热垫上。外侧跨过 I/O 连接器的盖板可独立拆看，未加照片中不存在的热管。"
+    ],
+    [
+      "一体式 I/O 白色罩",
+      "一体式 I/O 白色罩",
+      "白色主平面跨过后窗，高低两层型材之间保留台阶。上端锐角避开顶排机箱孔，底端三角片下留出中排机箱孔。"
+    ],
+    [
+      "DDR5 旁四枚 RGB 灯珠",
+      "DDR5 旁四枚 RGB 灯珠",
+      "扫描图可见四枚方形封装，沿右侧纵向排列。实装照证实边缘照明。交互模拟为单个可调区域，控制协议与灯珠地址未核实。"
+    ],
+    [
+      "内存侧雾面导光条",
+      "内存侧雾面导光条",
+      "在右侧饰条下方模拟光扩散。发光外观参照技嘉产品图，导光层截面和透射率为估计。"
+    ],
+    [
+      "右缘斜线装饰条",
+      "右缘斜线装饰条",
+      "内存槽右方的银色悬空饰条，遮蔽背插供电焊脚。两端以螺柱与 PCB 紧固，内侧有九道折线。"
+    ],
+    [
+      "VRM 和饰条固定螺柱",
+      "VRM 和饰条固定螺柱",
+      "背面黑色绝缘环对应供电散热器和右侧饰条的固定点。内部柱高与螺丝杆长为模型量，未核实原厂螺纹。"
+    ],
+    [
+      "UD Base Plate · 白色强化背甲",
+      "UD Base Plate · 白色强化背甲",
+      "切出 AM5、背插接线区与机箱孔。左上避开 EPS 和固定件，侧边留 ATX、USB-C、SATA 及底排接头。原片显示内面九块隔离贴，未添加额外 VRM 背面热垫。"
+    ],
+    [
+      "背甲隔离泡棉",
+      "背甲隔离泡棉",
+      "按同版背甲内面分布设置隔离泡棉。厚度和压缩量为模型估值。"
+    ],
+    [
+      "背甲沉头螺丝",
+      "背甲沉头螺丝",
+      "五枚固定件与供电散热器背部螺丝区分。独立背甲先从背面移开，保留 AM5 承力板。"
+    ],
+    [
+      "重启",
+      "重启",
+      "后置复位按键，与背面 CLR_RST 跳针的复位端同属系统复位功能。"
+    ],
+    [
+      "清除 CMOS",
+      "清除 CMOS",
+      "后置清除 CMOS 按键。清除前请关机并断开电源。"
+    ],
+    [
+      "电源开关",
+      "电源开关",
+      "板载后置电源按钮。"
+    ],
+    [
+      "Q-Flash Plus",
+      "Q-Flash Plus",
+      "独立刷新 BIOS 的后置按键。匹配网口正下方标有 BIOS 的红色 USB 口及 QFLED 指示灯。"
+    ],
+    [
+      "DisplayPort 1.4",
+      "DisplayPort 1.4",
+      "处理器核显输出。最高 3840 × 2160 @ 144 Hz，需 CPU 支持。单角防呆，20 触点。"
+    ],
+    [
+      "HDMI 2.1",
+      "HDMI 2.1",
+      "支持 HDMI 2.1 TMDS。最高 4096 × 2160 @ 60 Hz，取决于处理器核显。按照片做两侧收角、接地弹片及双面 19 触点。"
+    ],
+    [
+      "USB 2.0 · 后置四口",
+      "USB 2.0 · 后置四口",
+      "白色插片、每孔四个触点。GL850G 集线器把处理器的一路 USB 2.0 扩至四口，共享上行。"
+    ],
+    [
+      "USB 3.2 Gen 1 · 后置四口",
+      "USB 3.2 Gen 1 · 后置四口",
+      "四只蓝舌 USB-A，单口标称 5 Gb/s。处理器提供三个，B850 提供一个，手册没有逐口编号。"
+    ],
+    [
+      "Realtek 5G · RJ45",
+      "Realtek 5G · RJ45",
+      "板载 5GbE，八条镀金簧片、卡扣槽与两枚状态灯，支持 100/1000/2500/5000 Mb/s。"
+    ],
+    [
+      "BIOS USB · Type-A",
+      "BIOS USB · Type-A",
+      "网口下方的红舌 Type-A，USB 3.2 Gen 2，最高 10 Gb/s。Q-Flash Plus 的 BIOS U 盘接在此处。"
+    ],
+    [
+      "USB-C · 10 Gb/s",
+      "USB-C · 10 Gb/s",
+      "网口下层的 Type-C，USB 3.2 Gen 2，最高 10 Gb/s。"
+    ],
+    [
+      "线路输出 · 3.5 mm",
+      "线路输出 · 3.5 mm",
+      "后置 3.5 mm 模拟插孔。与前置音频配合可重映射多声道。"
+    ],
+    [
+      "麦克风 · 3.5 mm",
+      "麦克风 · 3.5 mm",
+      "后置 3.5 mm 模拟插孔。与前置音频配合可重映射多声道。"
+    ],
+    [
+      "光纤 S/PDIF OUT",
+      "光纤 S/PDIF OUT",
+      "方形光纤数字输出，具有铰接式防尘挡片、拨簧和内部发光端。"
+    ],
+    [
+      "E-Key · 无线模块竖插座",
+      "E-Key · 无线模块竖插座",
+      "RTL8922AE 的 2230 竖插 M.2 座。按 E-Key 位置 1–23 和 32–75 分两侧建触片，防呆舌在槽内。"
+    ],
+    [
+      "Realtek RTL8922AE · Wi-Fi 7",
+      "Realtek RTL8922AE · Wi-Fi 7",
+      "手册列出 RTL8922AE，支持 160 MHz。2×2 Wi-Fi 7 与蓝牙共卡，WLAN 走 PCIe，蓝牙走 USB。具体板上器件布局按 2230 封装拟合。"
+    ],
+    [
+      "RTL8922AE · 基带与射频",
+      "RTL8922AE · 基带与射频",
+      "无线模块内主芯片、射频及外围封装的体积示意。未取得本卡去罩微距和可辨批次。"
+    ],
+    [
+      "无线卡 · 金属屏蔽片",
+      "无线卡 · 金属屏蔽片",
+      "镀镍壳与型号贴纸。可移开查看内部器件。"
+    ],
+    [
+      "WIFI EZ-Plug · 双天线端子",
+      "WIFI EZ-Plug · 双天线端子",
+      "两路同轴射频共用一个椭圆形快插插头。按挡板正视照建白色防错扣位、簧触点和介质层。"
+    ],
+    [
+      "双路同轴线",
+      "双路同轴线",
+      "连接两处射频插座与快插天线座。线长及壳内走向按可容空间估计。"
+    ],
+    [
+      "Wi-Fi 7 · 不锈钢外罩",
+      "Wi-Fi 7 · 不锈钢外罩",
+      "竖插卡的外部屏蔽罩。独立于 I/O 挡板，拆卸后可以观察射频走线与 2230 插座。"
+    ],
+    [
+      "一体式 I/O 挡板",
+      "一体式 I/O 挡板",
+      "细白漆面下是冲切金属。四只后置按键、QFLED、14 个斜散热孔、直出式天线快插口与所有 I/O 均真实开孔。"
+    ],
+    [
+      "CPU、DRAM、VGA 与 BOOT 自检灯",
+      "CPU、DRAM、VGA 与 BOOT 自检灯",
+      "四个独立故障指示位置。未模拟通电故障状态，灯珠为熄灭态，与右侧装饰灯区分开。"
+    ],
+    [
+      "小信号管与局部调节器",
+      "小信号管与局部调节器",
+      "裸板上可见两排或三脚器件。底部音频、USB 和沿边局部电源只按轮廓、尺寸及焊脚拟合，没有据此认定器件型号或内部路径。"
+    ],
+    [
+      "正面去耦、阻容和测点",
+      "正面去耦、阻容和测点",
+      "由裸板扫描测得候选中心。用实际分件投影扣除重复和干涉后，将阵列拟合为 0201 至 0805 阻容。封装、电气值、极性及个别焊垫的装贴状态并未逐点核实。"
+    ],
+    [
+      "背面阻容、滤波与焊端",
+      "背面阻容、滤波与焊端",
+      "由裸板扫描测得候选中心。用实际分件投影扣除重复和干涉后，将阵列拟合为 0201 至 0805 阻容。封装、电气值、极性及个别焊垫的装贴状态并未逐点核实。"
+    ]
+  ],
+  "note": "GIGABYTE B850M AORUS STEALTH ICE，REV 1.0，microATX 244 × 244 mm。按原厂手册 1002、iXBT 正反拆甲扫描及 PC Unboxing 同款装机照配准。24 针、EPS、风扇、SATA 和机箱接线须由托盘背面接入，机箱要有对应开口。层高、壳内细节、阻容及无线卡内部按外形拟合。板内铜层与每路 MUX 点位没有公开证据。四枚灯珠以一个区域模拟，芯片显微图为功能示意。",
+  "evidence": [
+    [
+      "技嘉 B850M AORUS STEALTH ICE · Rev.1002 英文手册",
+      "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf",
+      "4–6 页布局和拓扑，9–11 页规格，15 页内存，17–20 页 I/O，21–32 页电源、背插、灯带与存储。"
+    ],
+    [
+      "iXBT · 同款正面扫描含装甲",
+      "https://www.ixbt.com/img/r30/00/02/98/55/scanfrontwithcooler.jpg",
+      "B850M AORUS STEALTH ICE 同型号。同款正面扫描含装甲。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 拆下所有装甲的正面扫描，REV 1.0",
+      "https://www.ixbt.com/img/r30/00/02/98/55/scanfront.jpg",
+      "B850M AORUS STEALTH ICE 同型号。拆下所有装甲的正面扫描，REV 1.0。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 拆甲背面扫描，接线方向和双面贴装",
+      "https://www.ixbt.com/img/r30/00/02/98/55/scanback.jpg",
+      "B850M AORUS STEALTH ICE 同型号。拆甲背面扫描，接线方向和双面贴装。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · UD Base Plate 与八孔",
+      "https://www.ixbt.com/img/r30/00/02/98/55/scanbackwithcooler.jpg",
+      "B850M AORUS STEALTH ICE 同型号。UD Base Plate 与八孔。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · I/O 挡板及前部层高",
+      "https://www.ixbt.com/img/r30/00/02/98/55/iso1.jpg",
+      "B850M AORUS STEALTH ICE 同型号。I/O 挡板及前部层高。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 散热甲和后置端口",
+      "https://www.ixbt.com/img/r30/00/02/98/55/iso2.jpg",
+      "B850M AORUS STEALTH ICE 同型号。散热甲和后置端口。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · AM5、扣条与 VRM 立面",
+      "https://www.ixbt.com/img/r30/00/02/98/55/socket.jpg",
+      "B850M AORUS STEALTH ICE 同型号。AM5、扣条与 VRM 立面。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 双扣 DDR5 四槽与灯区",
+      "https://www.ixbt.com/img/r30/00/02/98/55/dimms.jpg",
+      "B850M AORUS STEALTH ICE 同型号。双扣 DDR5 四槽与灯区。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 金属主槽、键位和触点",
+      "https://www.ixbt.com/img/r30/00/02/98/55/pcie.jpg",
+      "B850M AORUS STEALTH ICE 同型号。金属主槽、键位和触点。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 快拆按钮与传动杆",
+      "https://www.ixbt.com/img/r30/00/02/98/55/ezlatchplus.jpg",
+      "B850M AORUS STEALTH ICE 同型号。快拆按钮与传动杆。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 三盘位拆下散热叶片",
+      "https://www.ixbt.com/img/r30/00/02/98/55/m2.jpg",
+      "B850M AORUS STEALTH ICE 同型号。三盘位拆下散热叶片。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 长散热甲与外部轮廓",
+      "https://www.ixbt.com/img/r30/00/02/98/55/m2withcooler.jpg",
+      "B850M AORUS STEALTH ICE 同型号。长散热甲与外部轮廓。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 后窗 I/O 正视",
+      "https://www.ixbt.com/img/r30/00/02/98/55/backside.jpg",
+      "B850M AORUS STEALTH ICE 同型号。后窗 I/O 正视。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · Genesys Logic GL850G 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/genesyslogicgl850gusb20typea.jpg",
+      "B850M AORUS STEALTH ICE 同型号。Genesys Logic GL850G 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · PI3EQX1002 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/diodesincorporatedexpericompi3eqx1002usb32gen2redriver.jpg",
+      "B850M AORUS STEALTH ICE 同型号。PI3EQX1002 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · Realtek RTS5441S 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/realtekrts5441stypecpower.jpg",
+      "B850M AORUS STEALTH ICE 同型号。Realtek RTS5441S 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · RTL8126 网卡微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/realtekrtl81265gbit.jpg",
+      "B850M AORUS STEALTH ICE 同型号。RTL8126 网卡微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 双馈天线与 E-Key 竖卡",
+      "https://www.ixbt.com/img/r30/00/02/98/55/realtekrtl8922wifi71.jpg",
+      "B850M AORUS STEALTH ICE 同型号。双馈天线与 E-Key 竖卡。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 无线模组原贴纸与金手指",
+      "https://www.ixbt.com/img/r30/00/02/98/55/realtekrtl8922wifi72.jpg",
+      "B850M AORUS STEALTH ICE 同型号。无线模组原贴纸与金手指。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 挡板背面与真实开窗",
+      "https://www.ixbt.com/img/r30/00/02/98/55/backpanel.jpg",
+      "B850M AORUS STEALTH ICE 同型号。挡板背面与真实开窗。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · ITE IT8696E 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/iteit8696multiio.jpg",
+      "B850M AORUS STEALTH ICE 同型号。ITE IT8696E 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 诊断灯和板边",
+      "https://www.ixbt.com/img/r30/00/02/98/55/leds.jpg",
+      "B850M AORUS STEALTH ICE 同型号。诊断灯和板边。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · Q-Flash Plus 专用端口",
+      "https://www.ixbt.com/img/r30/00/02/98/55/qflashplus.jpg",
+      "B850M AORUS STEALTH ICE 同型号。Q-Flash Plus 专用端口。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 无线天线与底部灯效",
+      "https://www.ixbt.com/img/r30/00/02/98/55/qflashplus2.jpg",
+      "B850M AORUS STEALTH ICE 同型号。无线天线与底部灯效。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · ALC1220 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/realtekalc1220.jpg",
+      "B850M AORUS STEALTH ICE 同型号。ALC1220 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 音频分割和电容组",
+      "https://www.ixbt.com/img/r30/00/02/98/55/audio1.jpg",
+      "B850M AORUS STEALTH ICE 同型号。音频分割和电容组。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 背插供电与背甲",
+      "https://www.ixbt.com/img/r30/00/02/98/55/power.jpg",
+      "B850M AORUS STEALTH ICE 同型号。背插供电与背甲。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 功率级和三组电源相位",
+      "https://www.ixbt.com/img/r30/00/02/98/55/vrm.jpg",
+      "B850M AORUS STEALTH ICE 同型号。功率级和三组电源相位。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · RT3678BE 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/richtekrt3638pwm12phases.jpg",
+      "B850M AORUS STEALTH ICE 同型号。RT3678BE 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · RT3672EE 微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/richtekrt3672pwm2phases.jpg",
+      "B850M AORUS STEALTH ICE 同型号。RT3672EE 微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 安森美功率级微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/onncp302155mosfets55a.jpg",
+      "B850M AORUS STEALTH ICE 同型号。安森美功率级微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 上桥与下桥微距",
+      "https://www.ixbt.com/img/r30/00/02/98/55/onntmfs4c06b4c10bmosfets69a.jpg",
+      "B850M AORUS STEALTH ICE 同型号。上桥与下桥微距。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 芯片组散热器及卡扣",
+      "https://www.ixbt.com/img/r30/00/02/98/55/chipsetradiator.jpg",
+      "B850M AORUS STEALTH ICE 同型号。芯片组散热器及卡扣。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 五块可拆散热件背面、导热垫",
+      "https://www.ixbt.com/img/r30/00/02/98/55/cooler1.jpg",
+      "B850M AORUS STEALTH ICE 同型号。五块可拆散热件背面、导热垫。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 散热组件正面、装饰纹",
+      "https://www.ixbt.com/img/r30/00/02/98/55/cooler2.jpg",
+      "B850M AORUS STEALTH ICE 同型号。散热组件正面、装饰纹。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 背甲内面及泡棉",
+      "https://www.ixbt.com/img/r30/00/02/98/55/backplate.jpg",
+      "B850M AORUS STEALTH ICE 同型号。背甲内面及泡棉。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "iXBT · 灯带位置与亮灯状态",
+      "https://www.ixbt.com/img/r30/00/02/98/55/light1.jpg",
+      "B850M AORUS STEALTH ICE 同型号。灯带位置与亮灯状态。来源 https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 白色保护盖与整板正面",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-5.jpg",
+      "B850M AORUS STEALTH ICE 同型号。白色保护盖与整板正面。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · VRM 铝件层次与出风",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-7.jpg",
+      "B850M AORUS STEALTH ICE 同型号。VRM 铝件层次与出风。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 白色 AM5 盖及文字",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-8.jpg",
+      "B850M AORUS STEALTH ICE 同型号。白色 AM5 盖及文字。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · AM5 去盖及双区针阵",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-9.jpg",
+      "B850M AORUS STEALTH ICE 同型号。AM5 去盖及双区针阵。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · DDR5 及板边装饰",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-10.jpg",
+      "B850M AORUS STEALTH ICE 同型号。DDR5 及板边装饰。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 扩展区与两枚 PCIe 槽",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-11.jpg",
+      "B850M AORUS STEALTH ICE 同型号。扩展区与两枚 PCIe 槽。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · M.2 热垫覆盖范围",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-12.jpg",
+      "B850M AORUS STEALTH ICE 同型号。M.2 热垫覆盖范围。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 裸露 M.2 区与芯片组散热甲",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-13.jpg",
+      "B850M AORUS STEALTH ICE 同型号。裸露 M.2 区与芯片组散热甲。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · CR2032 电池与副槽",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-14.jpg",
+      "B850M AORUS STEALTH ICE 同型号。CR2032 电池与副槽。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 一体后窗标示",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-15.jpg",
+      "B850M AORUS STEALTH ICE 同型号。一体后窗标示。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 背插总成",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-6.jpg",
+      "B850M AORUS STEALTH ICE 同型号。背插总成。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · EPS 八针插头",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-16.jpg",
+      "B850M AORUS STEALTH ICE 同型号。EPS 八针插头。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 背部 ATX 与 CPU 风扇接头",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-17.jpg",
+      "B850M AORUS STEALTH ICE 同型号。背部 ATX 与 CPU 风扇接头。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · SATA、前面板与 USB",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-18.jpg",
+      "B850M AORUS STEALTH ICE 同型号。SATA、前面板与 USB。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 底排背插键位",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-19.jpg",
+      "B850M AORUS STEALTH ICE 同型号。底排背插键位。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · KING 15 PRO 机箱开窗",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-20.jpg",
+      "B850M AORUS STEALTH ICE 同型号。KING 15 PRO 机箱开窗。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 底部走线受托盘限制",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-21.jpg",
+      "B850M AORUS STEALTH ICE 同型号。底部走线受托盘限制。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 单 EPS 紧固路径",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-22.jpg",
+      "B850M AORUS STEALTH ICE 同型号。单 EPS 紧固路径。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 托盘和背线仓净深",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-23.jpg",
+      "B850M AORUS STEALTH ICE 同型号。托盘和背线仓净深。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 理线盖关闭后可达性",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-24.jpg",
+      "B850M AORUS STEALTH ICE 同型号。理线盖关闭后可达性。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "PC Unboxing · 内存右侧灯珠实装",
+      "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-33.jpg",
+      "B850M AORUS STEALTH ICE 同型号。内存右侧灯珠实装。来源 https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "技嘉 · ComputerBase 收录 · 银白色正面官方图",
+      "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/2-1080.9a8ae53f.jpg",
+      "B850M AORUS STEALTH ICE 同型号。银白色正面官方图。来源 https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "技嘉 · ComputerBase 收录 · I/O 侧斜视",
+      "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/3-1080.afcb9f79.jpg",
+      "B850M AORUS STEALTH ICE 同型号。I/O 侧斜视。来源 https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "技嘉 · ComputerBase 收录 · 右缘板甲斜视",
+      "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/4-1080.f2e3160e.jpg",
+      "B850M AORUS STEALTH ICE 同型号。右缘板甲斜视。来源 https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "技嘉 · ComputerBase 收录 · 背插标示与接头方向",
+      "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/5-1080.0935d9ec.jpg",
+      "B850M AORUS STEALTH ICE 同型号。背插标示与接头方向。来源 https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ],
+    [
+      "技嘉 · ComputerBase 收录 · 白色后窗及按键",
+      "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/6-1080.1061d0fb.jpg",
+      "B850M AORUS STEALTH ICE 同型号。白色后窗及按键。来源 https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/ 。原片仅作定标及可辨字行依据，未核实其他批次。"
+    ]
+  ],
+  "keywords": [
+    "B850M AORUS STEALTH ICE"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "boardFit": {
+    "width": 244,
+    "height": 244,
+    "thickness": 1.8,
+    "holes": [
+      [
+        33.02,
+        -6.35
+      ],
+      [
+        165.1,
+        -6.35
+      ],
+      [
+        237.49,
+        -6.35
+      ],
+      [
+        10.16,
+        -163.83
+      ],
+      [
+        165.1,
+        -163.83
+      ],
+      [
+        237.49,
+        -163.83
+      ],
+      [
+        10.16,
+        -209.55
+      ],
+      [
+        165.1,
+        -229.87
+      ]
+    ],
+    "io": {
+      "id": "IO_PLATE",
+      "min": [
+        -5.721,
+        -158.333,
+        -4.167
+      ],
+      "max": [
+        -4.209,
+        2.273,
+        45.087
+      ]
+    },
+    "cpu": {
+      "id": "AM5",
+      "min": [
+        103.55,
+        -102.16,
+        0.04
+      ],
+      "max": [
+        154.55,
+        -49.66,
+        4.81
+      ]
+    },
+    "peg": {
+      "id": "PCIEX16",
+      "min": [
+        42.41,
+        -166.514,
+        -3.048
+      ],
+      "max": [
+        131.81,
+        -158.046,
+        11.284
+      ]
+    },
+    "outliers": [
+      {
+        "id": "CPU_BACK",
+        "min": [
+          96.79,
+          -128.21,
+          -5.658
+        ],
+        "max": [
+          161.31,
+          -23.61,
+          2.357
+        ]
+      },
+      {
+        "id": "ATX_12V_2X4",
+        "min": [
+          53.243,
+          -9.925,
+          -14.568
+        ],
+        "max": [
+          71.717,
+          0.8054,
+          1.35
+        ]
+      },
+      {
+        "id": "ATX",
+        "min": [
+          231.305,
+          -121.92,
+          -14.632
+        ],
+        "max": [
+          242.805,
+          -69.72,
+          1.42
+        ]
+      },
+      {
+        "id": "CPU_FAN",
+        "min": [
+          232.075,
+          -57.955,
+          -11.6426
+        ],
+        "max": [
+          237.865,
+          -47.265,
+          1.2
+        ]
+      },
+      {
+        "id": "CPU_OPT",
+        "min": [
+          232.075,
+          -69.035,
+          -11.6426
+        ],
+        "max": [
+          237.865,
+          -58.345,
+          1.2
+        ]
+      },
+      {
+        "id": "FAN2_PUMP",
+        "min": [
+          232.075,
+          -228.695,
+          -11.6426
+        ],
+        "max": [
+          237.865,
+          -218.005,
+          1.2
+        ]
+      },
+      {
+        "id": "SYS_FAN1",
+        "min": [
+          207.245,
+          -237.725,
+          -11.6426
+        ],
+        "max": [
+          217.935,
+          -231.935,
+          1.2
+        ]
+      },
+      {
+        "id": "ARGB_V2_1",
+        "min": [
+          85.9192,
+          -237.9308,
+          -10.2724
+        ],
+        "max": [
+          96.0208,
+          -235.4492,
+          1.2
+        ]
+      },
+      {
+        "id": "ARGB_V2_2",
+        "min": [
+          235.2192,
+          -45.2708,
+          -10.2724
+        ],
+        "max": [
+          237.7008,
+          -35.1692,
+          1.2
+        ]
+      },
+      {
+        "id": "ARGB_V2_3",
+        "min": [
+          71.6992,
+          -237.9308,
+          -10.2724
+        ],
+        "max": [
+          81.8008,
+          -235.4492,
+          1.2
+        ]
+      },
+      {
+        "id": "LED_C",
+        "min": [
+          100.14,
+          -237.96,
+          -10.34
+        ],
+        "max": [
+          110.3,
+          -235.42,
+          1.2
+        ]
+      },
+      {
+        "id": "F_PANEL",
+        "min": [
+          225.0292,
+          -237.8308,
+          -10.2724
+        ],
+        "max": [
+          237.6708,
+          -232.8092,
+          1.2
+        ]
+      },
+      {
+        "id": "F_AUDIO",
+        "min": [
+          29.5192,
+          -239.1508,
+          -10.508
+        ],
+        "max": [
+          42.1608,
+          -234.1292,
+          1.2
+        ]
+      },
+      {
+        "id": "FUSB_1",
+        "min": [
+          140.8892,
+          -238.8608,
+          -10.518
+        ],
+        "max": [
+          153.5308,
+          -233.8392,
+          1.2
+        ]
+      },
+      {
+        "id": "FUSB_2",
+        "min": [
+          127.3192,
+          -238.8608,
+          -10.518
+        ],
+        "max": [
+          139.9608,
+          -233.8392,
+          1.2
+        ]
+      },
+      {
+        "id": "SPI_TPM",
+        "min": [
+          113.213,
+          -237.997,
+          -10.2692
+        ],
+        "max": [
+          125.167,
+          -234.043,
+          1.2
+        ]
+      },
+      {
+        "id": "CLR_CMOS",
+        "min": [
+          218.68,
+          -235.32,
+          -10.34
+        ],
+        "max": [
+          223.76,
+          -232.78,
+          1.2
+        ]
+      },
+      {
+        "id": "RST",
+        "min": [
+          218.68,
+          -237.86,
+          -10.34
+        ],
+        "max": [
+          223.76,
+          -235.32,
+          1.2
+        ]
+      },
+      {
+        "id": "FU3C_10G",
+        "min": [
+          234.4,
+          -138.835,
+          -13.01
+        ],
+        "max": [
+          241.305,
+          -124.545,
+          0.457
+        ]
+      },
+      {
+        "id": "FU3A_5G",
+        "min": [
+          180.855,
+          -238.685,
+          -14.278
+        ],
+        "max": [
+          204.265,
+          -229.855,
+          1.22
+        ]
+      },
+      {
+        "id": "SATA3_0",
+        "min": [
+          231.56,
+          -198.66,
+          -16.351
+        ],
+        "max": [
+          239.08,
+          -180.92,
+          1.31
+        ]
+      },
+      {
+        "id": "SATA3_1",
+        "min": [
+          231.56,
+          -216.97,
+          -16.351
+        ],
+        "max": [
+          239.08,
+          -199.23,
+          1.31
+        ]
+      },
+      {
+        "id": "GUARD_LATCH",
+        "min": [
+          0.19,
+          -229.73,
+          0.052
+        ],
+        "max": [
+          244.38,
+          -194.4472,
+          13.16
+        ]
+      },
+      {
+        "id": "IO_HOOD",
+        "min": [
+          -4.37,
+          -181.12,
+          11.049
+        ],
+        "max": [
+          41.865,
+          -0.308,
+          44.264
+        ]
+      },
+      {
+        "id": "UD_BASE",
+        "min": [
+          2.88,
+          -228.36,
+          -5.853
+        ],
+        "max": [
+          227.28,
+          -0.35,
+          -4.19
+        ]
+      },
+      {
+        "id": "UD_FOAM",
+        "min": [
+          29.88,
+          -214.12,
+          -4.195
+        ],
+        "max": [
+          220.12,
+          -3.88,
+          -1.92
+        ]
+      },
+      {
+        "id": "BASE_SCREWS",
+        "min": [
+          21.6821,
+          -220.5779,
+          -6.12
+        ],
+        "max": [
+          223.4879,
+          -17.7521,
+          0.012
+        ]
+      },
+      {
+        "id": "U2_REAR",
+        "min": [
+          -4.868,
+          -72.06,
+          -3.319
+        ],
+        "max": [
+          16.711,
+          -55.98,
+          36.274
+        ]
+      },
+      {
+        "id": "U32_REAR",
+        "min": [
+          -4.846,
+          -95.85,
+          -3.319
+        ],
+        "max": [
+          17.021,
+          -79.77,
+          36.274
+        ]
+      },
+      {
+        "id": "JACK_LINE_OUT",
+        "min": [
+          -6.362,
+          -154.805,
+          -3.319
+        ],
+        "max": [
+          14.071,
+          -143.475,
+          36.149
+        ]
+      },
+      {
+        "id": "RF_HOOD",
+        "min": [
+          -4.3689,
+          -139.061,
+          0.199
+        ],
+        "max": [
+          27.5305,
+          -126.619,
+          38.061
+        ]
+      },
+      {
+        "id": "IO_PLATE",
+        "min": [
+          -5.721,
+          -158.333,
+          -4.167
+        ],
+        "max": [
+          -4.209,
+          2.273,
+          45.087
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "id": "b850m-aorus-stealth-ice",
+    "engine": "glb",
+    "references": [
+      [
+        "技嘉 · 正式规格及 CPU 分档",
+        "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH-ICE/sp"
+      ],
+      [
+        "AORUS · 最低 BIOS 对照",
+        "https://www.aorus.com/motherboards/B850M-AORUS-STEALTH-ICE/support/cpu-support"
+      ],
+      [
+        "iXBT · REV 1.0 卸甲正背与微距",
+        "https://www.ixbt.com/platform/gigabyte-b850m-aorus-stealth-ice-review.html"
+      ],
+      [
+        "PC Unboxing · 单板及背插装机",
+        "https://pcunboxing.com/gigabyte-b850m-aorus-stealth-ice/"
+      ],
+      [
+        "ComputerBase · 技嘉原厂角度图",
+        "https://www.computerbase.de/news/mainboards/anschluesse-hinten-versteckt-gigabyte-b850m-aorus-stealth-ice-im-detail-vorgestellt.98373/"
+      ],
+      [
+        "手册 5 · 板面布局",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=5"
+      ],
+      [
+        "手册 6 · 逻辑框图",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=6"
+      ],
+      [
+        "手册 9 · 内存与视频规格",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=9"
+      ],
+      [
+        "手册 10 · 扩展槽、M.2、USB 来源",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=10"
+      ],
+      [
+        "手册 11 · 板载接口与固件",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=11"
+      ],
+      [
+        "手册 13 · AM5 插座",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=13"
+      ],
+      [
+        "手册 15 · DDR5 优先级",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=15"
+      ],
+      [
+        "手册 16 · 显卡拆装",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=16"
+      ],
+      [
+        "手册 17 · 后窗",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=17"
+      ],
+      [
+        "手册 18 · 网络与音频",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=18"
+      ],
+      [
+        "手册 20 · 背插接口",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=20"
+      ],
+      [
+        "手册 21 · 电源",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=21"
+      ],
+      [
+        "手册 22 · 风扇与泵",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=22"
+      ],
+      [
+        "手册 23 · 灯光",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=23"
+      ],
+      [
+        "手册 24 · ARGB",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=24"
+      ],
+      [
+        "手册 25 · SATA 与 M.2",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=25"
+      ],
+      [
+        "手册 27 · 散热片拆装",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=27"
+      ],
+      [
+        "手册 28 · 机箱面板",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=28"
+      ],
+      [
+        "手册 29 · 音频及 Type-C",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=29"
+      ],
+      [
+        "手册 30 · 前置 USB",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=30"
+      ],
+      [
+        "手册 31 · TPM 及跳线",
+        "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=31"
+      ]
+    ],
+    "evidence": [
+      [
+        "技嘉 · ComputerBase 收录 · 银白色正面官方图",
+        "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/2-1080.9a8ae53f.jpg"
+      ],
+      [
+        "技嘉 · ComputerBase 收录 · I/O 侧斜视",
+        "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/3-1080.afcb9f79.jpg"
+      ],
+      [
+        "技嘉 · ComputerBase 收录 · 背插标示与接头方向",
+        "https://pics.computerbase.de/1/2/3/7/6/5-9caab2a3e64074be/5-1080.0935d9ec.jpg"
+      ],
+      [
+        "iXBT · 同款正面扫描含装甲",
+        "https://www.ixbt.com/img/r30/00/02/98/55/scanfrontwithcooler.jpg"
+      ],
+      [
+        "iXBT · 拆下所有装甲的正面扫描，REV 1.0",
+        "https://www.ixbt.com/img/r30/00/02/98/55/scanfront.jpg"
+      ],
+      [
+        "iXBT · 拆甲背面扫描，接线方向和双面贴装",
+        "https://www.ixbt.com/img/r30/00/02/98/55/scanback.jpg"
+      ],
+      [
+        "iXBT · UD Base Plate 与八孔",
+        "https://www.ixbt.com/img/r30/00/02/98/55/scanbackwithcooler.jpg"
+      ],
+      [
+        "iXBT · 后窗 I/O 正视",
+        "https://www.ixbt.com/img/r30/00/02/98/55/backside.jpg"
+      ],
+      [
+        "iXBT · Genesys Logic GL850G 微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/genesyslogicgl850gusb20typea.jpg"
+      ],
+      [
+        "iXBT · RTL8126 网卡微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/realtekrtl81265gbit.jpg"
+      ],
+      [
+        "iXBT · ITE IT8696E 微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/iteit8696multiio.jpg"
+      ],
+      [
+        "iXBT · ALC1220 微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/realtekalc1220.jpg"
+      ],
+      [
+        "iXBT · RT3678BE 微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/richtekrt3638pwm12phases.jpg"
+      ],
+      [
+        "iXBT · 安森美功率级微距",
+        "https://www.ixbt.com/img/r30/00/02/98/55/onncp302155mosfets55a.jpg"
+      ],
+      [
+        "iXBT · 五块可拆散热件背面、导热垫",
+        "https://www.ixbt.com/img/r30/00/02/98/55/cooler1.jpg"
+      ],
+      [
+        "iXBT · 背甲内面及泡棉",
+        "https://www.ixbt.com/img/r30/00/02/98/55/backplate.jpg"
+      ],
+      [
+        "PC Unboxing · 白色 AM5 盖及文字",
+        "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-8.jpg"
+      ],
+      [
+        "PC Unboxing · 裸露 M.2 区与芯片组散热甲",
+        "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-13.jpg"
+      ],
+      [
+        "PC Unboxing · EPS 八针插头",
+        "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-16.jpg"
+      ],
+      [
+        "PC Unboxing · SATA、前面板与 USB",
+        "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-18.jpg"
+      ],
+      [
+        "PC Unboxing · 底排背插键位",
+        "https://pcunboxing.com/wp-content/uploads/B850M-AORUS-STEALTH-ICE-19.jpg"
+      ]
+    ],
+    "targets": {
+      "cpu": "AM5",
+      "pch": "PCH",
+      "ram": "DDR5",
+      "peg": "PCIEX16",
+      "lower": "PCIEX4",
+      "pcie": "PCIE",
+      "m2all": "M2",
+      "m1": "M2A_CPU",
+      "m2": "M2B_CPU",
+      "m3": "M2C_SB",
+      "sata": "SATA",
+      "sata0": "SATA3_0",
+      "sata1": "SATA3_1",
+      "lan": "LAN",
+      "wifi": "WIFI",
+      "wifiSlot": "E_KEY",
+      "antenna": "ANTENNA",
+      "bt": "WIFI",
+      "audio": "CODEC",
+      "sio": "SIO",
+      "io": "IO_PLATE",
+      "ioBack": "IO_BACK",
+      "back": "UD_BASE",
+      "mounts": "MOUNTS",
+      "headers": "HEADERS",
+      "usb": "USB",
+      "frontC": "FU3C_10G",
+      "display": "DP",
+      "blue": "U32_REAR"
+    },
+    "parts": [
+      {
+        "id": "M2"
+      },
+      {
+        "id": "DDR5"
+      },
+      {
+        "id": "SATA"
+      },
+      {
+        "id": "PCIE"
+      },
+      {
+        "id": "MOUNTS"
+      },
+      {
+        "id": "IO_BACK"
+      },
+      {
+        "id": "USB"
+      },
+      {
+        "id": "HEADERS"
+      },
+      {
+        "id": "VCORE"
+      },
+      {
+        "id": "PCB"
+      },
+      {
+        "id": "EYELETS"
+      },
+      {
+        "id": "ISOLATION"
+      },
+      {
+        "id": "SILK"
+      },
+      {
+        "id": "AM5"
+      },
+      {
+        "id": "ILM"
+      },
+      {
+        "id": "AM5_CLIP_TOP"
+      },
+      {
+        "id": "AM5_SCREWS_TOP"
+      },
+      {
+        "id": "AM5_CLIP_BOTTOM"
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM"
+      },
+      {
+        "id": "CAP"
+      },
+      {
+        "id": "CPU_BACK"
+      },
+      {
+        "id": "CPU_WINDOW"
+      },
+      {
+        "id": "DDR5_A1"
+      },
+      {
+        "id": "DDR5_A2"
+      },
+      {
+        "id": "DDR5_B1"
+      },
+      {
+        "id": "DDR5_B2"
+      },
+      {
+        "id": "PCIEX16"
+      },
+      {
+        "id": "PCIEX4"
+      },
+      {
+        "id": "PEG_LOCK"
+      },
+      {
+        "id": "LOWER_LOCK"
+      },
+      {
+        "id": "EZ_LATCH"
+      },
+      {
+        "id": "ATX_12V_2X4"
+      },
+      {
+        "id": "ATX"
+      },
+      {
+        "id": "CPU_FAN"
+      },
+      {
+        "id": "CPU_OPT"
+      },
+      {
+        "id": "FAN2_PUMP"
+      },
+      {
+        "id": "SYS_FAN1"
+      },
+      {
+        "id": "ARGB_V2_1"
+      },
+      {
+        "id": "ARGB_V2_2"
+      },
+      {
+        "id": "ARGB_V2_3"
+      },
+      {
+        "id": "LED_C"
+      },
+      {
+        "id": "F_PANEL"
+      },
+      {
+        "id": "F_AUDIO"
+      },
+      {
+        "id": "FUSB_1"
+      },
+      {
+        "id": "FUSB_2"
+      },
+      {
+        "id": "SPI_TPM"
+      },
+      {
+        "id": "CLR_CMOS"
+      },
+      {
+        "id": "RST"
+      },
+      {
+        "id": "FU3C_10G"
+      },
+      {
+        "id": "FU3A_5G"
+      },
+      {
+        "id": "SATA3_0"
+      },
+      {
+        "id": "SATA3_1"
+      },
+      {
+        "id": "ESPI_DB"
+      },
+      {
+        "id": "LED_DEMO"
+      },
+      {
+        "id": "SIO"
+      },
+      {
+        "id": "CODEC"
+      },
+      {
+        "id": "LAN"
+      },
+      {
+        "id": "USB_HUB"
+      },
+      {
+        "id": "REDRIVER"
+      },
+      {
+        "id": "TYPEC_CTRL"
+      },
+      {
+        "id": "EC"
+      },
+      {
+        "id": "M_BIOS"
+      },
+      {
+        "id": "CLK"
+      },
+      {
+        "id": "AUDIO_CAP"
+      },
+      {
+        "id": "PCH"
+      },
+      {
+        "id": "VRM_IN"
+      },
+      {
+        "id": "VRM_OUT"
+      },
+      {
+        "id": "IND_W"
+      },
+      {
+        "id": "IND_N"
+      },
+      {
+        "id": "AUX_DRIVE"
+      },
+      {
+        "id": "VCORE_1"
+      },
+      {
+        "id": "VCORE_2"
+      },
+      {
+        "id": "VCORE_3"
+      },
+      {
+        "id": "VCORE_4"
+      },
+      {
+        "id": "VCORE_5"
+      },
+      {
+        "id": "VCORE_6"
+      },
+      {
+        "id": "VCORE_7"
+      },
+      {
+        "id": "VCORE_8"
+      },
+      {
+        "id": "SOC_1"
+      },
+      {
+        "id": "SOC_2"
+      },
+      {
+        "id": "AUX_HIGH1"
+      },
+      {
+        "id": "AUX_LOW1"
+      },
+      {
+        "id": "AUX_HIGH2"
+      },
+      {
+        "id": "AUX_LOW2"
+      },
+      {
+        "id": "PWM"
+      },
+      {
+        "id": "AUX_PWM"
+      },
+      {
+        "id": "MEM_POWER"
+      },
+      {
+        "id": "AUX_POWER"
+      },
+      {
+        "id": "M2A_CPU"
+      },
+      {
+        "id": "M2_HOLD_1"
+      },
+      {
+        "id": "M2B_CPU"
+      },
+      {
+        "id": "M2_HOLD_2"
+      },
+      {
+        "id": "M2C_SB"
+      },
+      {
+        "id": "M2_HOLD_3"
+      },
+      {
+        "id": "BAT"
+      },
+      {
+        "id": "M2A_BASE"
+      },
+      {
+        "id": "M2A_TOP_PAD"
+      },
+      {
+        "id": "GUARD_L"
+      },
+      {
+        "id": "M2_DUAL_PAD"
+      },
+      {
+        "id": "PCH_PAD"
+      },
+      {
+        "id": "PCH_HEATSINK"
+      },
+      {
+        "id": "GUARD_LATCH"
+      },
+      {
+        "id": "GUARD_EXT"
+      },
+      {
+        "id": "GUARD_PRINT"
+      },
+      {
+        "id": "VRM_PAD"
+      },
+      {
+        "id": "VRM_N"
+      },
+      {
+        "id": "VRM_W"
+      },
+      {
+        "id": "IO_HOOD"
+      },
+      {
+        "id": "RGB_DIODES"
+      },
+      {
+        "id": "RGB_GUIDE"
+      },
+      {
+        "id": "SIDE_GUARD"
+      },
+      {
+        "id": "VRM_SCREWS"
+      },
+      {
+        "id": "UD_BASE"
+      },
+      {
+        "id": "UD_FOAM"
+      },
+      {
+        "id": "BASE_SCREWS"
+      },
+      {
+        "id": "RESET_SW"
+      },
+      {
+        "id": "CMOS_SW"
+      },
+      {
+        "id": "POWER_SW"
+      },
+      {
+        "id": "QFLASH_PLUS"
+      },
+      {
+        "id": "DP"
+      },
+      {
+        "id": "HDMI"
+      },
+      {
+        "id": "U2_REAR"
+      },
+      {
+        "id": "U32_REAR"
+      },
+      {
+        "id": "RJ45"
+      },
+      {
+        "id": "BIOS_USB"
+      },
+      {
+        "id": "U32C_10G"
+      },
+      {
+        "id": "JACK_LINE_OUT"
+      },
+      {
+        "id": "JACK_MIC"
+      },
+      {
+        "id": "SPDIF"
+      },
+      {
+        "id": "E_KEY"
+      },
+      {
+        "id": "WIFI"
+      },
+      {
+        "id": "WIFI_IC"
+      },
+      {
+        "id": "WIFI_SHIELD"
+      },
+      {
+        "id": "ANTENNA"
+      },
+      {
+        "id": "WIFI_RF"
+      },
+      {
+        "id": "RF_HOOD"
+      },
+      {
+        "id": "IO_PLATE"
+      },
+      {
+        "id": "STATUS"
+      },
+      {
+        "id": "SMALL_IC"
+      },
+      {
+        "id": "FRONT_RC"
+      },
+      {
+        "id": "BACK_RC"
+      }
+    ]
+  }
+}

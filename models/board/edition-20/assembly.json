@@ -1,0 +1,1047 @@
+{
+  "name": "ROG CROSSHAIR X870E EDITION 20",
+  "info": {
+    "socket": "AM5",
+    "shape": "E-ATX",
+    "w": 277,
+    "h": 305,
+    "spec": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/",
+    "manual": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf",
+    "qvl": "https://www.asus.com/supportonly/rog%20crosshair%20x870e%20edition%2020/helpdesk_qvl_cpu/",
+    "cpu": {
+      "Ryzen 9 9950X3D2": "all",
+      "Ryzen 9 9950X3D": "all",
+      "Ryzen 7 9800X3D": "all"
+    },
+    "eps": 2,
+    "minimum": 1,
+    "powerUrl": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=12",
+    "one": [
+      "DIMM_A2"
+    ],
+    "two": [
+      "DIMM_A2",
+      "DIMM_B2"
+    ],
+    "singleOptions": [
+      [
+        "DIMM_A2"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "DIMM_A2",
+        "DIMM_B2"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": 256,
+    "positions": 4,
+    "memUrl": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=9",
+    "buffered": false,
+    "peg": "PCIEX16(G5)_1",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M.2_1",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2242,
+          2260,
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M.2_2",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M.2_3",
+        "origin": "ASM58012",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M.2_4",
+        "origin": "ASM58012",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M.2_5",
+        "origin": "ASM58012",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      }
+    ],
+    "diskUrl": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=9",
+    "hint": "选 M.2_3、_4 或 _5 可保留双 USB4。第 86 页给出两颗 ASM58012，M.2_3 与附卡 DIMM.2_1 共用一路 Gen4 ×4 上联，M.2_4 与 M.2_5 共用另一路。共享上联不表示互斥。",
+    "usbShare": "M.2_2",
+    "gpuShare": [],
+    "four": [
+      "DIMM_A1",
+      "DIMM_A2",
+      "DIMM_B1",
+      "DIMM_B2"
+    ],
+    "rules": {
+      "usbFallback": "两口回落至 USB 2.0。",
+      "sharedLinks": [
+        {
+          "slots": [
+            "M.2_4",
+            "M.2_5"
+          ],
+          "caption": "两块盘共用上联",
+          "explanation": "M.2_4 与 M.2_5 可同时使用，两盘经同一颗 ASM58012 共用 Gen4 ×4 上联。",
+          "page": 86
+        }
+      ],
+      "frame": {
+        "seats": {
+          "PCIE1": {
+            "at": [
+              87.1,
+              202.9,
+              4.113
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.33,
+                5.13
+              ],
+              "pcbZ": -0.07,
+              "floor": [
+                3.33,
+                3.33
+              ],
+              "peak": [
+                7.73,
+                7.73
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.35565
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_1",
+                      "ranges": [
+                        [
+                          4.35565,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.3557
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "Q_DOG_1",
+                      "ranges": [
+                        [
+                          4.3557,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.41945,
+                      4.35493
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIE1",
+                      "ranges": [
+                        [
+                          3.33,
+                          3.41945
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "Q_DOG_1",
+                      "ranges": [
+                        [
+                          4.35493,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.2551
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_1",
+                      "ranges": [
+                        [
+                          4.2551,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.35266
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_1",
+                      "ranges": [
+                        [
+                          4.35266,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "PCIE2": {
+            "at": [
+              87.1,
+              284.18,
+              4.113
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.33,
+                5.13
+              ],
+              "pcbZ": -0.07,
+              "floor": [
+                3.33,
+                3.33
+              ],
+              "peak": [
+                7.73,
+                7.73
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.35565
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_2",
+                      "ranges": [
+                        [
+                          4.35565,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.3557
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "Q_DOG_2",
+                      "ranges": [
+                        [
+                          4.3557,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.41945,
+                      4.35493
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCIE2",
+                      "ranges": [
+                        [
+                          3.33,
+                          3.41945
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "Q_DOG_2",
+                      "ranges": [
+                        [
+                          4.35493,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.2551
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_2",
+                      "ranges": [
+                        [
+                          4.2551,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.33,
+                      4.35266
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "Q_DOG_2",
+                      "ranges": [
+                        [
+                          4.35266,
+                          5.13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "PCIE1",
+        "position": 3,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 5,
+        "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 3 个后窗的槽中心距板顶 202.90 mm。卡边基准高度 4.113 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "PCIE2",
+        "position": 7,
+        "mechanical": 16,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "sharesPrimary": 8,
+        "alternate": "主槽保留 ×16 时，此槽降为 PCIe 3.0 ×4。实际分配取决于 CPU 和 BIOS。",
+        "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.113 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ],
+    "mount": {
+      "width": 277,
+      "height": 305,
+      "thickness": 1.79,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          165.1,
+          -6.35
+        ],
+        [
+          237.49,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ],
+        [
+          237.49,
+          -163.83
+        ],
+        [
+          10.16,
+          -288.29
+        ],
+        [
+          165.1,
+          -288.29
+        ],
+        [
+          237.49,
+          -288.29
+        ]
+      ],
+      "io": {
+        "id": "REAR_IO",
+        "min": [
+          -2.94,
+          -156.355,
+          -3.645
+        ],
+        "max": [
+          10.88,
+          2.395,
+          40.805
+        ]
+      },
+      "cpu": {
+        "id": "AM5",
+        "min": [
+          109.9,
+          -122.35,
+          -0.03
+        ],
+        "max": [
+          160.9,
+          -69.85,
+          4.74
+        ]
+      },
+      "peg": {
+        "id": "PCIE1",
+        "min": [
+          42.085,
+          -208.945,
+          0.025
+        ],
+        "max": [
+          141.19,
+          -196.855,
+          11.209
+        ]
+      },
+      "outliers": [
+        {
+          "id": "SOCKET_BACK",
+          "min": [
+            103.04,
+            -148.635,
+            -5.77
+          ],
+          "max": [
+            167.76,
+            -43.565,
+            -1.72
+          ]
+        },
+        {
+          "id": "AM5_STUDS",
+          "min": [
+            106.57,
+            -142.93,
+            -4.84
+          ],
+          "max": [
+            164.23,
+            -49.27,
+            7.63
+          ]
+        },
+        {
+          "id": "ATX24",
+          "min": [
+            255.08,
+            -126.3,
+            -3.13
+          ],
+          "max": [
+            278.04,
+            -74.58,
+            11.19
+          ]
+        },
+        {
+          "id": "PCIE_8PIN_PWR",
+          "min": [
+            257.255,
+            -192.65,
+            -3.13
+          ],
+          "max": [
+            278.04,
+            -174.53,
+            11.19
+          ]
+        },
+        {
+          "id": "W_PUMP_PLUS1",
+          "min": [
+            263.1934,
+            -59.735,
+            -3.13
+          ],
+          "max": [
+            277.1901,
+            -49.225,
+            5.643
+          ]
+        },
+        {
+          "id": "CHA_FAN2",
+          "min": [
+            263.2034,
+            -70.645,
+            -3.13
+          ],
+          "max": [
+            277.1901,
+            -60.135,
+            5.643
+          ]
+        },
+        {
+          "id": "RAD_FAN1",
+          "min": [
+            263.2334,
+            -228.875,
+            -3.13
+          ],
+          "max": [
+            277.19,
+            -218.365,
+            5.643
+          ]
+        },
+        {
+          "id": "PANEL",
+          "min": [
+            262.8834,
+            -289.99,
+            -3.13
+          ],
+          "max": [
+            277.19,
+            -277.33,
+            5.34
+          ]
+        },
+        {
+          "id": "ADD_GEN2_12",
+          "min": [
+            266.8098,
+            -48.73,
+            -3.13
+          ],
+          "max": [
+            277.21,
+            -40.69,
+            5.505
+          ]
+        },
+        {
+          "id": "U5G_E12",
+          "min": [
+            265.25,
+            -217.31,
+            -3.13
+          ],
+          "max": [
+            278.47,
+            -193.83,
+            7.435
+          ]
+        },
+        {
+          "id": "U5G_E34",
+          "min": [
+            265.12,
+            -276.12,
+            -3.13
+          ],
+          "max": [
+            278.34,
+            -252.64,
+            7.435
+          ]
+        },
+        {
+          "id": "U20G_C6",
+          "min": [
+            264.985,
+            -146.955,
+            -2.74
+          ],
+          "max": [
+            278.18,
+            -132.705,
+            5.781
+          ]
+        },
+        {
+          "id": "U20G_C18",
+          "min": [
+            264.985,
+            -166.865,
+            -2.74
+          ],
+          "max": [
+            278.18,
+            -152.615,
+            5.781
+          ]
+        },
+        {
+          "id": "WIFI",
+          "min": [
+            -8.33,
+            -135.76,
+            -2.651
+          ],
+          "max": [
+            36.86,
+            -125.454,
+            37.945
+          ]
+        },
+        {
+          "id": "WIFI_LID",
+          "min": [
+            -1.385,
+            -136.09,
+            0.075
+          ],
+          "max": [
+            32.405,
+            -128.66,
+            37.605
+          ]
+        },
+        {
+          "id": "REAR_IO",
+          "min": [
+            -2.94,
+            -156.355,
+            -3.645
+          ],
+          "max": [
+            10.88,
+            2.395,
+            40.805
+          ]
+        },
+        {
+          "id": "SILK_BACK_ID",
+          "min": [
+            165.09,
+            -150.495,
+            -4.8796
+          ],
+          "max": [
+            189.27,
+            -34.92,
+            -1.72
+          ]
+        },
+        {
+          "id": "IO_COVER",
+          "min": [
+            -2.31,
+            -168.36,
+            0.18
+          ],
+          "max": [
+            50.19,
+            5.95,
+            43.11
+          ]
+        },
+        {
+          "id": "IO_LID",
+          "min": [
+            -2.31,
+            -168.36,
+            42.64
+          ],
+          "max": [
+            50.19,
+            6.32,
+            46.53
+          ]
+        },
+        {
+          "id": "TOP_RAIL",
+          "min": [
+            50.375,
+            -10.08,
+            12.28
+          ],
+          "max": [
+            256.165,
+            2.04,
+            40.52
+          ]
+        },
+        {
+          "id": "EDGE_COVER",
+          "min": [
+            256.505,
+            -195.62,
+            0.14
+          ],
+          "max": [
+            277.13,
+            -0.3,
+            31.14
+          ]
+        },
+        {
+          "id": "Q_RELEASE_CAP",
+          "min": [
+            263.53,
+            -188.09,
+            15.15
+          ],
+          "max": [
+            271.39,
+            -178.66,
+            35.95
+          ]
+        },
+        {
+          "id": "BACKPLATE",
+          "min": [
+            0.35,
+            -304.65,
+            -7.166
+          ],
+          "max": [
+            276.65,
+            -0.35,
+            -1.75
+          ]
+        },
+        {
+          "id": "BACK_SCREW_1",
+          "min": [
+            125.22,
+            -10.45,
+            -7.2
+          ],
+          "max": [
+            131.58,
+            -4.09,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_2",
+          "min": [
+            251.2,
+            -23.99,
+            -7.2
+          ],
+          "max": [
+            257.56,
+            -17.63,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_3",
+          "min": [
+            63.92,
+            -33.64,
+            -7.2
+          ],
+          "max": [
+            70.28,
+            -27.28,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_4",
+          "min": [
+            35.94,
+            -117.02,
+            -7.2
+          ],
+          "max": [
+            42.3,
+            -110.66,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_5",
+          "min": [
+            7.64,
+            -187.91,
+            -7.2
+          ],
+          "max": [
+            14,
+            -181.55,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_6",
+          "min": [
+            112.63,
+            -246.95,
+            -7.2
+          ],
+          "max": [
+            118.99,
+            -240.59,
+            0.167
+          ]
+        },
+        {
+          "id": "BACK_SCREW_7",
+          "min": [
+            7.71,
+            -260.19,
+            -7.2
+          ],
+          "max": [
+            14.07,
+            -253.83,
+            1.77
+          ]
+        },
+        {
+          "id": "BACK_SCREW_8",
+          "min": [
+            255.03,
+            -289.94,
+            -7.2
+          ],
+          "max": [
+            261.39,
+            -283.58,
+            1.77
+          ]
+        },
+        {
+          "id": "DIMM2_CARD",
+          "min": [
+            243.139,
+            -151.67,
+            8.21
+          ],
+          "max": [
+            244.741,
+            -22.54,
+            52.29
+          ]
+        },
+        {
+          "id": "DIMM2_CARD_1",
+          "min": [
+            237.675,
+            -147.325,
+            26.43
+          ],
+          "max": [
+            243.16,
+            -139.185,
+            49.03
+          ]
+        },
+        {
+          "id": "DIMM2_CARD_1_FIX",
+          "min": [
+            237.395,
+            -134.8,
+            25.82
+          ],
+          "max": [
+            248.245,
+            -28.22,
+            44.705
+          ]
+        },
+        {
+          "id": "DIMM2_CARD_2",
+          "min": [
+            244.72,
+            -147.325,
+            13.03
+          ],
+          "max": [
+            250.205,
+            -139.185,
+            35.63
+          ]
+        },
+        {
+          "id": "DIMM2_CARD_2_FIX",
+          "min": [
+            239.635,
+            -134.8,
+            19.37
+          ],
+          "max": [
+            250.485,
+            -28.22,
+            35.72
+          ]
+        },
+        {
+          "id": "DIMM2_SENSOR",
+          "min": [
+            242.545,
+            -76.59,
+            17.85
+          ],
+          "max": [
+            247.345,
+            -23.84,
+            51.83
+          ]
+        },
+        {
+          "id": "DIMM2_SINK_1",
+          "min": [
+            233.759,
+            -160.4,
+            17.91
+          ],
+          "max": [
+            253.74,
+            -13.8,
+            67.5804
+          ]
+        },
+        {
+          "id": "DIMM2_SINK_2",
+          "min": [
+            244.88,
+            -160.4,
+            17.845
+          ],
+          "max": [
+            254.658,
+            -13.8,
+            67.3454
+          ]
+        }
+      ],
+      "compactThickness": 1.765
+    }
+  }
+}
