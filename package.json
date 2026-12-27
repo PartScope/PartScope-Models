@@ -16,6 +16,8 @@
     "verify": "npm test && node tools/models.mjs verify",
     "build:cloud": "node tools/models.mjs build",
     "list": "node tools/models.mjs list",
+    "import": "node tools/import.mjs",
+    "test:installed": "node tools/installed.mjs",
     "unpack": "node tools/models.mjs unpack",
     "pack": "node tools/models.mjs pack",
     "bundle": "node tools/models.mjs bundle",

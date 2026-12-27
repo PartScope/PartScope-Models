@@ -101,7 +101,11 @@ export function build(items, target) {
     products.push(product)
     entries.push(entry)
   }
-  const details = write(gzipSync(Buffer.from(JSON.stringify(products)), { level: 9 }), '.psgz')
+  const raw = Buffer.from(JSON.stringify(products))
+  requireThat(raw.length <= 64 * 1024 * 1024, 'Decompressed catalog exceeds the supported reader size')
+  const encoded = gzipSync(raw, { level: 9 })
+  encoded[9] = 255 // RFC 1952 OS unspecified. Keep the object ID stable across build hosts.
+  const details = write(encoded, '.psgz')
   const revision = parseInt(details.slice('./objects/'.length, './objects/'.length + 12), 16)
   const catalog = {
     schema: 'partscope/registry@1',
@@ -114,7 +118,7 @@ export function build(items, target) {
   }
   const index = Buffer.from(JSON.stringify(catalog))
   const count = Object.keys(sizes).length + 4
-  requireThat(index.length <= maxAsset && count <= 20000, 'Pages site limit exceeded')
+  requireThat(index.length <= 4 * 1024 * 1024 && count <= 20000, 'Pages site limit exceeded')
   put(join(target, 'catalog.json'), index)
   put(
     join(target, '_headers'),

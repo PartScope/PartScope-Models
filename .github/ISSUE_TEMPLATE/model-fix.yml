@@ -1,0 +1,28 @@
+name: 模型修正
+description: 结构、位置、材质或装配依据有误。
+title: "[Model] "
+body:
+  - type: markdown
+    attributes:
+      value: "内容公开。请去掉真实联系方式、本机路径、账号、设备序列号和无权公开的附件。"
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "型号与版本"
+      description: "给出图鉴链接、ID 或包版本。"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "观察到的差异"
+      description: "说明部件、视角、装机位、操作及预期。"
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: "可核对的依据"
+      description: "厂商手册页码、同版实拍、公开装机视频时间点。"
+    validations:
+      required: false

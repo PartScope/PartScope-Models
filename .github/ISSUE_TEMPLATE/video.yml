@@ -1,0 +1,42 @@
+name: 合作投稿
+description: 已有模型，想共同制作演示视频。
+title: "[Video] "
+body:
+  - type: markdown
+    attributes:
+      value: "内容公开。请去掉真实联系方式、本机路径、账号、设备序列号和无权公开的附件。"
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "作品与授权"
+      description: "给出公开项目链接、型号、版本、许可和授权范围。未公开的文件请勿上传。"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "视频构想"
+      description: "希望突出哪些部件、装配步骤或测试？"
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: "署名与投稿方式"
+      description: "希望展示的公开昵称、主页、共同投稿方式及平台。"
+    validations:
+      required: true
+  - type: textarea
+    id: field-4
+    attributes:
+      label: "已有验证"
+      description: "模型格式、比例、可动件、已知缺失和参考资料。"
+    validations:
+      required: false
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 公开资料和授权
+      options:
+        - label: "我有权分享所附资料，并理解视频制作、署名和发布需另行确认。"
+          required: true

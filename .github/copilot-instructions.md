@@ -1,0 +1,1 @@
+Read [AGENTS.md](../AGENTS.md) and the [modeling skill](../.agents/skills/partscope-modeling/SKILL.md). Review sources, units, model version and redistribution rights. Verify the prepared model and its projection in PartScope. Do not run embedded scripts or publish private files. Keep compressed geometry and its digest synchronized.

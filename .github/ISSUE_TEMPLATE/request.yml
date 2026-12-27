@@ -1,0 +1,55 @@
+name: 提交模型需求
+description: 单个硬件、整机方案或相关视频需求，由维护者评估排期。
+title: "[Request] "
+body:
+  - type: markdown
+    attributes:
+      value: "内容公开。请去掉真实联系方式、本机路径、账号、设备序列号和无权公开的附件。"
+  - type: dropdown
+    id: field-1
+    attributes:
+      label: "范围"
+      description: "选择主要交付内容。"
+      options:
+        - "单件模型"
+        - "整机装配"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "目标型号与修订"
+      description: "写明品牌、完整型号、SKU、配色。整机请附清单、安装方向与复现重点。"
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: "参考资料"
+      description: "厂家产品页、说明书或公开视频时间点。"
+    validations:
+      required: false
+  - type: dropdown
+    id: field-4
+    attributes:
+      label: "视频需求"
+      description: "是否也希望制作公开演示？"
+      options:
+        - "仅图鉴与装机"
+        - "希望制作视频"
+    validations:
+      required: true
+  - type: textarea
+    id: field-5
+    attributes:
+      label: "希望展示的细节"
+      description: "例如拆装过程、背线、换扇或盘位兼容。"
+    validations:
+      required: false
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 公开资料和授权
+      options:
+        - label: "我了解这是公开需求，不构成付费订单或交付承诺。"
+          required: true

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import { createHash } from 'node:crypto'
 import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { dirname, join, resolve, relative, sep } from 'node:path'
+import { dirname, join, resolve, relative, sep, isAbsolute } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { brotliCompressSync, brotliDecompressSync, constants, gunzipSync } from 'node:zlib'
 
@@ -140,13 +140,15 @@ function validate(doc, files) {
   const keys = new Set(files.keys())
   for (const path of Object.values(e)) requireThat(keys.has(path), 'Missing declared file ' + path)
   for (const [name, record] of files) if (name.endsWith('.json')) checkJSON(JSON.parse(record.raw), keys)
+  requireThat(keys.has('credits.json'), 'Missing credits.json. Use npm run import for a new contribution.')
   const credits = get('credits.json')
   requireThat(
     credits.license === 'CC-BY-SA-4.0' &&
       credits.authors?.length &&
       credits.authors.every((a) => typeof a === 'string' && a.trim()) &&
       /^https:\/\//.test(credits.source) &&
-      credits.changes?.length &&
+      Array.isArray(credits.changes) &&
+      credits.changes.some((line) => typeof line === 'string' && line.trim()) &&
       Array.isArray(credits.thirdParty) &&
       keys.has('licenses/NOTICE.txt') &&
       keys.has('licenses/CC-BY-SA-4.0.txt'),
@@ -357,6 +359,7 @@ export function pack(from, to = models) {
   const folder = resolve(from)
   requireThat(!lstatSync(folder).isSymbolicLink(), 'Link not allowed')
   const { files: declared, ...doc } = JSON.parse(file(folder, 'manifest.json', mib))
+  requireThat(!Object.hasOwn(doc, 'sha256'), 'Use the unpacked manifest.json')
   if (doc.entries?.fit?.endsWith('.glb.gz')) doc.entries.fit = doc.entries.fit.slice(0, -3)
   checkHeader(doc)
   const names = walk(folder).filter((p) => p !== 'manifest.json')
@@ -364,6 +367,7 @@ export function pack(from, to = models) {
     names.length <= 3000 &&
       Array.isArray(declared) &&
       declared.length === names.length &&
+      new Set(declared.map((d) => d.path)).size === declared.length &&
       declared.every((d) => names.includes(d.path)),
     'Update the manifest file list before packing',
   )
@@ -373,7 +377,7 @@ export function pack(from, to = models) {
     'Refusing to replace an existing model. Pack to a new directory and review the diff.',
   )
   const rel = relative(folder, out)
-  requireThat(rel.startsWith('..' + sep) && rel !== '..', 'Output must not be inside the input folder')
+  requireThat(isAbsolute(rel) || rel.startsWith('..' + sep), 'Output must not be inside the input folder')
   const content = new Map()
   const sha256 = {}
   let total = 0
