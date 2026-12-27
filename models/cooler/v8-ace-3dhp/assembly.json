@@ -1,0 +1,1355 @@
+{
+  "name": "V8 ACE 3DHP",
+  "info": {
+    "fanLeads": [
+      {
+        "id": "front",
+        "owner": "front-wire",
+        "connector": "front-plug",
+        "fixed": "front-leads",
+        "hideWhenRouted": [
+          "front-wire",
+          "front-plug"
+        ],
+        "origin": [
+          36.32,
+          29.43,
+          31.99
+        ],
+        "from": [
+          36.32,
+          29.43,
+          31.99
+        ],
+        "glbOrigin": [
+          36.32,
+          29.43,
+          -44.35081
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "exit": [
+          36.32,
+          29.43,
+          31.99
+        ],
+        "exitAxis": [
+          0,
+          0,
+          -1
+        ],
+        "exitGrade": "inferred",
+        "radius": 1.439,
+        "strainRadius": 1.608,
+        "tailRadius": 1.581,
+        "strandRadius": 0.387,
+        "lead": 305,
+        "length": 305,
+        "referenceEndpoints": null,
+        "control": "PWM",
+        "pins": 4,
+        "pitch": 2.54,
+        "volts": 12,
+        "amps": 0.4,
+        "watts": 4.8,
+        "labelAmps": 0.4,
+        "ratedAmps": 0.2,
+        "ratedWatts": 2.4,
+        "startingCurrent": null,
+        "ampBasis": "label",
+        "rpm": [
+          0,
+          2500
+        ],
+        "toleranceRpm": 250,
+        "label": "FA12030M12LPAH",
+        "blades": 7,
+        "reverse": false,
+        "flow": [
+          -1,
+          0,
+          0
+        ],
+        "rgb": false,
+        "daisyChain": false,
+        "source": "https://www.cybenetics.com/evaluations/fans/250/cert/cn/",
+        "labelSource": "https://wu.coolpc.tw/tw/shop/cooler/air-flow/coolermaster-v8-ace-3dhp/",
+        "ratingSource": "https://www.coolermaster.com.cn/product_detail/417.html",
+        "registeredFanSite": "front",
+        "plug": {
+          "kind": "female",
+          "pitch": 2.54,
+          "pins": 4,
+          "size": [
+            10.8,
+            5.822,
+            12.7
+          ],
+          "opening": [
+            0,
+            0.36,
+            -6.35
+          ],
+          "wire": [
+            0,
+            0,
+            1
+          ],
+          "guide": [
+            0,
+            1,
+            0
+          ],
+          "pin1": [
+            3.81,
+            0.36,
+            -6.35
+          ],
+          "parkedCenter": [
+            46.5,
+            -22.65,
+            19.6
+          ]
+        },
+        "note": "出口以冷板中心为原点。厂商额定电流与风扇铭牌分列，配线采用较大铭牌值。305 mm 取同型号黑色原装扇报告，长度端点和启动电流未公开。换扇后按换入件单独计算。"
+      },
+      {
+        "id": "rear",
+        "owner": "rear-wire",
+        "connector": "rear-plug",
+        "fixed": "rear-leads",
+        "hideWhenRouted": [
+          "rear-wire",
+          "rear-plug"
+        ],
+        "origin": [
+          -36.32,
+          -29.43,
+          31.99
+        ],
+        "from": [
+          -36.32,
+          -29.43,
+          31.99
+        ],
+        "glbOrigin": [
+          -36.32,
+          -29.43,
+          -44.35081
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "exit": [
+          -36.32,
+          -29.43,
+          31.99
+        ],
+        "exitAxis": [
+          0,
+          0,
+          -1
+        ],
+        "exitGrade": "inferred",
+        "radius": 1.439,
+        "strainRadius": 1.608,
+        "tailRadius": 1.581,
+        "strandRadius": 0.387,
+        "lead": 305,
+        "length": 305,
+        "referenceEndpoints": null,
+        "control": "PWM",
+        "pins": 4,
+        "pitch": 2.54,
+        "volts": 12,
+        "amps": 0.2,
+        "watts": 2.4,
+        "labelAmps": 0.2,
+        "ratedAmps": 0.13,
+        "ratedWatts": 1.56,
+        "startingCurrent": null,
+        "ampBasis": "label",
+        "rpm": [
+          0,
+          2050
+        ],
+        "toleranceRpm": 250,
+        "label": "FA12030L12LPAJ",
+        "blades": 9,
+        "reverse": true,
+        "flow": [
+          -1,
+          0,
+          0
+        ],
+        "rgb": false,
+        "daisyChain": false,
+        "source": "https://www.cybenetics.com/evaluations/fans/251/cert/",
+        "labelSource": "https://wu.coolpc.tw/tw/shop/cooler/air-flow/coolermaster-v8-ace-3dhp/",
+        "ratingSource": "https://www.coolermaster.com.cn/product_detail/417.html",
+        "registeredFanSite": "rear",
+        "plug": {
+          "kind": "female",
+          "pitch": 2.54,
+          "pins": 4,
+          "size": [
+            10.8,
+            5.822,
+            12.7
+          ],
+          "opening": [
+            0,
+            0.36,
+            -6.35
+          ],
+          "wire": [
+            0,
+            0,
+            1
+          ],
+          "guide": [
+            0,
+            1,
+            0
+          ],
+          "pin1": [
+            3.81,
+            0.36,
+            -6.35
+          ],
+          "parkedCenter": [
+            -46.5,
+            22.65,
+            19.6
+          ]
+        },
+        "note": "出口以冷板中心为原点。厂商额定电流与风扇铭牌分列，配线采用较大铭牌值。305 mm 取同型号黑色原装扇报告，长度端点和启动电流未公开。换扇后按换入件单独计算。"
+      }
+    ],
+    "fanSplitter": {
+      "included": true,
+      "installedInCoolerGLB": false,
+      "inlet": "4-pin PWM female",
+      "outlets": [
+        "red",
+        "black"
+      ],
+      "length": null,
+      "branchLengths": null,
+      "tachBranch": null,
+      "ampsMax": null,
+      "control": "shared PWM",
+      "source": "https://www.tweaktown.com/reviews/11579/cooler-master-v8-ace-3dhp-black-cpu-cooler/index.html",
+      "note": "随附件有 Y 型分线器。分支线长及测速回线对应颜色未核实，至多按单路测速表示。"
+    },
+    "size": [
+      136.47,
+      138.95,
+      167.3
+    ],
+    "sockets": [
+      "AM5",
+      "AM4",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "contact": [
+      0,
+      0,
+      -76.34081
+    ],
+    "offset": [
+      0,
+      0,
+      83.65
+    ],
+    "ramClearance": 45,
+    "fanCenter": [
+      50.45,
+      0,
+      94
+    ],
+    "fanParts": [
+      "front-frame",
+      "front-pads",
+      "front-stator-carrier",
+      "front-blades",
+      "front-hub",
+      "front-rotor",
+      "front-shaft",
+      "front-bearing",
+      "front-winding",
+      "front-stator",
+      "front-pcb",
+      "front-driver",
+      "front-hall",
+      "front-label",
+      "front-leads",
+      "front-wire",
+      "front-plug",
+      "rear-frame",
+      "rear-pads",
+      "rear-stator-carrier",
+      "rear-blades",
+      "rear-hub",
+      "rear-rotor",
+      "rear-shaft",
+      "rear-bearing",
+      "rear-winding",
+      "rear-stator",
+      "rear-pcb",
+      "rear-driver",
+      "rear-hall",
+      "rear-label",
+      "rear-leads",
+      "rear-wire",
+      "rear-plug"
+    ],
+    "clipParts": [
+      "front-saddle",
+      "front-screws",
+      "front-hood",
+      "front-plate",
+      "front-letters",
+      "rear-saddle",
+      "rear-screws",
+      "rear-hood",
+      "rear-plate",
+      "rear-letters"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "front-blades",
+          "front-hub",
+          "front-rotor",
+          "front-shaft"
+        ],
+        "center": [
+          50.45,
+          0,
+          17.65919
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "rpm": 2500,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "rear-blades",
+          "rear-hub",
+          "rear-rotor",
+          "rear-shaft"
+        ],
+        "center": [
+          -50.45,
+          0,
+          17.65919
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "rpm": 2050,
+        "sign": -1
+      }
+    ],
+    "fitHidden": [
+      "front-wire",
+      "front-plug",
+      "rear-wire",
+      "rear-plug"
+    ],
+    "mountKits": [
+      {
+        "sockets": [
+          "AM5",
+          "AM4"
+        ],
+        "ids": [
+          "amd-bars",
+          "amd-posts",
+          "amd-nuts"
+        ],
+        "zones": [
+          "amd-bars"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1700",
+          "LGA1851"
+        ],
+        "ids": [
+          "intel-bars",
+          "intel-posts",
+          "intel-nuts",
+          "intel-back"
+        ],
+        "zones": [
+          "intel-bars",
+          "intel-back"
+        ]
+      }
+    ],
+    "fixedParts": [
+      "amd-bars",
+      "amd-posts",
+      "amd-nuts",
+      "intel-bars",
+      "intel-posts",
+      "intel-nuts",
+      "intel-back"
+    ],
+    "mountTurns": [
+      0,
+      2
+    ],
+    "orientationUrl": "https://hwbusters.com/cooling/cooler-master-v8-ace-3dhp-cpu-cooler-review/3/",
+    "spec": "https://www.coolermaster.com/en-us/products/v8-ace-3dhp.html",
+    "manual": "https://hwbusters.com/cooling/cooler-master-v8-ace-3dhp-cpu-cooler-review/3/",
+    "zones": [
+      {
+        "id": "fins",
+        "label": "单塔铝鳍片与导轨",
+        "min": [
+          -33.475,
+          -63.177,
+          29.772
+        ],
+        "max": [
+          33.475,
+          63.177,
+          153.71
+        ]
+      },
+      {
+        "id": "crown",
+        "label": "中央装饰罩与顶牌",
+        "min": [
+          -32.67,
+          -69.475,
+          151.28999
+        ],
+        "max": [
+          32.67,
+          69.475,
+          167.3
+        ]
+      },
+      {
+        "id": "contact",
+        "label": "冷板与压槽",
+        "min": [
+          -21.8,
+          -19.3,
+          0
+        ],
+        "max": [
+          21.8,
+          19.3,
+          10.3
+        ]
+      },
+      {
+        "id": "bridge",
+        "label": "压梁、压簧与定位螺钉",
+        "min": [
+          -41.998,
+          -18.778,
+          -0.17596
+        ],
+        "max": [
+          41.998,
+          18.778,
+          15.67
+        ]
+      },
+      {
+        "id": "amd-bars",
+        "label": "AMD 扣条与四角立柱",
+        "min": [
+          -41.677,
+          -49.46008,
+          -11.708
+        ],
+        "max": [
+          41.677,
+          49.46008,
+          7.98
+        ]
+      },
+      {
+        "id": "intel-bars",
+        "label": "Intel 扣条与四角立柱",
+        "min": [
+          -44.067,
+          -45.18445,
+          -13.02839
+        ],
+        "max": [
+          44.067,
+          45.18445,
+          7.98
+        ]
+      },
+      {
+        "id": "intel-back",
+        "label": "Intel 独立背板",
+        "min": [
+          -44.413,
+          -44.185,
+          -14.61839
+        ],
+        "max": [
+          44.413,
+          44.185,
+          -8.72839
+        ]
+      },
+      {
+        "id": "front-fan",
+        "label": "进气侧风扇",
+        "min": [
+          35.45,
+          -60,
+          31.17349
+        ],
+        "max": [
+          65.45,
+          60,
+          154
+        ],
+        "role": "fan"
+      },
+      {
+        "id": "front-carrier",
+        "label": "进气侧滑框与角钉",
+        "min": [
+          32.19,
+          -60.946,
+          34.317
+        ],
+        "max": [
+          61.44,
+          60.946,
+          153.683
+        ],
+        "role": "clip"
+      },
+      {
+        "id": "front-hood",
+        "label": "进气侧上罩",
+        "min": [
+          31.99309,
+          -65.57569,
+          139.46768
+        ],
+        "max": [
+          68.235,
+          65.57569,
+          166.53058
+        ],
+        "role": "clip"
+      },
+      {
+        "id": "rear-fan",
+        "label": "排气侧风扇",
+        "min": [
+          -65.45,
+          -60,
+          31.17349
+        ],
+        "max": [
+          -35.45,
+          60,
+          154
+        ],
+        "role": "fan"
+      },
+      {
+        "id": "rear-carrier",
+        "label": "排气侧滑框与角钉",
+        "min": [
+          -61.44,
+          -60.946,
+          34.317
+        ],
+        "max": [
+          -32.19,
+          60.946,
+          153.683
+        ],
+        "role": "clip"
+      },
+      {
+        "id": "rear-hood",
+        "label": "排气侧上罩",
+        "min": [
+          -68.235,
+          -65.57569,
+          139.46768
+        ],
+        "max": [
+          -31.99309,
+          65.57569,
+          166.53058
+        ],
+        "role": "clip"
+      },
+      {
+        "id": "pipe-3dhp-l-0",
+        "label": "左 · 8 mm 三端 3DHP · 1",
+        "min": [
+          -9.087,
+          -40.828,
+          1.83119
+        ],
+        "max": [
+          -0.16,
+          40.828,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-3dhp-l-1",
+        "label": "左 · 8 mm 三端 3DHP · 2",
+        "min": [
+          -9.57,
+          -43.196,
+          10.32
+        ],
+        "max": [
+          -0.16,
+          43.196,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-3dhp-l-2",
+        "label": "左 · 8 mm 三端 3DHP · 3",
+        "min": [
+          -9.65,
+          -43.55,
+          19.41
+        ],
+        "max": [
+          -0.631,
+          43.55,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-3dhp-l-3",
+        "label": "左 · 8 mm 三端 3DHP · 4",
+        "min": [
+          -9.65,
+          -43.55,
+          32.07
+        ],
+        "max": [
+          -1.621,
+          43.55,
+          154.69
+        ]
+      },
+      {
+        "id": "pipe-scchp-l1-0",
+        "label": "左 · 6 mm 外排 SCCHP · 1",
+        "min": [
+          -19.887,
+          -39.003,
+          2.8213
+        ],
+        "max": [
+          -8.63,
+          39.003,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-scchp-l1-1",
+        "label": "左 · 6 mm 外排 SCCHP · 2",
+        "min": [
+          -23.897,
+          -42.007,
+          10.32
+        ],
+        "max": [
+          -8.798,
+          42.007,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-scchp-l1-2",
+        "label": "左 · 6 mm 外排 SCCHP · 3",
+        "min": [
+          -24.72,
+          -42.55,
+          19.41
+        ],
+        "max": [
+          -11.704,
+          42.55,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-scchp-l1-3",
+        "label": "左 · 6 mm 外排 SCCHP · 4",
+        "min": [
+          -24.72,
+          -42.55,
+          32.07
+        ],
+        "max": [
+          -13.193,
+          42.55,
+          154.69
+        ]
+      },
+      {
+        "id": "pipe-scchp-l2-0",
+        "label": "左 · 6 mm 内折 SCCHP · 1",
+        "min": [
+          -22.322,
+          -30.4,
+          2.82256
+        ],
+        "max": [
+          -14.393,
+          30.4,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-scchp-l2-1",
+        "label": "左 · 6 mm 内折 SCCHP · 2",
+        "min": [
+          -24.158,
+          -30.4,
+          10.32
+        ],
+        "max": [
+          -13.487,
+          30.4,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-scchp-l2-2",
+        "label": "左 · 6 mm 内折 SCCHP · 3",
+        "min": [
+          -24.72,
+          -29.678,
+          19.41
+        ],
+        "max": [
+          -13.21,
+          29.678,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-scchp-l2-3",
+        "label": "左 · 6 mm 内折 SCCHP · 4",
+        "min": [
+          -24.72,
+          -16.246,
+          32.07
+        ],
+        "max": [
+          -13.21,
+          16.246,
+          154.69001
+        ]
+      },
+      {
+        "id": "pipe-3dhp-r-0",
+        "label": "右 · 8 mm 三端 3DHP · 1",
+        "min": [
+          0.16,
+          -40.828,
+          1.83119
+        ],
+        "max": [
+          9.087,
+          40.828,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-3dhp-r-1",
+        "label": "右 · 8 mm 三端 3DHP · 2",
+        "min": [
+          0.16,
+          -43.196,
+          10.32
+        ],
+        "max": [
+          9.57,
+          43.196,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-3dhp-r-2",
+        "label": "右 · 8 mm 三端 3DHP · 3",
+        "min": [
+          0.631,
+          -43.55,
+          19.41
+        ],
+        "max": [
+          9.65,
+          43.55,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-3dhp-r-3",
+        "label": "右 · 8 mm 三端 3DHP · 4",
+        "min": [
+          1.621,
+          -43.55,
+          32.07
+        ],
+        "max": [
+          9.65,
+          43.55,
+          154.69
+        ]
+      },
+      {
+        "id": "pipe-scchp-r1-0",
+        "label": "右 · 6 mm 外排 SCCHP · 1",
+        "min": [
+          8.63,
+          -39.003,
+          2.82762
+        ],
+        "max": [
+          19.887,
+          39.003,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-scchp-r1-1",
+        "label": "右 · 6 mm 外排 SCCHP · 2",
+        "min": [
+          8.798,
+          -42.007,
+          10.32
+        ],
+        "max": [
+          23.897,
+          42.007,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-scchp-r1-2",
+        "label": "右 · 6 mm 外排 SCCHP · 3",
+        "min": [
+          11.704,
+          -42.55,
+          19.41
+        ],
+        "max": [
+          24.72,
+          42.55,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-scchp-r1-3",
+        "label": "右 · 6 mm 外排 SCCHP · 4",
+        "min": [
+          13.193,
+          -42.55,
+          32.07
+        ],
+        "max": [
+          24.72,
+          42.55,
+          154.69
+        ]
+      },
+      {
+        "id": "pipe-scchp-r2-0",
+        "label": "右 · 6 mm 内折 SCCHP · 1",
+        "min": [
+          14.393,
+          -30.4,
+          2.82921
+        ],
+        "max": [
+          22.322,
+          30.4,
+          10.32
+        ]
+      },
+      {
+        "id": "pipe-scchp-r2-1",
+        "label": "右 · 6 mm 内折 SCCHP · 2",
+        "min": [
+          13.487,
+          -30.4,
+          10.32
+        ],
+        "max": [
+          24.158,
+          30.4,
+          19.41
+        ]
+      },
+      {
+        "id": "pipe-scchp-r2-2",
+        "label": "右 · 6 mm 内折 SCCHP · 3",
+        "min": [
+          13.21,
+          -29.678,
+          19.41
+        ],
+        "max": [
+          24.72,
+          29.678,
+          32.07
+        ]
+      },
+      {
+        "id": "pipe-scchp-r2-3",
+        "label": "右 · 6 mm 内折 SCCHP · 4",
+        "min": [
+          13.21,
+          -16.246,
+          32.07
+        ],
+        "max": [
+          24.72,
+          16.246,
+          154.69
+        ]
+      }
+    ],
+    "note": "按 AMD 优化的平底套装建模，Intel 平台需换用随附扣条、立柱和背板。默认进气扇朝内存，转 180° 仅按对称压点推演，风向随之反转。内存上限 45 mm 可能需要抬升滑架，须重新核对侧板。",
+    "fanSites": [
+      {
+        "id": "front",
+        "label": "前置正叶扇",
+        "at": [
+          35.45,
+          0,
+          94
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "flow": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "size": 120,
+        "pitch": 105,
+        "stockThickness": 30,
+        "mount": "slide-bracket",
+        "fanParts": [
+          "front-frame",
+          "front-pads",
+          "front-stator-carrier",
+          "front-blades",
+          "front-hub",
+          "front-rotor",
+          "front-shaft",
+          "front-bearing",
+          "front-winding",
+          "front-stator",
+          "front-pcb",
+          "front-driver",
+          "front-hall",
+          "front-label",
+          "front-leads",
+          "front-wire",
+          "front-plug"
+        ],
+        "clipParts": [
+          "front-saddle",
+          "front-screws",
+          "front-hood",
+          "front-plate",
+          "front-letters"
+        ],
+        "screws": [
+          "front-screws"
+        ],
+        "cover": [
+          "front-hood",
+          "front-plate",
+          "front-letters"
+        ],
+        "holes": [
+          [
+            35.45,
+            -52.5,
+            41.5
+          ],
+          [
+            35.45,
+            -52.5,
+            146.5
+          ],
+          [
+            35.45,
+            52.5,
+            41.5
+          ],
+          [
+            35.45,
+            52.5,
+            146.5
+          ]
+        ],
+        "fanZones": [
+          "front-fan"
+        ],
+        "clipZones": [
+          "front-carrier",
+          "front-hood"
+        ],
+        "note": "两条纵向轨道固定在鳍片组上。抬起总成使滑架向 +Z 退出，四角螺钉从背面松开，取下风扇，另拆上罩。120 × 30 同孔距仅可试摆，需核实角垫、螺钉长度、接线、罩扣和风向。25 mm 扇未证实有配套短钉，30 mm 是随附扇厚，非官方最大允许值。",
+        "source": "https://wu.coolpc.tw/tw/shop/cooler/air-flow/coolermaster-v8-ace-3dhp/",
+        "replaceable": "conditional",
+        "samples": [
+          {
+            "id": "masterfan-a120-gold",
+            "version": "1.0.1",
+            "depth": 35.034,
+            "turns": []
+          },
+          {
+            "id": "masterfan-a120-gold",
+            "version": "1.0.1",
+            "depth": 30,
+            "turns": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "nf-a12x25-g2-pwm",
+            "version": "1.0.0",
+            "depth": 27,
+            "turns": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rear",
+        "label": "后置反叶扇",
+        "at": [
+          -35.45,
+          0,
+          94
+        ],
+        "into": [
+          -1,
+          0,
+          0
+        ],
+        "flow": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "size": 120,
+        "pitch": 105,
+        "stockThickness": 30,
+        "mount": "slide-bracket",
+        "fanParts": [
+          "rear-frame",
+          "rear-pads",
+          "rear-stator-carrier",
+          "rear-blades",
+          "rear-hub",
+          "rear-rotor",
+          "rear-shaft",
+          "rear-bearing",
+          "rear-winding",
+          "rear-stator",
+          "rear-pcb",
+          "rear-driver",
+          "rear-hall",
+          "rear-label",
+          "rear-leads",
+          "rear-wire",
+          "rear-plug"
+        ],
+        "clipParts": [
+          "rear-saddle",
+          "rear-screws",
+          "rear-hood",
+          "rear-plate",
+          "rear-letters"
+        ],
+        "screws": [
+          "rear-screws"
+        ],
+        "cover": [
+          "rear-hood",
+          "rear-plate",
+          "rear-letters"
+        ],
+        "holes": [
+          [
+            -35.45,
+            52.5,
+            41.5
+          ],
+          [
+            -35.45,
+            52.5,
+            146.5
+          ],
+          [
+            -35.45,
+            -52.5,
+            41.5
+          ],
+          [
+            -35.45,
+            -52.5,
+            146.5
+          ]
+        ],
+        "fanZones": [
+          "rear-fan"
+        ],
+        "clipZones": [
+          "rear-carrier",
+          "rear-hood"
+        ],
+        "note": "两条纵向轨道固定在鳍片组上。抬起总成使滑架向 +Z 退出，四角螺钉从背面松开，取下风扇，另拆上罩。120 × 30 同孔距仅可试摆，需核实角垫、螺钉长度、接线、罩扣和风向。25 mm 扇未证实有配套短钉，30 mm 是随附扇厚，非官方最大允许值。",
+        "source": "https://wu.coolpc.tw/tw/shop/cooler/air-flow/coolermaster-v8-ace-3dhp/",
+        "replaceable": "conditional",
+        "samples": [
+          {
+            "id": "masterfan-a120-gold",
+            "version": "1.0.1",
+            "depth": 35.034,
+            "turns": []
+          },
+          {
+            "id": "masterfan-a120-gold",
+            "version": "1.0.1",
+            "depth": 30,
+            "turns": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "nf-a12x25-g2-pwm",
+            "version": "1.0.0",
+            "depth": 27,
+            "turns": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "example": {
+    "chassis": "masterframe-400-mesh-gold",
+    "board": "rog-crosshair-x670e-gene",
+    "cpu": "cpu",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "gpu": "geforce-rtx-5070-fe",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "cooler": "v8-ace-3dhp",
+    "psuMount": "3a",
+    "coolerTurn": 0,
+    "omitCard": false
+  },
+  "finishes": {
+    "version": 1,
+    "default": "black",
+    "options": [
+      {
+        "id": "black",
+        "label": "黑色",
+        "swatch": "#28292c",
+        "materials": {},
+        "url": "https://www.coolermaster.com.cn/product_detail/417.html"
+      },
+      {
+        "id": "white",
+        "label": "银白色",
+        "swatch": "#e8e9eb",
+        "materials": {
+          "V8-fin": {
+            "color": "#e3e4e6",
+            "metalness": 0.29,
+            "roughness": 0.412
+          },
+          "V8-fold": {
+            "color": "#eeeeef",
+            "metalness": 0.36,
+            "roughness": 0.37
+          },
+          "V8-heatpipe": {
+            "color": "#e5e6e7",
+            "metalness": 0.18,
+            "roughness": 0.363
+          },
+          "V8-lead": {
+            "color": "#dfdfe0",
+            "metalness": 0.43,
+            "roughness": 0.409
+          },
+          "V8-mount": {
+            "color": "#c5c5c6",
+            "metalness": 0.94,
+            "roughness": 0.32
+          },
+          "V8-bridge": {
+            "color": "#ededef",
+            "metalness": 0.34,
+            "roughness": 0.36
+          },
+          "V8-black-oxide": {
+            "color": "#c9c9c8",
+            "metalness": 0.963,
+            "roughness": 0.316
+          },
+          "V8-silicone": {
+            "color": "#d7d8db",
+            "metalness": 0,
+            "roughness": 0.727
+          },
+          "V8-blade": {
+            "color": "#dfdfe1",
+            "metalness": 0.006,
+            "roughness": 0.411
+          },
+          "V8-frame": {
+            "color": "#f5f5f5",
+            "metalness": 0,
+            "roughness": 0.483
+          },
+          "V8-frame-edge": {
+            "color": "#e4e4e8",
+            "metalness": 0.016,
+            "roughness": 0.438
+          },
+          "V8-rotor-cap": {
+            "color": "#eeeeef",
+            "metalness": 0.09,
+            "roughness": 0.398
+          },
+          "V8-hub-text": {
+            "color": "#83858a",
+            "metalness": 0.53,
+            "roughness": 0.32
+          },
+          "V8-rear-label": {
+            "color": "#f2f3f5",
+            "metalness": 0.027,
+            "roughness": 0.461
+          },
+          "V8-sleeve": {
+            "color": "#e3e3e3"
+          },
+          "V8-insulation": {
+            "color": "#efeff2"
+          },
+          "V8-crown": {
+            "color": "#f2f3f4",
+            "metalness": 0.025,
+            "roughness": 0.421
+          },
+          "V8-crown-edge": {
+            "color": "#e9eaeb",
+            "metalness": 0.12,
+            "roughness": 0.401
+          },
+          "V8-arch": {
+            "color": "#bdc1c8",
+            "metalness": 0.83,
+            "roughness": 0.32
+          },
+          "V8-deck": {
+            "color": "#c5c7cb",
+            "metalness": 0.54,
+            "roughness": 0.352
+          },
+          "V8-deck-bevel": {
+            "color": "#bbbfc5",
+            "metalness": 0.73,
+            "roughness": 0.283
+          },
+          "V8-accent": {
+            "color": "#70747b",
+            "metalness": 0.506,
+            "roughness": 0.364
+          },
+          "V8-badge": {
+            "color": "#d1d4db",
+            "metalness": 0.6,
+            "roughness": 0.354
+          },
+          "V8-ink-CPU": {
+            "color": "#56575e"
+          },
+          "V8-ink-front-label": {
+            "color": "#3f4251"
+          },
+          "V8-ink-rear-label": {
+            "color": "#3f4251"
+          },
+          "V8-pwm": {
+            "color": "#f2f2f3"
+          }
+        },
+        "url": "https://portal.sina.com.hk/technology/sina/2026/11/19/1991426/%E9%85%B7%E5%86%B7%E8%87%B3%E5%B0%8Ahaf-ii-500%E5%86%B0%E5%B7%9D%E7%99%BDv8-ace-3dhp/"
+      }
+    ]
+  }
+}

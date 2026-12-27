@@ -1,0 +1,4299 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "fins-west"
+      },
+      {
+        "id": "fins-passage"
+      },
+      {
+        "id": "fins-core"
+      },
+      {
+        "id": "fins-east"
+      },
+      {
+        "id": "fin-front"
+      },
+      {
+        "id": "pipe-1"
+      },
+      {
+        "id": "pipe-2"
+      },
+      {
+        "id": "pipe-3"
+      },
+      {
+        "id": "pipe-4"
+      },
+      {
+        "id": "pipe-5"
+      },
+      {
+        "id": "pipe-6"
+      },
+      {
+        "id": "strut"
+      },
+      {
+        "id": "contact"
+      },
+      {
+        "id": "saddle"
+      },
+      {
+        "id": "spine"
+      },
+      {
+        "id": "bridge"
+      },
+      {
+        "id": "springs"
+      },
+      {
+        "id": "bars"
+      },
+      {
+        "id": "thumbs"
+      },
+      {
+        "id": "clip-south"
+      },
+      {
+        "id": "clip-north"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "fan-cushion"
+      },
+      {
+        "id": "fan-brace"
+      },
+      {
+        "id": "fan-impeller"
+      },
+      {
+        "id": "fan-cup"
+      },
+      {
+        "id": "fan-magnet"
+      },
+      {
+        "id": "fan-shaft"
+      },
+      {
+        "id": "fan-bearing"
+      },
+      {
+        "id": "fan-stator"
+      },
+      {
+        "id": "fan-coil"
+      },
+      {
+        "id": "fan-pcb"
+      },
+      {
+        "id": "fan-driver"
+      },
+      {
+        "id": "fan-hall"
+      },
+      {
+        "id": "fan-smd"
+      },
+      {
+        "id": "fan-leads"
+      },
+      {
+        "id": "fan-braid"
+      },
+      {
+        "id": "fan-plug"
+      },
+      {
+        "id": "fan-label"
+      }
+    ],
+    "shots": {
+      "fins-west": {
+        "main": {
+          "view": "detail",
+          "target": "fins-west",
+          "frame": [
+            "fins-west"
+          ],
+          "direction": [
+            -0.865,
+            -0.626,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.16,
+          "lit": [],
+          "hidden": [
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fins-passage": {
+        "main": {
+          "view": "detail",
+          "target": "fins-passage",
+          "frame": [
+            "fins-passage"
+          ],
+          "direction": [
+            0.06,
+            -0.02,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.16,
+          "lit": [],
+          "hidden": [
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fins-core": {
+        "main": {
+          "view": "detail",
+          "target": "fins-core",
+          "frame": [
+            "fins-core"
+          ],
+          "direction": [
+            0.57,
+            -0.5,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fins-east": {
+        "main": {
+          "view": "detail",
+          "target": "fins-east",
+          "frame": [
+            "fins-east"
+          ],
+          "direction": [
+            0.57,
+            -0.5,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.23,
+          "lit": [],
+          "hidden": [
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fin-front": {
+        "main": {
+          "view": "detail",
+          "target": "fin-front",
+          "frame": [
+            "fin-front"
+          ],
+          "direction": [
+            1,
+            -0.23,
+            0.096
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-1": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-1",
+          "frame": [
+            "pipe-1"
+          ],
+          "direction": [
+            -0.35,
+            -1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-2": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-2",
+          "frame": [
+            "pipe-2"
+          ],
+          "direction": [
+            -0.35,
+            -1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-3": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-3",
+          "frame": [
+            "pipe-3"
+          ],
+          "direction": [
+            -0.35,
+            -1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-4": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-4",
+          "frame": [
+            "pipe-4"
+          ],
+          "direction": [
+            -0.35,
+            1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-5": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-5",
+          "frame": [
+            "pipe-5"
+          ],
+          "direction": [
+            -0.35,
+            1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "pipe-6": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-6",
+          "frame": [
+            "pipe-6"
+          ],
+          "direction": [
+            -0.35,
+            1,
+            0.24
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "strut",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "strut": {
+        "main": {
+          "view": "detail",
+          "target": "strut",
+          "frame": [
+            "strut"
+          ],
+          "direction": [
+            -0.31,
+            -1,
+            0.146
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.24,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "contact": {
+        "main": {
+          "view": "detail",
+          "target": "contact",
+          "frame": [
+            "contact"
+          ],
+          "direction": [
+            0.18,
+            -0.27,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.41,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "saddle": {
+        "main": {
+          "view": "detail",
+          "target": "saddle",
+          "frame": [
+            "saddle"
+          ],
+          "direction": [
+            1,
+            -0.19,
+            0.21
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.36,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "spine": {
+        "main": {
+          "view": "detail",
+          "target": "spine",
+          "frame": [
+            "spine"
+          ],
+          "direction": [
+            -0.39,
+            -0.62,
+            1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.3,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "bridge": {
+        "main": {
+          "view": "detail",
+          "target": "bridge",
+          "frame": [
+            "bridge"
+          ],
+          "direction": [
+            0.65,
+            -0.24,
+            0.94
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.24,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "springs": {
+        "main": {
+          "view": "detail",
+          "target": "springs",
+          "frame": [
+            "springs"
+          ],
+          "direction": [
+            0.65,
+            -0.24,
+            0.94
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.24,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "bars": {
+        "main": {
+          "view": "detail",
+          "target": "bars",
+          "frame": [
+            "bars"
+          ],
+          "direction": [
+            0.65,
+            -0.24,
+            0.94
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.24,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "thumbs": {
+        "main": {
+          "view": "detail",
+          "target": "thumbs",
+          "frame": [
+            "thumbs"
+          ],
+          "direction": [
+            0.65,
+            -0.24,
+            0.94
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.24,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "clip-south": {
+        "main": {
+          "view": "detail",
+          "target": "clip-south",
+          "frame": [
+            "clip-south"
+          ],
+          "direction": [
+            0.22,
+            -1,
+            0.113
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.26,
+          "lit": [],
+          "hidden": [
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs"
+          ]
+        }
+      },
+      "clip-north": {
+        "main": {
+          "view": "detail",
+          "target": "clip-north",
+          "frame": [
+            "clip-north"
+          ],
+          "direction": [
+            0.22,
+            1,
+            0.113
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.26,
+          "lit": [],
+          "hidden": [
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs"
+          ]
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            0.442,
+            -1,
+            0.599
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.16,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-cushion": {
+        "main": {
+          "view": "detail",
+          "target": "fan-cushion",
+          "frame": [
+            "fan-cushion"
+          ],
+          "direction": [
+            0.37,
+            -0.34,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.16,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-brace": {
+        "main": {
+          "view": "detail",
+          "target": "fan-brace",
+          "frame": [
+            "fan-brace"
+          ],
+          "direction": [
+            0.199,
+            -0.27,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.15,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-impeller": {
+        "main": {
+          "view": "detail",
+          "target": "fan-impeller",
+          "frame": [
+            "fan-impeller"
+          ],
+          "direction": [
+            0.108,
+            -0.225,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.16,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-cup": {
+        "main": {
+          "view": "detail",
+          "target": "fan-cup",
+          "frame": [
+            "fan-cup"
+          ],
+          "direction": [
+            0.47,
+            -0.58,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.21,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-magnet": {
+        "main": {
+          "view": "detail",
+          "target": "fan-magnet",
+          "frame": [
+            "fan-magnet"
+          ],
+          "direction": [
+            0.48,
+            -0.45,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-shaft": {
+        "main": {
+          "view": "detail",
+          "target": "fan-shaft",
+          "frame": [
+            "fan-bearing",
+            "fan-shaft"
+          ],
+          "direction": [
+            0.32,
+            -1,
+            0.48
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.44,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-bearing": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bearing",
+          "frame": [
+            "fan-bearing"
+          ],
+          "direction": [
+            0.32,
+            -1,
+            0.64
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-stator": {
+        "main": {
+          "view": "detail",
+          "target": "fan-stator",
+          "frame": [
+            "fan-stator"
+          ],
+          "direction": [
+            0.5,
+            -0.75,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.3,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-coil",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-coil": {
+        "main": {
+          "view": "detail",
+          "target": "fan-coil",
+          "frame": [
+            "fan-stator",
+            "fan-coil"
+          ],
+          "direction": [
+            0.51,
+            -0.71,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "fan-pcb",
+          "frame": [
+            "fan-pcb"
+          ],
+          "direction": [
+            0.07,
+            -0.3,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.49,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-driver": {
+        "main": {
+          "view": "detail",
+          "target": "fan-driver",
+          "frame": [
+            "fan-driver"
+          ],
+          "direction": [
+            0.07,
+            -0.3,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.49,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-hall": {
+        "main": {
+          "view": "detail",
+          "target": "fan-hall",
+          "frame": [
+            "fan-hall"
+          ],
+          "direction": [
+            0.07,
+            -0.3,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.88,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-smd": {
+        "main": {
+          "view": "detail",
+          "target": "fan-smd",
+          "frame": [
+            "fan-smd"
+          ],
+          "direction": [
+            0.07,
+            -0.3,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.49,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-leads",
+            "fan-braid",
+            "fan-plug",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-leads": {
+        "main": {
+          "view": "detail",
+          "target": "fan-leads",
+          "frame": [
+            "fan-leads"
+          ],
+          "direction": [
+            -0.089,
+            -0.085,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.4,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-braid": {
+        "main": {
+          "view": "detail",
+          "target": "fan-braid",
+          "frame": [
+            "fan-braid"
+          ],
+          "direction": [
+            0.1,
+            -0.38,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.19,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      },
+      "fan-plug": {
+        "main": {
+          "view": "detail",
+          "target": "fan-plug",
+          "frame": [
+            "fan-plug"
+          ],
+          "direction": [
+            -1,
+            -0.42,
+            0.49
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "fit": 1.5,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north",
+            "fan-frame",
+            "fan-cushion",
+            "fan-brace",
+            "fan-impeller",
+            "fan-cup",
+            "fan-magnet",
+            "fan-shaft",
+            "fan-bearing",
+            "fan-stator",
+            "fan-coil",
+            "fan-pcb",
+            "fan-driver",
+            "fan-hall",
+            "fan-smd",
+            "fan-leads",
+            "fan-label"
+          ]
+        }
+      },
+      "fan-label": {
+        "main": {
+          "view": "detail",
+          "target": "fan-label",
+          "frame": [
+            "fan-label"
+          ],
+          "direction": [
+            0.08,
+            -0.115,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "fins-west",
+            "fins-passage",
+            "fins-core",
+            "fins-east",
+            "fin-front",
+            "pipe-1",
+            "pipe-2",
+            "pipe-3",
+            "pipe-4",
+            "pipe-5",
+            "pipe-6",
+            "strut",
+            "contact",
+            "saddle",
+            "spine",
+            "bridge",
+            "springs",
+            "bars",
+            "thumbs",
+            "clip-south",
+            "clip-north"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "fins-west": "fins-west",
+      "fins-passage": "fins-passage",
+      "fins-core": "fins-core",
+      "fins-east": "fins-east",
+      "fin-front": "fin-front",
+      "pipe-1": "pipe-1",
+      "pipe-2": "pipe-2",
+      "pipe-3": "pipe-3",
+      "pipe-4": "pipe-4",
+      "pipe-5": "pipe-5",
+      "pipe-6": "pipe-6",
+      "strut": "strut",
+      "contact": "contact",
+      "saddle": "saddle",
+      "spine": "spine",
+      "bridge": "bridge",
+      "springs": "springs",
+      "bars": "bars",
+      "thumbs": "thumbs",
+      "clip-south": "clip-south",
+      "clip-north": "clip-north",
+      "fan-frame": "fan-frame",
+      "fan-cushion": "fan-cushion",
+      "fan-brace": "fan-brace",
+      "fan-impeller": "fan-impeller",
+      "fan-cup": "fan-cup",
+      "fan-magnet": "fan-magnet",
+      "fan-shaft": "fan-shaft",
+      "fan-bearing": "fan-bearing",
+      "fan-stator": "fan-stator",
+      "fan-coil": "fan-coil",
+      "fan-pcb": "fan-pcb",
+      "fan-driver": "fan-driver",
+      "fan-hall": "fan-hall",
+      "fan-smd": "fan-smd",
+      "fan-leads": "fan-leads",
+      "fan-braid": "fan-braid",
+      "fan-plug": "fan-plug",
+      "fan-label": "fan-label"
+    },
+    "markers": [
+      {
+        "part": "fins-passage",
+        "owner": "fins-passage",
+        "origin": [
+          69.08275,
+          37.33372,
+          55.70026
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fins-core",
+        "owner": "fins-core",
+        "origin": [
+          81,
+          102,
+          57.37
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fin-front",
+        "owner": "fin-front",
+        "origin": [
+          155.64,
+          75,
+          37.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "contact",
+        "owner": "contact",
+        "origin": [
+          64.48,
+          75,
+          -57.5
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fan-bearing",
+        "owner": "fan-bearing",
+        "origin": [
+          90.99882,
+          70,
+          3.071999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "fan-stator",
+        "owner": "fan-stator",
+        "origin": [
+          84.3648,
+          69.71608,
+          0.448
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "fan-coil",
+        "owner": "fan-coil",
+        "origin": [
+          98.9993,
+          76.99853,
+          1.69302
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          1,
+          -0.96,
+          0.52
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "fit": 1.128
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.08,
+          -0.071,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fit": 1.171
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.1,
+          -0.21,
+          1
+        ],
+        "hidden": [
+          "fins-west",
+          "fins-passage",
+          "fins-core",
+          "fins-east",
+          "fin-front",
+          "pipe-1",
+          "pipe-2",
+          "pipe-3",
+          "pipe-4",
+          "pipe-5",
+          "pipe-6",
+          "strut",
+          "contact",
+          "saddle",
+          "spine",
+          "bridge",
+          "springs",
+          "bars",
+          "thumbs",
+          "clip-south",
+          "clip-north"
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "fit": 1.151
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.814,
+          -1,
+          0.46
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1,
+        "fit": 1.083
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "fins-west",
+      "part": "fins-west",
+      "label": "弯头侧鳍片",
+      "name": "弯头侧鳍片",
+      "subtitle": "弯头侧鳍片",
+      "title": "弯头侧鳍片",
+      "description": "首片两侧的折边朝热管弯头回折约 1.7 mm，高约 27.5 mm。轮廓与薄壁按原厂三向投影复原，内弯半径为估计值。邻片之间保留压边和细缝。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fins-passage",
+      "part": "fins-passage",
+      "label": "螺丝刀通道",
+      "name": "螺丝刀通道",
+      "subtitle": "螺丝刀通道",
+      "title": "螺丝刀通道",
+      "description": "两条通孔中心相距 83 mm。低位需要按手册先卸下下置风扇，再通过鳍片间的两条通道拧紧弹簧螺丝。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fins-core",
+      "part": "fins-core",
+      "label": "散热鳍片中段",
+      "name": "散热鳍片中段",
+      "subtitle": "散热鳍片中段",
+      "title": "散热鳍片中段",
+      "description": "镀镍铝片和六条镀镍铜管以焊接方式接合。中央结构管在散热片组中段终止。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fins-east",
+      "part": "fins-east",
+      "label": "出管侧鳍片",
+      "name": "出管侧鳍片",
+      "subtitle": "出管侧鳍片",
+      "title": "出管侧鳍片",
+      "description": "外侧鳍片保留缩颈、压边、沟槽和中部浅 V 形切口。上下侧各有一条钢丝挂槽。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "fin-front",
+      "part": "fin-front",
+      "label": "压印端板",
+      "name": "压印端板",
+      "subtitle": "压印端板",
+      "title": "压印端板",
+      "description": "压印猫头鹰图案及六处管端封口在原向朝内存，反装后朝主板 I/O。面板计入全组 66 片。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "pipe-1",
+      "part": "pipe-1",
+      "label": "镀镍铜热管 1",
+      "name": "镀镍铜热管 1",
+      "subtitle": "镀镍铜热管 1",
+      "title": "镀镍铜热管 1",
+      "description": "六根外径 6 mm 的 C 形热管中第 1 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "pipe-2",
+      "part": "pipe-2",
+      "label": "镀镍铜热管 2",
+      "name": "镀镍铜热管 2",
+      "subtitle": "镀镍铜热管 2",
+      "title": "镀镍铜热管 2",
+      "description": "六根外径 6 mm 的 C 形热管中第 2 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "pipe-3",
+      "part": "pipe-3",
+      "label": "镀镍铜热管 3",
+      "name": "镀镍铜热管 3",
+      "subtitle": "镀镍铜热管 3",
+      "title": "镀镍铜热管 3",
+      "description": "六根外径 6 mm 的 C 形热管中第 3 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "pipe-4",
+      "part": "pipe-4",
+      "label": "镀镍铜热管 4",
+      "name": "镀镍铜热管 4",
+      "subtitle": "镀镍铜热管 4",
+      "title": "镀镍铜热管 4",
+      "description": "六根外径 6 mm 的 C 形热管中第 4 根。穿过所有鳍片，向 主板顶边 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "pipe-5",
+      "part": "pipe-5",
+      "label": "镀镍铜热管 5",
+      "name": "镀镍铜热管 5",
+      "subtitle": "镀镍铜热管 5",
+      "title": "镀镍铜热管 5",
+      "description": "六根外径 6 mm 的 C 形热管中第 5 根。穿过所有鳍片，向 主板顶边 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "pipe-6",
+      "part": "pipe-6",
+      "label": "镀镍铜热管 6",
+      "name": "镀镍铜热管 6",
+      "subtitle": "镀镍铜热管 6",
+      "title": "镀镍铜热管 6",
+      "description": "六根外径 6 mm 的 C 形热管中第 6 根。穿过所有鳍片，向 主板顶边 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "heatpipe"
+    },
+    {
+      "id": "strut",
+      "part": "strut",
+      "label": "中央支撑与加强肋",
+      "name": "中央支撑与加强肋",
+      "subtitle": "中央支撑与加强肋",
+      "title": "中央支撑与加强肋",
+      "description": "中央支撑杆的两幅原厂投影约为 Ø6 mm，底部接在冷板上方的加强座上，终止于鳍片中段。按实物可见结构与厂家热管数分列。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "brace"
+    },
+    {
+      "id": "contact",
+      "part": "contact",
+      "label": "38 × 40 mm 镀镍铜底",
+      "name": "38 × 40 mm 镀镍铜底",
+      "subtitle": "38 × 40 mm 镀镍铜底",
+      "title": "38 × 40 mm 镀镍铜底",
+      "description": "与处理器接触的亮面铜底。沿热管 40 mm、跨管 38 mm，接触面中点即装机定位原点。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "plate"
+    },
+    {
+      "id": "saddle",
+      "part": "saddle",
+      "label": "六槽焊接底座",
+      "name": "六槽焊接底座",
+      "subtitle": "六槽焊接底座",
+      "title": "六槽焊接底座",
+      "description": "六根热管夹在上下铜座之间。按正交图保留六个实际管槽，焊脚和内部厚度依照近照估算。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "heatsink"
+    },
+    {
+      "id": "spine",
+      "part": "spine",
+      "label": "中央加强座",
+      "name": "中央加强座",
+      "subtitle": "中央加强座",
+      "title": "中央加强座",
+      "description": "桥台有一条横贯孔，支撑杆在此固定。上方的小螺钉固定两侧弹簧桥。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "brace"
+    },
+    {
+      "id": "bridge",
+      "part": "bridge",
+      "label": "SecuFirm2 压紧横梁",
+      "name": "SecuFirm2 压紧横梁",
+      "subtitle": "SecuFirm2 压紧横梁",
+      "title": "SecuFirm2 压紧横梁",
+      "description": "底座两翼的开窗横梁将弹簧压力传回冷板。图示沿主板上下边布置，双中心距 83 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "springs",
+      "part": "springs",
+      "label": "双侧限位螺丝与压簧",
+      "name": "双侧限位螺丝与压簧",
+      "subtitle": "双侧限位螺丝与压簧",
+      "title": "双侧限位螺丝与压簧",
+      "description": "两组弹簧螺丝从鳍片工具孔上方操作。安装时先拆下下置风扇，交替拧紧。弹簧与螺纹节距按实物近照估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "screw"
+    },
+    {
+      "id": "bars",
+      "part": "bars",
+      "label": "NM-IMB2 固定条 · LGA1851",
+      "name": "NM-IMB2 固定条 · LGA1851",
+      "subtitle": "NM-IMB2 固定条 · LGA1851",
+      "title": "NM-IMB2 固定条 · LGA1851",
+      "description": "Intel 夹装使用两根弧形固定条，外弧朝外、孔位 2 配 78 mm 方阵，中央柱对应 83 mm 横梁。板下背板和隔柱按安装附件单列。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "thumbs",
+      "part": "thumbs",
+      "label": "NM-ITS1 滚花螺母",
+      "name": "NM-ITS1 滚花螺母",
+      "subtitle": "NM-ITS1 滚花螺母",
+      "title": "NM-ITS1 滚花螺母",
+      "description": "四个外侧滚花手拧螺母对准主板安装孔。内螺纹作机械示意，安装包中的蓝色隔柱及背板在单独附件中。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "screw"
+    },
+    {
+      "id": "clip-south",
+      "part": "clip-south",
+      "label": "下缘钢丝扣",
+      "name": "下缘钢丝扣",
+      "subtitle": "下缘钢丝扣",
+      "title": "下缘钢丝扣",
+      "description": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "clip-north",
+      "part": "clip-north",
+      "label": "上缘钢丝扣",
+      "name": "上缘钢丝扣",
+      "subtitle": "上缘钢丝扣",
+      "title": "上缘钢丝扣",
+      "description": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "NF-A14 PWM · AAO 风框",
+      "name": "NF-A14 PWM · AAO 风框",
+      "subtitle": "NF-A14 PWM · AAO 风框",
+      "title": "NF-A14 PWM · AAO 风框",
+      "description": "裸框 140 × 140 × 25 mm，安装孔距 124.5 mm。阶梯进气、三排三角内壁凹坑、方向标和双层法兰按同版照片重建。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "fan-cushion",
+      "part": "fan-cushion",
+      "label": "八枚硅胶角垫",
+      "name": "八枚硅胶角垫",
+      "subtitle": "八枚硅胶角垫",
+      "title": "八枚硅胶角垫",
+      "description": "四角上下两侧各一枚，配垫厂标 141 × 141 × 27 mm。软垫降低风扇振动传入金属鳍片的机会。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-brace",
+      "part": "fan-brace",
+      "label": "出风面四臂支架",
+      "name": "出风面四臂支架",
+      "subtitle": "出风面四臂支架",
+      "title": "出风面四臂支架",
+      "description": "四色线束沿其中一条空心弧臂绕出。支架面朝向主板，空气从鳍片侧流入。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "brace"
+    },
+    {
+      "id": "fan-impeller",
+      "part": "fan-impeller",
+      "label": "七叶轮 · NF-A14 PWM",
+      "name": "七叶轮 · NF-A14 PWM",
+      "subtitle": "七叶轮 · NF-A14 PWM",
+      "title": "七叶轮 · NF-A14 PWM",
+      "description": "玻纤增强 PBT 七片正叶，进风面看为逆时针。按实拍重建弯掠、三道导流脊和约 2.5 mm 叶尖间隙。模拟慢转只演示方向。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-cup",
+      "part": "fan-cup",
+      "label": "转子钢杯与平衡胶",
+      "name": "转子钢杯与平衡胶",
+      "subtitle": "转子钢杯与平衡胶",
+      "title": "转子钢杯与平衡胶",
+      "description": "按外转子无刷结构，薄钢杯承托磁环，底缘示意动平衡胶。胶点的位置与质量均未取得同台拆解数据。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-magnet",
+      "part": "fan-magnet",
+      "label": "四极永磁环",
+      "name": "四极永磁环",
+      "subtitle": "四极永磁环",
+      "title": "四极永磁环",
+      "description": "官方公开单相四极。模型按四极外转子电机展示一体磁环的四个磁化区，径向厚度和磁隙属推断。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-shaft",
+      "part": "fan-shaft",
+      "label": "不锈钢主轴",
+      "name": "不锈钢主轴",
+      "subtitle": "不锈钢主轴",
+      "title": "不锈钢主轴",
+      "description": "转轴随叶轮和钢杯整体绕同一轴线旋转。主轴直径、挡圈台阶和抛光细节按同类 SSO2 示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-bearing",
+      "part": "fan-bearing",
+      "label": "SSO2 黄铜轴承座",
+      "name": "SSO2 黄铜轴承座",
+      "subtitle": "SSO2 黄铜轴承座",
+      "title": "SSO2 黄铜轴承座",
+      "description": "Noctua 确认 SSO2 与金属轴承壳。黄铜套、内衬油槽、磁稳端、密封圈和卡簧按其原理复原。尺寸及沟槽数未经实物拆解。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-stator",
+      "part": "fan-stator",
+      "label": "四槽叠片定子",
+      "name": "四槽叠片定子",
+      "subtitle": "四槽叠片定子",
+      "title": "四槽叠片定子",
+      "description": "以公开的单相四极规格为依据，展示四组磁极和冲压叠片。叠片数与冲片槽型均按空间拟合，未按原厂冲模测量。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "fan-coil",
+      "part": "fan-coil",
+      "label": "四组漆包铜绕组",
+      "name": "四组漆包铜绕组",
+      "subtitle": "四组漆包铜绕组",
+      "title": "四组漆包铜绕组",
+      "description": "漆包铜线沿四个定子齿缠绕，以连续线圈示意励磁原理。线径、匝数、接线次序仅作内部结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "fan-pcb",
+      "part": "fan-pcb",
+      "label": "环形驱动电路板",
+      "name": "环形驱动电路板",
+      "subtitle": "环形驱动电路板",
+      "title": "环形驱动电路板",
+      "description": "环形阻焊板包括焊盘、绕组引脚和电源引线。按电机空间推定，未获得厂内电路图。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "fan-driver",
+      "part": "fan-driver",
+      "label": "PWM 驱动 · NE-FD1",
+      "name": "PWM 驱动 · NE-FD1",
+      "subtitle": "PWM 驱动 · NE-FD1",
+      "title": "PWM 驱动 · NE-FD1",
+      "description": "风扇官方资料确认 NE-FD1 控制方案。封装以 SOIC-8 示意，具体型号印字、引脚功能和实际装配位置未见拆解，芯片顶面留白。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "fan-hall",
+      "part": "fan-hall",
+      "label": "霍尔位置检测",
+      "name": "霍尔位置检测",
+      "subtitle": "霍尔位置检测",
+      "title": "霍尔位置检测",
+      "description": "按单相无刷换相原理示意独立霍尔元件。是否集成、封装和点位未知，SOT-23-3 只用于表示体积和检测功能。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "fan-smd",
+      "part": "fan-smd",
+      "label": "无源器件与焊盘",
+      "name": "无源器件与焊盘",
+      "subtitle": "无源器件与焊盘",
+      "title": "无源器件与焊盘",
+      "description": "按小型驱动板布置六只电容和四只电阻，库件为 0603 封装参照。数量、容量、阻值与布线没有原厂图纸。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "electronic"
+    },
+    {
+      "id": "fan-leads",
+      "part": "fan-leads",
+      "label": "支臂线槽与四芯引线",
+      "name": "支臂线槽与四芯引线",
+      "subtitle": "支臂线槽与四芯引线",
+      "title": "支臂线槽与四芯引线",
+      "description": "黑色地线、黄色 12 V、绿色测速、蓝色 PWM。背面引线卡入支臂保护槽。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "wire"
+    },
+    {
+      "id": "fan-braid",
+      "part": "fan-braid",
+      "label": "编织线束与热缩管",
+      "name": "编织线束与热缩管",
+      "subtitle": "编织线束与热缩管",
+      "title": "编织线束与热缩管",
+      "description": "规格线长约 200 mm。单品视图将线缆回弯收纳，实际接入 CPU_FAN 需依主板位置重新走线。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "wire"
+    },
+    {
+      "id": "fan-plug",
+      "part": "fan-plug",
+      "label": "四针 PWM 线端插头",
+      "name": "四针 PWM 线端插头",
+      "subtitle": "四针 PWM 线端插头",
+      "title": "四针 PWM 线端插头",
+      "description": "2.54 mm 节距，带非对称定位肋，按兼容壳体机械图建模。实际端子形状与厂商来源未确认。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-label",
+      "part": "fan-label",
+      "label": "NF-A14 PWM 出风侧铭牌",
+      "name": "NF-A14 PWM 出风侧铭牌",
+      "subtitle": "NF-A14 PWM 出风侧铭牌",
+      "title": "NF-A14 PWM 出风侧铭牌",
+      "description": "依据同款原扇实拍重绘棕蓝双色铭牌。1500 RPM、DC 12 V、1.56 W、0.13 A 为铭牌上限，非典型功耗。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    }
+  ],
+  "data": {
+    "id": "nh-c14s",
+    "hash": "v-377fa20ba1b94e",
+    "assetId": "v-377fa20ba1b94e",
+    "dimensions": {
+      "width": 163,
+      "height": 140,
+      "depth": 115
+    },
+    "triangles": 517870,
+    "components": [
+      {
+        "id": "fins-west",
+        "label": "弯头侧鳍片",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "首片两侧的折边朝热管弯头回折约 1.7 mm，高约 27.5 mm。轮廓与薄壁按原厂三向投影复原，内弯半径为估计值。邻片之间保留压边和细缝。",
+        "explode": [
+          -25,
+          0,
+          68
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          41.61586,
+          70,
+          33.25
+        ],
+        "size": [
+          37.99408,
+          139.94201,
+          48.5
+        ]
+      },
+      {
+        "id": "fins-passage",
+        "label": "螺丝刀通道",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "两条通孔中心相距 83 mm。低位需要按手册先卸下下置风扇，再通过鳍片间的两条通道拧紧弹簧螺丝。",
+        "explode": [
+          -9,
+          0,
+          70
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          65.66121,
+          70,
+          33.25
+        ],
+        "size": [
+          10.07108,
+          139.94201,
+          48.5
+        ]
+      },
+      {
+        "id": "fins-core",
+        "label": "散热鳍片中段",
+        "kind": "heatsink",
+        "grade": "verified",
+        "detail": "镀镍铝片和六条镀镍铜管以焊接方式接合。中央结构管在散热片组中段终止。",
+        "explode": [
+          9,
+          0,
+          72
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          83.81213,
+          70,
+          33.25
+        ],
+        "size": [
+          26.20523,
+          139.94201,
+          48.5
+        ]
+      },
+      {
+        "id": "fins-east",
+        "label": "出管侧鳍片",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "外侧鳍片保留缩颈、压边、沟槽和中部浅 V 形切口。上下侧各有一条钢丝挂槽。",
+        "explode": [
+          28,
+          0,
+          74
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          126.16428,
+          70,
+          33.25
+        ],
+        "size": [
+          58.47354,
+          139.94201,
+          48.5
+        ]
+      },
+      {
+        "id": "fin-front",
+        "label": "压印端板",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "压印猫头鹰图案及六处管端封口在原向朝内存，反装后朝主板 I/O。面板计入全组 66 片。",
+        "explode": [
+          48,
+          0,
+          76
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          155.72082,
+          70,
+          33.25
+        ],
+        "size": [
+          0.614,
+          139.94201,
+          48.5
+        ]
+      },
+      {
+        "id": "pipe-1",
+        "label": "镀镍铜热管 1",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 1 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          -29.28,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.5,
+          110.2775,
+          -8.665
+        ],
+        "size": [
+          162.99765,
+          44.565,
+          93.93
+        ]
+      },
+      {
+        "id": "pipe-2",
+        "label": "镀镍铜热管 2",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 2 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          -19.2,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.50055,
+          95.0525,
+          -8.665
+        ],
+        "size": [
+          162.99655,
+          27.015,
+          93.93
+        ]
+      },
+      {
+        "id": "pipe-3",
+        "label": "镀镍铜热管 3",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 3 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          -15,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.50195,
+          86.8275,
+          -8.665
+        ],
+        "size": [
+          162.99374,
+          23.465,
+          93.93
+        ]
+      },
+      {
+        "id": "pipe-4",
+        "label": "镀镍铜热管 4",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 4 根。穿过所有鳍片，向 主板顶边 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          15,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.50195,
+          63.1725,
+          -8.665
+        ],
+        "size": [
+          162.99374,
+          23.465,
+          93.93
+        ]
+      },
+      {
+        "id": "pipe-5",
+        "label": "镀镍铜热管 5",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 5 根。穿过所有鳍片，向 主板顶边 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          19.2,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.50055,
+          54.9475,
+          -8.665
+        ],
+        "size": [
+          162.99655,
+          27.015,
+          93.93
+        ]
+      },
+      {
+        "id": "pipe-6",
+        "label": "镀镍铜热管 6",
+        "kind": "heatpipe",
+        "grade": "verified",
+        "detail": "六根外径 6 mm 的 C 形热管中第 6 根。穿过所有鳍片，向 主板顶边 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "explode": [
+          0,
+          29.28,
+          23
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          81.5,
+          39.7225,
+          -8.665
+        ],
+        "size": [
+          162.99765,
+          44.565,
+          93.93
+        ]
+      },
+      {
+        "id": "strut",
+        "label": "中央支撑与加强肋",
+        "kind": "brace",
+        "grade": "observed",
+        "detail": "中央支撑杆的两幅原厂投影约为 Ø6 mm，底部接在冷板上方的加强座上，终止于鳍片中段。按实物可见结构与厂家热管数分列。",
+        "explode": [
+          -26,
+          0,
+          13
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          49.42931,
+          75,
+          -3.5
+        ],
+        "size": [
+          93.53901,
+          6,
+          74
+        ]
+      },
+      {
+        "id": "contact",
+        "label": "38 × 40 mm 镀镍铜底",
+        "kind": "plate",
+        "grade": "verified",
+        "detail": "与处理器接触的亮面铜底。沿热管 40 mm、跨管 38 mm，接触面中点即装机定位原点。",
+        "explode": [
+          0,
+          0,
+          -54
+        ],
+        "side": "back",
+        "level": "verified",
+        "center": [
+          64.49882,
+          75,
+          -56.815
+        ],
+        "size": [
+          40,
+          38,
+          1.37
+        ]
+      },
+      {
+        "id": "saddle",
+        "label": "六槽焊接底座",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "六根热管夹在上下铜座之间。按正交图保留六个实际管槽，焊脚和内部厚度依照近照估算。",
+        "explode": [
+          0,
+          0,
+          -23
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -50.711
+        ],
+        "size": [
+          45,
+          54.90832,
+          10.822
+        ]
+      },
+      {
+        "id": "spine",
+        "label": "中央加强座",
+        "kind": "brace",
+        "grade": "observed",
+        "detail": "桥台有一条横贯孔，支撑杆在此固定。上方的小螺钉固定两侧弹簧桥。",
+        "explode": [
+          -3,
+          0,
+          8
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -37.3225
+        ],
+        "size": [
+          45,
+          22.41,
+          15.925
+        ]
+      },
+      {
+        "id": "bridge",
+        "label": "SecuFirm2 压紧横梁",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "底座两翼的开窗横梁将弹簧压力传回冷板。图示沿主板上下边布置，双中心距 83 mm。",
+        "explode": [
+          0,
+          0,
+          -8
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -46.6725
+        ],
+        "size": [
+          44.61,
+          93.518,
+          5.575
+        ]
+      },
+      {
+        "id": "springs",
+        "label": "双侧限位螺丝与压簧",
+        "kind": "screw",
+        "grade": "observed",
+        "detail": "两组弹簧螺丝从鳍片工具孔上方操作。安装时先拆下下置风扇，交替拧紧。弹簧与螺纹节距按实物近照估算。",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -38.5175
+        ],
+        "size": [
+          9.01037,
+          92.06,
+          18.015
+        ]
+      },
+      {
+        "id": "bars",
+        "label": "NM-IMB2 固定条 · LGA1851",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "Intel 夹装使用两根弧形固定条，外弧朝外、孔位 2 配 78 mm 方阵，中央柱对应 83 mm 横梁。板下背板和隔柱按安装附件单列。",
+        "explode": [
+          0,
+          0,
+          -72
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -49.765
+        ],
+        "size": [
+          93.3652,
+          94.4826,
+          8.02
+        ]
+      },
+      {
+        "id": "thumbs",
+        "label": "NM-ITS1 滚花螺母",
+        "kind": "screw",
+        "grade": "observed",
+        "detail": "四个外侧滚花手拧螺母对准主板安装孔。内螺纹作机械示意，安装包中的蓝色隔柱及背板在单独附件中。",
+        "explode": [
+          0,
+          0,
+          -46
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          64.49882,
+          75,
+          -48.36
+        ],
+        "size": [
+          87.52,
+          87.52,
+          6.3
+        ]
+      },
+      {
+        "id": "clip-south",
+        "label": "下缘钢丝扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+        "explode": [
+          0,
+          -32,
+          7
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90.99566,
+          137.14316,
+          1.59984
+        ],
+        "size": [
+          125.53366,
+          10.82633,
+          41.37862
+        ]
+      },
+      {
+        "id": "clip-north",
+        "label": "上缘钢丝扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+        "explode": [
+          0,
+          32,
+          7
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          90.99566,
+          2.85683,
+          1.59984
+        ],
+        "size": [
+          125.53366,
+          10.82632,
+          41.37862
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "label": "NF-A14 PWM · AAO 风框",
+        "kind": "fan",
+        "grade": "verified",
+        "detail": "裸框 140 × 140 × 25 mm，安装孔距 124.5 mm。阶梯进气、三排三角内壁凹坑、方向标和双层法兰按同版照片重建。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          90.99882,
+          70,
+          -4.5
+        ],
+        "size": [
+          140,
+          140,
+          25
+        ]
+      },
+      {
+        "id": "fan-cushion",
+        "label": "八枚硅胶角垫",
+        "kind": "mount",
+        "grade": "verified",
+        "detail": "四角上下两侧各一枚，配垫厂标 141 × 141 × 27 mm。软垫降低风扇振动传入金属鳍片的机会。",
+        "explode": [
+          0,
+          0,
+          10
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          90.99882,
+          70,
+          -4.5
+        ],
+        "size": [
+          141.00006,
+          141.00006,
+          27
+        ]
+      },
+      {
+        "id": "fan-brace",
+        "label": "出风面四臂支架",
+        "kind": "brace",
+        "grade": "observed",
+        "detail": "四色线束沿其中一条空心弧臂绕出。支架面朝向主板，空气从鳍片侧流入。",
+        "explode": [
+          0,
+          0,
+          -53
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          90.99882,
+          70,
+          -15.03
+        ],
+        "size": [
+          123.61006,
+          123.61006,
+          4.08
+        ]
+      },
+      {
+        "id": "fan-impeller",
+        "label": "七叶轮 · NF-A14 PWM",
+        "kind": "rotor",
+        "grade": "verified",
+        "detail": "玻纤增强 PBT 七片正叶，进风面看为逆时针。按实拍重建弯掠、三道导流脊和约 2.5 mm 叶尖间隙。模拟慢转只演示方向。",
+        "explode": [
+          0,
+          0,
+          35
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          90.89163,
+          69.42768,
+          -2.5925
+        ],
+        "size": [
+          131.28552,
+          130.35461,
+          19.355
+        ]
+      },
+      {
+        "id": "fan-cup",
+        "label": "转子钢杯与平衡胶",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按外转子无刷结构，薄钢杯承托磁环，底缘示意动平衡胶。胶点的位置与质量均未取得同台拆解数据。",
+        "explode": [
+          0,
+          0,
+          24
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -3.24747
+        ],
+        "size": [
+          38.09,
+          38.09,
+          17.06793
+        ]
+      },
+      {
+        "id": "fan-magnet",
+        "label": "四极永磁环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "官方公开单相四极。模型按四极外转子电机展示一体磁环的四个磁化区，径向厚度和磁隙属推断。",
+        "explode": [
+          0,
+          0,
+          15
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -3.5
+        ],
+        "size": [
+          36.04681,
+          36.04681,
+          13.21
+        ]
+      },
+      {
+        "id": "fan-shaft",
+        "label": "不锈钢主轴",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "转轴随叶轮和钢杯整体绕同一轴线旋转。主轴直径、挡圈台阶和抛光细节按同类 SSO2 示意。",
+        "explode": [
+          -31,
+          0,
+          12
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -3.1482
+        ],
+        "size": [
+          5.44,
+          5.44,
+          16.7364
+        ]
+      },
+      {
+        "id": "fan-bearing",
+        "label": "SSO2 黄铜轴承座",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "Noctua 确认 SSO2 与金属轴承壳。黄铜套、内衬油槽、磁稳端、密封圈和卡簧按其原理复原。尺寸及沟槽数未经实物拆解。",
+        "explode": [
+          -37,
+          0,
+          -3
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -5.134
+        ],
+        "size": [
+          10.82,
+          10.82,
+          16.412
+        ]
+      },
+      {
+        "id": "fan-stator",
+        "label": "四槽叠片定子",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "以公开的单相四极规格为依据，展示四组磁极和冲压叠片。叠片数与冲片槽型均按空间拟合，未按原厂冲模测量。",
+        "explode": [
+          31,
+          0,
+          4
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -3.866
+        ],
+        "size": [
+          32.19791,
+          32.19791,
+          11.5
+        ]
+      },
+      {
+        "id": "fan-coil",
+        "label": "四组漆包铜绕组",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "漆包铜线沿四个定子齿缠绕，以连续线圈示意励磁原理。线径、匝数、接线次序仅作内部结构示意。",
+        "explode": [
+          47,
+          0,
+          11
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -5.90867
+        ],
+        "size": [
+          23.77652,
+          23.77652,
+          15.30168
+        ]
+      },
+      {
+        "id": "fan-pcb",
+        "label": "环形驱动电路板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "环形阻焊板包括焊盘、绕组引脚和电源引线。按电机空间推定，未获得厂内电路图。",
+        "explode": [
+          0,
+          0,
+          -30
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          70,
+          -13.6525
+        ],
+        "size": [
+          34.038,
+          34.038,
+          1.28
+        ]
+      },
+      {
+        "id": "fan-driver",
+        "label": "PWM 驱动 · NE-FD1",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "风扇官方资料确认 NE-FD1 控制方案。封装以 SOIC-8 示意，具体型号印字、引脚功能和实际装配位置未见拆解，芯片顶面留白。",
+        "explode": [
+          24,
+          0,
+          -16
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          90.99882,
+          56.853,
+          -12.7065
+        ],
+        "size": [
+          6.81,
+          4.9,
+          1.807
+        ]
+      },
+      {
+        "id": "fan-hall",
+        "label": "霍尔位置检测",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "按单相无刷换相原理示意独立霍尔元件。是否集成、封装和点位未知，SOT-23-3 只用于表示体积和检测功能。",
+        "explode": [
+          -23,
+          0,
+          -16
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          105.37882,
+          70,
+          -12.98
+        ],
+        "size": [
+          2.89,
+          3,
+          1.254
+        ]
+      },
+      {
+        "id": "fan-smd",
+        "label": "无源器件与焊盘",
+        "kind": "electronic",
+        "grade": "inferred",
+        "detail": "按小型驱动板布置六只电容和四只电阻，库件为 0603 封装参照。数量、容量、阻值与布线没有原厂图纸。",
+        "explode": [
+          0,
+          0,
+          -24
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          86.88283,
+          73.56534,
+          -13.1895
+        ],
+        "size": [
+          21.75921,
+          22.94574,
+          0.873
+        ]
+      },
+      {
+        "id": "fan-leads",
+        "label": "支臂线槽与四芯引线",
+        "kind": "wire",
+        "grade": "observed",
+        "detail": "黑色地线、黄色 12 V、绿色测速、蓝色 PWM。背面引线卡入支臂保护槽。",
+        "explode": [
+          -1,
+          0,
+          -55
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          52.21386,
+          102.31791,
+          -17.54974
+        ],
+        "size": [
+          67.35913,
+          31.65291,
+          4.96668
+        ]
+      },
+      {
+        "id": "fan-braid",
+        "label": "编织线束与热缩管",
+        "kind": "wire",
+        "grade": "inferred",
+        "detail": "规格线长约 200 mm。单品视图将线缆回弯收纳，实际接入 CPU_FAN 需依主板位置重新走线。",
+        "explode": [
+          -8,
+          -32,
+          -36
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          81.5484,
+          118.59166,
+          -21.76543
+        ],
+        "size": [
+          131.83536,
+          29.03078,
+          8.54114
+        ]
+      },
+      {
+        "id": "fan-plug",
+        "label": "四针 PWM 线端插头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "2.54 mm 节距，带非对称定位肋，按兼容壳体机械图建模。实际端子形状与厂商来源未确认。",
+        "explode": [
+          -8,
+          -32,
+          -36
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          101.89882,
+          108.4,
+          -23.47
+        ],
+        "size": [
+          12.7,
+          10.8,
+          5.822
+        ]
+      },
+      {
+        "id": "fan-label",
+        "label": "NF-A14 PWM 出风侧铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "依据同款原扇实拍重绘棕蓝双色铭牌。1500 RPM、DC 12 V、1.56 W、0.13 A 为铭牌上限，非典型功耗。",
+        "explode": [
+          0,
+          0,
+          -68
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          90.99882,
+          70,
+          -17.00575
+        ],
+        "size": [
+          37.574,
+          37.574,
+          0.2305
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cooler",
+      "scopeNote": "单只原配 NF-A14 PWM 下置。接触面至顶面 115 mm，主体宽 140 mm，含侧扣约 145 mm。原向弯头朝 I/O，主体中心偏向内存约 17 mm、板顶约 5 mm。反装 180° 后偏移相反，弯头朝内存。首鳍两侧折边按原厂三向图复原，折弯半径为估计值。Z890I 反装示例保留 XPANDER 和两条低矮内存，竖卡有余量。T1 Reference 须按机箱版本分别核实后框与扇角胶垫的间距、交流入口在上位和下位的净空。独立穿板附件按 LGA1851 复原。磁路、绕组、驱动板与线束细节为推断。",
+      "hide": [
+        "fins-west",
+        "fins-passage",
+        "fins-core",
+        "fins-east",
+        "fin-front",
+        "pipe-1",
+        "pipe-2",
+        "pipe-3",
+        "pipe-4",
+        "pipe-5",
+        "pipe-6",
+        "strut",
+        "contact",
+        "saddle",
+        "spine",
+        "bridge",
+        "springs",
+        "bars",
+        "thumbs",
+        "clip-south",
+        "clip-north"
+      ],
+      "port": "front",
+      "focus": [
+        "fan-stator",
+        "fan-coil",
+        "fan-bearing"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "fan-impeller",
+      "fan-cup",
+      "fan-magnet",
+      "fan-shaft"
+    ],
+    "shafts": {
+      "fan-impeller": [
+        90.99882,
+        70
+      ],
+      "fan-cup": [
+        90.99882,
+        70
+      ],
+      "fan-magnet": [
+        90.99882,
+        70
+      ],
+      "fan-shaft": [
+        90.99882,
+        70
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "fan-impeller",
+          "fan-cup",
+          "fan-magnet",
+          "fan-shaft"
+        ],
+        "center": [
+          9.49882,
+          0,
+          -4.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1,
+        "rpm": 1500
+      }
+    ]
+  },
+  "assembly": {
+    "id": "nh-c14s",
+    "sku": "NH-C14S",
+    "category": "cooler",
+    "rev": "1.0.3",
+    "hash": "v-377fa20ba1b94e",
+    "areas": [
+      {
+        "id": "fins-west",
+        "part": "fins-west",
+        "label": "弯头侧鳍片",
+        "name": "弯头侧鳍片",
+        "subtitle": "弯头侧鳍片",
+        "title": "弯头侧鳍片",
+        "description": "首片两侧的折边朝热管弯头回折约 1.7 mm，高约 27.5 mm。轮廓与薄壁按原厂三向投影复原，内弯半径为估计值。邻片之间保留压边和细缝。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fins-passage",
+        "part": "fins-passage",
+        "label": "螺丝刀通道",
+        "name": "螺丝刀通道",
+        "subtitle": "螺丝刀通道",
+        "title": "螺丝刀通道",
+        "description": "两条通孔中心相距 83 mm。低位需要按手册先卸下下置风扇，再通过鳍片间的两条通道拧紧弹簧螺丝。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fins-core",
+        "part": "fins-core",
+        "label": "散热鳍片中段",
+        "name": "散热鳍片中段",
+        "subtitle": "散热鳍片中段",
+        "title": "散热鳍片中段",
+        "description": "镀镍铝片和六条镀镍铜管以焊接方式接合。中央结构管在散热片组中段终止。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fins-east",
+        "part": "fins-east",
+        "label": "出管侧鳍片",
+        "name": "出管侧鳍片",
+        "subtitle": "出管侧鳍片",
+        "title": "出管侧鳍片",
+        "description": "外侧鳍片保留缩颈、压边、沟槽和中部浅 V 形切口。上下侧各有一条钢丝挂槽。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "fin-front",
+        "part": "fin-front",
+        "label": "压印端板",
+        "name": "压印端板",
+        "subtitle": "压印端板",
+        "title": "压印端板",
+        "description": "压印猫头鹰图案及六处管端封口在原向朝内存，反装后朝主板 I/O。面板计入全组 66 片。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "pipe-1",
+        "part": "pipe-1",
+        "label": "镀镍铜热管 1",
+        "name": "镀镍铜热管 1",
+        "subtitle": "镀镍铜热管 1",
+        "title": "镀镍铜热管 1",
+        "description": "六根外径 6 mm 的 C 形热管中第 1 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "pipe-2",
+        "part": "pipe-2",
+        "label": "镀镍铜热管 2",
+        "name": "镀镍铜热管 2",
+        "subtitle": "镀镍铜热管 2",
+        "title": "镀镍铜热管 2",
+        "description": "六根外径 6 mm 的 C 形热管中第 2 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "pipe-3",
+        "part": "pipe-3",
+        "label": "镀镍铜热管 3",
+        "name": "镀镍铜热管 3",
+        "subtitle": "镀镍铜热管 3",
+        "title": "镀镍铜热管 3",
+        "description": "六根外径 6 mm 的 C 形热管中第 3 根。穿过所有鳍片，向 扩展槽侧 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "pipe-4",
+        "part": "pipe-4",
+        "label": "镀镍铜热管 4",
+        "name": "镀镍铜热管 4",
+        "subtitle": "镀镍铜热管 4",
+        "title": "镀镍铜热管 4",
+        "description": "六根外径 6 mm 的 C 形热管中第 4 根。穿过所有鳍片，向 主板顶边 分流至距中心 20 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "pipe-5",
+        "part": "pipe-5",
+        "label": "镀镍铜热管 5",
+        "name": "镀镍铜热管 5",
+        "subtitle": "镀镍铜热管 5",
+        "title": "镀镍铜热管 5",
+        "description": "六根外径 6 mm 的 C 形热管中第 5 根。穿过所有鳍片，向 主板顶边 分流至距中心 30 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "pipe-6",
+        "part": "pipe-6",
+        "label": "镀镍铜热管 6",
+        "name": "镀镍铜热管 6",
+        "subtitle": "镀镍铜热管 6",
+        "title": "镀镍铜热管 6",
+        "description": "六根外径 6 mm 的 C 形热管中第 6 根。穿过所有鳍片，向 主板顶边 分流至距中心 54 mm 的焊孔。曲率及压封长度由原厂投影和近照复原。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "heatpipe"
+      },
+      {
+        "id": "strut",
+        "part": "strut",
+        "label": "中央支撑与加强肋",
+        "name": "中央支撑与加强肋",
+        "subtitle": "中央支撑与加强肋",
+        "title": "中央支撑与加强肋",
+        "description": "中央支撑杆的两幅原厂投影约为 Ø6 mm，底部接在冷板上方的加强座上，终止于鳍片中段。按实物可见结构与厂家热管数分列。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "brace"
+      },
+      {
+        "id": "contact",
+        "part": "contact",
+        "label": "38 × 40 mm 镀镍铜底",
+        "name": "38 × 40 mm 镀镍铜底",
+        "subtitle": "38 × 40 mm 镀镍铜底",
+        "title": "38 × 40 mm 镀镍铜底",
+        "description": "与处理器接触的亮面铜底。沿热管 40 mm、跨管 38 mm，接触面中点即装机定位原点。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "plate"
+      },
+      {
+        "id": "saddle",
+        "part": "saddle",
+        "label": "六槽焊接底座",
+        "name": "六槽焊接底座",
+        "subtitle": "六槽焊接底座",
+        "title": "六槽焊接底座",
+        "description": "六根热管夹在上下铜座之间。按正交图保留六个实际管槽，焊脚和内部厚度依照近照估算。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "heatsink"
+      },
+      {
+        "id": "spine",
+        "part": "spine",
+        "label": "中央加强座",
+        "name": "中央加强座",
+        "subtitle": "中央加强座",
+        "title": "中央加强座",
+        "description": "桥台有一条横贯孔，支撑杆在此固定。上方的小螺钉固定两侧弹簧桥。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "brace"
+      },
+      {
+        "id": "bridge",
+        "part": "bridge",
+        "label": "SecuFirm2 压紧横梁",
+        "name": "SecuFirm2 压紧横梁",
+        "subtitle": "SecuFirm2 压紧横梁",
+        "title": "SecuFirm2 压紧横梁",
+        "description": "底座两翼的开窗横梁将弹簧压力传回冷板。图示沿主板上下边布置，双中心距 83 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "springs",
+        "part": "springs",
+        "label": "双侧限位螺丝与压簧",
+        "name": "双侧限位螺丝与压簧",
+        "subtitle": "双侧限位螺丝与压簧",
+        "title": "双侧限位螺丝与压簧",
+        "description": "两组弹簧螺丝从鳍片工具孔上方操作。安装时先拆下下置风扇，交替拧紧。弹簧与螺纹节距按实物近照估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "screw"
+      },
+      {
+        "id": "bars",
+        "part": "bars",
+        "label": "NM-IMB2 固定条 · LGA1851",
+        "name": "NM-IMB2 固定条 · LGA1851",
+        "subtitle": "NM-IMB2 固定条 · LGA1851",
+        "title": "NM-IMB2 固定条 · LGA1851",
+        "description": "Intel 夹装使用两根弧形固定条，外弧朝外、孔位 2 配 78 mm 方阵，中央柱对应 83 mm 横梁。板下背板和隔柱按安装附件单列。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "thumbs",
+        "part": "thumbs",
+        "label": "NM-ITS1 滚花螺母",
+        "name": "NM-ITS1 滚花螺母",
+        "subtitle": "NM-ITS1 滚花螺母",
+        "title": "NM-ITS1 滚花螺母",
+        "description": "四个外侧滚花手拧螺母对准主板安装孔。内螺纹作机械示意，安装包中的蓝色隔柱及背板在单独附件中。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "screw"
+      },
+      {
+        "id": "clip-south",
+        "part": "clip-south",
+        "label": "下缘钢丝扣",
+        "name": "下缘钢丝扣",
+        "subtitle": "下缘钢丝扣",
+        "title": "下缘钢丝扣",
+        "description": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "clip-north",
+        "part": "clip-north",
+        "label": "上缘钢丝扣",
+        "name": "上缘钢丝扣",
+        "subtitle": "上缘钢丝扣",
+        "title": "上缘钢丝扣",
+        "description": "跨住 NF-A14 的两个固定孔，由弯钩卡住鳍片侧缘下槽。实物近照可见钢丝走向，折弯半径和线径为比例推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "NF-A14 PWM · AAO 风框",
+        "name": "NF-A14 PWM · AAO 风框",
+        "subtitle": "NF-A14 PWM · AAO 风框",
+        "title": "NF-A14 PWM · AAO 风框",
+        "description": "裸框 140 × 140 × 25 mm，安装孔距 124.5 mm。阶梯进气、三排三角内壁凹坑、方向标和双层法兰按同版照片重建。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "fan-cushion",
+        "part": "fan-cushion",
+        "label": "八枚硅胶角垫",
+        "name": "八枚硅胶角垫",
+        "subtitle": "八枚硅胶角垫",
+        "title": "八枚硅胶角垫",
+        "description": "四角上下两侧各一枚，配垫厂标 141 × 141 × 27 mm。软垫降低风扇振动传入金属鳍片的机会。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-brace",
+        "part": "fan-brace",
+        "label": "出风面四臂支架",
+        "name": "出风面四臂支架",
+        "subtitle": "出风面四臂支架",
+        "title": "出风面四臂支架",
+        "description": "四色线束沿其中一条空心弧臂绕出。支架面朝向主板，空气从鳍片侧流入。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "brace"
+      },
+      {
+        "id": "fan-impeller",
+        "part": "fan-impeller",
+        "label": "七叶轮 · NF-A14 PWM",
+        "name": "七叶轮 · NF-A14 PWM",
+        "subtitle": "七叶轮 · NF-A14 PWM",
+        "title": "七叶轮 · NF-A14 PWM",
+        "description": "玻纤增强 PBT 七片正叶，进风面看为逆时针。按实拍重建弯掠、三道导流脊和约 2.5 mm 叶尖间隙。模拟慢转只演示方向。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-cup",
+        "part": "fan-cup",
+        "label": "转子钢杯与平衡胶",
+        "name": "转子钢杯与平衡胶",
+        "subtitle": "转子钢杯与平衡胶",
+        "title": "转子钢杯与平衡胶",
+        "description": "按外转子无刷结构，薄钢杯承托磁环，底缘示意动平衡胶。胶点的位置与质量均未取得同台拆解数据。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-magnet",
+        "part": "fan-magnet",
+        "label": "四极永磁环",
+        "name": "四极永磁环",
+        "subtitle": "四极永磁环",
+        "title": "四极永磁环",
+        "description": "官方公开单相四极。模型按四极外转子电机展示一体磁环的四个磁化区，径向厚度和磁隙属推断。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-shaft",
+        "part": "fan-shaft",
+        "label": "不锈钢主轴",
+        "name": "不锈钢主轴",
+        "subtitle": "不锈钢主轴",
+        "title": "不锈钢主轴",
+        "description": "转轴随叶轮和钢杯整体绕同一轴线旋转。主轴直径、挡圈台阶和抛光细节按同类 SSO2 示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-bearing",
+        "part": "fan-bearing",
+        "label": "SSO2 黄铜轴承座",
+        "name": "SSO2 黄铜轴承座",
+        "subtitle": "SSO2 黄铜轴承座",
+        "title": "SSO2 黄铜轴承座",
+        "description": "Noctua 确认 SSO2 与金属轴承壳。黄铜套、内衬油槽、磁稳端、密封圈和卡簧按其原理复原。尺寸及沟槽数未经实物拆解。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-stator",
+        "part": "fan-stator",
+        "label": "四槽叠片定子",
+        "name": "四槽叠片定子",
+        "subtitle": "四槽叠片定子",
+        "title": "四槽叠片定子",
+        "description": "以公开的单相四极规格为依据，展示四组磁极和冲压叠片。叠片数与冲片槽型均按空间拟合，未按原厂冲模测量。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "fan-coil",
+        "part": "fan-coil",
+        "label": "四组漆包铜绕组",
+        "name": "四组漆包铜绕组",
+        "subtitle": "四组漆包铜绕组",
+        "title": "四组漆包铜绕组",
+        "description": "漆包铜线沿四个定子齿缠绕，以连续线圈示意励磁原理。线径、匝数、接线次序仅作内部结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "fan-pcb",
+        "part": "fan-pcb",
+        "label": "环形驱动电路板",
+        "name": "环形驱动电路板",
+        "subtitle": "环形驱动电路板",
+        "title": "环形驱动电路板",
+        "description": "环形阻焊板包括焊盘、绕组引脚和电源引线。按电机空间推定，未获得厂内电路图。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "fan-driver",
+        "part": "fan-driver",
+        "label": "PWM 驱动 · NE-FD1",
+        "name": "PWM 驱动 · NE-FD1",
+        "subtitle": "PWM 驱动 · NE-FD1",
+        "title": "PWM 驱动 · NE-FD1",
+        "description": "风扇官方资料确认 NE-FD1 控制方案。封装以 SOIC-8 示意，具体型号印字、引脚功能和实际装配位置未见拆解，芯片顶面留白。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "fan-hall",
+        "part": "fan-hall",
+        "label": "霍尔位置检测",
+        "name": "霍尔位置检测",
+        "subtitle": "霍尔位置检测",
+        "title": "霍尔位置检测",
+        "description": "按单相无刷换相原理示意独立霍尔元件。是否集成、封装和点位未知，SOT-23-3 只用于表示体积和检测功能。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "fan-smd",
+        "part": "fan-smd",
+        "label": "无源器件与焊盘",
+        "name": "无源器件与焊盘",
+        "subtitle": "无源器件与焊盘",
+        "title": "无源器件与焊盘",
+        "description": "按小型驱动板布置六只电容和四只电阻，库件为 0603 封装参照。数量、容量、阻值与布线没有原厂图纸。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "electronic"
+      },
+      {
+        "id": "fan-leads",
+        "part": "fan-leads",
+        "label": "支臂线槽与四芯引线",
+        "name": "支臂线槽与四芯引线",
+        "subtitle": "支臂线槽与四芯引线",
+        "title": "支臂线槽与四芯引线",
+        "description": "黑色地线、黄色 12 V、绿色测速、蓝色 PWM。背面引线卡入支臂保护槽。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "wire"
+      },
+      {
+        "id": "fan-braid",
+        "part": "fan-braid",
+        "label": "编织线束与热缩管",
+        "name": "编织线束与热缩管",
+        "subtitle": "编织线束与热缩管",
+        "title": "编织线束与热缩管",
+        "description": "规格线长约 200 mm。单品视图将线缆回弯收纳，实际接入 CPU_FAN 需依主板位置重新走线。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "wire"
+      },
+      {
+        "id": "fan-plug",
+        "part": "fan-plug",
+        "label": "四针 PWM 线端插头",
+        "name": "四针 PWM 线端插头",
+        "subtitle": "四针 PWM 线端插头",
+        "title": "四针 PWM 线端插头",
+        "description": "2.54 mm 节距，带非对称定位肋，按兼容壳体机械图建模。实际端子形状与厂商来源未确认。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-label",
+        "part": "fan-label",
+        "label": "NF-A14 PWM 出风侧铭牌",
+        "name": "NF-A14 PWM 出风侧铭牌",
+        "subtitle": "NF-A14 PWM 出风侧铭牌",
+        "title": "NF-A14 PWM 出风侧铭牌",
+        "description": "依据同款原扇实拍重绘棕蓝双色铭牌。1500 RPM、DC 12 V、1.56 W、0.13 A 为铭牌上限，非典型功耗。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      }
+    ],
+    "scope": "单只原配 NF-A14 PWM 下置。接触面至顶面 115 mm，主体宽 140 mm，含侧扣约 145 mm。原向弯头朝 I/O，主体中心偏向内存约 17 mm、板顶约 5 mm。反装 180° 后偏移相反，弯头朝内存。首鳍两侧折边按原厂三向图复原，折弯半径为估计值。Z890I 反装示例保留 XPANDER 和两条低矮内存，竖卡有余量。T1 Reference 须按机箱版本分别核实后框与扇角胶垫的间距、交流入口在上位和下位的净空。独立穿板附件按 LGA1851 复原。磁路、绕组、驱动板与线束细节为推断。",
+    "width": 163,
+    "height": 140,
+    "depth": 115,
+    "missing": [],
+    "dies": []
+  }
+}

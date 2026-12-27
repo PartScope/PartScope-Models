@@ -1,0 +1,5560 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "coldplate"
+      },
+      {
+        "id": "cold-bolts"
+      },
+      {
+        "id": "microchannels"
+      },
+      {
+        "id": "gasket"
+      },
+      {
+        "id": "jet"
+      },
+      {
+        "id": "dual-chamber"
+      },
+      {
+        "id": "pump-impeller"
+      },
+      {
+        "id": "pump-spindle"
+      },
+      {
+        "id": "pump-can"
+      },
+      {
+        "id": "pump-stator"
+      },
+      {
+        "id": "pump-pcb"
+      },
+      {
+        "id": "pump-base"
+      },
+      {
+        "id": "pump-shell"
+      },
+      {
+        "id": "magnetic-base"
+      },
+      {
+        "id": "pull-tab"
+      },
+      {
+        "id": "pump-port-1"
+      },
+      {
+        "id": "pump-collar-1"
+      },
+      {
+        "id": "pump-port-2"
+      },
+      {
+        "id": "pump-collar-2"
+      },
+      {
+        "id": "mesh-tray"
+      },
+      {
+        "id": "mesh-core"
+      },
+      {
+        "id": "mesh-rim"
+      },
+      {
+        "id": "mesh-logo"
+      },
+      {
+        "id": "metal-cap"
+      },
+      {
+        "id": "vrm-duct"
+      },
+      {
+        "id": "vrm-driver"
+      },
+      {
+        "id": "vrm-rotor"
+      },
+      {
+        "id": "vrm-grid"
+      },
+      {
+        "id": "intel-bars"
+      },
+      {
+        "id": "intel-back"
+      },
+      {
+        "id": "intel-posts"
+      },
+      {
+        "id": "intel-nuts"
+      },
+      {
+        "id": "amd-offset"
+      },
+      {
+        "id": "intel-offset"
+      },
+      {
+        "id": "rad-side"
+      },
+      {
+        "id": "rad-rear"
+      },
+      {
+        "id": "rad-face"
+      },
+      {
+        "id": "rad-return"
+      },
+      {
+        "id": "rad-tank"
+      },
+      {
+        "id": "rad-divider"
+      },
+      {
+        "id": "rad-flat"
+      },
+      {
+        "id": "rad-fins-1"
+      },
+      {
+        "id": "rad-fins-2"
+      },
+      {
+        "id": "rad-fins-3"
+      },
+      {
+        "id": "rad-badge"
+      },
+      {
+        "id": "rad-port-1"
+      },
+      {
+        "id": "rad-port-2"
+      },
+      {
+        "id": "fan-1-frame"
+      },
+      {
+        "id": "fan-1-rotor"
+      },
+      {
+        "id": "fan-1-guard"
+      },
+      {
+        "id": "fan-1-screws"
+      },
+      {
+        "id": "fan-2-frame"
+      },
+      {
+        "id": "fan-2-rotor"
+      },
+      {
+        "id": "fan-2-guard"
+      },
+      {
+        "id": "fan-2-screws"
+      },
+      {
+        "id": "fan-3-frame"
+      },
+      {
+        "id": "fan-3-rotor"
+      },
+      {
+        "id": "fan-3-guard"
+      },
+      {
+        "id": "fan-3-screws"
+      },
+      {
+        "id": "hose-1"
+      },
+      {
+        "id": "hose-2"
+      },
+      {
+        "id": "hose-clamp-1"
+      },
+      {
+        "id": "hose-clamp-2"
+      },
+      {
+        "id": "fan-1-lead"
+      },
+      {
+        "id": "fan-2-lead"
+      },
+      {
+        "id": "fan-3-lead"
+      },
+      {
+        "id": "pump-harness"
+      },
+      {
+        "id": "pump-pwm"
+      },
+      {
+        "id": "pump-argb"
+      },
+      {
+        "id": "vrm-harness"
+      }
+    ],
+    "shots": {
+      "coldplate": {
+        "main": {
+          "view": "detail",
+          "target": "coldplate",
+          "frame": [
+            "coldplate"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "cold-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "cold-bolts",
+          "frame": [
+            "cold-bolts"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "microchannels": {
+        "main": {
+          "view": "detail",
+          "target": "microchannels",
+          "frame": [
+            "microchannels"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back",
+            "cold-bolts",
+            "coldplate"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "gasket": {
+        "main": {
+          "view": "detail",
+          "target": "gasket",
+          "frame": [
+            "gasket"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back",
+            "cold-bolts",
+            "coldplate",
+            "microchannels"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "jet": {
+        "main": {
+          "view": "detail",
+          "target": "jet",
+          "frame": [
+            "jet"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back",
+            "cold-bolts",
+            "coldplate",
+            "microchannels",
+            "gasket"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "dual-chamber": {
+        "main": {
+          "view": "detail",
+          "target": "dual-chamber",
+          "frame": [
+            "dual-chamber"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell",
+            "pump-impeller",
+            "pump-spindle",
+            "pump-can",
+            "pump-stator",
+            "pump-pcb",
+            "magnetic-base"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-impeller": {
+        "main": {
+          "view": "detail",
+          "target": "pump-impeller",
+          "frame": [
+            "pump-impeller"
+          ],
+          "direction": [
+            0.24,
+            -0.25,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back",
+            "cold-bolts",
+            "coldplate",
+            "microchannels",
+            "gasket",
+            "jet",
+            "dual-chamber"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "pump-spindle": {
+        "main": {
+          "view": "detail",
+          "target": "pump-spindle",
+          "frame": [
+            "pump-spindle"
+          ],
+          "direction": [
+            0.17,
+            -0.16,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell",
+            "pump-can",
+            "pump-stator",
+            "pump-pcb",
+            "magnetic-base"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-can": {
+        "main": {
+          "view": "detail",
+          "target": "pump-can",
+          "frame": [
+            "pump-can"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell",
+            "pump-stator",
+            "pump-pcb",
+            "magnetic-base"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-stator": {
+        "main": {
+          "view": "detail",
+          "target": "pump-stator",
+          "frame": [
+            "pump-stator"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell",
+            "pump-pcb",
+            "magnetic-base"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pump-pcb",
+          "frame": [
+            "pump-pcb"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell",
+            "magnetic-base"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-base": {
+        "main": {
+          "view": "detail",
+          "target": "pump-base",
+          "frame": [
+            "pump-base"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-posts",
+            "intel-back"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-shell": {
+        "main": {
+          "view": "detail",
+          "target": "pump-shell",
+          "frame": [
+            "pump-shell"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "magnetic-base": {
+        "main": {
+          "view": "detail",
+          "target": "magnetic-base",
+          "frame": [
+            "magnetic-base"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo",
+            "metal-cap",
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness",
+            "pump-shell"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pull-tab": {
+        "main": {
+          "view": "detail",
+          "target": "pull-tab",
+          "frame": [
+            "pull-tab"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-port-1": {
+        "main": {
+          "view": "detail",
+          "target": "pump-port-1",
+          "frame": [
+            "pump-port-1"
+          ],
+          "direction": [
+            1,
+            -0.34,
+            0.28
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-collar-1": {
+        "main": {
+          "view": "detail",
+          "target": "pump-collar-1",
+          "frame": [
+            "pump-collar-1"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-port-2": {
+        "main": {
+          "view": "detail",
+          "target": "pump-port-2",
+          "frame": [
+            "pump-port-2"
+          ],
+          "direction": [
+            1,
+            -0.34,
+            0.28
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-collar-2": {
+        "main": {
+          "view": "detail",
+          "target": "pump-collar-2",
+          "frame": [
+            "pump-collar-2"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "mesh-tray": {
+        "main": {
+          "view": "detail",
+          "target": "mesh-tray",
+          "frame": [
+            "mesh-tray"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-rim",
+            "mesh-logo",
+            "mesh-core"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "mesh-core": {
+        "main": {
+          "view": "detail",
+          "target": "mesh-core",
+          "frame": [
+            "mesh-core"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "mesh-rim",
+            "mesh-logo"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "mesh-rim": {
+        "main": {
+          "view": "detail",
+          "target": "mesh-rim",
+          "frame": [
+            "mesh-rim"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "mesh-logo": {
+        "main": {
+          "view": "detail",
+          "target": "mesh-logo",
+          "frame": [
+            "mesh-logo"
+          ],
+          "direction": [
+            -0.18,
+            -0.17,
+            1
+          ],
+          "fit": 1.44,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "metal-cap": {
+        "main": {
+          "view": "detail",
+          "target": "metal-cap",
+          "frame": [
+            "metal-cap"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "vrm-duct": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-duct",
+          "frame": [
+            "vrm-duct"
+          ],
+          "direction": [
+            0.42,
+            -0.61,
+            0.82
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "vrm-driver": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-driver",
+          "frame": [
+            "vrm-driver"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "vrm-grid",
+            "vrm-rotor"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "vrm-rotor": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-rotor",
+          "frame": [
+            "vrm-rotor"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "vrm-grid"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "vrm-grid": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-grid",
+          "frame": [
+            "vrm-grid"
+          ],
+          "direction": [
+            0.42,
+            -0.61,
+            0.82
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "intel-bars": {
+        "main": {
+          "view": "detail",
+          "target": "intel-bars",
+          "frame": [
+            "intel-bars"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-nuts",
+            "intel-back"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "intel-back": {
+        "main": {
+          "view": "detail",
+          "target": "intel-back",
+          "frame": [
+            "intel-back"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "intel-posts": {
+        "main": {
+          "view": "detail",
+          "target": "intel-posts",
+          "frame": [
+            "intel-posts"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "intel-back",
+            "intel-nuts"
+          ],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "intel-nuts": {
+        "main": {
+          "view": "detail",
+          "target": "intel-nuts",
+          "frame": [
+            "intel-nuts"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "amd-offset": {
+        "main": {
+          "view": "detail",
+          "target": "amd-offset",
+          "frame": [
+            "amd-offset"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "intel-offset": {
+        "main": {
+          "view": "detail",
+          "target": "intel-offset",
+          "frame": [
+            "intel-offset"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-side": {
+        "main": {
+          "view": "detail",
+          "target": "rad-side",
+          "frame": [
+            "rad-side"
+          ],
+          "direction": [
+            0.23,
+            -0.92,
+            0.32
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-rear": {
+        "main": {
+          "view": "detail",
+          "target": "rad-rear",
+          "frame": [
+            "rad-rear"
+          ],
+          "direction": [
+            0.19,
+            -0.17,
+            -1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 170
+        }
+      },
+      "rad-face": {
+        "main": {
+          "view": "detail",
+          "target": "rad-face",
+          "frame": [
+            "rad-face"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-return": {
+        "main": {
+          "view": "detail",
+          "target": "rad-return",
+          "frame": [
+            "rad-return"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-tank": {
+        "main": {
+          "view": "detail",
+          "target": "rad-tank",
+          "frame": [
+            "rad-tank"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-divider": {
+        "main": {
+          "view": "detail",
+          "target": "rad-divider",
+          "frame": [
+            "rad-divider"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws",
+            "rad-tank",
+            "rad-port-1",
+            "rad-port-2"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-flat": {
+        "main": {
+          "view": "detail",
+          "target": "rad-flat",
+          "frame": [
+            "rad-flat"
+          ],
+          "direction": [
+            0.21,
+            -0.09,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws",
+            "rad-face"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-fins-1": {
+        "main": {
+          "view": "detail",
+          "target": "rad-fins-1",
+          "frame": [
+            "rad-fins-1"
+          ],
+          "direction": [
+            0.21,
+            -0.09,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws",
+            "rad-face"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-fins-2": {
+        "main": {
+          "view": "detail",
+          "target": "rad-fins-2",
+          "frame": [
+            "rad-fins-2"
+          ],
+          "direction": [
+            0.21,
+            -0.09,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws",
+            "rad-face"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-fins-3": {
+        "main": {
+          "view": "detail",
+          "target": "rad-fins-3",
+          "frame": [
+            "rad-fins-3"
+          ],
+          "direction": [
+            0.21,
+            -0.09,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-frame",
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws",
+            "fan-2-frame",
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws",
+            "fan-3-frame",
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws",
+            "rad-face"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-badge": {
+        "main": {
+          "view": "detail",
+          "target": "rad-badge",
+          "frame": [
+            "rad-badge"
+          ],
+          "direction": [
+            -0.21,
+            -0.31,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-port-1": {
+        "main": {
+          "view": "detail",
+          "target": "rad-port-1",
+          "frame": [
+            "rad-port-1"
+          ],
+          "direction": [
+            0.68,
+            -0.5,
+            0.62
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "rad-port-2": {
+        "main": {
+          "view": "detail",
+          "target": "rad-port-2",
+          "frame": [
+            "rad-port-2"
+          ],
+          "direction": [
+            0.68,
+            -0.5,
+            0.62
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-1-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1-frame",
+          "frame": [
+            "fan-1-frame"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-rotor",
+            "fan-1-guard",
+            "fan-1-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-1-rotor": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1-rotor",
+          "frame": [
+            "fan-1-rotor"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-1-guard",
+            "fan-1-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-1-guard": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1-guard",
+          "frame": [
+            "fan-1-guard"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-1-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1-screws",
+          "frame": [
+            "fan-1-screws"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-2-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2-frame",
+          "frame": [
+            "fan-2-frame"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-2-rotor",
+            "fan-2-guard",
+            "fan-2-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-2-rotor": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2-rotor",
+          "frame": [
+            "fan-2-rotor"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-2-guard",
+            "fan-2-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-2-guard": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2-guard",
+          "frame": [
+            "fan-2-guard"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-2-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2-screws",
+          "frame": [
+            "fan-2-screws"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-3-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3-frame",
+          "frame": [
+            "fan-3-frame"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-3-rotor",
+            "fan-3-guard",
+            "fan-3-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-3-rotor": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3-rotor",
+          "frame": [
+            "fan-3-rotor"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "fan-3-guard",
+            "fan-3-screws"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-3-guard": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3-guard",
+          "frame": [
+            "fan-3-guard"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-3-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3-screws",
+          "frame": [
+            "fan-3-screws"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "hose-1": {
+        "main": {
+          "view": "detail",
+          "target": "hose-1",
+          "frame": [
+            "hose-1"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "hose-2": {
+        "main": {
+          "view": "detail",
+          "target": "hose-2",
+          "frame": [
+            "hose-2"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "hose-clamp-1": {
+        "main": {
+          "view": "detail",
+          "target": "hose-clamp-1",
+          "frame": [
+            "hose-clamp-1"
+          ],
+          "direction": [
+            0.75,
+            -0.23,
+            0.9
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "hose-clamp-2": {
+        "main": {
+          "view": "detail",
+          "target": "hose-clamp-2",
+          "frame": [
+            "hose-clamp-2"
+          ],
+          "direction": [
+            0.75,
+            -0.23,
+            0.9
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-1-lead": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1-lead",
+          "frame": [
+            "fan-1-lead"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-2-lead": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2-lead",
+          "frame": [
+            "fan-2-lead"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "fan-3-lead": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3-lead",
+          "frame": [
+            "fan-3-lead"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-harness": {
+        "main": {
+          "view": "detail",
+          "target": "pump-harness",
+          "frame": [
+            "pump-harness"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-pwm": {
+        "main": {
+          "view": "detail",
+          "target": "pump-pwm",
+          "frame": [
+            "pump-pwm"
+          ],
+          "direction": [
+            -1,
+            0.4,
+            0.38
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "pump-argb"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "pump-argb": {
+        "main": {
+          "view": "detail",
+          "target": "pump-argb",
+          "frame": [
+            "pump-argb"
+          ],
+          "direction": [
+            -1,
+            0.4,
+            0.38
+          ],
+          "fit": 1.32,
+          "hidden": [
+            "pump-pwm"
+          ],
+          "lit": [],
+          "yaw": 0
+        }
+      },
+      "vrm-harness": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-harness",
+          "frame": [
+            "vrm-harness"
+          ],
+          "direction": [
+            0.14,
+            -0.27,
+            1
+          ],
+          "fit": 1.32,
+          "hidden": [],
+          "lit": [],
+          "yaw": 0
+        }
+      }
+    },
+    "pick": {
+      "coldplate": "coldplate",
+      "cold-bolts": "cold-bolts",
+      "microchannels": "microchannels",
+      "gasket": "gasket",
+      "jet": "jet",
+      "dual-chamber": "dual-chamber",
+      "pump-impeller": "pump-impeller",
+      "pump-spindle": "pump-spindle",
+      "pump-can": "pump-can",
+      "pump-stator": "pump-stator",
+      "pump-pcb": "pump-pcb",
+      "pump-base": "pump-base",
+      "pump-shell": "pump-shell",
+      "magnetic-base": "magnetic-base",
+      "pull-tab": "pull-tab",
+      "pump-port-1": "pump-port-1",
+      "pump-collar-1": "pump-collar-1",
+      "pump-port-2": "pump-port-2",
+      "pump-collar-2": "pump-collar-2",
+      "mesh-tray": "mesh-tray",
+      "mesh-core": "mesh-core",
+      "mesh-rim": "mesh-rim",
+      "mesh-logo": "mesh-logo",
+      "metal-cap": "metal-cap",
+      "vrm-duct": "vrm-duct",
+      "vrm-driver": "vrm-driver",
+      "vrm-rotor": "vrm-rotor",
+      "vrm-grid": "vrm-grid",
+      "intel-bars": "intel-bars",
+      "intel-back": "intel-back",
+      "intel-posts": "intel-posts",
+      "intel-nuts": "intel-nuts",
+      "amd-offset": "amd-offset",
+      "intel-offset": "intel-offset",
+      "rad-side": "rad-side",
+      "rad-rear": "rad-rear",
+      "rad-face": "rad-face",
+      "rad-return": "rad-return",
+      "rad-tank": "rad-tank",
+      "rad-divider": "rad-divider",
+      "rad-flat": "rad-flat",
+      "rad-fins-1": "rad-fins-1",
+      "rad-fins-2": "rad-fins-2",
+      "rad-fins-3": "rad-fins-3",
+      "rad-badge": "rad-badge",
+      "rad-port-1": "rad-port-1",
+      "rad-port-2": "rad-port-2",
+      "fan-1-frame": "fan-1-frame",
+      "fan-1-rotor": "fan-1-rotor",
+      "fan-1-guard": "fan-1-guard",
+      "fan-1-screws": "fan-1-screws",
+      "fan-2-frame": "fan-2-frame",
+      "fan-2-rotor": "fan-2-rotor",
+      "fan-2-guard": "fan-2-guard",
+      "fan-2-screws": "fan-2-screws",
+      "fan-3-frame": "fan-3-frame",
+      "fan-3-rotor": "fan-3-rotor",
+      "fan-3-guard": "fan-3-guard",
+      "fan-3-screws": "fan-3-screws",
+      "hose-1": "hose-1",
+      "hose-2": "hose-2",
+      "hose-clamp-1": "hose-clamp-1",
+      "hose-clamp-2": "hose-clamp-2",
+      "fan-1-lead": "fan-1-lead",
+      "fan-2-lead": "fan-2-lead",
+      "fan-3-lead": "fan-3-lead",
+      "pump-harness": "pump-harness",
+      "pump-pwm": "pump-pwm",
+      "pump-argb": "pump-argb",
+      "vrm-harness": "vrm-harness"
+    },
+    "markers": [
+      {
+        "part": "mesh-rim",
+        "owner": "mesh-rim",
+        "origin": [
+          164.47023,
+          217.18141,
+          0.38481
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fan-1-guard",
+        "owner": "fan-1-guard",
+        "origin": [
+          24.31585,
+          75.353,
+          -4.39519
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fan-2-rotor",
+        "owner": "fan-2-rotor",
+        "origin": [
+          224.61585,
+          57.553,
+          -14.68519
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.28,
+          -0.53,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          -0.13,
+          0.18,
+          -1
+        ],
+        "yaw": 170,
+        "hidden": [
+          "intel-back",
+          "intel-posts"
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "hidden": [
+          "mesh-tray",
+          "mesh-core",
+          "mesh-rim",
+          "mesh-logo",
+          "metal-cap",
+          "vrm-duct",
+          "vrm-driver",
+          "vrm-rotor",
+          "vrm-grid",
+          "magnetic-base",
+          "pull-tab",
+          "pump-shell",
+          "pump-pcb",
+          "pump-can",
+          "vrm-harness",
+          "fan-1-frame",
+          "fan-1-rotor",
+          "fan-1-guard",
+          "fan-1-screws",
+          "fan-2-frame",
+          "fan-2-rotor",
+          "fan-2-guard",
+          "fan-2-screws",
+          "fan-3-frame",
+          "fan-3-rotor",
+          "fan-3-guard",
+          "fan-3-screws",
+          "fan-1-lead",
+          "fan-2-lead",
+          "fan-3-lead",
+          "pump-harness",
+          "pump-pwm",
+          "pump-argb",
+          "rad-face",
+          "rad-tank",
+          "rad-port-1",
+          "rad-port-2",
+          "intel-back",
+          "intel-posts"
+        ],
+        "direction": [
+          0.08,
+          -0.21,
+          1
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.38,
+          -0.47,
+          1
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "coldplate",
+      "part": "coldplate",
+      "label": "车削裸铜接触面",
+      "name": "车削裸铜接触面",
+      "subtitle": "车削裸铜接触面",
+      "title": "车削裸铜接触面",
+      "description": "金款原厂规格与背面图确认裸铜底。圆形凸台外的八个三角槽沉头分布在较低的法兰面上。接触面中心用于装机，直径与厚度是图像估计值。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "base"
+    },
+    {
+      "id": "cold-bolts",
+      "part": "cold-bolts",
+      "label": "铜底八颗三角槽螺钉",
+      "name": "铜底八颗三角槽螺钉",
+      "subtitle": "铜底八颗三角槽螺钉",
+      "title": "铜底八颗三角槽螺钉",
+      "description": "快科技背面结构图能辨识八枚银色三角槽。开口凹入螺帽，螺柱沿冷板法线穿过法兰孔，规格和长度按压紧关系估算。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "microchannels",
+      "part": "microchannels",
+      "label": "微水道铜齿阵列",
+      "name": "微水道铜齿阵列",
+      "subtitle": "微水道铜齿阵列",
+      "title": "微水道铜齿阵列",
+      "description": "按中央进水、两侧回流的细密水道表达铜底换热区。齿距、齿数和高度均为结构示意，原厂金版资料未给出切片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "spreader"
+    },
+    {
+      "id": "gasket",
+      "part": "gasket",
+      "label": "双腔密封与抑振垫",
+      "name": "双腔密封与抑振垫",
+      "subtitle": "双腔密封与抑振垫",
+      "title": "双腔密封与抑振垫",
+      "description": "G9B V2 透明结构图标出密封减振层。内外圈分别围住微水道和引流腔，胶料剖面依装配推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "guard"
+    },
+    {
+      "id": "jet",
+      "part": "jet",
+      "label": "中央配水板与两侧回流口",
+      "name": "中央配水板与两侧回流口",
+      "subtitle": "中央配水板与两侧回流口",
+      "title": "中央配水板与两侧回流口",
+      "description": "依据铜齿与 G9B V2 双腔原理设置中央横缝和对称回流窗。朝向、截面和压降未经厂家拆解验证。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "spreader"
+    },
+    {
+      "id": "dual-chamber",
+      "part": "dual-chamber",
+      "label": "G9B V2 双腔分流体",
+      "name": "G9B V2 双腔分流体",
+      "subtitle": "G9B V2 双腔分流体",
+      "title": "G9B V2 双腔分流体",
+      "description": "原厂剖面图确认双腔水路及减振密封。中央泵腔和环形回路分开建模，进回水隔片与弧形通道是工程示意，颜色不代表液体温度。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "pump-impeller",
+      "part": "pump-impeller",
+      "label": "G9B V2 泵叶轮与磁杯",
+      "name": "G9B V2 泵叶轮与磁杯",
+      "subtitle": "G9B V2 泵叶轮与磁杯",
+      "title": "G9B V2 泵叶轮与磁杯",
+      "description": "原厂爆炸图可见泵轮和中心轴，标称 3400 ± 300 RPM。弧形叶片数量、磁杯剖面和旋转方向按离心泵示意。进水口朝向铜底，机壳侧的配水环按固定导流盖推定，不用于水力计算。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rotor"
+    },
+    {
+      "id": "pump-spindle",
+      "part": "pump-spindle",
+      "label": "泵主轴、止推片与耐磨轴套",
+      "name": "泵主轴、止推片与耐磨轴套",
+      "subtitle": "泵主轴、止推片与耐磨轴套",
+      "title": "泵主轴、止推片与耐磨轴套",
+      "description": "中心轴见原厂双腔示意图。按湿转子结构推定轴套、止推垫片与中心止挡，不指定轴材供应商。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "pump-can",
+      "part": "pump-can",
+      "label": "泵腔隔离套与减振圈",
+      "name": "泵腔隔离套与减振圈",
+      "subtitle": "泵腔隔离套与减振圈",
+      "title": "泵腔隔离套与减振圈",
+      "description": "参照原厂 G9B V2 水路分层位置，将湿侧磁杯与干侧线圈隔开。隔离壁的厚度、密封截面为推测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "pump-stator",
+      "part": "pump-stator",
+      "label": "泵定子叠片及漆包线",
+      "name": "泵定子叠片及漆包线",
+      "subtitle": "泵定子叠片及漆包线",
+      "title": "泵定子叠片及漆包线",
+      "description": "金款公开剖面有环列绕组。按可见铜色间隔构成多齿环形定子，槽数、匝数及磁路未见同版拆解。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "pump-pcb",
+      "part": "pump-pcb",
+      "label": "泵驱动环板与滤波器件",
+      "name": "泵驱动环板与滤波器件",
+      "subtitle": "泵驱动环板与滤波器件",
+      "title": "泵驱动环板与滤波器件",
+      "description": "依 12 V PWM 驱动要求设置环形阻焊板、控制封装、贴片阻容与焊点。无可辨芯片实拍，器件位号与批次留空。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "pump-base",
+      "part": "pump-base",
+      "label": "玻纤泵座与侧向接管孔",
+      "name": "玻纤泵座与侧向接管孔",
+      "subtitle": "玻纤泵座与侧向接管孔",
+      "title": "玻纤泵座与侧向接管孔",
+      "description": "八个铜底螺孔对准下壳，正面六边上盖与圆形下盖分开。侧面两处开口接回转弯头。内台阶、偏心过渡壁和支撑筋按装配关系推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "pump-shell",
+      "part": "pump-shell",
+      "label": "圆角六边形水泵外壳",
+      "name": "圆角六边形水泵外壳",
+      "subtitle": "圆角六边形水泵外壳",
+      "title": "圆角六边形水泵外壳",
+      "description": "同版泵壳采用玻纤增强复合材料。依据同款装机图和同系列手册，六边外壳向侧标方向偏约 6 mm，接头切口、下缘槽和磁吸座一并定位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "magnetic-base",
+      "part": "magnetic-base",
+      "label": "Flex-Kit 磁吸座",
+      "name": "Flex-Kit 磁吸座",
+      "subtitle": "Flex-Kit 磁吸座",
+      "title": "Flex-Kit 磁吸座",
+      "description": "三款顶盖共用一处定位台。四组磁吸接点和定位柱的精确位置未公开，按爆炸图上的孔位近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "pull-tab",
+      "part": "pull-tab",
+      "label": "ATMOS II 侧标",
+      "name": "ATMOS II 侧标",
+      "subtitle": "ATMOS II 侧标",
+      "title": "ATMOS II 侧标",
+      "description": "金款官图左侧标记沿短边纵向排布。字样按实拍重排，织物厚度和包边参考侧视。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "pump-port-1",
+      "part": "pump-port-1",
+      "label": "上侧旋转弯头与止口",
+      "name": "上侧旋转弯头与止口",
+      "subtitle": "上侧旋转弯头与止口",
+      "title": "上侧旋转弯头与止口",
+      "description": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "pump-collar-1",
+      "part": "pump-collar-1",
+      "label": "上管冷头端压环",
+      "name": "上管冷头端压环",
+      "subtitle": "上管冷头端压环",
+      "title": "上管冷头端压环",
+      "description": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "pump-port-2",
+      "part": "pump-port-2",
+      "label": "下侧旋转弯头与止口",
+      "name": "下侧旋转弯头与止口",
+      "subtitle": "下侧旋转弯头与止口",
+      "title": "下侧旋转弯头与止口",
+      "description": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "pump-collar-2",
+      "part": "pump-collar-2",
+      "label": "下管冷头端压环",
+      "name": "下管冷头端压环",
+      "subtitle": "下管冷头端压环",
+      "title": "下管冷头端压环",
+      "description": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "mesh-tray",
+      "part": "mesh-tray",
+      "label": "金边网盖 · 黑色磁吸托盘",
+      "name": "金边网盖 · 黑色磁吸托盘",
+      "subtitle": "金边网盖 · 黑色磁吸托盘",
+      "title": "金边网盖 · 黑色磁吸托盘",
+      "description": "爆炸图中泵身上方的独立六边形基座承托三维金属网。底部槽位与磁吸件形状依据同系列压配方式建模。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "mesh-core",
+      "part": "mesh-core",
+      "label": "3D Mesh 多孔金属网芯",
+      "name": "3D Mesh 多孔金属网芯",
+      "subtitle": "3D Mesh 多孔金属网芯",
+      "title": "3D Mesh 多孔金属网芯",
+      "description": "按冷头实拍的随机孔隙和厂家分层图构造两层错开的金属骨架。几何细丝在不同深度交错，孔径、孔密度与连接方式为观察估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "mesh-rim",
+      "part": "mesh-rim",
+      "label": "亮切金色围框与横向饰牌",
+      "name": "亮切金色围框与横向饰牌",
+      "subtitle": "亮切金色围框与横向饰牌",
+      "title": "亮切金色围框与横向饰牌",
+      "description": "原厂资料指定镜面金边。围框由外台阶、反光斜面和内侧压边组成，横向小牌从左边伸到网面上。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "trim"
+    },
+    {
+      "id": "mesh-logo",
+      "part": "mesh-logo",
+      "label": "金色饰牌 · Make It Yours",
+      "name": "金色饰牌 · Make It Yours",
+      "subtitle": "金色饰牌 · Make It Yours",
+      "title": "金色饰牌 · Make It Yours",
+      "description": "金版宣传图与装机实拍均可辨识酷冷至尊轮廓标和 Make It Yours。采用品牌原始矢量轮廓与 TrueType 字层重排。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "metal-cap",
+      "part": "metal-cap",
+      "label": "Flex-Kit 黑色金属质感盖",
+      "name": "Flex-Kit 黑色金属质感盖",
+      "subtitle": "Flex-Kit 黑色金属质感盖",
+      "title": "Flex-Kit 黑色金属质感盖",
+      "description": "第二套磁吸盖采用连续暗色金属面，中央为金色厂标。采用细拉丝、窄亮切边与下层卡边。实际面漆粗糙度按图估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "vrm-duct",
+      "part": "vrm-duct",
+      "label": "Flex-Kit 六向出风罩",
+      "name": "Flex-Kit 六向出风罩",
+      "subtitle": "Flex-Kit 六向出风罩",
+      "title": "Flex-Kit 六向出风罩",
+      "description": "原厂黑色 VRM 风扇盖为 85 × 78.5 × 25.5 mm。正面吸风，六面窄槽向主板周边供电散热片送风。槽宽按照片估算。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "vrm-driver",
+      "part": "vrm-driver",
+      "label": "辅助扇电机与动态回油轴承",
+      "name": "辅助扇电机与动态回油轴承",
+      "subtitle": "辅助扇电机与动态回油轴承",
+      "title": "辅助扇电机与动态回油轴承",
+      "description": "原厂列出 Dynamic-Loop 轴承。直流驱动小板、铜绕组、轴承套和回油槽按薄型风扇布置，槽数与内径未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "vrm-rotor",
+      "part": "vrm-rotor",
+      "label": "金色 VRM 辅助风轮",
+      "name": "金色 VRM 辅助风轮",
+      "subtitle": "金色 VRM 辅助风轮",
+      "title": "金色 VRM 辅助风轮",
+      "description": "金版图片可见菱格内的金色弧面及轮毂金边。原厂额定 690–4000 RPM ±10%，最大 9.3 CFM、2.8 mmH₂O。未找到同版拆网正片，翼数、翼型、转向和遮挡区域为推断。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "vrm-grid",
+      "part": "vrm-grid",
+      "label": "菱格护罩与白字金线徽标",
+      "name": "菱格护罩与白字金线徽标",
+      "subtitle": "菱格护罩与白字金线徽标",
+      "title": "菱格护罩与白字金线徽标",
+      "description": "正面灰色菱格由三向棱条构成，抬高于深灰外罩。中心牌为深底、白字、金色外线，固定在护网。金色风轮由下方开口可见。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "intel-bars",
+      "part": "intel-bars",
+      "label": "预装双侧压臂",
+      "name": "预装双侧压臂",
+      "subtitle": "预装双侧压臂",
+      "title": "预装双侧压臂",
+      "description": "泵体上下两片压臂伸至 78 mm 安装孔，四角由十字滚花螺母固定。参照金款实装与同泵平台套件，折弯宽度为估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "intel-back",
+      "part": "intel-back",
+      "label": "Intel 绝缘背板与滑槽",
+      "name": "Intel 绝缘背板与滑槽",
+      "subtitle": "Intel 绝缘背板与滑槽",
+      "title": "Intel 绝缘背板与滑槽",
+      "description": "同款实机器背可见 X 形轮廓与矩形中窗。以 Z890I、225F 装机基准设置 78 mm 孔距。贴片区和厚度按同系安装图推断。前后绝缘环近等径，板背半径 3.49 mm 仅为试装值。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "intel-posts",
+      "part": "intel-posts",
+      "label": "四角铜柱与隔离环",
+      "name": "四角铜柱与隔离环",
+      "subtitle": "四角铜柱与隔离环",
+      "title": "四角铜柱与隔离环",
+      "description": "按同泵系列 Intel 套件的 K 柱与板后螺栓示意，四个通孔相距 78 mm。限当前试装板厚 1.8 mm，其他主板按实物调整。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "intel-nuts",
+      "part": "intel-nuts",
+      "label": "十字槽滚花螺母",
+      "name": "十字槽滚花螺母",
+      "subtitle": "十字槽滚花螺母",
+      "title": "十字槽滚花螺母",
+      "description": "实拍能看清压臂四角的滚花和十字槽。图示十字交替锁紧，螺距与长度按预装件外形推定，未将其标成标准螺纹。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "amd-offset",
+      "part": "amd-offset",
+      "label": "AMD 偏移扣具 · 备件",
+      "name": "AMD 偏移扣具 · 备件",
+      "subtitle": "AMD 偏移扣具 · 备件",
+      "title": "AMD 偏移扣具 · 备件",
+      "description": "AM4/AM5 双横梁的长槽用于偏移冷板覆盖发热点，配合原主板背板。依据金款反面图和同系列说明独立陈列，孔位与偏移行程待实测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "intel-offset",
+      "part": "intel-offset",
+      "label": "LGA1851 偏移压片 · 备件",
+      "name": "LGA1851 偏移压片 · 备件",
+      "subtitle": "LGA1851 偏移压片 · 备件",
+      "title": "LGA1851 偏移压片 · 备件",
+      "description": "原厂说明包含双平台偏移件。依同系 Pro ARGB 套件 B 的换装图建模，偏移量未核定，未用于当前居中试装。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "rad-side",
+      "part": "rad-side",
+      "label": "铝制冷排侧框",
+      "name": "铝制冷排侧框",
+      "subtitle": "铝制冷排侧框",
+      "title": "铝制冷排侧框",
+      "description": "原厂排体尺寸 394 × 119.2 × 27 mm。两条长边和上下翻边为分体几何，留出整面散热孔。约 360 mm 直段连接两端水室。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "rad-rear",
+      "part": "rad-rear",
+      "label": "冷排背面安装翻边",
+      "name": "冷排背面安装翻边",
+      "subtitle": "冷排背面安装翻边",
+      "title": "冷排背面安装翻边",
+      "description": "12 处贯通孔朝机箱安装面。每组四孔距 105 mm，相邻组中心距 120 mm。直径和折弯宽度按照片估计。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "rad-face",
+      "part": "rad-face",
+      "label": "冷排风扇侧折边",
+      "name": "冷排风扇侧折边",
+      "subtitle": "冷排风扇侧折边",
+      "title": "冷排风扇侧折边",
+      "description": "原厂金款爆炸图可见风扇侧分段加宽孔耳和折边。两面螺孔同轴，保留螺钉末端避让。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "rad-return",
+      "part": "rad-return",
+      "label": "左端回流水室",
+      "name": "左端回流水室",
+      "subtitle": "左端回流水室",
+      "title": "左端回流水室",
+      "description": "无软管侧焊接封头在扁管末端形成回转水室。侧面保留压边与凹入暗槽，内部集流空间按结构推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rad-tank",
+      "part": "rad-tank",
+      "label": "右端双口水室",
+      "name": "右端双口水室",
+      "subtitle": "右端双口水室",
+      "title": "右端双口水室",
+      "description": "冷排正面可见双压环和扁平端室。两处穿孔与软管对准，内部分隔与接头插入长度按双程水路推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "rad-divider",
+      "part": "rad-divider",
+      "label": "进回液隔板",
+      "name": "进回液隔板",
+      "subtitle": "进回液隔板",
+      "title": "进回液隔板",
+      "description": "两只接头位于同一端。按去程六道和回程六道布置分隔，不代表实际流道或排液顺序。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "spreader"
+    },
+    {
+      "id": "rad-flat",
+      "part": "rad-flat",
+      "label": "铝制扁水管组",
+      "name": "铝制扁水管组",
+      "subtitle": "铝制扁水管组",
+      "title": "铝制扁水管组",
+      "description": "金款官方爆炸图可见横向扁管。按可辨间隔重建 12 道中空扁管与一条纵向肋，接入左右水室。微通道数量、扁管截面和间距为估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "spreader"
+    },
+    {
+      "id": "rad-fins-1",
+      "part": "rad-fins-1",
+      "label": "下部波纹鳍片",
+      "name": "下部波纹鳍片",
+      "subtitle": "下部波纹鳍片",
+      "title": "下部波纹鳍片",
+      "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "spreader"
+    },
+    {
+      "id": "rad-fins-2",
+      "part": "rad-fins-2",
+      "label": "中部波纹鳍片",
+      "name": "中部波纹鳍片",
+      "subtitle": "中部波纹鳍片",
+      "title": "中部波纹鳍片",
+      "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "spreader"
+    },
+    {
+      "id": "rad-fins-3",
+      "part": "rad-fins-3",
+      "label": "上部波纹鳍片",
+      "name": "上部波纹鳍片",
+      "subtitle": "上部波纹鳍片",
+      "title": "上部波纹鳍片",
+      "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "spreader"
+    },
+    {
+      "id": "rad-badge",
+      "part": "rad-badge",
+      "label": "金色限量铭牌",
+      "name": "金色限量铭牌",
+      "subtitle": "金色限量铭牌",
+      "title": "金色限量铭牌",
+      "description": "原厂主图铭牌样机采用 0000/1999。保留可证的 /1999 和 LIMITED EDITION，个人序号留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "rad-port-1",
+      "part": "rad-port-1",
+      "label": "上管冷排端压环",
+      "name": "上管冷排端压环",
+      "subtitle": "上管冷排端压环",
+      "title": "上管冷排端压环",
+      "description": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "rad-port-2",
+      "part": "rad-port-2",
+      "label": "下管冷排端压环",
+      "name": "下管冷排端压环",
+      "subtitle": "下管冷排端压环",
+      "title": "下管冷排端压环",
+      "description": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "fan-1-frame",
+      "part": "fan-1-frame",
+      "label": "A120 GOLD 1 · 铝框与定子",
+      "name": "A120 GOLD 1 · 铝框与定子",
+      "subtitle": "A120 GOLD 1 · 铝框与定子",
+      "title": "A120 GOLD 1 · 铝框与定子",
+      "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-1-rotor",
+      "part": "fan-1-rotor",
+      "label": "A120 GOLD 1 · 七叶风轮",
+      "name": "A120 GOLD 1 · 七叶风轮",
+      "subtitle": "A120 GOLD 1 · 七叶风轮",
+      "title": "A120 GOLD 1 · 七叶风轮",
+      "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-1-guard",
+      "part": "fan-1-guard",
+      "label": "A120 GOLD 1 · 六圈钢丝网",
+      "name": "A120 GOLD 1 · 六圈钢丝网",
+      "subtitle": "A120 GOLD 1 · 六圈钢丝网",
+      "title": "A120 GOLD 1 · 六圈钢丝网",
+      "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "fan-1-screws",
+      "part": "fan-1-screws",
+      "label": "A120 GOLD 1 · 四枚长螺钉",
+      "name": "A120 GOLD 1 · 四枚长螺钉",
+      "subtitle": "A120 GOLD 1 · 四枚长螺钉",
+      "title": "A120 GOLD 1 · 四枚长螺钉",
+      "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "fan-2-frame",
+      "part": "fan-2-frame",
+      "label": "A120 GOLD 2 · 铝框与定子",
+      "name": "A120 GOLD 2 · 铝框与定子",
+      "subtitle": "A120 GOLD 2 · 铝框与定子",
+      "title": "A120 GOLD 2 · 铝框与定子",
+      "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-2-rotor",
+      "part": "fan-2-rotor",
+      "label": "A120 GOLD 2 · 七叶风轮",
+      "name": "A120 GOLD 2 · 七叶风轮",
+      "subtitle": "A120 GOLD 2 · 七叶风轮",
+      "title": "A120 GOLD 2 · 七叶风轮",
+      "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-2-guard",
+      "part": "fan-2-guard",
+      "label": "A120 GOLD 2 · 六圈钢丝网",
+      "name": "A120 GOLD 2 · 六圈钢丝网",
+      "subtitle": "A120 GOLD 2 · 六圈钢丝网",
+      "title": "A120 GOLD 2 · 六圈钢丝网",
+      "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "fan-2-screws",
+      "part": "fan-2-screws",
+      "label": "A120 GOLD 2 · 四枚长螺钉",
+      "name": "A120 GOLD 2 · 四枚长螺钉",
+      "subtitle": "A120 GOLD 2 · 四枚长螺钉",
+      "title": "A120 GOLD 2 · 四枚长螺钉",
+      "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "fan-3-frame",
+      "part": "fan-3-frame",
+      "label": "A120 GOLD 3 · 铝框与定子",
+      "name": "A120 GOLD 3 · 铝框与定子",
+      "subtitle": "A120 GOLD 3 · 铝框与定子",
+      "title": "A120 GOLD 3 · 铝框与定子",
+      "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-3-rotor",
+      "part": "fan-3-rotor",
+      "label": "A120 GOLD 3 · 七叶风轮",
+      "name": "A120 GOLD 3 · 七叶风轮",
+      "subtitle": "A120 GOLD 3 · 七叶风轮",
+      "title": "A120 GOLD 3 · 七叶风轮",
+      "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-3-guard",
+      "part": "fan-3-guard",
+      "label": "A120 GOLD 3 · 六圈钢丝网",
+      "name": "A120 GOLD 3 · 六圈钢丝网",
+      "subtitle": "A120 GOLD 3 · 六圈钢丝网",
+      "title": "A120 GOLD 3 · 六圈钢丝网",
+      "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "fan-3-screws",
+      "part": "fan-3-screws",
+      "label": "A120 GOLD 3 · 四枚长螺钉",
+      "name": "A120 GOLD 3 · 四枚长螺钉",
+      "subtitle": "A120 GOLD 3 · 四枚长螺钉",
+      "title": "A120 GOLD 3 · 四枚长螺钉",
+      "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "hose-1",
+      "part": "hose-1",
+      "label": "上管 · 400 mm EPDM 编织软管",
+      "name": "上管 · 400 mm EPDM 编织软管",
+      "subtitle": "上管 · 400 mm EPDM 编织软管",
+      "title": "上管 · 400 mm EPDM 编织软管",
+      "description": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "hose-2",
+      "part": "hose-2",
+      "label": "下管 · 400 mm EPDM 编织软管",
+      "name": "下管 · 400 mm EPDM 编织软管",
+      "subtitle": "下管 · 400 mm EPDM 编织软管",
+      "title": "下管 · 400 mm EPDM 编织软管",
+      "description": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "hose-clamp-1",
+      "part": "hose-clamp-1",
+      "label": "双管理线夹 1",
+      "name": "双管理线夹 1",
+      "subtitle": "双管理线夹 1",
+      "title": "双管理线夹 1",
+      "description": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "hose-clamp-2",
+      "part": "hose-clamp-2",
+      "label": "双管理线夹 2",
+      "name": "双管理线夹 2",
+      "subtitle": "双管理线夹 2",
+      "title": "双管理线夹 2",
+      "description": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "fan-1-lead",
+      "part": "fan-1-lead",
+      "label": "A120 GOLD 1 · PWM 串接线",
+      "name": "A120 GOLD 1 · PWM 串接线",
+      "subtitle": "A120 GOLD 1 · PWM 串接线",
+      "title": "A120 GOLD 1 · PWM 串接线",
+      "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-2-lead",
+      "part": "fan-2-lead",
+      "label": "A120 GOLD 2 · PWM 串接线",
+      "name": "A120 GOLD 2 · PWM 串接线",
+      "subtitle": "A120 GOLD 2 · PWM 串接线",
+      "title": "A120 GOLD 2 · PWM 串接线",
+      "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-3-lead",
+      "part": "fan-3-lead",
+      "label": "A120 GOLD 3 · PWM 串接线",
+      "name": "A120 GOLD 3 · PWM 串接线",
+      "subtitle": "A120 GOLD 3 · PWM 串接线",
+      "title": "A120 GOLD 3 · PWM 串接线",
+      "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "pump-harness",
+      "part": "pump-harness",
+      "label": "泵头编织线与分叉护套",
+      "name": "泵头编织线与分叉护套",
+      "subtitle": "泵头编织线与分叉护套",
+      "title": "泵头编织线与分叉护套",
+      "description": "按 4-Pin PWM 与 3-Pin ARGB 接口清单重建护套和分线。冷头出线侧、长度、分叉结构为情景展示，原厂将金版泵列为无灯。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "pump-pwm",
+      "part": "pump-pwm",
+      "label": "水泵 4-Pin PWM 母头",
+      "name": "水泵 4-Pin PWM 母头",
+      "subtitle": "水泵 4-Pin PWM 母头",
+      "title": "水泵 4-Pin PWM 母头",
+      "description": "原厂列 12 V、3.84 W、4-Pin PWM。使用 2.54 mm 节距四位压接母壳，内部簧片和线材细节参照公件推定。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "pump-argb",
+      "part": "pump-argb",
+      "label": "原厂列示的 3-Pin ARGB 端子",
+      "name": "原厂列示的 3-Pin ARGB 端子",
+      "subtitle": "原厂列示的 3-Pin ARGB 端子",
+      "title": "原厂列示的 3-Pin ARGB 端子",
+      "description": "国行与全球规格表均列出三针接口，也将水泵标为无灯。按 2.54 mm 缺位式母头示意，不推断实际灯控功能或芯片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "socket"
+    },
+    {
+      "id": "vrm-harness",
+      "part": "vrm-harness",
+      "label": "VRM 风盖 4-Pin PWM 线",
+      "name": "VRM 风盖 4-Pin PWM 线",
+      "subtitle": "VRM 风盖 4-Pin PWM 线",
+      "title": "VRM 风盖 4-Pin PWM 线",
+      "description": "原厂标称 1000 mm 线长、4-Pin PWM。示意余线盘绕于展示台背面，装机按实际机箱重新布线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    }
+  ],
+  "data": {
+    "id": "g360-atmos-ii-pro-gold",
+    "hash": "v-c5273efb5cd7a5",
+    "assetId": "v-c5273efb5cd7a5",
+    "dimensions": {
+      "width": 451.237,
+      "height": 276.973,
+      "depth": 130.99
+    },
+    "triangles": 1383900,
+    "components": [
+      {
+        "id": "coldplate",
+        "label": "车削裸铜接触面",
+        "kind": "base",
+        "grade": "verified",
+        "detail": "金款原厂规格与背面图确认裸铜底。圆形凸台外的八个三角槽沉头分布在较低的法兰面上。接触面中心用于装机，直径与厚度是图像估计值。",
+        "explode": [
+          0,
+          0,
+          -37
+        ],
+        "side": "back",
+        "level": "verified",
+        "center": [
+          193.01585,
+          212.353,
+          -36.17019
+        ],
+        "size": [
+          66.48015,
+          66.48015,
+          4.65
+        ]
+      },
+      {
+        "id": "cold-bolts",
+        "label": "铜底八颗三角槽螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "快科技背面结构图能辨识八枚银色三角槽。开口凹入螺帽，螺柱沿冷板法线穿过法兰孔，规格和长度按压紧关系估算。",
+        "explode": [
+          0,
+          0,
+          -56
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -33.11519
+        ],
+        "size": [
+          59.68516,
+          59.68516,
+          6.64
+        ]
+      },
+      {
+        "id": "microchannels",
+        "label": "微水道铜齿阵列",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "按中央进水、两侧回流的细密水道表达铜底换热区。齿距、齿数和高度均为结构示意，原厂金版资料未给出切片。",
+        "explode": [
+          0,
+          0,
+          -29
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -32.82519
+        ],
+        "size": [
+          35.72,
+          35,
+          2.04
+        ]
+      },
+      {
+        "id": "gasket",
+        "label": "双腔密封与抑振垫",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "G9B V2 透明结构图标出密封减振层。内外圈分别围住微水道和引流腔，胶料剖面依装配推定。",
+        "explode": [
+          0,
+          0,
+          -22
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -31.82019
+        ],
+        "size": [
+          56.4,
+          56.4,
+          4.05
+        ]
+      },
+      {
+        "id": "jet",
+        "label": "中央配水板与两侧回流口",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "依据铜齿与 G9B V2 双腔原理设置中央横缝和对称回流窗。朝向、截面和压降未经厂家拆解验证。",
+        "explode": [
+          0,
+          0,
+          -15
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -31.08019
+        ],
+        "size": [
+          52.22817,
+          52.22817,
+          1.39
+        ]
+      },
+      {
+        "id": "dual-chamber",
+        "label": "G9B V2 双腔分流体",
+        "kind": "base",
+        "grade": "verified",
+        "detail": "原厂剖面图确认双腔水路及减振密封。中央泵腔和环形回路分开建模，进回水隔片与弧形通道是工程示意，颜色不代表液体温度。",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          194.33581,
+          212.353,
+          -24.41769
+        ],
+        "size": [
+          58.56007,
+          55.91121,
+          11.825
+        ]
+      },
+      {
+        "id": "pump-impeller",
+        "label": "G9B V2 泵叶轮与磁杯",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "原厂爆炸图可见泵轮和中心轴，标称 3400 ± 300 RPM。弧形叶片数量、磁杯剖面和旋转方向按离心泵示意。进水口朝向铜底，机壳侧的配水环按固定导流盖推定，不用于水力计算。",
+        "explode": [
+          0,
+          0,
+          11
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -22.40269
+        ],
+        "size": [
+          32.44,
+          32.44,
+          12.815
+        ]
+      },
+      {
+        "id": "pump-spindle",
+        "label": "泵主轴、止推片与耐磨轴套",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "中心轴见原厂双腔示意图。按湿转子结构推定轴套、止推垫片与中心止挡，不指定轴材供应商。",
+        "explode": [
+          0,
+          0,
+          17
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -22.29519
+        ],
+        "size": [
+          8.5,
+          8.5,
+          14.5
+        ]
+      },
+      {
+        "id": "pump-can",
+        "label": "泵腔隔离套与减振圈",
+        "kind": "guard",
+        "grade": "inferred",
+        "detail": "参照原厂 G9B V2 水路分层位置，将湿侧磁杯与干侧线圈隔开。隔离壁的厚度、密封截面为推测。",
+        "explode": [
+          0,
+          0,
+          23
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -18.01519
+        ],
+        "size": [
+          55.82,
+          55.82,
+          8.4
+        ]
+      },
+      {
+        "id": "pump-stator",
+        "label": "泵定子叠片及漆包线",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "金款公开剖面有环列绕组。按可见铜色间隔构成多齿环形定子，槽数、匝数及磁路未见同版拆解。",
+        "explode": [
+          0,
+          0,
+          31
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -17.58519
+        ],
+        "size": [
+          40.76,
+          40.67957,
+          6.16
+        ]
+      },
+      {
+        "id": "pump-pcb",
+        "label": "泵驱动环板与滤波器件",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "依 12 V PWM 驱动要求设置环形阻焊板、控制封装、贴片阻容与焊点。无可辨芯片实拍，器件位号与批次留空。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -12.59769
+        ],
+        "size": [
+          51.4,
+          51.4,
+          2.165
+        ]
+      },
+      {
+        "id": "pump-base",
+        "label": "玻纤泵座与侧向接管孔",
+        "kind": "base",
+        "grade": "observed",
+        "detail": "八个铜底螺孔对准下壳，正面六边上盖与圆形下盖分开。侧面两处开口接回转弯头。内台阶、偏心过渡壁和支撑筋按装配关系推定。",
+        "explode": [
+          0,
+          0,
+          -4
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -25.60019
+        ],
+        "size": [
+          70.33012,
+          70.33012,
+          19.97
+        ]
+      },
+      {
+        "id": "pump-shell",
+        "label": "圆角六边形水泵外壳",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "同版泵壳采用玻纤增强复合材料。依据同款装机图和同系列手册，六边外壳向侧标方向偏约 6 mm，接头切口、下缘槽和磁吸座一并定位。",
+        "explode": [
+          0,
+          0,
+          51
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          -19.15769
+        ],
+        "size": [
+          78.46,
+          86.9462,
+          23.425
+        ]
+      },
+      {
+        "id": "magnetic-base",
+        "label": "Flex-Kit 磁吸座",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "三款顶盖共用一处定位台。四组磁吸接点和定位柱的精确位置未公开，按爆炸图上的孔位近似。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          -7.87019
+        ],
+        "size": [
+          73.98,
+          82.15796,
+          2.01
+        ]
+      },
+      {
+        "id": "pull-tab",
+        "label": "ATMOS II 侧标",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "金款官图左侧标记沿短边纵向排布。字样按实拍重排，织物厚度和包边参考侧视。",
+        "explode": [
+          -26,
+          0,
+          53
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          146.39585,
+          212.353,
+          -8.82769
+        ],
+        "size": [
+          5.71,
+          18.5,
+          1.895
+        ]
+      },
+      {
+        "id": "pump-port-1",
+        "label": "上侧旋转弯头与止口",
+        "kind": "socket",
+        "grade": "observed",
+        "detail": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+        "explode": [
+          22,
+          5,
+          4
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          231.94085,
+          200.753,
+          -22.06019
+        ],
+        "size": [
+          16.65,
+          13.12,
+          17.09
+        ]
+      },
+      {
+        "id": "pump-collar-1",
+        "label": "上管冷头端压环",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+        "explode": [
+          22,
+          5,
+          17
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          233.45584,
+          200.753,
+          -7.72019
+        ],
+        "size": [
+          15.14,
+          15.14,
+          11.82
+        ]
+      },
+      {
+        "id": "pump-port-2",
+        "label": "下侧旋转弯头与止口",
+        "kind": "socket",
+        "grade": "observed",
+        "detail": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+        "explode": [
+          22,
+          -5,
+          4
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          231.94085,
+          223.953,
+          -22.06019
+        ],
+        "size": [
+          16.65,
+          13.12,
+          17.09
+        ]
+      },
+      {
+        "id": "pump-collar-2",
+        "label": "下管冷头端压环",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+        "explode": [
+          22,
+          -5,
+          17
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          233.45584,
+          223.953,
+          -7.72019
+        ],
+        "size": [
+          15.14,
+          15.14,
+          11.82
+        ]
+      },
+      {
+        "id": "mesh-tray",
+        "label": "金边网盖 · 黑色磁吸托盘",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "爆炸图中泵身上方的独立六边形基座承托三维金属网。底部槽位与磁吸件形状依据同系列压配方式建模。",
+        "explode": [
+          0,
+          0,
+          73
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          -3.97019
+        ],
+        "size": [
+          76.08,
+          84.32098,
+          5.76
+        ]
+      },
+      {
+        "id": "mesh-core",
+        "label": "3D Mesh 多孔金属网芯",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "按冷头实拍的随机孔隙和厂家分层图构造两层错开的金属骨架。几何细丝在不同深度交错，孔径、孔密度与连接方式为观察估计。",
+        "explode": [
+          0,
+          0,
+          83
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          187.12521,
+          212.14824,
+          -2.09109
+        ],
+        "size": [
+          70.01822,
+          78.35954,
+          3.06284
+        ]
+      },
+      {
+        "id": "mesh-rim",
+        "label": "亮切金色围框与横向饰牌",
+        "kind": "trim",
+        "grade": "observed",
+        "detail": "原厂资料指定镜面金边。围框由外台阶、反光斜面和内侧压边组成，横向小牌从左边伸到网面上。",
+        "explode": [
+          0,
+          0,
+          94
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          -0.83269
+        ],
+        "size": [
+          73.92,
+          81.91821,
+          2.435
+        ]
+      },
+      {
+        "id": "mesh-logo",
+        "label": "金色饰牌 · Make It Yours",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "金版宣传图与装机实拍均可辨识酷冷至尊轮廓标和 Make It Yours。采用品牌原始矢量轮廓与 TrueType 字层重排。",
+        "explode": [
+          0,
+          0,
+          94
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          161.94585,
+          212.353,
+          0.42281
+        ],
+        "size": [
+          22.04,
+          9.66,
+          0.216
+        ]
+      },
+      {
+        "id": "metal-cap",
+        "label": "Flex-Kit 黑色金属质感盖",
+        "kind": "cover",
+        "grade": "observed",
+        "detail": "第二套磁吸盖采用连续暗色金属面，中央为金色厂标。采用细拉丝、窄亮切边与下层卡边。实际面漆粗糙度按图估计。",
+        "explode": [
+          0,
+          0,
+          84
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          -4.45269
+        ],
+        "size": [
+          75.02,
+          83.06139,
+          4.795
+        ]
+      },
+      {
+        "id": "vrm-duct",
+        "label": "Flex-Kit 六向出风罩",
+        "kind": "shell",
+        "grade": "verified",
+        "detail": "原厂黑色 VRM 风扇盖为 85 × 78.5 × 25.5 mm。正面吸风，六面窄槽向主板周边供电散热片送风。槽宽按照片估算。",
+        "explode": [
+          0,
+          0,
+          77
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          186.76585,
+          212.353,
+          5.08481
+        ],
+        "size": [
+          78.46,
+          84.98736,
+          23.87
+        ]
+      },
+      {
+        "id": "vrm-driver",
+        "label": "辅助扇电机与动态回油轴承",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "原厂列出 Dynamic-Loop 轴承。直流驱动小板、铜绕组、轴承套和回油槽按薄型风扇布置，槽数与内径未公开。",
+        "explode": [
+          0,
+          0,
+          87
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          186.76585,
+          212.353,
+          2.4298
+        ],
+        "size": [
+          29.16,
+          29.07846,
+          14.51
+        ]
+      },
+      {
+        "id": "vrm-rotor",
+        "label": "金色 VRM 辅助风轮",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "金版图片可见菱格内的金色弧面及轮毂金边。原厂额定 690–4000 RPM ±10%，最大 9.3 CFM、2.8 mmH₂O。未找到同版拆网正片，翼数、翼型、转向和遮挡区域为推断。",
+        "explode": [
+          0,
+          0,
+          102
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          186.52056,
+          212.30888,
+          5.12129
+        ],
+        "size": [
+          60.94672,
+          61.27883,
+          17.73298
+        ]
+      },
+      {
+        "id": "vrm-grid",
+        "label": "菱格护罩与白字金线徽标",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "正面灰色菱格由三向棱条构成，抬高于深灰外罩。中心牌为深底、白字、金色外线，固定在护网。金色风轮由下方开口可见。",
+        "explode": [
+          0,
+          0,
+          118
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          186.76585,
+          212.353,
+          17.76531
+        ],
+        "size": [
+          65.28,
+          72.15358,
+          1.781
+        ]
+      },
+      {
+        "id": "intel-bars",
+        "label": "预装双侧压臂",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "泵体上下两片压臂伸至 78 mm 安装孔，四角由十字滚花螺母固定。参照金款实装与同泵平台套件，折弯宽度为估计。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -31.68769
+        ],
+        "size": [
+          87.62001,
+          87.52,
+          3.645
+        ]
+      },
+      {
+        "id": "intel-back",
+        "label": "Intel 绝缘背板与滑槽",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "同款实机器背可见 X 形轮廓与矩形中窗。以 Z890I、225F 装机基准设置 78 mm 孔距。贴片区和厚度按同系安装图推断。前后绝缘环近等径，板背半径 3.49 mm 仅为试装值。",
+        "explode": [
+          0,
+          0,
+          -69
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -49.67108
+        ],
+        "size": [
+          87.61972,
+          87.61972,
+          4.895
+        ]
+      },
+      {
+        "id": "intel-posts",
+        "label": "四角铜柱与隔离环",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "按同泵系列 Intel 套件的 K 柱与板后螺栓示意，四个通孔相距 78 mm。限当前试装板厚 1.8 mm，其他主板按实物调整。",
+        "explode": [
+          0,
+          0,
+          -50
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          212.353,
+          -39.92189
+        ],
+        "size": [
+          85.38,
+          85.38,
+          26.35339
+        ]
+      },
+      {
+        "id": "intel-nuts",
+        "label": "十字槽滚花螺母",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "实拍能看清压臂四角的滚花和十字槽。图示十字交替锁紧，螺距与长度按预装件外形推定，未将其标成标准螺纹。",
+        "explode": [
+          0,
+          0,
+          39
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01585,
+          212.353,
+          -27.87269
+        ],
+        "size": [
+          86.26001,
+          86.23984,
+          5.975
+        ]
+      },
+      {
+        "id": "amd-offset",
+        "label": "AMD 偏移扣具 · 备件",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "AM4/AM5 双横梁的长槽用于偏移冷板覆盖发热点，配合原主板背板。依据金款反面图和同系列说明独立陈列，孔位与偏移行程待实测。",
+        "explode": [
+          -18,
+          0,
+          8
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          56.01585,
+          212.353,
+          -31.41519
+        ],
+        "size": [
+          78.33999,
+          35.79,
+          10.41
+        ]
+      },
+      {
+        "id": "intel-offset",
+        "label": "LGA1851 偏移压片 · 备件",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "原厂说明包含双平台偏移件。依同系 Pro ARGB 套件 B 的换装图建模，偏移量未核定，未用于当前居中试装。",
+        "explode": [
+          -10,
+          -16,
+          8
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          56.01585,
+          212.353,
+          -34.49519
+        ],
+        "size": [
+          87.62,
+          78.02001,
+          1.58
+        ]
+      },
+      {
+        "id": "rad-side",
+        "label": "铝制冷排侧框",
+        "kind": "guard",
+        "grade": "verified",
+        "detail": "原厂排体尺寸 394 × 119.2 × 27 mm。两条长边和上下翻边为分体几何，留出整面散热孔。约 360 mm 直段连接两端水室。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          193.01585,
+          75.353,
+          -51.99519
+        ],
+        "size": [
+          359.9,
+          119.20001,
+          25.04
+        ]
+      },
+      {
+        "id": "rad-rear",
+        "label": "冷排背面安装翻边",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "12 处贯通孔朝机箱安装面。每组四孔距 105 mm，相邻组中心距 120 mm。直径和折弯宽度按照片估计。",
+        "explode": [
+          0,
+          0,
+          -22
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          193.01585,
+          75.353,
+          -64.32519
+        ],
+        "size": [
+          360.07997,
+          118.94,
+          2.34
+        ]
+      },
+      {
+        "id": "rad-face",
+        "label": "冷排风扇侧折边",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "原厂金款爆炸图可见风扇侧分段加宽孔耳和折边。两面螺孔同轴，保留螺钉末端避让。",
+        "explode": [
+          0,
+          0,
+          9
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01585,
+          75.353,
+          -39.66519
+        ],
+        "size": [
+          360.07997,
+          118.94,
+          2.34
+        ]
+      },
+      {
+        "id": "rad-return",
+        "label": "左端回流水室",
+        "kind": "base",
+        "grade": "observed",
+        "detail": "无软管侧焊接封头在扁管末端形成回转水室。侧面保留压边与凹入暗槽，内部集流空间按结构推断。",
+        "explode": [
+          -32,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          6.49284,
+          75.353,
+          -51.99519
+        ],
+        "size": [
+          12.98601,
+          119.19,
+          26.95
+        ]
+      },
+      {
+        "id": "rad-tank",
+        "label": "右端双口水室",
+        "kind": "base",
+        "grade": "observed",
+        "detail": "冷排正面可见双压环和扁平端室。两处穿孔与软管对准，内部分隔与接头插入长度按双程水路推定。",
+        "explode": [
+          32,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          383.53885,
+          75.353,
+          -51.99519
+        ],
+        "size": [
+          20.98601,
+          119.19,
+          26.95
+        ]
+      },
+      {
+        "id": "rad-divider",
+        "label": "进回液隔板",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "两只接头位于同一端。按去程六道和回程六道布置分隔，不代表实际流道或排液顺序。",
+        "explode": [
+          46,
+          0,
+          -14
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          383.51585,
+          75.353,
+          -51.99519
+        ],
+        "size": [
+          18.39999,
+          0.76999,
+          24.29
+        ]
+      },
+      {
+        "id": "rad-flat",
+        "label": "铝制扁水管组",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "金款官方爆炸图可见横向扁管。按可辨间隔重建 12 道中空扁管与一条纵向肋，接入左右水室。微通道数量、扁管截面和间距为估计。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          75.353,
+          -51.99519
+        ],
+        "size": [
+          362.96999,
+          103.61999,
+          19.44
+        ]
+      },
+      {
+        "id": "rad-fins-1",
+        "label": "下部波纹鳍片",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "explode": [
+          0,
+          -13,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          115.118,
+          -52.00519
+        ],
+        "size": [
+          359.01457,
+          31.56,
+          18.92
+        ]
+      },
+      {
+        "id": "rad-fins-2",
+        "label": "中部波纹鳍片",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          75.353,
+          -52.00519
+        ],
+        "size": [
+          359.01457,
+          44.63001,
+          18.92
+        ]
+      },
+      {
+        "id": "rad-fins-3",
+        "label": "上部波纹鳍片",
+        "kind": "spreader",
+        "grade": "inferred",
+        "detail": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "explode": [
+          0,
+          13,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          35.588,
+          -52.00519
+        ],
+        "size": [
+          359.01457,
+          31.56,
+          18.92
+        ]
+      },
+      {
+        "id": "rad-badge",
+        "label": "金色限量铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "原厂主图铭牌样机采用 0000/1999。保留可证的 /1999 和 LIMITED EDITION，个人序号留空。",
+        "explode": [
+          -36,
+          -8,
+          14
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          6.48585,
+          120.013,
+          -38.31219
+        ],
+        "size": [
+          10.47,
+          26.2,
+          0.398
+        ]
+      },
+      {
+        "id": "rad-port-1",
+        "label": "上管冷排端压环",
+        "kind": "socket",
+        "grade": "observed",
+        "detail": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+        "explode": [
+          32,
+          0,
+          12
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          383.51585,
+          51.353,
+          -32.64269
+        ],
+        "size": [
+          16.29999,
+          16.29999,
+          17.185
+        ]
+      },
+      {
+        "id": "rad-port-2",
+        "label": "下管冷排端压环",
+        "kind": "socket",
+        "grade": "observed",
+        "detail": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+        "explode": [
+          32,
+          0,
+          12
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          383.51585,
+          99.353,
+          -32.64269
+        ],
+        "size": [
+          16.29999,
+          16.3,
+          17.185
+        ]
+      },
+      {
+        "id": "fan-1-frame",
+        "label": "A120 GOLD 1 · 铝框与定子",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "explode": [
+          -16,
+          0,
+          33
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          73.01585,
+          75.353,
+          -23.49519
+        ],
+        "size": [
+          120,
+          120,
+          30
+        ]
+      },
+      {
+        "id": "fan-1-rotor",
+        "label": "A120 GOLD 1 · 七叶风轮",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "explode": [
+          -16,
+          0,
+          62
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          73.01714,
+          75.18479,
+          -21.04169
+        ],
+        "size": [
+          112.09738,
+          111.75428,
+          21.327
+        ]
+      },
+      {
+        "id": "fan-1-guard",
+        "label": "A120 GOLD 1 · 六圈钢丝网",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "explode": [
+          -16,
+          0,
+          86
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          73.009,
+          75.353,
+          -5.98141
+        ],
+        "size": [
+          113.4863,
+          113.49315,
+          5.04049
+        ]
+      },
+      {
+        "id": "fan-1-screws",
+        "label": "A120 GOLD 1 · 四枚长螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "explode": [
+          -16,
+          0,
+          118
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          73.01585,
+          75.353,
+          -23.38519
+        ],
+        "size": [
+          112.35999,
+          112.35999,
+          37.18
+        ]
+      },
+      {
+        "id": "fan-2-frame",
+        "label": "A120 GOLD 2 · 铝框与定子",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "explode": [
+          0,
+          0,
+          33
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01585,
+          75.353,
+          -23.49519
+        ],
+        "size": [
+          120,
+          120,
+          30
+        ]
+      },
+      {
+        "id": "fan-2-rotor",
+        "label": "A120 GOLD 2 · 七叶风轮",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "explode": [
+          0,
+          0,
+          62
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.01714,
+          75.18479,
+          -21.04169
+        ],
+        "size": [
+          112.09738,
+          111.75428,
+          21.327
+        ]
+      },
+      {
+        "id": "fan-2-guard",
+        "label": "A120 GOLD 2 · 六圈钢丝网",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "explode": [
+          0,
+          0,
+          86
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          193.009,
+          75.353,
+          -5.98141
+        ],
+        "size": [
+          113.4863,
+          113.49315,
+          5.04049
+        ]
+      },
+      {
+        "id": "fan-2-screws",
+        "label": "A120 GOLD 2 · 四枚长螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "explode": [
+          0,
+          0,
+          118
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          193.01585,
+          75.353,
+          -23.38519
+        ],
+        "size": [
+          112.36,
+          112.35999,
+          37.18
+        ]
+      },
+      {
+        "id": "fan-3-frame",
+        "label": "A120 GOLD 3 · 铝框与定子",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "explode": [
+          16,
+          0,
+          33
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          313.01585,
+          75.353,
+          -23.49519
+        ],
+        "size": [
+          120,
+          120,
+          30
+        ]
+      },
+      {
+        "id": "fan-3-rotor",
+        "label": "A120 GOLD 3 · 七叶风轮",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "explode": [
+          16,
+          0,
+          62
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          313.01714,
+          75.18479,
+          -21.04169
+        ],
+        "size": [
+          112.09738,
+          111.75428,
+          21.327
+        ]
+      },
+      {
+        "id": "fan-3-guard",
+        "label": "A120 GOLD 3 · 六圈钢丝网",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "explode": [
+          16,
+          0,
+          86
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          313.009,
+          75.353,
+          -5.98141
+        ],
+        "size": [
+          113.4863,
+          113.49315,
+          5.04049
+        ]
+      },
+      {
+        "id": "fan-3-screws",
+        "label": "A120 GOLD 3 · 四枚长螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "explode": [
+          16,
+          0,
+          118
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          313.01584,
+          75.353,
+          -23.38519
+        ],
+        "size": [
+          112.35999,
+          112.35999,
+          37.18
+        ]
+      },
+      {
+        "id": "hose-1",
+        "label": "上管 · 400 mm EPDM 编织软管",
+        "kind": "cable",
+        "grade": "verified",
+        "detail": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+        "explode": [
+          22,
+          10,
+          14
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          325.73486,
+          126.05589,
+          20.71961
+        ],
+        "size": [
+          197.01804,
+          161.85422,
+          89.55117
+        ]
+      },
+      {
+        "id": "hose-2",
+        "label": "下管 · 400 mm EPDM 编织软管",
+        "kind": "cable",
+        "grade": "verified",
+        "detail": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+        "explode": [
+          22,
+          -10,
+          14
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          339.2315,
+          161.66223,
+          11.17911
+        ],
+        "size": [
+          224.01132,
+          137.04154,
+          70.47141
+        ]
+      },
+      {
+        "id": "hose-clamp-1",
+        "label": "双管理线夹 1",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+        "explode": [
+          22,
+          0,
+          42
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          292.01585,
+          212.353,
+          40.44981
+        ],
+        "size": [
+          6.63,
+          40.14,
+          17.42
+        ]
+      },
+      {
+        "id": "hose-clamp-2",
+        "label": "双管理线夹 2",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+        "explode": [
+          22,
+          0,
+          48
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          327.01585,
+          212.353,
+          40.44981
+        ],
+        "size": [
+          6.63,
+          40.14,
+          17.42
+        ]
+      },
+      {
+        "id": "fan-1-lead",
+        "label": "A120 GOLD 1 · PWM 串接线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "explode": [
+          -16,
+          19,
+          33
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          60.75835,
+          7.84154,
+          -35.39519
+        ],
+        "size": [
+          113.185,
+          15.68308,
+          12.312
+        ]
+      },
+      {
+        "id": "fan-2-lead",
+        "label": "A120 GOLD 2 · PWM 串接线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "explode": [
+          0,
+          19,
+          33
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          172.85085,
+          7.84154,
+          -35.39519
+        ],
+        "size": [
+          129,
+          15.68308,
+          12.312
+        ]
+      },
+      {
+        "id": "fan-3-lead",
+        "label": "A120 GOLD 3 · PWM 串接线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "explode": [
+          16,
+          19,
+          33
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          292.85085,
+          7.84154,
+          -35.39519
+        ],
+        "size": [
+          129,
+          15.68308,
+          12.312
+        ]
+      },
+      {
+        "id": "pump-harness",
+        "label": "泵头编织线与分叉护套",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按 4-Pin PWM 与 3-Pin ARGB 接口清单重建护套和分线。冷头出线侧、长度、分叉结构为情景展示，原厂将金版泵列为无灯。",
+        "explode": [
+          -17,
+          -21,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          116.62085,
+          241.63516,
+          -21.57019
+        ],
+        "size": [
+          64.07,
+          54.81433,
+          23.94
+        ]
+      },
+      {
+        "id": "pump-pwm",
+        "label": "水泵 4-Pin PWM 母头",
+        "kind": "socket",
+        "grade": "verified",
+        "detail": "原厂列 12 V、3.84 W、4-Pin PWM。使用 2.54 mm 节距四位压接母壳，内部簧片和线材细节参照公件推定。",
+        "explode": [
+          -32,
+          -14,
+          5
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          49.77624,
+          263.353,
+          -30.49519
+        ],
+        "size": [
+          70.22078,
+          5.822,
+          10.8
+        ]
+      },
+      {
+        "id": "pump-argb",
+        "label": "原厂列示的 3-Pin ARGB 端子",
+        "kind": "socket",
+        "grade": "inferred",
+        "detail": "国行与全球规格表均列出三针接口，也将水泵标为无灯。按 2.54 mm 缺位式母头示意，不推断实际灯控功能或芯片。",
+        "explode": [
+          -32,
+          -21,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          58.14368,
+          271.96876,
+          -30.49519
+        ],
+        "size": [
+          53.87566,
+          10.00847,
+          11.56
+        ]
+      },
+      {
+        "id": "vrm-harness",
+        "label": "VRM 风盖 4-Pin PWM 线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "原厂标称 1000 mm 线长、4-Pin PWM。示意余线盘绕于展示台背面，装机按实际机箱重新布线。",
+        "explode": [
+          -17,
+          24,
+          79
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          76.21938,
+          201.71025,
+          -26.51132
+        ],
+        "size": [
+          147.10707,
+          81.76,
+          63.76775
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cooler",
+      "scopeNote": "金款 MLX-D36M-A25TK-R1，前置三把 A120 GOLD，三套磁吸顶盖一次安装一套。金色 VRM 风轮和白字金边厂标按同版资料校正。泵腔截面、铜齿、波纹密度、风轮遮挡区、马达和线束按结构推断。标准 Intel 压臂与铜底保持同心，外壳向侧标偏约 6 mm，偏移量来自图像估算。铜底与冷排分设装机基准，软管姿态及备用扣具需按实物复核。限量铭牌保留分母，序号留空。国行主扇标称 2500 RPM，全球表列 2300 RPM，金款无灯。",
+      "hide": [
+        "mesh-tray",
+        "mesh-core",
+        "mesh-rim",
+        "mesh-logo",
+        "metal-cap",
+        "vrm-duct",
+        "vrm-driver",
+        "vrm-rotor",
+        "vrm-grid",
+        "magnetic-base",
+        "pull-tab",
+        "pump-shell",
+        "pump-pcb",
+        "pump-can",
+        "vrm-harness",
+        "fan-1-frame",
+        "fan-1-rotor",
+        "fan-1-guard",
+        "fan-1-screws",
+        "fan-2-frame",
+        "fan-2-rotor",
+        "fan-2-guard",
+        "fan-2-screws",
+        "fan-3-frame",
+        "fan-3-rotor",
+        "fan-3-guard",
+        "fan-3-screws",
+        "fan-1-lead",
+        "fan-2-lead",
+        "fan-3-lead",
+        "pump-harness",
+        "pump-pwm",
+        "pump-argb",
+        "rad-face",
+        "rad-tank",
+        "rad-port-1",
+        "rad-port-2",
+        "intel-back",
+        "intel-posts"
+      ],
+      "defaultHidden": [
+        "metal-cap",
+        "vrm-duct",
+        "vrm-driver",
+        "vrm-rotor",
+        "vrm-grid",
+        "vrm-harness"
+      ],
+      "port": [
+        1,
+        -0.55,
+        0.52
+      ],
+      "focus": [
+        "mesh-rim",
+        "mesh-core",
+        "mesh-logo",
+        "pump-shell"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "fan-1-rotor",
+      "fan-2-rotor",
+      "fan-3-rotor",
+      "pump-impeller",
+      "vrm-rotor"
+    ],
+    "shafts": {
+      "fan-1-rotor": [
+        73.01585,
+        75.353
+      ],
+      "fan-2-rotor": [
+        193.01585,
+        75.353
+      ],
+      "fan-3-rotor": [
+        313.01585,
+        75.353
+      ],
+      "pump-impeller": [
+        193.01585,
+        212.353
+      ],
+      "vrm-rotor": [
+        186.76585,
+        212.353
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "fan-1-rotor"
+        ],
+        "center": [
+          -152.60265,
+          63.1335,
+          -23.49519
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 2500,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-2-rotor"
+        ],
+        "center": [
+          -32.60265,
+          63.1335,
+          -23.49519
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 2500,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-3-rotor"
+        ],
+        "center": [
+          87.39735,
+          63.1335,
+          -23.49519
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 2500,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "pump-impeller"
+        ],
+        "center": [
+          -32.60265,
+          -73.8665,
+          -24.19519
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 3400,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "vrm-rotor"
+        ],
+        "center": [
+          -38.85265,
+          -73.8665,
+          6.70481
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 4000,
+        "sign": 1,
+        "module": "vrm"
+      }
+    ],
+    "inserts": {
+      "label": "冷头顶盖",
+      "default": "mesh",
+      "options": [
+        {
+          "id": "mesh",
+          "label": "金边网盖",
+          "ids": [
+            "mesh-tray",
+            "mesh-core",
+            "mesh-rim",
+            "mesh-logo"
+          ],
+          "height": 39.026
+        },
+        {
+          "id": "metal",
+          "label": "黑色金属盖",
+          "ids": [
+            "metal-cap"
+          ],
+          "height": 36.44
+        },
+        {
+          "id": "vrm",
+          "label": "VRM 风扇盖",
+          "ids": [
+            "vrm-duct",
+            "vrm-driver",
+            "vrm-rotor",
+            "vrm-grid",
+            "vrm-harness"
+          ],
+          "height": 57.151
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "id": "g360-atmos-ii-pro-gold",
+    "sku": "MLX-D36M-A25TK-R1",
+    "category": "cooler",
+    "rev": "1.0.6",
+    "hash": "v-c5273efb5cd7a5",
+    "areas": [
+      {
+        "id": "coldplate",
+        "part": "coldplate",
+        "label": "车削裸铜接触面",
+        "name": "车削裸铜接触面",
+        "subtitle": "车削裸铜接触面",
+        "title": "车削裸铜接触面",
+        "description": "金款原厂规格与背面图确认裸铜底。圆形凸台外的八个三角槽沉头分布在较低的法兰面上。接触面中心用于装机，直径与厚度是图像估计值。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "base"
+      },
+      {
+        "id": "cold-bolts",
+        "part": "cold-bolts",
+        "label": "铜底八颗三角槽螺钉",
+        "name": "铜底八颗三角槽螺钉",
+        "subtitle": "铜底八颗三角槽螺钉",
+        "title": "铜底八颗三角槽螺钉",
+        "description": "快科技背面结构图能辨识八枚银色三角槽。开口凹入螺帽，螺柱沿冷板法线穿过法兰孔，规格和长度按压紧关系估算。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "microchannels",
+        "part": "microchannels",
+        "label": "微水道铜齿阵列",
+        "name": "微水道铜齿阵列",
+        "subtitle": "微水道铜齿阵列",
+        "title": "微水道铜齿阵列",
+        "description": "按中央进水、两侧回流的细密水道表达铜底换热区。齿距、齿数和高度均为结构示意，原厂金版资料未给出切片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "spreader"
+      },
+      {
+        "id": "gasket",
+        "part": "gasket",
+        "label": "双腔密封与抑振垫",
+        "name": "双腔密封与抑振垫",
+        "subtitle": "双腔密封与抑振垫",
+        "title": "双腔密封与抑振垫",
+        "description": "G9B V2 透明结构图标出密封减振层。内外圈分别围住微水道和引流腔，胶料剖面依装配推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "guard"
+      },
+      {
+        "id": "jet",
+        "part": "jet",
+        "label": "中央配水板与两侧回流口",
+        "name": "中央配水板与两侧回流口",
+        "subtitle": "中央配水板与两侧回流口",
+        "title": "中央配水板与两侧回流口",
+        "description": "依据铜齿与 G9B V2 双腔原理设置中央横缝和对称回流窗。朝向、截面和压降未经厂家拆解验证。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "spreader"
+      },
+      {
+        "id": "dual-chamber",
+        "part": "dual-chamber",
+        "label": "G9B V2 双腔分流体",
+        "name": "G9B V2 双腔分流体",
+        "subtitle": "G9B V2 双腔分流体",
+        "title": "G9B V2 双腔分流体",
+        "description": "原厂剖面图确认双腔水路及减振密封。中央泵腔和环形回路分开建模，进回水隔片与弧形通道是工程示意，颜色不代表液体温度。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "pump-impeller",
+        "part": "pump-impeller",
+        "label": "G9B V2 泵叶轮与磁杯",
+        "name": "G9B V2 泵叶轮与磁杯",
+        "subtitle": "G9B V2 泵叶轮与磁杯",
+        "title": "G9B V2 泵叶轮与磁杯",
+        "description": "原厂爆炸图可见泵轮和中心轴，标称 3400 ± 300 RPM。弧形叶片数量、磁杯剖面和旋转方向按离心泵示意。进水口朝向铜底，机壳侧的配水环按固定导流盖推定，不用于水力计算。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rotor"
+      },
+      {
+        "id": "pump-spindle",
+        "part": "pump-spindle",
+        "label": "泵主轴、止推片与耐磨轴套",
+        "name": "泵主轴、止推片与耐磨轴套",
+        "subtitle": "泵主轴、止推片与耐磨轴套",
+        "title": "泵主轴、止推片与耐磨轴套",
+        "description": "中心轴见原厂双腔示意图。按湿转子结构推定轴套、止推垫片与中心止挡，不指定轴材供应商。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "pump-can",
+        "part": "pump-can",
+        "label": "泵腔隔离套与减振圈",
+        "name": "泵腔隔离套与减振圈",
+        "subtitle": "泵腔隔离套与减振圈",
+        "title": "泵腔隔离套与减振圈",
+        "description": "参照原厂 G9B V2 水路分层位置，将湿侧磁杯与干侧线圈隔开。隔离壁的厚度、密封截面为推测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "pump-stator",
+        "part": "pump-stator",
+        "label": "泵定子叠片及漆包线",
+        "name": "泵定子叠片及漆包线",
+        "subtitle": "泵定子叠片及漆包线",
+        "title": "泵定子叠片及漆包线",
+        "description": "金款公开剖面有环列绕组。按可见铜色间隔构成多齿环形定子，槽数、匝数及磁路未见同版拆解。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "pump-pcb",
+        "part": "pump-pcb",
+        "label": "泵驱动环板与滤波器件",
+        "name": "泵驱动环板与滤波器件",
+        "subtitle": "泵驱动环板与滤波器件",
+        "title": "泵驱动环板与滤波器件",
+        "description": "依 12 V PWM 驱动要求设置环形阻焊板、控制封装、贴片阻容与焊点。无可辨芯片实拍，器件位号与批次留空。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "pump-base",
+        "part": "pump-base",
+        "label": "玻纤泵座与侧向接管孔",
+        "name": "玻纤泵座与侧向接管孔",
+        "subtitle": "玻纤泵座与侧向接管孔",
+        "title": "玻纤泵座与侧向接管孔",
+        "description": "八个铜底螺孔对准下壳，正面六边上盖与圆形下盖分开。侧面两处开口接回转弯头。内台阶、偏心过渡壁和支撑筋按装配关系推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "pump-shell",
+        "part": "pump-shell",
+        "label": "圆角六边形水泵外壳",
+        "name": "圆角六边形水泵外壳",
+        "subtitle": "圆角六边形水泵外壳",
+        "title": "圆角六边形水泵外壳",
+        "description": "同版泵壳采用玻纤增强复合材料。依据同款装机图和同系列手册，六边外壳向侧标方向偏约 6 mm，接头切口、下缘槽和磁吸座一并定位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "magnetic-base",
+        "part": "magnetic-base",
+        "label": "Flex-Kit 磁吸座",
+        "name": "Flex-Kit 磁吸座",
+        "subtitle": "Flex-Kit 磁吸座",
+        "title": "Flex-Kit 磁吸座",
+        "description": "三款顶盖共用一处定位台。四组磁吸接点和定位柱的精确位置未公开，按爆炸图上的孔位近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "pull-tab",
+        "part": "pull-tab",
+        "label": "ATMOS II 侧标",
+        "name": "ATMOS II 侧标",
+        "subtitle": "ATMOS II 侧标",
+        "title": "ATMOS II 侧标",
+        "description": "金款官图左侧标记沿短边纵向排布。字样按实拍重排，织物厚度和包边参考侧视。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "pump-port-1",
+        "part": "pump-port-1",
+        "label": "上侧旋转弯头与止口",
+        "name": "上侧旋转弯头与止口",
+        "subtitle": "上侧旋转弯头与止口",
+        "title": "上侧旋转弯头与止口",
+        "description": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "pump-collar-1",
+        "part": "pump-collar-1",
+        "label": "上管冷头端压环",
+        "name": "上管冷头端压环",
+        "subtitle": "上管冷头端压环",
+        "title": "上管冷头端压环",
+        "description": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "pump-port-2",
+        "part": "pump-port-2",
+        "label": "下侧旋转弯头与止口",
+        "name": "下侧旋转弯头与止口",
+        "subtitle": "下侧旋转弯头与止口",
+        "title": "下侧旋转弯头与止口",
+        "description": "参考金款右侧接头与 AKIBA 实装。径向接管通过环形密封转为轴向出管。实物的旋转阻力、止挡和内径未测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "pump-collar-2",
+        "part": "pump-collar-2",
+        "label": "下管冷头端压环",
+        "name": "下管冷头端压环",
+        "subtitle": "下管冷头端压环",
+        "title": "下管冷头端压环",
+        "description": "黑色套筒在编织层和转角管之间压紧，端部带细小滚压台阶。安装时软管的自由段从此口起算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "mesh-tray",
+        "part": "mesh-tray",
+        "label": "金边网盖 · 黑色磁吸托盘",
+        "name": "金边网盖 · 黑色磁吸托盘",
+        "subtitle": "金边网盖 · 黑色磁吸托盘",
+        "title": "金边网盖 · 黑色磁吸托盘",
+        "description": "爆炸图中泵身上方的独立六边形基座承托三维金属网。底部槽位与磁吸件形状依据同系列压配方式建模。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "mesh-core",
+        "part": "mesh-core",
+        "label": "3D Mesh 多孔金属网芯",
+        "name": "3D Mesh 多孔金属网芯",
+        "subtitle": "3D Mesh 多孔金属网芯",
+        "title": "3D Mesh 多孔金属网芯",
+        "description": "按冷头实拍的随机孔隙和厂家分层图构造两层错开的金属骨架。几何细丝在不同深度交错，孔径、孔密度与连接方式为观察估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "mesh-rim",
+        "part": "mesh-rim",
+        "label": "亮切金色围框与横向饰牌",
+        "name": "亮切金色围框与横向饰牌",
+        "subtitle": "亮切金色围框与横向饰牌",
+        "title": "亮切金色围框与横向饰牌",
+        "description": "原厂资料指定镜面金边。围框由外台阶、反光斜面和内侧压边组成，横向小牌从左边伸到网面上。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "trim"
+      },
+      {
+        "id": "mesh-logo",
+        "part": "mesh-logo",
+        "label": "金色饰牌 · Make It Yours",
+        "name": "金色饰牌 · Make It Yours",
+        "subtitle": "金色饰牌 · Make It Yours",
+        "title": "金色饰牌 · Make It Yours",
+        "description": "金版宣传图与装机实拍均可辨识酷冷至尊轮廓标和 Make It Yours。采用品牌原始矢量轮廓与 TrueType 字层重排。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "metal-cap",
+        "part": "metal-cap",
+        "label": "Flex-Kit 黑色金属质感盖",
+        "name": "Flex-Kit 黑色金属质感盖",
+        "subtitle": "Flex-Kit 黑色金属质感盖",
+        "title": "Flex-Kit 黑色金属质感盖",
+        "description": "第二套磁吸盖采用连续暗色金属面，中央为金色厂标。采用细拉丝、窄亮切边与下层卡边。实际面漆粗糙度按图估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "vrm-duct",
+        "part": "vrm-duct",
+        "label": "Flex-Kit 六向出风罩",
+        "name": "Flex-Kit 六向出风罩",
+        "subtitle": "Flex-Kit 六向出风罩",
+        "title": "Flex-Kit 六向出风罩",
+        "description": "原厂黑色 VRM 风扇盖为 85 × 78.5 × 25.5 mm。正面吸风，六面窄槽向主板周边供电散热片送风。槽宽按照片估算。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "vrm-driver",
+        "part": "vrm-driver",
+        "label": "辅助扇电机与动态回油轴承",
+        "name": "辅助扇电机与动态回油轴承",
+        "subtitle": "辅助扇电机与动态回油轴承",
+        "title": "辅助扇电机与动态回油轴承",
+        "description": "原厂列出 Dynamic-Loop 轴承。直流驱动小板、铜绕组、轴承套和回油槽按薄型风扇布置，槽数与内径未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "vrm-rotor",
+        "part": "vrm-rotor",
+        "label": "金色 VRM 辅助风轮",
+        "name": "金色 VRM 辅助风轮",
+        "subtitle": "金色 VRM 辅助风轮",
+        "title": "金色 VRM 辅助风轮",
+        "description": "金版图片可见菱格内的金色弧面及轮毂金边。原厂额定 690–4000 RPM ±10%，最大 9.3 CFM、2.8 mmH₂O。未找到同版拆网正片，翼数、翼型、转向和遮挡区域为推断。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "vrm-grid",
+        "part": "vrm-grid",
+        "label": "菱格护罩与白字金线徽标",
+        "name": "菱格护罩与白字金线徽标",
+        "subtitle": "菱格护罩与白字金线徽标",
+        "title": "菱格护罩与白字金线徽标",
+        "description": "正面灰色菱格由三向棱条构成，抬高于深灰外罩。中心牌为深底、白字、金色外线，固定在护网。金色风轮由下方开口可见。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "intel-bars",
+        "part": "intel-bars",
+        "label": "预装双侧压臂",
+        "name": "预装双侧压臂",
+        "subtitle": "预装双侧压臂",
+        "title": "预装双侧压臂",
+        "description": "泵体上下两片压臂伸至 78 mm 安装孔，四角由十字滚花螺母固定。参照金款实装与同泵平台套件，折弯宽度为估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "intel-back",
+        "part": "intel-back",
+        "label": "Intel 绝缘背板与滑槽",
+        "name": "Intel 绝缘背板与滑槽",
+        "subtitle": "Intel 绝缘背板与滑槽",
+        "title": "Intel 绝缘背板与滑槽",
+        "description": "同款实机器背可见 X 形轮廓与矩形中窗。以 Z890I、225F 装机基准设置 78 mm 孔距。贴片区和厚度按同系安装图推断。前后绝缘环近等径，板背半径 3.49 mm 仅为试装值。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "intel-posts",
+        "part": "intel-posts",
+        "label": "四角铜柱与隔离环",
+        "name": "四角铜柱与隔离环",
+        "subtitle": "四角铜柱与隔离环",
+        "title": "四角铜柱与隔离环",
+        "description": "按同泵系列 Intel 套件的 K 柱与板后螺栓示意，四个通孔相距 78 mm。限当前试装板厚 1.8 mm，其他主板按实物调整。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "intel-nuts",
+        "part": "intel-nuts",
+        "label": "十字槽滚花螺母",
+        "name": "十字槽滚花螺母",
+        "subtitle": "十字槽滚花螺母",
+        "title": "十字槽滚花螺母",
+        "description": "实拍能看清压臂四角的滚花和十字槽。图示十字交替锁紧，螺距与长度按预装件外形推定，未将其标成标准螺纹。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "amd-offset",
+        "part": "amd-offset",
+        "label": "AMD 偏移扣具 · 备件",
+        "name": "AMD 偏移扣具 · 备件",
+        "subtitle": "AMD 偏移扣具 · 备件",
+        "title": "AMD 偏移扣具 · 备件",
+        "description": "AM4/AM5 双横梁的长槽用于偏移冷板覆盖发热点，配合原主板背板。依据金款反面图和同系列说明独立陈列，孔位与偏移行程待实测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "intel-offset",
+        "part": "intel-offset",
+        "label": "LGA1851 偏移压片 · 备件",
+        "name": "LGA1851 偏移压片 · 备件",
+        "subtitle": "LGA1851 偏移压片 · 备件",
+        "title": "LGA1851 偏移压片 · 备件",
+        "description": "原厂说明包含双平台偏移件。依同系 Pro ARGB 套件 B 的换装图建模，偏移量未核定，未用于当前居中试装。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "rad-side",
+        "part": "rad-side",
+        "label": "铝制冷排侧框",
+        "name": "铝制冷排侧框",
+        "subtitle": "铝制冷排侧框",
+        "title": "铝制冷排侧框",
+        "description": "原厂排体尺寸 394 × 119.2 × 27 mm。两条长边和上下翻边为分体几何，留出整面散热孔。约 360 mm 直段连接两端水室。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "rad-rear",
+        "part": "rad-rear",
+        "label": "冷排背面安装翻边",
+        "name": "冷排背面安装翻边",
+        "subtitle": "冷排背面安装翻边",
+        "title": "冷排背面安装翻边",
+        "description": "12 处贯通孔朝机箱安装面。每组四孔距 105 mm，相邻组中心距 120 mm。直径和折弯宽度按照片估计。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "rad-face",
+        "part": "rad-face",
+        "label": "冷排风扇侧折边",
+        "name": "冷排风扇侧折边",
+        "subtitle": "冷排风扇侧折边",
+        "title": "冷排风扇侧折边",
+        "description": "原厂金款爆炸图可见风扇侧分段加宽孔耳和折边。两面螺孔同轴，保留螺钉末端避让。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "rad-return",
+        "part": "rad-return",
+        "label": "左端回流水室",
+        "name": "左端回流水室",
+        "subtitle": "左端回流水室",
+        "title": "左端回流水室",
+        "description": "无软管侧焊接封头在扁管末端形成回转水室。侧面保留压边与凹入暗槽，内部集流空间按结构推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rad-tank",
+        "part": "rad-tank",
+        "label": "右端双口水室",
+        "name": "右端双口水室",
+        "subtitle": "右端双口水室",
+        "title": "右端双口水室",
+        "description": "冷排正面可见双压环和扁平端室。两处穿孔与软管对准，内部分隔与接头插入长度按双程水路推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "rad-divider",
+        "part": "rad-divider",
+        "label": "进回液隔板",
+        "name": "进回液隔板",
+        "subtitle": "进回液隔板",
+        "title": "进回液隔板",
+        "description": "两只接头位于同一端。按去程六道和回程六道布置分隔，不代表实际流道或排液顺序。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "spreader"
+      },
+      {
+        "id": "rad-flat",
+        "part": "rad-flat",
+        "label": "铝制扁水管组",
+        "name": "铝制扁水管组",
+        "subtitle": "铝制扁水管组",
+        "title": "铝制扁水管组",
+        "description": "金款官方爆炸图可见横向扁管。按可辨间隔重建 12 道中空扁管与一条纵向肋，接入左右水室。微通道数量、扁管截面和间距为估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "spreader"
+      },
+      {
+        "id": "rad-fins-1",
+        "part": "rad-fins-1",
+        "label": "下部波纹鳍片",
+        "name": "下部波纹鳍片",
+        "subtitle": "下部波纹鳍片",
+        "title": "下部波纹鳍片",
+        "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "spreader"
+      },
+      {
+        "id": "rad-fins-2",
+        "part": "rad-fins-2",
+        "label": "中部波纹鳍片",
+        "name": "中部波纹鳍片",
+        "subtitle": "中部波纹鳍片",
+        "title": "中部波纹鳍片",
+        "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "spreader"
+      },
+      {
+        "id": "rad-fins-3",
+        "part": "rad-fins-3",
+        "label": "上部波纹鳍片",
+        "name": "上部波纹鳍片",
+        "subtitle": "上部波纹鳍片",
+        "title": "上部波纹鳍片",
+        "description": "铝制波纹带填充相邻扁水管之间的通风间隔。每折具前后宽度、圆钝折返和箔材厚度。密度约 20 折/英寸为结构估计，未复现不可辨细百叶。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "spreader"
+      },
+      {
+        "id": "rad-badge",
+        "part": "rad-badge",
+        "label": "金色限量铭牌",
+        "name": "金色限量铭牌",
+        "subtitle": "金色限量铭牌",
+        "title": "金色限量铭牌",
+        "description": "原厂主图铭牌样机采用 0000/1999。保留可证的 /1999 和 LIMITED EDITION，个人序号留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "rad-port-1",
+        "part": "rad-port-1",
+        "label": "上管冷排端压环",
+        "name": "上管冷排端压环",
+        "subtitle": "上管冷排端压环",
+        "title": "上管冷排端压环",
+        "description": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "rad-port-2",
+        "part": "rad-port-2",
+        "label": "下管冷排端压环",
+        "name": "下管冷排端压环",
+        "subtitle": "下管冷排端压环",
+        "title": "下管冷排端压环",
+        "description": "编织软管进入右端水室，接管穿过端室顶面。压套长度及进出流向依据装机路线推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "fan-1-frame",
+        "part": "fan-1-frame",
+        "label": "A120 GOLD 1 · 铝框与定子",
+        "name": "A120 GOLD 1 · 铝框与定子",
+        "subtitle": "A120 GOLD 1 · 铝框与定子",
+        "title": "A120 GOLD 1 · 铝框与定子",
+        "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-1-rotor",
+        "part": "fan-1-rotor",
+        "label": "A120 GOLD 1 · 七叶风轮",
+        "name": "A120 GOLD 1 · 七叶风轮",
+        "subtitle": "A120 GOLD 1 · 七叶风轮",
+        "title": "A120 GOLD 1 · 七叶风轮",
+        "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-1-guard",
+        "part": "fan-1-guard",
+        "label": "A120 GOLD 1 · 六圈钢丝网",
+        "name": "A120 GOLD 1 · 六圈钢丝网",
+        "subtitle": "A120 GOLD 1 · 六圈钢丝网",
+        "title": "A120 GOLD 1 · 六圈钢丝网",
+        "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "fan-1-screws",
+        "part": "fan-1-screws",
+        "label": "A120 GOLD 1 · 四枚长螺钉",
+        "name": "A120 GOLD 1 · 四枚长螺钉",
+        "subtitle": "A120 GOLD 1 · 四枚长螺钉",
+        "title": "A120 GOLD 1 · 四枚长螺钉",
+        "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "fan-2-frame",
+        "part": "fan-2-frame",
+        "label": "A120 GOLD 2 · 铝框与定子",
+        "name": "A120 GOLD 2 · 铝框与定子",
+        "subtitle": "A120 GOLD 2 · 铝框与定子",
+        "title": "A120 GOLD 2 · 铝框与定子",
+        "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-2-rotor",
+        "part": "fan-2-rotor",
+        "label": "A120 GOLD 2 · 七叶风轮",
+        "name": "A120 GOLD 2 · 七叶风轮",
+        "subtitle": "A120 GOLD 2 · 七叶风轮",
+        "title": "A120 GOLD 2 · 七叶风轮",
+        "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-2-guard",
+        "part": "fan-2-guard",
+        "label": "A120 GOLD 2 · 六圈钢丝网",
+        "name": "A120 GOLD 2 · 六圈钢丝网",
+        "subtitle": "A120 GOLD 2 · 六圈钢丝网",
+        "title": "A120 GOLD 2 · 六圈钢丝网",
+        "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "fan-2-screws",
+        "part": "fan-2-screws",
+        "label": "A120 GOLD 2 · 四枚长螺钉",
+        "name": "A120 GOLD 2 · 四枚长螺钉",
+        "subtitle": "A120 GOLD 2 · 四枚长螺钉",
+        "title": "A120 GOLD 2 · 四枚长螺钉",
+        "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "fan-3-frame",
+        "part": "fan-3-frame",
+        "label": "A120 GOLD 3 · 铝框与定子",
+        "name": "A120 GOLD 3 · 铝框与定子",
+        "subtitle": "A120 GOLD 3 · 铝框与定子",
+        "title": "A120 GOLD 3 · 铝框与定子",
+        "description": "原装 120 × 120 × 30 mm 全铝金扇。背面五支臂贴向冷排，保留防振垫、后部铭牌、双滚珠、绕组与驱动板。电机内构沿用同型号公共件的推测结构。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-3-rotor",
+        "part": "fan-3-rotor",
+        "label": "A120 GOLD 3 · 七叶风轮",
+        "name": "A120 GOLD 3 · 七叶风轮",
+        "subtitle": "A120 GOLD 3 · 七叶风轮",
+        "title": "A120 GOLD 3 · 七叶风轮",
+        "description": "全铝七叶，按同版正投影重建翼面。国行最高 2500 RPM，国际规格表为 2300 RPM。转速和旋向仅供动画演示。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-3-guard",
+        "part": "fan-3-guard",
+        "label": "A120 GOLD 3 · 六圈钢丝网",
+        "name": "A120 GOLD 3 · 六圈钢丝网",
+        "subtitle": "A120 GOLD 3 · 六圈钢丝网",
+        "title": "A120 GOLD 3 · 六圈钢丝网",
+        "description": "钢丝罩固定在框体四角，六圈同心护网与转轴同心。护网高出机框约 5 mm，不能忽略这部分占用。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "fan-3-screws",
+        "part": "fan-3-screws",
+        "label": "A120 GOLD 3 · 四枚长螺钉",
+        "name": "A120 GOLD 3 · 四枚长螺钉",
+        "subtitle": "A120 GOLD 3 · 四枚长螺钉",
+        "title": "A120 GOLD 3 · 四枚长螺钉",
+        "description": "实拍显示十字帽压住网罩。螺杆穿过角垫和框体进入排侧孔耳，直径及牙距未标注，按安装间隙推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "hose-1",
+        "part": "hose-1",
+        "label": "上管 · 400 mm EPDM 编织软管",
+        "name": "上管 · 400 mm EPDM 编织软管",
+        "subtitle": "上管 · 400 mm EPDM 编织软管",
+        "title": "上管 · 400 mm EPDM 编织软管",
+        "description": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "hose-2",
+        "part": "hose-2",
+        "label": "下管 · 400 mm EPDM 编织软管",
+        "name": "下管 · 400 mm EPDM 编织软管",
+        "subtitle": "下管 · 400 mm EPDM 编织软管",
+        "title": "下管 · 400 mm EPDM 编织软管",
+        "description": "原厂长度 400 mm，外层黑色交错编织。展示姿态以两端压套口为基准拟合，软管外径、最小弯曲半径及安装后的余量待实测。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "hose-clamp-1",
+        "part": "hose-clamp-1",
+        "label": "双管理线夹 1",
+        "name": "双管理线夹 1",
+        "subtitle": "双管理线夹 1",
+        "title": "双管理线夹 1",
+        "description": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "hose-clamp-2",
+        "part": "hose-clamp-2",
+        "label": "双管理线夹 2",
+        "name": "双管理线夹 2",
+        "subtitle": "双管理线夹 2",
+        "title": "双管理线夹 2",
+        "description": "金款随附两枚黑色夹扣。两处弧槽固定编织管，中间留有理线长孔。沿直管段布置，夹口厚度和位置按图推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "fan-1-lead",
+        "part": "fan-1-lead",
+        "label": "A120 GOLD 1 · PWM 串接线",
+        "name": "A120 GOLD 1 · PWM 串接线",
+        "subtitle": "A120 GOLD 1 · PWM 串接线",
+        "title": "A120 GOLD 1 · PWM 串接线",
+        "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-2-lead",
+        "part": "fan-2-lead",
+        "label": "A120 GOLD 2 · PWM 串接线",
+        "name": "A120 GOLD 2 · PWM 串接线",
+        "subtitle": "A120 GOLD 2 · PWM 串接线",
+        "title": "A120 GOLD 2 · PWM 串接线",
+        "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-3-lead",
+        "part": "fan-3-lead",
+        "label": "A120 GOLD 3 · PWM 串接线",
+        "name": "A120 GOLD 3 · PWM 串接线",
+        "subtitle": "A120 GOLD 3 · PWM 串接线",
+        "title": "A120 GOLD 3 · PWM 串接线",
+        "description": "按同型号公母串接线束与上缘出线槽走线。各扇通过四针 PWM 连接，接头组合、测速脚与线长依据同系列实拍推定，实际请按包装核对。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "pump-harness",
+        "part": "pump-harness",
+        "label": "泵头编织线与分叉护套",
+        "name": "泵头编织线与分叉护套",
+        "subtitle": "泵头编织线与分叉护套",
+        "title": "泵头编织线与分叉护套",
+        "description": "按 4-Pin PWM 与 3-Pin ARGB 接口清单重建护套和分线。冷头出线侧、长度、分叉结构为情景展示，原厂将金版泵列为无灯。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "pump-pwm",
+        "part": "pump-pwm",
+        "label": "水泵 4-Pin PWM 母头",
+        "name": "水泵 4-Pin PWM 母头",
+        "subtitle": "水泵 4-Pin PWM 母头",
+        "title": "水泵 4-Pin PWM 母头",
+        "description": "原厂列 12 V、3.84 W、4-Pin PWM。使用 2.54 mm 节距四位压接母壳，内部簧片和线材细节参照公件推定。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "pump-argb",
+        "part": "pump-argb",
+        "label": "原厂列示的 3-Pin ARGB 端子",
+        "name": "原厂列示的 3-Pin ARGB 端子",
+        "subtitle": "原厂列示的 3-Pin ARGB 端子",
+        "title": "原厂列示的 3-Pin ARGB 端子",
+        "description": "国行与全球规格表均列出三针接口，也将水泵标为无灯。按 2.54 mm 缺位式母头示意，不推断实际灯控功能或芯片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "socket"
+      },
+      {
+        "id": "vrm-harness",
+        "part": "vrm-harness",
+        "label": "VRM 风盖 4-Pin PWM 线",
+        "name": "VRM 风盖 4-Pin PWM 线",
+        "subtitle": "VRM 风盖 4-Pin PWM 线",
+        "title": "VRM 风盖 4-Pin PWM 线",
+        "description": "原厂标称 1000 mm 线长、4-Pin PWM。示意余线盘绕于展示台背面，装机按实际机箱重新布线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      }
+    ],
+    "scope": "金款 MLX-D36M-A25TK-R1，前置三把 A120 GOLD，三套磁吸顶盖一次安装一套。金色 VRM 风轮和白字金边厂标按同版资料校正。泵腔截面、铜齿、波纹密度、风轮遮挡区、马达和线束按结构推断。标准 Intel 压臂与铜底保持同心，外壳向侧标偏约 6 mm，偏移量来自图像估算。铜底与冷排分设装机基准，软管姿态及备用扣具需按实物复核。限量铭牌保留分母，序号留空。国行主扇标称 2500 RPM，全球表列 2300 RPM，金款无灯。",
+    "width": 451.237,
+    "height": 276.973,
+    "depth": 130.99,
+    "missing": [],
+    "dies": []
+  }
+}
