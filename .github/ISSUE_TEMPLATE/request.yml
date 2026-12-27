@@ -1,55 +1,42 @@
-name: 提交模型需求
-description: 单个硬件、整机方案或相关视频需求，由维护者评估排期。
+name: Request hardware · 提交模型需求
+description: Propose a single part or a complete build. 申请单件模型或整机方案。
 title: "[Request] "
 body:
   - type: markdown
     attributes:
-      value: "内容公开。请去掉真实联系方式、本机路径、账号、设备序列号和无权公开的附件。"
+      value: |
+        English and Chinese are welcome. This issue is public. Remove personal details, serial numbers, local paths and material you cannot share.
+        可用中文或英文填写。内容公开，请去掉个人信息、设备序列号、本机路径和无权公开的附件。
+
+        Maintainers review requests individually. No payment or delivery guarantee is involved. 维护者会评估排期，提交无需付费，也不承诺交付。
   - type: dropdown
     id: field-1
     attributes:
-      label: "范围"
-      description: "选择主要交付内容。"
+      label: "Scope · 范围"
+      description: "Choose one. 选择主要交付内容。"
       options:
-        - "单件模型"
-        - "整机装配"
+        - "One component · 单件模型"
+        - "Complete build · 整机装配"
     validations:
       required: true
   - type: textarea
     id: field-2
     attributes:
-      label: "目标型号与修订"
-      description: "写明品牌、完整型号、SKU、配色。整机请附清单、安装方向与复现重点。"
+      label: "Hardware and revision · 目标型号与修订"
+      description: "Brand, full SKU and finish. For a build, list parts and orientations. 提供品牌、完整型号、修订、配色。整机请附清单与安装方向。"
     validations:
       required: true
   - type: textarea
     id: field-3
     attributes:
-      label: "参考资料"
-      description: "厂家产品页、说明书或公开视频时间点。"
+      label: "References · 参考资料"
+      description: "Link a product page, manual or a timestamp in a public build video. 提供产品页、手册或公开视频时间点。"
     validations:
       required: false
-  - type: dropdown
+  - type: textarea
     id: field-4
     attributes:
-      label: "视频需求"
-      description: "是否也希望制作公开演示？"
-      options:
-        - "仅图鉴与装机"
-        - "希望制作视频"
-    validations:
-      required: true
-  - type: textarea
-    id: field-5
-    attributes:
-      label: "希望展示的细节"
-      description: "例如拆装过程、背线、换扇或盘位兼容。"
+      label: "What should we check? · 希望展示的细节"
+      description: "For example, a fan swap, rear cable routing or drive bay clearance. 例如换扇、背线或盘位兼容。"
     validations:
       required: false
-  - type: checkboxes
-    id: rights
-    attributes:
-      label: 公开资料和授权
-      options:
-        - label: "我了解这是公开需求，不构成付费订单或交付承诺。"
-          required: true

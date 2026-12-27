@@ -1,16 +1,16 @@
 # PartScope Models
 
-[![CI](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml) · [在线硬件图鉴](https://partscope-app.pages.dev/) · [模型目录](https://partscope-models.pages.dev/) · [下载独立模型包](https://github.com/PartScope/PartScope-Models/releases) · [程序源码](https://github.com/PartScope/PartScope)
+[![CI](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml) · [在线硬件图鉴](https://partscope.madtom.us/) · [模型目录](https://partscope-models.madtom.us/) · [下载独立模型包](https://github.com/PartScope/PartScope-Models/releases) · [程序源码](https://github.com/PartScope/PartScope)
 
-这里保存 PartScope 的公开模型、装配参数、来源、署名及构建工具。可直接在线查看 [G360](https://partscope-app.pages.dev/#g360-atmos-ii-pro-gold)、[NH-C14S](https://partscope-app.pages.dev/#nh-c14s) 和 [EVOLV X2 MATRIX](https://partscope-app.pages.dev/#phanteks-evolv-x2-matrix)，或进入[装机台](https://partscope-app.pages.dev/#build)。
+这里保存 PartScope 的公开模型、装配参数、来源、署名及构建工具。可直接在线查看 [G360](https://partscope.madtom.us/#g360-atmos-ii-pro-gold)、[NH-C14S](https://partscope.madtom.us/#nh-c14s) 和 [EVOLV X2 MATRIX](https://partscope.madtom.us/#phanteks-evolv-x2-matrix)，或进入[装机台](https://partscope.madtom.us/#build)。
 
 ## 如何使用
 
 | 目标 | 入口 |
 | --- | --- |
-| 在线看模型 | 程序从 [catalog.json](https://partscope-models.pages.dev/catalog.json) 读取目录，用到时下载对应几何。浏览过的模型可离线复用 |
+| 在线看模型 | 程序从 [catalog.json](https://partscope-models.madtom.us/catalog.json) 读取目录，用到时下载对应几何。浏览过的模型可离线复用 |
 | 在本机导入 | 从 [Releases](https://github.com/PartScope/PartScope-Models/releases) 下载任意 `.psmodel`，核对 `SHA256SUMS` 后拖入本机程序的「模型包」 |
-| 提需求 | [做单件或整机](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml) · [带模型合作投稿](https://github.com/PartScope/PartScope-Models/issues/new?template=video.yml) |
+| 提需求 | [做单件或整机](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml) |
 | 纠错和共建 | [报告差异](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml) · [贡献指南](CONTRIBUTING.md) · [建模技能](.agents/skills/partscope-modeling/SKILL.md) |
 
 ## 编辑单件
