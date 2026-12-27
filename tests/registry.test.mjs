@@ -89,7 +89,7 @@ test('registry lists only reachable, content-addressed resources and can be deco
     assert.equal(entry.version, products[i]._bundle.version)
     assert.ok(entry.resources.includes(entry.cover))
     assert.ok(entry.resources.includes(entry.credits))
-    assert.ok(page.includes('href="https://partscope-app.pages.dev/#' + entry.id + '"'))
+    assert.ok(page.includes('href="https://partscope.madtom.us/#' + entry.id + '"'))
     assert.ok(page.includes('href="#' + entry.category + '"'))
     assert.ok(page.includes('/tree/main/models/' + entry.category + '/' + entry.id + '"'))
     assert.ok(page.includes('href="' + entry.credits + '"'))

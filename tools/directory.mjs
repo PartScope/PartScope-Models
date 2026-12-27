@@ -17,7 +17,7 @@ const names = {
   aic: '扩展卡',
 }
 const repo = 'https://github.com/PartScope/PartScope-Models'
-const portal = 'https://partscope-app.pages.dev/'
+const portal = 'https://partscope.madtom.us/'
 const esc = (value) =>
   String(value)
     .replaceAll('&', '&amp;')
@@ -65,7 +65,7 @@ export function directory(entries, target) {
 <div class="links"><a href="./catalog.json">目录 JSON</a><a href="${repo}/blob/main/CONTRIBUTING.md">贡献指南</a><a class="download" href="${repo}/releases">下载模型包 ↓</a></div></div>
 <nav aria-label="硬件分类">${nav}</nav>
 ${sections}
-<div class="bottom"><a href="${repo}/issues/new?template=request.yml">提交模型需求</a><a href="${repo}/issues/new?template=video.yml">合作投稿</a><a href="${repo}/blob/main/NOTICE.md">许可与署名</a><a href="https://github.com/PartScope/PartScope">程序源码</a></div>
+<div class="bottom"><a href="${repo}/issues/new?template=request.yml">提交模型需求</a><a href="${repo}/issues/new?template=model-fix.yml">反馈模型问题</a><a href="${repo}/blob/main/NOTICE.md">许可与署名</a><a href="https://github.com/PartScope/PartScope">程序源码</a></div>
 </main></body></html>`,
   )
 }
