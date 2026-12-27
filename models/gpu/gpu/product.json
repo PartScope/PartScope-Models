@@ -1,0 +1,536 @@
+{
+  "id": "gpu",
+  "gpuModel": "RTX 5080",
+  "bus": "256 bit",
+  "memoryCode": "K4VAF325ZC-SC32",
+  "cooling": "四风扇风冷",
+  "name": "ROG ASTRAL RTX 5080 OC",
+  "brand": "ASUS",
+  "cn": "华硕",
+  "type": 2,
+  "sku": "ROG-ASTRAL-RTX5080-O16G-GAMING",
+  "url": "https://rog.asus.com.cn/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/spec/",
+  "parts": [
+    [
+      "轴流风扇",
+      "正面三风扇",
+      "每个叶轮有七片扭转叶片和一圈叶尖环。中间轮与两侧反向旋转，慢转可观察旋向。"
+    ],
+    [
+      "散热鳍片",
+      "两档间距 · 八根热管",
+      "单风扇段约 1.8 mm，尾部双风扇段约 1.4 mm。热管穿过独立鳍片，弯折路径按两端结构推定。"
+    ],
+    [
+      "PCIe 接口",
+      "PCIe 5.0 ×16",
+      "CEM 5.0 · 32 GT/s。每面 11 + 71 个触点，节距 1.00 mm。信号指接触区 3.00 × 0.60 mm，检测指等长。独立建模防呆槽、导入斜面与接地过孔。 卡边与加固耳按照片校准。"
+    ],
+    [
+      "GPU 核心",
+      "GB203-400-A1",
+      "按夜神实拍定位 144 处封装贴片，保留双排错位与空位。四角垫独立，背面焊球分布未知。"
+    ],
+    [
+      "GDDR7 显存",
+      "三星 K4VAF325ZC-SC32",
+      "拆解样品的 8 颗显存分成上 2、右 4、下 2。每颗 16 Gb、32 bit，合计 16 GB、256 bit。选择位号可逐颗观察。"
+    ],
+    [
+      "供电插头",
+      "12V-2×6 · 反向安装",
+      "两排共 12 个功率端子，旁边是 4 个小型信号端子。上沿紧邻两个机箱风扇接口。"
+    ],
+    [
+      "显示输出",
+      "3 × DP 2.1b ＋ 2 × HDMI 2.1b",
+      "三个 DisplayPort 沿挡板排成一列，末端为双层 HDMI。显卡最多支持四路同时输出。 采用分层插座外壳和独立压脚，按板面元件位置复核。"
+    ],
+    [
+      "背面风扇",
+      "第四枚轴流扇",
+      "后风扇嵌在背板开口中。PCB 尾端为风道让位，与正面第三枚风扇共用贯通的鳍片组。 风扇外框与前侧罩壳合计厚 76 mm，内部尺寸为照片估算。"
+    ],
+    [
+      "背板弹片",
+      "核心弹片与背板开窗",
+      "十字压板连接四个非正方形分布的孔位，中央开窗露出板背去耦阵列。"
+    ],
+    [
+      "供电区",
+      "23 相 · Vishay SiC654A",
+      "两列功率级配合屏蔽电感及固态电容。参照 CG14745BS 1.00X，16 相 NVVDD、4 相 MSVDD 和 3 相 FBVDDQ。"
+    ],
+    [
+      "核心 PWM",
+      "MPS MP29816",
+      "负责核心侧供电控制。20 相合计覆盖 NVVDD 和 MSVDD 两路，封装位于右侧供电列外缘。"
+    ],
+    [
+      "显存 PWM",
+      "uPI uP9529Q",
+      "独立显存供电控制器。点位资料给出了 3 组 FBVDDQ 电感和对应的功率级。"
+    ],
+    [
+      "双 BIOS",
+      "两颗 ISSI 32 Mbit Flash",
+      "PROM 与 QROM 分置。卡顶 P / Q 开关对应性能和静音两套风扇策略。"
+    ],
+    [
+      "风扇接口",
+      "FanConnect II · 两个 4 针接口",
+      "可外接机箱风扇，两座并排装在 16 针供电口旁。驱动器位于背面。"
+    ],
+    [
+      "板载控制",
+      "ITE IT8915FN",
+      "嵌入式控制器靠近尾端弧形切口，安装在辅助接口和灯控芯片之间。"
+    ],
+    [
+      "灯效控制",
+      "AURA82UA0",
+      "独立的灯控 MCU 位于 PCB 末端。翻回整卡视图可切换 RGB 及溢光。"
+    ],
+    [
+      "监测电路",
+      "TI INA3221 与分流电阻",
+      "右侧电流与电压检测区。板上还有独立温度传感器，标注对应拆解样品。"
+    ],
+    [
+      "背面贴片",
+      "去耦与固态聚合物电容",
+      "打开背板后可以看到供电列和显存区背面的聚合物电容，部分共用封装位只有焊盘。"
+    ],
+    [
+      "M1",
+      "M1 · K4VAF325ZC-SC32",
+      "下方的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M2",
+      "M2 · K4VAF325ZC-SC32",
+      "下方的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M3",
+      "M3 · K4VAF325ZC-SC32",
+      "右侧的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M4",
+      "M4 · K4VAF325ZC-SC32",
+      "右侧的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M5",
+      "M5 · K4VAF325ZC-SC32",
+      "右侧的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M6",
+      "M6 · K4VAF325ZC-SC32",
+      "右侧的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M7",
+      "M7 · K4VAF325ZC-SC32",
+      "上方的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "M8",
+      "M8 · K4VAF325ZC-SC32",
+      "上方的三星 GDDR7，单颗 2 GB。SC32 是料号后缀，这张卡的标称数据速率为 30 Gbps。"
+    ],
+    [
+      "均热板",
+      "均热板接触面与热管",
+      "从背面看相变材料、显存导热垫和两条供电接触条。旋转可检查热管在尾部的交错排布。"
+    ],
+    [
+      "灯带",
+      "Aura Sync · 侧边导光条",
+      "长条导光件沿卡身布置。正面上沿有三段出光窗口，灯效可在渲染设置中关闭。"
+    ]
+  ],
+  "fit": [
+    409,
+    214,
+    454,
+    421,
+    43
+  ],
+  "home": [
+    0.31,
+    0.242,
+    -0.14
+  ],
+  "tags": [
+    "夜神",
+    "16 GB",
+    "GDDR7"
+  ],
+  "sample": "夜神 OC · 16 GB",
+  "rgb": true,
+  "blades": 28,
+  "keywords": [
+    "RTX5080",
+    "夜神",
+    "三星",
+    "Samsung",
+    "K4VAF325ZC-SC32",
+    "GB203",
+    "SiC654A",
+    "MP29816",
+    "uP9529Q",
+    "CG14745BS",
+    "AURA82UA0"
+  ],
+  "targets": {
+    "core": 3,
+    "gpu": 3,
+    "vram": 4,
+    "vrm": 9,
+    "pwm": 10,
+    "memory": 11,
+    "plate": 26
+  },
+  "insights": [
+    [
+      4,
+      "显存",
+      "三星 GDDR7",
+      "8 × 16 Gb"
+    ],
+    [
+      10,
+      "核心 PWM",
+      "MP29816",
+      "MPS"
+    ],
+    [
+      11,
+      "显存 PWM",
+      "uP9529Q",
+      "uPI"
+    ]
+  ],
+  "partSets": [
+    {
+      "name": "显存位号",
+      "stock": "gddr7-fbga266",
+      "root": 4,
+      "indices": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "核心规格",
+      [
+        [
+          "图形处理器",
+          "GeForce RTX 5080",
+          3
+        ],
+        [
+          "CUDA 核心",
+          "10,752",
+          3
+        ],
+        [
+          "显存配置",
+          "16 GB GDDR7",
+          4
+        ],
+        [
+          "显存位宽",
+          "256 bit",
+          4
+        ],
+        [
+          "显存速率",
+          "30 Gbps",
+          4
+        ],
+        [
+          "默认加速",
+          "2760 MHz",
+          3
+        ],
+        [
+          "超频模式",
+          "2790 MHz",
+          3
+        ]
+      ]
+    ],
+    [
+      "扩展与连接",
+      [
+        [
+          "主板接口",
+          "PCIe 5.0 ×16",
+          2
+        ],
+        [
+          "HDMI",
+          "2 × HDMI 2.1b",
+          6
+        ],
+        [
+          "DisplayPort",
+          "3 × DP 2.1b",
+          6
+        ],
+        [
+          "同时输出",
+          "最多 4 路",
+          6
+        ],
+        [
+          "供电插头",
+          "1 × 16-pin",
+          5
+        ],
+        [
+          "风扇接口",
+          "2 × 4-pin",
+          13
+        ]
+      ]
+    ],
+    [
+      "样品用料与尺寸",
+      [
+        [
+          "显存颗粒",
+          "K4VAF325ZC-SC32",
+          4
+        ],
+        [
+          "功率级",
+          "23 × SiC654A",
+          9
+        ],
+        [
+          "板载控制",
+          "ITE IT8915FN",
+          14
+        ],
+        [
+          "灯控",
+          "AURA82UA0",
+          15
+        ],
+        [
+          "冷却",
+          "均热板 ＋ 8 根热管",
+          26
+        ],
+        [
+          "整卡尺寸",
+          "357.6 × 149.3 × 76 mm",
+          0
+        ],
+        [
+          "占用槽宽",
+          "3.8 槽",
+          6
+        ],
+        [
+          "建议电源",
+          "850 W",
+          5
+        ]
+      ]
+    ]
+  ],
+  "note": "显存与主控对应拆解样品。按正反面扫描和 CG14745BS Rev 1.00X 点位交叉校准，实装批次可能不同。接插件突出部位、热管弯折与层间高度按照片估计。",
+  "evidence": [
+    [
+      "PCI-SIG · CEM 5.0 §11.2",
+      "https://pcisig.com/PCIExpress/Specs/CEM/CardElectromechanical_5.0",
+      "32 GT/s ×16 卡边。金手指、开口和导入斜面按标称外形建模。内部地平面采用规范参考剖面，未测量本卡布线。"
+    ],
+    [
+      "Intel · 12V-2×6 H++ 插合图",
+      "https://cdrdv2-public.intel.com/613768/613768_2.11.pdf#page=65",
+      "图 5-7 至 5-10。插合面由机械图给出，反向外壳与装配空间由实拍核对，供应商型号未确认。"
+    ],
+    [
+      "iXBT · 拆解与双面 PCB 扫描",
+      "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "两面独立配准。显存料号、核心、供电控制与 20＋3 相分组采用该拆解样品。"
+    ],
+    [
+      "超能网 · 散热器与装配",
+      "https://post.smzdm.com/p/a746kx05/",
+      "鳍片间距、热管及贴合结构。该文的 19＋4 相说法与另一拆解和电感网络分组有出入，主视图采用后两者一致的 20＋3。"
+    ],
+    [
+      "Overclocking · 轴流扇与接口",
+      "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "风扇叶数、挡板开孔与双层 HDMI。"
+    ],
+    [
+      "CG14745BS · Rev 1.00X",
+      "https://forum.levirepair.eu/Thread-ASUS-Geforce-RTX-5080-ROG-Astral-Boardview-CG14745BS-Rev-1-00",
+      "用 PCIe 接触间距换算点位，18 个独立孔位的最大投影偏差约 0.56 mm。仅用作位置及器件对照，同一 PCB 也可能存在不同用料。"
+    ]
+  ],
+  "detail": [
+    {
+      "source": "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "sourceText": "外观实拍"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://pcisig.com/PCIExpress/Specs/CEM/CardElectromechanical_5.0",
+      "sourceText": "CEM 5.0"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://cdrdv2-public.intel.com/613768/613768_2.11.pdf#page=65",
+      "sourceText": "12V-2×6 机械图"
+    },
+    {
+      "source": "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "sourceText": "外观实拍"
+    },
+    {
+      "source": "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "sourceText": "外观实拍"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "sourceText": "外观实拍"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "sourceText": "双面拆解"
+    },
+    {
+      "source": "https://post.smzdm.com/p/a746kx05/",
+      "sourceText": "散热器拆解"
+    },
+    {
+      "source": "https://rog.asus.com.cn/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/",
+      "sourceText": "产品外观"
+    }
+  ],
+  "lightDefinition": {
+    "location": "显卡顶边与正面开窗",
+    "summary": "贯穿式导光条",
+    "notes": "沿顶边导光条连续取色，三个开窗共享光带。软件确认此型号，未核实灯珠间距和独立地址。",
+    "groups": [
+      {
+        "id": "rail",
+        "name": "顶部光带",
+        "count": null,
+        "layout": "line"
+      }
+    ],
+    "inks": [
+      "#3532fb",
+      "#8a42ee",
+      "#ec42f9"
+    ],
+    "sources": [
+      {
+        "title": "华硕",
+        "url": "https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/"
+      },
+      {
+        "title": "OpenRGB",
+        "url": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/merge_requests/2785"
+      }
+    ],
+    "packages": null,
+    "positions": null,
+    "controls": null,
+    "basis": "window",
+    "sdk": "Aura Sync"
+  }
+}

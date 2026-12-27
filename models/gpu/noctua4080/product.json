@@ -1,0 +1,3536 @@
+{
+  "id": "noctua4080",
+  "kind": "gpu",
+  "type": 2,
+  "brand": "ASUS",
+  "cn": "华硕",
+  "name": "GeForce RTX 4080 Noctua OC Edition 16GB",
+  "sku": "RTX4080-O16G-NOCTUA",
+  "tags": [
+    "猫头鹰",
+    "16 GB",
+    "双风扇"
+  ],
+  "sample": "猫头鹰 · 双风扇",
+  "gpuModel": "RTX 4080",
+  "bus": "256 bit",
+  "memoryCode": "D8BZF",
+  "cooling": "风冷",
+  "rgb": false,
+  "blades": 18,
+  "rotorViews": [
+    0,
+    7
+  ],
+  "url": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/techspec/",
+  "parts": [
+    [
+      "双风扇",
+      "Noctua NF-A12x25 PWM",
+      "进风侧有两枚同向旋转的九叶风扇。棕色叶片连接金属加固轴心，米色阶梯进气框和四角减振垫保持静止。可以打开慢转逐片观察。"
+    ],
+    [
+      "散热鳍片",
+      "双塔散热器 · 8 根热管",
+      "从侧面观察八根热管在两段鳍片之间的弯折。原厂截面图给出五根直径 8 mm 和三根直径 6 mm 的热管。隐藏段的弯曲路径为估计。"
+    ],
+    [
+      "PCIe 接口",
+      "PCIe 4.0 ×16",
+      "单通道 16 GT/s。每面 82 指，节距 1 mm。A1 和 B81 的检测触点比普通触点短 0.71 mm。背面 A1 可由实物确认，正面 B81 取 CEM 4.0 的公称值。"
+    ],
+    [
+      "GPU 核心",
+      "AD103-301-A1",
+      "这块零售样品的芯片标记是 AD103-301-A1。按封装特写逐一定位 85 个可辨贴片，保留间断处。晶粒长宽依据 NVIDIA 公布的 378.6 mm² 和照片比例估算。"
+    ],
+    [
+      "GDDR6X 显存",
+      "美光 D8BZF · 16 GB",
+      "左边两颗，顶部三颗，右边三颗。八颗 16 Gb GDDR6X 合计 16 GB，位宽 256 bit。可按位号分别查看封装与顶标。"
+    ],
+    [
+      "供电插座",
+      "J9 · 12VHPWR",
+      "单个反向 12+4 针插座。较小的四个辅助端子共用一个凹槽。位号取自正面裸板实拍，按 H+ 名义接触深度制作，未确认插座供应商。"
+    ],
+    [
+      "显示输出",
+      "3 × DisplayPort ＋ 2 × HDMI",
+      "三个 DisplayPort 1.4a 沿挡板排列，底部并排两个 HDMI 2.1a。最多同时输出四路。外侧开有六组通风长孔和两只定位脚。"
+    ],
+    [
+      "右侧风扇",
+      "NF-A12x25 · 尾部穿透风道",
+      "第二枚叶轮向背板的两处斜切穿孔送风。背部四臂支架支撑电机，进风口与风扇外框之间保留装配间隙。"
+    ],
+    [
+      "背板压架",
+      "四点 X 形压架",
+      "背板围绕四个核心安装孔留空。两列长窗露出背面元件，尾部对角加强筋跨过散热出口。"
+    ],
+    [
+      "供电级",
+      "TUF 电感与 SiC639",
+      "主供电区左、右两列分别装有 7 颗和 8 颗带图案电感。空位保留焊盘。功率级特写可读出 SiC639，不能仅凭电感数判断控制器相数。"
+    ],
+    [
+      "双 BIOS",
+      "P Mode / Q Mode",
+      "从背面上沿的缺口查看拨杆。P 采用性能风扇曲线，Q 采用偏低噪声的曲线。"
+    ],
+    [
+      "风扇线束",
+      "J20 与 LED_J1",
+      "两枚风扇的线束汇入板尾。这里可见七位的 J20 和四位的 LED_J1。隐藏路径依据拆解照片拟合，未公开的引脚定义不作标注。"
+    ],
+    [
+      "均热板",
+      "核心与显存接触面",
+      "从底面查看均热板中央的核心接触区，左右和上方是显存导热垫。四个固定柱与主板螺孔对齐。均热板内部和热管内部保持封闭。"
+    ],
+    [
+      "背面贴片",
+      "核心背部去耦区",
+      "中央开窗可见两枚横置黑色封装和成组的陶瓷贴片。保留照片中的空白位置，模糊的器件型号和焊点没有补写。"
+    ],
+    [
+      "M2001",
+      "M2001 · Micron D8BZF",
+      "左列第 1 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2002",
+      "M2002 · Micron D8BZF",
+      "左列第 2 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2003",
+      "M2003 · Micron D8BZF",
+      "上沿第 1 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2004",
+      "M2004 · Micron D8BZF",
+      "上沿第 2 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2005",
+      "M2005 · Micron D8BZF",
+      "上沿第 3 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2006",
+      "M2006 · Micron D8BZF",
+      "右列第 1 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2007",
+      "M2007 · Micron D8BZF",
+      "右列第 2 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "M2008",
+      "M2008 · Micron D8BZF",
+      "右列第 3 颗。单颗 16 Gb，折合 2 GB。封装占板 12 × 14 mm，两组焊球之间留四列空位。位号按裸板照片读取。"
+    ],
+    [
+      "主电路板",
+      "PCB · 实物布局",
+      "PCB 包含 AD103、8 枚 GDDR6X 和供电区域。按同一拆解样本的正背面校对，内部铜层未公开。"
+    ]
+  ],
+  "size": [
+    310,
+    144.8,
+    87.5
+  ],
+  "home": [
+    0.234,
+    -0.321,
+    -0.059
+  ],
+  "fit": [
+    342,
+    190,
+    408,
+    353,
+    0
+  ],
+  "keywords": [
+    "RTX4080",
+    "猫头鹰",
+    "Noctua",
+    "NF-A12x25",
+    "AD103",
+    "Ada Lovelace",
+    "D8BZF",
+    "Micron",
+    "美光",
+    "GDDR6X",
+    "12VHPWR",
+    "SiC639",
+    "TUF"
+  ],
+  "targets": {
+    "core": 3,
+    "gpu": 3,
+    "vram": 4,
+    "vrm": 9,
+    "plate": 12
+  },
+  "insights": [
+    [
+      3,
+      "GPU",
+      "AD103-301-A1",
+      "Ada Lovelace"
+    ],
+    [
+      4,
+      "显存",
+      "美光 GDDR6X",
+      "8 × 16 Gb"
+    ],
+    [
+      9,
+      "供电级",
+      "SiC639",
+      "样品顶标"
+    ]
+  ],
+  "partSets": [
+    {
+      "name": "显存位号",
+      "stock": "micron-d8bzf",
+      "root": 4,
+      "indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "banks": [
+        [
+          "左列",
+          [
+            14,
+            15
+          ]
+        ],
+        [
+          "上沿",
+          [
+            16,
+            17,
+            18
+          ]
+        ],
+        [
+          "右列",
+          [
+            19,
+            20,
+            21
+          ]
+        ]
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "核心规格",
+      [
+        [
+          "图形处理器",
+          "GeForce RTX 4080",
+          3
+        ],
+        [
+          "CUDA 核心",
+          "9,728",
+          3
+        ],
+        [
+          "默认加速",
+          "2595 MHz",
+          3
+        ],
+        [
+          "OC 模式",
+          "2625 MHz",
+          3
+        ],
+        [
+          "显存配置",
+          "16 GB GDDR6X",
+          4
+        ],
+        [
+          "显存位宽",
+          "256 bit",
+          4
+        ],
+        [
+          "显存速率",
+          "22.4 Gbps",
+          4
+        ],
+        [
+          "理论带宽",
+          "716.8 GB/s",
+          4
+        ]
+      ]
+    ],
+    [
+      "扩展与连接",
+      [
+        [
+          "主板接口",
+          "PCIe 4.0 ×16",
+          2
+        ],
+        [
+          "HDMI",
+          "2 × HDMI 2.1a",
+          6
+        ],
+        [
+          "DisplayPort",
+          "3 × DP 1.4a",
+          6
+        ],
+        [
+          "同时输出",
+          "最多 4 路",
+          6
+        ],
+        [
+          "供电插头",
+          "1 × 16-pin",
+          5
+        ],
+        [
+          "建议电源",
+          "750 W",
+          5
+        ],
+        [
+          "双 BIOS",
+          "P Mode / Q Mode",
+          10
+        ]
+      ]
+    ],
+    [
+      "样品用料与尺寸",
+      [
+        [
+          "显存颗粒",
+          "Micron D8BZF",
+          4
+        ],
+        [
+          "轴流风扇",
+          "2 × 120 mm",
+          0
+        ],
+        [
+          "风扇型号",
+          "NF-A12x25 PWM",
+          7
+        ],
+        [
+          "热管",
+          "5 × 8 mm ＋ 3 × 6 mm",
+          1
+        ],
+        [
+          "核心接触",
+          "均热板",
+          12
+        ],
+        [
+          "整卡尺寸",
+          "310 × 144.8 × 87.5 mm",
+          0
+        ],
+        [
+          "占槽",
+          "4.3 槽",
+          0
+        ]
+      ]
+    ]
+  ],
+  "evidence": [
+    [
+      "ASUS · RTX4080-O16G-NOCTUA 规格",
+      "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/techspec/",
+      "尺寸、显示接口、显存、频率和建议电源均为该款 4080 的原厂值。"
+    ],
+    [
+      "ASUS · 产品图集",
+      "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "进风面、铭牌、侧边、双 BIOS、X 形支架与背板通风口。"
+    ],
+    [
+      "Noctua · NF-A12x25 PWM",
+      "https://www.noctua.at/en/products/nf-a12x25-pwm/specifications",
+      "风扇规格。两枚风扇分别装配，未虚构显卡专用电机内部零件。"
+    ],
+    [
+      "Overclockers · 同款实拆与微距",
+      "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "PCB、AD103、D8BZF、SiC639 和冷却底面。第 23 图的 J9 为本样板位号。第 29 图附近的贴片排列不同，未用于定位和排印。"
+    ],
+    [
+      "XFastest · 同款裸板和接触区",
+      "https://www.xfastest.com/thread-275339-1-1.html",
+      "以四枚通孔配准，另外十孔投影残差最大约 1.07 mm。批号不同，文字不混用。"
+    ],
+    [
+      "ComputerBase · 实物与截面图",
+      "https://www.computerbase.de/artikel/grafikkarten/asus-geforce-rtx-4080-noctua-oc-test.83630/",
+      "背面 A1 短指、背板通风口和散热片截面，实际热管转弯半径由照片估计。"
+    ],
+    [
+      "PCI Express CEM 4.0 · 图 78",
+      "https://studylib.net/doc/27718841/pcie-cem-spec-r4-v9-12072018-ncb",
+      "卡边触点长度和检测指，比 5.0 以后的卡边更长。"
+    ],
+    [
+      "Hardwareluxx · 插座方向",
+      "https://www.hardwareluxx.de/index.php/artikel/hardware/grafikkarten/60865-noch-immer-die-leiseste-die-asus-geforce-rtx-4080-noctua-oc-edition-im-test.html?start=1",
+      "正面 12 + 4 孔、侧边的供电和风扇排线。"
+    ],
+    [
+      "HW Busters · 端子深度",
+      "https://hwbusters.com/psus/will-my-atx-v3-0-psu-or-my-gpu-be-compatible-with-12v-2x6-do-i-need-a-new-cable-psu-gpu-everything-you-need-to-know/",
+      "H+ 家族接触深度。具体料号未核，不用于生产和电气认证。"
+    ],
+    [
+      "NVIDIA · Ada 白皮书附录 B",
+      "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=35",
+      "AD103 的芯片面积。量规只验证可见表面。"
+    ],
+    [
+      "Micron · KPA 机械图",
+      "https://datasheet.octopart.com/MT61K512M32KPA-14%3AB-Micron-datasheet-149529543.pdf#page=6",
+      "同型 KPA 的外形、节距和 180 球阵列。未推定 GDDR6X 的引脚定义。"
+    ]
+  ],
+  "detail": [
+    {
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "sourceText": "原厂外观",
+      "id": "area-0"
+    },
+    {
+      "source": "https://www.xfastest.com/thread-275339-1-1.html",
+      "sourceText": "冷却拆解",
+      "id": "area-1"
+    },
+    {
+      "source": "https://studylib.net/doc/27718841/pcie-cem-spec-r4-v9-12072018-ncb",
+      "sourceText": "CEM 4.0",
+      "id": "area-2"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-3"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-4"
+    },
+    {
+      "source": "https://www.hardwareluxx.de/index.php/artikel/hardware/grafikkarten/60865-noch-immer-die-leiseste-die-asus-geforce-rtx-4080-noctua-oc-edition-im-test.html?start=1",
+      "sourceText": "插座实拍",
+      "id": "area-5"
+    },
+    {
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "sourceText": "原厂外观",
+      "id": "area-6"
+    },
+    {
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "sourceText": "原厂外观",
+      "id": "area-7"
+    },
+    {
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "sourceText": "原厂外观",
+      "id": "area-8"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-9"
+    },
+    {
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/asus/rtx4080-o16g-noctua/",
+      "sourceText": "原厂外观",
+      "id": "area-10"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-11"
+    },
+    {
+      "source": "https://www.xfastest.com/thread-275339-1-1.html",
+      "sourceText": "冷却拆解",
+      "id": "area-12"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-13"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-14"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-15"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-16"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-17"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-18"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-19"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-20"
+    },
+    {
+      "source": "https://overclockers.ru/lab/show/128691/obzor-i-testirovanie-videokarty-asus-geforce-rtx-4080-noctua-oc-edition",
+      "sourceText": "同款实拆",
+      "id": "area-21"
+    },
+    {
+      "id": "pcb",
+      "title": "PCB · 实物布局"
+    }
+  ],
+  "spin": [
+    "axial-0",
+    "axial-1"
+  ],
+  "note": "基于同款显卡的照片和拆解资料重建，封装批次、热管转弯和被遮挡的高度为估计。",
+  "assembly": {
+    "areas": [
+      {
+        "id": "area-0",
+        "part": "axial-0",
+        "hide": [],
+        "direction": "front"
+      },
+      {
+        "id": "area-1",
+        "part": "sink",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-2",
+        "part": "x16",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-3",
+        "part": "processor",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-4",
+        "part": "gddr6x-M2007",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-5",
+        "part": "12vhpwr",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-6",
+        "part": "ports",
+        "hide": [],
+        "direction": "front"
+      },
+      {
+        "id": "area-7",
+        "part": "axial-1",
+        "hide": [],
+        "direction": "front"
+      },
+      {
+        "id": "area-8",
+        "part": "anchor",
+        "hide": [],
+        "direction": "back"
+      },
+      {
+        "id": "area-9",
+        "part": "vrm",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-10",
+        "part": "bios",
+        "hide": [],
+        "direction": "back"
+      },
+      {
+        "id": "area-11",
+        "part": "fan-jacks",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-12",
+        "part": "vapor",
+        "hide": [],
+        "direction": "back"
+      },
+      {
+        "id": "area-13",
+        "part": "rear-bank",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "back"
+      },
+      {
+        "id": "area-14",
+        "part": "gddr6x-M2001",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-15",
+        "part": "gddr6x-M2002",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-16",
+        "part": "gddr6x-M2003",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-17",
+        "part": "gddr6x-M2004",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-18",
+        "part": "gddr6x-M2005",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-19",
+        "part": "gddr6x-M2006",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-20",
+        "part": "gddr6x-M2007",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "area-21",
+        "part": "gddr6x-M2008",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      },
+      {
+        "id": "pcb",
+        "part": "base",
+        "hide": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "direction": "front"
+      }
+    ],
+    "width": 310,
+    "height": 144.8,
+    "depth": 87.5,
+    "unit": "mm",
+    "hash": "cf0bbd9151b0327f73126b059cc9d5e0bdc8e23771864ce576923ec60ad545d5",
+    "dies": [],
+    "missing": [
+      {
+        "name": "定位依据",
+        "reason": "主板以正反面核对。复合件按实物的局部特征定位，接口外部插头行程与外壳高度未实测。"
+      },
+      {
+        "name": "爆炸视图",
+        "reason": "用于查看分层结构。拆解路径、插合公差与拆机先后顺序未经实物验证。"
+      }
+    ]
+  },
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "area-0"
+      },
+      {
+        "id": "area-1"
+      },
+      {
+        "id": "area-2"
+      },
+      {
+        "id": "area-3"
+      },
+      {
+        "id": "area-4"
+      },
+      {
+        "id": "area-5"
+      },
+      {
+        "id": "area-6"
+      },
+      {
+        "id": "area-7"
+      },
+      {
+        "id": "area-8"
+      },
+      {
+        "id": "area-9"
+      },
+      {
+        "id": "area-10"
+      },
+      {
+        "id": "area-11"
+      },
+      {
+        "id": "area-12"
+      },
+      {
+        "id": "area-13"
+      },
+      {
+        "id": "area-14"
+      },
+      {
+        "id": "area-15"
+      },
+      {
+        "id": "area-16"
+      },
+      {
+        "id": "area-17"
+      },
+      {
+        "id": "area-18"
+      },
+      {
+        "id": "area-19"
+      },
+      {
+        "id": "area-20"
+      },
+      {
+        "id": "area-21"
+      },
+      {
+        "id": "pcb"
+      }
+    ],
+    "pick": {
+      "x16": "area-2",
+      "processor": "area-3",
+      "12vhpwr": "area-5",
+      "ports": "area-6",
+      "vrm": "area-9",
+      "bios": "area-10",
+      "fan-jacks": "area-11",
+      "rear-bank": "area-13",
+      "gddr6x-M2001": "area-14",
+      "gddr6x-M2002": "area-15",
+      "gddr6x-M2003": "area-16",
+      "gddr6x-M2004": "area-17",
+      "gddr6x-M2005": "area-18",
+      "gddr6x-M2006": "area-19",
+      "gddr6x-M2007": "area-20",
+      "gddr6x-M2008": "area-21",
+      "sink": "area-1",
+      "vapor": "area-12",
+      "shroud": "area-0",
+      "axial-0": "area-0",
+      "fan-case-0": "area-0",
+      "axial-1": "area-7",
+      "fan-case-1": "area-7",
+      "wires": "area-11",
+      "backplate": "area-8",
+      "anchor": "area-8",
+      "base": "pcb"
+    },
+    "markers": [
+      {
+        "part": "area-0",
+        "owner": "axial-0",
+        "origin": [
+          87.0025000976622,
+          59.00300133299829,
+          36.4186379989655
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "area-1",
+        "owner": "sink",
+        "origin": [
+          226.3915000976622,
+          59.642001332998284,
+          5.208637998965502
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "area-2",
+        "owner": "x16",
+        "origin": [
+          97.3715000976622,
+          135.1420013329983,
+          -36.5713620010345
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": false
+      },
+      {
+        "part": "area-3",
+        "owner": "processor",
+        "origin": [
+          99.5285000976622,
+          61.669001332998285,
+          -34.548362001034505
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-4",
+        "owner": "gddr6x-M2007",
+        "origin": [
+          129.0615000976622,
+          61.172001332998285,
+          -35.4213620010345
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-5",
+        "owner": "12vhpwr",
+        "origin": [
+          204.4415000976622,
+          3.0610013329982806,
+          -32.5413620010345
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": false
+      },
+      {
+        "part": "area-6",
+        "owner": "ports",
+        "origin": [
+          8.81150009766219,
+          90.64200133299829,
+          -25.5813620010345
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": false
+      },
+      {
+        "part": "area-7",
+        "owner": "axial-1",
+        "origin": [
+          230.3495000976622,
+          59.559001332998285,
+          36.4186379989655
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "area-8",
+        "owner": "anchor",
+        "origin": [
+          86.08143,
+          80.10022,
+          -40.62636
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "area-9",
+        "owner": "vrm",
+        "origin": [
+          44.54150009766221,
+          51.602001332998285,
+          -32.0523620010345
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-10",
+        "owner": "bios",
+        "origin": [
+          104.8165000976622,
+          -3.645998667001713,
+          -40.057362001034505
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-11",
+        "owner": "fan-jacks",
+        "origin": [
+          199.4315000976622,
+          117.93200133299828,
+          -32.161362001034504
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-12",
+        "owner": "vapor",
+        "origin": [
+          99.5285000976622,
+          61.669001332998285,
+          -34.545362001034505
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "area-13",
+        "owner": "rear-bank",
+        "origin": [
+          99.5285000976622,
+          61.669001332998285,
+          -39.277362001034504
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.2468887812176246,
+          -0.21610412011378682,
+          0.944640110824605
+        ],
+        "up": [
+          0.012808578650089521,
+          0.9740038079504845,
+          0.22616923400613137
+        ],
+        "hidden": []
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.13,
+          -0.16,
+          -1
+        ],
+        "fit": 1.13,
+        "hidden": []
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.045,
+          -0.07,
+          1
+        ],
+        "hidden": [
+          "shroud",
+          "axial-0",
+          "axial-1",
+          "fan-case-0",
+          "fan-case-1",
+          "wires",
+          "sink",
+          "vapor",
+          "backplate",
+          "anchor"
+        ],
+        "fit": 1.16
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.55,
+          -0.91,
+          0.66
+        ],
+        "hidden": [],
+        "amount": 1,
+        "fit": 1.115
+      }
+    },
+    "targets": {
+      "m2all": "@none"
+    },
+    "shots": {
+      "area-0": {
+        "main": {
+          "view": "detail",
+          "target": "axial-0",
+          "frame": "@photograph",
+          "center": [
+            87.0025000976622,
+            59.00300133299829,
+            36.4186379989655
+          ],
+          "width": 168.72000000000003,
+          "fitHeight": 156.20000000000002,
+          "direction": [
+            0.2052793651671066,
+            -0.19971680605851588,
+            0.9581093776883591
+          ],
+          "up": [
+            -0.10439941858850396,
+            0.9689038089882173,
+            0.22433495119242236
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-1": {
+        "main": {
+          "view": "detail",
+          "target": "sink",
+          "frame": "@photograph",
+          "center": [
+            214.4315000976622,
+            62.642001332998284,
+            -6.681362001034498
+          ],
+          "width": 258.63,
+          "fitHeight": 182.60000000000002,
+          "direction": [
+            0.03179710598623682,
+            0.8847451350230591,
+            0.4649892365463194
+          ],
+          "up": [
+            -0.20243010784541426,
+            0.4612835479539309,
+            -0.8638515727975076
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires"
+          ],
+          "lit": []
+        }
+      },
+      "area-2": {
+        "main": {
+          "view": "detail",
+          "target": "x16",
+          "frame": "@photograph",
+          "center": [
+            97.3715000976622,
+            135.1420013329983,
+            -36.5713620010345
+          ],
+          "width": 119.88000000000001,
+          "fitHeight": 52.800000000000004,
+          "direction": [
+            -0.06942774787093339,
+            -0.25792513322077226,
+            0.9636671694514746
+          ],
+          "up": [
+            -0.08118805411018558,
+            0.9642546054501653,
+            0.2522331376682052
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-3": {
+        "main": {
+          "view": "detail",
+          "target": "processor",
+          "frame": "@photograph",
+          "center": [
+            99.5285000976622,
+            61.669001332998285,
+            -34.548362001034505
+          ],
+          "width": 76.257,
+          "fitHeight": 69.41000000000001,
+          "direction": [
+            -0.13956328682405802,
+            -0.28974253181061377,
+            0.9468745187356354
+          ],
+          "up": [
+            -0.13157988905526186,
+            0.9531796775436373,
+            0.2722778637972845
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "core": {
+          "view": "detail",
+          "target": "processor",
+          "frame": "processor",
+          "center": [
+            99.5285,
+            61.66900000000001,
+            -35.555899999999994
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        }
+      },
+      "area-4": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2007",
+          "frame": "@photograph",
+          "center": [
+            99.5215000976622,
+            53.87200133299828,
+            -35.4413620010345
+          ],
+          "width": 110.53380000000001,
+          "fitHeight": 93.50000000000001,
+          "direction": [
+            0.1333214267672125,
+            -0.22220035513105593,
+            0.9658428440198682
+          ],
+          "up": [
+            -0.023063726880657255,
+            0.9735832029115126,
+            0.2271647232977316
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-5": {
+        "main": {
+          "view": "detail",
+          "target": "12vhpwr",
+          "frame": "@photograph",
+          "center": [
+            204.4415000976622,
+            1.7210013329982914,
+            -32.4313620010345
+          ],
+          "width": 39.516000000000005,
+          "fitHeight": 24.750000000000004,
+          "direction": [
+            0.026321837944890257,
+            0.9943142211265747,
+            0.10318134769742238
+          ],
+          "up": [
+            0.08861102375543053,
+            -0.10513155513473565,
+            0.9905026211898518
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-6": {
+        "main": {
+          "view": "detail",
+          "target": "ports",
+          "frame": "@photograph",
+          "center": [
+            11.81150009766219,
+            81.94200133299827,
+            -10.441362001034499
+          ],
+          "width": 106.56,
+          "fitHeight": 167.20000000000002,
+          "direction": [
+            -0.9895279897916786,
+            0.07973281316298564,
+            0.1203205548688846
+          ],
+          "up": [
+            0.07951423568417804,
+            0.996811719845986,
+            -0.006624311379186183
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-7": {
+        "main": {
+          "view": "detail",
+          "target": "axial-1",
+          "frame": "@photograph",
+          "center": [
+            230.3495000976622,
+            59.559001332998285,
+            36.4186379989655
+          ],
+          "width": 173.16000000000003,
+          "fitHeight": 159.5,
+          "direction": [
+            -0.19069612795358146,
+            0.23624800282377767,
+            0.9527968660450599
+          ],
+          "up": [
+            0.12985760765909649,
+            0.9681494564790095,
+            -0.21406455020029536
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-8": {
+        "main": {
+          "view": "detail",
+          "target": "anchor",
+          "frame": "@photograph",
+          "center": [
+            99.5285000976622,
+            61.669001332998285,
+            -41.031362001034495
+          ],
+          "width": 126.54,
+          "fitHeight": 118.80000000000001,
+          "direction": [
+            -0.12455721929494984,
+            0.22096200704025523,
+            -0.9672958650621082
+          ],
+          "up": [
+            -0.110532437922968,
+            -0.9719098946171579,
+            -0.2077829081326721
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-9": {
+        "main": {
+          "view": "detail",
+          "target": "vrm",
+          "frame": "@photograph",
+          "center": [
+            44.54150009766221,
+            51.602001332998285,
+            -32.0523620010345
+          ],
+          "width": 85.47000000000001,
+          "fitHeight": 146.3,
+          "direction": [
+            -0.1895622450289005,
+            -0.36546004626068973,
+            0.9113205307940437
+          ],
+          "up": [
+            -0.1839425887547832,
+            0.9249344866442518,
+            0.33265796166381334
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-10": {
+        "main": {
+          "view": "detail",
+          "target": "bios",
+          "frame": "@photograph",
+          "center": [
+            104.9115000976622,
+            -0.18799866700171464,
+            -39.9673620010345
+          ],
+          "width": 35.07600000000001,
+          "fitHeight": 25.806000000000004,
+          "direction": [
+            -0.08727232715546938,
+            -0.06373649572719987,
+            -0.9941434504261875
+          ],
+          "up": [
+            -0.048120895170845314,
+            -0.9965164320605161,
+            0.06811299495203103
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-11": {
+        "main": {
+          "view": "detail",
+          "target": "fan-jacks",
+          "frame": "@photograph",
+          "center": [
+            199.4315000976622,
+            117.93200133299828,
+            -32.161362001034504
+          ],
+          "width": 49.728,
+          "fitHeight": 34.177,
+          "direction": [
+            0.05640842791957215,
+            0.5196341008680785,
+            0.8525247741119705
+          ],
+          "up": [
+            -0.11884779336810847,
+            0.8513077985199565,
+            -0.5110286040826253
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-12": {
+        "main": {
+          "view": "detail",
+          "target": "vapor",
+          "frame": "@photograph",
+          "center": [
+            117.9515000976622,
+            59.12200133299829,
+            -28.3713620010345
+          ],
+          "width": 256.41,
+          "fitHeight": 159.5,
+          "direction": [
+            -0.12854212763270864,
+            0.32991815856544826,
+            -0.9352170497122262
+          ],
+          "up": [
+            -0.14385703297869076,
+            -0.9392689749243134,
+            -0.3115749457308752
+          ],
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "area-13": {
+        "main": {
+          "view": "detail",
+          "target": "rear-bank",
+          "frame": "@photograph",
+          "center": [
+            99.5285000976622,
+            61.669001332998285,
+            -39.277362001034504
+          ],
+          "width": 54.0015,
+          "fitHeight": 49.379000000000005,
+          "direction": [
+            -0.09917987125746977,
+            0.21546356973435946,
+            -0.9714621985721722
+          ],
+          "up": [
+            -0.0744668412675475,
+            -0.9751452384813356,
+            -0.2086778699786179
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        }
+      },
+      "area-14": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2001",
+          "frame": "@photograph",
+          "center": [
+            69.9395000976622,
+            48.135001332998286,
+            -35.4343620010345
+          ],
+          "width": 33.1668,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2001",
+          "frame": "gddr6x-M2001",
+          "center": [
+            69.9395,
+            48.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2001",
+          "frame": "gddr6x-M2001",
+          "center": [
+            69.9395,
+            48.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-15": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2002",
+          "frame": "@photograph",
+          "center": [
+            69.9395000976622,
+            61.99800133299828,
+            -35.4343620010345
+          ],
+          "width": 33.1668,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2002",
+          "frame": "gddr6x-M2002",
+          "center": [
+            69.9395,
+            61.998000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2002",
+          "frame": "gddr6x-M2002",
+          "center": [
+            69.9395,
+            61.998000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-16": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2003",
+          "frame": "@photograph",
+          "center": [
+            84.4595000976622,
+            32.135001332998286,
+            -35.4343620010345
+          ],
+          "width": 29.859,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2003",
+          "frame": "gddr6x-M2003",
+          "center": [
+            84.4595,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2003",
+          "frame": "gddr6x-M2003",
+          "center": [
+            84.4595,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-17": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2004",
+          "frame": "@photograph",
+          "center": [
+            99.30950009766221,
+            32.135001332998286,
+            -35.4343620010345
+          ],
+          "width": 29.859,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2004",
+          "frame": "gddr6x-M2004",
+          "center": [
+            99.3095,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2004",
+          "frame": "gddr6x-M2004",
+          "center": [
+            99.3095,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-18": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2005",
+          "frame": "@photograph",
+          "center": [
+            114.2135000976622,
+            32.135001332998286,
+            -35.4343620010345
+          ],
+          "width": 29.859,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2005",
+          "frame": "gddr6x-M2005",
+          "center": [
+            114.21350000000001,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2005",
+          "frame": "gddr6x-M2005",
+          "center": [
+            114.21350000000001,
+            32.135000000000005,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-19": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2006",
+          "frame": "@photograph",
+          "center": [
+            129.06250009766222,
+            47.532001332998284,
+            -35.4343620010345
+          ],
+          "width": 33.1668,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2006",
+          "frame": "gddr6x-M2006",
+          "center": [
+            129.0625,
+            47.53200000000001,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2006",
+          "frame": "gddr6x-M2006",
+          "center": [
+            129.0625,
+            47.53200000000001,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2007",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-20": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2007",
+          "frame": "@photograph",
+          "center": [
+            129.06250009766222,
+            61.17600133299829,
+            -35.4343620010345
+          ],
+          "width": 33.1668,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2007",
+          "frame": "gddr6x-M2007",
+          "center": [
+            129.0625,
+            61.176,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2007",
+          "frame": "gddr6x-M2007",
+          "center": [
+            129.0625,
+            61.176,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2008",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "area-21": {
+        "main": {
+          "view": "detail",
+          "target": "gddr6x-M2008",
+          "frame": "@photograph",
+          "center": [
+            129.06250009766222,
+            74.76500133299828,
+            -35.4343620010345
+          ],
+          "width": 33.1668,
+          "fitHeight": 27.335000000000004,
+          "direction": [
+            -0.05771413468067588,
+            -0.21231633145667123,
+            0.9754951840244224
+          ],
+          "up": [
+            -0.05938842038358884,
+            0.9761236185375887,
+            0.2089394573971758
+          ],
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "lit": []
+        },
+        "top": {
+          "view": "detail",
+          "target": "gddr6x-M2008",
+          "frame": "gddr6x-M2008",
+          "center": [
+            129.0625,
+            74.765,
+            -36.0034
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.32
+        },
+        "balls": {
+          "view": "detail",
+          "target": "gddr6x-M2008",
+          "frame": "gddr6x-M2008",
+          "center": [
+            129.0625,
+            74.765,
+            -36.0034
+          ],
+          "direction": [
+            0.095,
+            -0.17,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "base",
+            "x16",
+            "processor",
+            "12vhpwr",
+            "ports",
+            "vrm",
+            "bios",
+            "fan-jacks",
+            "rear-bank",
+            "gddr6x-M2001",
+            "gddr6x-M2002",
+            "gddr6x-M2003",
+            "gddr6x-M2004",
+            "gddr6x-M2005",
+            "gddr6x-M2006",
+            "gddr6x-M2007",
+            "sink",
+            "vapor",
+            "shroud",
+            "axial-0",
+            "fan-case-0",
+            "axial-1",
+            "fan-case-1",
+            "wires",
+            "backplate",
+            "anchor"
+          ],
+          "lit": [],
+          "fit": 1.28
+        }
+      },
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "base",
+          "lit": [],
+          "frame": "base",
+          "hidden": [
+            "shroud",
+            "axial-0",
+            "axial-1",
+            "fan-case-0",
+            "fan-case-1",
+            "wires",
+            "sink",
+            "vapor",
+            "backplate",
+            "anchor"
+          ],
+          "direction": [
+            0.06,
+            -0.11,
+            1
+          ],
+          "fit": 1.16
+        }
+      }
+    }
+  },
+  "data": {
+    "id": "noctua4080",
+    "sku": "RTX4080-O16G-NOCTUA",
+    "dimensions": {
+      "width": 310,
+      "height": 144.8,
+      "depth": 87.5,
+      "unit": "mm"
+    },
+    "components": [
+      {
+        "id": "base",
+        "label": "显卡主板",
+        "center": [
+          116.34751,
+          64.907,
+          -37.20336
+        ],
+        "size": [
+          218.15202,
+          141.06999,
+          1.892
+        ],
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "kind": "base",
+        "side": "front",
+        "material": "mask",
+        "level": "inferred",
+        "hotspot": false
+      },
+      {
+        "id": "x16",
+        "label": "PCIe 4.0 ×16 卡边",
+        "center": [
+          94.44550000000001,
+          134.942,
+          -37.3394
+        ],
+        "size": [
+          84.3,
+          7,
+          1.5700000000000003
+        ],
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "kind": "contact",
+        "side": "front",
+        "material": "gold",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "processor",
+        "label": "AD103-301-A1",
+        "center": [
+          99.5285,
+          61.66900000000001,
+          -35.555899999999994
+        ],
+        "size": [
+          43.886,
+          43.946,
+          2.030999999999999
+        ],
+        "explode": [
+          0,
+          0,
+          9
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "silicon",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "12vhpwr",
+        "label": "J9 反向 12VHPWR 板座",
+        "center": [
+          204.44150000000002,
+          5.824450000000013,
+          -32.5364
+        ],
+        "size": [
+          18.85,
+          16.1049,
+          14.429999999999996
+        ],
+        "explode": [
+          0,
+          0,
+          6.2
+        ],
+        "kind": "socket",
+        "side": "front",
+        "material": "plastic",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "ports",
+        "label": "视频输出挡板与插座",
+        "center": [
+          11.03099,
+          81.60306,
+          -19.1464
+        ],
+        "size": [
+          33.271,
+          141.97212,
+          41.602
+        ],
+        "explode": [
+          -27,
+          0,
+          -4.8
+        ],
+        "kind": "socket",
+        "side": "front",
+        "material": "nickel",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "vrm",
+        "label": "电源转换和外围器件",
+        "center": [
+          124.60730000000001,
+          60.840500000000006,
+          -32.9939
+        ],
+        "size": [
+          199.06,
+          125.291,
+          7.154999999999998
+        ],
+        "explode": [
+          0,
+          0,
+          5.9
+        ],
+        "kind": "power",
+        "side": "front",
+        "material": "resin",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "bios",
+        "label": "P / Q 双 BIOS 拨杆",
+        "center": [
+          104.81649999999999,
+          -3.9104999999999848,
+          -39.111900000000006
+        ],
+        "size": [
+          7.859999999999999,
+          3.698999999999998,
+          2.011000000000003
+        ],
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "kind": "socket",
+        "side": "back",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "fan-jacks",
+        "label": "J20 与 LED_J1 插座",
+        "center": [
+          197.6035,
+          118.59530000000001,
+          -33.7184
+        ],
+        "size": [
+          28.877999999999997,
+          7.936600000000006,
+          5.705999999999996
+        ],
+        "explode": [
+          0,
+          0,
+          2.1
+        ],
+        "kind": "socket",
+        "side": "front",
+        "material": "plastic",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "rear-bank",
+        "label": "背面去耦与长窗器件",
+        "center": [
+          99.5625,
+          56.675050000000006,
+          -39.118399999999994
+        ],
+        "size": [
+          107.189,
+          125.0745,
+          2.0219999999999985
+        ],
+        "explode": [
+          0,
+          0,
+          -3.6
+        ],
+        "kind": "passive",
+        "side": "back",
+        "material": "ceramic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2001",
+        "label": "M2001 · 美光 D8BZF",
+        "center": [
+          69.9395,
+          48.135000000000005,
+          -36.0034
+        ],
+        "size": [
+          14,
+          12,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2002",
+        "label": "M2002 · 美光 D8BZF",
+        "center": [
+          69.9395,
+          61.998000000000005,
+          -36.0034
+        ],
+        "size": [
+          14,
+          12,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2003",
+        "label": "M2003 · 美光 D8BZF",
+        "center": [
+          84.4595,
+          32.135000000000005,
+          -36.0034
+        ],
+        "size": [
+          12,
+          14,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2004",
+        "label": "M2004 · 美光 D8BZF",
+        "center": [
+          99.3095,
+          32.135000000000005,
+          -36.0034
+        ],
+        "size": [
+          12,
+          14,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2005",
+        "label": "M2005 · 美光 D8BZF",
+        "center": [
+          114.21350000000001,
+          32.135000000000005,
+          -36.0034
+        ],
+        "size": [
+          12,
+          14,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2006",
+        "label": "M2006 · 美光 D8BZF",
+        "center": [
+          129.0625,
+          47.53200000000001,
+          -36.0034
+        ],
+        "size": [
+          14,
+          12,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2007",
+        "label": "M2007 · 美光 D8BZF",
+        "center": [
+          129.0625,
+          61.176,
+          -36.0034
+        ],
+        "size": [
+          14,
+          12,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "gddr6x-M2008",
+        "label": "M2008 · 美光 D8BZF",
+        "center": [
+          129.0625,
+          74.765,
+          -36.0034
+        ],
+        "size": [
+          14,
+          12,
+          1.1359999999999957
+        ],
+        "explode": [
+          0,
+          0,
+          4.7
+        ],
+        "kind": "ic",
+        "side": "front",
+        "material": "resin",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "sink",
+        "label": "双段鳍片与八根热管",
+        "center": [
+          158.6665,
+          60.647000000000006,
+          -9.2424
+        ],
+        "size": [
+          281.87,
+          126.69,
+          36.896
+        ],
+        "explode": [
+          0,
+          0,
+          30
+        ],
+        "kind": "spreader",
+        "side": "front",
+        "material": "aluminium",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "vapor",
+        "label": "均热板与接触垫",
+        "center": [
+          127.3965,
+          61.832,
+          -27.093899999999998
+        ],
+        "size": [
+          194.86,
+          121.65,
+          18.880999999999997
+        ],
+        "explode": [
+          0,
+          0,
+          14.3
+        ],
+        "kind": "spreader",
+        "side": "front",
+        "material": "nickel",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "shroud",
+        "label": "巧克力色风罩与金属嵌片",
+        "center": [
+          160.2877,
+          59.3445,
+          24.7503
+        ],
+        "size": [
+          309.7024,
+          133.10500000000002,
+          37.2534
+        ],
+        "explode": [
+          0,
+          0,
+          86
+        ],
+        "kind": "guard",
+        "side": "front",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "axial-0",
+        "label": "左侧 NF-A12x25 叶轮",
+        "center": [
+          87.03880000000001,
+          59.002,
+          26.538600000000002
+        ],
+        "size": [
+          110.02499999999999,
+          110.099,
+          19.640000000000004
+        ],
+        "explode": [
+          0,
+          0,
+          65
+        ],
+        "kind": "rotor",
+        "side": "front",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "fan-case-0",
+        "label": "左侧风扇固定框",
+        "center": [
+          87.0025,
+          59.00300000000001,
+          24.273600000000002
+        ],
+        "size": [
+          120,
+          120,
+          27.53
+        ],
+        "explode": [
+          0,
+          0,
+          47
+        ],
+        "kind": "guard",
+        "side": "front",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "axial-1",
+        "label": "右侧 NF-A12x25 叶轮",
+        "center": [
+          230.36915,
+          59.556450000000005,
+          26.538600000000002
+        ],
+        "size": [
+          110.0559,
+          110.09570000000001,
+          19.640000000000004
+        ],
+        "explode": [
+          0,
+          0,
+          65
+        ],
+        "kind": "rotor",
+        "side": "back",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "fan-case-1",
+        "label": "右侧风扇固定框",
+        "center": [
+          230.3495,
+          59.559000000000005,
+          24.352600000000002
+        ],
+        "size": [
+          120,
+          120,
+          27.372
+        ],
+        "explode": [
+          0,
+          0,
+          47
+        ],
+        "kind": "guard",
+        "side": "back",
+        "material": "plastic",
+        "level": "observed",
+        "hotspot": true
+      },
+      {
+        "id": "wires",
+        "label": "J20 风扇线束",
+        "center": [
+          203.583,
+          121.513,
+          -5.541399999999999
+        ],
+        "size": [
+          16.159,
+          11.43,
+          59.54
+        ],
+        "explode": [
+          0,
+          0,
+          39
+        ],
+        "kind": "cable",
+        "side": "front",
+        "material": "rubber",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "backplate",
+        "label": "拉丝背板和斜切通风孔",
+        "center": [
+          160.8245,
+          59.789500000000004,
+          -18.6552
+        ],
+        "size": [
+          309.102,
+          131.401,
+          49.4436
+        ],
+        "explode": [
+          0,
+          0,
+          -28.55
+        ],
+        "kind": "guard",
+        "side": "back",
+        "material": "aluminium",
+        "level": "inferred",
+        "hotspot": true
+      },
+      {
+        "id": "anchor",
+        "label": "核心四点压架",
+        "center": [
+          99.4465,
+          61.532500000000006,
+          -37.7948
+        ],
+        "size": [
+          65.7852,
+          74.5492,
+          8.646799999999999
+        ],
+        "explode": [
+          0,
+          0,
+          -8.5
+        ],
+        "kind": "fastener",
+        "side": "back",
+        "material": "nickel",
+        "level": "observed",
+        "hotspot": true
+      }
+    ],
+    "hash": "cf0bbd9151b0327f73126b059cc9d5e0bdc8e23771864ce576923ec60ad545d5",
+    "assetId": "cf0bbd9151b0327f",
+    "triangles": 3042324,
+    "componentCredits": true,
+    "atlas": true,
+    "spin": [
+      "axial-0",
+      "axial-1"
+    ],
+    "shafts": {
+      "axial-0": [
+        87.0025000976622,
+        59.00300133299829
+      ],
+      "axial-1": [
+        230.3495000976622,
+        59.559001332998285
+      ]
+    }
+  },
+  "scopeNote": "依同款显卡拆解重建。供电座依整板实拍采用 J9，另张微距照片的位号及周围元件不同。热管和接口行程含估计。",
+  "release": {
+    "type": "photo-catalogue",
+    "version": "1.0.138",
+    "revision": 138,
+    "proof": "725f0062a7ffa4bb",
+    "screens": 13,
+    "references": 11,
+    "models": 19,
+    "checked": "2026-12-24T15:21:13.905Z"
+  }
+}

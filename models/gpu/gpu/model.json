@@ -1,0 +1,34 @@
+{
+  "schema": "partscope/model@1",
+  "id": "gpu",
+  "version": "1.1.3",
+  "name": "ROG ASTRAL RTX 5080 OC",
+  "brand": "ASUS",
+  "category": "gpu",
+  "scope": "public",
+  "adapter": "recipe",
+  "order": 15,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "geometry/recipe.json",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json"
+  },
+  "sha256": {
+    "assembly.json": "5dd420cec5941e21794538611eb8872650ee21565fb68f7a0f09995ed6c50917",
+    "cover.webp": "c9a02489c9e118482970f9c86f72d782ad665274e2328cba62252dddda2a563b",
+    "credits.json": "d3700a9e2577afb3ffe9a16c7739d28102bf2d8ddfdc4c1485f8acf173d7636b",
+    "geometry/recipe.json": "4b0f90f1515f527c798c62105866d9f72000e64d5ebdd9497a88c4d23f0faa7b",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "b5f6023e1f0502fd33dbfa9cc64e27a3cb361117a30ae1402334721cb45b8956",
+    "product.json": "14baeace2cff7c8dbdcfd6d2897c46de6dbd3f4a2fd473eb3f21ae79f099c815",
+    "sources.json": "b9e29628c7850be9f5b144dad30f5c3a6317b53c4372f547ed45d3d03c165a1a",
+    "stock/gb203-400-face.json": "0ca6fa67b1bd5106c0bbc11e6c7ea988fe1a7480fc52fe2959a8ab698831168d",
+    "stock/gddr7-fbga266.json": "19dff9cbe10dde1ce96c2231244e37748bf1993f9431f26529c56f7252fa655d",
+    "stock/pcie-x16.json": "76b86a563631424ecfeb420e94ddad64d9b79d14cc267620b928c2fefbc48045",
+    "stock/power-12v2x6-covered.json": "676e6c0403b0aefb67fb47e7a53067f37582b8cfec7f3a78f87af461dcf681e1",
+    "textures/ink.webp": "11094991d59ea2dbbd85f907c73fd19f1d5e62fa64a186a96ecb6d67b426ddde"
+  }
+}

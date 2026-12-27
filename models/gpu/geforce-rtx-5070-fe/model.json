@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "geforce-rtx-5070-fe",
+  "version": "1.1.4",
+  "name": "GeForce RTX 5070 Founders Edition",
+  "brand": "NVIDIA",
+  "category": "gpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "2b6036f116abc49214227462ec93351c8116066fe325dc52178adc6699e50e2b",
+    "cover.webp": "8d6bcd23060281917d1336b8a4d430759639df5f74630183609c859e670130ca",
+    "credits.json": "3c6387c35b3f9cbed74cf67063f8a9377cf1b5c0ca7ca1c8e408e2bb010c8fe2",
+    "fit.glb.br": "5ece71bb0ab55575836d3bc689c6cae3f78a62cf283ef2b54104f0a3b8f82dbd",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "53a61eec1f624659d5d16f9815150e581d4782cfa8bf48e157a6600cfe0dbf97",
+    "product.glb.br": "d013be54ca11ee2fc41e3e6d83fb6613c16d586942ad93c5b703708e663fbc97",
+    "product.json": "44addd9f68b5bf8b2930f07f111c44bc6ed88811232daf56474784e8238c5e90",
+    "sources.json": "462efa3a8ff53af259374efd2329cd6f0829fff5576a43630dfb393c63129968",
+    "viewer.json": "bb4b0a82194084ff268bd61a85e51ee3047af11747e38670f54c44972b7655b3"
+  }
+}

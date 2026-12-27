@@ -1,0 +1,38 @@
+{
+  "links": [
+    "https://rog.asus.com.cn/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/spec/",
+    [
+      "PCI-SIG · CEM 5.0 §11.2",
+      "https://pcisig.com/PCIExpress/Specs/CEM/CardElectromechanical_5.0",
+      "32 GT/s ×16 卡边。金手指、开口和导入斜面按标称外形建模。内部地平面采用规范参考剖面，未测量本卡布线。"
+    ],
+    [
+      "Intel · 12V-2×6 H++ 插合图",
+      "https://cdrdv2-public.intel.com/613768/613768_2.11.pdf#page=65",
+      "图 5-7 至 5-10。插合面由机械图给出，反向外壳与装配空间由实拍核对，供应商型号未确认。"
+    ],
+    [
+      "iXBT · 拆解与双面 PCB 扫描",
+      "https://www.ixbt.com/3dv/asus-rog-astral-geforce-rtx-5080-oc-review.html",
+      "两面独立配准。显存料号、核心、供电控制与 20＋3 相分组采用该拆解样品。"
+    ],
+    [
+      "超能网 · 散热器与装配",
+      "https://post.smzdm.com/p/a746kx05/",
+      "鳍片间距、热管及贴合结构。该文的 19＋4 相说法与另一拆解和电感网络分组有出入，主视图采用后两者一致的 20＋3。"
+    ],
+    [
+      "Overclocking · 轴流扇与接口",
+      "https://en.overclocking.com/review-rog-astral-rtx-5080-oc-edition/",
+      "风扇叶数、挡板开孔与双层 HDMI。"
+    ],
+    [
+      "CG14745BS · Rev 1.00X",
+      "https://forum.levirepair.eu/Thread-ASUS-Geforce-RTX-5080-ROG-Astral-Boardview-CG14745BS-Rev-1-00",
+      "用 PCIe 接触间距换算点位，18 个独立孔位的最大投影偏差约 0.56 mm。仅用作位置及器件对照，同一 PCB 也可能存在不同用料。"
+    ]
+  ],
+  "notes": "显存与主控对应拆解样品。按正反面扫描和 CG14745BS Rev 1.00X 点位交叉校准，实装批次可能不同。接插件突出部位、热管弯折与层间高度按照片估计。 重建扇叶端面和轮廓接缝。清理随包显存焊球的零面积三角形，保留引脚位置和封装外形。 按同版拆板照片复核 PCB、背板固定耳、显示接口、锁钩及板边标记。按整卡 76 mm 厚度重建背板、风扇框架、散热模组和导热接触。PCB 两侧分配尺寸为照片估算。",
+  "revision": "legacy",
+  "adapter": "recipe"
+}
