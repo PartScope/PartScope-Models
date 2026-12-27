@@ -1,0 +1,1100 @@
+{
+  "name": "MEG X870E GODLIKE MAX",
+  "info": {
+    "socket": "AM5",
+    "shape": "E-ATX",
+    "w": 277,
+    "h": 305,
+    "spec": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
+    "manual": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf",
+    "qvl": "https://www.msi.cn/api/v1/product/support/panel?product=MEG-X870E-GODLIKE-MAX&type=cpu",
+    "cpu": {
+      "Ryzen 9 9950X3D2": "7E48v2A1",
+      "Ryzen 9 9950X3D": "7E48v2A0",
+      "Ryzen 7 9800X3D": "7E48v2A0"
+    },
+    "eps": 2,
+    "minimum": null,
+    "powerUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=12",
+    "one": [
+      "DIMMA2"
+    ],
+    "two": [
+      "DIMMA2",
+      "DIMMB2"
+    ],
+    "singleOptions": [
+      [
+        "DIMMA2"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "DIMMA2",
+        "DIMMB2"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": 256,
+    "positions": 4,
+    "memUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=17",
+    "buffered": false,
+    "peg": "PCI_E1",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M2_1",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_2",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_3",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M2_4",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 2,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_5",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      }
+    ],
+    "diskUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=17",
+    "hint": "M2_3 或 M2_5 可避开 USB4 共享，须匹配盘长。",
+    "usbShare": "M2_2",
+    "gpuShare": [],
+    "four": [
+      "DIMMA1",
+      "DIMMA2",
+      "DIMMB1",
+      "DIMMB2"
+    ],
+    "mount": {
+      "width": 277,
+      "height": 305,
+      "thickness": 2.292,
+      "holes": [
+        [
+          33.0211,
+          -6.3514
+        ],
+        [
+          165.0992,
+          -6.3506
+        ],
+        [
+          237.6307,
+          -6.391
+        ],
+        [
+          10.2397,
+          -163.9467
+        ],
+        [
+          165.0211,
+          -163.6821
+        ],
+        [
+          237.287,
+          -163.7179
+        ],
+        [
+          10.1592,
+          -288.2889
+        ],
+        [
+          165.0699,
+          -288.395
+        ],
+        [
+          237.5448,
+          -288.353
+        ]
+      ],
+      "io": {
+        "id": "IO_SHIELD",
+        "min": [
+          -4.131,
+          -156.1,
+          -6.3639
+        ],
+        "max": [
+          -0.2,
+          9,
+          42.584
+        ]
+      },
+      "cpu": {
+        "id": "AM5",
+        "min": [
+          105.465,
+          -120.447,
+          -0.356
+        ],
+        "max": [
+          156.465,
+          -67.947,
+          4.414
+        ]
+      },
+      "peg": {
+        "id": "PCI_E1",
+        "min": [
+          41.3268,
+          -188.2226,
+          -0.377
+        ],
+        "max": [
+          131.9662,
+          -178.346,
+          10.845
+        ]
+      },
+      "outliers": [
+        {
+          "id": "CPU_BACK",
+          "min": [
+            98.805,
+            -146.207,
+            -6.193
+          ],
+          "max": [
+            163.125,
+            -42.187,
+            2.009
+          ]
+        },
+        {
+          "id": "IO_SHIELD",
+          "min": [
+            -4.131,
+            -156.1,
+            -6.3639
+          ],
+          "max": [
+            -0.2,
+            9,
+            42.584
+          ]
+        },
+        {
+          "id": "ATX_PWR1",
+          "min": [
+            253.851,
+            -95.54,
+            -2.338
+          ],
+          "max": [
+            277.286,
+            -44.08,
+            11.1775
+          ]
+        },
+        {
+          "id": "PD_PWR1",
+          "min": [
+            255.475,
+            -117.769,
+            -2.338
+          ],
+          "max": [
+            277.286,
+            -99.909,
+            11.1775
+          ]
+        },
+        {
+          "id": "PCIE_PWR1",
+          "min": [
+            255.471,
+            -243.8569,
+            -2.338
+          ],
+          "max": [
+            277.286,
+            -225.9969,
+            11.1775
+          ]
+        },
+        {
+          "id": "JARGB_V2_1",
+          "min": [
+            265.514,
+            -19.5978,
+            -0.0088
+          ],
+          "max": [
+            276.9864,
+            -9.4962,
+            2.4728
+          ]
+        },
+        {
+          "id": "CPU_FAN1",
+          "min": [
+            264.154,
+            -31.616,
+            -0.187
+          ],
+          "max": [
+            276.9966,
+            -20.926,
+            5.603
+          ]
+        },
+        {
+          "id": "PUMP_SYS1",
+          "min": [
+            264.154,
+            -42.727,
+            -0.186
+          ],
+          "max": [
+            276.9966,
+            -32.037,
+            5.604
+          ]
+        },
+        {
+          "id": "PUMP_SYS2",
+          "min": [
+            264.154,
+            -167.851,
+            -0.182
+          ],
+          "max": [
+            276.9966,
+            -157.161,
+            5.608
+          ]
+        },
+        {
+          "id": "JUSB1",
+          "min": [
+            265.514,
+            -288.3108,
+            0.0562
+          ],
+          "max": [
+            276.9864,
+            -275.6692,
+            5.0778
+          ]
+        },
+        {
+          "id": "JAUD1",
+          "min": [
+            265.514,
+            -302.0518,
+            0.0262
+          ],
+          "max": [
+            276.9864,
+            -289.4102,
+            5.0478
+          ]
+        },
+        {
+          "id": "JUSBC2",
+          "min": [
+            266.075,
+            -134.095,
+            -0.29
+          ],
+          "max": [
+            277.245,
+            -119.805,
+            6.615
+          ]
+        },
+        {
+          "id": "JUSBC1",
+          "min": [
+            266.075,
+            -151.5229,
+            -0.29
+          ],
+          "max": [
+            277.245,
+            -137.2329,
+            6.615
+          ]
+        },
+        {
+          "id": "JUSB3",
+          "min": [
+            264.762,
+            -196.1799,
+            -0.076
+          ],
+          "max": [
+            277.012,
+            -172.7699,
+            8.754
+          ]
+        },
+        {
+          "id": "JUSB2",
+          "min": [
+            264.762,
+            -222.4239,
+            -0.076
+          ],
+          "max": [
+            277.012,
+            -199.0139,
+            8.754
+          ]
+        },
+        {
+          "id": "SATA_P",
+          "min": [
+            262.782,
+            -262.8235,
+            -0.1485
+          ],
+          "max": [
+            277.261,
+            -246.7125,
+            13.1525
+          ]
+        },
+        {
+          "id": "EZ_BRIDGE",
+          "min": [
+            223.096,
+            -171.6,
+            0.409
+          ],
+          "max": [
+            277.197,
+            1.78,
+            31.735
+          ]
+        },
+        {
+          "id": "IO_ARMOR",
+          "min": [
+            -2.573,
+            -157.729,
+            -0.299
+          ],
+          "max": [
+            78.995,
+            8.732,
+            41.107
+          ]
+        },
+        {
+          "id": "DRAGON_LIGHT",
+          "min": [
+            5.4825,
+            -132.804,
+            37.506
+          ],
+          "max": [
+            74.4235,
+            -19.942,
+            39.757
+          ]
+        },
+        {
+          "id": "DRAGON",
+          "min": [
+            6.385,
+            -132.045,
+            41.12
+          ],
+          "max": [
+            74.935,
+            -15.135,
+            42.343
+          ]
+        },
+        {
+          "id": "IO_GLASS",
+          "min": [
+            -2.2805,
+            -156.8967,
+            41.493
+          ],
+          "max": [
+            78.4244,
+            8.1684,
+            42.328
+          ]
+        },
+        {
+          "id": "PCH_SINK",
+          "min": [
+            155.135,
+            -292.831,
+            -2.197
+          ],
+          "max": [
+            276.963,
+            -171.986,
+            14.964
+          ]
+        },
+        {
+          "id": "DASHBOARD",
+          "min": [
+            223.183,
+            -171.489,
+            29.24
+          ],
+          "max": [
+            277.143,
+            2.43,
+            34.243
+          ]
+        },
+        {
+          "id": "DASH_GLASS",
+          "min": [
+            223.183,
+            -171.4099,
+            32.527
+          ],
+          "max": [
+            277.143,
+            2.4301,
+            34.41
+          ]
+        },
+        {
+          "id": "REAR_PLATE",
+          "min": [
+            0.662,
+            -304.421,
+            -6.214
+          ],
+          "max": [
+            276.326,
+            -0.615,
+            -3.57
+          ]
+        },
+        {
+          "id": "REAR_FASTENERS",
+          "min": [
+            0.081,
+            -287.9778,
+            -6.351
+          ],
+          "max": [
+            257.2034,
+            -1.071,
+            -2.175
+          ]
+        }
+      ],
+      "compactThickness": 2.238
+    },
+    "rules": {
+      "slotAllocation": {
+        "M2_4": [
+          "第三长槽降为 ×2",
+          "M2_4 与 PCI_E3 各占两条 Gen4 通道。"
+        ]
+      },
+      "frame": {
+        "seats": {
+          "PCI_E1": {
+            "at": [
+              87.1,
+              182.58,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.004,
+                4.804
+              ],
+              "pcbZ": -0.396,
+              "floor": [
+                3.004,
+                3.004
+              ],
+              "peak": [
+                7.404,
+                7.404
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45821
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45821,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.51
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "ports",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.369
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "wires",
+                      "id": "PYRAMID",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.07345
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45827
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "CLIP1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45827,
+                          4.804
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45945
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCI_E1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.09345
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "CLIP1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45945,
+                          4.804
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.44069,
+                      4.3473
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.41559
+                        ],
+                        [
+                          4.3473,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.26
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "shroud",
+                      "id": "PCH_SINK",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.20795
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "shroud",
+                      "id": "GODLIKE",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.44069
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "backplate",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.26
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.61559,
+                      4.45705
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP1",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61559
+                        ],
+                        [
+                          4.45705,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.46
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "ports",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.481
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "PCI_E2": {
+            "at": [
+              87.1,
+              263.86,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.004,
+                4.804
+              ],
+              "pcbZ": -0.396,
+              "floor": [
+                3.004,
+                3.004
+              ],
+              "peak": [
+                7.404,
+                7.404
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45821
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45821,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.51
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "ports",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.369
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45827
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "CLIP2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45827,
+                          4.804
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.61558,
+                      4.45945
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCI_E2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.09345
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "CLIP2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61558
+                        ],
+                        [
+                          4.45945,
+                          4.804
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.41558,
+                      4.3473
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.41558
+                        ],
+                        [
+                          4.3473,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.26
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "backplate",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.26
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.61559,
+                      4.45705
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "CLIP2",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.61559
+                        ],
+                        [
+                          4.45705,
+                          4.804
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "base",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.46
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "ports",
+                      "id": "AUDIO_GUARD",
+                      "ranges": [
+                        [
+                          3.004,
+                          3.481
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "PCI_E3": {
+            "at": [
+              62.11,
+              284.18,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.004,
+                4.804
+              ],
+              "pcbZ": -0.396,
+              "floor": [
+                3.004,
+                3.004
+              ],
+              "peak": [
+                7.404,
+                7.404
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 64,
+              "springPrimitive": 3
+            }
+          }
+        }
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "PCI_E1",
+        "position": 2,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 5,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "PCI_E2",
+        "position": 6,
+        "mechanical": 16,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "sharesPrimary": 8,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 6 个后窗的槽中心距板顶 263.86 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "PCI_E3",
+        "position": 7,
+        "mechanical": 4,
+        "primary": false,
+        "lanes": 4,
+        "gen": 4,
+        "limitedByM2": "M2_4",
+        "sharedLanes": 2,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ]
+  }
+}
