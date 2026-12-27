@@ -1,0 +1,116 @@
+{
+  "name": "PRIME TX-1600 Noctua",
+  "info": {
+    "size": [
+      210,
+      86,
+      150
+    ],
+    "factor": "ATX",
+    "watts": 1600,
+    "eps": 2,
+    "gpu16": 2,
+    "bodyCenter": [
+      -2.87197,
+      0,
+      0.067
+    ],
+    "screwChecks": {
+      "sha256": "61f8121dbed14738cad87b3cac486e9d6dff18730275dcf3c04344a1b8ed864f",
+      "datum": "ac",
+      "thread": "#6-32 UNC",
+      "diameter": 3.486,
+      "radius": 1.743,
+      "testedReach": 5,
+      "maxAxisOffset": 0.001,
+      "method": "按 PRIME TX-1600 Noctua 金属安装面，沿负 X 用螺纹大径实心圆柱求首个异件的几何接触深度，单位为 mm。已排除面板本孔内螺纹和零厚印刷层。按 0.01 mm 向下截断，未计公差、斜入、螺钉顶端与内部电气间距，超过 5 mm 需重新核实。远处交点不作为装配许可。",
+      "source": "https://www.kitguru.net/components/power-supplies/zardon/seasonic-prime-tx-1600-noctua-edition-titanium/all/1/",
+      "holes": [
+        {
+          "u": 45,
+          "v": 37,
+          "at": [
+            102.12803,
+            45,
+            -36.933
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "clearance": 72.41,
+          "part": "rear-solder",
+          "contact": [
+            29.71043,
+            45.86,
+            -35.41694
+          ]
+        },
+        {
+          "u": -69,
+          "v": 27,
+          "at": [
+            102.12803,
+            -69,
+            -26.933
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "clearance": 79.78,
+          "part": "bulk-3",
+          "contact": [
+            22.34005,
+            -67.257,
+            -26.933
+          ]
+        },
+        {
+          "u": 69,
+          "v": -37,
+          "at": [
+            102.12803,
+            69,
+            37.067
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "clearance": 208.87,
+          "part": "dc-panel",
+          "contact": [
+            -106.75197,
+            67.26644,
+            36.88581
+          ]
+        },
+        {
+          "u": -69,
+          "v": -37,
+          "at": [
+            102.12803,
+            -69,
+            37.067
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "clearance": 208.87,
+          "part": "dc-panel",
+          "contact": [
+            -106.75197,
+            -68.83332,
+            35.33199
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "corsair-sf1000",
+  "version": "1.1.2",
+  "name": "SF1000",
+  "brand": "CORSAIR",
+  "category": "psu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "ad3be0538181be0b1d51076ca99dfebc3f8d64d73892f0ab2e46568e4e00a4df",
+    "cover.webp": "29883b75a47ec14d807e10fb1796a8e8b43e87363a84fda61cfba1dadf72abd7",
+    "credits.json": "5fd508fd4b25385d2f19513fe199089e873dae28d259a3caa68dbda214411c28",
+    "fit.glb.br": "03a7f63a3a53b9874bc8b3b056214e4dd73f1bc05ff89481f1936cac38437209",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "7f94814491f2ae537a73ca0314d817d6e0f0a32369240d2d3b87767c810c333f",
+    "product.glb.br": "498aab6ec9a2374b66a73cf07ba80396a7903ebb5aa3fbdba4e06b1b5a279e29",
+    "product.json": "5541e8cf1d6ac82426c38d9730a91103e2f74d86288461411fd8b23ae6aa67e9",
+    "sources.json": "506df56c222d1dd2869a3107b9dad9f38da6029545db42a3aa8d1dcf8cec1fef",
+    "viewer.json": "4189a203b3e068a512494b3134a721f5190cdbf9a73ede862440d28a2ecf3a08"
+  }
+}

@@ -1,0 +1,7877 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "shell-cover"
+      },
+      {
+        "id": "shell-base"
+      },
+      {
+        "id": "plate-id"
+      },
+      {
+        "id": "accent-l"
+      },
+      {
+        "id": "accent-r"
+      },
+      {
+        "id": "dc-panel"
+      },
+      {
+        "id": "mod-board"
+      },
+      {
+        "id": "mb10"
+      },
+      {
+        "id": "mb18"
+      },
+      {
+        "id": "peripheral-1"
+      },
+      {
+        "id": "peripheral-2"
+      },
+      {
+        "id": "peripheral-3"
+      },
+      {
+        "id": "peripheral-4"
+      },
+      {
+        "id": "peripheral-5"
+      },
+      {
+        "id": "peripheral-6"
+      },
+      {
+        "id": "cpu-pcie-1"
+      },
+      {
+        "id": "cpu-pcie-2"
+      },
+      {
+        "id": "cpu-pcie-3"
+      },
+      {
+        "id": "cpu-pcie-4"
+      },
+      {
+        "id": "cpu-pcie-5"
+      },
+      {
+        "id": "cpu-pcie-6"
+      },
+      {
+        "id": "cpu-pcie-7"
+      },
+      {
+        "id": "cpu-pcie-8"
+      },
+      {
+        "id": "cpu-pcie-9"
+      },
+      {
+        "id": "gpu-a"
+      },
+      {
+        "id": "gpu-b"
+      },
+      {
+        "id": "ac-panel"
+      },
+      {
+        "id": "iec"
+      },
+      {
+        "id": "rocker"
+      },
+      {
+        "id": "hybrid"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "fan-rotor"
+      },
+      {
+        "id": "fan-bearing"
+      },
+      {
+        "id": "fan-motor"
+      },
+      {
+        "id": "fan-cable"
+      },
+      {
+        "id": "fan-grille"
+      },
+      {
+        "id": "fan-mount"
+      },
+      {
+        "id": "main-board"
+      },
+      {
+        "id": "posts"
+      },
+      {
+        "id": "rear-solder"
+      },
+      {
+        "id": "solder-top"
+      },
+      {
+        "id": "ac-shield"
+      },
+      {
+        "id": "ac-filter"
+      },
+      {
+        "id": "choke-main"
+      },
+      {
+        "id": "earth"
+      },
+      {
+        "id": "heatsink-pfc"
+      },
+      {
+        "id": "heatsink-rect"
+      },
+      {
+        "id": "heatsink-llc"
+      },
+      {
+        "id": "heatsink-12"
+      },
+      {
+        "id": "rect-fets"
+      },
+      {
+        "id": "pfc-diode-a"
+      },
+      {
+        "id": "pfc-mos-a"
+      },
+      {
+        "id": "pfc-mos-b"
+      },
+      {
+        "id": "pfc-hidden"
+      },
+      {
+        "id": "llc-switch"
+      },
+      {
+        "id": "pfc-choke-0"
+      },
+      {
+        "id": "pfc-choke-1"
+      },
+      {
+        "id": "tank"
+      },
+      {
+        "id": "bulk-1"
+      },
+      {
+        "id": "bulk-2"
+      },
+      {
+        "id": "bulk-3"
+      },
+      {
+        "id": "main-xfmr-1"
+      },
+      {
+        "id": "main-xfmr-2"
+      },
+      {
+        "id": "sr-a"
+      },
+      {
+        "id": "sr-b"
+      },
+      {
+        "id": "sr-clamps"
+      },
+      {
+        "id": "out-bank"
+      },
+      {
+        "id": "standby"
+      },
+      {
+        "id": "link"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "controller-opto"
+      },
+      {
+        "id": "controller-ic"
+      },
+      {
+        "id": "controller-aux"
+      },
+      {
+        "id": "controller-passives"
+      },
+      {
+        "id": "dc-board"
+      },
+      {
+        "id": "dc-controller"
+      },
+      {
+        "id": "dc-chokes"
+      },
+      {
+        "id": "rear-controls"
+      },
+      {
+        "id": "rear-copper"
+      },
+      {
+        "id": "standby-control"
+      },
+      {
+        "id": "output-link"
+      }
+    ],
+    "shots": {
+      "shell-cover": {
+        "main": {
+          "view": "detail",
+          "target": "shell-cover",
+          "frame": [
+            "shell-cover"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "shell-base": {
+        "main": {
+          "view": "detail",
+          "target": "shell-base",
+          "frame": [
+            "shell-base"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ]
+        }
+      },
+      "plate-id": {
+        "main": {
+          "view": "detail",
+          "target": "plate-id",
+          "frame": [
+            "plate-id"
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "up": [
+            1,
+            0,
+            0
+          ],
+          "hidden": [],
+          "fit": 1.14,
+          "lit": []
+        }
+      },
+      "accent-l": {
+        "main": {
+          "view": "detail",
+          "target": "accent-l",
+          "frame": [
+            "accent-l"
+          ],
+          "direction": [
+            -0.15,
+            -1,
+            0.12
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "accent-r": {
+        "main": {
+          "view": "detail",
+          "target": "accent-r",
+          "frame": [
+            "accent-r"
+          ],
+          "direction": [
+            0.22,
+            1,
+            0.13
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "dc-panel": {
+        "main": {
+          "view": "detail",
+          "target": "dc-panel",
+          "frame": [
+            "dc-panel"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.3,
+          "lit": []
+        }
+      },
+      "mod-board": {
+        "main": {
+          "view": "detail",
+          "target": "mod-board",
+          "frame": [
+            "mod-board"
+          ],
+          "direction": [
+            1,
+            -0.09,
+            0.15
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "sr-a",
+            "sr-b",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "ac-shield",
+            "ac-filter",
+            "earth",
+            "heatsink-rect",
+            "rect-fets",
+            "choke-main",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic",
+            "out-bank",
+            "output-link",
+            "dc-chokes",
+            "dc-board",
+            "dc-controller",
+            "link",
+            "standby",
+            "standby-control",
+            "main-board",
+            "solder-top",
+            "rear-solder"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "mb10": {
+        "main": {
+          "view": "detail",
+          "target": "mb10",
+          "frame": [
+            "mb10"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "mb18": {
+        "main": {
+          "view": "detail",
+          "target": "mb18",
+          "frame": [
+            "mb18"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-1": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-1",
+          "frame": [
+            "peripheral-1"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-2": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-2",
+          "frame": [
+            "peripheral-2"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-3": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-3",
+          "frame": [
+            "peripheral-3"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-4": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-4",
+          "frame": [
+            "peripheral-4"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-5": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-5",
+          "frame": [
+            "peripheral-5"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "peripheral-6": {
+        "main": {
+          "view": "detail",
+          "target": "peripheral-6",
+          "frame": [
+            "peripheral-6"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-1": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-1",
+          "frame": [
+            "cpu-pcie-1"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-2": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-2",
+          "frame": [
+            "cpu-pcie-2"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-3": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-3",
+          "frame": [
+            "cpu-pcie-3"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-4": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-4",
+          "frame": [
+            "cpu-pcie-4"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-5": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-5",
+          "frame": [
+            "cpu-pcie-5"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-6": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-6",
+          "frame": [
+            "cpu-pcie-6"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-7": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-7",
+          "frame": [
+            "cpu-pcie-7"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-8": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-8",
+          "frame": [
+            "cpu-pcie-8"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "cpu-pcie-9": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-pcie-9",
+          "frame": [
+            "cpu-pcie-9"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "gpu-a": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-a",
+          "frame": [
+            "gpu-a"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "gpu-b": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-b",
+          "frame": [
+            "gpu-b"
+          ],
+          "direction": [
+            -1,
+            0.044,
+            0.056
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.82,
+          "lit": []
+        }
+      },
+      "ac-panel": {
+        "main": {
+          "view": "detail",
+          "target": "ac-panel",
+          "frame": [
+            "ac-panel"
+          ],
+          "direction": [
+            1,
+            -0.088,
+            0.083
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.42,
+          "lit": []
+        }
+      },
+      "iec": {
+        "main": {
+          "view": "detail",
+          "target": "iec",
+          "frame": [
+            "iec"
+          ],
+          "direction": [
+            1,
+            -0.088,
+            0.083
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.42,
+          "lit": []
+        }
+      },
+      "rocker": {
+        "main": {
+          "view": "detail",
+          "target": "rocker",
+          "frame": [
+            "rocker"
+          ],
+          "direction": [
+            1,
+            -0.088,
+            0.083
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.42,
+          "lit": []
+        }
+      },
+      "hybrid": {
+        "main": {
+          "view": "detail",
+          "target": "hybrid",
+          "frame": [
+            "hybrid"
+          ],
+          "direction": [
+            1,
+            -0.088,
+            0.083
+          ],
+          "up": [
+            0,
+            0,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.42,
+          "lit": []
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            0.05,
+            0.081,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "shell-base",
+            "plate-id",
+            "accent-l",
+            "accent-r",
+            "dc-panel",
+            "mod-board",
+            "mb10",
+            "mb18",
+            "peripheral-1",
+            "peripheral-2",
+            "peripheral-3",
+            "peripheral-4",
+            "peripheral-5",
+            "peripheral-6",
+            "cpu-pcie-1",
+            "cpu-pcie-2",
+            "cpu-pcie-3",
+            "cpu-pcie-4",
+            "cpu-pcie-5",
+            "cpu-pcie-6",
+            "cpu-pcie-7",
+            "cpu-pcie-8",
+            "cpu-pcie-9",
+            "gpu-a",
+            "gpu-b",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "main-board",
+            "posts",
+            "rear-solder",
+            "solder-top",
+            "ac-shield",
+            "ac-filter",
+            "choke-main",
+            "earth",
+            "heatsink-pfc",
+            "heatsink-rect",
+            "heatsink-llc",
+            "heatsink-12",
+            "rect-fets",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "llc-switch",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "sr-a",
+            "sr-b",
+            "sr-clamps",
+            "out-bank",
+            "standby",
+            "link",
+            "controller",
+            "controller-opto",
+            "controller-ic",
+            "controller-aux",
+            "controller-passives",
+            "dc-board",
+            "dc-controller",
+            "dc-chokes",
+            "rear-controls",
+            "rear-copper",
+            "standby-control",
+            "output-link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "fan-rotor": {
+        "main": {
+          "view": "detail",
+          "target": "fan-rotor",
+          "frame": [
+            "fan-rotor"
+          ],
+          "direction": [
+            0,
+            -0.43,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-l",
+            "accent-r",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.29,
+          "lit": []
+        }
+      },
+      "fan-bearing": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bearing",
+          "frame": [
+            "fan-bearing"
+          ],
+          "direction": [
+            0.3,
+            -0.48,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-l",
+            "accent-r",
+            "fan-grille",
+            "fan-mount",
+            "fan-rotor",
+            "fan-frame",
+            "fan-motor",
+            "fan-cable"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "fan-motor": {
+        "main": {
+          "view": "detail",
+          "target": "fan-motor",
+          "frame": [
+            "fan-motor"
+          ],
+          "direction": [
+            0.29,
+            -0.75,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-l",
+            "accent-r",
+            "fan-grille",
+            "fan-mount",
+            "fan-rotor",
+            "fan-bearing"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "fan-cable": {
+        "main": {
+          "view": "detail",
+          "target": "fan-cable",
+          "frame": [
+            "fan-cable"
+          ],
+          "direction": [
+            0.21,
+            -0.07,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "shell-base",
+            "plate-id",
+            "accent-l",
+            "accent-r",
+            "dc-panel",
+            "mod-board",
+            "mb10",
+            "mb18",
+            "peripheral-1",
+            "peripheral-2",
+            "peripheral-3",
+            "peripheral-4",
+            "peripheral-5",
+            "peripheral-6",
+            "cpu-pcie-1",
+            "cpu-pcie-2",
+            "cpu-pcie-3",
+            "cpu-pcie-4",
+            "cpu-pcie-5",
+            "cpu-pcie-6",
+            "cpu-pcie-7",
+            "cpu-pcie-8",
+            "cpu-pcie-9",
+            "gpu-a",
+            "gpu-b",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "main-board",
+            "posts",
+            "rear-solder",
+            "solder-top",
+            "ac-shield",
+            "ac-filter",
+            "choke-main",
+            "earth",
+            "heatsink-pfc",
+            "heatsink-rect",
+            "heatsink-llc",
+            "heatsink-12",
+            "rect-fets",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "llc-switch",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "sr-a",
+            "sr-b",
+            "sr-clamps",
+            "out-bank",
+            "standby",
+            "link",
+            "controller",
+            "controller-opto",
+            "controller-ic",
+            "controller-aux",
+            "controller-passives",
+            "dc-board",
+            "dc-controller",
+            "dc-chokes",
+            "rear-controls",
+            "rear-copper",
+            "standby-control",
+            "output-link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "fan-grille": {
+        "main": {
+          "view": "detail",
+          "target": "fan-grille",
+          "frame": [
+            "fan-grille"
+          ],
+          "direction": [
+            0,
+            -0.1,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "fan-mount": {
+        "main": {
+          "view": "detail",
+          "target": "fan-mount",
+          "frame": [
+            "fan-mount"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille"
+          ]
+        }
+      },
+      "main-board": {
+        "main": {
+          "view": "detail",
+          "target": "main-board",
+          "frame": [
+            "main-board"
+          ],
+          "direction": [
+            0,
+            -0.22,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "shell-base",
+            "plate-id",
+            "accent-l",
+            "accent-r",
+            "dc-panel",
+            "mod-board",
+            "mb10",
+            "mb18",
+            "peripheral-1",
+            "peripheral-2",
+            "peripheral-3",
+            "peripheral-4",
+            "peripheral-5",
+            "peripheral-6",
+            "cpu-pcie-1",
+            "cpu-pcie-2",
+            "cpu-pcie-3",
+            "cpu-pcie-4",
+            "cpu-pcie-5",
+            "cpu-pcie-6",
+            "cpu-pcie-7",
+            "cpu-pcie-8",
+            "cpu-pcie-9",
+            "gpu-a",
+            "gpu-b",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "ac-shield",
+            "ac-filter",
+            "choke-main",
+            "earth",
+            "heatsink-pfc",
+            "heatsink-rect",
+            "heatsink-llc",
+            "heatsink-12",
+            "rect-fets",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "llc-switch",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "sr-a",
+            "sr-b",
+            "sr-clamps",
+            "out-bank",
+            "standby",
+            "link",
+            "controller",
+            "controller-opto",
+            "controller-ic",
+            "controller-aux",
+            "controller-passives",
+            "dc-board",
+            "dc-controller",
+            "dc-chokes",
+            "standby-control",
+            "output-link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "posts": {
+        "main": {
+          "view": "detail",
+          "target": "posts",
+          "frame": [
+            "posts"
+          ],
+          "direction": [
+            0,
+            -0.07,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "plate-id",
+            "shell-base"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "rear-solder": {
+        "main": {
+          "view": "detail",
+          "target": "rear-solder",
+          "frame": [
+            "rear-solder"
+          ],
+          "direction": [
+            0,
+            -0.07,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "plate-id",
+            "shell-base"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "solder-top": {
+        "main": {
+          "view": "detail",
+          "target": "solder-top",
+          "frame": [
+            "solder-top"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "ac-shield": {
+        "main": {
+          "view": "detail",
+          "target": "ac-shield",
+          "frame": [
+            "ac-shield"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "ac-filter": {
+        "main": {
+          "view": "detail",
+          "target": "ac-filter",
+          "frame": [
+            "ac-filter"
+          ],
+          "direction": [
+            0.37,
+            -0.59,
+            0.97
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "ac-shield",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "earth"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "choke-main": {
+        "main": {
+          "view": "detail",
+          "target": "choke-main",
+          "frame": [
+            "choke-main"
+          ],
+          "direction": [
+            0.37,
+            -0.59,
+            0.97
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "ac-shield",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "earth"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "earth": {
+        "main": {
+          "view": "detail",
+          "target": "earth",
+          "frame": [
+            "earth"
+          ],
+          "direction": [
+            0.21,
+            0.35,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "heatsink-pfc": {
+        "main": {
+          "view": "detail",
+          "target": "heatsink-pfc",
+          "frame": [
+            "heatsink-pfc"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "heatsink-rect": {
+        "main": {
+          "view": "detail",
+          "target": "heatsink-rect",
+          "frame": [
+            "heatsink-rect"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "heatsink-llc": {
+        "main": {
+          "view": "detail",
+          "target": "heatsink-llc",
+          "frame": [
+            "heatsink-llc"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "heatsink-12": {
+        "main": {
+          "view": "detail",
+          "target": "heatsink-12",
+          "frame": [
+            "heatsink-12"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "rect-fets": {
+        "main": {
+          "view": "detail",
+          "target": "rect-fets",
+          "frame": [
+            "rect-fets"
+          ],
+          "direction": [
+            0.1,
+            -1,
+            0.36
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-rect",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "link",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "pfc-diode-a": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-diode-a",
+          "frame": [
+            "pfc-diode-a"
+          ],
+          "direction": [
+            0.085,
+            -1,
+            0.22
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.45,
+          "lit": []
+        }
+      },
+      "pfc-mos-a": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-mos-a",
+          "frame": [
+            "pfc-mos-a"
+          ],
+          "direction": [
+            0.085,
+            -1,
+            0.22
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.45,
+          "lit": []
+        }
+      },
+      "pfc-mos-b": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-mos-b",
+          "frame": [
+            "pfc-mos-b"
+          ],
+          "direction": [
+            0.085,
+            -1,
+            0.22
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.45,
+          "lit": []
+        }
+      },
+      "pfc-hidden": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-hidden",
+          "frame": [
+            "pfc-hidden"
+          ],
+          "direction": [
+            0.085,
+            -1,
+            0.22
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.45,
+          "lit": []
+        }
+      },
+      "llc-switch": {
+        "main": {
+          "view": "detail",
+          "target": "llc-switch",
+          "frame": [
+            "llc-switch"
+          ],
+          "direction": [
+            1,
+            -0.11,
+            0.55
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "ac-shield",
+            "ac-filter",
+            "earth",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "heatsink-rect",
+            "rect-fets",
+            "choke-main",
+            "heatsink-llc",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "pfc-choke-0": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-choke-0",
+          "frame": [
+            "pfc-choke-0"
+          ],
+          "direction": [
+            -0.016,
+            -1,
+            0.49
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-pfc",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "pfc-choke-1": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-choke-1",
+          "frame": [
+            "pfc-choke-1"
+          ],
+          "direction": [
+            -0.016,
+            -1,
+            0.49
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-pfc",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "tank": {
+        "main": {
+          "view": "detail",
+          "target": "tank",
+          "frame": [
+            "tank"
+          ],
+          "direction": [
+            1,
+            -0.11,
+            0.55
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "ac-shield",
+            "ac-filter",
+            "earth",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "heatsink-rect",
+            "rect-fets",
+            "choke-main",
+            "heatsink-llc",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "bulk-1": {
+        "main": {
+          "view": "detail",
+          "target": "bulk-1",
+          "frame": [
+            "bulk-1"
+          ],
+          "direction": [
+            -0.14,
+            -0.66,
+            1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "bulk-2": {
+        "main": {
+          "view": "detail",
+          "target": "bulk-2",
+          "frame": [
+            "bulk-2"
+          ],
+          "direction": [
+            -0.14,
+            -0.66,
+            1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "bulk-3": {
+        "main": {
+          "view": "detail",
+          "target": "bulk-3",
+          "frame": [
+            "bulk-3"
+          ],
+          "direction": [
+            -0.14,
+            -0.66,
+            1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "main-xfmr-1": {
+        "main": {
+          "view": "detail",
+          "target": "main-xfmr-1",
+          "frame": [
+            "main-xfmr-1"
+          ],
+          "direction": [
+            -0.14,
+            -0.54,
+            1.28
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "main-xfmr-2": {
+        "main": {
+          "view": "detail",
+          "target": "main-xfmr-2",
+          "frame": [
+            "main-xfmr-2"
+          ],
+          "direction": [
+            -0.14,
+            -0.54,
+            1.28
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "sr-a": {
+        "main": {
+          "view": "detail",
+          "target": "sr-a",
+          "frame": [
+            "sr-a"
+          ],
+          "direction": [
+            1,
+            0.03,
+            0.34
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "heatsink-rect",
+            "rect-fets",
+            "choke-main",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "ac-shield",
+            "ac-filter",
+            "earth",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "sr-b": {
+        "main": {
+          "view": "detail",
+          "target": "sr-b",
+          "frame": [
+            "sr-b"
+          ],
+          "direction": [
+            1,
+            0.03,
+            0.34
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "heatsink-rect",
+            "rect-fets",
+            "choke-main",
+            "heatsink-pfc",
+            "pfc-choke-0",
+            "pfc-choke-1",
+            "pfc-diode-a",
+            "pfc-mos-a",
+            "pfc-mos-b",
+            "pfc-hidden",
+            "ac-panel",
+            "iec",
+            "rocker",
+            "hybrid",
+            "ac-shield",
+            "ac-filter",
+            "earth",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "sr-clamps": {
+        "main": {
+          "view": "detail",
+          "target": "sr-clamps",
+          "frame": [
+            "sr-clamps"
+          ],
+          "direction": [
+            0.48,
+            0.22,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "main-xfmr-1",
+            "main-xfmr-2"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "out-bank": {
+        "main": {
+          "view": "detail",
+          "target": "out-bank",
+          "frame": [
+            "out-bank"
+          ],
+          "direction": [
+            0.35,
+            -0.34,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "standby": {
+        "main": {
+          "view": "detail",
+          "target": "standby",
+          "frame": [
+            "standby"
+          ],
+          "direction": [
+            0.04,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "link": {
+        "main": {
+          "view": "detail",
+          "target": "link",
+          "frame": [
+            "link"
+          ],
+          "direction": [
+            0.28,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.13,
+            -1,
+            0.18
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "controller-opto": {
+        "main": {
+          "view": "detail",
+          "target": "controller-opto",
+          "frame": [
+            "controller-opto"
+          ],
+          "direction": [
+            0.1,
+            -1,
+            0.1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "controller-ic": {
+        "main": {
+          "view": "detail",
+          "target": "controller-ic",
+          "frame": [
+            "controller-ic"
+          ],
+          "direction": [
+            0.1,
+            -1,
+            0.1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "controller-aux": {
+        "main": {
+          "view": "detail",
+          "target": "controller-aux",
+          "frame": [
+            "controller-aux"
+          ],
+          "direction": [
+            0.1,
+            -1,
+            0.1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "controller-passives": {
+        "main": {
+          "view": "detail",
+          "target": "controller-passives",
+          "frame": [
+            "controller-passives"
+          ],
+          "direction": [
+            0.1,
+            -1,
+            0.1
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "dc-board": {
+        "main": {
+          "view": "detail",
+          "target": "dc-board",
+          "frame": [
+            "dc-board"
+          ],
+          "direction": [
+            1,
+            0.21,
+            0.34
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "sr-a",
+            "sr-b",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "standby",
+            "out-bank",
+            "output-link",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "dc-controller": {
+        "main": {
+          "view": "detail",
+          "target": "dc-controller",
+          "frame": [
+            "dc-controller"
+          ],
+          "direction": [
+            1,
+            0.21,
+            0.34
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "sr-a",
+            "sr-b",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "standby",
+            "out-bank",
+            "output-link",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "dc-chokes": {
+        "main": {
+          "view": "detail",
+          "target": "dc-chokes",
+          "frame": [
+            "dc-chokes"
+          ],
+          "direction": [
+            1,
+            0.21,
+            0.34
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "sr-a",
+            "sr-b",
+            "main-xfmr-1",
+            "main-xfmr-2",
+            "heatsink-llc",
+            "llc-switch",
+            "tank",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3",
+            "standby",
+            "out-bank",
+            "output-link",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "rear-controls": {
+        "main": {
+          "view": "detail",
+          "target": "rear-controls",
+          "frame": [
+            "rear-controls"
+          ],
+          "direction": [
+            0,
+            -0.07,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "plate-id",
+            "shell-base"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "rear-copper": {
+        "main": {
+          "view": "detail",
+          "target": "rear-copper",
+          "frame": [
+            "rear-copper"
+          ],
+          "direction": [
+            0,
+            -0.07,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "plate-id",
+            "shell-base"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "standby-control": {
+        "main": {
+          "view": "detail",
+          "target": "standby-control",
+          "frame": [
+            "standby-control"
+          ],
+          "direction": [
+            0.04,
+            -0.42,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "controller",
+            "controller-passives",
+            "controller-aux",
+            "controller-opto",
+            "controller-ic",
+            "bulk-1",
+            "bulk-2",
+            "bulk-3"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      },
+      "output-link": {
+        "main": {
+          "view": "detail",
+          "target": "output-link",
+          "frame": [
+            "output-link"
+          ],
+          "direction": [
+            0.35,
+            -0.34,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "hidden": [
+            "shell-cover",
+            "accent-r",
+            "accent-l",
+            "fan-frame",
+            "fan-rotor",
+            "fan-bearing",
+            "fan-motor",
+            "fan-cable",
+            "fan-grille",
+            "fan-mount",
+            "heatsink-12",
+            "sr-clamps",
+            "link"
+          ],
+          "fit": 1.56,
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "shell-cover": "shell-cover",
+      "shell-base": "shell-base",
+      "plate-id": "plate-id",
+      "accent-l": "accent-l",
+      "accent-r": "accent-r",
+      "dc-panel": "dc-panel",
+      "mod-board": "mod-board",
+      "mb10": "mb10",
+      "mb18": "mb18",
+      "peripheral-1": "peripheral-1",
+      "peripheral-2": "peripheral-2",
+      "peripheral-3": "peripheral-3",
+      "peripheral-4": "peripheral-4",
+      "peripheral-5": "peripheral-5",
+      "peripheral-6": "peripheral-6",
+      "cpu-pcie-1": "cpu-pcie-1",
+      "cpu-pcie-2": "cpu-pcie-2",
+      "cpu-pcie-3": "cpu-pcie-3",
+      "cpu-pcie-4": "cpu-pcie-4",
+      "cpu-pcie-5": "cpu-pcie-5",
+      "cpu-pcie-6": "cpu-pcie-6",
+      "cpu-pcie-7": "cpu-pcie-7",
+      "cpu-pcie-8": "cpu-pcie-8",
+      "cpu-pcie-9": "cpu-pcie-9",
+      "gpu-a": "gpu-a",
+      "gpu-b": "gpu-b",
+      "ac-panel": "ac-panel",
+      "iec": "iec",
+      "rocker": "rocker",
+      "hybrid": "hybrid",
+      "fan-frame": "fan-frame",
+      "fan-rotor": "fan-rotor",
+      "fan-bearing": "fan-bearing",
+      "fan-motor": "fan-motor",
+      "fan-cable": "fan-cable",
+      "fan-grille": "fan-grille",
+      "fan-mount": "fan-mount",
+      "main-board": "main-board",
+      "posts": "posts",
+      "rear-solder": "rear-solder",
+      "solder-top": "solder-top",
+      "ac-shield": "ac-shield",
+      "ac-filter": "ac-filter",
+      "choke-main": "choke-main",
+      "earth": "earth",
+      "heatsink-pfc": "heatsink-pfc",
+      "heatsink-rect": "heatsink-rect",
+      "heatsink-llc": "heatsink-llc",
+      "heatsink-12": "heatsink-12",
+      "rect-fets": "rect-fets",
+      "pfc-diode-a": "pfc-diode-a",
+      "pfc-mos-a": "pfc-mos-a",
+      "pfc-mos-b": "pfc-mos-b",
+      "pfc-hidden": "pfc-hidden",
+      "llc-switch": "llc-switch",
+      "pfc-choke-0": "pfc-choke-0",
+      "pfc-choke-1": "pfc-choke-1",
+      "tank": "tank",
+      "bulk-1": "bulk-1",
+      "bulk-2": "bulk-2",
+      "bulk-3": "bulk-3",
+      "main-xfmr-1": "main-xfmr-1",
+      "main-xfmr-2": "main-xfmr-2",
+      "sr-a": "sr-a",
+      "sr-b": "sr-b",
+      "sr-clamps": "sr-clamps",
+      "out-bank": "out-bank",
+      "standby": "standby",
+      "link": "link",
+      "controller": "controller",
+      "controller-opto": "controller-opto",
+      "controller-ic": "controller-ic",
+      "controller-aux": "controller-aux",
+      "controller-passives": "controller-passives",
+      "dc-board": "dc-board",
+      "dc-controller": "dc-controller",
+      "dc-chokes": "dc-chokes",
+      "rear-controls": "rear-controls",
+      "rear-copper": "rear-copper",
+      "standby-control": "standby-control",
+      "output-link": "output-link"
+    },
+    "markers": [
+      {
+        "part": "shell-cover",
+        "owner": "shell-cover",
+        "origin": [
+          145,
+          0,
+          1
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "cpu-pcie-4",
+        "owner": "cpu-pcie-4",
+        "origin": [
+          -2.62197,
+          56.36771,
+          0.00362
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "gpu-a",
+        "owner": "gpu-a",
+        "origin": [
+          -2.62197,
+          77.50771,
+          0.00362
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "gpu-b",
+        "owner": "gpu-b",
+        "origin": [
+          -2.62197,
+          77.50771,
+          19.56362
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fan-rotor",
+        "owner": "fan-rotor",
+        "origin": [
+          112.25641,
+          110.62631,
+          34.85708
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "fan-grille",
+        "owner": "fan-grille",
+        "origin": [
+          65.86398,
+          44.16955,
+          42.30651
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "main-xfmr-1",
+        "owner": "main-xfmr-1",
+        "rear": false,
+        "covered": true,
+        "cover": false,
+        "origin": [
+          87.24,
+          31.86,
+          7.317
+        ]
+      },
+      {
+        "part": "bulk-2",
+        "owner": "bulk-2",
+        "rear": false,
+        "covered": true,
+        "cover": false,
+        "origin": [
+          97.66014,
+          108.34109,
+          13.4835
+        ]
+      },
+      {
+        "part": "pfc-choke-1",
+        "owner": "pfc-choke-1",
+        "rear": false,
+        "covered": true,
+        "cover": false,
+        "origin": [
+          179.61008,
+          104.20062,
+          4.522
+        ]
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.61,
+          0.71,
+          1.12
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.024,
+          -0.063,
+          -1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.04,
+          -0.31,
+          1
+        ],
+        "hidden": [
+          "shell-cover",
+          "accent-r",
+          "accent-l",
+          "fan-frame",
+          "fan-rotor",
+          "fan-bearing",
+          "fan-motor",
+          "fan-cable",
+          "fan-grille",
+          "fan-mount"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.61,
+          -1,
+          0.54
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "shell-cover",
+      "part": "shell-cover",
+      "label": "黑色折弯上罩与冲压侧板",
+      "name": "黑色折弯上罩与冲压侧板",
+      "subtitle": "黑色折弯上罩与冲压侧板",
+      "title": "黑色折弯上罩与冲压侧板",
+      "description": "黑色喷粉钢罩，棕色栅板与两侧联名饰板单独折弯。侧面按斜槽、端头安装孔和下沿搭接缝配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "shell-base",
+      "part": "shell-base",
+      "label": "底壳与绝缘托片",
+      "name": "底壳与绝缘托片",
+      "subtitle": "底壳与绝缘托片",
+      "title": "底壳与绝缘托片",
+      "description": "本体外形 210 × 150 × 86 mm，扣除外凸摇臂、标签和插口法兰。内侧折边及绝缘托片厚度按可见边界估计。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "chassis"
+    },
+    {
+      "id": "plate-id",
+      "part": "plate-id",
+      "label": "SSR-1600TR² NE · 电气铭牌",
+      "name": "SSR-1600TR² NE · 电气铭牌",
+      "subtitle": "SSR-1600TR² NE · 电气铭牌",
+      "title": "SSR-1600TR² NE · 电气铭牌",
+      "description": "同版铭牌标有 115–240 V 时 1600 W、100–240 V 时 1300 W。−12 V 为 0.5 A，+5 VSB 为 3 A。序号与二维码留空。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "accent-l",
+      "part": "accent-l",
+      "label": "棕色联名折边 · 左侧",
+      "name": "棕色联名折边 · 左侧",
+      "subtitle": "棕色联名折边 · 左侧",
+      "title": "棕色联名折边 · 左侧",
+      "description": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "trim"
+    },
+    {
+      "id": "accent-r",
+      "part": "accent-r",
+      "label": "棕色联名折边 · 右侧",
+      "name": "棕色联名折边 · 右侧",
+      "subtitle": "棕色联名折边 · 右侧",
+      "title": "棕色联名折边 · 右侧",
+      "description": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "trim"
+    },
+    {
+      "id": "dc-panel",
+      "part": "dc-panel",
+      "label": "全模组端 · 独立开窗面板",
+      "name": "全模组端 · 独立开窗面板",
+      "subtitle": "全模组端 · 独立开窗面板",
+      "title": "全模组端 · 独立开窗面板",
+      "description": "左端 19 个插座，三排，共 168 个端子位置。面板每座留锁止开口，主板输出分为 10 针与 18 针。端子数量不表示针脚接线。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "mod-board",
+      "part": "mod-board",
+      "label": "模组连接器 PCB",
+      "name": "模组连接器 PCB",
+      "subtitle": "模组连接器 PCB",
+      "title": "模组连接器 PCB",
+      "description": "板端插座经垂直直焊尾接入模组板，背面保留焊脚、过孔环、定位支柱及附加滤波件。背面覆铜没有逐网复刻。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "mb10",
+      "part": "mb10",
+      "label": "主板分体座 · 10 针",
+      "name": "主板分体座 · 10 针",
+      "subtitle": "主板分体座 · 10 针",
+      "title": "主板分体座 · 10 针",
+      "description": "双排 5 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "mb18",
+      "part": "mb18",
+      "label": "主板分体座 · 18 针",
+      "name": "主板分体座 · 18 针",
+      "subtitle": "主板分体座 · 18 针",
+      "title": "主板分体座 · 18 针",
+      "description": "双排 9 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-1",
+      "part": "peripheral-1",
+      "label": "外设模组座 1 · 6 针",
+      "name": "外设模组座 1 · 6 针",
+      "subtitle": "外设模组座 1 · 6 针",
+      "title": "外设模组座 1 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-2",
+      "part": "peripheral-2",
+      "label": "外设模组座 2 · 6 针",
+      "name": "外设模组座 2 · 6 针",
+      "subtitle": "外设模组座 2 · 6 针",
+      "title": "外设模组座 2 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-3",
+      "part": "peripheral-3",
+      "label": "外设模组座 3 · 6 针",
+      "name": "外设模组座 3 · 6 针",
+      "subtitle": "外设模组座 3 · 6 针",
+      "title": "外设模组座 3 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-4",
+      "part": "peripheral-4",
+      "label": "外设模组座 4 · 6 针",
+      "name": "外设模组座 4 · 6 针",
+      "subtitle": "外设模组座 4 · 6 针",
+      "title": "外设模组座 4 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-5",
+      "part": "peripheral-5",
+      "label": "外设模组座 5 · 6 针",
+      "name": "外设模组座 5 · 6 针",
+      "subtitle": "外设模组座 5 · 6 针",
+      "title": "外设模组座 5 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "peripheral-6",
+      "part": "peripheral-6",
+      "label": "外设模组座 6 · 6 针",
+      "name": "外设模组座 6 · 6 针",
+      "subtitle": "外设模组座 6 · 6 针",
+      "title": "外设模组座 6 · 6 针",
+      "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-1",
+      "part": "cpu-pcie-1",
+      "label": "CPU / PCIe 模组座 1 · 8 针",
+      "name": "CPU / PCIe 模组座 1 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 1 · 8 针",
+      "title": "CPU / PCIe 模组座 1 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-2",
+      "part": "cpu-pcie-2",
+      "label": "CPU / PCIe 模组座 2 · 8 针",
+      "name": "CPU / PCIe 模组座 2 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 2 · 8 针",
+      "title": "CPU / PCIe 模组座 2 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-3",
+      "part": "cpu-pcie-3",
+      "label": "CPU / PCIe 模组座 3 · 8 针",
+      "name": "CPU / PCIe 模组座 3 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 3 · 8 针",
+      "title": "CPU / PCIe 模组座 3 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-4",
+      "part": "cpu-pcie-4",
+      "label": "CPU / PCIe 模组座 4 · 8 针",
+      "name": "CPU / PCIe 模组座 4 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 4 · 8 针",
+      "title": "CPU / PCIe 模组座 4 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-5",
+      "part": "cpu-pcie-5",
+      "label": "CPU / PCIe 模组座 5 · 8 针",
+      "name": "CPU / PCIe 模组座 5 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 5 · 8 针",
+      "title": "CPU / PCIe 模组座 5 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-6",
+      "part": "cpu-pcie-6",
+      "label": "CPU / PCIe 模组座 6 · 8 针",
+      "name": "CPU / PCIe 模组座 6 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 6 · 8 针",
+      "title": "CPU / PCIe 模组座 6 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-7",
+      "part": "cpu-pcie-7",
+      "label": "CPU / PCIe 模组座 7 · 8 针",
+      "name": "CPU / PCIe 模组座 7 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 7 · 8 针",
+      "title": "CPU / PCIe 模组座 7 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-8",
+      "part": "cpu-pcie-8",
+      "label": "CPU / PCIe 模组座 8 · 8 针",
+      "name": "CPU / PCIe 模组座 8 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 8 · 8 针",
+      "title": "CPU / PCIe 模组座 8 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-pcie-9",
+      "part": "cpu-pcie-9",
+      "label": "CPU / PCIe 模组座 9 · 8 针",
+      "name": "CPU / PCIe 模组座 9 · 8 针",
+      "subtitle": "CPU / PCIe 模组座 9 · 8 针",
+      "title": "CPU / PCIe 模组座 9 · 8 针",
+      "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "gpu-a",
+      "part": "gpu-a",
+      "label": "PCIe 5.1 · 12V-2×6 上座",
+      "name": "PCIe 5.1 · 12V-2×6 上座",
+      "subtitle": "PCIe 5.1 · 12V-2×6 上座",
+      "title": "PCIe 5.1 · 12V-2×6 上座",
+      "description": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "gpu-b",
+      "part": "gpu-b",
+      "label": "PCIe 5.1 · 12V-2×6 下座",
+      "name": "PCIe 5.1 · 12V-2×6 下座",
+      "subtitle": "PCIe 5.1 · 12V-2×6 下座",
+      "title": "PCIe 5.1 · 12V-2×6 下座",
+      "description": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "ac-panel",
+      "part": "ac-panel",
+      "label": "交流端蜂窝排风窗",
+      "name": "交流端蜂窝排风窗",
+      "subtitle": "交流端蜂窝排风窗",
+      "title": "交流端蜂窝排风窗",
+      "description": "按 KitGuru 同款交流端原照配准。四孔轴依 ATX 图 12-1，通风阵列按 225 个可量孔位拟合。模型有 432 处实开孔，边界半孔、压铆截面及遮挡处为推定。保留 C20 入口、总开关和 Hybrid 模式键。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "iec",
+      "part": "iec",
+      "label": "IEC C20 · 交流输入",
+      "name": "IEC C20 · 交流输入",
+      "subtitle": "IEC C20 · 交流输入",
+      "title": "IEC C20 · 交流输入",
+      "description": "联名款 C20 三片入口。Schurter 4793 用于校对嵌入式结构，实机供应商未确认。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "rocker",
+      "part": "rocker",
+      "label": "主电源摇臂开关",
+      "name": "主电源摇臂开关",
+      "subtitle": "主电源摇臂开关",
+      "title": "主电源摇臂开关",
+      "description": "交流端纵向 O / I 摇臂。塑料框、翘板和背部接片单独成形，背面被滤波盒遮挡处为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "switch"
+    },
+    {
+      "id": "hybrid",
+      "part": "hybrid",
+      "label": "Hybrid Mode · 风扇模式键",
+      "name": "Hybrid Mode · 风扇模式键",
+      "subtitle": "Hybrid Mode · 风扇模式键",
+      "title": "Hybrid Mode · 风扇模式键",
+      "description": "单独控制风扇混合模式，与市电总开关分开。实拍标示按键两种位置，无负载阈值模拟。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "switch"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "NF-A12x25 HS-PWM · AAO 扇框",
+      "name": "NF-A12x25 HS-PWM · AAO 扇框",
+      "subtitle": "NF-A12x25 HS-PWM · AAO 扇框",
+      "title": "NF-A12x25 HS-PWM · AAO 扇框",
+      "description": "官方 120 × 120 × 25 mm。KitGuru 的联名版背面照片可见四支臂、四个裸色安装角及导线槽。框内台阶及凹点按 NF-A12x25 同族结构示意。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "fan-rotor",
+      "part": "fan-rotor",
+      "label": "Sterrox LCP · 九叶叶轮",
+      "name": "Sterrox LCP · 九叶叶轮",
+      "subtitle": "Sterrox LCP · 九叶叶轮",
+      "title": "Sterrox LCP · 九叶叶轮",
+      "description": "九片掠形扭转叶片，叶尖吸力面设导流槽。叶型按照片拟合，0.50 mm 名义径向间距，未复制原厂叶片 CAD 或负载曲线。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "fan-bearing",
+      "part": "fan-bearing",
+      "label": "SSO2 · 轴芯与金属轴承壳",
+      "name": "SSO2 · 轴芯与金属轴承壳",
+      "subtitle": "SSO2 · 轴芯与金属轴承壳",
+      "title": "SSO2 · 轴芯与金属轴承壳",
+      "description": "数据表确认 SSO2。支承套、止推件和磁稳结构按公开原理重建，内部尺寸、磁路和油隙未经实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "fan-motor",
+      "part": "fan-motor",
+      "label": "风扇定子与 PWM 控制环",
+      "name": "风扇定子与 PWM 控制环",
+      "subtitle": "风扇定子与 PWM 控制环",
+      "title": "风扇定子与 PWM 控制环",
+      "description": "按四线 PWM 风扇原理绘制定子叠片、绕组和驱动板。具体槽数与线圈匝数为示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "fan-cable",
+      "part": "fan-cable",
+      "label": "风扇四线引线与夹扣",
+      "name": "风扇四线引线与夹扣",
+      "subtitle": "风扇四线引线与夹扣",
+      "title": "风扇四线引线与夹扣",
+      "description": "联名版风扇背面能看清四色引线、夹扣与线槽。从扇框至控制板的松弛段按照片附近空间推定，无针脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "fan-grille",
+      "part": "fan-grille",
+      "label": "Noctua 定制进风格栅",
+      "name": "Noctua 定制进风格栅",
+      "subtitle": "Noctua 定制进风格栅",
+      "title": "Noctua 定制进风格栅",
+      "description": "同版照片四螺孔配准。三圈各 16 组弧形开口与中心透孔均为实体切穿，棕色面板和两侧折边另可拆分。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "fan-mount",
+      "part": "fan-mount",
+      "label": "四点风扇紧固与隔振座",
+      "name": "四点风扇紧固与隔振座",
+      "subtitle": "四点风扇紧固与隔振座",
+      "title": "四点风扇紧固与隔振座",
+      "description": "四枚黑色十字紧固件位于 105 mm 方阵，局部沉台和隔振支承按背面照片估计，实拍未见零售风扇的大面积软角。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "main-board",
+      "part": "main-board",
+      "label": "主电路板 · 一次与二次侧",
+      "name": "主电路板 · 一次与二次侧",
+      "subtitle": "主电路板 · 一次与二次侧",
+      "title": "主电路板 · 一次与二次侧",
+      "description": "正面大件按联名版拆解相对位置布置，主板背面的焊料和器件分开可选。无裸板坐标，板厚、槽线和固定孔位置按板框估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "posts",
+      "part": "posts",
+      "label": "压铆支座与安装紧固件",
+      "name": "压铆支座与安装紧固件",
+      "subtitle": "压铆支座与安装紧固件",
+      "title": "压铆支座与安装紧固件",
+      "description": "主板通过底壳支承。高度和支点数量按拆解可见边界估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "rear-solder",
+      "part": "rear-solder",
+      "label": "主 PCB 焊接面 · 焊尾与过孔",
+      "name": "主 PCB 焊接面 · 焊尾与过孔",
+      "subtitle": "主 PCB 焊接面 · 焊尾与过孔",
+      "title": "主 PCB 焊接面 · 焊尾与过孔",
+      "description": "底面在同版拆解中受遮挡，焊脚按上方通孔器件的位置投影，未复刻导电网络。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "solder"
+    },
+    {
+      "id": "solder-top",
+      "part": "solder-top",
+      "label": "元件面焊盘与阻焊开窗",
+      "name": "元件面焊盘与阻焊开窗",
+      "subtitle": "元件面焊盘与阻焊开窗",
+      "title": "元件面焊盘与阻焊开窗",
+      "description": "大件引脚边缘、安装圈和焊盘按装配位置推定，白油边线只作元件边界。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "ac-shield",
+      "part": "ac-shield",
+      "label": "入口滤波器金属屏蔽盒",
+      "name": "入口滤波器金属屏蔽盒",
+      "subtitle": "入口滤波器金属屏蔽盒",
+      "title": "入口滤波器金属屏蔽盒",
+      "description": "接地螺钉和折边盒可见。屏蔽盒下的器件分布依据联名样机评测推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shield"
+    },
+    {
+      "id": "ac-filter",
+      "part": "ac-filter",
+      "label": "输入滤波板 · X / Y 电容",
+      "name": "输入滤波板 · X / Y 电容",
+      "subtitle": "输入滤波板 · X / Y 电容",
+      "title": "输入滤波板 · X / Y 电容",
+      "description": "评测列出 4 枚 X 电容、6 枚 Y 电容。滤波盒内具体落点和外观被屏蔽罩遮挡，位置为分组示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "choke-main",
+      "part": "choke-main",
+      "label": "输入滤波 · 环形扼流圈",
+      "name": "输入滤波 · 环形扼流圈",
+      "subtitle": "输入滤波 · 环形扼流圈",
+      "title": "输入滤波 · 环形扼流圈",
+      "description": "实物可见大截面漆包铜线、绝缘带、引线磁环和约束带。两只大电感按评测计，隐蔽线圈和匝数仅作示意。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "earth",
+      "part": "earth",
+      "label": "机壳接地端与黄绿导线",
+      "name": "机壳接地端与黄绿导线",
+      "subtitle": "机壳接地端与黄绿导线",
+      "title": "机壳接地端与黄绿导线",
+      "description": "同版拆解可见机壳压接环、接地螺丝和黄绿线。内部连接只表达位置关系。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "heatsink-pfc",
+      "part": "heatsink-pfc",
+      "label": "交错 PFC · 开槽散热器",
+      "name": "交错 PFC · 开槽散热器",
+      "subtitle": "交错 PFC · 开槽散热器",
+      "title": "交错 PFC · 开槽散热器",
+      "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "heatsink-rect",
+      "part": "heatsink-rect",
+      "label": "有源整流 · 分段鳍片",
+      "name": "有源整流 · 分段鳍片",
+      "subtitle": "有源整流 · 分段鳍片",
+      "title": "有源整流 · 分段鳍片",
+      "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "heatsink-llc",
+      "part": "heatsink-llc",
+      "label": "全桥开关 · 磁性件旁散热器",
+      "name": "全桥开关 · 磁性件旁散热器",
+      "subtitle": "全桥开关 · 磁性件旁散热器",
+      "title": "全桥开关 · 磁性件旁散热器",
+      "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "heatsink-12",
+      "part": "heatsink-12",
+      "label": "12 V 同步整流 · 双段黑色散热器",
+      "name": "12 V 同步整流 · 双段黑色散热器",
+      "subtitle": "12 V 同步整流 · 双段黑色散热器",
+      "title": "12 V 同步整流 · 双段黑色散热器",
+      "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "rect-fets",
+      "part": "rect-fets",
+      "label": "有源整流 · 四只 MOSFET",
+      "name": "有源整流 · 四只 MOSFET",
+      "subtitle": "有源整流 · 四只 MOSFET",
+      "title": "有源整流 · 四只 MOSFET",
+      "description": "同版拆解写明采用四只 MOSFET 整流。具体封装和散热片后排落点为推断。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "pfc-diode-a",
+      "part": "pfc-diode-a",
+      "label": "升压二极管 · C6D10065",
+      "name": "升压二极管 · C6D10065",
+      "subtitle": "升压二极管 · C6D10065",
+      "title": "升压二极管 · C6D10065",
+      "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "pfc-mos-a",
+      "part": "pfc-mos-a",
+      "label": "交错 PFC · 6R099P6 / A",
+      "name": "交错 PFC · 6R099P6 / A",
+      "subtitle": "交错 PFC · 6R099P6 / A",
+      "title": "交错 PFC · 6R099P6 / A",
+      "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "pfc-mos-b",
+      "part": "pfc-mos-b",
+      "label": "交错 PFC · 6R099P6 / B",
+      "name": "交错 PFC · 6R099P6 / B",
+      "subtitle": "交错 PFC · 6R099P6 / B",
+      "title": "交错 PFC · 6R099P6 / B",
+      "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "pfc-hidden",
+      "part": "pfc-hidden",
+      "label": "交错 PFC · 第二组开关与二极管",
+      "name": "交错 PFC · 第二组开关与二极管",
+      "subtitle": "交错 PFC · 第二组开关与二极管",
+      "title": "交错 PFC · 第二组开关与二极管",
+      "description": "同版评测合计四只升压开关和两只二极管，未见另一组三只器件的正面，安装位置按散热器空间推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "llc-switch",
+      "part": "llc-switch",
+      "label": "全桥 LLC · 四枚开关管",
+      "name": "全桥 LLC · 四枚开关管",
+      "subtitle": "全桥 LLC · 四枚开关管",
+      "title": "全桥 LLC · 四枚开关管",
+      "description": "评测列出四枚 Infineon 60R080P7。实拍没有清晰正面字版，模型保留未标记表面及独立焊脚。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "pfc-choke-0",
+      "part": "pfc-choke-0",
+      "label": "交错 PFC 储能电感 1",
+      "name": "交错 PFC 储能电感 1",
+      "subtitle": "交错 PFC 储能电感 1",
+      "title": "交错 PFC 储能电感 1",
+      "description": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "pfc-choke-1",
+      "part": "pfc-choke-1",
+      "label": "交错 PFC 储能电感 2",
+      "name": "交错 PFC 储能电感 2",
+      "subtitle": "交错 PFC 储能电感 2",
+      "title": "交错 PFC 储能电感 2",
+      "description": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "tank",
+      "part": "tank",
+      "label": "谐振区 · 双磁性件与绝缘包覆",
+      "name": "谐振区 · 双磁性件与绝缘包覆",
+      "subtitle": "谐振区 · 双磁性件与绝缘包覆",
+      "title": "谐振区 · 双磁性件与绝缘包覆",
+      "description": "两只深色包覆件在同版照片中紧邻双主变压器。按全桥 LLC 功能作谐振区展示，内部磁芯、绕组和具体电路归属未经拆封确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "bulk-1",
+      "part": "bulk-1",
+      "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+      "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+      "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+      "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+      "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "bulk-2",
+      "part": "bulk-2",
+      "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+      "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+      "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+      "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+      "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "bulk-3",
+      "part": "bulk-3",
+      "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+      "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+      "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+      "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+      "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "main-xfmr-1",
+      "part": "main-xfmr-1",
+      "label": "主变压器 1 · VER42BB05",
+      "name": "主变压器 1 · VER42BB05",
+      "subtitle": "主变压器 1 · VER42BB05",
+      "title": "主变压器 1 · VER42BB05",
+      "description": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "main-xfmr-2",
+      "part": "main-xfmr-2",
+      "label": "主变压器 2 · VER42BB05",
+      "name": "主变压器 2 · VER42BB05",
+      "subtitle": "主变压器 2 · VER42BB05",
+      "title": "主变压器 2 · VER42BB05",
+      "description": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "sr-a",
+      "part": "sr-a",
+      "label": "+12 V 同步整流 · 第 1 组八管",
+      "name": "+12 V 同步整流 · 第 1 组八管",
+      "subtitle": "+12 V 同步整流 · 第 1 组八管",
+      "title": "+12 V 同步整流 · 第 1 组八管",
+      "description": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-b",
+      "part": "sr-b",
+      "label": "+12 V 同步整流 · 第 2 组八管",
+      "name": "+12 V 同步整流 · 第 2 组八管",
+      "subtitle": "+12 V 同步整流 · 第 2 组八管",
+      "title": "+12 V 同步整流 · 第 2 组八管",
+      "description": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-clamps",
+      "part": "sr-clamps",
+      "label": "次级整流导热压条",
+      "name": "次级整流导热压条",
+      "subtitle": "次级整流导热压条",
+      "title": "次级整流导热压条",
+      "description": "拆解图可见散热器对应的金属压条与成对螺丝，下方绝缘片与安装深度按板上空间估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "out-bank",
+      "part": "out-bank",
+      "label": "次级输出 · 电解滤波电容组",
+      "name": "次级输出 · 电解滤波电容组",
+      "subtitle": "次级输出 · 电解滤波电容组",
+      "title": "次级输出 · 电解滤波电容组",
+      "description": "模组侧可见红褐色套管及银色顶盖。可读套管含 3300 µF，其余电容无独立料号。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "standby",
+      "part": "standby",
+      "label": "待机支路 · 小型变压器",
+      "name": "待机支路 · 小型变压器",
+      "subtitle": "待机支路 · 小型变压器",
+      "title": "待机支路 · 小型变压器",
+      "description": "+5 VSB 输出来自官方铭牌。按同版照片靠近储能电容一侧的小型磁性件展示，独立支路和准确位置未经电路图验证。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "link",
+      "part": "link",
+      "label": "绝缘跨接与电容端引线",
+      "name": "绝缘跨接与电容端引线",
+      "subtitle": "绝缘跨接与电容端引线",
+      "title": "绝缘跨接与电容端引线",
+      "description": "按同版照片中的深色跨接线、护套及固定胶建模。遮挡部分为外观推断，不表示实际电路网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "主控制板 · 侧壁竖板",
+      "name": "主控制板 · 侧壁竖板",
+      "subtitle": "主控制板 · 侧壁竖板",
+      "title": "主控制板 · 侧壁竖板",
+      "description": "同版机侧可见细长的控制板与隔离组件。器件位置参照 KitGuru，局部焊盘和走线按照片概括，不能作为原理图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "controller-opto",
+      "part": "controller-opto",
+      "label": "控制板 · 隔离器阵列",
+      "name": "控制板 · 隔离器阵列",
+      "subtitle": "控制板 · 隔离器阵列",
+      "title": "控制板 · 隔离器阵列",
+      "description": "实拍可见三只四脚器件。完整字样与通道用途无法确认，按可见封装比例重建。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "controller-ic",
+      "part": "controller-ic",
+      "label": "侧板控制芯片",
+      "name": "侧板控制芯片",
+      "subtitle": "侧板控制芯片",
+      "title": "侧板控制芯片",
+      "description": "联名版样机侧板可辨双列引脚和封装朝向。型号与引脚定义未公开，不移植样片字样。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "controller-aux",
+      "part": "controller-aux",
+      "label": "控制板 · 辅助驱动器件",
+      "name": "控制板 · 辅助驱动器件",
+      "subtitle": "控制板 · 辅助驱动器件",
+      "title": "控制板 · 辅助驱动器件",
+      "description": "分组参照侧面照片。小型双列封装数量及焊点近似，不表示具体驱动型号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "controller-passives",
+      "part": "controller-passives",
+      "label": "主控竖板阻容与通孔焊点",
+      "name": "主控竖板阻容与通孔焊点",
+      "subtitle": "主控竖板阻容与通孔焊点",
+      "title": "主控竖板阻容与通孔焊点",
+      "description": "复用 KiCad 0603 电容和 0805 电阻外形，按可见功能区布置；阻值、容值与位置未经逐点测绘。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "dc-board",
+      "part": "dc-board",
+      "label": "DC-DC 降压子板",
+      "name": "DC-DC 降压子板",
+      "subtitle": "DC-DC 降压子板",
+      "title": "DC-DC 降压子板",
+      "description": "与模组板平行的竖板负责 +3.3 V 与 +5 V 转换。板号按 KitGuru 局部可见丝印重排，导通和控制方式不展开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "dc-controller",
+      "part": "dc-controller",
+      "label": "低压转换驱动与滤波件",
+      "name": "低压转换驱动与滤波件",
+      "subtitle": "低压转换驱动与滤波件",
+      "title": "低压转换驱动与滤波件",
+      "description": "竖板开关与驱动器件在照片后侧，按功能关系布置。板上料号和实际走线未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "dc-chokes",
+      "part": "dc-chokes",
+      "label": "DC-DC · 双环形输出电感",
+      "name": "DC-DC · 双环形输出电感",
+      "subtitle": "DC-DC · 双环形输出电感",
+      "title": "DC-DC · 双环形输出电感",
+      "description": "实拍中两只并列环形绕组及两枚横置固态电容可见。漆包线实际匝数不可辨。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "rear-controls",
+      "part": "rear-controls",
+      "label": "背面驱动与检测区",
+      "name": "背面驱动与检测区",
+      "subtitle": "背面驱动与检测区",
+      "title": "背面驱动与检测区",
+      "description": "未获取联名版背面裸板图。按主电路板一次、二次和控制区推定小型驱动器件与阻容区，未标芯片型号或导通。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "ic"
+    },
+    {
+      "id": "rear-copper",
+      "part": "rear-copper",
+      "label": "背面大电流焊区与散热接触面",
+      "name": "背面大电流焊区与散热接触面",
+      "subtitle": "背面大电流焊区与散热接触面",
+      "title": "背面大电流焊区与散热接触面",
+      "description": "由主变输出、输入和背面余量推定的宽焊区与绝缘散热片。无电流测量或走线证据。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "conductor"
+    },
+    {
+      "id": "standby-control",
+      "part": "standby-control",
+      "label": "待机控制与辅助滤波",
+      "name": "待机控制与辅助滤波",
+      "subtitle": "待机控制与辅助滤波",
+      "title": "待机控制与辅助滤波",
+      "description": "按待机输出功能和附近板面空间绘制控制、滤波示意，封装与器件布点无原片验证。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "output-link",
+      "part": "output-link",
+      "label": "二次侧连接与低压输出滤波",
+      "name": "二次侧连接与低压输出滤波",
+      "subtitle": "二次侧连接与低压输出滤波",
+      "title": "二次侧连接与低压输出滤波",
+      "description": "拆解可见模组板后侧的滤波电容和竖直子板。板间导体外形按可见位置与机械余量推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    }
+  ],
+  "data": {
+    "id": "prime-tx-1600-noctua-edition",
+    "hash": "v-3e1b062e22b94b",
+    "assetId": "v-3e1b062e22b94b",
+    "dimensions": {
+      "width": 210,
+      "height": 150,
+      "depth": 86
+    },
+    "triangles": 634770,
+    "components": [
+      {
+        "id": "shell-cover",
+        "name": "黑色折弯上罩与冲压侧板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "黑色喷粉钢罩，棕色栅板与两侧联名饰板单独折弯。侧面按斜槽、端头安装孔和下沿搭接缝配准。",
+        "explode": [
+          0,
+          0,
+          119
+        ],
+        "side": "front",
+        "label": "黑色折弯上罩与冲压侧板",
+        "level": "observed",
+        "center": [
+          102.12803,
+          75,
+          4.2425
+        ],
+        "size": [
+          209.904,
+          150.00001,
+          77.739
+        ]
+      },
+      {
+        "id": "shell-base",
+        "name": "底壳与绝缘托片",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "本体外形 210 × 150 × 86 mm，扣除外凸摇臂、标签和插口法兰。内侧折边及绝缘托片厚度按可见边界估计。",
+        "explode": [
+          0,
+          0,
+          -44
+        ],
+        "side": "back",
+        "label": "底壳与绝缘托片",
+        "level": "observed",
+        "center": [
+          102.12803,
+          75,
+          -36.033
+        ],
+        "size": [
+          209.82,
+          149.99001,
+          13.8
+        ]
+      },
+      {
+        "id": "plate-id",
+        "name": "SSR-1600TR² NE · 电气铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "同版铭牌标有 115–240 V 时 1600 W、100–240 V 时 1300 W。−12 V 为 0.5 A，+5 VSB 为 3 A。序号与二维码留空。",
+        "explode": [
+          0,
+          0,
+          -52
+        ],
+        "side": "back",
+        "label": "SSR-1600TR² NE · 电气铭牌",
+        "level": "observed",
+        "center": [
+          40.12803,
+          75,
+          -43.023
+        ],
+        "size": [
+          68.14999,
+          140.12,
+          0.178
+        ]
+      },
+      {
+        "id": "accent-l",
+        "name": "棕色联名折边 · 左侧",
+        "kind": "trim",
+        "grade": "observed",
+        "detail": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+        "explode": [
+          0,
+          -14,
+          132
+        ],
+        "side": "front",
+        "label": "棕色联名折边 · 左侧",
+        "level": "observed",
+        "center": [
+          152.49303,
+          149.123,
+          22.6595
+        ],
+        "size": [
+          77.68,
+          1.786,
+          40.815
+        ]
+      },
+      {
+        "id": "accent-r",
+        "name": "棕色联名折边 · 右侧",
+        "kind": "trim",
+        "grade": "observed",
+        "detail": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+        "explode": [
+          0,
+          14,
+          132
+        ],
+        "side": "front",
+        "label": "棕色联名折边 · 右侧",
+        "level": "observed",
+        "center": [
+          152.49303,
+          0.877,
+          22.6595
+        ],
+        "size": [
+          77.68,
+          1.786,
+          40.815
+        ]
+      },
+      {
+        "id": "dc-panel",
+        "name": "全模组端 · 独立开窗面板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "左端 19 个插座，三排，共 168 个端子位置。面板每座留锁止开口，主板输出分为 10 针与 18 针。端子数量不表示针脚接线。",
+        "explode": [
+          -43,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "全模组端 · 独立开窗面板",
+        "level": "observed",
+        "center": [
+          2.01853,
+          75,
+          0.067
+        ],
+        "size": [
+          10.941,
+          150.00001,
+          86
+        ]
+      },
+      {
+        "id": "mod-board",
+        "name": "模组连接器 PCB",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "板端插座经垂直直焊尾接入模组板，背面保留焊脚、过孔环、定位支柱及附加滤波件。背面覆铜没有逐网复刻。",
+        "explode": [
+          -17,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组连接器 PCB",
+        "level": "observed",
+        "center": [
+          5.78803,
+          73,
+          -1.1405
+        ],
+        "size": [
+          14.4,
+          138.08,
+          71.295
+        ]
+      },
+      {
+        "id": "mb10",
+        "name": "主板分体座 · 10 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 5 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主板分体座 · 10 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          122.14,
+          -19.5455
+        ],
+        "size": [
+          16.33,
+          22.2,
+          11.185
+        ]
+      },
+      {
+        "id": "mb18",
+        "name": "主板分体座 · 18 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 9 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主板分体座 · 18 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          90.67,
+          -19.5455
+        ],
+        "size": [
+          16.33,
+          39,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-1",
+        "name": "外设模组座 1 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 1 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          126.59,
+          -0.4055
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-2",
+        "name": "外设模组座 2 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 2 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          111.93,
+          -0.4055
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-3",
+        "name": "外设模组座 3 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 3 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          97.27,
+          -0.4055
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-4",
+        "name": "外设模组座 4 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 4 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          126.59,
+          18.7445
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-5",
+        "name": "外设模组座 5 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 5 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          111.93,
+          18.7445
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "peripheral-6",
+        "name": "外设模组座 6 · 6 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "外设模组座 6 · 6 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          97.27,
+          18.7445
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-1",
+        "name": "CPU / PCIe 模组座 1 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 1 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          56.37,
+          -19.5455
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-2",
+        "name": "CPU / PCIe 模组座 2 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 2 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          37.39,
+          -19.5455
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-3",
+        "name": "CPU / PCIe 模组座 3 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 3 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          18.41,
+          -19.5455
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-4",
+        "name": "CPU / PCIe 模组座 4 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 4 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          56.37,
+          -0.3955
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-5",
+        "name": "CPU / PCIe 模组座 5 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 5 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          37.39,
+          -0.3955
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-6",
+        "name": "CPU / PCIe 模组座 6 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 6 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          18.41,
+          -0.3955
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-7",
+        "name": "CPU / PCIe 模组座 7 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 7 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          56.37,
+          18.7545
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-8",
+        "name": "CPU / PCIe 模组座 8 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 8 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          37.39,
+          18.7545
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-pcie-9",
+        "name": "CPU / PCIe 模组座 9 · 8 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCIe 模组座 9 · 8 针",
+        "level": "observed",
+        "center": [
+          5.54303,
+          18.41,
+          18.7545
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "gpu-a",
+        "name": "PCIe 5.1 · 12V-2×6 上座",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "PCIe 5.1 · 12V-2×6 上座",
+        "level": "observed",
+        "center": [
+          5.54803,
+          77.51,
+          0.422
+        ],
+        "size": [
+          16.34,
+          18.85,
+          11.25
+        ]
+      },
+      {
+        "id": "gpu-b",
+        "name": "PCIe 5.1 · 12V-2×6 下座",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+        "explode": [
+          -30,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "PCIe 5.1 · 12V-2×6 下座",
+        "level": "observed",
+        "center": [
+          5.54803,
+          77.51,
+          19.562
+        ],
+        "size": [
+          16.34,
+          18.85,
+          11.25
+        ]
+      },
+      {
+        "id": "ac-panel",
+        "name": "交流端蜂窝排风窗",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "按 KitGuru 同款交流端原照配准。四孔轴依 ATX 图 12-1，通风阵列按 225 个可量孔位拟合。模型有 432 处实开孔，边界半孔、压铆截面及遮挡处为推定。保留 C20 入口、总开关和 Hybrid 模式键。",
+        "explode": [
+          38,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "交流端蜂窝排风窗",
+        "level": "observed",
+        "center": [
+          202.30753,
+          75,
+          -0.038
+        ],
+        "size": [
+          11.081,
+          147.548,
+          83.79
+        ]
+      },
+      {
+        "id": "iec",
+        "name": "IEC C20 · 交流输入",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "联名款 C20 三片入口。Schurter 4793 用于校对嵌入式结构，实机供应商未确认。",
+        "explode": [
+          53,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "IEC C20 · 交流输入",
+        "level": "observed",
+        "center": [
+          197.22303,
+          22.94,
+          0.717
+        ],
+        "size": [
+          25.09,
+          29.76,
+          37.96
+        ]
+      },
+      {
+        "id": "rocker",
+        "name": "主电源摇臂开关",
+        "kind": "switch",
+        "grade": "observed",
+        "detail": "交流端纵向 O / I 摇臂。塑料框、翘板和背部接片单独成形，背面被滤波盒遮挡处为推定。",
+        "explode": [
+          53,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主电源摇臂开关",
+        "level": "observed",
+        "center": [
+          199.515,
+          51.47,
+          3.437
+        ],
+        "size": [
+          27.87394,
+          25.49,
+          33.03
+        ]
+      },
+      {
+        "id": "hybrid",
+        "name": "Hybrid Mode · 风扇模式键",
+        "kind": "switch",
+        "grade": "observed",
+        "detail": "单独控制风扇混合模式，与市电总开关分开。实拍标示按键两种位置，无负载阈值模拟。",
+        "explode": [
+          53,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Hybrid Mode · 风扇模式键",
+        "level": "observed",
+        "center": [
+          202.66303,
+          76.09,
+          12.147
+        ],
+        "size": [
+          18.31001,
+          15.2,
+          15.27
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "name": "NF-A12x25 HS-PWM · AAO 扇框",
+        "kind": "fan",
+        "grade": "verified",
+        "detail": "官方 120 × 120 × 25 mm。KitGuru 的联名版背面照片可见四支臂、四个裸色安装角及导线槽。框内台阶及凹点按 NF-A12x25 同族结构示意。",
+        "explode": [
+          0,
+          0,
+          83
+        ],
+        "side": "front",
+        "label": "NF-A12x25 HS-PWM · AAO 扇框",
+        "level": "verified",
+        "center": [
+          102.12803,
+          75,
+          29.09189
+        ],
+        "size": [
+          120,
+          120,
+          24.97022
+        ]
+      },
+      {
+        "id": "fan-rotor",
+        "name": "Sterrox LCP · 九叶叶轮",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "九片掠形扭转叶片，叶尖吸力面设导流槽。叶型按照片拟合，0.50 mm 名义径向间距，未复制原厂叶片 CAD 或负载曲线。",
+        "explode": [
+          0,
+          0,
+          104
+        ],
+        "side": "front",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          29.1
+        ],
+        "rpm": [
+          0,
+          2400
+        ],
+        "label": "Sterrox LCP · 九叶叶轮",
+        "level": "observed",
+        "center": [
+          101.96287,
+          75.38052,
+          30.67265
+        ],
+        "size": [
+          112.74483,
+          112.51023,
+          19.63118
+        ]
+      },
+      {
+        "id": "fan-bearing",
+        "name": "SSO2 · 轴芯与金属轴承壳",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "数据表确认 SSO2。支承套、止推件和磁稳结构按公开原理重建，内部尺寸、磁路和油隙未经实测。",
+        "explode": [
+          0,
+          0,
+          97
+        ],
+        "side": "front",
+        "label": "SSO2 · 轴芯与金属轴承壳",
+        "level": "inferred",
+        "center": [
+          102.12803,
+          75,
+          30.4745
+        ],
+        "size": [
+          14.66037,
+          14.6262,
+          20.935
+        ]
+      },
+      {
+        "id": "fan-motor",
+        "name": "风扇定子与 PWM 控制环",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "按四线 PWM 风扇原理绘制定子叠片、绕组和驱动板。具体槽数与线圈匝数为示意。",
+        "explode": [
+          0,
+          0,
+          91
+        ],
+        "side": "front",
+        "label": "风扇定子与 PWM 控制环",
+        "level": "inferred",
+        "center": [
+          102.12803,
+          75,
+          27.162
+        ],
+        "size": [
+          37.69019,
+          37.69019,
+          14.39
+        ]
+      },
+      {
+        "id": "fan-cable",
+        "name": "风扇四线引线与夹扣",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "联名版风扇背面能看清四色引线、夹扣与线槽。从扇框至控制板的松弛段按照片附近空间推定，无针脚定义。",
+        "explode": [
+          -10,
+          -12,
+          73
+        ],
+        "side": "front",
+        "label": "风扇四线引线与夹扣",
+        "level": "inferred",
+        "center": [
+          60.75478,
+          114.59014,
+          9.75944
+        ],
+        "size": [
+          48.65348,
+          57.96971,
+          14.87487
+        ]
+      },
+      {
+        "id": "fan-grille",
+        "name": "Noctua 定制进风格栅",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "同版照片四螺孔配准。三圈各 16 组弧形开口与中心透孔均为实体切穿，棕色面板和两侧折边另可拆分。",
+        "explode": [
+          0,
+          0,
+          132
+        ],
+        "side": "front",
+        "label": "Noctua 定制进风格栅",
+        "level": "observed",
+        "center": [
+          101.92803,
+          75,
+          42.47
+        ],
+        "size": [
+          178.74399,
+          146.54401,
+          1.226
+        ]
+      },
+      {
+        "id": "fan-mount",
+        "name": "四点风扇紧固与隔振座",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "四枚黑色十字紧固件位于 105 mm 方阵，局部沉台和隔振支承按背面照片估计，实拍未见零售风扇的大面积软角。",
+        "explode": [
+          0,
+          0,
+          145
+        ],
+        "side": "front",
+        "label": "四点风扇紧固与隔振座",
+        "level": "observed",
+        "center": [
+          102.12803,
+          75,
+          38.637
+        ],
+        "size": [
+          114.13233,
+          114.13233,
+          8.72
+        ]
+      },
+      {
+        "id": "main-board",
+        "name": "主电路板 · 一次与二次侧",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "正面大件按联名版拆解相对位置布置，主板背面的焊料和器件分开可选。无裸板坐标，板厚、槽线和固定孔位置按板框估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主电路板 · 一次与二次侧",
+        "level": "observed",
+        "center": [
+          106.12803,
+          75,
+          -34.233
+        ],
+        "size": [
+          188.18,
+          141.13,
+          1.8
+        ]
+      },
+      {
+        "id": "posts",
+        "name": "压铆支座与安装紧固件",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "主板通过底壳支承。高度和支点数量按拆解可见边界估计。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "压铆支座与安装紧固件",
+        "level": "inferred",
+        "center": [
+          107.62803,
+          74.5,
+          -36.448
+        ],
+        "size": [
+          184.43459,
+          136.43458,
+          9.47
+        ]
+      },
+      {
+        "id": "rear-solder",
+        "name": "主 PCB 焊接面 · 焊尾与过孔",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "底面在同版拆解中受遮挡，焊脚按上方通孔器件的位置投影，未复刻导电网络。",
+        "explode": [
+          0,
+          0,
+          -4
+        ],
+        "side": "back",
+        "label": "主 PCB 焊接面 · 焊尾与过孔",
+        "level": "inferred",
+        "center": [
+          107.62803,
+          74.5,
+          -35.703
+        ],
+        "size": [
+          185.87026,
+          137.87025,
+          1.15
+        ]
+      },
+      {
+        "id": "solder-top",
+        "name": "元件面焊盘与阻焊开窗",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "大件引脚边缘、安装圈和焊盘按装配位置推定，白油边线只作元件边界。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "元件面焊盘与阻焊开窗",
+        "level": "inferred",
+        "center": [
+          107.62803,
+          74.965,
+          -31.223
+        ],
+        "size": [
+          186.10001,
+          139.02999,
+          8.68
+        ]
+      },
+      {
+        "id": "ac-shield",
+        "name": "入口滤波器金属屏蔽盒",
+        "kind": "shield",
+        "grade": "observed",
+        "detail": "接地螺钉和折边盒可见。屏蔽盒下的器件分布依据联名样机评测推定。",
+        "explode": [
+          28,
+          0,
+          38
+        ],
+        "side": "front",
+        "label": "入口滤波器金属屏蔽盒",
+        "level": "observed",
+        "center": [
+          193.88553,
+          46.6,
+          -2.6855
+        ],
+        "size": [
+          24.08501,
+          76.1,
+          50.455
+        ]
+      },
+      {
+        "id": "ac-filter",
+        "name": "输入滤波板 · X / Y 电容",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "评测列出 4 枚 X 电容、6 枚 Y 电容。滤波盒内具体落点和外观被屏蔽罩遮挡，位置为分组示意。",
+        "explode": [
+          24,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "输入滤波板 · X / Y 电容",
+        "level": "inferred",
+        "center": [
+          193.45803,
+          46.8,
+          -25.66202
+        ],
+        "size": [
+          22.36,
+          74.67,
+          12.04197
+        ]
+      },
+      {
+        "id": "choke-main",
+        "name": "输入滤波 · 环形扼流圈",
+        "kind": "inductor",
+        "grade": "observed",
+        "detail": "实物可见大截面漆包铜线、绝缘带、引线磁环和约束带。两只大电感按评测计，隐蔽线圈和匝数仅作示意。",
+        "explode": [
+          13,
+          6,
+          26
+        ],
+        "side": "front",
+        "label": "输入滤波 · 环形扼流圈",
+        "level": "observed",
+        "center": [
+          160.12837,
+          28.77157,
+          -9.61296
+        ],
+        "size": [
+          50.29346,
+          34.04942,
+          37.66265
+        ]
+      },
+      {
+        "id": "earth",
+        "name": "机壳接地端与黄绿导线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "同版拆解可见机壳压接环、接地螺丝和黄绿线。内部连接只表达位置关系。",
+        "explode": [
+          31,
+          0,
+          17
+        ],
+        "side": "front",
+        "label": "机壳接地端与黄绿导线",
+        "level": "observed",
+        "center": [
+          194.07121,
+          31.6034,
+          32.27096
+        ],
+        "size": [
+          22.62637,
+          18.69952,
+          21.57886
+        ]
+      },
+      {
+        "id": "heatsink-pfc",
+        "name": "交错 PFC · 开槽散热器",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "explode": [
+          6,
+          -9,
+          35
+        ],
+        "side": "front",
+        "label": "交错 PFC · 开槽散热器",
+        "level": "observed",
+        "center": [
+          167.12803,
+          129.97,
+          -13.718
+        ],
+        "size": [
+          61.91,
+          13.6,
+          43.43
+        ]
+      },
+      {
+        "id": "heatsink-rect",
+        "name": "有源整流 · 分段鳍片",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "explode": [
+          5,
+          8,
+          37
+        ],
+        "side": "front",
+        "label": "有源整流 · 分段鳍片",
+        "level": "observed",
+        "center": [
+          156.37803,
+          59.85,
+          -13.018
+        ],
+        "size": [
+          43.97999,
+          18.52,
+          44.83
+        ]
+      },
+      {
+        "id": "heatsink-llc",
+        "name": "全桥开关 · 磁性件旁散热器",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "explode": [
+          4,
+          0,
+          31
+        ],
+        "side": "front",
+        "label": "全桥开关 · 磁性件旁散热器",
+        "level": "observed",
+        "center": [
+          125.43803,
+          56.2,
+          -13.618
+        ],
+        "size": [
+          11.38,
+          83,
+          43.63
+        ]
+      },
+      {
+        "id": "heatsink-12",
+        "name": "12 V 同步整流 · 双段黑色散热器",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "explode": [
+          -7,
+          1,
+          37
+        ],
+        "side": "front",
+        "label": "12 V 同步整流 · 双段黑色散热器",
+        "level": "observed",
+        "center": [
+          55.83803,
+          55.6,
+          -12.363
+        ],
+        "size": [
+          19.92,
+          86.5,
+          46.14
+        ]
+      },
+      {
+        "id": "rect-fets",
+        "name": "有源整流 · 四只 MOSFET",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "同版拆解写明采用四只 MOSFET 整流。具体封装和散热片后排落点为推断。",
+        "explode": [
+          10,
+          0,
+          10
+        ],
+        "side": "front",
+        "label": "有源整流 · 四只 MOSFET",
+        "level": "inferred",
+        "center": [
+          156.37803,
+          71.29525,
+          -23.4005
+        ],
+        "size": [
+          42.99,
+          5.2325,
+          20.445
+        ]
+      },
+      {
+        "id": "pfc-diode-a",
+        "name": "升压二极管 · C6D10065",
+        "kind": "mosfet",
+        "grade": "observed",
+        "detail": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "explode": [
+          4,
+          -12,
+          8
+        ],
+        "side": "front",
+        "label": "升压二极管 · C6D10065",
+        "level": "observed",
+        "center": [
+          141.56803,
+          138.95525,
+          -23.4005
+        ],
+        "size": [
+          10.35,
+          5.2325,
+          20.445
+        ]
+      },
+      {
+        "id": "pfc-mos-a",
+        "name": "交错 PFC · 6R099P6 / A",
+        "kind": "mosfet",
+        "grade": "observed",
+        "detail": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "explode": [
+          4,
+          -12,
+          8
+        ],
+        "side": "front",
+        "label": "交错 PFC · 6R099P6 / A",
+        "level": "observed",
+        "center": [
+          152.03803,
+          138.95525,
+          -23.4005
+        ],
+        "size": [
+          10.35,
+          5.2325,
+          20.445
+        ]
+      },
+      {
+        "id": "pfc-mos-b",
+        "name": "交错 PFC · 6R099P6 / B",
+        "kind": "mosfet",
+        "grade": "observed",
+        "detail": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "explode": [
+          4,
+          -12,
+          8
+        ],
+        "side": "front",
+        "label": "交错 PFC · 6R099P6 / B",
+        "level": "observed",
+        "center": [
+          162.51803,
+          138.95525,
+          -23.4005
+        ],
+        "size": [
+          10.35,
+          5.2325,
+          20.445
+        ]
+      },
+      {
+        "id": "pfc-hidden",
+        "name": "交错 PFC · 第二组开关与二极管",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "同版评测合计四只升压开关和两只二极管，未见另一组三只器件的正面，安装位置按散热器空间推定。",
+        "explode": [
+          8,
+          -12,
+          8
+        ],
+        "side": "front",
+        "label": "交错 PFC · 第二组开关与二极管",
+        "level": "inferred",
+        "center": [
+          183.48303,
+          138.95525,
+          -23.4005
+        ],
+        "size": [
+          31.3,
+          5.2325,
+          20.445
+        ]
+      },
+      {
+        "id": "llc-switch",
+        "name": "全桥 LLC · 四枚开关管",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "评测列出四枚 Infineon 60R080P7。实拍没有清晰正面字版，模型保留未标记表面及独立焊脚。",
+        "explode": [
+          8,
+          0,
+          11
+        ],
+        "side": "front",
+        "label": "全桥 LLC · 四枚开关管",
+        "level": "inferred",
+        "center": [
+          133.31328,
+          56.9,
+          -23.4005
+        ],
+        "size": [
+          5.2325,
+          70.94999,
+          20.445
+        ]
+      },
+      {
+        "id": "pfc-choke-0",
+        "name": "交错 PFC 储能电感 1",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+        "explode": [
+          9,
+          0,
+          23
+        ],
+        "side": "front",
+        "label": "交错 PFC 储能电感 1",
+        "level": "inferred",
+        "center": [
+          156.25803,
+          104.2,
+          -14.1905
+        ],
+        "size": [
+          21.58,
+          32.04,
+          37.425
+        ]
+      },
+      {
+        "id": "pfc-choke-1",
+        "name": "交错 PFC 储能电感 2",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+        "explode": [
+          9,
+          0,
+          23
+        ],
+        "side": "front",
+        "label": "交错 PFC 储能电感 2",
+        "level": "inferred",
+        "center": [
+          179.60803,
+          104.2,
+          -14.1905
+        ],
+        "size": [
+          21.57999,
+          32.04,
+          37.425
+        ]
+      },
+      {
+        "id": "tank",
+        "name": "谐振区 · 双磁性件与绝缘包覆",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "两只深色包覆件在同版照片中紧邻双主变压器。按全桥 LLC 功能作谐振区展示，内部磁芯、绕组和具体电路归属未经拆封确认。",
+        "explode": [
+          2,
+          3,
+          23
+        ],
+        "side": "front",
+        "label": "谐振区 · 双磁性件与绝缘包覆",
+        "level": "inferred",
+        "center": [
+          111.91803,
+          53.21,
+          -13.5345
+        ],
+        "size": [
+          14.47,
+          76.43,
+          38.967
+        ]
+      },
+      {
+        "id": "bulk-1",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "explode": [
+          0,
+          -5,
+          24
+        ],
+        "side": "front",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "level": "observed",
+        "center": [
+          72.17803,
+          126.4615,
+          -9.78475
+        ],
+        "size": [
+          29.16,
+          29.203,
+          46.5365
+        ]
+      },
+      {
+        "id": "bulk-2",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "explode": [
+          0,
+          -5,
+          24
+        ],
+        "side": "front",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "level": "observed",
+        "center": [
+          97.65803,
+          108.3415,
+          -9.78475
+        ],
+        "size": [
+          29.16,
+          29.203,
+          46.5365
+        ]
+      },
+      {
+        "id": "bulk-3",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "explode": [
+          0,
+          -5,
+          24
+        ],
+        "side": "front",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "level": "observed",
+        "center": [
+          120.71803,
+          129.3115,
+          -9.78475
+        ],
+        "size": [
+          29.16,
+          29.203,
+          46.5365
+        ]
+      },
+      {
+        "id": "main-xfmr-1",
+        "name": "主变压器 1 · VER42BB05",
+        "kind": "transformer",
+        "grade": "observed",
+        "detail": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+        "explode": [
+          -1,
+          4,
+          30
+        ],
+        "side": "front",
+        "label": "主变压器 1 · VER42BB05",
+        "level": "observed",
+        "center": [
+          87.23803,
+          31.86,
+          -12.9775
+        ],
+        "size": [
+          33.93228,
+          39.19,
+          40.641
+        ]
+      },
+      {
+        "id": "main-xfmr-2",
+        "name": "主变压器 2 · VER42BB05",
+        "kind": "transformer",
+        "grade": "observed",
+        "detail": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+        "explode": [
+          -1,
+          4,
+          30
+        ],
+        "side": "front",
+        "label": "主变压器 2 · VER42BB05",
+        "level": "observed",
+        "center": [
+          87.23803,
+          72.97,
+          -12.9775
+        ],
+        "size": [
+          33.93228,
+          39.19,
+          40.641
+        ]
+      },
+      {
+        "id": "sr-a",
+        "name": "+12 V 同步整流 · 第 1 组八管",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+        "explode": [
+          -5,
+          -5,
+          9
+        ],
+        "side": "front",
+        "label": "+12 V 同步整流 · 第 1 组八管",
+        "level": "inferred",
+        "center": [
+          68.04303,
+          76.925,
+          -25.6855
+        ],
+        "size": [
+          4.17,
+          41.64,
+          14.565
+        ]
+      },
+      {
+        "id": "sr-b",
+        "name": "+12 V 同步整流 · 第 2 组八管",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+        "explode": [
+          -5,
+          5,
+          9
+        ],
+        "side": "front",
+        "label": "+12 V 同步整流 · 第 2 组八管",
+        "level": "inferred",
+        "center": [
+          68.04303,
+          34.525,
+          -25.6855
+        ],
+        "size": [
+          4.17,
+          41.64,
+          14.565
+        ]
+      },
+      {
+        "id": "sr-clamps",
+        "name": "次级整流导热压条",
+        "kind": "heatsink",
+        "grade": "observed",
+        "detail": "拆解图可见散热器对应的金属压条与成对螺丝，下方绝缘片与安装深度按板上空间估计。",
+        "explode": [
+          -4,
+          0,
+          32
+        ],
+        "side": "front",
+        "label": "次级整流导热压条",
+        "level": "observed",
+        "center": [
+          57.53803,
+          56.465,
+          -17.073
+        ],
+        "size": [
+          16.9,
+          64.89,
+          3.4
+        ]
+      },
+      {
+        "id": "out-bank",
+        "name": "次级输出 · 电解滤波电容组",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "模组侧可见红褐色套管及银色顶盖。可读套管含 3300 µF，其余电容无独立料号。",
+        "explode": [
+          -5,
+          2,
+          16
+        ],
+        "side": "front",
+        "label": "次级输出 · 电解滤波电容组",
+        "level": "observed",
+        "center": [
+          29.74803,
+          35.73737,
+          -17.42475
+        ],
+        "size": [
+          26.09,
+          38.80125,
+          31.2565
+        ]
+      },
+      {
+        "id": "standby",
+        "name": "待机支路 · 小型变压器",
+        "kind": "transformer",
+        "grade": "inferred",
+        "detail": "+5 VSB 输出来自官方铭牌。按同版照片靠近储能电容一侧的小型磁性件展示，独立支路和准确位置未经电路图验证。",
+        "explode": [
+          -4,
+          -4,
+          17
+        ],
+        "side": "front",
+        "label": "待机支路 · 小型变压器",
+        "level": "inferred",
+        "center": [
+          46.00803,
+          124.85,
+          -17.5755
+        ],
+        "size": [
+          22.19,
+          16.77,
+          30.955
+        ]
+      },
+      {
+        "id": "link",
+        "name": "绝缘跨接与电容端引线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "按同版照片中的深色跨接线、护套及固定胶建模。遮挡部分为外观推断，不表示实际电路网络。",
+        "explode": [
+          0,
+          -3,
+          18
+        ],
+        "side": "front",
+        "label": "绝缘跨接与电容端引线",
+        "level": "inferred",
+        "center": [
+          114.73564,
+          70.5,
+          -11.6806
+        ],
+        "size": [
+          129.37549,
+          126.3584,
+          44.41547
+        ]
+      },
+      {
+        "id": "controller",
+        "name": "主控制板 · 侧壁竖板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "同版机侧可见细长的控制板与隔离组件。器件位置参照 KitGuru，局部焊盘和走线按照片概括，不能作为原理图。",
+        "explode": [
+          0,
+          -27,
+          0
+        ],
+        "side": "front",
+        "label": "主控制板 · 侧壁竖板",
+        "level": "observed",
+        "center": [
+          64.15803,
+          142.856,
+          -13.043
+        ],
+        "size": [
+          95.19999,
+          1.292,
+          40.4
+        ]
+      },
+      {
+        "id": "controller-opto",
+        "name": "控制板 · 隔离器阵列",
+        "kind": "ic",
+        "grade": "observed",
+        "detail": "实拍可见三只四脚器件。完整字样与通道用途无法确认，按可见封装比例重建。",
+        "explode": [
+          0,
+          -38,
+          0
+        ],
+        "side": "front",
+        "label": "控制板 · 隔离器阵列",
+        "level": "observed",
+        "center": [
+          50.32803,
+          144.6015,
+          -4.593
+        ],
+        "size": [
+          7.51,
+          2.423,
+          18.65
+        ]
+      },
+      {
+        "id": "controller-ic",
+        "name": "侧板控制芯片",
+        "kind": "ic",
+        "grade": "observed",
+        "detail": "联名版样机侧板可辨双列引脚和封装朝向。型号与引脚定义未公开，不移植样片字样。",
+        "explode": [
+          0,
+          -39,
+          0
+        ],
+        "side": "front",
+        "label": "侧板控制芯片",
+        "level": "observed",
+        "center": [
+          99.82803,
+          144.0815,
+          -10.443
+        ],
+        "size": [
+          9.81,
+          1.383,
+          6.98
+        ]
+      },
+      {
+        "id": "controller-aux",
+        "name": "控制板 · 辅助驱动器件",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "分组参照侧面照片。小型双列封装数量及焊点近似，不表示具体驱动型号。",
+        "explode": [
+          0,
+          -35,
+          0
+        ],
+        "side": "front",
+        "label": "控制板 · 辅助驱动器件",
+        "level": "inferred",
+        "center": [
+          56.73553,
+          144.1115,
+          -10.408
+        ],
+        "size": [
+          66.995,
+          1.443,
+          26.51
+        ]
+      },
+      {
+        "id": "controller-passives",
+        "name": "主控竖板阻容与通孔焊点",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "复用 KiCad 0603 电容和 0805 电阻外形，按可见功能区布置；阻值、容值与位置未经逐点测绘。",
+        "explode": [
+          0,
+          -31,
+          0
+        ],
+        "side": "front",
+        "label": "主控竖板阻容与通孔焊点",
+        "level": "inferred",
+        "center": [
+          65.83803,
+          140.85,
+          -13.853
+        ],
+        "size": [
+          94.83,
+          6.98,
+          40.42
+        ]
+      },
+      {
+        "id": "dc-board",
+        "name": "DC-DC 降压子板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "与模组板平行的竖板负责 +3.3 V 与 +5 V 转换。板号按 KitGuru 局部可见丝印重排，导通和控制方式不展开。",
+        "explode": [
+          -9,
+          0,
+          16
+        ],
+        "side": "front",
+        "label": "DC-DC 降压子板",
+        "level": "observed",
+        "center": [
+          20.35803,
+          89,
+          -14.3205
+        ],
+        "size": [
+          3.28001,
+          66.76999,
+          40.845
+        ]
+      },
+      {
+        "id": "dc-controller",
+        "name": "低压转换驱动与滤波件",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "竖板开关与驱动器件在照片后侧，按功能关系布置。板上料号和实际走线未确认。",
+        "explode": [
+          -9,
+          0,
+          17
+        ],
+        "side": "front",
+        "label": "低压转换驱动与滤波件",
+        "level": "inferred",
+        "center": [
+          21.87453,
+          90.96,
+          -22.903
+        ],
+        "size": [
+          1.653,
+          58.13,
+          16.1
+        ]
+      },
+      {
+        "id": "dc-chokes",
+        "name": "DC-DC · 双环形输出电感",
+        "kind": "inductor",
+        "grade": "observed",
+        "detail": "实拍中两只并列环形绕组及两枚横置固态电容可见。漆包线实际匝数不可辨。",
+        "explode": [
+          -5,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "DC-DC · 双环形输出电感",
+        "level": "observed",
+        "center": [
+          26.08103,
+          87.82,
+          -11.128
+        ],
+        "size": [
+          14.036,
+          59.77999,
+          33.73
+        ]
+      },
+      {
+        "id": "rear-controls",
+        "name": "背面驱动与检测区",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "未获取联名版背面裸板图。按主电路板一次、二次和控制区推定小型驱动器件与阻容区，未标芯片型号或导通。",
+        "explode": [
+          0,
+          0,
+          -13
+        ],
+        "side": "back",
+        "label": "背面驱动与检测区",
+        "level": "inferred",
+        "center": [
+          113.12803,
+          80.945,
+          -35.8795
+        ],
+        "size": [
+          148.59,
+          71.24,
+          1.493
+        ]
+      },
+      {
+        "id": "rear-copper",
+        "name": "背面大电流焊区与散热接触面",
+        "kind": "conductor",
+        "grade": "inferred",
+        "detail": "由主变输出、输入和背面余量推定的宽焊区与绝缘散热片。无电流测量或走线证据。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "back",
+        "label": "背面大电流焊区与散热接触面",
+        "level": "inferred",
+        "center": [
+          107.62803,
+          73,
+          -35.54375
+        ],
+        "size": [
+          166.70999,
+          111.71,
+          0.7785
+        ]
+      },
+      {
+        "id": "standby-control",
+        "name": "待机控制与辅助滤波",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "按待机输出功能和附近板面空间绘制控制、滤波示意，封装与器件布点无原片验证。",
+        "explode": [
+          0,
+          -5,
+          8
+        ],
+        "side": "front",
+        "label": "待机控制与辅助滤波",
+        "level": "inferred",
+        "center": [
+          52.34303,
+          105.46,
+          -32.6115
+        ],
+        "size": [
+          9.64,
+          7.53,
+          1.443
+        ]
+      },
+      {
+        "id": "output-link",
+        "name": "二次侧连接与低压输出滤波",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "拆解可见模组板后侧的滤波电容和竖直子板。板间导体外形按可见位置与机械余量推定。",
+        "explode": [
+          -11,
+          1,
+          13
+        ],
+        "side": "front",
+        "label": "二次侧连接与低压输出滤波",
+        "level": "inferred",
+        "center": [
+          28.37803,
+          78.33,
+          -27.078
+        ],
+        "size": [
+          33.48,
+          85.86,
+          12.74
+        ]
+      }
+    ],
+    "skill": {
+      "scopeNote": "模型依据海韵与 Noctua 的 ATX 3.1 联名版资料、KitGuru 与 Tom’s Hardware 同版拆解。按实拍装配机壳、进风格栅、19 个模组座、独立风扇及主要电气区。210 × 150 × 86 mm 为机壳尺寸，外突开关和法兰另计。主板背面、遮挡下的器件及绕组、板厚和接线细节属推定，功率图只表达功能关系。无外接线包、序号、实测负载曲线或逐针定义。仅供观察，电源内部有危险高压。",
+      "hide": [
+        "shell-cover",
+        "accent-r",
+        "accent-l",
+        "fan-frame",
+        "fan-rotor",
+        "fan-bearing",
+        "fan-motor",
+        "fan-cable",
+        "fan-grille",
+        "fan-mount"
+      ],
+      "port": "left",
+      "focus": [
+        "gpu-a",
+        "gpu-b",
+        "cpu-pcie-4"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "fan-rotor"
+    ],
+    "shafts": {
+      "fan-rotor": [
+        102.12803260190412,
+        75
+      ]
+    }
+  },
+  "power": {
+    "nodes": [
+      {
+        "id": "ac",
+        "label": "交流输入",
+        "parts": [
+          "iec",
+          "rocker",
+          "earth"
+        ],
+        "description": "IEC C20 入口、总电源开关和机壳接地。官方数据表按输入电压区分额定输出。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [],
+        "direction": [
+          1,
+          -0.088,
+          0.083
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "id": "filter",
+        "label": "电磁干扰滤波",
+        "parts": [
+          "ac-filter",
+          "choke-main"
+        ],
+        "description": "同版评测列出 4 颗 X 电容、6 颗 Y 电容和两只电感。屏蔽盒内布置为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "ac-shield",
+          "ac-panel",
+          "iec",
+          "rocker",
+          "hybrid",
+          "earth"
+        ],
+        "direction": [
+          0.37,
+          -0.59,
+          0.97
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "rectify",
+        "label": "主动整流",
+        "parts": [
+          "rect-fets"
+        ],
+        "description": "四只整流开关将输入送往高压级。分立封装和散热器背面位置为推断。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "heatsink-rect",
+          "heatsink-pfc",
+          "pfc-choke-0",
+          "pfc-choke-1",
+          "pfc-diode-a",
+          "pfc-mos-a",
+          "pfc-mos-b",
+          "pfc-hidden",
+          "link",
+          "controller",
+          "controller-passives",
+          "controller-aux",
+          "controller-opto",
+          "controller-ic",
+          "bulk-1",
+          "bulk-2",
+          "bulk-3"
+        ],
+        "direction": [
+          0.1,
+          -1,
+          0.36
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "pfc",
+        "label": "交错式 PFC",
+        "parts": [
+          "pfc-choke-0",
+          "pfc-choke-1",
+          "pfc-mos-a",
+          "pfc-mos-b",
+          "pfc-diode-a",
+          "pfc-hidden"
+        ],
+        "description": "四只升压开关与两只二极管。前排可读 6R099P6 与 C6D10065。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [
+          "heatsink-pfc",
+          "controller",
+          "controller-passives",
+          "controller-aux",
+          "controller-opto",
+          "controller-ic"
+        ],
+        "direction": [
+          -0.016,
+          -1,
+          0.49
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "bulk",
+        "label": "高压储能",
+        "parts": [
+          "bulk-1",
+          "bulk-2",
+          "bulk-3"
+        ],
+        "description": "三枚 Nippon Chemi-Con KHE 电容，每颗为 420 V、820 µF。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [
+          "controller",
+          "controller-passives",
+          "controller-aux",
+          "controller-opto",
+          "controller-ic"
+        ],
+        "direction": [
+          -0.14,
+          -0.66,
+          1
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "llc",
+        "label": "全桥 LLC",
+        "parts": [
+          "llc-switch",
+          "tank"
+        ],
+        "description": "同版评测记录四枚 Infineon 60R080P7。旁侧两组包覆磁性件按谐振功能示意，内部结构未经拆封。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "ac-panel",
+          "iec",
+          "rocker",
+          "hybrid",
+          "ac-shield",
+          "ac-filter",
+          "earth",
+          "heatsink-pfc",
+          "pfc-choke-0",
+          "pfc-choke-1",
+          "pfc-diode-a",
+          "pfc-mos-a",
+          "pfc-mos-b",
+          "pfc-hidden",
+          "heatsink-rect",
+          "rect-fets",
+          "choke-main",
+          "heatsink-llc",
+          "link"
+        ],
+        "direction": [
+          1,
+          -0.11,
+          0.55
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "isolate",
+        "label": "隔离与变压",
+        "parts": [
+          "main-xfmr-1",
+          "main-xfmr-2"
+        ],
+        "description": "两只相邻的主变压器，隔离一次、二次，传递高频能量。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [
+          "link"
+        ],
+        "direction": [
+          -0.14,
+          -0.54,
+          1.28
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "sync",
+        "label": "同步整流",
+        "parts": [
+          "sr-a",
+          "sr-b"
+        ],
+        "description": "同版评测确认两组共 16 只开关器件产生 +12 V。封装和布局为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "heatsink-12",
+          "sr-clamps",
+          "main-xfmr-1",
+          "main-xfmr-2",
+          "heatsink-llc",
+          "llc-switch",
+          "tank",
+          "heatsink-rect",
+          "rect-fets",
+          "choke-main",
+          "heatsink-pfc",
+          "pfc-choke-0",
+          "pfc-choke-1",
+          "pfc-diode-a",
+          "pfc-mos-a",
+          "pfc-mos-b",
+          "pfc-hidden",
+          "ac-panel",
+          "iec",
+          "rocker",
+          "hybrid",
+          "ac-shield",
+          "ac-filter",
+          "earth",
+          "link"
+        ],
+        "direction": [
+          1,
+          0.03,
+          0.34
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "bus",
+        "label": "+12 V 滤波",
+        "parts": [
+          "out-bank",
+          "output-link"
+        ],
+        "description": "低压电解和固态滤波件。+12 V 轨铭牌最高 133.33 A。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [
+          "heatsink-12",
+          "sr-clamps",
+          "link"
+        ],
+        "direction": [
+          0.35,
+          -0.34,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "low",
+        "label": "低压 DC-DC",
+        "parts": [
+          "dc-board",
+          "dc-chokes",
+          "dc-controller"
+        ],
+        "description": "竖板与模组 PCB 平行，由 +12 V 生成 +3.3 V 和 +5 V，两路合计 125 W。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [
+          "heatsink-12",
+          "sr-clamps",
+          "sr-a",
+          "sr-b",
+          "main-xfmr-1",
+          "main-xfmr-2",
+          "heatsink-llc",
+          "llc-switch",
+          "tank",
+          "bulk-1",
+          "bulk-2",
+          "bulk-3",
+          "standby",
+          "out-bank",
+          "output-link",
+          "link"
+        ],
+        "direction": [
+          1,
+          0.21,
+          0.34
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "sb",
+        "label": "待机供电",
+        "parts": [
+          "standby",
+          "standby-control"
+        ],
+        "description": "铭牌 +5 VSB 3 A、15 W。功能独立的待机支路仅为示意，具体取电点未披露。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "controller",
+          "controller-passives",
+          "controller-aux",
+          "controller-opto",
+          "controller-ic",
+          "bulk-1",
+          "bulk-2",
+          "bulk-3"
+        ],
+        "direction": [
+          0.04,
+          -0.42,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "outputs",
+        "label": "模组输出",
+        "parts": [
+          "mod-board",
+          "mb10",
+          "mb18",
+          "peripheral-1",
+          "peripheral-2",
+          "peripheral-3",
+          "peripheral-4",
+          "peripheral-5",
+          "peripheral-6",
+          "cpu-pcie-1",
+          "cpu-pcie-2",
+          "cpu-pcie-3",
+          "cpu-pcie-4",
+          "cpu-pcie-5",
+          "cpu-pcie-6",
+          "cpu-pcie-7",
+          "cpu-pcie-8",
+          "cpu-pcie-9",
+          "gpu-a",
+          "gpu-b"
+        ],
+        "description": "19 个电源端插座，含两路 12V-2×6 与主板 10+18 分体接口。未建立逐针接线。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [],
+        "direction": [
+          -1,
+          0.044,
+          0.056
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "id": "control",
+        "label": "检测与控制",
+        "parts": [
+          "controller",
+          "controller-ic",
+          "controller-opto",
+          "controller-aux"
+        ],
+        "description": "侧壁控制板及隔离器件。控制路径表示功能关系，未辨识单颗主控型号。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [],
+        "direction": [
+          0.13,
+          -1,
+          0.18
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "fan",
+        "label": "混合散热",
+        "parts": [
+          "fan-frame",
+          "fan-rotor",
+          "fan-bearing",
+          "hybrid"
+        ],
+        "description": "专用 NF-A12x25 HS-PWM 配合定制进风格栅。试装仅演示转动，未模拟负载温控曲线。",
+        "grade": "verified",
+        "side": "front",
+        "hide": [
+          "fan-grille",
+          "fan-mount"
+        ],
+        "direction": [
+          -0.13,
+          -0.35,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "ac",
+        "to": "filter",
+        "label": "交流输入"
+      },
+      {
+        "from": "filter",
+        "to": "rectify",
+        "label": "抑制干扰"
+      },
+      {
+        "from": "rectify",
+        "to": "pfc",
+        "label": "整流"
+      },
+      {
+        "from": "pfc",
+        "to": "bulk",
+        "label": "升压"
+      },
+      {
+        "from": "bulk",
+        "to": "llc",
+        "label": "直流母线"
+      },
+      {
+        "from": "llc",
+        "to": "isolate",
+        "label": "谐振变换"
+      },
+      {
+        "from": "isolate",
+        "to": "sync",
+        "label": "隔离后交流"
+      },
+      {
+        "from": "sync",
+        "to": "bus",
+        "label": "+12 V"
+      },
+      {
+        "from": "bus",
+        "to": "outputs",
+        "label": "+12 V"
+      },
+      {
+        "from": "bus",
+        "to": "low",
+        "label": "低压转换"
+      },
+      {
+        "from": "low",
+        "to": "outputs",
+        "label": "+3.3 / +5 V"
+      },
+      {
+        "from": "filter",
+        "to": "sb",
+        "label": "待机功能示意"
+      },
+      {
+        "from": "sb",
+        "to": "outputs",
+        "label": "+5 VSB"
+      },
+      {
+        "from": "sb",
+        "to": "control",
+        "label": "辅助供电示意"
+      },
+      {
+        "from": "control",
+        "to": "fan",
+        "label": "风扇调节",
+        "kind": "control"
+      },
+      {
+        "from": "control",
+        "to": "llc",
+        "label": "反馈示意",
+        "kind": "control"
+      }
+    ],
+    "note": "仅为功能分区与能量传递关系。未逐线追踪 PCB，不提供接线或拆机指引。"
+  },
+  "assembly": {
+    "id": "prime-tx-1600-noctua-edition",
+    "sku": "PRIME TX-1600 Noctua Edition",
+    "category": "psu",
+    "rev": "v-3e1b062e22b94b",
+    "hash": "v-3e1b062e22b94b",
+    "areas": [
+      {
+        "id": "shell-cover",
+        "part": "shell-cover",
+        "label": "黑色折弯上罩与冲压侧板",
+        "name": "黑色折弯上罩与冲压侧板",
+        "subtitle": "黑色折弯上罩与冲压侧板",
+        "title": "黑色折弯上罩与冲压侧板",
+        "description": "黑色喷粉钢罩，棕色栅板与两侧联名饰板单独折弯。侧面按斜槽、端头安装孔和下沿搭接缝配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "shell-base",
+        "part": "shell-base",
+        "label": "底壳与绝缘托片",
+        "name": "底壳与绝缘托片",
+        "subtitle": "底壳与绝缘托片",
+        "title": "底壳与绝缘托片",
+        "description": "本体外形 210 × 150 × 86 mm，扣除外凸摇臂、标签和插口法兰。内侧折边及绝缘托片厚度按可见边界估计。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "chassis"
+      },
+      {
+        "id": "plate-id",
+        "part": "plate-id",
+        "label": "SSR-1600TR² NE · 电气铭牌",
+        "name": "SSR-1600TR² NE · 电气铭牌",
+        "subtitle": "SSR-1600TR² NE · 电气铭牌",
+        "title": "SSR-1600TR² NE · 电气铭牌",
+        "description": "同版铭牌标有 115–240 V 时 1600 W、100–240 V 时 1300 W。−12 V 为 0.5 A，+5 VSB 为 3 A。序号与二维码留空。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "accent-l",
+        "part": "accent-l",
+        "label": "棕色联名折边 · 左侧",
+        "name": "棕色联名折边 · 左侧",
+        "subtitle": "棕色联名折边 · 左侧",
+        "title": "棕色联名折边 · 左侧",
+        "description": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "trim"
+      },
+      {
+        "id": "accent-r",
+        "part": "accent-r",
+        "label": "棕色联名折边 · 右侧",
+        "name": "棕色联名折边 · 右侧",
+        "subtitle": "棕色联名折边 · 右侧",
+        "title": "棕色联名折边 · 右侧",
+        "description": "PRIME 字标和 Noctua Edition 两行印刷，朝向按对应侧面照片。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "trim"
+      },
+      {
+        "id": "dc-panel",
+        "part": "dc-panel",
+        "label": "全模组端 · 独立开窗面板",
+        "name": "全模组端 · 独立开窗面板",
+        "subtitle": "全模组端 · 独立开窗面板",
+        "title": "全模组端 · 独立开窗面板",
+        "description": "左端 19 个插座，三排，共 168 个端子位置。面板每座留锁止开口，主板输出分为 10 针与 18 针。端子数量不表示针脚接线。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "mod-board",
+        "part": "mod-board",
+        "label": "模组连接器 PCB",
+        "name": "模组连接器 PCB",
+        "subtitle": "模组连接器 PCB",
+        "title": "模组连接器 PCB",
+        "description": "板端插座经垂直直焊尾接入模组板，背面保留焊脚、过孔环、定位支柱及附加滤波件。背面覆铜没有逐网复刻。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "mb10",
+        "part": "mb10",
+        "label": "主板分体座 · 10 针",
+        "name": "主板分体座 · 10 针",
+        "subtitle": "主板分体座 · 10 针",
+        "title": "主板分体座 · 10 针",
+        "description": "双排 5 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "mb18",
+        "part": "mb18",
+        "label": "主板分体座 · 18 针",
+        "name": "主板分体座 · 18 针",
+        "subtitle": "主板分体座 · 18 针",
+        "title": "主板分体座 · 18 针",
+        "description": "双排 9 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-1",
+        "part": "peripheral-1",
+        "label": "外设模组座 1 · 6 针",
+        "name": "外设模组座 1 · 6 针",
+        "subtitle": "外设模组座 1 · 6 针",
+        "title": "外设模组座 1 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-2",
+        "part": "peripheral-2",
+        "label": "外设模组座 2 · 6 针",
+        "name": "外设模组座 2 · 6 针",
+        "subtitle": "外设模组座 2 · 6 针",
+        "title": "外设模组座 2 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-3",
+        "part": "peripheral-3",
+        "label": "外设模组座 3 · 6 针",
+        "name": "外设模组座 3 · 6 针",
+        "subtitle": "外设模组座 3 · 6 针",
+        "title": "外设模组座 3 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-4",
+        "part": "peripheral-4",
+        "label": "外设模组座 4 · 6 针",
+        "name": "外设模组座 4 · 6 针",
+        "subtitle": "外设模组座 4 · 6 针",
+        "title": "外设模组座 4 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-5",
+        "part": "peripheral-5",
+        "label": "外设模组座 5 · 6 针",
+        "name": "外设模组座 5 · 6 针",
+        "subtitle": "外设模组座 5 · 6 针",
+        "title": "外设模组座 5 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "peripheral-6",
+        "part": "peripheral-6",
+        "label": "外设模组座 6 · 6 针",
+        "name": "外设模组座 6 · 6 针",
+        "subtitle": "外设模组座 6 · 6 针",
+        "title": "外设模组座 6 · 6 针",
+        "description": "双排 3 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-1",
+        "part": "cpu-pcie-1",
+        "label": "CPU / PCIe 模组座 1 · 8 针",
+        "name": "CPU / PCIe 模组座 1 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 1 · 8 针",
+        "title": "CPU / PCIe 模组座 1 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-2",
+        "part": "cpu-pcie-2",
+        "label": "CPU / PCIe 模组座 2 · 8 针",
+        "name": "CPU / PCIe 模组座 2 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 2 · 8 针",
+        "title": "CPU / PCIe 模组座 2 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-3",
+        "part": "cpu-pcie-3",
+        "label": "CPU / PCIe 模组座 3 · 8 针",
+        "name": "CPU / PCIe 模组座 3 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 3 · 8 针",
+        "title": "CPU / PCIe 模组座 3 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-4",
+        "part": "cpu-pcie-4",
+        "label": "CPU / PCIe 模组座 4 · 8 针",
+        "name": "CPU / PCIe 模组座 4 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 4 · 8 针",
+        "title": "CPU / PCIe 模组座 4 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-5",
+        "part": "cpu-pcie-5",
+        "label": "CPU / PCIe 模组座 5 · 8 针",
+        "name": "CPU / PCIe 模组座 5 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 5 · 8 针",
+        "title": "CPU / PCIe 模组座 5 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-6",
+        "part": "cpu-pcie-6",
+        "label": "CPU / PCIe 模组座 6 · 8 针",
+        "name": "CPU / PCIe 模组座 6 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 6 · 8 针",
+        "title": "CPU / PCIe 模组座 6 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-7",
+        "part": "cpu-pcie-7",
+        "label": "CPU / PCIe 模组座 7 · 8 针",
+        "name": "CPU / PCIe 模组座 7 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 7 · 8 针",
+        "title": "CPU / PCIe 模组座 7 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-8",
+        "part": "cpu-pcie-8",
+        "label": "CPU / PCIe 模组座 8 · 8 针",
+        "name": "CPU / PCIe 模组座 8 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 8 · 8 针",
+        "title": "CPU / PCIe 模组座 8 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-pcie-9",
+        "part": "cpu-pcie-9",
+        "label": "CPU / PCIe 模组座 9 · 8 针",
+        "name": "CPU / PCIe 模组座 9 · 8 针",
+        "subtitle": "CPU / PCIe 模组座 9 · 8 针",
+        "title": "CPU / PCIe 模组座 9 · 8 针",
+        "description": "双排 4 列、4.2 mm 孔距。按联名版模组端逐孔校正方形和下斜角腔体，直焊尾长度按机械图。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "gpu-a",
+        "part": "gpu-a",
+        "label": "PCIe 5.1 · 12V-2×6 上座",
+        "name": "PCIe 5.1 · 12V-2×6 上座",
+        "subtitle": "PCIe 5.1 · 12V-2×6 上座",
+        "title": "PCIe 5.1 · 12V-2×6 上座",
+        "description": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "gpu-b",
+        "part": "gpu-b",
+        "label": "PCIe 5.1 · 12V-2×6 下座",
+        "name": "PCIe 5.1 · 12V-2×6 下座",
+        "subtitle": "PCIe 5.1 · 12V-2×6 下座",
+        "title": "PCIe 5.1 · 12V-2×6 下座",
+        "description": "两排 6 枚主触点和下置 4 枚短信号端。前端复用 H++ 座插合面，焊尾按直装重建。 不提供线序、带载或互插兼容判断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "ac-panel",
+        "part": "ac-panel",
+        "label": "交流端蜂窝排风窗",
+        "name": "交流端蜂窝排风窗",
+        "subtitle": "交流端蜂窝排风窗",
+        "title": "交流端蜂窝排风窗",
+        "description": "按 KitGuru 同款交流端原照配准。四孔轴依 ATX 图 12-1，通风阵列按 225 个可量孔位拟合。模型有 432 处实开孔，边界半孔、压铆截面及遮挡处为推定。保留 C20 入口、总开关和 Hybrid 模式键。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "iec",
+        "part": "iec",
+        "label": "IEC C20 · 交流输入",
+        "name": "IEC C20 · 交流输入",
+        "subtitle": "IEC C20 · 交流输入",
+        "title": "IEC C20 · 交流输入",
+        "description": "联名款 C20 三片入口。Schurter 4793 用于校对嵌入式结构，实机供应商未确认。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "rocker",
+        "part": "rocker",
+        "label": "主电源摇臂开关",
+        "name": "主电源摇臂开关",
+        "subtitle": "主电源摇臂开关",
+        "title": "主电源摇臂开关",
+        "description": "交流端纵向 O / I 摇臂。塑料框、翘板和背部接片单独成形，背面被滤波盒遮挡处为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "switch"
+      },
+      {
+        "id": "hybrid",
+        "part": "hybrid",
+        "label": "Hybrid Mode · 风扇模式键",
+        "name": "Hybrid Mode · 风扇模式键",
+        "subtitle": "Hybrid Mode · 风扇模式键",
+        "title": "Hybrid Mode · 风扇模式键",
+        "description": "单独控制风扇混合模式，与市电总开关分开。实拍标示按键两种位置，无负载阈值模拟。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "switch"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "NF-A12x25 HS-PWM · AAO 扇框",
+        "name": "NF-A12x25 HS-PWM · AAO 扇框",
+        "subtitle": "NF-A12x25 HS-PWM · AAO 扇框",
+        "title": "NF-A12x25 HS-PWM · AAO 扇框",
+        "description": "官方 120 × 120 × 25 mm。KitGuru 的联名版背面照片可见四支臂、四个裸色安装角及导线槽。框内台阶及凹点按 NF-A12x25 同族结构示意。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "fan-rotor",
+        "part": "fan-rotor",
+        "label": "Sterrox LCP · 九叶叶轮",
+        "name": "Sterrox LCP · 九叶叶轮",
+        "subtitle": "Sterrox LCP · 九叶叶轮",
+        "title": "Sterrox LCP · 九叶叶轮",
+        "description": "九片掠形扭转叶片，叶尖吸力面设导流槽。叶型按照片拟合，0.50 mm 名义径向间距，未复制原厂叶片 CAD 或负载曲线。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "fan-bearing",
+        "part": "fan-bearing",
+        "label": "SSO2 · 轴芯与金属轴承壳",
+        "name": "SSO2 · 轴芯与金属轴承壳",
+        "subtitle": "SSO2 · 轴芯与金属轴承壳",
+        "title": "SSO2 · 轴芯与金属轴承壳",
+        "description": "数据表确认 SSO2。支承套、止推件和磁稳结构按公开原理重建，内部尺寸、磁路和油隙未经实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "fan-motor",
+        "part": "fan-motor",
+        "label": "风扇定子与 PWM 控制环",
+        "name": "风扇定子与 PWM 控制环",
+        "subtitle": "风扇定子与 PWM 控制环",
+        "title": "风扇定子与 PWM 控制环",
+        "description": "按四线 PWM 风扇原理绘制定子叠片、绕组和驱动板。具体槽数与线圈匝数为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "fan-cable",
+        "part": "fan-cable",
+        "label": "风扇四线引线与夹扣",
+        "name": "风扇四线引线与夹扣",
+        "subtitle": "风扇四线引线与夹扣",
+        "title": "风扇四线引线与夹扣",
+        "description": "联名版风扇背面能看清四色引线、夹扣与线槽。从扇框至控制板的松弛段按照片附近空间推定，无针脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "fan-grille",
+        "part": "fan-grille",
+        "label": "Noctua 定制进风格栅",
+        "name": "Noctua 定制进风格栅",
+        "subtitle": "Noctua 定制进风格栅",
+        "title": "Noctua 定制进风格栅",
+        "description": "同版照片四螺孔配准。三圈各 16 组弧形开口与中心透孔均为实体切穿，棕色面板和两侧折边另可拆分。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "fan-mount",
+        "part": "fan-mount",
+        "label": "四点风扇紧固与隔振座",
+        "name": "四点风扇紧固与隔振座",
+        "subtitle": "四点风扇紧固与隔振座",
+        "title": "四点风扇紧固与隔振座",
+        "description": "四枚黑色十字紧固件位于 105 mm 方阵，局部沉台和隔振支承按背面照片估计，实拍未见零售风扇的大面积软角。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "main-board",
+        "part": "main-board",
+        "label": "主电路板 · 一次与二次侧",
+        "name": "主电路板 · 一次与二次侧",
+        "subtitle": "主电路板 · 一次与二次侧",
+        "title": "主电路板 · 一次与二次侧",
+        "description": "正面大件按联名版拆解相对位置布置，主板背面的焊料和器件分开可选。无裸板坐标，板厚、槽线和固定孔位置按板框估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "posts",
+        "part": "posts",
+        "label": "压铆支座与安装紧固件",
+        "name": "压铆支座与安装紧固件",
+        "subtitle": "压铆支座与安装紧固件",
+        "title": "压铆支座与安装紧固件",
+        "description": "主板通过底壳支承。高度和支点数量按拆解可见边界估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "rear-solder",
+        "part": "rear-solder",
+        "label": "主 PCB 焊接面 · 焊尾与过孔",
+        "name": "主 PCB 焊接面 · 焊尾与过孔",
+        "subtitle": "主 PCB 焊接面 · 焊尾与过孔",
+        "title": "主 PCB 焊接面 · 焊尾与过孔",
+        "description": "底面在同版拆解中受遮挡，焊脚按上方通孔器件的位置投影，未复刻导电网络。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "solder-top",
+        "part": "solder-top",
+        "label": "元件面焊盘与阻焊开窗",
+        "name": "元件面焊盘与阻焊开窗",
+        "subtitle": "元件面焊盘与阻焊开窗",
+        "title": "元件面焊盘与阻焊开窗",
+        "description": "大件引脚边缘、安装圈和焊盘按装配位置推定，白油边线只作元件边界。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "ac-shield",
+        "part": "ac-shield",
+        "label": "入口滤波器金属屏蔽盒",
+        "name": "入口滤波器金属屏蔽盒",
+        "subtitle": "入口滤波器金属屏蔽盒",
+        "title": "入口滤波器金属屏蔽盒",
+        "description": "接地螺钉和折边盒可见。屏蔽盒下的器件分布依据联名样机评测推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shield"
+      },
+      {
+        "id": "ac-filter",
+        "part": "ac-filter",
+        "label": "输入滤波板 · X / Y 电容",
+        "name": "输入滤波板 · X / Y 电容",
+        "subtitle": "输入滤波板 · X / Y 电容",
+        "title": "输入滤波板 · X / Y 电容",
+        "description": "评测列出 4 枚 X 电容、6 枚 Y 电容。滤波盒内具体落点和外观被屏蔽罩遮挡，位置为分组示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "choke-main",
+        "part": "choke-main",
+        "label": "输入滤波 · 环形扼流圈",
+        "name": "输入滤波 · 环形扼流圈",
+        "subtitle": "输入滤波 · 环形扼流圈",
+        "title": "输入滤波 · 环形扼流圈",
+        "description": "实物可见大截面漆包铜线、绝缘带、引线磁环和约束带。两只大电感按评测计，隐蔽线圈和匝数仅作示意。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "earth",
+        "part": "earth",
+        "label": "机壳接地端与黄绿导线",
+        "name": "机壳接地端与黄绿导线",
+        "subtitle": "机壳接地端与黄绿导线",
+        "title": "机壳接地端与黄绿导线",
+        "description": "同版拆解可见机壳压接环、接地螺丝和黄绿线。内部连接只表达位置关系。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "heatsink-pfc",
+        "part": "heatsink-pfc",
+        "label": "交错 PFC · 开槽散热器",
+        "name": "交错 PFC · 开槽散热器",
+        "subtitle": "交错 PFC · 开槽散热器",
+        "title": "交错 PFC · 开槽散热器",
+        "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "heatsink-rect",
+        "part": "heatsink-rect",
+        "label": "有源整流 · 分段鳍片",
+        "name": "有源整流 · 分段鳍片",
+        "subtitle": "有源整流 · 分段鳍片",
+        "title": "有源整流 · 分段鳍片",
+        "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "heatsink-llc",
+        "part": "heatsink-llc",
+        "label": "全桥开关 · 磁性件旁散热器",
+        "name": "全桥开关 · 磁性件旁散热器",
+        "subtitle": "全桥开关 · 磁性件旁散热器",
+        "title": "全桥开关 · 磁性件旁散热器",
+        "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "heatsink-12",
+        "part": "heatsink-12",
+        "label": "12 V 同步整流 · 双段黑色散热器",
+        "name": "12 V 同步整流 · 双段黑色散热器",
+        "subtitle": "12 V 同步整流 · 双段黑色散热器",
+        "title": "12 V 同步整流 · 双段黑色散热器",
+        "description": "按同版散热块的位置与可见鳍形构造。鳍距、槽深及未露出的安装孔为图像估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "rect-fets",
+        "part": "rect-fets",
+        "label": "有源整流 · 四只 MOSFET",
+        "name": "有源整流 · 四只 MOSFET",
+        "subtitle": "有源整流 · 四只 MOSFET",
+        "title": "有源整流 · 四只 MOSFET",
+        "description": "同版拆解写明采用四只 MOSFET 整流。具体封装和散热片后排落点为推断。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "pfc-diode-a",
+        "part": "pfc-diode-a",
+        "label": "升压二极管 · C6D10065",
+        "name": "升压二极管 · C6D10065",
+        "subtitle": "升压二极管 · C6D10065",
+        "title": "升压二极管 · C6D10065",
+        "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "pfc-mos-a",
+        "part": "pfc-mos-a",
+        "label": "交错 PFC · 6R099P6 / A",
+        "name": "交错 PFC · 6R099P6 / A",
+        "subtitle": "交错 PFC · 6R099P6 / A",
+        "title": "交错 PFC · 6R099P6 / A",
+        "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "pfc-mos-b",
+        "part": "pfc-mos-b",
+        "label": "交错 PFC · 6R099P6 / B",
+        "name": "交错 PFC · 6R099P6 / B",
+        "subtitle": "交错 PFC · 6R099P6 / B",
+        "title": "交错 PFC · 6R099P6 / B",
+        "description": "Tom’s Hardware 联名版功率件近照。按可辨字符重排，不移用样机追踪批号。相邻散热片、绝缘垫和螺钉独立成形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "pfc-hidden",
+        "part": "pfc-hidden",
+        "label": "交错 PFC · 第二组开关与二极管",
+        "name": "交错 PFC · 第二组开关与二极管",
+        "subtitle": "交错 PFC · 第二组开关与二极管",
+        "title": "交错 PFC · 第二组开关与二极管",
+        "description": "同版评测合计四只升压开关和两只二极管，未见另一组三只器件的正面，安装位置按散热器空间推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "llc-switch",
+        "part": "llc-switch",
+        "label": "全桥 LLC · 四枚开关管",
+        "name": "全桥 LLC · 四枚开关管",
+        "subtitle": "全桥 LLC · 四枚开关管",
+        "title": "全桥 LLC · 四枚开关管",
+        "description": "评测列出四枚 Infineon 60R080P7。实拍没有清晰正面字版，模型保留未标记表面及独立焊脚。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "pfc-choke-0",
+        "part": "pfc-choke-0",
+        "label": "交错 PFC 储能电感 1",
+        "name": "交错 PFC 储能电感 1",
+        "subtitle": "交错 PFC 储能电感 1",
+        "title": "交错 PFC 储能电感 1",
+        "description": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "pfc-choke-1",
+        "part": "pfc-choke-1",
+        "label": "交错 PFC 储能电感 2",
+        "name": "交错 PFC 储能电感 2",
+        "subtitle": "交错 PFC 储能电感 2",
+        "title": "交错 PFC 储能电感 2",
+        "description": "与同版黑色磁性器件组对齐。内部磁芯、绕组及接脚未拆解，按交错升压结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "tank",
+        "part": "tank",
+        "label": "谐振区 · 双磁性件与绝缘包覆",
+        "name": "谐振区 · 双磁性件与绝缘包覆",
+        "subtitle": "谐振区 · 双磁性件与绝缘包覆",
+        "title": "谐振区 · 双磁性件与绝缘包覆",
+        "description": "两只深色包覆件在同版照片中紧邻双主变压器。按全桥 LLC 功能作谐振区展示，内部磁芯、绕组和具体电路归属未经拆封确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "bulk-1",
+        "part": "bulk-1",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 1",
+        "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "bulk-2",
+        "part": "bulk-2",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 2",
+        "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "bulk-3",
+        "part": "bulk-3",
+        "label": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "name": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "subtitle": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "title": "Nippon Chemi-Con KHE · 820 µF / 420 V · 3",
+        "description": "同版拆解与套管近照确认三颗主储能电容，单颗 820 µF、420 V。套管字样和泄压槽可见，批次码留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "main-xfmr-1",
+        "part": "main-xfmr-1",
+        "label": "主变压器 1 · VER42BB05",
+        "name": "主变压器 1 · VER42BB05",
+        "subtitle": "主变压器 1 · VER42BB05",
+        "title": "主变压器 1 · VER42BB05",
+        "description": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "main-xfmr-2",
+        "part": "main-xfmr-2",
+        "label": "主变压器 2 · VER42BB05",
+        "name": "主变压器 2 · VER42BB05",
+        "subtitle": "主变压器 2 · VER42BB05",
+        "title": "主变压器 2 · VER42BB05",
+        "description": "实拍可见 VER42BB05 与 W-LJ-B-C。两只主变压器位于全桥与次级整流之间，叠片内部及绕组为剖析示意。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "sr-a",
+        "part": "sr-a",
+        "label": "+12 V 同步整流 · 第 1 组八管",
+        "name": "+12 V 同步整流 · 第 1 组八管",
+        "subtitle": "+12 V 同步整流 · 第 1 组八管",
+        "title": "+12 V 同步整流 · 第 1 组八管",
+        "description": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-b",
+        "part": "sr-b",
+        "label": "+12 V 同步整流 · 第 2 组八管",
+        "name": "+12 V 同步整流 · 第 2 组八管",
+        "subtitle": "+12 V 同步整流 · 第 2 组八管",
+        "title": "+12 V 同步整流 · 第 2 组八管",
+        "description": "同版评测列明两组共 16 枚同步整流器件。压条下封装、导热垫和各管间距为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-clamps",
+        "part": "sr-clamps",
+        "label": "次级整流导热压条",
+        "name": "次级整流导热压条",
+        "subtitle": "次级整流导热压条",
+        "title": "次级整流导热压条",
+        "description": "拆解图可见散热器对应的金属压条与成对螺丝，下方绝缘片与安装深度按板上空间估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "out-bank",
+        "part": "out-bank",
+        "label": "次级输出 · 电解滤波电容组",
+        "name": "次级输出 · 电解滤波电容组",
+        "subtitle": "次级输出 · 电解滤波电容组",
+        "title": "次级输出 · 电解滤波电容组",
+        "description": "模组侧可见红褐色套管及银色顶盖。可读套管含 3300 µF，其余电容无独立料号。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "standby",
+        "part": "standby",
+        "label": "待机支路 · 小型变压器",
+        "name": "待机支路 · 小型变压器",
+        "subtitle": "待机支路 · 小型变压器",
+        "title": "待机支路 · 小型变压器",
+        "description": "+5 VSB 输出来自官方铭牌。按同版照片靠近储能电容一侧的小型磁性件展示，独立支路和准确位置未经电路图验证。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "link",
+        "part": "link",
+        "label": "绝缘跨接与电容端引线",
+        "name": "绝缘跨接与电容端引线",
+        "subtitle": "绝缘跨接与电容端引线",
+        "title": "绝缘跨接与电容端引线",
+        "description": "按同版照片中的深色跨接线、护套及固定胶建模。遮挡部分为外观推断，不表示实际电路网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "主控制板 · 侧壁竖板",
+        "name": "主控制板 · 侧壁竖板",
+        "subtitle": "主控制板 · 侧壁竖板",
+        "title": "主控制板 · 侧壁竖板",
+        "description": "同版机侧可见细长的控制板与隔离组件。器件位置参照 KitGuru，局部焊盘和走线按照片概括，不能作为原理图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "controller-opto",
+        "part": "controller-opto",
+        "label": "控制板 · 隔离器阵列",
+        "name": "控制板 · 隔离器阵列",
+        "subtitle": "控制板 · 隔离器阵列",
+        "title": "控制板 · 隔离器阵列",
+        "description": "实拍可见三只四脚器件。完整字样与通道用途无法确认，按可见封装比例重建。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "controller-ic",
+        "part": "controller-ic",
+        "label": "侧板控制芯片",
+        "name": "侧板控制芯片",
+        "subtitle": "侧板控制芯片",
+        "title": "侧板控制芯片",
+        "description": "联名版样机侧板可辨双列引脚和封装朝向。型号与引脚定义未公开，不移植样片字样。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "controller-aux",
+        "part": "controller-aux",
+        "label": "控制板 · 辅助驱动器件",
+        "name": "控制板 · 辅助驱动器件",
+        "subtitle": "控制板 · 辅助驱动器件",
+        "title": "控制板 · 辅助驱动器件",
+        "description": "分组参照侧面照片。小型双列封装数量及焊点近似，不表示具体驱动型号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "controller-passives",
+        "part": "controller-passives",
+        "label": "主控竖板阻容与通孔焊点",
+        "name": "主控竖板阻容与通孔焊点",
+        "subtitle": "主控竖板阻容与通孔焊点",
+        "title": "主控竖板阻容与通孔焊点",
+        "description": "复用 KiCad 0603 电容和 0805 电阻外形，按可见功能区布置；阻值、容值与位置未经逐点测绘。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "dc-board",
+        "part": "dc-board",
+        "label": "DC-DC 降压子板",
+        "name": "DC-DC 降压子板",
+        "subtitle": "DC-DC 降压子板",
+        "title": "DC-DC 降压子板",
+        "description": "与模组板平行的竖板负责 +3.3 V 与 +5 V 转换。板号按 KitGuru 局部可见丝印重排，导通和控制方式不展开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "dc-controller",
+        "part": "dc-controller",
+        "label": "低压转换驱动与滤波件",
+        "name": "低压转换驱动与滤波件",
+        "subtitle": "低压转换驱动与滤波件",
+        "title": "低压转换驱动与滤波件",
+        "description": "竖板开关与驱动器件在照片后侧，按功能关系布置。板上料号和实际走线未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "dc-chokes",
+        "part": "dc-chokes",
+        "label": "DC-DC · 双环形输出电感",
+        "name": "DC-DC · 双环形输出电感",
+        "subtitle": "DC-DC · 双环形输出电感",
+        "title": "DC-DC · 双环形输出电感",
+        "description": "实拍中两只并列环形绕组及两枚横置固态电容可见。漆包线实际匝数不可辨。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "rear-controls",
+        "part": "rear-controls",
+        "label": "背面驱动与检测区",
+        "name": "背面驱动与检测区",
+        "subtitle": "背面驱动与检测区",
+        "title": "背面驱动与检测区",
+        "description": "未获取联名版背面裸板图。按主电路板一次、二次和控制区推定小型驱动器件与阻容区，未标芯片型号或导通。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "ic"
+      },
+      {
+        "id": "rear-copper",
+        "part": "rear-copper",
+        "label": "背面大电流焊区与散热接触面",
+        "name": "背面大电流焊区与散热接触面",
+        "subtitle": "背面大电流焊区与散热接触面",
+        "title": "背面大电流焊区与散热接触面",
+        "description": "由主变输出、输入和背面余量推定的宽焊区与绝缘散热片。无电流测量或走线证据。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "conductor"
+      },
+      {
+        "id": "standby-control",
+        "part": "standby-control",
+        "label": "待机控制与辅助滤波",
+        "name": "待机控制与辅助滤波",
+        "subtitle": "待机控制与辅助滤波",
+        "title": "待机控制与辅助滤波",
+        "description": "按待机输出功能和附近板面空间绘制控制、滤波示意，封装与器件布点无原片验证。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "output-link",
+        "part": "output-link",
+        "label": "二次侧连接与低压输出滤波",
+        "name": "二次侧连接与低压输出滤波",
+        "subtitle": "二次侧连接与低压输出滤波",
+        "title": "二次侧连接与低压输出滤波",
+        "description": "拆解可见模组板后侧的滤波电容和竖直子板。板间导体外形按可见位置与机械余量推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      }
+    ],
+    "scope": "模型依据海韵与 Noctua 的 ATX 3.1 联名版资料、KitGuru 与 Tom’s Hardware 同版拆解。按实拍装配机壳、进风格栅、19 个模组座、独立风扇及主要电气区。210 × 150 × 86 mm 为机壳尺寸，外突开关和法兰另计。主板背面、遮挡下的器件及绕组、板厚和接线细节属推定，功率图只表达功能关系。无外接线包、序号、实测负载曲线或逐针定义。仅供观察，电源内部有危险高压。",
+    "width": 210,
+    "height": 150,
+    "depth": 86,
+    "missing": [],
+    "dies": []
+  }
+}
