@@ -1,0 +1,152 @@
+{
+  "links": [
+    "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+    [
+      "Supermicro X14SRA-T / X14SRA-F 用户手册 MNL-2802 Rev. 1.0a",
+      "https://www.supermicro.com/manuals/motherboard/X14/MNL-2802.pdf",
+      "合订手册，X14SRA-T 仅使用标明该型号或明确共用的条目、布局和接口图。文档版本不代表主板修订版。"
+    ],
+    [
+      "MNL-2802 在线版原始配图索引｜图 1 X14SRA-T 主板",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/introduction/quick-reference/motherboard-layout-x14sra-t-f.htm",
+      "找寻原厂独立配图的来源，图 1 标作 X14SRA-T，图 2 为另一型号，应排除。合订页面仅作检索线索，不作实拍照片。"
+    ],
+    [
+      "EDAC 627-009-321-056 九针 D-Sub 公头通用配合面机械图",
+      "https://files.edac.net/edac/content/627/627-009-321-056%20-%20EDAC%20D-Sub%20Connector.PDF",
+      "仅取第 1 页正视图两侧固定孔中心距及上下排针中心距，供板边串口正视照片局部横纵尺度复核。图中为直式连接器，不证明 X14SRA-T 实装品牌、堆叠高度、背面突出量或整板外包络。"
+    ],
+    [
+      "Supermicro X14SRA-T REV 1.01 原厂标注布局图（独立 PNG）",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/Resources/Images/introduction/quick-reference/layout-annotated-x14sra-t-r101.png",
+      "单型号高清标注图，供比对接口名称、布局与孔位。与 MNL-2802 第 17 页图 1-3 对照，正面实拍 s-7406e49ec76b3269b7 丝印 REV:1.00，图纸 r101 不作同版实装、散热片下芯片或背面依据。。图集来源 s-a787c58823eb25fec4"
+    ],
+    [
+      "Supermicro SYS-532AW-TC｜MNL-2882 图 6，X14SRA-T 主板框图索引",
+      "https://www.supermicro.com/en/support/manuals/product/system/sys-532aw-tc/Content/introduction/quick-reference/motherboard-block-diagram-x14sra-t-f.htm",
+      "整机原厂手册图 6 标题指定 X14SRA-T。原图兼绘 -F only 分支，作为检索索引，与 MNL-2802 第 25 页图 1-5 有相同内容，不作独立样板或走线佐证。"
+    ],
+    [
+      "原厂 MNL-2882 图 6｜X14SRA-T 逻辑框图原件（含 F 版专属支路）",
+      "https://www.supermicro.com/en/support/manuals/product/system/sys-532aw-tc/Content/Resources/Images/introduction/quick-reference/block-diagram-x14sra-t-f.png",
+      "与 s-4c9b0187734ca249fe 同图，仅作查找端口的线索。图中 CPU PCIe G5 标注 PE4 至槽 1 x8 及双 M.2 各 x4，PE3 至槽 3 x16，PE0 至槽 4 x8 及 MCIO x8，PE2 至槽 6 x16。CPU 至 W890 标 DMI 4.0 x8，图示 PCH 侧含 SATA×6、音频、AQC113（-T only）、I219LM。排除 -F only 的 I210AT、AST2600、VGA 等。仅为图示逻辑，未标 PCB 版次，不证明实装、焊点、物理走线或切换器位置。。图集来源 s-501ffc172accb2e148"
+    ],
+    [
+      "Intel W890 Chipset（240124）｜PCH 封装名义尺寸",
+      "https://www.intel.com/content/www/us/en/products/sku/240124/intel-w890-chipset/specifications.html",
+      "独立芯片厂商资料。只作 W890 本体封装参考，不计散热片。不能认定本板芯片批次、实际安装方向、丝印、焊球位置、厚度或散热片下净空。"
+    ],
+    [
+      "Intel W890 芯片订货与合规信息｜Spec Code 候选对照",
+      "https://www.intel.com/content/www/us/en/products/sku/240124/intel-w890-chipset/ordering.html",
+      "仅作 W890 订货编码、步进和封装线索。X14SRA-T REV 1.00 方形散热片未拆，芯片顶标不可见，不能将目录代码写成样板实装丝印。"
+    ],
+    [
+      "通用 E2 参考｜LOTES SKT E2 (LGA4710) 装配与针床机械图 p35–36",
+      "https://kaztech.jp/wp-content/uploads/2024/05/Lotes-socket-introduction_E1_230131-1.pdf",
+      "第35页 Socket E2 分解图分开上盖、载具、TFLM、插座和背板。第36页供核针数、外形、节距。仅为制式与机械参照，不证明本板实装供应商、同版布局或孔位，不作整板配准。"
+    ],
+    [
+      "通用 E2 参考｜TE Connectivity 2405568 Rev A 钢框、绝缘片、柱位及盖总成",
+      "https://www.farnell.com/cad/4414907.pdf",
+      "仅核 E2 TFLM 压框机制、固定柱与盖件尺寸。p1 俯视图三角朝右上，需旋转 180° 再与本工单图向核对。不得将压框跨距当作针阵尺寸。非本板实装品牌或背板实证。"
+    ],
+    [
+      "通用 E2 参考｜TE 2397198 Rev A2 LGA4710-2 插座、针阵与焊球图",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocFormat=pdf&DocLang=English&DocNm=2397198&DocType=Customer+Drawing&PartCntxt=1-2397198-1",
+      "仅作 E2 插座本体与触点几何核对。图 1 所列 82、64.5、61、11.6 REF 与 LOTES p36 可交叉核对，插座运输盖与外层 TFLM 防尘盖不同。孔阵、焊球视向与 CPU 接触面须分别辨别，不得视作本板供应商或同版实装。"
+    ],
+    [
+      "通用 MCIO 参考（别板）｜Open Compute Project Mt. Mitchell 结构图 Fig.10 及引脚表",
+      "https://www.opencompute.org/documents/mt-mitchell-ocp-hardware-spec-v0-80-2-pdf/",
+      "仅供查 74 针 x8 接口的两侧编号和 G97R22312HR 图示。板号、网名、通道、方向与装配均属其他系统，严禁当作 X14SRA-T 本板或连接证明。"
+    ],
+    [
+      "MNL-2802 原厂 Motherboard Features｜CPU 调压器条目检索索引",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/introduction/quick-reference/motherboard-features-x14sra-t-f.htm",
+      "对应 s-ac852ba0237b805f1c 第23页，System Health Monitoring 写 Five CPU switch phase voltage regulators。合订手册仅作检索线索，未列每排电感、功率级、倍相、供电轨或板号修订，不能据此配置单排五相、全板五相或推得十颗。第17页 T 版布局图的两排区域均省略分立器件。"
+    ],
+    [
+      "通用 MCIO 参考｜FIT SFF-TA-1016，8X 74 触点、0.6 mm 节距",
+      "https://www.fit-foxconn.com/mainssl/modules/MySpace/index.php?xmlid=26241",
+      "仅核同制式配接规格。s-901d2ba8e59187a21f p23 表7至 A37/B37，图10 G97R22312HR 直角 x8。s-077d68aa9754131490 列74触点与0.60 mm；与原厂目录一致。两面各37触点，单面36个间距的名义跨距21.6 mm，非外壳宽度。不得照搬他板信号、认定本板品牌、实际簧片截面或安装高度。"
+    ],
+    [
+      "点位检索 · \"X14SRA-T\" 超微 主板 点位图 维修 原理图 PCB 版本",
+      "https://www.supermicro.com/zh-cn/products/motherboard/x14sra-t",
+      "超微产品页列出 MBD-X14SRA-T，未检出公开点位链接或本件 PCB 修订证明。规格页被归档器提示为可能的检测报告，未入库。"
+    ],
+    [
+      "点位检索 · \"X14SRA-T\" \"boardview\" OR \"GenCAD\" OR \".brd\" OR \".cad\" Supermicro PCB",
+      "https://www.supermicro.com/en/support/resources/downloadcenter/MBD-X14SRA-T",
+      "原厂 MBD-X14SRA-T 下载中心公开页面的点位链接为 0，未见可直接读取的 BoardView 或 GenCAD 文件。 非原厂检索未见同版 KiCad 或 XY 贴装数据。已归档同料号商品目录亦无点位链接，限定 GitHub、GitLab、Gitee 检索未命中可核验文件。"
+    ],
+    [
+      "点位检索 · \"X14SRA-T\" \"1.01\" boardview pcb .cad .brd schematic 点位图",
+      "https://www.supermicro.com/QuickRefs/motherboard/X14/QRG-2802.pdf",
+      "QRG-2802 第10页为 T/F 合用的安装和布局示意，另列后置接口差异。无法据此确认本件为 1.01，未找到该版可读点位文件。"
+    ],
+    [
+      "点位检索 · X14SRA-T 1.00 boardview CAD Gerber",
+      "https://www.supermicro.com/en/support/resources/downloadcenter/firmware/MBD-X14SRA-T/BIOS",
+      "仅固件。公开代码库也未检出同版点位。"
+    ],
+    [
+      "X14SRA-T 后置 I/O 侧视原图",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/Resources/Images/rear-i-o-connector-ports/rear-io-ports-x14sra-t.png",
+      "原厂单独提供的 X14SRA-T 接口侧视 PNG，带端口编号。可见串口、双 RJ45、USB 和音频座，仅展示后置 I/O 一侧，未覆盖 PCB 背面和其余板边。"
+    ],
+    [
+      "Star Networking｜Supermicro X14SRA-T 主板 MBD-X14SRA-T 料号对照",
+      "https://www.star-networking.com/product-series/supermicro/x14sra-t/",
+      "唯一列项 P/N MBD-X14SRA-T，型号 X14SRA-T，ATX 30.48 cm × 24.384 cm。用于关联同款可查外观及检索商品图，不证明版本、批次或内部结构。"
+    ],
+    [
+      "TMC · Supermicro X14SRA-T GPU Workstation Motherboard · MBD-X14SRA-T",
+      "https://www.tmc-uk.com/motherboards/supermicro-x14sra-t-gpu-workstation-motherboard",
+      "Product SKUs 唯一列出 MBD-X14SRA-T。仅核对列明的型号规格和板面尺寸，按第三方观测处理，不证明 PCB 修订、生产批次或板上实装情况。"
+    ],
+    [
+      "ELSA Japan SYS-532AW-TC 开盖局部图出处及所列主板 X14SRA-T",
+      "https://www.elsa-jp.co.jp/products/detail/supermicro-sys-532aw-tc/",
+      "日本代理商整机商品页规格列出スーパーX14SRA-T。只作装配图来源线索，未列出图中样板修订和批次，整机配置不能证明所摄板的实际料号。"
+    ],
+    [
+      "局部｜SYS-532AW-TC 开盖斜视，商品页列配 X14SRA-T",
+      "https://www.elsa-jp.co.jp/wp-content/uploads/2026/10/Supermicro_SYS-532AW-TC_1200_01.png",
+      "仅作整机内主板装配检索线索，出处 s-7f861ec14ff63c96d2。可见板面下部和扩展卡安装位置。处理器散热器、显卡、线缆与机箱遮住插座、部分插槽、板边及固定点，背面焊点和散热片下颗粒不可见。无法确认板上完整料号、修订或批次，不能据此证明同版实装、净空或裸板。"
+    ],
+    [
+      "ServerDataWorks｜MBD-X14SRA-T 板载 MCIO 接口与 U.2 分接规格",
+      "https://www.serverdataworks.com.au/x14sra-t.php",
+      "以 X14SRA-T 的 Technical Specifications 所列 MBD-X14SRA-T 及对应产品特性区分板上 MCIO 座数与 U.2 端口数。排除关联商品 X14SRA-F。第三方资料只核对规格，不证明同批实装、走线和元件高度。"
+    ],
+    [
+      "Supermicro X14SRA-T 主板正面实拍原片（图 1）",
+      "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/Resources/Images/introduction/quick-reference/motherboard-photograph-top-x14sra-t.png",
+      "板面丝印 X14SRA-T。可见安装孔、八条 DIMM、两条金属护甲长槽、两处 M.2 座及固定点、I/O 笼顶和裸露的芯片封装、焊盘与分立器件。插座保护盖和散热片在位，无法核对盖下触点、散热片下颗粒、背面焊点及高度。仅据所摄样板，不套用 F 版和其他修订。。图集来源 s-a787c58823eb25fec4"
+    ],
+    [
+      "通用 E2 参考（别板，绝不作本板配准）｜ServeTheHome 插座图出处",
+      "https://www.servethehome.com/asrock-rack-w890d8-2l2t-review-intel-xeon-600-server-and-workstation-platform/",
+      "ASRock Rack W890D8-2L2T 评测，仅为 E2 插座局部图提供出处。整板、供电及器件装配均属其他型号，严禁计入 X14SRA-T 实拍、配准、拆罩或规格。"
+    ],
+    [
+      "通用 E2 参考（别板，绝不作本板配准）｜ASRock Rack W890D8-2L2T 拆盖插座",
+      "https://www.servethehome.com/wp-content/uploads/2026/08/ASRock-Rack-W890D8-2L2T-CPU-Socket-5.jpg",
+      "图中左侧钢框刻 LGA-4710-2，右侧标 E2、三角。仅取针床局部结构。以金属框三角朝右下的图向，两片密集错列弹针沿短轴中缝分界，左右反光与倾向相反。两道平行长窗沿长轴跨中缝，中间保留有针窄带。角部退阶，四边有定位避空。与本板朝向比对须另核三角和键槽。不得挪用本图板面位置、窗内元件、VRM、针号或走线，不属目标板裸板。。图集来源 s-0bb1aefe41759d088c"
+    ],
+    [
+      "通用 MCIO 参考｜Amphenol G97R22312HR 直角 74 针接口目录",
+      "https://www.wiring-world.com/product_info/50810.html",
+      "器件厂商网页及原图下载在本工位返回 403。第三方目录仅交叉核对型号、方向、节距和触点总数。该座为制式参考，不代表本板料号、接线或配准。"
+    ],
+    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=159",
+    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=90",
+    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=92",
+    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=94"
+  ],
+  "notes": "以 Supermicro 正面原片 X14SRA-T REV:1.00 和后置端口图为准，I/O 在上，尺寸 304.8 × 243.84 mm。未取得同版点位、板背实拍、卸甲图或可核来源的显微照片。板厚、Z 向包络、背面支承及焊点、盖下功率级与分组、双窗内器件、W890 和 AQC113 的落位和热接触面均含工程推断。VRM 单元数不代表相数，表面片件数量不作 BOM。CPU 偏心朝向由装配孔对照推定。手册框图仅用于逻辑关系，未生成铜线、未指定 SPI MUX 位置。无无线、BMC、LAN1、可用 VGA 或装饰 RGB。保护盖随实物保留，可在裸板和特写中移开。 按主板安装方向对齐 PCIe 插槽、防呆键、相邻锁件与通道图，复查显卡和扩展卡插合。修正两个全长槽弹片的槽底和跨桥，卡尾落进两侧导轨之间。按 PCIe CEM 4.0 草案图 33、35、37 校对板面至槽腔底、触簧峰高及键槽两侧 1 mm 间距。触簧形状为工程重建，保留原有装针数量。插入范围仅表示槽底和触点投影，卡体、挡片及机箱需另检。按安装孔背面焊环及接地焊点复测六角柱与小圆柱的刚性承面。未计焊料受压或板材挠曲。按装入机箱后的朝向更新铜柱、主槽及外廓坐标。复核实体绕序、倒角、端面法线和微型触点。模型尺寸用于装机预览。 将 M.2 标注从 ITE 芯片处移到真实插座，校正八槽内存区标注。 按在用显卡逐槽复算 PCIe 插入行程和障碍。",
+  "revision": "v-40fb58e48fc84c",
+  "adapter": "workbench"
+}

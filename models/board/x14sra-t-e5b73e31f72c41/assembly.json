@@ -1,0 +1,710 @@
+{
+  "name": "X14SRA-T",
+  "info": {
+    "socket": "LGA4710-2",
+    "shape": "ATX",
+    "w": 243.8,
+    "h": 304.8,
+    "spec": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+    "manual": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2802.pdf",
+    "qvl": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+    "cpu": {
+      "Xeon 698X": null,
+      "Xeon 696X": null,
+      "Xeon 678X": null,
+      "Xeon 676X": null,
+      "Xeon 674X": null,
+      "Xeon 658X": null,
+      "Xeon 656": null,
+      "Xeon 654": null,
+      "Xeon 638": null,
+      "Xeon 636": null,
+      "Xeon 634": null
+    },
+    "eps": 2,
+    "minimum": 2,
+    "powerUrl": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2802.pdf#page=20",
+    "one": [
+      "A1"
+    ],
+    "two": [
+      "A1",
+      "G1"
+    ],
+    "singleOptions": [
+      [
+        "A1"
+      ],
+      [
+        "E1"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "A1",
+        "G1"
+      ],
+      [
+        "C1",
+        "E1"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": null,
+    "positions": 8,
+    "memUrl": "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sra-t-f/Content/component-installation/memory-support-installation/memory-support-x14sra-t-f.htm",
+    "buffered": true,
+    "peg": "SLOT6",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M.2-C1",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M.2-C2",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ]
+      }
+    ],
+    "diskUrl": "https://www.supermicro.com/manuals/motherboard/X14/MNL-2802.pdf#page=20",
+    "gpuShare": [],
+    "four": [
+      "A1",
+      "C1",
+      "E1",
+      "G1"
+    ],
+    "eight": [
+      "A1",
+      "A2",
+      "C1",
+      "C2",
+      "E1",
+      "E2",
+      "G1",
+      "G2"
+    ],
+    "rdimmTotalGB": 1024,
+    "rules": {
+      "frame": {
+        "turns": 1,
+        "seats": {
+          "slot6": {
+            "at": [
+              87.1,
+              182.58,
+              4.167
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.384,
+                5.184
+              ],
+              "pcbZ": -0.016,
+              "floor": [
+                3.384,
+                3.384
+              ],
+              "peak": [
+                7.784,
+                7.784
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.59405
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot6-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.59405,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.5941
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot6-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.5941,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.5317,
+                      4.59569
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot6",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.47345
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot6-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.5317
+                        ],
+                        [
+                          4.59569,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.384,
+                      4.44288
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot6-latch",
+                      "ranges": [
+                        [
+                          4.44288,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.59214
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot6-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.59214,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "slot4": {
+            "at": [
+              70.6,
+              223.22,
+              4.167
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.384,
+                5.184
+              ],
+              "pcbZ": -0.016,
+              "floor": [
+                3.384,
+                3.384
+              ],
+              "peak": [
+                7.784,
+                7.784
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 98,
+              "springPrimitive": 3
+            }
+          },
+          "slot3": {
+            "at": [
+              87.1,
+              243.54,
+              4.167
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.384,
+                5.184
+              ],
+              "pcbZ": -0.016,
+              "floor": [
+                3.384,
+                3.384
+              ],
+              "peak": [
+                7.784,
+                7.784
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 0,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.59405
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot3-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.59405,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.5941
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot3-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.5941,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.5317,
+                      4.59569
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot3",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.47345
+                        ]
+                      ]
+                    },
+                    {
+                      "key": "pcie-adapter",
+                      "id": "slot3-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.5317
+                        ],
+                        [
+                          4.59569,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.384,
+                      4.44288
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot3-latch",
+                      "ranges": [
+                        [
+                          4.44288,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.53171,
+                      4.59214
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "base",
+                      "id": "slot3-latch",
+                      "ranges": [
+                        [
+                          3.384,
+                          3.53171
+                        ],
+                        [
+                          4.59214,
+                          5.184
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "slot1": {
+            "at": [
+              70.6,
+              284.18,
+              4.167
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.384,
+                5.184
+              ],
+              "pcbZ": -0.016,
+              "floor": [
+                3.384,
+                3.384
+              ],
+              "peak": [
+                7.784,
+                7.784
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 98,
+              "springPrimitive": 3
+            }
+          }
+        },
+        "pciSpace": "installed"
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "slot6",
+        "position": 2,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 5,
+        "url": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.167 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "slot4",
+        "position": 4,
+        "mechanical": 8,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "open": true,
+        "url": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 4 个后窗的槽中心距板顶 223.22 mm。卡边基准高度 4.167 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "slot3",
+        "position": 5,
+        "mechanical": 16,
+        "primary": false,
+        "lanes": 16,
+        "gen": 5,
+        "url": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 5 个后窗的槽中心距板顶 243.54 mm。卡边基准高度 4.167 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      },
+      {
+        "id": "slot1",
+        "position": 7,
+        "mechanical": 8,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "open": true,
+        "url": "https://www.supermicro.com/en/products/motherboard/x14sra-t",
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.167 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+      }
+    ],
+    "mount": {
+      "width": 243.8,
+      "height": 304.8,
+      "thickness": 1.983,
+      "holes": [
+        [
+          10.0841,
+          -288.3778
+        ],
+        [
+          10.2848,
+          -163.802
+        ],
+        [
+          32.9883,
+          -6.4223
+        ],
+        [
+          164.9757,
+          -288.2818
+        ],
+        [
+          164.9466,
+          -6.4443
+        ],
+        [
+          237.3333,
+          -288.3038
+        ],
+        [
+          237.1746,
+          -163.7681
+        ],
+        [
+          237.3082,
+          -6.411
+        ]
+      ],
+      "cpu": {
+        "id": "e2-contacts",
+        "min": [
+          99.86,
+          -124.34,
+          0.004
+        ],
+        "max": [
+          178.46,
+          -66.34,
+          3.4594
+        ]
+      },
+      "peg": {
+        "id": "slot6",
+        "min": [
+          42.515,
+          -186.814,
+          -0.01
+        ],
+        "max": [
+          131.685,
+          -178.346,
+          11.225
+        ]
+      },
+      "outliers": [
+        {
+          "id": "cpu-backplate",
+          "min": [
+            81.09,
+            -134.535,
+            -4.682
+          ],
+          "max": [
+            197.23,
+            -56.145,
+            -1.856
+          ]
+        },
+        {
+          "id": "vr-bottom",
+          "min": [
+            201.1054,
+            -140.4452,
+            2.302
+          ],
+          "max": [
+            245.4068,
+            -50.559,
+            24.033
+          ]
+        },
+        {
+          "id": "sata-1",
+          "min": [
+            229.009,
+            -281.31,
+            0.014
+          ],
+          "max": [
+            243.966,
+            -264.412,
+            13.594
+          ]
+        },
+        {
+          "id": "sata-2",
+          "min": [
+            229.009,
+            -263.953,
+            0.014
+          ],
+          "max": [
+            243.966,
+            -247.055,
+            13.594
+          ]
+        },
+        {
+          "id": "sata-3",
+          "min": [
+            229.009,
+            -246.5952,
+            0.014
+          ],
+          "max": [
+            243.966,
+            -229.6972,
+            13.594
+          ]
+        },
+        {
+          "id": "usb23",
+          "min": [
+            231.903,
+            -227.9785,
+            0.127
+          ],
+          "max": [
+            244.153,
+            -203.1525,
+            8.98
+          ]
+        },
+        {
+          "id": "mcio",
+          "min": [
+            231.536,
+            -201.1985,
+            -2.488
+          ],
+          "max": [
+            243.804,
+            -174.6495,
+            6.865
+          ]
+        }
+      ],
+      "compactThickness": 1.954
+    }
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "name": "MEG X870E UNIFY-X MAX",
+  "info": {
+    "socket": "AM5",
+    "shape": "ATX",
+    "w": 244,
+    "h": 305,
+    "spec": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
+    "manual": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf",
+    "qvl": "https://www.msi.cn/api/v1/product/support/panel?product=MEG-X870E-UNIFY-X-MAX&type=cpu",
+    "cpu": {
+      "Ryzen 9 9950X3D2": "7E73v1A1",
+      "Ryzen 9 9950X3D": "7E73v1A0",
+      "Ryzen 7 9800X3D": "7E73v1A0"
+    },
+    "eps": 2,
+    "minimum": null,
+    "powerUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=12",
+    "one": [
+      "DIMMA2"
+    ],
+    "two": [
+      "DIMMA2",
+      "DIMMB2"
+    ],
+    "singleOptions": [
+      [
+        "DIMMA2"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "DIMMA2",
+        "DIMMB2"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": 128,
+    "positions": 2,
+    "memUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=17",
+    "buffered": false,
+    "peg": "PCI_E1",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M2_1",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_2",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_3",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_4",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M2_5",
+        "origin": "X870E",
+        "gen": 4,
+        "width": 4,
+        "formats": [
+          2260,
+          2280
+        ]
+      }
+    ],
+    "diskUrl": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=17",
+    "hint": "M2_3 或 M2_4 可避开 USB4 共享，须匹配盘长。",
+    "usbShare": "M2_2",
+    "gpuShare": [],
+    "rules": {
+      "slotAllocation": {
+        "M2_5": [
+          "PCI_E3 默认停用",
+          "若在 BIOS 强制启用 PCI_E3，M2_5 将不可用。"
+        ]
+      },
+      "frame": {
+        "seats": {
+          "PCI_E1": {
+            "at": [
+              87.1,
+              182.58,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.299,
+                5.099
+              ],
+              "pcbZ": -0.101,
+              "floor": [
+                3.299,
+                3.299
+              ],
+              "peak": [
+                7.699,
+                7.699
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 6,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.30136,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCI_E1",
+                      "ranges": [
+                        [
+                          3.299,
+                          3.30136
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.35999,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "shroud",
+                      "id": "PCI_E2",
+                      "ranges": [
+                        [
+                          3.299,
+                          3.35999
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                }
+              }
+            }
+          },
+          "PCI_E2": {
+            "at": [
+              87.1,
+              243.54,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.299,
+                5.099
+              ],
+              "pcbZ": -0.101,
+              "floor": [
+                3.299,
+                3.299
+              ],
+              "peak": [
+                7.699,
+                7.699
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 164,
+              "springPrimitive": 6,
+              "profiles": {
+                "noctua4080@1.0.3": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "pro6000@1.0.3": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "geforce-rtx-5070-fe@1.0.2": {
+                  "windows": [
+                    [
+                      3.30136,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": [
+                    {
+                      "key": "pcie-adapter",
+                      "id": "PCI_E2",
+                      "ranges": [
+                        [
+                          3.299,
+                          3.30136
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "gpu@1.0.2": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                },
+                "waterforce@1.0.1": {
+                  "windows": [
+                    [
+                      3.299,
+                      5.099
+                    ]
+                  ],
+                  "obstacles": [],
+                  "interference": []
+                }
+              }
+            }
+          },
+          "PCI_E3": {
+            "at": [
+              62.1,
+              263.86,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.299,
+                5.099
+              ],
+              "pcbZ": -0.101,
+              "floor": [
+                3.299,
+                3.299
+              ],
+              "peak": [
+                7.699,
+                7.699
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 64,
+              "springPrimitive": 3
+            }
+          },
+          "PCI_E4": {
+            "at": [
+              62.1,
+              284.18,
+              4.05
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "engagement": {
+              "range": [
+                3.299,
+                5.099
+              ],
+              "pcbZ": -0.101,
+              "floor": [
+                3.299,
+                3.299
+              ],
+              "peak": [
+                7.699,
+                7.699
+              ],
+              "finger": [
+                2.6,
+                5.6
+              ],
+              "count": 64,
+              "springPrimitive": 3
+            }
+          }
+        }
+      }
+    },
+    "expansionSlots": [
+      {
+        "id": "PCI_E1",
+        "position": 2,
+        "mechanical": 16,
+        "primary": true,
+        "lanes": 16,
+        "gen": 5,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 2 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+      },
+      {
+        "id": "PCI_E2",
+        "position": 5,
+        "mechanical": 16,
+        "primary": false,
+        "lanes": 8,
+        "gen": 5,
+        "sharesPrimary": 8,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 5 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+      },
+      {
+        "id": "PCI_E3",
+        "position": 6,
+        "mechanical": 4,
+        "primary": false,
+        "lanes": 4,
+        "gen": 4,
+        "disabledByM2": "M2_5",
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 6 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+      },
+      {
+        "id": "PCI_E4",
+        "position": 7,
+        "mechanical": 4,
+        "primary": false,
+        "lanes": 4,
+        "gen": 3,
+        "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 7 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+      }
+    ],
+    "mount": {
+      "width": 244,
+      "height": 305,
+      "thickness": 1.791,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          165.1,
+          -6.35
+        ],
+        [
+          237.49,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ],
+        [
+          237.49,
+          -163.83
+        ],
+        [
+          10.16,
+          -288.29
+        ],
+        [
+          165.1,
+          -288.29
+        ],
+        [
+          237.49,
+          -288.29
+        ]
+      ],
+      "io": {
+        "id": "IO_SHIELD",
+        "min": [
+          -6.489,
+          -149.64,
+          -4.491
+        ],
+        "max": [
+          -4.02,
+          9.11,
+          41.359
+        ]
+      },
+      "cpu": {
+        "id": "AM5",
+        "min": [
+          104.9,
+          -117.05,
+          -0.061
+        ],
+        "max": [
+          155.9,
+          -64.55,
+          4.709
+        ]
+      },
+      "peg": {
+        "id": "PCI_E1",
+        "min": [
+          42.605,
+          -187.535,
+          0.0061
+        ],
+        "max": [
+          152.4786,
+          -177.625,
+          15.7591
+        ]
+      },
+      "outliers": [
+        {
+          "id": "SOCKET_BACK",
+          "min": [
+            98.675,
+            -142,
+            -5.721
+          ],
+          "max": [
+            162.125,
+            -39.6,
+            -1.731
+          ]
+        },
+        {
+          "id": "SATA_P34",
+          "min": [
+            230.54,
+            -209.865,
+            0.2039
+          ],
+          "max": [
+            244.92,
+            -193.715,
+            13.5415
+          ]
+        },
+        {
+          "id": "JUSB1",
+          "min": [
+            232.72,
+            -234.165,
+            0.094
+          ],
+          "max": [
+            244.97,
+            -210.755,
+            8.924
+          ]
+        },
+        {
+          "id": "JUSB2",
+          "min": [
+            232.72,
+            -266.595,
+            0.094
+          ],
+          "max": [
+            244.97,
+            -243.185,
+            8.924
+          ]
+        },
+        {
+          "id": "JUSBC1",
+          "min": [
+            233.83,
+            -187.225,
+            0.224
+          ],
+          "max": [
+            245,
+            -172.935,
+            7.129
+          ]
+        },
+        {
+          "id": "IO_SHIELD",
+          "min": [
+            -6.489,
+            -149.64,
+            -4.491
+          ],
+          "max": [
+            -4.02,
+            9.11,
+            41.359
+          ]
+        },
+        {
+          "id": "EZ_TRIM",
+          "min": [
+            160.865,
+            -189.91,
+            7.349
+          ],
+          "max": [
+            245,
+            -171.99,
+            15.028
+          ]
+        },
+        {
+          "id": "COVER34",
+          "min": [
+            16.025,
+            -253.31,
+            0.066
+          ],
+          "max": [
+            244.99,
+            -190.625,
+            14.0466
+          ]
+        },
+        {
+          "id": "COVER5",
+          "min": [
+            19.71,
+            -279.53,
+            5.909
+          ],
+          "max": [
+            244.96,
+            -254.31,
+            13.935
+          ]
+        },
+        {
+          "id": "VRM_TOWER",
+          "min": [
+            33.76,
+            -146.21,
+            1.218
+          ],
+          "max": [
+            72.72,
+            -9.63,
+            40.239
+          ]
+        },
+        {
+          "id": "IO_ARMOR",
+          "min": [
+            -5.11,
+            -154.46,
+            15.659
+          ],
+          "max": [
+            62.68,
+            12,
+            42.378
+          ]
+        },
+        {
+          "id": "REAR_PLATE",
+          "min": [
+            -0.24,
+            -304.91,
+            -5.793
+          ],
+          "max": [
+            244.58,
+            1.19,
+            -3.922
+          ]
+        },
+        {
+          "id": "REAR_S1",
+          "min": [
+            1.2929,
+            -15.3872,
+            -5.951
+          ],
+          "max": [
+            5.7872,
+            -10.8929,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S2",
+          "min": [
+            18.333,
+            -5.3733,
+            -5.951
+          ],
+          "max": [
+            22.132,
+            -1.5668,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S3",
+          "min": [
+            34.803,
+            -85.3333,
+            -5.951
+          ],
+          "max": [
+            38.602,
+            -81.5268,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S4",
+          "min": [
+            25.223,
+            -143.2533,
+            -5.951
+          ],
+          "max": [
+            29.022,
+            -139.4467,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S5",
+          "min": [
+            6.833,
+            -184.9633,
+            -5.951
+          ],
+          "max": [
+            10.632,
+            -181.1567,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S6",
+          "min": [
+            20.523,
+            -282.8233,
+            -5.951
+          ],
+          "max": [
+            24.322,
+            -279.0168,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S7",
+          "min": [
+            221.563,
+            -19.9832,
+            -5.951
+          ],
+          "max": [
+            225.362,
+            -16.1767,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S8",
+          "min": [
+            200.513,
+            -286.2133,
+            -5.951
+          ],
+          "max": [
+            204.312,
+            -282.4067,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_S9",
+          "min": [
+            167.573,
+            -174.8633,
+            -5.951
+          ],
+          "max": [
+            171.372,
+            -171.0567,
+            -3.068
+          ]
+        },
+        {
+          "id": "REAR_PADS",
+          "min": [
+            59.035,
+            -146.085,
+            -3.91
+          ],
+          "max": [
+            208.63,
+            -38.355,
+            -2.232
+          ]
+        }
+      ],
+      "compactThickness": 1.752
+    }
+  }
+}
