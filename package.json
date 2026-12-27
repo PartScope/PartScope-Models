@@ -1,0 +1,27 @@
+{
+  "name": "partscope-models",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN NOTICE.md",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PartScope/PartScope-Models.git"
+  },
+  "engines": {
+    "node": ">=24.14 <27"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm test && node tools/models.mjs verify",
+    "build:cloud": "node tools/models.mjs build",
+    "list": "node tools/models.mjs list",
+    "unpack": "node tools/models.mjs unpack",
+    "pack": "node tools/models.mjs pack",
+    "bundle": "node tools/models.mjs bundle",
+    "test:contract": "node tools/verify-contract.mjs"
+  },
+  "dependencies": {
+    "yazl": "3.3.1"
+  }
+}
