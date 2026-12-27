@@ -1,0 +1,63 @@
+{
+  "links": [
+    "https://www.aorus.com/graphics-cards/GV-N5090AORUSX-W-32GD/specification",
+    [
+      "R10 和 R22 顶面近照",
+      "https://i.redd.it/rntov5b7dzmf1.jpg",
+      "分区、顶标方向和引脚位置按同一块实装板核对。字样表示表面标记，实际参数需另查料号。"
+    ],
+    [
+      "PCI-SIG · CEM 5.0 §11.2",
+      "https://pcisig.com/PCIExpress/Specs/CEM/CardElectromechanical_5.0",
+      "32 GT/s ×16 卡边。金手指、开口和导入斜面按标称外形建模。内部地平面采用规范参考剖面，未测量本卡布线。"
+    ],
+    [
+      "Intel · 12V-2×6 H++ 插合图",
+      "https://cdrdv2-public.intel.com/613768/613768_2.11.pdf#page=65",
+      "图 5-7 至 5-10。插合面由机械图给出，反向外壳与装配空间由实拍核对，供应商型号未确认。"
+    ],
+    [
+      "AORUS · 一体冷却结构",
+      "https://www.aorus.com/graphics-cards/GV-N5090AORUSX-W-32GD/key-features",
+      "铜底、液态金属、可变形导热胶和风扇。卡体尺寸和水管长度见规格页。"
+    ],
+    [
+      "实卡拆解 · 清理后 PCB",
+      "https://www.reddit.com/r/watercooling/comments/1n7kdvy/aorus_5090_waterforce_teardown_part_2_the_cleaned/",
+      "可辨认核心与三星显存的激光标记。P6 为空位，不能按改装卡照片增加第二个插座。"
+    ],
+    [
+      "实卡拆解 · 冷板接触面",
+      "https://www.reddit.com/r/watercooling/comments/1n4mxlz/i_tore_down_the_new_aorus_5090_xtreme_waterforce/",
+      "导热胶接触区和电感排布，按照片拟合显存与功率级高度差。"
+    ],
+    [
+      "Blackstone · 外壳与压架",
+      "https://blackstonerepair.co.uk/services/pcb-cooler-upgrade/rtx-5090-aorus-xtreme-waterforce",
+      "核对后压架、面框、显卡挡板和侧边开口。"
+    ],
+    [
+      "Hardwareluxx · 位置交叉核对",
+      "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/67973-aorus-rtx-5090-xtreme-waterforce-modder-r%C3%BCstet-zweiten-12v-2x6-anschluss-nach.html",
+      "辅助照片是改装样品，配准只使用共同的安装孔。17 个孔位最大投影残差约 0.87 mm，不代表实物公差。"
+    ],
+    [
+      "W-32GD · 电路资料索引",
+      "https://forum.levirepair.eu/Thread-Gigabyte-RTX-5090-Aorus-Xtreme-Waterforce-Boardview-Schematic-GV-N5090AORUSX-W?pid=205",
+      "用于核对位号与控制器候选。随附点位预览与零售板供电列数有出入，几何布置采用实物照片。"
+    ],
+    [
+      "同款拆板 · 背面与压垫",
+      "https://auctions.yahoo.co.jp/jp/auction/m1243423968",
+      "背面中心电容组、周边供电、焊盘和三位插座按同版拆件照片复原，隐藏细节为推定。"
+    ],
+    [
+      "卡边与固定钩 · 参考图 64",
+      "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=136",
+      "结合实物近照核对锁舌、开口和防误插舌。未作实物锁紧试验。"
+    ]
+  ],
+  "notes": "采用一体式水冷版 W-32GD。显存丝印以拆解样品为准。PWM 与 MCU 料号待核，管径、冷排细部及层间高度按照片估计。 按 W-32GD 同版照片重新配准正反面与 17 孔。保留两列不同的实装颗数，重建功率级、显存、丝印、背面电容及导热接触，校正锁舌和外罩下沿。背面小件、内部针脚与接触高度含推定。重建扇叶端面和轮廓接缝。清理随包显存焊球的零面积三角形，保留引脚位置和封装外形。",
+  "revision": "legacy",
+  "adapter": "recipe"
+}

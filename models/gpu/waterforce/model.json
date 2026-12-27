@@ -1,0 +1,39 @@
+{
+  "schema": "partscope/model@1",
+  "id": "waterforce",
+  "version": "1.1.2",
+  "name": "AORUS RTX 5090 XTREME WATERFORCE 32G",
+  "brand": "GIGABYTE",
+  "category": "gpu",
+  "scope": "public",
+  "adapter": "recipe",
+  "order": 16,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "geometry/recipe.json",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json"
+  },
+  "sha256": {
+    "assembly.json": "f4e93aa3272114b4a838fcae0b6c1e7a1a86a756e6c5e030a2f437359c1604b3",
+    "cover.webp": "257ccf271a44a205a050ff34099e19c25eb764f12e09f9710ae008f99f45ebe1",
+    "credits.json": "c65098dc913519b0ba1001163ee77d3c88a6ea6a323f396869c79bde1a32b657",
+    "geometry/recipe.json": "b60c1c65bb5fd503c5850561f404355710c66dfd4ed0274ce8e0d1043cc4415a",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/NOTICE.txt": "51fc2a0ebb751f85f992712c349ee9c5c73c13a188b2b3adb39deabb468bac89",
+    "product.json": "8db68a27758f2f38b65564158d697d5559c98ae652132cd67219a46ab4573262",
+    "sources.json": "76a0db9102cf28c26a68cc198b21925a92ded9e112e447383046dac3be4b476c",
+    "stock/can-smd-d63-h71.json": "7c82000256679a9f94ef4843db5c60fcb4a5621b9b0bf189a4c2c4856c29cf38",
+    "stock/choke-window-951-734.json": "4a79c0b332ff9fbe07899a6c50fc46e2bf859ecb35a99b49d4cb6d3cd66bbf9b",
+    "stock/gb202-300-face.json": "da706ba3d1b4f0862fcf0b2aac9a1bbfd45b2193983a5ad2a17fc2f747ef7f57",
+    "stock/gddr7-fbga266.json": "19dff9cbe10dde1ce96c2231244e37748bf1993f9431f26529c56f7252fa655d",
+    "stock/header-2x6-p20-keyed.json": "adc162326de980ecae2c4a0a08a7b8afb490af4495f6f6a3dacdde60ba11b04e",
+    "stock/header-3p-p20-window.json": "aee30c7ea9e296b0f15662081799061867521482599f4df110f70843f897c1a6",
+    "stock/lqfp48-7x7-p050.json": "e718856a5c835a643f1e3cbedb6d4c5ba6d24bc4175b3989a164d7641f998df3",
+    "stock/pcie-x16.json": "76b86a563631424ecfeb420e94ddad64d9b79d14cc267620b928c2fefbc48045",
+    "stock/power-12v2x6-open.json": "bc4617f2fce677a432d23252fbfed55b50469f9ce0db6a87632ac54c28e87caf",
+    "textures/ink.webp": "c0ad93ca222d528758809b1ac1dd80c918b45628d7c1a72bcfac2583f610f794"
+  }
+}
