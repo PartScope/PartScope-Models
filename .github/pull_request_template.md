@@ -1,13 +1,13 @@
-## 变更与原因
+## What changed and why · 变更与原因
 
-关联 Issue、影响范围、修改前后的差异和仍待确认的内容。
+<!-- Link the issue, affected versions and remaining uncertainty. 关联 Issue，注明影响版本及待核实项。 -->
 
-## 验证
+## Verification · 验证
 
-列出实际执行的命令、结果和复现步骤。未运行的检查请说明原因。
+<!-- List commands, results and skipped checks. 列出执行命令、结果和未覆盖项。 -->
 
-- [ ] 型号、硬件修订、版本号、同版来源及推断边界明确。
-- [ ] 附有权分享的渲染和装配证据，注明隐藏结构、替换件及冲突场景。
-- [ ] 运行 `npm run verify`、`npm run test:contract` 与 `npm run build:cloud`。
-- [ ] `credits.json` 和许可齐全。有权以 CC BY-SA 4.0 提供原创模型，第三方部分单列。
-- [ ] 无未授权的厂图、商标图包、厂商 CAD、可执行脚本、序列号或本地路径。
+- [ ] Exact SKU, revision, version, sources and estimates are identified. 型号、修订、版本、来源和推断边界清晰。
+- [ ] Include shareable renders and fit evidence for hidden parts, swaps and collisions. 附可公开的渲染、替换件及冲突验证。
+- [ ] `npm run verify`, `npm run test:contract` and `npm run build:cloud` pass. 验证、契约与构建均通过。
+- [ ] Original models may be shared under CC BY-SA 4.0. Include `credits.json` and third-party notices. 原创模型授权、署名和第三方声明完整。
+- [ ] No private data, unauthorized assets or executable model content. 不含隐私资料、未授权素材或可执行模型内容。

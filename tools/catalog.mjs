@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-import { directory } from './directory.mjs'
+import { directory, scriptPolicy } from './directory.mjs'
+import { englishText } from './translations.mjs'
 import { gzipSync } from 'node:zlib'
 import { join, extname } from 'node:path'
 import { digest, maxAsset, put, readSource, requireThat } from './source.mjs'
@@ -114,11 +115,12 @@ export function build(items, target) {
     revision,
     mode: 'static',
     details,
+    locales: englishText(products, write),
     entries,
     sizes,
   }
   const index = Buffer.from(JSON.stringify(catalog))
-  const count = Object.keys(sizes).length + 5
+  const count = Object.keys(sizes).length + 7
   requireThat(index.length <= 4 * 1024 * 1024 && count <= 20000, 'Pages site limit exceeded')
   put(join(target, 'catalog.json'), index)
   put(
@@ -129,7 +131,9 @@ export function build(items, target) {
       '  Cross-Origin-Resource-Policy: cross-origin',
       '  X-Content-Type-Options: nosniff',
       '  Referrer-Policy: no-referrer',
-      "  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'",
+      "  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; script-src " +
+        scriptPolicy +
+        "; frame-ancestors 'none'; base-uri 'none'",
       '/objects/*',
       '  Cache-Control: public, max-age=31536000, immutable, no-transform',
       '/catalog.json',

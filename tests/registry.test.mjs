@@ -77,19 +77,45 @@ test('registry lists only reachable, content-addressed resources and can be deco
   const dir = workspace(t)
   const items = discover()
   const subset = [...new Map(items.map((item) => [item.doc.adapter, item])).values()]
-  const { entries, details, sizes } = build(subset, dir)
+  const { entries, details, sizes, locales } = build(subset, dir)
   const page = readFileSync(join(dir, 'index.html'), 'utf8')
+  const chinese = readFileSync(join(dir, 'zh.html'), 'utf8')
+  assert.match(page, /<html lang="en">/)
+  assert.match(chinese, /<html lang="zh-CN">/)
+  assert.ok(page.includes('Report a model issue') && chinese.includes('反馈模型问题'))
+  assert.ok(page.includes('hreflang="zh-CN"') && chinese.includes('hreflang="en"'))
+  assert.ok(!page.includes('template=video.') && !chinese.includes('template=video.'))
+  for (const sheet of [page, chinese]) {
+    const script = sheet.match(/<script>([^]*?)<\/script>/)[1]
+    const hash = Buffer.from(digest(Buffer.from(script)), 'hex').toString('base64')
+    assert.ok(readFileSync(join(dir, '_headers'), 'utf8').includes("script-src 'sha256-" + hash + "'"))
+  }
   assert.equal(page.match(/<article>/g)?.length, entries.length)
   assert.ok(readFileSync(join(dir, 'directory.css')).length > 0)
   const products = JSON.parse(gunzipSync(readFileSync(join(dir, details))))
   assert.equal(products.length, subset.length)
-  const all = new Set([details])
+  const all = new Set([details, ...Object.values(locales)])
+  if (locales.en) {
+    const copy = JSON.parse(gunzipSync(readFileSync(join(dir, locales.en))))
+    const source = new Set()
+    JSON.parse(JSON.stringify(products), (_, item) => {
+      if (typeof item === 'string') source.add(item)
+      return item
+    })
+    assert.equal(new Map(copy).size, copy.length)
+    assert.ok(copy.length > 0)
+    for (const [label, translation] of copy) {
+      assert.ok(source.has(label))
+      assert.ok(typeof translation === 'string' && translation.trim().length > 0)
+    }
+  }
   for (const [i, entry] of entries.entries()) {
     assert.equal(entry.id, products[i].id)
     assert.equal(entry.version, products[i]._bundle.version)
     assert.ok(entry.resources.includes(entry.cover))
     assert.ok(entry.resources.includes(entry.credits))
-    assert.ok(page.includes('href="https://partscope.madtom.us/#' + entry.id + '"'))
+    assert.ok(page.includes('href="https://partscope.madtom.us/?lang=en#' + entry.id + '"'))
+    assert.ok(chinese.includes('href="https://partscope.madtom.us/?lang=zh-CN#' + entry.id + '"'))
     assert.ok(page.includes('href="#' + entry.category + '"'))
     assert.ok(page.includes('/tree/main/models/' + entry.category + '/' + entry.id + '"'))
     assert.ok(page.includes('href="' + entry.credits + '"'))
