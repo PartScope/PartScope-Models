@@ -1,0 +1,851 @@
+{
+  "name": "MS-Terminator B850BKB WIFI",
+  "info": {
+    "socket": "AM5",
+    "shape": "Mini-ITX",
+    "w": 171,
+    "h": 171,
+    "spec": "https://www.maxsun.com.cn/2025/1023/6648.html",
+    "manual": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf",
+    "qvl": "https://download.maxsun.com.cn:8443/mb/driver/CPU_support/AMD/AMD_AM5_MB_CPU_support_listA2B2.pdf",
+    "cpu": {
+      "Ryzen 5 7400F": "Latest version",
+      "Ryzen 5 7500F": "ALL",
+      "Ryzen 5 7600": "ALL",
+      "Ryzen 5 7600X": "ALL",
+      "Ryzen 5 7600X3D": "ALL",
+      "Ryzen 7 7700": "ALL",
+      "Ryzen 7 7700X": "ALL",
+      "Ryzen 7 7800X3D": "ALL",
+      "Ryzen 9 7900": "ALL",
+      "Ryzen 9 7900X": "ALL",
+      "Ryzen 9 7900X3D": "ALL",
+      "Ryzen 9 7950X3D": "ALL",
+      "Ryzen 9 7950X": "ALL",
+      "Ryzen 3 8300GE": "Latest version",
+      "Ryzen 3 PRO 8300GE": "Latest version",
+      "Ryzen 3 PRO 8300G": "Latest version",
+      "Ryzen 3 8300G": "Latest version",
+      "Ryzen 5 8400F": "Latest version",
+      "Ryzen 5 8500G": "Latest version",
+      "Ryzen 5 8500GE": "Latest version",
+      "Ryzen 5 PRO 8500GE": "Latest version",
+      "Ryzen 5 PRO 8500G": "Latest version",
+      "Ryzen 5 8600G": "Latest version",
+      "Ryzen 5 PRO 8600GE": "Latest version",
+      "Ryzen 7 8700G": "Latest version",
+      "Ryzen 7 8700F": "Latest version",
+      "Ryzen 7 PRO 8700GE": "Latest version",
+      "Ryzen 7 PRO 8700G": "Latest version",
+      "Ryzen 5 9500F": "Latest version",
+      "Ryzen 5 9600": "Latest version",
+      "Ryzen 5 9600X": "Latest version",
+      "Ryzen 5 9650X": "Latest version",
+      "Ryzen 7 9700F": "Latest version",
+      "Ryzen 7 9700X": "Latest version",
+      "Ryzen 7 9750X": "Latest version",
+      "Ryzen 7 9800X3D": "Latest version",
+      "Ryzen 7 9850X3D": "Latest version",
+      "Ryzen 9 9900X3D": "Latest version",
+      "Ryzen 9 9900X": "Latest version",
+      "Ryzen 9 9950X3D": "Latest version",
+      "Ryzen 9 9950X": "Latest version",
+      "Ryzen 9 9950X3D2": "Latest version",
+      "Ryzen 7 8695G": "Latest version",
+      "Ryzen 5 8595G": "Latest version",
+      "Ryzen 7 PRO 8695GE": "Latest version",
+      "Ryzen 7 PRO 8695G": "Latest version",
+      "Ryzen 5 PRO 8595G": "Latest version",
+      "Ryzen 7 8695F": "Latest version",
+      "Ryzen 5 8395F": "Latest version",
+      "Ryzen 5 8495G": "Latest version",
+      "Ryzen 5 8495GE": "Latest version",
+      "Ryzen 3 8295GE": "Latest version",
+      "Ryzen 5 PRO 8495G": "Latest version",
+      "Ryzen 5 PRO 8495GE": "Latest version",
+      "Ryzen 3 PRO 8295GE": "Latest version"
+    },
+    "eps": 1,
+    "minimum": 1,
+    "powerUrl": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=15",
+    "one": [
+      "DDR5_A1"
+    ],
+    "two": [
+      "DDR5_A1",
+      "DDR5_B1"
+    ],
+    "singleOptions": [
+      [
+        "DDR5_A1"
+      ],
+      [
+        "DDR5_B1"
+      ]
+    ],
+    "pairOptions": [
+      [
+        "DDR5_A1",
+        "DDR5_B1"
+      ]
+    ],
+    "type": "DDR5",
+    "maxGB": 128,
+    "positions": 2,
+    "memUrl": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=7",
+    "buffered": false,
+    "peg": "PCIEX16",
+    "pegMount": {
+      "kind": "rear-direct",
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "gen": 5,
+    "expansionSlots": [
+      {
+        "id": "PCIEX16",
+        "position": 1,
+        "primary": true,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "uses": [
+          "gpu",
+          "nvme"
+        ],
+        "source": "CPU",
+        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+      },
+      {
+        "id": "PCIEX4",
+        "position": 1,
+        "mechanical": 4,
+        "lanes": 4,
+        "gen": 4,
+        "source": "B850",
+        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+      }
+    ],
+    "slots": [
+      {
+        "name": "M.2_A",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2242,
+          2280
+        ]
+      },
+      {
+        "name": "M.2_B",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "formats": [
+          2242,
+          2280
+        ]
+      }
+    ],
+    "diskUrl": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9",
+    "gpuShare": [],
+    "headers": [
+      {
+        "id": "EPS",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          32.18,
+          20.65,
+          12.768
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=15"
+      },
+      {
+        "id": "ATX",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          165.38,
+          50.96,
+          12.832
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=15"
+      },
+      {
+        "id": "CPU_FAN",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          159.91,
+          18.48,
+          9.84264
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=17",
+        "usage": "cpu",
+        "seat": [
+          159.91,
+          18.48,
+          2.4
+        ]
+      },
+      {
+        "id": "PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          166.75,
+          18.48,
+          9.84264
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=17",
+        "usage": "pump",
+        "seat": [
+          166.75,
+          18.48,
+          2.4
+        ]
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          21.23,
+          3.69,
+          9.84264
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=17",
+        "usage": "chassis",
+        "seat": [
+          21.23,
+          3.69,
+          2.4
+        ]
+      },
+      {
+        "id": "SYS_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          26.84,
+          150.83,
+          9.84264
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=17",
+        "usage": "chassis",
+        "seat": [
+          26.84,
+          150.83,
+          2.4
+        ]
+      },
+      {
+        "id": "ARGB",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          157.49,
+          6.653,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=19"
+      },
+      {
+        "id": "F_PANEL",
+        "type": "panel",
+        "pins": 9,
+        "at": [
+          166.66,
+          147.98,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=20"
+      },
+      {
+        "id": "F_AUDIO",
+        "type": "audio",
+        "pins": 9,
+        "at": [
+          14.561,
+          151.47,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=20"
+      },
+      {
+        "id": "SPDIF",
+        "type": "spdif",
+        "pins": 4,
+        "at": [
+          13.42,
+          146.92,
+          8.54
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=11"
+      },
+      {
+        "id": "F_USB1",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          161.26,
+          107.14,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=18"
+      },
+      {
+        "id": "F_USB2",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          167.21,
+          107.14,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=18"
+      },
+      {
+        "id": "CLR_CMOS",
+        "type": "clear",
+        "pins": 2,
+        "at": [
+          155.72,
+          168.29,
+          8.54
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=10"
+      },
+      {
+        "id": "COM",
+        "type": "com",
+        "pins": 9,
+        "at": [
+          100.421,
+          167.45,
+          8.4724
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=10"
+      },
+      {
+        "id": "F_TYPE_E",
+        "type": "type-e",
+        "pins": 20,
+        "at": [
+          158.651,
+          147.88,
+          11.21
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+      },
+      {
+        "id": "F_USB3",
+        "type": "usb19",
+        "pins": 19,
+        "at": [
+          165.32,
+          127.437,
+          12.29
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=18"
+      },
+      {
+        "id": "SATA1",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          160.026,
+          86.71,
+          14.546
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=19"
+      },
+      {
+        "id": "SATA2",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          167.131,
+          86.71,
+          14.546
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=19"
+      },
+      {
+        "id": "SFF8654",
+        "type": "slimsas",
+        "pins": 38,
+        "at": [
+          143.3,
+          171.05,
+          2.57
+        ],
+        "out": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+      }
+    ],
+    "coolerClips": [
+      "AM5_CLIP_TOP",
+      "AM5_SCREWS_TOP",
+      "AM5_CLIP_BOTTOM",
+      "AM5_SCREWS_BOTTOM"
+    ],
+    "hint": "CPU ×16 在背面卧装，显卡贴板朝上沿插入，正面 ×4 独立。电源和机箱排针均在正面。V99 实装视频 6 分 32 秒展示切短供电散热片，本模型保留出厂件，装配前请核对间隙。处理器支持表为铭瑄 AM5 通用表，未列本板最低 BIOS。",
+    "rules": {
+      "frame": {
+        "contactOffset": -1.35,
+        "seats": {
+          "DDR5_A1": {
+            "at": [
+              139.68,
+              73.57,
+              5.1
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          },
+          "DDR5_B1": {
+            "at": [
+              149.205,
+              73.57,
+              5.1
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          },
+          "PCIEX16": {
+            "at": [
+              87.05,
+              9.85,
+              -12.1
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIEX4": {
+            "at": [
+              62.05,
+              162.4,
+              3.4
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "coolerHoles": {
+          "pitch": [
+            54,
+            90
+          ],
+          "maskOffset": 0,
+          "thickness": 1.6
+        }
+      }
+    },
+    "mount": {
+      "width": 171,
+      "height": 171,
+      "thickness": 1.6,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          165.1,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ]
+      ],
+      "io": {
+        "id": "IO_PLATE",
+        "min": [
+          -2.14,
+          -155.08,
+          -3.5
+        ],
+        "max": [
+          -0.027,
+          3.72,
+          40.82
+        ]
+      },
+      "cpu": {
+        "id": "AM5",
+        "min": [
+          62.24,
+          -97.9945,
+          0.04
+        ],
+        "max": [
+          113.24,
+          -46.3855,
+          4.81
+        ]
+      },
+      "peg": {
+        "id": "PCIEX16",
+        "min": [
+          41.0235,
+          -22.56,
+          -15.802
+        ],
+        "max": [
+          152.19,
+          -1.484,
+          -1.613
+        ]
+      },
+      "outliers": [
+        {
+          "id": "CPU_BACK",
+          "min": [
+            55.48,
+            -124.49,
+            -5.658
+          ],
+          "max": [
+            120,
+            -19.89,
+            2.357
+          ]
+        },
+        {
+          "id": "PCIEX16",
+          "min": [
+            41.0235,
+            -22.56,
+            -15.802
+          ],
+          "max": [
+            152.19,
+            -1.484,
+            -1.613
+          ]
+        },
+        {
+          "id": "ATX",
+          "min": [
+            160.225,
+            -77.06,
+            -3.22
+          ],
+          "max": [
+            171.725,
+            -24.86,
+            12.832
+          ]
+        },
+        {
+          "id": "BACK_IC",
+          "min": [
+            41.67,
+            -119.485,
+            -3.619
+          ],
+          "max": [
+            49.49,
+            -110.795,
+            -1.613
+          ]
+        },
+        {
+          "id": "M2_B",
+          "min": [
+            40.565,
+            -154.82,
+            -7.11
+          ],
+          "max": [
+            48.705,
+            -132.22,
+            -1.625
+          ]
+        },
+        {
+          "id": "M2_HOLD_2",
+          "min": [
+            122.6,
+            -146.4738,
+            -6.619
+          ],
+          "max": [
+            128.54,
+            -140.5662,
+            -1.64
+          ]
+        },
+        {
+          "id": "VRM_SINK",
+          "min": [
+            25.2516,
+            -129.38,
+            1.76
+          ],
+          "max": [
+            47.093,
+            -31.13,
+            40.31
+          ]
+        },
+        {
+          "id": "VRM_COVER",
+          "min": [
+            0.161,
+            -143.58,
+            35.696
+          ],
+          "max": [
+            30.97,
+            3.529,
+            41.365
+          ]
+        },
+        {
+          "id": "RF_HOOD",
+          "min": [
+            -0.372,
+            -140.756,
+            0.235
+          ],
+          "max": [
+            26.3415,
+            -128.344,
+            35.343
+          ]
+        },
+        {
+          "id": "IO_PLATE",
+          "min": [
+            -2.14,
+            -155.08,
+            -3.5
+          ],
+          "max": [
+            -0.027,
+            3.72,
+            40.82
+          ]
+        }
+      ]
+    }
+  }
+}
