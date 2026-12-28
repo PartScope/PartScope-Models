@@ -14,6 +14,8 @@ Read [CONTRIBUTING.md](../../../CONTRIBUTING.md). Use an adjacent PartScope chec
 - For a case, model its actual teardown sequence, usable fasteners, adjustable rails, cable openings and tie points. Test the back panel, GPU bracket positions, cooler rotations and alternate fan thicknesses. Record rear routing channels and constraints for the solver, without prescribing one part-specific polyline. Verify both tubes, gravity direction, connector tangents and bend limits.
 - Keep planar faces planar, split normals on hard edges and check holes, small lettering and curved blades under moving specular light. Render front, back, exploded and close-up views. Check picks, finish variants and replacement parts.
 - In the builder, try a compatible assembly, a changed orientation and a documented collision. Re-test when changing the mesh. Retain old measurement references until the new geometry has been verified.
+- Check each fan from a named side, including fans inside power supplies. Record the intake, airflow and leading edge. Prefer a rotation arrow or same-revision video. If inferred, check blade pitch near the root, middle and tip. A swept silhouette alone does not establish direction.
+- Set the same explicit `rotors` in `assembly.json` under `info` and in the workbench viewer under `data`. Use the final GLB center in millimeters and a unit axis. Looking from its positive end, `sign: 1` is counterclockwise and `sign: -1` is clockwise. A legacy `shafts` pivot alone omits the direction. Verify signed motion of a blade over two nearby frames in the atlas and builder, including reduced geometry and a remount. Check the stationary frame and stopped state separately.
 
 ## Delivery
 

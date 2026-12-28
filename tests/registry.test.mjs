@@ -130,6 +130,32 @@ test('registry lists only reachable, content-addressed resources and can be deco
   }
   assert.equal(JSON.stringify(products).includes('pkg:/'), false)
 })
+test('on-demand package inspection labels are included in the English catalog', (t) => {
+  const dir = workspace(t)
+  const gpu = discover().find((item) => item.doc.id === 'zephyr-rtx-4070-itx')
+  const { locales, details } = build([gpu], dir)
+  const [product] = JSON.parse(gunzipSync(readFileSync(join(dir, details))))
+  assert.ok(product._bundle.viewerLabels.includes('功率级与控制器'))
+  const labels = new Map(JSON.parse(gunzipSync(readFileSync(join(dir, locales.en)))))
+  assert.equal(labels.get('功率级与控制器'), 'Power stages and controllers')
+})
+test('HYDRO Ti PRO has a signed intake rotor in both assembly and viewer', (t) => {
+  const item = discover().find((i) => i.doc.id === 'fsp-hydro-ti-pro-1000w')
+  if (!item) return t.skip('Power supply outside sparse checkout')
+  const { files, manifest } = readSource(item)
+  const { data } = JSON.parse(files.get(manifest.entries.viewer).raw)
+  const { info } = JSON.parse(files.get(manifest.entries.assembly).raw)
+  assert.deepEqual(data.rotors, info.rotors)
+  assert.equal(info.rotors.length, 1)
+  const [rotor] = info.rotors
+  assert.deepEqual(rotor.ids, ['fan-rotor'])
+  assert.deepEqual(rotor.axis, [0, 0, 1])
+  // The high edge of the blade leads towards increasing azimuth at the +Z grille.
+  assert.equal(rotor.sign, 1)
+  const [u, v] = data.shafts['fan-rotor']
+  assert.ok(Math.abs(rotor.center[0] - (u - data.dimensions.width / 2)) < 0.001)
+  assert.ok(Math.abs(rotor.center[1] - (data.dimensions.height / 2 - v)) < 0.001)
+})
 test('the model directory treats contributed product names as plain text', () => {
   const html = card({
     category: 'cpu',
