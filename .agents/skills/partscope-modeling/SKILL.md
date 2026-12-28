@@ -32,3 +32,9 @@ Record candidates and reuse decisions in `plan.md`. Verify the revision, appeara
 ## Delivery
 
 Use `npm run unpack -- <id>` for an existing model or `npm run import` for a new sealed public package. Preserve credits, include changes, raise the version and inspect the prepared directory before copying one model into `models/`. Never claim automatic verification proves redistribution rights or physical fit. Run the checks in the contribution guide and attach reproducible evidence in the PR.
+
+## Moving hardware and cooling paths
+
+- Check the manual for board-width adjustments before fitting a wide board. For a continuous 1:1 slide, declare `boardSlides[]` with `id`, `label`, `owners`, `baseWidth`, unit `axis`, positive `travel` (mm) and `source`. Register only linked moving parts, split keepouts around actual openings and leave the fixed rail on the tray. Check the default, intermediate and end positions, then change back to a narrow board. Verify board components, lock engagement, GPU support, wiring windows and plug access at each position. Document inferred travel separately. Do not approximate discrete stops with a continuous slide.
+- Limit each riser position with `maxGpu` and `gpuD` when clearances differ. Only flexible host ends with evidence of travel can use `host.follow = {ids, axis, min, max}`. Test both PEG rows, perpendicular error and travel limits. Check cable slack and rear covers separately.
+- With all cables enabled, measure the entire outside of each hose against each installed fan including its frame and swept blades. Replacing a display wire leaves the rotor installed. Verify removal, replacement and reinstallation in a populated build.
