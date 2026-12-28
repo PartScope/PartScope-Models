@@ -1,0 +1,4554 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "plated"
+      },
+      {
+        "id": "card-edge"
+      },
+      {
+        "id": "bracket"
+      },
+      {
+        "id": "lock"
+      },
+      {
+        "id": "base"
+      },
+      {
+        "id": "posts"
+      },
+      {
+        "id": "ssd-pad"
+      },
+      {
+        "id": "chip-pad"
+      },
+      {
+        "id": "fins"
+      },
+      {
+        "id": "fan-port"
+      },
+      {
+        "id": "fan-pcb"
+      },
+      {
+        "id": "fan-lock"
+      },
+      {
+        "id": "loom"
+      },
+      {
+        "id": "motor-base"
+      },
+      {
+        "id": "driver"
+      },
+      {
+        "id": "stator"
+      },
+      {
+        "id": "bush"
+      },
+      {
+        "id": "magnet"
+      },
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "badge"
+      },
+      {
+        "id": "silk"
+      },
+      {
+        "id": "silk-back"
+      },
+      {
+        "id": "tag"
+      },
+      {
+        "id": "feet"
+      },
+      {
+        "id": "oob"
+      },
+      {
+        "id": "status"
+      },
+      {
+        "id": "led-0"
+      },
+      {
+        "id": "led-1"
+      },
+      {
+        "id": "led-2"
+      },
+      {
+        "id": "led-3"
+      },
+      {
+        "id": "routes"
+      },
+      {
+        "id": "m2-1"
+      },
+      {
+        "id": "pin-0"
+      },
+      {
+        "id": "m2-2"
+      },
+      {
+        "id": "pin-1"
+      },
+      {
+        "id": "m2-3"
+      },
+      {
+        "id": "pin-2"
+      },
+      {
+        "id": "m2-4"
+      },
+      {
+        "id": "pin-3"
+      },
+      {
+        "id": "retimer"
+      },
+      {
+        "id": "retimer-array"
+      },
+      {
+        "id": "u6"
+      },
+      {
+        "id": "vrm"
+      },
+      {
+        "id": "logic"
+      },
+      {
+        "id": "logic-back"
+      },
+      {
+        "id": "smd"
+      },
+      {
+        "id": "smd-back"
+      },
+      {
+        "id": "test"
+      }
+    ],
+    "shots": {
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "plated": {
+        "main": {
+          "view": "detail",
+          "target": "plated",
+          "frame": [
+            "plated"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "card-edge": {
+        "main": {
+          "view": "detail",
+          "target": "card-edge",
+          "frame": [
+            "card-edge"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "bracket": {
+        "main": {
+          "view": "detail",
+          "target": "bracket",
+          "frame": [
+            "bracket"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "lock": {
+        "main": {
+          "view": "detail",
+          "target": "lock",
+          "frame": [
+            "lock"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "base": {
+        "main": {
+          "view": "detail",
+          "target": "base",
+          "frame": [
+            "base"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "posts": {
+        "main": {
+          "view": "detail",
+          "target": "posts",
+          "frame": [
+            "posts"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "ssd-pad": {
+        "main": {
+          "view": "detail",
+          "target": "ssd-pad",
+          "frame": [
+            "ssd-pad"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "chip-pad": {
+        "main": {
+          "view": "detail",
+          "target": "chip-pad",
+          "frame": [
+            "chip-pad"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "fins": {
+        "main": {
+          "view": "detail",
+          "target": "fins",
+          "frame": [
+            "fins"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "fan-port": {
+        "main": {
+          "view": "detail",
+          "target": "fan-port",
+          "frame": [
+            "fan-port"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "fan-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "fan-pcb",
+          "frame": [
+            "fan-pcb"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "fan-lock": {
+        "main": {
+          "view": "detail",
+          "target": "fan-lock",
+          "frame": [
+            "fan-lock"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "loom": {
+        "main": {
+          "view": "detail",
+          "target": "loom",
+          "frame": [
+            "loom"
+          ],
+          "direction": [
+            0.18,
+            0.1,
+            -1
+          ],
+          "hidden": [
+            "pcb",
+            "plated",
+            "card-edge",
+            "bracket",
+            "fan-port",
+            "silk",
+            "silk-back",
+            "tag",
+            "feet",
+            "oob",
+            "status",
+            "led-0",
+            "led-1",
+            "led-2",
+            "led-3",
+            "routes",
+            "m2-1",
+            "pin-0",
+            "m2-2",
+            "pin-1",
+            "m2-3",
+            "pin-2",
+            "m2-4",
+            "pin-3",
+            "retimer",
+            "retimer-array",
+            "u6",
+            "vrm",
+            "logic",
+            "logic-back",
+            "smd",
+            "smd-back",
+            "test"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "motor-base": {
+        "main": {
+          "view": "detail",
+          "target": "motor-base",
+          "frame": [
+            "motor-base"
+          ],
+          "direction": [
+            0.36,
+            0.54,
+            1
+          ],
+          "hidden": [
+            "impeller",
+            "badge",
+            "magnet",
+            "fins",
+            "stator",
+            "bush"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "driver": {
+        "main": {
+          "view": "detail",
+          "target": "driver",
+          "frame": [
+            "driver"
+          ],
+          "direction": [
+            0.36,
+            0.54,
+            1
+          ],
+          "hidden": [
+            "impeller",
+            "badge",
+            "magnet",
+            "fins",
+            "stator",
+            "bush"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "stator": {
+        "main": {
+          "view": "detail",
+          "target": "stator",
+          "frame": [
+            "stator"
+          ],
+          "direction": [
+            0.36,
+            0.54,
+            1
+          ],
+          "hidden": [
+            "impeller",
+            "badge",
+            "magnet",
+            "fins",
+            "bush"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "bush": {
+        "main": {
+          "view": "detail",
+          "target": "bush",
+          "frame": [
+            "bush"
+          ],
+          "direction": [
+            0.36,
+            0.54,
+            1
+          ],
+          "hidden": [
+            "impeller",
+            "badge",
+            "magnet",
+            "fins",
+            "stator"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "magnet": {
+        "main": {
+          "view": "detail",
+          "target": "magnet",
+          "frame": [
+            "magnet"
+          ],
+          "direction": [
+            0.36,
+            0.54,
+            1
+          ],
+          "hidden": [
+            "impeller",
+            "badge",
+            "fins",
+            "stator",
+            "bush"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "badge": {
+        "main": {
+          "view": "detail",
+          "target": "badge",
+          "frame": [
+            "badge"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "silk": {
+        "main": {
+          "view": "detail",
+          "target": "silk",
+          "frame": [
+            "silk"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "silk-back": {
+        "main": {
+          "view": "detail",
+          "target": "silk-back",
+          "frame": [
+            "silk-back"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "tag": {
+        "main": {
+          "view": "detail",
+          "target": "tag",
+          "frame": [
+            "tag"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "feet": {
+        "main": {
+          "view": "detail",
+          "target": "feet",
+          "frame": [
+            "feet"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "oob": {
+        "main": {
+          "view": "detail",
+          "target": "oob",
+          "frame": [
+            "oob"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "status": {
+        "main": {
+          "view": "detail",
+          "target": "status",
+          "frame": [
+            "status"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "led-0": {
+        "main": {
+          "view": "detail",
+          "target": "led-0",
+          "frame": [
+            "led-0"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "led-1": {
+        "main": {
+          "view": "detail",
+          "target": "led-1",
+          "frame": [
+            "led-1"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "led-2": {
+        "main": {
+          "view": "detail",
+          "target": "led-2",
+          "frame": [
+            "led-2"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "led-3": {
+        "main": {
+          "view": "detail",
+          "target": "led-3",
+          "frame": [
+            "led-3"
+          ],
+          "direction": [
+            -1,
+            0.02,
+            0.07
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "routes": {
+        "main": {
+          "view": "detail",
+          "target": "routes",
+          "frame": [
+            "routes"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "m2-1": {
+        "main": {
+          "view": "detail",
+          "target": "m2-1",
+          "frame": [
+            "m2-1"
+          ],
+          "direction": [
+            -0.72,
+            0.14,
+            0.86
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "pin-0": {
+        "main": {
+          "view": "detail",
+          "target": "pin-0",
+          "frame": [
+            "pin-0"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "m2-2": {
+        "main": {
+          "view": "detail",
+          "target": "m2-2",
+          "frame": [
+            "m2-2"
+          ],
+          "direction": [
+            -0.72,
+            0.14,
+            0.86
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "pin-1": {
+        "main": {
+          "view": "detail",
+          "target": "pin-1",
+          "frame": [
+            "pin-1"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "m2-3": {
+        "main": {
+          "view": "detail",
+          "target": "m2-3",
+          "frame": [
+            "m2-3"
+          ],
+          "direction": [
+            -0.72,
+            0.14,
+            0.86
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "pin-2": {
+        "main": {
+          "view": "detail",
+          "target": "pin-2",
+          "frame": [
+            "pin-2"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "m2-4": {
+        "main": {
+          "view": "detail",
+          "target": "m2-4",
+          "frame": [
+            "m2-4"
+          ],
+          "direction": [
+            -0.72,
+            0.14,
+            0.86
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "pin-3": {
+        "main": {
+          "view": "detail",
+          "target": "pin-3",
+          "frame": [
+            "pin-3"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "retimer": {
+        "main": {
+          "view": "detail",
+          "target": "retimer",
+          "frame": [
+            "retimer"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "retimer-array": {
+        "main": {
+          "view": "detail",
+          "target": "retimer-array",
+          "frame": [
+            "retimer-array"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "u6": {
+        "main": {
+          "view": "detail",
+          "target": "u6",
+          "frame": [
+            "u6"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "vrm": {
+        "main": {
+          "view": "detail",
+          "target": "vrm",
+          "frame": [
+            "vrm"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "logic": {
+        "main": {
+          "view": "detail",
+          "target": "logic",
+          "frame": [
+            "logic"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "logic-back": {
+        "main": {
+          "view": "detail",
+          "target": "logic-back",
+          "frame": [
+            "logic-back"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "smd": {
+        "main": {
+          "view": "detail",
+          "target": "smd",
+          "frame": [
+            "smd"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "smd-back": {
+        "main": {
+          "view": "detail",
+          "target": "smd-back",
+          "frame": [
+            "smd-back"
+          ],
+          "direction": [
+            0.035,
+            0.04,
+            -1
+          ],
+          "hidden": [],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      },
+      "test": {
+        "main": {
+          "view": "detail",
+          "target": "test",
+          "frame": [
+            "test"
+          ],
+          "direction": [
+            0.093,
+            0.081,
+            1
+          ],
+          "hidden": [
+            "lock",
+            "base",
+            "posts",
+            "ssd-pad",
+            "chip-pad",
+            "fins",
+            "fan-pcb",
+            "fan-lock",
+            "loom",
+            "motor-base",
+            "driver",
+            "stator",
+            "bush",
+            "magnet",
+            "impeller",
+            "badge"
+          ],
+          "fit": 1.32,
+          "yaw": 0,
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "pcb": "pcb",
+      "plated": "plated",
+      "card-edge": "card-edge",
+      "bracket": "bracket",
+      "lock": "lock",
+      "base": "base",
+      "posts": "posts",
+      "ssd-pad": "ssd-pad",
+      "chip-pad": "chip-pad",
+      "fins": "fins",
+      "fan-port": "fan-port",
+      "fan-pcb": "fan-pcb",
+      "fan-lock": "fan-lock",
+      "loom": "loom",
+      "motor-base": "motor-base",
+      "driver": "driver",
+      "stator": "stator",
+      "bush": "bush",
+      "magnet": "magnet",
+      "impeller": "impeller",
+      "badge": "badge",
+      "silk": "silk",
+      "silk-back": "silk-back",
+      "tag": "tag",
+      "feet": "feet",
+      "oob": "oob",
+      "status": "status",
+      "led-0": "led-0",
+      "led-1": "led-1",
+      "led-2": "led-2",
+      "led-3": "led-3",
+      "routes": "routes",
+      "m2-1": "m2-1",
+      "pin-0": "pin-0",
+      "m2-2": "m2-2",
+      "pin-1": "pin-1",
+      "m2-3": "m2-3",
+      "pin-2": "pin-2",
+      "m2-4": "m2-4",
+      "pin-3": "pin-3",
+      "retimer": "retimer",
+      "retimer-array": "retimer-array",
+      "u6": "u6",
+      "vrm": "vrm",
+      "logic": "logic",
+      "logic-back": "logic-back",
+      "smd": "smd",
+      "smd-back": "smd-back",
+      "test": "test"
+    },
+    "markers": [
+      {
+        "part": "fins",
+        "owner": "fins",
+        "origin": [
+          95.65,
+          48.128,
+          10.709999999999999
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "impeller",
+        "owner": "impeller",
+        "origin": [
+          54.62638,
+          48.98687,
+          10.3775
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "badge",
+        "owner": "badge",
+        "origin": [
+          54.795,
+          48.838,
+          10.541
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "retimer",
+        "owner": "retimer",
+        "origin": [
+          62.595,
+          54.088,
+          -2.705
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.757,
+          0.58,
+          1.235
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.018,
+          0,
+          -1
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0,
+          0.02,
+          1
+        ],
+        "hidden": [
+          "lock",
+          "base",
+          "posts",
+          "ssd-pad",
+          "chip-pad",
+          "fins",
+          "fan-pcb",
+          "fan-lock",
+          "loom",
+          "motor-base",
+          "driver",
+          "stator",
+          "bush",
+          "magnet",
+          "impeller",
+          "badge"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          -0.39,
+          -0.95,
+          0.745
+        ],
+        "amount": 1
+      }
+    },
+    "shellOff": {
+      "ids": [
+        "lock",
+        "base",
+        "posts",
+        "ssd-pad",
+        "chip-pad",
+        "fins",
+        "fan-pcb",
+        "fan-lock",
+        "loom",
+        "motor-base",
+        "driver",
+        "stator",
+        "bush",
+        "magnet",
+        "impeller",
+        "badge"
+      ],
+      "length": 167,
+      "stockLength": 167,
+      "note": "已卸下五颗背面螺钉、散热块、上垫和风扇，四个盘位及旋扣仍在。完成安装后请复位散热总成再上电。满四盘需 CPU 和目标插槽均支持 ×4/×4/×4/×4，且在 BIOS 中启用。PT5161L 负责信号恢复，无法代替主板拆分。安装 M.2 裸盘后按盘厚选垫并锁回五颗螺钉。"
+    }
+  },
+  "detail": [
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "Valencia · 双面蓝色基板",
+      "name": "Valencia · 双面蓝色基板",
+      "subtitle": "Valencia · 双面蓝色基板",
+      "title": "Valencia · 双面蓝色基板",
+      "description": "卡边、尾钩与异形边界按官方裸板配准。三种盘长共 12 个通孔，散热器与挡片各自锁紧。内层布线未公开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "plated",
+      "part": "plated",
+      "label": "镀通孔与接地环",
+      "name": "镀通孔与接地环",
+      "subtitle": "镀通孔与接地环",
+      "title": "镀通孔与接地环",
+      "description": "对照裸板通孔、背面接地环和小排针脚。开孔内壁有独立铜层。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "card-edge",
+      "part": "card-edge",
+      "label": "PCIe 5.0 ×16 · 双面 164 触点",
+      "name": "PCIe 5.0 ×16 · 双面 164 触点",
+      "subtitle": "PCIe 5.0 ×16 · 双面 164 触点",
+      "title": "PCIe 5.0 ×16 · 双面 164 触点",
+      "description": "上行标准卡边。每面 11 + 71 枚镀金触片。满四盘前在目标槽开启 ×4/×4/×4/×4，四个端点各保留独立链路。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "bracket",
+      "part": "bracket",
+      "label": "全高挡片 · 蓝色蜂窝板",
+      "name": "全高挡片 · 蓝色蜂窝板",
+      "subtitle": "全高挡片 · 蓝色蜂窝板",
+      "title": "全高挡片 · 蓝色蜂窝板",
+      "description": "冲压全高单槽挡片带固定折耳、下插舌和两处 PCB 安装耳。蜂窝冲孔配合横向鳍片换气，灯窗、管理口分别贯通。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "lock",
+      "part": "lock",
+      "label": "背面五颗散热盖螺钉",
+      "name": "背面五颗散热盖螺钉",
+      "subtitle": "背面五颗散热盖螺钉",
+      "title": "背面五颗散热盖螺钉",
+      "description": "QIG 第 5 页。从背面卸下全部五钉，再从卡尾侧抬起散热总成。复装先对准挡片侧，再放下卡尾并锁紧。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "base",
+      "part": "base",
+      "label": "带风扇沉台的铝制散热底板",
+      "name": "带风扇沉台的铝制散热底板",
+      "subtitle": "带风扇沉台的铝制散热底板",
+      "title": "带风扇沉台的铝制散热底板",
+      "description": "内侧保留五个螺柱与风扇供电触点区。靠左的底板开槽避让灯座和两枚挡片固定螺钉，右侧覆盖四盘。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cooler"
+    },
+    {
+      "id": "posts",
+      "part": "posts",
+      "label": "五组内螺柱",
+      "name": "五组内螺柱",
+      "subtitle": "五组内螺柱",
+      "title": "五组内螺柱",
+      "description": "与散热板相连的五组支柱，内孔对准背面紧固件，具体牙型未核实。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "ssd-pad",
+      "part": "ssd-pad",
+      "label": "四盘共用导热垫",
+      "name": "四盘共用导热垫",
+      "subtitle": "四盘共用导热垫",
+      "title": "四盘共用导热垫",
+      "description": "盖内约 70 × 90 mm 公用垫对齐盘面。蓝色保护膜按装机状态移除。板底选配垫按 SSD 厚度选择，本模型不默认装入。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "chip-pad",
+      "part": "chip-pad",
+      "label": "重定时器导热台与垫片",
+      "name": "重定时器导热台与垫片",
+      "subtitle": "重定时器导热台与垫片",
+      "title": "重定时器导热台与垫片",
+      "description": "背面局部台阶将重定时器热量传入风扇底座。垫片压缩量和凸台内形按可见空隙推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "fins",
+      "part": "fins",
+      "label": "黑色阳极氧化铝鳍片",
+      "name": "黑色阳极氧化铝鳍片",
+      "subtitle": "黑色阳极氧化铝鳍片",
+      "title": "黑色阳极氧化铝鳍片",
+      "description": "横向长鳍连续通至卡尾；扇孔沿圆弧分段，近挡片端保留避让窗口。进风从正面进入并沿长鳍向两端分流，流量分配未测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cooler"
+    },
+    {
+      "id": "fan-port",
+      "part": "fan-port",
+      "label": "J6 · 板端四个弹簧触点",
+      "name": "J6 · 板端四个弹簧触点",
+      "subtitle": "J6 · 板端四个弹簧触点",
+      "title": "J6 · 板端四个弹簧触点",
+      "description": "闭盖时与盖内小板接触。拆下散热器后主板侧仍留有四个接点，无需另拔外接风扇电线。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-pcb",
+      "part": "fan-pcb",
+      "label": "四触点风扇转接小板",
+      "name": "四触点风扇转接小板",
+      "subtitle": "四触点风扇转接小板",
+      "title": "四触点风扇转接小板",
+      "description": "小板随散热盖离开。四线接入转子下方的驱动板，触点与弹簧针轴向配合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-lock",
+      "part": "fan-lock",
+      "label": "小板固定螺钉",
+      "name": "小板固定螺钉",
+      "subtitle": "小板固定螺钉",
+      "title": "小板固定螺钉",
+      "description": "从底板内侧压住小板，螺钉长度未核实。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "loom",
+      "part": "loom",
+      "label": "风扇内置四色线束",
+      "name": "风扇内置四色线束",
+      "subtitle": "风扇内置四色线束",
+      "title": "风扇内置四色线束",
+      "description": "依据盖内近照按黑、红、黄、蓝独立曲线布线，压在底板背面的小板与驱动电机之间。隐蔽走向为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "motor-base",
+      "part": "motor-base",
+      "label": "风扇支座和三点固定",
+      "name": "风扇支座和三点固定",
+      "subtitle": "风扇支座和三点固定",
+      "title": "风扇支座和三点固定",
+      "description": "转子下方与散热底座对齐的薄型支架，三处螺钉位置参考正面图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "driver",
+      "part": "driver",
+      "label": "风扇驱动板与检测器",
+      "name": "风扇驱动板与检测器",
+      "subtitle": "风扇驱动板与检测器",
+      "title": "风扇驱动板与检测器",
+      "description": "轮毂遮挡内部。按薄型直流无刷电机示意环形驱动板、驱动 IC、霍尔元件与供电焊盘。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "stator",
+      "part": "stator",
+      "label": "四组叠片和漆包铜绕组",
+      "name": "四组叠片和漆包铜绕组",
+      "subtitle": "四组叠片和漆包铜绕组",
+      "title": "四组叠片和漆包铜绕组",
+      "description": "按内部净高安排四组线圈与硅钢叠片。磁极、绕组、控制方式和轴承均属结构推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "bush",
+      "part": "bush",
+      "label": "轴套、密封圈与止动件",
+      "name": "轴套、密封圈与止动件",
+      "subtitle": "轴套、密封圈与止动件",
+      "title": "轴套、密封圈与止动件",
+      "description": "无本版拆开轴承的实拍。根据轮毂空间布置套筒和止动环，供辨识支承关系。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "magnet",
+      "part": "magnet",
+      "label": "随轴磁环与钢壳",
+      "name": "随轴磁环与钢壳",
+      "subtitle": "随轴磁环与钢壳",
+      "title": "随轴磁环与钢壳",
+      "description": "钢碗和永磁环在定子外侧转动，与叶轮同轴。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "十一叶薄型轴流风扇",
+      "name": "十一叶薄型轴流风扇",
+      "subtitle": "十一叶薄型轴流风扇",
+      "title": "十一叶薄型轴流风扇",
+      "description": "按同版正视图量取十一叶、根部弦长和弯掠方向。正面进气，俯看顺时针低速演示，实际转速及旋向未测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "badge",
+      "part": "badge",
+      "label": "HPT · 轮毂印记",
+      "name": "HPT · 轮毂印记",
+      "subtitle": "HPT · 轮毂印记",
+      "title": "HPT · 轮毂印记",
+      "description": "转子正面圆形贴与 HPT 字标。沿高分辨率原厂图形轮廓重绘，随轴一起转动。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "silk",
+      "part": "silk",
+      "label": "正面白油 · PORT0 至 PORT3",
+      "name": "正面白油 · PORT0 至 PORT3",
+      "subtitle": "正面白油 · PORT0 至 PORT3",
+      "title": "正面白油 · PORT0 至 PORT3",
+      "description": "HPT、Valencia 与端口位置按官方照片重绘，过小或不可辨的字符留白。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "print"
+    },
+    {
+      "id": "silk-back",
+      "part": "silk-back",
+      "label": "背面白油与器件边界",
+      "name": "背面白油与器件边界",
+      "subtitle": "背面白油与器件边界",
+      "title": "背面白油与器件边界",
+      "description": "U6 周围可读位号及背面厂标按同版照片重绘。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "print"
+    },
+    {
+      "id": "tag",
+      "part": "tag",
+      "label": "板背识别标签和质检贴",
+      "name": "板背识别标签和质检贴",
+      "subtitle": "板背识别标签和质检贴",
+      "title": "板背识别标签和质检贴",
+      "description": "保留标签位置与可辨型号，略去样品条码、流水号和批号。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "feet",
+      "part": "feet",
+      "label": "两颗挡片螺钉",
+      "name": "两颗挡片螺钉",
+      "subtitle": "两颗挡片螺钉",
+      "title": "两颗挡片螺钉",
+      "description": "经 PCB 正面旋入折耳。挡片维护独立于背面五颗散热盖螺钉。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "oob",
+      "part": "oob",
+      "label": "USB-C · 带外管理口",
+      "name": "USB-C · 带外管理口",
+      "subtitle": "USB-C · 带外管理口",
+      "title": "USB-C · 带外管理口",
+      "description": "通过挡片访问板卡管理接口。沿用库中 USB-C 的金属口、舌片和双面触点，按卧式安装补焊尾。支持的管理功能以 HighPoint 工具和固件为准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "status",
+      "part": "status",
+      "label": "SSD0–SSD3 · 四灯指示座",
+      "name": "SSD0–SSD3 · 四灯指示座",
+      "subtitle": "SSD0–SSD3 · 四灯指示座",
+      "title": "SSD0–SSD3 · 四灯指示座",
+      "description": "四枚灯窗分两列，依据原厂示意显示绿色。效果用于检查灯窗位置，未模拟真实盘活动、告警或灯序。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "led-0",
+      "part": "led-0",
+      "label": "指示灯窗 1",
+      "name": "指示灯窗 1",
+      "subtitle": "指示灯窗 1",
+      "title": "指示灯窗 1",
+      "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "led-1",
+      "part": "led-1",
+      "label": "指示灯窗 2",
+      "name": "指示灯窗 2",
+      "subtitle": "指示灯窗 2",
+      "title": "指示灯窗 2",
+      "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "led-2",
+      "part": "led-2",
+      "label": "指示灯窗 3",
+      "name": "指示灯窗 3",
+      "subtitle": "指示灯窗 3",
+      "title": "指示灯窗 3",
+      "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "led-3",
+      "part": "led-3",
+      "label": "指示灯窗 4",
+      "name": "指示灯窗 4",
+      "subtitle": "指示灯窗 4",
+      "title": "指示灯窗 4",
+      "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "led"
+    },
+    {
+      "id": "routes",
+      "part": "routes",
+      "label": "通道扇出与局部过孔",
+      "name": "通道扇出与局部过孔",
+      "subtitle": "通道扇出与局部过孔",
+      "title": "通道扇出与局部过孔",
+      "description": "PT5161L 的两侧走线方向可见。这里仅示意阻焊下的局部线束，通道顺序、换层和阻抗未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "m2-1",
+      "part": "m2-1",
+      "label": "PORT0 · M.2 M 键插座",
+      "name": "PORT0 · M.2 M 键插座",
+      "subtitle": "PORT0 · M.2 M 键插座",
+      "title": "PORT0 · M.2 M 键插座",
+      "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "pin-0",
+      "part": "pin-0",
+      "label": "PORT0 · 盘尾橡胶旋扣",
+      "name": "PORT0 · 盘尾橡胶旋扣",
+      "subtitle": "PORT0 · 盘尾橡胶旋扣",
+      "title": "PORT0 · 盘尾橡胶旋扣",
+      "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "m2-2",
+      "part": "m2-2",
+      "label": "PORT1 · M.2 M 键插座",
+      "name": "PORT1 · M.2 M 键插座",
+      "subtitle": "PORT1 · M.2 M 键插座",
+      "title": "PORT1 · M.2 M 键插座",
+      "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "pin-1",
+      "part": "pin-1",
+      "label": "PORT1 · 盘尾橡胶旋扣",
+      "name": "PORT1 · 盘尾橡胶旋扣",
+      "subtitle": "PORT1 · 盘尾橡胶旋扣",
+      "title": "PORT1 · 盘尾橡胶旋扣",
+      "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "m2-3",
+      "part": "m2-3",
+      "label": "PORT2 · M.2 M 键插座",
+      "name": "PORT2 · M.2 M 键插座",
+      "subtitle": "PORT2 · M.2 M 键插座",
+      "title": "PORT2 · M.2 M 键插座",
+      "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "pin-2",
+      "part": "pin-2",
+      "label": "PORT2 · 盘尾橡胶旋扣",
+      "name": "PORT2 · 盘尾橡胶旋扣",
+      "subtitle": "PORT2 · 盘尾橡胶旋扣",
+      "title": "PORT2 · 盘尾橡胶旋扣",
+      "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "m2-4",
+      "part": "m2-4",
+      "label": "PORT3 · M.2 M 键插座",
+      "name": "PORT3 · M.2 M 键插座",
+      "subtitle": "PORT3 · M.2 M 键插座",
+      "title": "PORT3 · M.2 M 键插座",
+      "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "pin-3",
+      "part": "pin-3",
+      "label": "PORT3 · 盘尾橡胶旋扣",
+      "name": "PORT3 · 盘尾橡胶旋扣",
+      "subtitle": "PORT3 · 盘尾橡胶旋扣",
+      "title": "PORT3 · 盘尾橡胶旋扣",
+      "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "retimer",
+      "part": "retimer",
+      "label": "Astera Labs PT5161L · 信号重定时",
+      "name": "Astera Labs PT5161L · 信号重定时",
+      "subtitle": "Astera Labs PT5161L · 信号重定时",
+      "title": "Astera Labs PT5161L · 信号重定时",
+      "description": "官方芯片规格 PT5161LRS，样品盖面刻 PT5161L。重新定时并恢复信号，四个端点由主机拆分通道。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "retimer-array",
+      "part": "retimer-array",
+      "label": "封装下方焊球",
+      "name": "封装下方焊球",
+      "subtitle": "封装下方焊球",
+      "title": "封装下方焊球",
+      "description": "参考同代 FC-CSP 与可见封装外形排布，内部焊球图和焊盘网络未经本板图纸验证。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "u6",
+      "part": "u6",
+      "label": "U6 · 新唐 M487SIDAE",
+      "name": "U6 · 新唐 M487SIDAE",
+      "subtitle": "U6 · 新唐 M487SIDAE",
+      "title": "U6 · 新唐 M487SIDAE",
+      "description": "背面近照可读 M487SIDAE。7 × 7 mm、0.4 mm 节距 LQFP64，定位点朝印字左下侧。具体固件和信号分配未查明。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "chip"
+    },
+    {
+      "id": "vrm",
+      "part": "vrm",
+      "label": "电感、磁珠与稳压器",
+      "name": "电感、磁珠与稳压器",
+      "subtitle": "电感、磁珠与稳压器",
+      "title": "电感、磁珠与稳压器",
+      "description": "挡片一端可见 1R0、4R7 与 1R1 标识和分组供电器件。电感高度和相数未取得实测值。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "logic",
+      "part": "logic",
+      "label": "前端管理及外围电路",
+      "name": "前端管理及外围电路",
+      "subtitle": "前端管理及外围电路",
+      "title": "前端管理及外围电路",
+      "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "logic-back",
+      "part": "logic-back",
+      "label": "背面逻辑与稳压器件",
+      "name": "背面逻辑与稳压器件",
+      "subtitle": "背面逻辑与稳压器件",
+      "title": "背面逻辑与稳压器件",
+      "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "chip"
+    },
+    {
+      "id": "smd",
+      "part": "smd",
+      "label": "正面贴片阻容",
+      "name": "正面贴片阻容",
+      "subtitle": "正面贴片阻容",
+      "title": "正面贴片阻容",
+      "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "smd-back",
+      "part": "smd-back",
+      "label": "背面贴片阻容",
+      "name": "背面贴片阻容",
+      "subtitle": "背面贴片阻容",
+      "title": "背面贴片阻容",
+      "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "test",
+      "part": "test",
+      "label": "卡尾孔列与测试焊盘",
+      "name": "卡尾孔列与测试焊盘",
+      "subtitle": "卡尾孔列与测试焊盘",
+      "title": "卡尾孔列与测试焊盘",
+      "description": "靠近 M.2 插座的三组小孔和基准点。焊盘定义未取得资料。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "contact"
+    }
+  ],
+  "data": {
+    "id": "highpoint-rocket-1604l",
+    "hash": "v-12c1f0c225e94b",
+    "assetId": "v-12c1f0c225e94b",
+    "dimensions": {
+      "width": 178.713,
+      "height": 123.28,
+      "depth": 21.53
+    },
+    "triangles": 452359,
+    "components": [
+      {
+        "id": "pcb",
+        "name": "Valencia · 双面蓝色基板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "卡边、尾钩与异形边界按官方裸板配准。三种盘长共 12 个通孔，散热器与挡片各自锁紧。内层布线未公开。",
+        "description": "卡边、尾钩与异形边界按官方裸板配准。三种盘长共 12 个通孔，散热器与挡片各自锁紧。内层布线未公开。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Valencia · 双面蓝色基板",
+        "level": "observed",
+        "center": [
+          95.92,
+          52.913,
+          -4.95
+        ],
+        "size": [
+          165.58599,
+          105.68599,
+          1.5
+        ]
+      },
+      {
+        "id": "plated",
+        "name": "镀通孔与接地环",
+        "kind": "contact",
+        "grade": "observed",
+        "detail": "对照裸板通孔、背面接地环和小排针脚。开孔内壁有独立铜层。",
+        "description": "对照裸板通孔、背面接地环和小排针脚。开孔内壁有独立铜层。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "镀通孔与接地环",
+        "level": "observed",
+        "center": [
+          96.045,
+          52.188,
+          -4.95
+        ],
+        "size": [
+          164.02605,
+          103.02605,
+          1.536
+        ]
+      },
+      {
+        "id": "card-edge",
+        "name": "PCIe 5.0 ×16 · 双面 164 触点",
+        "kind": "contact",
+        "grade": "verified",
+        "detail": "上行标准卡边。每面 11 + 71 枚镀金触片。满四盘前在目标槽开启 ×4/×4/×4/×4，四个端点各保留独立链路。",
+        "description": "上行标准卡边。每面 11 + 71 枚镀金触片。满四盘前在目标槽开启 ×4/×4/×4/×4，四个端点各保留独立链路。",
+        "explode": [
+          0,
+          -12,
+          0
+        ],
+        "side": "front",
+        "label": "PCIe 5.0 ×16 · 双面 164 触点",
+        "level": "verified",
+        "center": [
+          99.98,
+          105.588,
+          -4.95
+        ],
+        "size": [
+          84.3,
+          7,
+          1.57
+        ]
+      },
+      {
+        "id": "bracket",
+        "name": "全高挡片 · 蓝色蜂窝板",
+        "kind": "bracket",
+        "grade": "observed",
+        "detail": "冲压全高单槽挡片带固定折耳、下插舌和两处 PCB 安装耳。蜂窝冲孔配合横向鳍片换气，灯窗、管理口分别贯通。",
+        "description": "冲压全高单槽挡片带固定折耳、下插舌和两处 PCB 安装耳。蜂窝冲孔配合横向鳍片换气，灯窗、管理口分别贯通。",
+        "explode": [
+          -29,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "全高挡片 · 蓝色蜂窝板",
+        "level": "observed",
+        "center": [
+          12.503,
+          63.249,
+          0
+        ],
+        "size": [
+          25.006,
+          120.062,
+          21.53
+        ]
+      },
+      {
+        "id": "lock",
+        "name": "背面五颗散热盖螺钉",
+        "kind": "mount",
+        "grade": "verified",
+        "detail": "QIG 第 5 页。从背面卸下全部五钉，再从卡尾侧抬起散热总成。复装先对准挡片侧，再放下卡尾并锁紧。",
+        "description": "QIG 第 5 页。从背面卸下全部五钉，再从卡尾侧抬起散热总成。复装先对准挡片侧，再放下卡尾并锁紧。",
+        "explode": [
+          0,
+          0,
+          -24
+        ],
+        "side": "back",
+        "label": "背面五颗散热盖螺钉",
+        "level": "verified",
+        "center": [
+          96.045,
+          48.263,
+          -4.0975
+        ],
+        "size": [
+          163.28822,
+          94.43823,
+          6.005
+        ]
+      },
+      {
+        "id": "base",
+        "name": "带风扇沉台的铝制散热底板",
+        "kind": "cooler",
+        "grade": "observed",
+        "detail": "内侧保留五个螺柱与风扇供电触点区。靠左的底板开槽避让灯座和两枚挡片固定螺钉，右侧覆盖四盘。",
+        "description": "内侧保留五个螺柱与风扇供电触点区。靠左的底板开槽避让灯座和两枚挡片固定螺钉，右侧覆盖四盘。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "label": "带风扇沉台的铝制散热底板",
+        "level": "observed",
+        "center": [
+          95.645,
+          48.138,
+          2.645
+        ],
+        "size": [
+          165.93601,
+          96.276,
+          1.37
+        ]
+      },
+      {
+        "id": "posts",
+        "name": "五组内螺柱",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "与散热板相连的五组支柱，内孔对准背面紧固件，具体牙型未核实。",
+        "description": "与散热板相连的五组支柱，内孔对准背面紧固件，具体牙型未核实。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "label": "五组内螺柱",
+        "level": "observed",
+        "center": [
+          96.05081,
+          48.263,
+          -1.1025
+        ],
+        "size": [
+          163.36885,
+          94.52467,
+          6.115
+        ]
+      },
+      {
+        "id": "ssd-pad",
+        "name": "四盘共用导热垫",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "盖内约 70 × 90 mm 公用垫对齐盘面。蓝色保护膜按装机状态移除。板底选配垫按 SSD 厚度选择，本模型不默认装入。",
+        "description": "盖内约 70 × 90 mm 公用垫对齐盘面。蓝色保护膜按装机状态移除。板底选配垫按 SSD 厚度选择，本模型不默认装入。",
+        "explode": [
+          0,
+          0,
+          27
+        ],
+        "side": "front",
+        "label": "四盘共用导热垫",
+        "level": "observed",
+        "center": [
+          126.795,
+          47.713,
+          1.475
+        ],
+        "size": [
+          70.00001,
+          90,
+          0.97
+        ]
+      },
+      {
+        "id": "chip-pad",
+        "name": "重定时器导热台与垫片",
+        "kind": "thermal",
+        "grade": "observed",
+        "detail": "背面局部台阶将重定时器热量传入风扇底座。垫片压缩量和凸台内形按可见空隙推定。",
+        "description": "背面局部台阶将重定时器热量传入风扇底座。垫片压缩量和凸台内形按可见空隙推定。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "label": "重定时器导热台与垫片",
+        "level": "observed",
+        "center": [
+          62.595,
+          54.088,
+          -0.37
+        ],
+        "size": [
+          23.2,
+          22.2,
+          4.66
+        ]
+      },
+      {
+        "id": "fins",
+        "name": "黑色阳极氧化铝鳍片",
+        "kind": "cooler",
+        "grade": "observed",
+        "detail": "横向长鳍连续通至卡尾；扇孔沿圆弧分段，近挡片端保留避让窗口。进风从正面进入并沿长鳍向两端分流，流量分配未测。",
+        "description": "横向长鳍连续通至卡尾；扇孔沿圆弧分段，近挡片端保留避让窗口。进风从正面进入并沿长鳍向两端分流，流量分配未测。",
+        "explode": [
+          0,
+          0,
+          52
+        ],
+        "side": "front",
+        "label": "黑色阳极氧化铝鳍片",
+        "level": "observed",
+        "center": [
+          95.65,
+          48.128,
+          7.02
+        ],
+        "size": [
+          165.79001,
+          96.03,
+          7.38
+        ]
+      },
+      {
+        "id": "fan-port",
+        "name": "J6 · 板端四个弹簧触点",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "闭盖时与盖内小板接触。拆下散热器后主板侧仍留有四个接点，无需另拔外接风扇电线。",
+        "description": "闭盖时与盖内小板接触。拆下散热器后主板侧仍留有四个接点，无需另拔外接风扇电线。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "label": "J6 · 板端四个弹簧触点",
+        "level": "observed",
+        "center": [
+          75.705,
+          5.838,
+          -3.24831
+        ],
+        "size": [
+          10.5,
+          2.59,
+          5.57338
+        ]
+      },
+      {
+        "id": "fan-pcb",
+        "name": "四触点风扇转接小板",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "小板随散热盖离开。四线接入转子下方的驱动板，触点与弹簧针轴向配合。",
+        "description": "小板随散热盖离开。四线接入转子下方的驱动板，触点与弹簧针轴向配合。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "label": "四触点风扇转接小板",
+        "level": "observed",
+        "center": [
+          75.575,
+          6.838,
+          0.754
+        ],
+        "size": [
+          17.39,
+          8.55,
+          2.412
+        ]
+      },
+      {
+        "id": "fan-lock",
+        "name": "小板固定螺钉",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "从底板内侧压住小板，螺钉长度未核实。",
+        "description": "从底板内侧压住小板，螺钉长度未核实。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "label": "小板固定螺钉",
+        "level": "observed",
+        "center": [
+          75.47,
+          6.238,
+          -0.775
+        ],
+        "size": [
+          15.17239,
+          2.32239,
+          0.65
+        ]
+      },
+      {
+        "id": "loom",
+        "name": "风扇内置四色线束",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "依据盖内近照按黑、红、黄、蓝独立曲线布线，压在底板背面的小板与驱动电机之间。隐蔽走向为推定。",
+        "description": "依据盖内近照按黑、红、黄、蓝独立曲线布线，压在底板背面的小板与驱动电机之间。隐蔽走向为推定。",
+        "explode": [
+          0,
+          0,
+          42
+        ],
+        "side": "front",
+        "label": "风扇内置四色线束",
+        "level": "observed",
+        "center": [
+          67.22596,
+          23.79788,
+          1.32504
+        ],
+        "size": [
+          20.48967,
+          31.47376,
+          5.56283
+        ]
+      },
+      {
+        "id": "motor-base",
+        "name": "风扇支座和三点固定",
+        "kind": "fan",
+        "grade": "observed",
+        "detail": "转子下方与散热底座对齐的薄型支架，三处螺钉位置参考正面图。",
+        "description": "转子下方与散热底座对齐的薄型支架，三处螺钉位置参考正面图。",
+        "explode": [
+          0,
+          0,
+          58
+        ],
+        "side": "front",
+        "label": "风扇支座和三点固定",
+        "level": "observed",
+        "center": [
+          58.95025,
+          48.838,
+          3.882
+        ],
+        "size": [
+          39.06951,
+          42.75923,
+          1.076
+        ]
+      },
+      {
+        "id": "driver",
+        "name": "风扇驱动板与检测器",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "轮毂遮挡内部。按薄型直流无刷电机示意环形驱动板、驱动 IC、霍尔元件与供电焊盘。",
+        "description": "轮毂遮挡内部。按薄型直流无刷电机示意环形驱动板、驱动 IC、霍尔元件与供电焊盘。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "风扇驱动板与检测器",
+        "level": "inferred",
+        "center": [
+          54.795,
+          48.838,
+          4.5435
+        ],
+        "size": [
+          27.41605,
+          27.41605,
+          1.093
+        ]
+      },
+      {
+        "id": "stator",
+        "name": "四组叠片和漆包铜绕组",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "按内部净高安排四组线圈与硅钢叠片。磁极、绕组、控制方式和轴承均属结构推定。",
+        "description": "按内部净高安排四组线圈与硅钢叠片。磁极、绕组、控制方式和轴承均属结构推定。",
+        "explode": [
+          0,
+          0,
+          71
+        ],
+        "side": "front",
+        "label": "四组叠片和漆包铜绕组",
+        "level": "inferred",
+        "center": [
+          54.795,
+          48.838,
+          6.55
+        ],
+        "size": [
+          25.20203,
+          25.20203,
+          3.02001
+        ]
+      },
+      {
+        "id": "bush",
+        "name": "轴套、密封圈与止动件",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "无本版拆开轴承的实拍。根据轮毂空间布置套筒和止动环，供辨识支承关系。",
+        "description": "无本版拆开轴承的实拍。根据轮毂空间布置套筒和止动环，供辨识支承关系。",
+        "explode": [
+          0,
+          0,
+          72
+        ],
+        "side": "front",
+        "label": "轴套、密封圈与止动件",
+        "level": "inferred",
+        "center": [
+          54.795,
+          48.838,
+          6.511
+        ],
+        "size": [
+          5.88046,
+          5.88046,
+          4.982
+        ]
+      },
+      {
+        "id": "magnet",
+        "name": "随轴磁环与钢壳",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "钢碗和永磁环在定子外侧转动，与叶轮同轴。",
+        "description": "钢碗和永磁环在定子外侧转动，与叶轮同轴。",
+        "explode": [
+          0,
+          0,
+          79
+        ],
+        "side": "front",
+        "label": "随轴磁环与钢壳",
+        "level": "inferred",
+        "center": [
+          54.795,
+          48.838,
+          7.2
+        ],
+        "size": [
+          29.04806,
+          29.02189,
+          4.36
+        ]
+      },
+      {
+        "id": "impeller",
+        "name": "十一叶薄型轴流风扇",
+        "kind": "fan",
+        "grade": "observed",
+        "detail": "按同版正视图量取十一叶、根部弦长和弯掠方向。正面进气，俯看顺时针低速演示，实际转速及旋向未测。",
+        "description": "按同版正视图量取十一叶、根部弦长和弯掠方向。正面进气，俯看顺时针低速演示，实际转速及旋向未测。",
+        "explode": [
+          0,
+          0,
+          88
+        ],
+        "side": "front",
+        "label": "十一叶薄型轴流风扇",
+        "level": "observed",
+        "center": [
+          54.62638,
+          48.98687,
+          7.25125
+        ],
+        "size": [
+          75.92364,
+          75.95436,
+          6.2525
+        ]
+      },
+      {
+        "id": "badge",
+        "name": "HPT · 轮毂印记",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "转子正面圆形贴与 HPT 字标。沿高分辨率原厂图形轮廓重绘，随轴一起转动。",
+        "description": "转子正面圆形贴与 HPT 字标。沿高分辨率原厂图形轮廓重绘，随轴一起转动。",
+        "explode": [
+          0,
+          0,
+          89
+        ],
+        "side": "front",
+        "label": "HPT · 轮毂印记",
+        "level": "observed",
+        "center": [
+          54.795,
+          48.838,
+          10.46
+        ],
+        "size": [
+          29.34618,
+          29.37,
+          0.162
+        ]
+      },
+      {
+        "id": "silk",
+        "name": "正面白油 · PORT0 至 PORT3",
+        "kind": "print",
+        "grade": "observed",
+        "detail": "HPT、Valencia 与端口位置按官方照片重绘，过小或不可辨的字符留白。",
+        "description": "HPT、Valencia 与端口位置按官方照片重绘，过小或不可辨的字符留白。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "正面白油 · PORT0 至 PORT3",
+        "level": "observed",
+        "center": [
+          95.195,
+          48.588,
+          -4.1925
+        ],
+        "size": [
+          167,
+          97,
+          0.015
+        ]
+      },
+      {
+        "id": "silk-back",
+        "name": "背面白油与器件边界",
+        "kind": "print",
+        "grade": "observed",
+        "detail": "U6 周围可读位号及背面厂标按同版照片重绘。",
+        "description": "U6 周围可读位号及背面厂标按同版照片重绘。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "label": "背面白油与器件边界",
+        "level": "observed",
+        "center": [
+          95.195,
+          48.588,
+          -5.7075
+        ],
+        "size": [
+          167,
+          97,
+          0.015
+        ]
+      },
+      {
+        "id": "tag",
+        "name": "板背识别标签和质检贴",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "保留标签位置与可辨型号，略去样品条码、流水号和批号。",
+        "description": "保留标签位置与可辨型号，略去样品条码、流水号和批号。",
+        "explode": [
+          0,
+          0,
+          -10
+        ],
+        "side": "back",
+        "label": "板背识别标签和质检贴",
+        "level": "observed",
+        "center": [
+          116.5046,
+          55.729,
+          -5.7695
+        ],
+        "size": [
+          41.65519,
+          65.418,
+          0.139
+        ]
+      },
+      {
+        "id": "feet",
+        "name": "两颗挡片螺钉",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "经 PCB 正面旋入折耳。挡片维护独立于背面五颗散热盖螺钉。",
+        "description": "经 PCB 正面旋入折耳。挡片维护独立于背面五颗散热盖螺钉。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "两颗挡片螺钉",
+        "level": "observed",
+        "center": [
+          20.695,
+          73.488,
+          -4.9705
+        ],
+        "size": [
+          4.88239,
+          58.88239,
+          3.849
+        ]
+      },
+      {
+        "id": "oob",
+        "name": "USB-C · 带外管理口",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "通过挡片访问板卡管理接口。沿用库中 USB-C 的金属口、舌片和双面触点，按卧式安装补焊尾。支持的管理功能以 HighPoint 工具和固件为准。",
+        "description": "通过挡片访问板卡管理接口。沿用库中 USB-C 的金属口、舌片和双面触点，按卧式安装补焊尾。支持的管理功能以 HighPoint 工具和固件为准。",
+        "explode": [
+          -7,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "USB-C · 带外管理口",
+        "level": "observed",
+        "center": [
+          16.4725,
+          88.738,
+          0.3175
+        ],
+        "size": [
+          10.945,
+          4.235,
+          9.035
+        ]
+      },
+      {
+        "id": "status",
+        "name": "SSD0–SSD3 · 四灯指示座",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "四枚灯窗分两列，依据原厂示意显示绿色。效果用于检查灯窗位置，未模拟真实盘活动、告警或灯序。",
+        "description": "四枚灯窗分两列，依据原厂示意显示绿色。效果用于检查灯窗位置，未模拟真实盘活动、告警或灯序。",
+        "explode": [
+          -7,
+          3,
+          0
+        ],
+        "side": "front",
+        "label": "SSD0–SSD3 · 四灯指示座",
+        "level": "observed",
+        "center": [
+          17.22935,
+          19.3671,
+          0.765
+        ],
+        "size": [
+          10.86869,
+          16.0718,
+          13.63
+        ]
+      },
+      {
+        "id": "led-0",
+        "name": "指示灯窗 1",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "explode": [
+          -7,
+          3,
+          0
+        ],
+        "side": "front",
+        "label": "指示灯窗 1",
+        "level": "observed",
+        "center": [
+          11.4535,
+          16.838,
+          5.23
+        ],
+        "size": [
+          0.771,
+          2.98,
+          2.94967
+        ]
+      },
+      {
+        "id": "led-1",
+        "name": "指示灯窗 2",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "explode": [
+          -7,
+          3,
+          0
+        ],
+        "side": "front",
+        "label": "指示灯窗 2",
+        "level": "observed",
+        "center": [
+          11.4535,
+          24.038,
+          5.23
+        ],
+        "size": [
+          0.771,
+          2.98,
+          2.94967
+        ]
+      },
+      {
+        "id": "led-2",
+        "name": "指示灯窗 3",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "explode": [
+          -7,
+          3,
+          0
+        ],
+        "side": "front",
+        "label": "指示灯窗 3",
+        "level": "observed",
+        "center": [
+          11.4535,
+          16.838,
+          -1.81
+        ],
+        "size": [
+          0.771,
+          2.98,
+          2.94967
+        ]
+      },
+      {
+        "id": "led-3",
+        "name": "指示灯窗 4",
+        "kind": "led",
+        "grade": "observed",
+        "detail": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "explode": [
+          -7,
+          3,
+          0
+        ],
+        "side": "front",
+        "label": "指示灯窗 4",
+        "level": "observed",
+        "center": [
+          11.4535,
+          24.038,
+          -1.81
+        ],
+        "size": [
+          0.771,
+          2.98,
+          2.94967
+        ]
+      },
+      {
+        "id": "routes",
+        "name": "通道扇出与局部过孔",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "PT5161L 的两侧走线方向可见。这里仅示意阻焊下的局部线束，通道顺序、换层和阻抗未知。",
+        "description": "PT5161L 的两侧走线方向可见。这里仅示意阻焊下的局部线束，通道顺序、换层和阻抗未知。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "通道扇出与局部过孔",
+        "level": "inferred",
+        "center": [
+          108.0546,
+          55.3765,
+          -4.95025
+        ],
+        "size": [
+          107.29881,
+          90.641,
+          1.5195
+        ]
+      },
+      {
+        "id": "m2-1",
+        "name": "PORT0 · M.2 M 键插座",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "PORT0 · M.2 M 键插座",
+        "level": "verified",
+        "center": [
+          167.31,
+          13.288,
+          -1.4325
+        ],
+        "size": [
+          8.14,
+          22.6,
+          5.485
+        ]
+      },
+      {
+        "id": "pin-0",
+        "name": "PORT0 · 盘尾橡胶旋扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "explode": [
+          0,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "PORT0 · 盘尾橡胶旋扣",
+        "level": "observed",
+        "center": [
+          86.6995,
+          13.288,
+          -2.58375
+        ],
+        "size": [
+          6.009,
+          5.36,
+          6.8725
+        ]
+      },
+      {
+        "id": "m2-2",
+        "name": "PORT1 · M.2 M 键插座",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "PORT1 · M.2 M 键插座",
+        "level": "verified",
+        "center": [
+          167.31,
+          36.238,
+          -1.4325
+        ],
+        "size": [
+          8.14,
+          22.6,
+          5.485
+        ]
+      },
+      {
+        "id": "pin-1",
+        "name": "PORT1 · 盘尾橡胶旋扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "explode": [
+          0,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "PORT1 · 盘尾橡胶旋扣",
+        "level": "observed",
+        "center": [
+          86.6995,
+          36.238,
+          -2.58375
+        ],
+        "size": [
+          6.009,
+          5.36,
+          6.8725
+        ]
+      },
+      {
+        "id": "m2-3",
+        "name": "PORT2 · M.2 M 键插座",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "PORT2 · M.2 M 键插座",
+        "level": "verified",
+        "center": [
+          167.31,
+          59.188,
+          -1.4325
+        ],
+        "size": [
+          8.14,
+          22.6,
+          5.485
+        ]
+      },
+      {
+        "id": "pin-2",
+        "name": "PORT2 · 盘尾橡胶旋扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "explode": [
+          0,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "PORT2 · 盘尾橡胶旋扣",
+        "level": "observed",
+        "center": [
+          86.6995,
+          59.188,
+          -2.58375
+        ],
+        "size": [
+          6.009,
+          5.36,
+          6.8725
+        ]
+      },
+      {
+        "id": "m2-4",
+        "name": "PORT3 · M.2 M 键插座",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "PORT3 · M.2 M 键插座",
+        "level": "verified",
+        "center": [
+          167.31,
+          82.138,
+          -1.4325
+        ],
+        "size": [
+          8.14,
+          22.6,
+          5.485
+        ]
+      },
+      {
+        "id": "pin-3",
+        "name": "PORT3 · 盘尾橡胶旋扣",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "explode": [
+          0,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "PORT3 · 盘尾橡胶旋扣",
+        "level": "observed",
+        "center": [
+          86.6995,
+          82.138,
+          -2.58375
+        ],
+        "size": [
+          6.009,
+          5.36,
+          6.8725
+        ]
+      },
+      {
+        "id": "retimer",
+        "name": "Astera Labs PT5161L · 信号重定时",
+        "kind": "chip",
+        "grade": "verified",
+        "detail": "官方芯片规格 PT5161LRS，样品盖面刻 PT5161L。重新定时并恢复信号，四个端点由主机拆分通道。",
+        "description": "官方芯片规格 PT5161LRS，样品盖面刻 PT5161L。重新定时并恢复信号，四个端点由主机拆分通道。",
+        "explode": [
+          0,
+          0,
+          14
+        ],
+        "side": "front",
+        "label": "Astera Labs PT5161L · 信号重定时",
+        "level": "verified",
+        "center": [
+          62.595,
+          54.088,
+          -3.311
+        ],
+        "size": [
+          22.8,
+          8.9,
+          1.212
+        ]
+      },
+      {
+        "id": "retimer-array",
+        "name": "封装下方焊球",
+        "kind": "contact",
+        "grade": "inferred",
+        "detail": "参考同代 FC-CSP 与可见封装外形排布，内部焊球图和焊盘网络未经本板图纸验证。",
+        "description": "参考同代 FC-CSP 与可见封装外形排布，内部焊球图和焊盘网络未经本板图纸验证。",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "side": "front",
+        "label": "封装下方焊球",
+        "level": "inferred",
+        "center": [
+          62.58699,
+          54.088,
+          -4.058
+        ],
+        "size": [
+          21.04235,
+          7.93,
+          0.26576
+        ]
+      },
+      {
+        "id": "u6",
+        "name": "U6 · 新唐 M487SIDAE",
+        "kind": "chip",
+        "grade": "observed",
+        "detail": "背面近照可读 M487SIDAE。7 × 7 mm、0.4 mm 节距 LQFP64，定位点朝印字左下侧。具体固件和信号分配未查明。",
+        "description": "背面近照可读 M487SIDAE。7 × 7 mm、0.4 mm 节距 LQFP64，定位点朝印字左下侧。具体固件和信号分配未查明。",
+        "explode": [
+          0,
+          0,
+          -13
+        ],
+        "side": "back",
+        "label": "U6 · 新唐 M487SIDAE",
+        "level": "observed",
+        "center": [
+          145.695,
+          45.688,
+          -6.2945
+        ],
+        "size": [
+          8.836,
+          8.836,
+          1.205
+        ]
+      },
+      {
+        "id": "vrm",
+        "name": "电感、磁珠与稳压器",
+        "kind": "power",
+        "grade": "observed",
+        "detail": "挡片一端可见 1R0、4R7 与 1R1 标识和分组供电器件。电感高度和相数未取得实测值。",
+        "description": "挡片一端可见 1R0、4R7 与 1R1 标识和分组供电器件。电感高度和相数未取得实测值。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "电感、磁珠与稳压器",
+        "level": "observed",
+        "center": [
+          48.95,
+          47.228,
+          -1.9175
+        ],
+        "size": [
+          47.25,
+          80.42,
+          4.565
+        ]
+      },
+      {
+        "id": "logic",
+        "name": "前端管理及外围电路",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "side": "front",
+        "label": "前端管理及外围电路",
+        "level": "inferred",
+        "center": [
+          46.645,
+          56.188,
+          -3.325
+        ],
+        "size": [
+          60.2,
+          72.8,
+          1.75
+        ]
+      },
+      {
+        "id": "logic-back",
+        "name": "背面逻辑与稳压器件",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "explode": [
+          0,
+          0,
+          -7
+        ],
+        "side": "back",
+        "label": "背面逻辑与稳压器件",
+        "level": "inferred",
+        "center": [
+          102.695,
+          58.938,
+          -6.575
+        ],
+        "size": [
+          112.9,
+          65.1,
+          1.75
+        ]
+      },
+      {
+        "id": "smd",
+        "name": "正面贴片阻容",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "正面贴片阻容",
+        "level": "inferred",
+        "center": [
+          79.145,
+          53.088,
+          -3.95
+        ],
+        "size": [
+          121.9,
+          94.5,
+          0.5
+        ]
+      },
+      {
+        "id": "smd-back",
+        "name": "背面贴片阻容",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "label": "背面贴片阻容",
+        "level": "inferred",
+        "center": [
+          102.495,
+          50.588,
+          -5.95
+        ],
+        "size": [
+          124.6,
+          71.5,
+          0.5
+        ]
+      },
+      {
+        "id": "test",
+        "name": "卡尾孔列与测试焊盘",
+        "kind": "contact",
+        "grade": "observed",
+        "detail": "靠近 M.2 插座的三组小孔和基准点。焊盘定义未取得资料。",
+        "description": "靠近 M.2 插座的三组小孔和基准点。焊盘定义未取得资料。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "卡尾孔列与测试焊盘",
+        "level": "observed",
+        "center": [
+          173.455,
+          43.973,
+          -4.17
+        ],
+        "size": [
+          1.68001,
+          72.46,
+          0.06
+        ]
+      }
+    ],
+    "skill": {
+      "category": "aic",
+      "scopeNote": "R1604L 全高单槽。按 HighPoint 原厂图、StorageReview 四盘和盖内照片、PC Masters 同版芯片微距配准。主机必须支持目标插槽的 ×4/×4/×4/×4 拆分才能同时识别四盘。默认示范 2280 旋扣位置，短盘需手动移扣。小器件、走线、内层焊球、风机内部与旋向、导热垫压缩和紧固尺寸为推定。未验证具体平台固件或实机温度。",
+      "hide": [
+        "lock",
+        "base",
+        "posts",
+        "ssd-pad",
+        "chip-pad",
+        "fins",
+        "fan-pcb",
+        "fan-lock",
+        "loom",
+        "motor-base",
+        "driver",
+        "stator",
+        "bush",
+        "magnet",
+        "impeller",
+        "badge"
+      ],
+      "port": [
+        -1,
+        0,
+        0
+      ],
+      "focus": [
+        "retimer"
+      ],
+      "emitting": true,
+      "lighting": {
+        "zones": [
+          {
+            "id": "device"
+          }
+        ],
+        "basis": "observed",
+        "notes": "四个绿色指示窗用来说明状态灯位置。实际亮灯和闪烁由硬件控制。",
+        "sources": []
+      },
+      "explodeSpace": "world",
+      "packages": [
+        {
+          "id": "retimer",
+          "parts": [
+            "retimer"
+          ],
+          "label": "Astera Labs PT5161L",
+          "grade": "observed",
+          "relationship": "same-device",
+          "source": {
+            "title": "PC Masters · Rocket 1604L · Astera Labs PT5161L",
+            "url": "https://www.pcmasters.net/review/133715536-highpoint-rocket-1604l-test-pcie-5-0-aic-mit-56-gbps-speed-review.html",
+            "crop": [
+              767,
+              633,
+              1174,
+              607
+            ]
+          },
+          "lines": [
+            {
+              "text": "AsteraLabs",
+              "family": "Arial",
+              "weight": "500",
+              "rect": [
+                36,
+                14,
+                54,
+                22
+              ]
+            },
+            {
+              "text": "PT5161L",
+              "family": "Consolas",
+              "weight": "500",
+              "rect": [
+                36,
+                44,
+                41,
+                21
+              ]
+            }
+          ],
+          "installedLines": [],
+          "note": "金属顶盖可读 PT5161L，厂商订单后缀来自规格页。 仅复原可辨型号与厂标，样品批号不在模型上。底材按实拍材料类别去光重建，微纹为合成。",
+          "installedNote": "",
+          "sample": false,
+          "images": {
+            "ink": {
+              "url": "pkg:/plate-0.webp",
+              "width": 2300,
+              "height": 920,
+              "alpha": true
+            },
+            "proof": {
+              "url": "pkg:/plate-1.webp",
+              "width": 1120,
+              "height": 762,
+              "alpha": false
+            },
+            "side": {
+              "url": "pkg:/plate-2.webp",
+              "width": 1120,
+              "height": 762,
+              "alpha": false
+            }
+          }
+        },
+        {
+          "id": "u6",
+          "parts": [
+            "u6"
+          ],
+          "label": "Nuvoton M487SIDAE",
+          "grade": "observed",
+          "relationship": "same-device",
+          "source": {
+            "title": "PC Masters · Rocket 1604L · Nuvoton M487SIDAE",
+            "url": "https://www.pcmasters.net/review/133715536-highpoint-rocket-1604l-test-pcie-5-0-aic-mit-56-gbps-speed-review.html",
+            "crop": [
+              1120,
+              614,
+              337,
+              329
+            ]
+          },
+          "lines": [
+            {
+              "text": "M487SIDAE",
+              "family": "Consolas",
+              "weight": "600",
+              "rect": [
+                17,
+                34,
+                66,
+                12
+              ]
+            }
+          ],
+          "installedLines": [],
+          "note": "U6 的定位点在文字左下侧。 仅复原可辨型号与厂标，样品批号不在模型上。底材按实拍材料类别去光重建，微纹为合成。",
+          "installedNote": "",
+          "sample": false,
+          "images": {
+            "ink": {
+              "url": "pkg:/plate-3.webp",
+              "width": 2048,
+              "height": 2048,
+              "alpha": true
+            },
+            "proof": {
+              "url": "pkg:/plate-4.webp",
+              "width": 1120,
+              "height": 762,
+              "alpha": false
+            },
+            "side": {
+              "url": "pkg:/plate-5.webp",
+              "width": 1120,
+              "height": 762,
+              "alpha": false
+            }
+          }
+        },
+        {
+          "id": "logic",
+          "parts": [
+            "logic",
+            "logic-back",
+            "vrm",
+            "driver"
+          ],
+          "label": "外围器件与风扇驱动",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": "PC Masters · R1604L 板卡拆解",
+            "url": "https://www.pcmasters.net/review/133715536-highpoint-rocket-1604l-test-pcie-5-0-aic-mit-56-gbps-speed-review.html"
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "小芯片刻字无法逐行辨认，保留实物布局和近似封装。风扇电机内部为推定。",
+          "installedNote": "",
+          "sample": false,
+          "images": {}
+        }
+      ]
+    },
+    "spin": [
+      "impeller",
+      "magnet",
+      "badge"
+    ],
+    "shafts": {
+      "impeller": [
+        54.794999999999995,
+        48.838
+      ],
+      "magnet": [
+        54.794999999999995,
+        48.838
+      ],
+      "badge": [
+        54.794999999999995,
+        48.838
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "magnet",
+          "badge"
+        ],
+        "center": [
+          -34.5615,
+          12.802,
+          7.45
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 680,
+        "sign": -1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "highpoint-rocket-1604l",
+    "sku": "R1604L",
+    "category": "aic",
+    "rev": "1.0.0",
+    "hash": "v-12c1f0c225e94b",
+    "areas": [
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "Valencia · 双面蓝色基板",
+        "name": "Valencia · 双面蓝色基板",
+        "subtitle": "Valencia · 双面蓝色基板",
+        "title": "Valencia · 双面蓝色基板",
+        "description": "卡边、尾钩与异形边界按官方裸板配准。三种盘长共 12 个通孔，散热器与挡片各自锁紧。内层布线未公开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "plated",
+        "part": "plated",
+        "label": "镀通孔与接地环",
+        "name": "镀通孔与接地环",
+        "subtitle": "镀通孔与接地环",
+        "title": "镀通孔与接地环",
+        "description": "对照裸板通孔、背面接地环和小排针脚。开孔内壁有独立铜层。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "card-edge",
+        "part": "card-edge",
+        "label": "PCIe 5.0 ×16 · 双面 164 触点",
+        "name": "PCIe 5.0 ×16 · 双面 164 触点",
+        "subtitle": "PCIe 5.0 ×16 · 双面 164 触点",
+        "title": "PCIe 5.0 ×16 · 双面 164 触点",
+        "description": "上行标准卡边。每面 11 + 71 枚镀金触片。满四盘前在目标槽开启 ×4/×4/×4/×4，四个端点各保留独立链路。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "bracket",
+        "part": "bracket",
+        "label": "全高挡片 · 蓝色蜂窝板",
+        "name": "全高挡片 · 蓝色蜂窝板",
+        "subtitle": "全高挡片 · 蓝色蜂窝板",
+        "title": "全高挡片 · 蓝色蜂窝板",
+        "description": "冲压全高单槽挡片带固定折耳、下插舌和两处 PCB 安装耳。蜂窝冲孔配合横向鳍片换气，灯窗、管理口分别贯通。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "lock",
+        "part": "lock",
+        "label": "背面五颗散热盖螺钉",
+        "name": "背面五颗散热盖螺钉",
+        "subtitle": "背面五颗散热盖螺钉",
+        "title": "背面五颗散热盖螺钉",
+        "description": "QIG 第 5 页。从背面卸下全部五钉，再从卡尾侧抬起散热总成。复装先对准挡片侧，再放下卡尾并锁紧。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "base",
+        "part": "base",
+        "label": "带风扇沉台的铝制散热底板",
+        "name": "带风扇沉台的铝制散热底板",
+        "subtitle": "带风扇沉台的铝制散热底板",
+        "title": "带风扇沉台的铝制散热底板",
+        "description": "内侧保留五个螺柱与风扇供电触点区。靠左的底板开槽避让灯座和两枚挡片固定螺钉，右侧覆盖四盘。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cooler"
+      },
+      {
+        "id": "posts",
+        "part": "posts",
+        "label": "五组内螺柱",
+        "name": "五组内螺柱",
+        "subtitle": "五组内螺柱",
+        "title": "五组内螺柱",
+        "description": "与散热板相连的五组支柱，内孔对准背面紧固件，具体牙型未核实。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "ssd-pad",
+        "part": "ssd-pad",
+        "label": "四盘共用导热垫",
+        "name": "四盘共用导热垫",
+        "subtitle": "四盘共用导热垫",
+        "title": "四盘共用导热垫",
+        "description": "盖内约 70 × 90 mm 公用垫对齐盘面。蓝色保护膜按装机状态移除。板底选配垫按 SSD 厚度选择，本模型不默认装入。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "chip-pad",
+        "part": "chip-pad",
+        "label": "重定时器导热台与垫片",
+        "name": "重定时器导热台与垫片",
+        "subtitle": "重定时器导热台与垫片",
+        "title": "重定时器导热台与垫片",
+        "description": "背面局部台阶将重定时器热量传入风扇底座。垫片压缩量和凸台内形按可见空隙推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "fins",
+        "part": "fins",
+        "label": "黑色阳极氧化铝鳍片",
+        "name": "黑色阳极氧化铝鳍片",
+        "subtitle": "黑色阳极氧化铝鳍片",
+        "title": "黑色阳极氧化铝鳍片",
+        "description": "横向长鳍连续通至卡尾；扇孔沿圆弧分段，近挡片端保留避让窗口。进风从正面进入并沿长鳍向两端分流，流量分配未测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cooler"
+      },
+      {
+        "id": "fan-port",
+        "part": "fan-port",
+        "label": "J6 · 板端四个弹簧触点",
+        "name": "J6 · 板端四个弹簧触点",
+        "subtitle": "J6 · 板端四个弹簧触点",
+        "title": "J6 · 板端四个弹簧触点",
+        "description": "闭盖时与盖内小板接触。拆下散热器后主板侧仍留有四个接点，无需另拔外接风扇电线。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-pcb",
+        "part": "fan-pcb",
+        "label": "四触点风扇转接小板",
+        "name": "四触点风扇转接小板",
+        "subtitle": "四触点风扇转接小板",
+        "title": "四触点风扇转接小板",
+        "description": "小板随散热盖离开。四线接入转子下方的驱动板，触点与弹簧针轴向配合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-lock",
+        "part": "fan-lock",
+        "label": "小板固定螺钉",
+        "name": "小板固定螺钉",
+        "subtitle": "小板固定螺钉",
+        "title": "小板固定螺钉",
+        "description": "从底板内侧压住小板，螺钉长度未核实。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "loom",
+        "part": "loom",
+        "label": "风扇内置四色线束",
+        "name": "风扇内置四色线束",
+        "subtitle": "风扇内置四色线束",
+        "title": "风扇内置四色线束",
+        "description": "依据盖内近照按黑、红、黄、蓝独立曲线布线，压在底板背面的小板与驱动电机之间。隐蔽走向为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "motor-base",
+        "part": "motor-base",
+        "label": "风扇支座和三点固定",
+        "name": "风扇支座和三点固定",
+        "subtitle": "风扇支座和三点固定",
+        "title": "风扇支座和三点固定",
+        "description": "转子下方与散热底座对齐的薄型支架，三处螺钉位置参考正面图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "driver",
+        "part": "driver",
+        "label": "风扇驱动板与检测器",
+        "name": "风扇驱动板与检测器",
+        "subtitle": "风扇驱动板与检测器",
+        "title": "风扇驱动板与检测器",
+        "description": "轮毂遮挡内部。按薄型直流无刷电机示意环形驱动板、驱动 IC、霍尔元件与供电焊盘。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "stator",
+        "part": "stator",
+        "label": "四组叠片和漆包铜绕组",
+        "name": "四组叠片和漆包铜绕组",
+        "subtitle": "四组叠片和漆包铜绕组",
+        "title": "四组叠片和漆包铜绕组",
+        "description": "按内部净高安排四组线圈与硅钢叠片。磁极、绕组、控制方式和轴承均属结构推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "bush",
+        "part": "bush",
+        "label": "轴套、密封圈与止动件",
+        "name": "轴套、密封圈与止动件",
+        "subtitle": "轴套、密封圈与止动件",
+        "title": "轴套、密封圈与止动件",
+        "description": "无本版拆开轴承的实拍。根据轮毂空间布置套筒和止动环，供辨识支承关系。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "magnet",
+        "part": "magnet",
+        "label": "随轴磁环与钢壳",
+        "name": "随轴磁环与钢壳",
+        "subtitle": "随轴磁环与钢壳",
+        "title": "随轴磁环与钢壳",
+        "description": "钢碗和永磁环在定子外侧转动，与叶轮同轴。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "十一叶薄型轴流风扇",
+        "name": "十一叶薄型轴流风扇",
+        "subtitle": "十一叶薄型轴流风扇",
+        "title": "十一叶薄型轴流风扇",
+        "description": "按同版正视图量取十一叶、根部弦长和弯掠方向。正面进气，俯看顺时针低速演示，实际转速及旋向未测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "badge",
+        "part": "badge",
+        "label": "HPT · 轮毂印记",
+        "name": "HPT · 轮毂印记",
+        "subtitle": "HPT · 轮毂印记",
+        "title": "HPT · 轮毂印记",
+        "description": "转子正面圆形贴与 HPT 字标。沿高分辨率原厂图形轮廓重绘，随轴一起转动。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "silk",
+        "part": "silk",
+        "label": "正面白油 · PORT0 至 PORT3",
+        "name": "正面白油 · PORT0 至 PORT3",
+        "subtitle": "正面白油 · PORT0 至 PORT3",
+        "title": "正面白油 · PORT0 至 PORT3",
+        "description": "HPT、Valencia 与端口位置按官方照片重绘，过小或不可辨的字符留白。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "print"
+      },
+      {
+        "id": "silk-back",
+        "part": "silk-back",
+        "label": "背面白油与器件边界",
+        "name": "背面白油与器件边界",
+        "subtitle": "背面白油与器件边界",
+        "title": "背面白油与器件边界",
+        "description": "U6 周围可读位号及背面厂标按同版照片重绘。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "print"
+      },
+      {
+        "id": "tag",
+        "part": "tag",
+        "label": "板背识别标签和质检贴",
+        "name": "板背识别标签和质检贴",
+        "subtitle": "板背识别标签和质检贴",
+        "title": "板背识别标签和质检贴",
+        "description": "保留标签位置与可辨型号，略去样品条码、流水号和批号。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "feet",
+        "part": "feet",
+        "label": "两颗挡片螺钉",
+        "name": "两颗挡片螺钉",
+        "subtitle": "两颗挡片螺钉",
+        "title": "两颗挡片螺钉",
+        "description": "经 PCB 正面旋入折耳。挡片维护独立于背面五颗散热盖螺钉。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "oob",
+        "part": "oob",
+        "label": "USB-C · 带外管理口",
+        "name": "USB-C · 带外管理口",
+        "subtitle": "USB-C · 带外管理口",
+        "title": "USB-C · 带外管理口",
+        "description": "通过挡片访问板卡管理接口。沿用库中 USB-C 的金属口、舌片和双面触点，按卧式安装补焊尾。支持的管理功能以 HighPoint 工具和固件为准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "status",
+        "part": "status",
+        "label": "SSD0–SSD3 · 四灯指示座",
+        "name": "SSD0–SSD3 · 四灯指示座",
+        "subtitle": "SSD0–SSD3 · 四灯指示座",
+        "title": "SSD0–SSD3 · 四灯指示座",
+        "description": "四枚灯窗分两列，依据原厂示意显示绿色。效果用于检查灯窗位置，未模拟真实盘活动、告警或灯序。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "led-0",
+        "part": "led-0",
+        "label": "指示灯窗 1",
+        "name": "指示灯窗 1",
+        "subtitle": "指示灯窗 1",
+        "title": "指示灯窗 1",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "led-1",
+        "part": "led-1",
+        "label": "指示灯窗 2",
+        "name": "指示灯窗 2",
+        "subtitle": "指示灯窗 2",
+        "title": "指示灯窗 2",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "led-2",
+        "part": "led-2",
+        "label": "指示灯窗 3",
+        "name": "指示灯窗 3",
+        "subtitle": "指示灯窗 3",
+        "title": "指示灯窗 3",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "led-3",
+        "part": "led-3",
+        "label": "指示灯窗 4",
+        "name": "指示灯窗 4",
+        "subtitle": "指示灯窗 4",
+        "title": "指示灯窗 4",
+        "description": "灯体对准对应蜂窝开孔，透镜与发光芯片分开建模。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "led"
+      },
+      {
+        "id": "routes",
+        "part": "routes",
+        "label": "通道扇出与局部过孔",
+        "name": "通道扇出与局部过孔",
+        "subtitle": "通道扇出与局部过孔",
+        "title": "通道扇出与局部过孔",
+        "description": "PT5161L 的两侧走线方向可见。这里仅示意阻焊下的局部线束，通道顺序、换层和阻抗未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "m2-1",
+        "part": "m2-1",
+        "label": "PORT0 · M.2 M 键插座",
+        "name": "PORT0 · M.2 M 键插座",
+        "subtitle": "PORT0 · M.2 M 键插座",
+        "title": "PORT0 · M.2 M 键插座",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "pin-0",
+        "part": "pin-0",
+        "label": "PORT0 · 盘尾橡胶旋扣",
+        "name": "PORT0 · 盘尾橡胶旋扣",
+        "subtitle": "PORT0 · 盘尾橡胶旋扣",
+        "title": "PORT0 · 盘尾橡胶旋扣",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "m2-2",
+        "part": "m2-2",
+        "label": "PORT1 · M.2 M 键插座",
+        "name": "PORT1 · M.2 M 键插座",
+        "subtitle": "PORT1 · M.2 M 键插座",
+        "title": "PORT1 · M.2 M 键插座",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "pin-1",
+        "part": "pin-1",
+        "label": "PORT1 · 盘尾橡胶旋扣",
+        "name": "PORT1 · 盘尾橡胶旋扣",
+        "subtitle": "PORT1 · 盘尾橡胶旋扣",
+        "title": "PORT1 · 盘尾橡胶旋扣",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "m2-3",
+        "part": "m2-3",
+        "label": "PORT2 · M.2 M 键插座",
+        "name": "PORT2 · M.2 M 键插座",
+        "subtitle": "PORT2 · M.2 M 键插座",
+        "title": "PORT2 · M.2 M 键插座",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "pin-2",
+        "part": "pin-2",
+        "label": "PORT2 · 盘尾橡胶旋扣",
+        "name": "PORT2 · 盘尾橡胶旋扣",
+        "subtitle": "PORT2 · 盘尾橡胶旋扣",
+        "title": "PORT2 · 盘尾橡胶旋扣",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "m2-4",
+        "part": "m2-4",
+        "label": "PORT3 · M.2 M 键插座",
+        "name": "PORT3 · M.2 M 键插座",
+        "subtitle": "PORT3 · M.2 M 键插座",
+        "title": "PORT3 · M.2 M 键插座",
+        "description": "由上向下编号。卡尾侧插座的开口朝挡片，SSD 金手指向卡尾插入。支持 PCIe 2242、2260、2280，每口最高 Gen5 ×4。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "pin-3",
+        "part": "pin-3",
+        "label": "PORT3 · 盘尾橡胶旋扣",
+        "name": "PORT3 · 盘尾橡胶旋扣",
+        "subtitle": "PORT3 · 盘尾橡胶旋扣",
+        "title": "PORT3 · 盘尾橡胶旋扣",
+        "description": "置于 2280 孔位。插盘前转向外侧，压下盘尾后朝插座拧回。短盘需把旋扣移至对应孔位，模型固定示范 80 mm 档。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "retimer",
+        "part": "retimer",
+        "label": "Astera Labs PT5161L · 信号重定时",
+        "name": "Astera Labs PT5161L · 信号重定时",
+        "subtitle": "Astera Labs PT5161L · 信号重定时",
+        "title": "Astera Labs PT5161L · 信号重定时",
+        "description": "官方芯片规格 PT5161LRS，样品盖面刻 PT5161L。重新定时并恢复信号，四个端点由主机拆分通道。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "retimer-array",
+        "part": "retimer-array",
+        "label": "封装下方焊球",
+        "name": "封装下方焊球",
+        "subtitle": "封装下方焊球",
+        "title": "封装下方焊球",
+        "description": "参考同代 FC-CSP 与可见封装外形排布，内部焊球图和焊盘网络未经本板图纸验证。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "u6",
+        "part": "u6",
+        "label": "U6 · 新唐 M487SIDAE",
+        "name": "U6 · 新唐 M487SIDAE",
+        "subtitle": "U6 · 新唐 M487SIDAE",
+        "title": "U6 · 新唐 M487SIDAE",
+        "description": "背面近照可读 M487SIDAE。7 × 7 mm、0.4 mm 节距 LQFP64，定位点朝印字左下侧。具体固件和信号分配未查明。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "chip"
+      },
+      {
+        "id": "vrm",
+        "part": "vrm",
+        "label": "电感、磁珠与稳压器",
+        "name": "电感、磁珠与稳压器",
+        "subtitle": "电感、磁珠与稳压器",
+        "title": "电感、磁珠与稳压器",
+        "description": "挡片一端可见 1R0、4R7 与 1R1 标识和分组供电器件。电感高度和相数未取得实测值。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "logic",
+        "part": "logic",
+        "label": "前端管理及外围电路",
+        "name": "前端管理及外围电路",
+        "subtitle": "前端管理及外围电路",
+        "title": "前端管理及外围电路",
+        "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "logic-back",
+        "part": "logic-back",
+        "label": "背面逻辑与稳压器件",
+        "name": "背面逻辑与稳压器件",
+        "subtitle": "背面逻辑与稳压器件",
+        "title": "背面逻辑与稳压器件",
+        "description": "依据同版裸板与背面器件群分布，复用相近的 QFN、SOIC 与晶体管封装。局部封装及位号不清，省略批号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "chip"
+      },
+      {
+        "id": "smd",
+        "part": "smd",
+        "label": "正面贴片阻容",
+        "name": "正面贴片阻容",
+        "subtitle": "正面贴片阻容",
+        "title": "正面贴片阻容",
+        "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "smd-back",
+        "part": "smd-back",
+        "label": "背面贴片阻容",
+        "name": "背面贴片阻容",
+        "subtitle": "背面贴片阻容",
+        "title": "背面贴片阻容",
+        "description": "按照片可见阵列与器件疏密分区，排布 0402 电阻、电容及焊端。未逐点验证。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "test",
+        "part": "test",
+        "label": "卡尾孔列与测试焊盘",
+        "name": "卡尾孔列与测试焊盘",
+        "subtitle": "卡尾孔列与测试焊盘",
+        "title": "卡尾孔列与测试焊盘",
+        "description": "靠近 M.2 插座的三组小孔和基准点。焊盘定义未取得资料。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "contact"
+      }
+    ],
+    "scope": "R1604L 全高单槽。按 HighPoint 原厂图、StorageReview 四盘和盖内照片、PC Masters 同版芯片微距配准。主机必须支持目标插槽的 ×4/×4/×4/×4 拆分才能同时识别四盘。默认示范 2280 旋扣位置，短盘需手动移扣。小器件、走线、内层焊球、风机内部与旋向、导热垫压缩和紧固尺寸为推定。未验证具体平台固件或实机温度。",
+    "width": 178.713,
+    "height": 123.28,
+    "depth": 21.53,
+    "missing": [],
+    "dies": []
+  }
+}

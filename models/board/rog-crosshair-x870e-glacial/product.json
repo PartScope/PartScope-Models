@@ -1,0 +1,3209 @@
+{
+  "id": "rog-crosshair-x870e-glacial",
+  "type": 0,
+  "sku": "ROG CROSSHAIR X870E GLACIAL",
+  "name": "ROG CROSSHAIR X870E GLACIAL",
+  "brand": "ASUS",
+  "cn": "华硕",
+  "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/spec/",
+  "chip": "X870E",
+  "socket": "AM5",
+  "tags": [
+    "X870E",
+    "AM5",
+    "E-ATX",
+    "DDR5",
+    "Wi-Fi 7"
+  ],
+  "specs": [
+    [
+      "平台与尺寸",
+      [
+        [
+          "处理器",
+          "Ryzen 9000 / 8000 / 7000",
+          9
+        ],
+        [
+          "插座",
+          "AM5 · 1718 触点",
+          9
+        ],
+        [
+          "芯片组",
+          "AMD X870E · 两枚 PROM21",
+          143
+        ],
+        [
+          "板型",
+          "E-ATX · 277 × 305 mm",
+          7
+        ],
+        [
+          "固定孔",
+          "机箱九孔，扣具 54 × 90 mm",
+          4
+        ],
+        [
+          "内存",
+          "4 × DDR5 · 256 GB · EXPO",
+          1
+        ]
+      ]
+    ],
+    [
+      "扩展与存储",
+      [
+        [
+          "主长槽",
+          "第三挡 · 最高 Gen5 ×16",
+          22
+        ],
+        [
+          "副长槽",
+          "第七挡 · CPU ×8 或 PCH ×4",
+          24
+        ],
+        [
+          "M.2",
+          "板上 3、立卡 2、转接卡 2",
+          0
+        ],
+        [
+          "M.2_1",
+          "独立 Gen5 ×4 · 2242 / 2260 / 2280 / 22110",
+          69
+        ],
+        [
+          "M.2_2",
+          "与 USB4 共享 Gen5 ×4 · 2242 / 2260 / 2280",
+          73
+        ],
+        [
+          "M.2_3",
+          "Gen4 ×4 · 2242 / 2260 / 2280",
+          77
+        ],
+        [
+          "DIMM.2_1",
+          "Gen4 ×4 · 2230 / 2242 / 2260 / 2280 / 22110",
+          83
+        ],
+        [
+          "DIMM.2_2",
+          "Gen4 ×2 · 2230 / 2242 / 2260 / 2280 / 22110",
+          87
+        ],
+        [
+          "Hyper M.2_1",
+          "Gen5 ×4 · 2230 / 2242 / 2260 / 2280 / 22110",
+          93
+        ],
+        [
+          "Hyper M.2_2",
+          "Gen5 ×4 · 2230 / 2242 / 2260 / 2280 / 22110",
+          96
+        ],
+        [
+          "SATA",
+          "四个 6 Gb/s · 两个为 ASM1162 桥接",
+          2
+        ]
+      ]
+    ],
+    [
+      "后窗与板内 I/O",
+      [
+        [
+          "后窗",
+          "8 个 Type-A、6 个 Type-C",
+          131
+        ],
+        [
+          "USB4",
+          "双 Type-C · ASM4242 · 40 Gb/s",
+          149
+        ],
+        [
+          "图像输出",
+          "两路 USB4 需处理器图像信号",
+          110
+        ],
+        [
+          "有线网络",
+          "双 RTL8127 · 10 GbE",
+          150
+        ],
+        [
+          "无线网络",
+          "Wi-Fi 7 · BT 5.4",
+          125
+        ],
+        [
+          "音频",
+          "ALC4082 · 两个模拟口及光纤",
+          155
+        ],
+        [
+          "DAC",
+          "ESS ES9219",
+          156
+        ],
+        [
+          "前置 Type-C",
+          "双 20 Gb/s · C6 最高 60 W",
+          39
+        ],
+        [
+          "前置 USB",
+          "四个 5 Gb/s、六个 USB 2.0",
+          6
+        ]
+      ]
+    ],
+    [
+      "供电与调校",
+      [
+        [
+          "主供电",
+          "24 针 ATX",
+          28
+        ],
+        [
+          "处理器供电",
+          "2 × 8 针 EPS",
+          26
+        ],
+        [
+          "辅助供电",
+          "前置快充八针",
+          29
+        ],
+        [
+          "供电级",
+          "上 12、左 14、下 2",
+          133
+        ],
+        [
+          "风扇及泵",
+          "8 × 4 针",
+          32
+        ],
+        [
+          "灯光",
+          "4 × 5 V ARGB",
+          54
+        ],
+        [
+          "诊断",
+          "Q-Code 与 Q-LED",
+          61
+        ],
+        [
+          "测量",
+          "ProbeIt 测点",
+          63
+        ],
+        [
+          "副屏",
+          "5 英寸",
+          183
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "七个 M.2 盘位",
+      "七个 M.2 盘位",
+      "3 个板载盘位。Q-DIMM.2 在内存外侧再加两面各一盘，Hyper 在第二长槽加两盘。七盘状态用 7000 / 9000 处理器并把副槽拆为 ×4 + ×4。可用的盘位与通道会随附件和 CPU 改变。"
+    ],
+    [
+      "DDR5 · 四槽双通道",
+      "DDR5 · 四槽双通道",
+      "A1 / A2 和 B1 / B2 各为一通道。单条优先 A2，双条优先 A2 / B2，合计最多 256 GB。图中菊花链与 T 型是比较示意，未获本板内层布线图。"
+    ],
+    [
+      "SATA · 四个底边接口",
+      "SATA · 四个底边接口",
+      "SATA6G_1、2 为第二颗 PROM21 原生端口。E1、E2 经 ASM1162 的 Gen3 ×1 共享上行，不参与主板 RAID。"
+    ],
+    [
+      "PCIe · 两个长槽",
+      "PCIe · 两个长槽",
+      "第 3 挡为第一长槽，第 7 挡为第二长槽。CPU 通道给第一槽 ×16 时，第二槽仍能经芯片组工作在 Gen3 ×4。若把处理器 16 条拆为两组，两个长槽各获 ×8。"
+    ],
+    [
+      "机箱固定孔 · 9 处",
+      "机箱固定孔 · 9 处",
+      "277 × 305 mm E-ATX。机箱螺柱九处，AM5 扣条 54 × 90 mm 四孔。"
+    ],
+    [
+      "后窗 · 板内一侧",
+      "后窗 · 板内一侧",
+      "移开左侧供电装甲和屏蔽罩，露出 ASM4242、两枚 RTL8127 和无线模块。"
+    ],
+    [
+      "USB · 后置十四口与前置十二口",
+      "USB · 后置十四口与前置十二口",
+      "后置 8A + 6C，含两路 USB4。前置两个 Type-E、两个 19 针和三组 USB 2.0。框图 USB_1213 与第 19 页 USB_1617 标号不一致，此处采用板面编号，分支对应待核。"
+    ],
+    [
+      "ROG CROSSHAIR X870E GLACIAL · 277 × 305 mm",
+      "ROG CROSSHAIR X870E GLACIAL · 277 × 305 mm",
+      "E-ATX，八层 PCB，白色双面阻焊。按同版背板刻字取 1.60 mm。正面 I/O 在左，板面朝 +Z，右缘有侧插接头。"
+    ],
+    [
+      "九个固定孔及双面接地扇片",
+      "九个固定孔及双面接地扇片",
+      "九处机箱固定孔与两面分瓣接地焊盘。参照 第 61 页与卸甲实照，机箱孔位采用 ATX 公称中心距。孔径按支柱估计，不作为钻孔图。"
+    ],
+    [
+      "AM5 · LGA1718 处理器座",
+      "AM5 · LGA1718 处理器座",
+      "采用工坊 AM5 双区触点集合，1718 枚独立斜簧，每枚均有肩部、悬臂和回折接触峰。空座中央保留分界，去耦电容在背板开窗内。支持 Ryzen 7000、8000 和 9000 系列，具体型号按 CPU 支持表。"
+    ],
+    [
+      "AM5 加载框与压杆",
+      "AM5 加载框与压杆",
+      "亮银加载片留中央窗口及两侧压肩，顶边双铰链、底边凸轮和右侧弹性压杆。压片按同款照片拟合，四颗内螺丝间距取 43 × 60 mm。"
+    ],
+    [
+      "AM5 原装上扣条",
+      "AM5 原装上扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装上扣条 · 两颗十字螺丝",
+      "原装上扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 原装下扣条",
+      "AM5 原装下扣条",
+      "原厂卡钩式散热器支座。横向两螺柱间距 54 mm，两排相距 90 mm。使用替换式冷头扣件时先拆本件及对应螺丝，保留 AM5 承力背板。"
+    ],
+    [
+      "原装下扣条 · 两颗十字螺丝",
+      "原装下扣条 · 两颗十字螺丝",
+      "随扣条一起取出。外露法兰和十字槽按实物，杆长与牙形没有原厂公差，不能由图中尺寸选购螺丝。"
+    ],
+    [
+      "AM5 白色防尘盖",
+      "AM5 白色防尘盖",
+      "按 Hardwareluxx 供电照片白色保护盖和同色压印重建，压框保持闭合。只重绘可辨识图案。"
+    ],
+    [
+      "AM5 承力背板与绝缘片",
+      "AM5 承力背板与绝缘片",
+      "外侧四个冷头螺柱按 54 × 90 mm 排列，拆下正面的扣条与螺丝后贯通。内侧四个六角固定点留在背板上。螺纹按 UNC 6-32 的大径配合空间示意，孔深和绝缘层厚度由照片估算。"
+    ],
+    [
+      "背窗去耦电容矩阵",
+      "背窗去耦电容矩阵",
+      "钢制背板的圆角中央窗口内放置多列贴片电容。由原片确认分布方向，未标注未经测量的容量。"
+    ],
+    [
+      "DDR5_A1 · DDR5 单侧活动卡扣",
+      "DDR5_A1 · DDR5 单侧活动卡扣",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB。A2 为单条首选，双条用 A2 和 B2。右侧并排四槽，上端可动卡扣与下端定位肩依照片，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_A2 · DDR5 单侧活动卡扣",
+      "DDR5_A2 · DDR5 单侧活动卡扣",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB。A2 为单条首选，双条用 A2 和 B2。右侧并排四槽，上端可动卡扣与下端定位肩依照片，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_B1 · DDR5 单侧活动卡扣",
+      "DDR5_B1 · DDR5 单侧活动卡扣",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB。A2 为单条首选，双条用 A2 和 B2。右侧并排四槽，上端可动卡扣与下端定位肩依照片，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "DDR5_B2 · DDR5 单侧活动卡扣",
+      "DDR5_B2 · DDR5 单侧活动卡扣",
+      "每槽 288 触点，支持单条 64 GB、四条总计 256 GB。A2 为单条首选，双条用 A2 和 B2。右侧并排四槽，上端可动卡扣与下端定位肩依照片，槽底和触片按公共配合件，外唇高度参照实际内存模块净空拟合。"
+    ],
+    [
+      "PCIEX16(G5)_1 · 第三挡主槽",
+      "PCIEX16(G5)_1 · 第三挡主槽",
+      "Ryzen 7000 / 9000 单卡最高 Gen5 ×16，CPU 双槽分拆时为 ×8。8000 系列依型号为 Gen4 ×8 或 ×4。"
+    ],
+    [
+      "PCIe 快拆尾扣与枢轴",
+      "PCIe 快拆尾扣与枢轴",
+      "双侧尾闸围住显卡锁舌，中央留空。联动右侧双向拨杆，内部路径按推定。内部复位弹簧结构为推断。"
+    ],
+    [
+      "PCIEX16(G5)_2 · 第七挡副槽",
+      "PCIEX16(G5)_2 · 第七挡副槽",
+      "可选 X870E 下行 Gen3 ×4，或使用桌面 7000 / 9000 的 CPU Gen5 ×8。Hyper 双盘模式还需拆分为 ×4 + ×4。"
+    ],
+    [
+      "PCIe 快拆尾扣与枢轴",
+      "PCIe 快拆尾扣与枢轴",
+      "双侧尾闸围住显卡锁舌，中央留空。联动右侧双向拨杆，内部路径按推定。内部复位弹簧结构为推断。"
+    ],
+    [
+      "CPU_12V_1 · 八针 ProCool II",
+      "CPU_12V_1 · 八针 ProCool II",
+      "手册第 28 页。两组 8 针 +12 V，至少接入一组。4.2 mm 节距公件按上边方向翻转，外加金属强化壁。供电线须用 CPU EPS。"
+    ],
+    [
+      "CPU_12V_2 · 八针 ProCool II",
+      "CPU_12V_2 · 八针 ProCool II",
+      "手册第 28 页。两组 8 针 +12 V，至少接入一组。4.2 mm 节距公件按上边方向翻转，外加金属强化壁。供电线须用 CPU EPS。"
+    ],
+    [
+      "ATX_PWR · 24 针主供电",
+      "ATX_PWR · 24 针主供电",
+      "右缘平行板面，侧向拔插，2 × 12 实心针。4.2 mm 节距，方腔与削角腔防错，卡扣朝板边。背面保留通孔焊脚。"
+    ],
+    [
+      "PCIE_8PIN_PWR · 8 针辅助供电",
+      "PCIE_8PIN_PWR · 8 针辅助供电",
+      "使用 PCIe 八针线。向前置 USB-C 提供最高 60 W 快充所需辅助电源，未连接时前置供电最高 27 W。"
+    ],
+    [
+      "CHA_FAN1 · PWM",
+      "CHA_FAN1 · PWM",
+      "垂直板面插入。12 W，12 V。独立 Q-Fan 控制。"
+    ],
+    [
+      "CPU_OPT · PWM",
+      "CPU_OPT · PWM",
+      "垂直板面插入。12 W，12 V。CPU 双口同属控制组 A。"
+    ],
+    [
+      "CPU_FAN · PWM",
+      "CPU_FAN · PWM",
+      "垂直板面插入。12 W，12 V。CPU 双口同属控制组 A。"
+    ],
+    [
+      "W_PUMP+1 · PWM",
+      "W_PUMP+1 · PWM",
+      "从右侧插入。36 W，12 V。水泵默认全速。"
+    ],
+    [
+      "CHA_FAN2 · PWM",
+      "CHA_FAN2 · PWM",
+      "从右侧插入。12 W，12 V。独立 Q-Fan 控制。"
+    ],
+    [
+      "RAD_FAN1 · PWM",
+      "RAD_FAN1 · PWM",
+      "从右侧插入。12 W，12 V。两口同属控制组 B。"
+    ],
+    [
+      "W_PUMP+2 · PWM",
+      "W_PUMP+2 · PWM",
+      "垂直板面插入。36 W，12 V。水泵默认全速。"
+    ],
+    [
+      "RAD_FAN2 · PWM",
+      "RAD_FAN2 · PWM",
+      "垂直板面插入。12 W，12 V。两口同属控制组 B。"
+    ],
+    [
+      "AIO Q-Connector · 弹簧触点",
+      "AIO Q-Connector · 弹簧触点",
+      "适配兼容冷头，整合散热器风扇、水泵、灯光与 USB。按正视照 9 + 2 接点制作。手册列 2 A、24 W。"
+    ],
+    [
+      "U20G_C6 · 前置 Type-E",
+      "U20G_C6 · 前置 Type-E",
+      "USB 20 Gb/s。PD 辅助八针接入时最高 60 W，否则最高 27 W。"
+    ],
+    [
+      "前置 USB 5 Gb/s · E12",
+      "前置 USB 5 Gb/s · E12",
+      "双排 19 针向右侧插拔。通过板载 Hub 扩展两口 USB 5 Gb/s。"
+    ],
+    [
+      "U20G_C18 · 前置 Type-E",
+      "U20G_C18 · 前置 Type-E",
+      "第二个独立 USB 20 Gb/s 前置接头，不带 60 W PD。"
+    ],
+    [
+      "前置 USB 5 Gb/s · E34",
+      "前置 USB 5 Gb/s · E34",
+      "双排 19 针向右侧插拔。通过板载 Hub 扩展两口 USB 5 Gb/s。"
+    ],
+    [
+      "SATA6G_1 · SATA 6 Gb/s",
+      "SATA6G_1 · SATA 6 Gb/s",
+      "底边朝下接线。由 PROM21_2 提供原生 SATA。"
+    ],
+    [
+      "SATA6G_2 · SATA 6 Gb/s",
+      "SATA6G_2 · SATA 6 Gb/s",
+      "底边朝下接线。由 PROM21_2 提供原生 SATA。"
+    ],
+    [
+      "SATA6G_E2 · SATA 6 Gb/s",
+      "SATA6G_E2 · SATA 6 Gb/s",
+      "底边朝下接线。经独立 ASM1162 桥接，不支持 RAIDXpert2 阵列。"
+    ],
+    [
+      "SATA6G_E1 · SATA 6 Gb/s",
+      "SATA6G_E1 · SATA 6 Gb/s",
+      "底边朝下接线。经独立 ASM1162 桥接，不支持 RAIDXpert2 阵列。"
+    ],
+    [
+      "USB_2829 · 10-1 针",
+      "USB_2829 · 10-1 针",
+      "扩展 28 和 29 号 USB 2.0。底边平行插拔。"
+    ],
+    [
+      "USB_1617 · 10-1 针",
+      "USB_1617 · 10-1 针",
+      "扩展 16 和 17 号 USB 2.0。底边平行插拔。"
+    ],
+    [
+      "USB_1415 · 10-1 针",
+      "USB_1415 · 10-1 针",
+      "扩展 14 和 15 号 USB 2.0。底边平行插拔。"
+    ],
+    [
+      "F_AUDIO · 10-1 针",
+      "F_AUDIO · 10-1 针",
+      "接机箱耳机与麦克风。底边平行插拔。"
+    ],
+    [
+      "F_PANEL · 10-1 针",
+      "F_PANEL · 10-1 针",
+      "开机、重启、PLED 与 HDD LED。朝机箱走线侧拔插。"
+    ],
+    [
+      "ADD_GEN2_4 · ARGB",
+      "ADD_GEN2_4 · ARGB",
+      "底边直插，5 V / Data / 缺位 / GND。每口额定 3 A。"
+    ],
+    [
+      "ADD_GEN2_3 · ARGB",
+      "ADD_GEN2_3 · ARGB",
+      "底边直插，5 V / Data / 缺位 / GND。每口额定 3 A。"
+    ],
+    [
+      "ADD GEN2_12 · 双路 ARGB",
+      "ADD GEN2_12 · 双路 ARGB",
+      "专用六针接随附一分二转接线，对应 ADD GEN2_1 与 _2。"
+    ],
+    [
+      "START · 板载开机",
+      "START · 板载开机",
+      "板载开机。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "FLEXKEY · 默认复位，可在固件设置快捷功能",
+      "FLEXKEY · 默认复位，可在固件设置快捷功能",
+      "默认复位，可在固件设置快捷功能。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "BCLK_MINUS · 调低基准时钟",
+      "BCLK_MINUS · 调低基准时钟",
+      "调低基准时钟。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "BCLK_PLUS · 调高基准时钟",
+      "BCLK_PLUS · 调高基准时钟",
+      "调高基准时钟。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "RETRY_BUTTON · 重新尝试启动",
+      "RETRY_BUTTON · 重新尝试启动",
+      "重新尝试启动。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "SAFE_BOOT · 以安全设置启动，保留原设置",
+      "SAFE_BOOT · 以安全设置启动，保留原设置",
+      "以安全设置启动，保留原设置。按键外圈和触发点据正面照片拟合。"
+    ],
+    [
+      "Q-Code · 两位自检码",
+      "Q-Code · 两位自检码",
+      "双七段数码管，显示为未通电时的段形。代码含义见手册附录。"
+    ],
+    [
+      "Q-LED、硬盘与供电诊断",
+      "Q-LED、硬盘与供电诊断",
+      "CPU、DRAM、VGA、BOOT 四项指示。供电检测、双 BIOS、时钟模式和 HD_LED 按照片位置估算。"
+    ],
+    [
+      "ProbeIt · 十二个测量点",
+      "ProbeIt · 十二个测量点",
+      "两排共十二个电压测量点，在上边缘风扇接头右侧，揭开上部磁盖后可见。"
+    ],
+    [
+      "RSVD_4",
+      "RSVD_4",
+      "保留给厂商服务，未指认针脚网络。"
+    ],
+    [
+      "LN2_MODE",
+      "LN2_MODE",
+      "液氮模式跳线，日常运行保持出厂档。"
+    ],
+    [
+      "T_SENSOR",
+      "T_SENSOR",
+      "两针外接温度探头。"
+    ],
+    [
+      "ALT_PCIE_MODE",
+      "ALT_PCIE_MODE",
+      "处理器 PCIe 信号 Auto、Gen4 或 Gen3 速率限制。"
+    ],
+    [
+      "BIOS_SWITCH",
+      "BIOS_SWITCH",
+      "切换两枚 SPI 固件芯片。"
+    ],
+    [
+      "M.2_1 · M Key",
+      "M.2_1 · M Key",
+      "由 CPU 直连。7000 和 9000 系列最高 Gen5 ×4，8000 系列最高 Gen4 ×4。可安装长至 22110 的 NVMe。"
+    ],
+    [
+      "M.2_1 · 固定点和 Q-Latch",
+      "M.2_1 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2242 / 2260 / 2280 / 22110。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "M.2_1 · 上导热垫",
+      "M.2_1 · 上导热垫",
+      "上垫带保护膜，装配时随散热盖撤离，装盘前应撕去蓝绿色保护膜。"
+    ],
+    [
+      "M.2_1 · 下散热托片",
+      "M.2_1 · 下散热托片",
+      "带独立蓝绿色离型膜和让位孔。膜层在装盘前撕去，Q-Slide 可调整到 SSD 长度对应位置。"
+    ],
+    [
+      "M.2_2 · M Key",
+      "M.2_2 · M Key",
+      "CPU 直连，与背部双 USB4 共用通道。插盘时两者各占 ×2，BIOS 可令盘位独占 ×4 并停用 USB4。8500 和 8300 不支持此座。"
+    ],
+    [
+      "M.2_2 · 固定点和 Q-Latch",
+      "M.2_2 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2242 / 2260 / 2280。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "M.2_2 · 上导热垫",
+      "M.2_2 · 上导热垫",
+      "上垫带保护膜，装配时随散热盖撤离，装盘前应撕去蓝绿色保护膜。"
+    ],
+    [
+      "M.2_2 · 下散热托片",
+      "M.2_2 · 下散热托片",
+      "带独立蓝绿色离型膜和让位孔。膜层在装盘前撕去，Q-Slide 可调整到 SSD 长度对应位置。"
+    ],
+    [
+      "M.2_3 · M Key",
+      "M.2_3 · M Key",
+      "PROM21_2 下行 PCIe 4.0 ×4。编号按第 29、52、79 页及三座顺序，第 19 页图中两处下方盘位均印成 M.2_2。"
+    ],
+    [
+      "M.2_3 · 固定点和 Q-Latch",
+      "M.2_3 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2242 / 2260 / 2280。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "M.2_3 · 上导热垫",
+      "M.2_3 · 上导热垫",
+      "上垫带保护膜，装配时随散热盖撤离，装盘前应撕去蓝绿色保护膜。"
+    ],
+    [
+      "M.2_3 · 下散热托片",
+      "M.2_3 · 下散热托片",
+      "带独立蓝绿色离型膜和让位孔。膜层在装盘前撕去，Q-Slide 可调整到 SSD 长度对应位置。"
+    ],
+    [
+      "DIMM.2_SLOT · 立卡专用座",
+      "DIMM.2_SLOT · 立卡专用座",
+      "位于四个白色 DDR5 槽的外侧，专有定位缺口。只支持配套双面 Q-DIMM.2 扩展卡。接点和隔墙按实照推定。"
+    ],
+    [
+      "ROG Q-DIMM.2 · 双面立卡",
+      "ROG Q-DIMM.2 · 双面立卡",
+      "两面各一个 M Key。用同一对长度固定孔投影和两排错位衬柱核对朝向。由同版正反照拟合后最高约 60 mm，金手指细分和插合深度为估计。"
+    ],
+    [
+      "DIMM.2_1 · M Key",
+      "DIMM.2_1 · M Key",
+      "经专用槽连接 PROM21_1，PCIe 4.0 ×4。安装前翻开两端锁扣，取出 PCB，完成 SSD 固定后按孔位装回并合盖。"
+    ],
+    [
+      "DIMM.2_1 · 固定点和 Q-Latch",
+      "DIMM.2_1 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2230 / 2242 / 2260 / 2280 / 22110。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "DIMM.2_1 · 上导热垫",
+      "DIMM.2_1 · 上导热垫",
+      "随翻盖与底托移开。手册第 70 页建议更换时使用 1.25 mm 导热片。"
+    ],
+    [
+      "Q-DIMM.2 · 翻盖",
+      "Q-DIMM.2 · 翻盖",
+      "上沿枢轴与左右翻扣，内侧热垫对应 DIMM.2_1。爆炸图用平移表现分离。"
+    ],
+    [
+      "DIMM.2_2 · M Key",
+      "DIMM.2_2 · M Key",
+      "经专用槽连接 PROM21_2，PCIe 4.0 ×2。安装前翻开两端锁扣，取出 PCB，完成 SSD 固定后按孔位装回并合盖。"
+    ],
+    [
+      "DIMM.2_2 · 固定点和 Q-Latch",
+      "DIMM.2_2 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2230 / 2242 / 2260 / 2280 / 22110。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "DIMM.2_2 · 上导热垫",
+      "DIMM.2_2 · 上导热垫",
+      "随翻盖与底托移开。手册第 70 页建议更换时使用 1.25 mm 导热片。"
+    ],
+    [
+      "Q-DIMM.2 · 带定位销的底托",
+      "Q-DIMM.2 · 带定位销的底托",
+      "上沿枢轴与左右翻扣，内侧热垫对应 DIMM.2_2。爆炸图用平移表现分离。"
+    ],
+    [
+      "ROG Hyper M.2 Card V2 · 双盘转接板",
+      "ROG Hyper M.2 Card V2 · 双盘转接板",
+      "按照片以 PCIe 节距、SSD 孔距和标准全高挡片配准。默认安装于第七挡 PCIEX16_2，装入前取下第四块磁盖并在 BIOS 配置通道拆分。高约 111 mm，外廓为估计。"
+    ],
+    [
+      "Hyper · 单槽全高通风挡片",
+      "Hyper · 单槽全高通风挡片",
+      "垂直主板的镀镍钢片。上端保留开口固定耳，外板带斜向通风长孔。插合位置按第二长槽与标准卡扣对齐。"
+    ],
+    [
+      "Hyper M.2_1 · M Key",
+      "Hyper M.2_1 · M Key",
+      "随附扩展卡的斜置 M Key，最高 PCIe 5.0 ×4。双盘模式要求 7000 / 9000 的处理器通道和 ×4 + ×4 拆分，主显卡降至 ×8。"
+    ],
+    [
+      "Hyper M.2_1 · 固定点和 Q-Latch",
+      "Hyper M.2_1 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2230 / 2242 / 2260 / 2280 / 22110。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "Hyper M.2_1 · 上导热垫",
+      "Hyper M.2_1 · 上导热垫",
+      "上垫带保护膜，装配时随散热盖撤离，装盘前应撕去蓝绿色保护膜。"
+    ],
+    [
+      "Hyper M.2_2 · M Key",
+      "Hyper M.2_2 · M Key",
+      "随附扩展卡的斜置 M Key，最高 PCIe 5.0 ×4。双盘模式要求 7000 / 9000 的处理器通道和 ×4 + ×4 拆分，主显卡降至 ×8。"
+    ],
+    [
+      "Hyper M.2_2 · 固定点和 Q-Latch",
+      "Hyper M.2_2 · 固定点和 Q-Latch",
+      "尺寸从 M Key 插合基准量到尾孔。2230 / 2242 / 2260 / 2280 / 22110。出厂状态以 2280 定位。其余孔位保留金属衬圈。"
+    ],
+    [
+      "Hyper M.2_2 · 上导热垫",
+      "Hyper M.2_2 · 上导热垫",
+      "上垫带保护膜，装配时随散热盖撤离，装盘前应撕去蓝绿色保护膜。"
+    ],
+    [
+      "Hyper · 快拆上盖与纵向铣鳍",
+      "Hyper · 快拆上盖与纵向铣鳍",
+      "一体式白色导热盖，内侧两条斜置导热垫。按外侧卡扣再向外提起上盖。"
+    ],
+    [
+      "Hyper · 释放卡扣和端部固定",
+      "Hyper · 释放卡扣和端部固定",
+      "板尾卡扣、带槽挂耳和锁轴。铰接内部按照片轮廓估算。"
+    ],
+    [
+      "Clear CMOS",
+      "Clear CMOS",
+      "清除设置按键。带开关金属边框和圆箭头标识。"
+    ],
+    [
+      "USB BIOS FlashBack",
+      "USB BIOS FlashBack",
+      "配合 10 号红色 USB-A 口使用。白框为 BIOS 专用标识。"
+    ],
+    [
+      "TYPEC_H1 · 双 USB-C 立板",
+      "TYPEC_H1 · 双 USB-C 立板",
+      "两枚竖向 Type-C 固定在独立子板。底部短金手指与母座插接，主机信号由 CPU 提供。"
+    ],
+    [
+      "TYPEC_H1 插座",
+      "TYPEC_H1 插座",
+      "垂直副板底下的短插座，信号引脚定义未公开，触点数按照片估计。"
+    ],
+    [
+      "USB C3 · 10 Gb/s Type-C",
+      "USB C3 · 10 Gb/s Type-C",
+      "双头立式子板上的第 1 个 Type-C。"
+    ],
+    [
+      "USB C4 · 10 Gb/s Type-C",
+      "USB C4 · 10 Gb/s Type-C",
+      "双头立式子板上的第 2 个 Type-C。"
+    ],
+    [
+      "USB E1 · 10 Gb/s Type-A",
+      "USB E1 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。"
+    ],
+    [
+      "USB E2 · 10 Gb/s Type-A",
+      "USB E2 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。"
+    ],
+    [
+      "USB E3 · 10 Gb/s Type-A",
+      "USB E3 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。"
+    ],
+    [
+      "U40G_EC1 · USB4 Type-C",
+      "U40G_EC1 · USB4 Type-C",
+      "第一口 USB4，40 Gb/s，支持处理器显示信号。"
+    ],
+    [
+      "Realtek 10G · LAN2",
+      "Realtek 10G · LAN2",
+      "独立 RTL8127 对应的万兆电口，八条镀金簧片、锁扣凹槽与活动及速率双灯。"
+    ],
+    [
+      "USB E4 · Type-A",
+      "USB E4 · Type-A",
+      "网口下方的红舌 Type-A，USB 3.2 Gen 2，最高 10 Gb/s。"
+    ],
+    [
+      "U40G_EC2 · USB4 Type-C",
+      "U40G_EC2 · USB4 Type-C",
+      "网口下方 USB4 第二口，Type-C 40 Gb/s，可通过核显输出 DP。"
+    ],
+    [
+      "Realtek 10G · LAN1",
+      "Realtek 10G · LAN1",
+      "独立 RTL8127 对应的万兆电口，八条镀金簧片、锁扣凹槽与活动及速率双灯。"
+    ],
+    [
+      "USB 21 · Type-A",
+      "USB 21 · Type-A",
+      "网口下方的红舌 Type-A，USB 3.2 Gen 2，最高 10 Gb/s。"
+    ],
+    [
+      "C22 · Type-C",
+      "C22 · Type-C",
+      "USB 10 Gb/s Type-C。"
+    ],
+    [
+      "USB 8 · 10 Gb/s Type-A",
+      "USB 8 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。"
+    ],
+    [
+      "USB 9 · 10 Gb/s Type-A",
+      "USB 9 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。"
+    ],
+    [
+      "USB 10 · 10 Gb/s Type-A",
+      "USB 10 · 10 Gb/s Type-A",
+      "红色 USB-A，最高 10 Gb/s。白框标出 BIOS FlashBack 专用口。"
+    ],
+    [
+      "USB C23 · Type-C",
+      "USB C23 · Type-C",
+      "后置 USB 10 Gb/s Type-C。"
+    ],
+    [
+      "麦克风 · 3.5 mm",
+      "麦克风 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 40 页。"
+    ],
+    [
+      "线路输出 · 3.5 mm",
+      "线路输出 · 3.5 mm",
+      "SupremeFX 后置镀金插孔。接口颜色及 2 / 4 / 5.1 / 7.1 声道复用见手册 40 页。"
+    ],
+    [
+      "光纤 S/PDIF OUT",
+      "光纤 S/PDIF OUT",
+      "方形光纤数字输出，具有铰接式防尘挡片、拨簧和内部发光端。"
+    ],
+    [
+      "E-Key · 无线模块竖插座",
+      "E-Key · 无线模块竖插座",
+      "MT7927 的 2230 竖插 M.2 座。按 E-Key 位置 1–23 和 32–75 分两侧建触片，防呆舌在槽内。"
+    ],
+    [
+      "MediaTek MT7927 · Wi-Fi 7",
+      "MediaTek MT7927 · Wi-Fi 7",
+      "华硕规格给出 MT7927。2×2 Wi-Fi 7 与蓝牙共卡，WLAN 走 PCIe，蓝牙走 USB。具体板上器件布局按 2230 封装拟合。"
+    ],
+    [
+      "MT7927 · 基带与射频",
+      "MT7927 · 基带与射频",
+      "无线模块内主芯片、射频及外围封装的体积示意。未取得本卡去罩微距和可辨批次。"
+    ],
+    [
+      "无线卡 · 金属屏蔽片",
+      "无线卡 · 金属屏蔽片",
+      "镀镍壳与型号贴纸。可移开查看内部器件。"
+    ],
+    [
+      "Wi-Fi 7 · 双天线端子",
+      "Wi-Fi 7 · 双天线端子",
+      "两座镀金同轴天线接口。Q-Antenna 快装筒、介质和铜芯分层。"
+    ],
+    [
+      "双路同轴线",
+      "双路同轴线",
+      "连接两处射频插座与天线快装座。线长及壳内走向按可容空间估计。"
+    ],
+    [
+      "Wi-Fi 7 · 不锈钢外罩",
+      "Wi-Fi 7 · 不锈钢外罩",
+      "竖插卡的外部屏蔽罩。独立于 I/O 挡板，拆卸后可以观察射频走线与 2230 插座。"
+    ],
+    [
+      "集成 I/O 挡板",
+      "集成 I/O 挡板",
+      "垂直 PCB 左边。对应 14 个 USB、双 LAN、双按键、两天线、两音频和光纤口的独立开孔，另有四处 LAN 指示灯窗。"
+    ],
+    [
+      "上缘 · 12 颗 MicroFine 电感",
+      "上缘 · 12 颗 MicroFine 电感",
+      "实拍所见相邻铁灰色封闭磁芯，亮色端焊片贴近板面。所属输出轨不逐颗指定。"
+    ],
+    [
+      "上缘 · 功率级",
+      "上缘 · 功率级",
+      "原厂合计 24 + 2 + 2。上、左、下三组按同版去甲实照配准。主体功率级据 iXBT 特写，未按站位擅自标定 Vcore、SoC 和辅助电源。"
+    ],
+    [
+      "PMC41430 · 功率级微距",
+      "PMC41430 · 功率级微距",
+      "iXBT 同版样片。只重绘型号，未将批次复制到全排。"
+    ],
+    [
+      "左侧 · 14 颗 MicroFine 电感",
+      "左侧 · 14 颗 MicroFine 电感",
+      "实拍所见相邻铁灰色封闭磁芯，亮色端焊片贴近板面。所属输出轨不逐颗指定。"
+    ],
+    [
+      "左侧 · 功率级",
+      "左侧 · 功率级",
+      "原厂合计 24 + 2 + 2。上、左、下三组按同版去甲实照配准。主体功率级据 iXBT 特写，未按站位擅自标定 Vcore、SoC 和辅助电源。"
+    ],
+    [
+      "下侧 · 2 颗 MicroFine 电感",
+      "下侧 · 2 颗 MicroFine 电感",
+      "实拍所见相邻铁灰色封闭磁芯，亮色端焊片贴近板面。所属输出轨不逐颗指定。"
+    ],
+    [
+      "下侧 · 功率级",
+      "下侧 · 功率级",
+      "原厂合计 24 + 2 + 2。上、左、下三组按同版去甲实照配准。主体功率级据 iXBT 特写，未按站位擅自标定 Vcore、SoC 和辅助电源。"
+    ],
+    [
+      "稳压输入及输出 · 固态电容",
+      "稳压输入及输出 · 固态电容",
+      "靠近 EPS 和左侧 I/O 的输入滤波、插座左侧输出滤波与 DIMM 旁的独立滤波。只表示同版可见外形。"
+    ],
+    [
+      "内存及外设供电",
+      "内存及外设供电",
+      "DIMM_B2 与 DIMM.2 之间及右侧控制区域的降压转换、电感和滤波。独立支路的输出归属为推定。"
+    ],
+    [
+      "音频滤波 · 六颗金色电容",
+      "音频滤波 · 六颗金色电容",
+      "位于板边音频隔离区，四颗较大罐体与两颗小罐体靠拢排列。"
+    ],
+    [
+      "音频分割线",
+      "音频分割线",
+      "沿音频区域背面可见的细金线绘制，内层地平面边界未公开。"
+    ],
+    [
+      "AMD X870E · PROM21 A · 左",
+      "AMD X870E · PROM21 A · 左",
+      "双芯片组中第 1 颗封装。同板去甲图可核对独立绿基板、倒装裸晶和周围电容。逻辑链路依 X870E 级联关系，图中代号按物理左右区分，哪颗是上游未经同版点位图证实。"
+    ],
+    [
+      "PROM21 A · 导热垫",
+      "PROM21 A · 导热垫",
+      "在裸芯与铝甲底部独立接触台之间。垫片厚度按拆解比例预估，不能作为替换规格。"
+    ],
+    [
+      "AMD X870E · PROM21 B · 右",
+      "AMD X870E · PROM21 B · 右",
+      "双芯片组中第 2 颗封装。同板去甲图可核对独立绿基板、倒装裸晶和周围电容。逻辑链路依 X870E 级联关系，图中代号按物理左右区分，哪颗是上游未经同版点位图证实。"
+    ],
+    [
+      "PROM21 B · 导热垫",
+      "PROM21 B · 导热垫",
+      "在裸芯与铝甲底部独立接触台之间。垫片厚度按拆解比例预估，不能作为替换规格。"
+    ],
+    [
+      "RTC 电池座",
+      "RTC 电池座",
+      "第四块磁盖下的横向 CR2032 纽扣电池。电池仓带正极侧簧、开口和底片。"
+    ],
+    [
+      "CR2032 · 3 V",
+      "CR2032 · 3 V",
+      "纽扣电池在第四块磁盖下方，正极朝上。环压边、绝缘层和同心微纹独立表面，厂牌未读出。"
+    ],
+    [
+      "ASMedia ASM4242",
+      "ASMedia ASM4242",
+      "两口 USB4 数据和 DP 复用，控制器自身主机接口与 M.2_2 共用 CPU 通道。"
+    ],
+    [
+      "Realtek RTL8127 · LAN1",
+      "Realtek RTL8127 · LAN1",
+      "第二颗 PROM21 的独立 Gen4 ×1。双芯片与两个 LAN 号的具体顺序推定。"
+    ],
+    [
+      "Realtek RTL8127 · LAN2",
+      "Realtek RTL8127 · LAN2",
+      "第二颗 PROM21 的另一条 Gen4 ×1。封装上可见批次为拆解样品。"
+    ],
+    [
+      "DIGI+ ASP2205",
+      "DIGI+ ASP2205",
+      "控制处理器电压，位置依据背面相近封装推定。"
+    ],
+    [
+      "ASMedia ASM1162",
+      "ASMedia ASM1162",
+      "通过 PROM21_2 的 Gen3 ×1 扩展 SATA6G_E1 和 E2。具体位置据周边封装和相对走向推定。"
+    ],
+    [
+      "Nuvoton NCT6701D-R",
+      "Nuvoton NCT6701D-R",
+      "Super I/O 负责状态监测和低速控制，四边金属引脚。"
+    ],
+    [
+      "SupremeFX ALC4082",
+      "SupremeFX ALC4082",
+      "PROM21_2 通过 USB 与编解码器连接。后置双模拟口、光纤及前面板音频。"
+    ],
+    [
+      "ESS ES9219",
+      "ESS ES9219",
+      "前置耳机信号的四路 DAC。封装按同版微距及音频区位置拟合。"
+    ],
+    [
+      "Richtek RT3672JE",
+      "Richtek RT3672JE",
+      "辅助供电控制器位置按板上同尺寸封装推定。"
+    ],
+    [
+      "TPU KB3728Q",
+      "TPU KB3728Q",
+      "板载独立调校控制器，设于下侧主、副槽之间。"
+    ],
+    [
+      "Phison PS7101 · 1",
+      "Phison PS7101 · 1",
+      "背面四颗高速信号重驱器。用于改善高速链路的信号完整性，未将其作为通道选择器。"
+    ],
+    [
+      "Phison PS7101 · 2",
+      "Phison PS7101 · 2",
+      "背面四颗高速信号重驱器。用于改善高速链路的信号完整性，未将其作为通道选择器。"
+    ],
+    [
+      "Phison PS7101 · 3",
+      "Phison PS7101 · 3",
+      "背面四颗高速信号重驱器。用于改善高速链路的信号完整性，未将其作为通道选择器。"
+    ],
+    [
+      "Phison PS7101 · 4",
+      "Phison PS7101 · 4",
+      "背面四颗高速信号重驱器。用于改善高速链路的信号完整性，未将其作为通道选择器。"
+    ],
+    [
+      "高速信号开关 · 候选封装",
+      "高速信号开关 · 候选封装",
+      "评测可见 PI2DBS 系列开关。四枚阵列按背面同区小型封装作候选定位，未取得板图确认其与 USB4、PEG 或其他总线的逐线对应。逻辑图与模型分开。"
+    ],
+    [
+      "ASM2074 · 后窗 USB Hub",
+      "ASM2074 · 后窗 USB Hub",
+      "从第二颗芯片组分出四口 10 Gb/s。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "ASM1174 · 内置 USB Hub",
+      "ASM1174 · 内置 USB Hub",
+      "首颗芯片组下行的四路前置 USB 5 Gb/s。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "异步时钟与晶振",
+      "异步时钟与晶振",
+      "时钟发生器的具体封装和频率未核实。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "两枚 UEFI Flash",
+      "两枚 UEFI Flash",
+      "各 64 MB。BIOS_SWITCH 选择活动固件，另接 BIOS FlashBack 逻辑。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "Aura / FlashBack 与控制芯片",
+      "Aura / FlashBack 与控制芯片",
+      "控制灯效、固件恢复与主板维护，位置为候选。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "辅助接口和电平转换",
+      "辅助接口和电平转换",
+      "Type-C 协议协商、稳压和接口保护组合。按照片密集区重排，不赋予未核实型号。 微型器件内部走向与未辨印字留空。"
+    ],
+    [
+      "型号和双面位号",
+      "型号和双面位号",
+      "同版可见的型号、槽位号、指示文字。省略不可辨工厂小码。"
+    ],
+    [
+      "阻焊下的铜线与过孔",
+      "阻焊下的铜线与过孔",
+      "参考槽下线束密度绘制表面铜迹，内层网络没有公开。通道图按手册第 79 页独立生成。"
+    ],
+    [
+      "正面 · 阻容和焊盘",
+      "正面 · 阻容和焊盘",
+      "取同版卸甲图高反差小轮廓的质心和长轴，依尺寸选用公用 0201、0402 与 0603 封装。密集区筛除部分难辨轮廓，器件容量、数量和落点为图像估计。"
+    ],
+    [
+      "背面 · 阻容和焊盘",
+      "背面 · 阻容和焊盘",
+      "取同版卸甲图高反差小轮廓的质心和长轴，依尺寸选用公用 0201、0402 与 0603 封装。密集区筛除部分难辨轮廓，器件容量、数量和落点为图像估计。"
+    ],
+    [
+      "供电导热垫",
+      "供电导热垫",
+      "左右两排功率级导热垫与独立电感贴合面。压缩厚度是工作模型估计。"
+    ],
+    [
+      "北侧阶梯供电甲",
+      "北侧阶梯供电甲",
+      "按拆解背面与侧视的台阶、热管凹位和散热面拟合。上下两组通过弯曲镀镍管交换热量。"
+    ],
+    [
+      "西侧供电甲与散热鳍片",
+      "西侧供电甲与散热鳍片",
+      "按拆解背面与侧视的台阶、热管凹位和散热面拟合。上下两组通过弯曲镀镍管交换热量。"
+    ],
+    [
+      "镀镍弯管",
+      "镀镍弯管",
+      "两端嵌入供电冷却底座，折弯段经过西北角。内壁与毛细芯未见拆解。"
+    ],
+    [
+      "三级亮切供电上盖",
+      "三级亮切供电上盖",
+      "阶梯式银白散热盖向左衔接 LCD 前框。每道独立台阶有折面亮边。"
+    ],
+    [
+      "供电纵向饰条",
+      "供电纵向饰条",
+      "从上缘斜切至插座左侧的两道高低折面，保留输出电容间隙。"
+    ],
+    [
+      "磁盖 1 · 上缘与 EPS",
+      "磁盖 1 · 上缘与 EPS",
+      "拆开后接两组 EPS、三路风扇并使用 ProbeIt。按手册第 48 页允许接好线后复位。顶边保留出线空间。"
+    ],
+    [
+      "五英寸显示屏 · 中框",
+      "五英寸显示屏 · 中框",
+      "I/O 上方的窄长显示总成。后方排线和支点参考拆下来的散热器背面。"
+    ],
+    [
+      "显示屏控制板及软排线",
+      "显示屏控制板及软排线",
+      "第 79 页示意 LCD 经 PROM21_2 的 USB 2.0 支路连接，软排线走向为依据同款拆件估计。"
+    ],
+    [
+      "5 英寸全彩 LCD",
+      "5 英寸全彩 LCD",
+      "静态模拟 ROG 启动画面，发光字图与玻璃分层。未实现固件动画和实时温度数据。"
+    ],
+    [
+      "显示屏烟色玻璃",
+      "显示屏烟色玻璃",
+      "外轮廓保留右上和右下切角。显示图案在后层，玻璃反射随影棚视角变化。"
+    ],
+    [
+      "M.2_1 · 3D 均热腔",
+      "M.2_1 · 3D 均热腔",
+      "独立的 M.2_1 快拆散热器，底座、上方镂空长窗、铜基和纵向沟槽分别建模。腔内工质及毛细芯没有拆解。"
+    ],
+    [
+      "均热腔端部 · Q-Release",
+      "均热腔端部 · Q-Release",
+      "按挡片后向外滑动并提起散热器。端部连接固定座，左侧留出安装孔。"
+    ],
+    [
+      "双桥散热底板",
+      "双桥散热底板",
+      "两颗独立 PROM21 各有独立接触块和热垫。主散热器与 SSD 底盘分件，下缘为两处 2280 留空。"
+    ],
+    [
+      "M.2_2 / M.2_3 · 共用下甲",
+      "M.2_2 / M.2_3 · 共用下甲",
+      "第三磁盖下的第二层快拆甲。两处热垫朝向下方盘位，开盖后露出双桥。位于两条长槽之间。"
+    ],
+    [
+      "PCIe Q-Release Switch · 联动拨杆",
+      "PCIe Q-Release Switch · 联动拨杆",
+      "居中锁定，向两个方向分别释放两条槽。槽尾连杆按拆解照片拟合，塑料外壳内的力传递路径为估计。"
+    ],
+    [
+      "磁盖 3 · ROG 镜面浮雕",
+      "磁盖 3 · ROG 镜面浮雕",
+      "覆盖第三挡显卡槽及下层 M.2 共用甲。装显卡或维护下层 SSD 前按手册第 50 页揭下。"
+    ],
+    [
+      "磁盖 4 · 底边 I/O",
+      "磁盖 4 · 底边 I/O",
+      "盖住第二条 PCIe 和底边接口。使用第七挡扩展卡时不可复位。线缆占高可用随附磁铁增高，模型取低位。"
+    ],
+    [
+      "左侧 I/O 与音频装饰压条",
+      "左侧 I/O 与音频装饰压条",
+      "音频区沿板边的银色压条，金属表面有分段刻线及方形标识。"
+    ],
+    [
+      "金属背甲 · GLACIAL",
+      "金属背甲 · GLACIAL",
+      "窗口对应 CPU 背板、背部控制芯片、机箱柱位和右缘焊锡。加筋槽、侧向轮廓及压印按官方背视。"
+    ],
+    [
+      "右侧接插件饰条",
+      "右侧接插件饰条",
+      "薄白色折边护罩绕开 Type-E，外侧接线端保持开放。"
+    ],
+    [
+      "磁盖 2 · GLACIAL 铭牌",
+      "磁盖 2 · GLACIAL 铭牌",
+      "手册第 49、59 页。移开后可换装 ROG Memory Q-Fan，四触点垂直接触，互斥安装。"
+    ],
+    [
+      "EF_FAN · Memory Q-Fan 磁吸触点",
+      "EF_FAN · Memory Q-Fan 磁吸触点",
+      "一对磁座和中央四个触点，为可选内存风扇提供最高 1 A / 12 W。"
+    ],
+    [
+      "ROG Memory Q-Fan · 磁吸框",
+      "ROG Memory Q-Fan · 磁吸框",
+      "替换第二磁盖，气流沿内存长轴朝板顶。尺寸和转速仅作几何与风向演示，实际净空以机箱、内存上缘及冷头为准。"
+    ],
+    [
+      "Memory Q-Fan · 叶轮",
+      "Memory Q-Fan · 叶轮",
+      "沿水平轴旋转，面向内存。叶面按同版风扇照片近似，未测定气动参数。"
+    ],
+    [
+      "镜下灯带与导光片",
+      "镜下灯带与导光片",
+      "装饰灯效模拟，未找到同版开源控制定义。位置和颗数仅为渲染采样点，不代表实际 LED 物料。"
+    ]
+  ],
+  "note": "ROG CROSSHAIR X870E GLACIAL。按 E27946 第二版手册、华硕图册及同版 iXBT 和 Hardwareluxx 卸甲照配准。三处板载 M.2，随附双面 Q-DIMM.2 和斜列双盘 Hyper。后者安装在副槽，需拆除第四磁盖。Q-Fan 替换第二磁盖。附件层高、部分 IC 的站位、金手指细节、灯效与内层走线为推定。芯片组按手册逻辑分支展示，实物左右对应未获厂商确认。",
+  "evidence": [
+    [
+      "ASUS · E27946 第二版安装手册及通道框图",
+      "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "ASUS · 正面",
+      "https://dlcdnwebimgs.asus.com/gain/EED05902-600D-4D1F-979B-CE73C4334101",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "ASUS · 背板",
+      "https://dlcdnwebimgs.asus.com/gain/C28A2034-E083-4444-9911-01C866A7837D",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "ASUS · 斜视",
+      "https://dlcdnwebimgs.asus.com/gain/0DABD355-2E88-4788-B3B7-E253C31DC300",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "ASUS · 侧面",
+      "https://dlcdnwebimgs.asus.com/gain/9F77425E-568B-4EBB-9430-0566F49791EE",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · Hyper合盖",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/superb_terminal_5i/asus_rog_crosshair_x870e_glacial_review_002_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · Hyper裸板",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/trusty_frontend_y0/asus_rog_crosshair_x870e_glacial_review_003_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · Q-DIMM.2",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/proper_media_hi/asus_rog_crosshair_x870e_glacial_review_004_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 板面",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/nicer_science_9s/asus_rog_crosshair_x870e_glacial_review_005_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 斜视",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/rosy_signal_39/asus_rog_crosshair_x870e_glacial_review_006_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 正视",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/top_os_01/asus_rog_crosshair_x870e_glacial_review_007_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 拆磁盖",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/tidy_silicone_0u/asus_rog_crosshair_x870e_glacial_review_008_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · Q-Fan",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/faster_code_gj/asus_rog_crosshair_x870e_glacial_review_009_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 背板",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/tops_stack_4a/asus_rog_crosshair_x870e_glacial_review_010_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 绝缘层",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/wieldy_host_bg/asus_rog_crosshair_x870e_glacial_review_011_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · VRM甲",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/humane_oc_r3/asus_rog_crosshair_x870e_glacial_review_012_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 热管",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/robust_pixel_8n/asus_rog_crosshair_x870e_glacial_review_013_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 供电",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/nicest_structure_by/asus_rog_crosshair_x870e_glacial_review_014_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 内存",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/tender_heatsink_v3/asus_rog_crosshair_x870e_glacial_review_015_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · ATX",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/grand_domain_q5/asus_rog_crosshair_x870e_glacial_review_016_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 侧向接口",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/rapt_heatsink_l2/asus_rog_crosshair_x870e_glacial_review_017_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 双桥",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/lovely_backend_3q/asus_rog_crosshair_x870e_glacial_review_018_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 后窗",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/divine_foundry_bh/asus_rog_crosshair_x870e_glacial_review_019_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "Hardwareluxx · 音频",
+      "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/timely_resistor_o6/asus_rog_crosshair_x870e_glacial_review_020_1920px.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 正面",
+      "https://www.ixbt.com/img/r30/00/02/95/26/scanfrontwithcooler.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 正面裸板",
+      "https://www.ixbt.com/img/r30/00/02/95/26/scanfront.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 背面裸板",
+      "https://www.ixbt.com/img/r30/00/02/95/26/scanback.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 背甲",
+      "https://www.ixbt.com/img/r30/00/02/95/26/scanbackwithcooler.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 挡板",
+      "https://www.ixbt.com/img/r30/00/02/95/26/backpanel.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Q-DIMM.2外侧",
+      "https://www.ixbt.com/img/r30/00/02/95/26/dimm21.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Q-DIMM.2内侧",
+      "https://www.ixbt.com/img/r30/00/02/95/26/dimm22.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Q-DIMM.2开盖",
+      "https://www.ixbt.com/img/r30/00/02/95/26/dimm23.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Q-DIMM.2背板",
+      "https://www.ixbt.com/img/r30/00/02/95/26/dimm24.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Hyper合盖",
+      "https://www.ixbt.com/img/r30/00/02/95/26/hyperm22.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · Hyper开盖",
+      "https://www.ixbt.com/img/r30/00/02/95/26/hyperm23.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · ASM4242",
+      "https://www.ixbt.com/img/r30/00/02/95/26/asmediaasm4242usb4hubtypec.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · RTL8127-A",
+      "https://www.ixbt.com/img/r30/00/02/95/26/realtekrtl812710gbit1.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · RTL8127-B",
+      "https://www.ixbt.com/img/r30/00/02/95/26/realtekrtl812710gbit2.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · ASP2205",
+      "https://www.ixbt.com/img/r30/00/02/95/26/digiasp2205.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · ASM1162",
+      "https://www.ixbt.com/img/r30/00/02/95/26/asmediaasm1162sata.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · NCT6701D",
+      "https://www.ixbt.com/img/r30/00/02/95/26/nuvotonnct6701.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · ALC4082",
+      "https://www.ixbt.com/img/r30/00/02/95/26/realtekalc4082.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · ES9219",
+      "https://www.ixbt.com/img/r30/00/02/95/26/esses9219dac.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · PS7101",
+      "https://www.ixbt.com/img/r30/00/02/95/26/phisonps7101pci50redriver.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · PMC41430",
+      "https://www.ixbt.com/img/r30/00/02/95/26/infineoniorpmc41430mosfets110a.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · PI2DBS",
+      "https://www.ixbt.com/img/r30/00/02/95/26/diodesincorporatedexpericompi2dbs32212xebexmultiplexors_864265.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · RT3672",
+      "https://www.ixbt.com/img/r30/00/02/95/26/richtekrt3672pwm2phases.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · TPU",
+      "https://www.ixbt.com/img/r30/00/02/95/26/tpukb3728qasuspowerdoubler.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · 灯口",
+      "https://www.ixbt.com/img/r30/00/02/95/26/argbrgb.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · TypeC竖卡",
+      "https://www.ixbt.com/img/r30/00/02/95/26/vm2card.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · TypeC子板",
+      "https://www.ixbt.com/img/r30/00/02/95/26/vm2card2.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ],
+    [
+      "iXBT · AURA",
+      "https://www.ixbt.com/img/r30/00/02/95/26/aura36ub0.jpg",
+      "ROG CROSSHAIR X870E GLACIAL 同型号，第三方原片只存工位内部。"
+    ]
+  ],
+  "keywords": [
+    "ROG CROSSHAIR X870E GLACIAL"
+  ],
+  "scripted": true,
+  "rotating": true,
+  "spin": [
+    "Q_ROTOR"
+  ],
+  "optics": {
+    "id": "rog-crosshair-x870e-glacial",
+    "rev": "1.0.1",
+    "dies": [
+      {
+        "id": "lens-pch-a",
+        "area": "PCH_A",
+        "name": "PROM21_1",
+        "die": "平台功能关系",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true,
+        "part": 143
+      },
+      {
+        "id": "lens-pch-b",
+        "area": "PCH_B",
+        "name": "PROM21_2",
+        "die": "平台功能关系",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true,
+        "part": 145
+      },
+      {
+        "id": "lens-qd-pcb",
+        "area": "QD_PCB",
+        "name": "ROG Q-DIMM.2",
+        "die": "平台功能关系",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true,
+        "part": 82
+      },
+      {
+        "id": "lens-h-pcb",
+        "area": "H_PCB",
+        "name": "ROG Hyper M.2",
+        "die": "平台功能关系",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true,
+        "part": 91
+      },
+      {
+        "id": "lens-wifi",
+        "area": "WIFI",
+        "name": "MT7927",
+        "die": "平台功能关系",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true,
+        "part": 125
+      },
+      {
+        "id": "lens-usb4",
+        "area": "USB4",
+        "name": "ASMedia ASM4242",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 149
+      },
+      {
+        "id": "lens-lan1",
+        "area": "LAN1",
+        "name": "RTL8127 A",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 150
+      },
+      {
+        "id": "lens-lan2",
+        "area": "LAN2",
+        "name": "RTL8127 B",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 151
+      },
+      {
+        "id": "lens-pwm",
+        "area": "PWM",
+        "name": "DIGI+ ASP2205",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 152
+      },
+      {
+        "id": "lens-sata-bridge",
+        "area": "SATA_BRIDGE",
+        "name": "ASM1162",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 153
+      },
+      {
+        "id": "lens-sio",
+        "area": "SIO",
+        "name": "Nuvoton NCT6701D-R",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 154
+      },
+      {
+        "id": "lens-audio",
+        "area": "AUDIO",
+        "name": "Realtek ALC4082",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 155
+      },
+      {
+        "id": "lens-dac",
+        "area": "DAC",
+        "name": "ESS ES9219",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": true,
+        "part": 156
+      },
+      {
+        "id": "lens-rdr1",
+        "area": "RDR1",
+        "name": "Phison PS7101",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 159
+      },
+      {
+        "id": "lens-rdr2",
+        "area": "RDR2",
+        "name": "Phison PS7101 · RDR2",
+        "die": "同类封装对照",
+        "relationship": "comparison",
+        "kind": "package",
+        "architecture": false,
+        "part": 160
+      },
+      {
+        "id": "lens-rdr3",
+        "area": "RDR3",
+        "name": "Phison PS7101 · RDR3",
+        "die": "同类封装对照",
+        "relationship": "comparison",
+        "kind": "package",
+        "architecture": false,
+        "part": 161
+      },
+      {
+        "id": "lens-rdr4",
+        "area": "RDR4",
+        "name": "Phison PS7101 · RDR4",
+        "die": "同类封装对照",
+        "relationship": "comparison",
+        "kind": "package",
+        "architecture": false,
+        "part": 162
+      },
+      {
+        "id": "lens-mos1",
+        "area": "MOS1",
+        "name": "Infineon PMC41430",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 134
+      },
+      {
+        "id": "lens-pwm2",
+        "area": "PWM2",
+        "name": "RT3672JE",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 157
+      },
+      {
+        "id": "lens-tpu",
+        "area": "TPU",
+        "name": "TPU KB3728Q",
+        "die": "封装外观与功能",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 158
+      }
+    ]
+  },
+  "boardFit": {
+    "width": 277,
+    "height": 305,
+    "thickness": 1.6,
+    "holes": [
+      [
+        33.02,
+        -6.35
+      ],
+      [
+        165.1,
+        -6.35
+      ],
+      [
+        237.49,
+        -6.35
+      ],
+      [
+        10.16,
+        -163.83
+      ],
+      [
+        165.1,
+        -163.83
+      ],
+      [
+        237.49,
+        -163.83
+      ],
+      [
+        10.16,
+        -288.29
+      ],
+      [
+        165.1,
+        -288.29
+      ],
+      [
+        237.49,
+        -288.29
+      ]
+    ],
+    "io": {
+      "id": "IO_PLATE",
+      "min": [
+        -4.872,
+        -153.599,
+        -4.29
+      ],
+      "max": [
+        -2.986,
+        5.201,
+        43.55
+      ]
+    },
+    "cpu": {
+      "id": "AM5",
+      "min": [
+        109.93,
+        -122.3145,
+        0.04
+      ],
+      "max": [
+        160.93,
+        -70.7055,
+        4.81
+      ]
+    },
+    "peg": {
+      "id": "PCIEX16_1",
+      "min": [
+        42.41,
+        -207.154,
+        -2.848
+      ],
+      "max": [
+        131.81,
+        -198.686,
+        11.381
+      ]
+    },
+    "outliers": [
+      {
+        "id": "AM5_SCREWS_TOP",
+        "min": [
+          104.727,
+          -55.213,
+          -4.5
+        ],
+        "max": [
+          166.133,
+          -47.807,
+          10.04
+        ]
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM",
+        "min": [
+          104.727,
+          -145.213,
+          -4.5
+        ],
+        "max": [
+          166.133,
+          -137.807,
+          10.04
+        ]
+      },
+      {
+        "id": "CPU_BACK",
+        "min": [
+          103.17,
+          -148.81,
+          -5.528
+        ],
+        "max": [
+          167.69,
+          -44.21,
+          2.357
+        ]
+      },
+      {
+        "id": "ATX_PWR",
+        "min": [
+          257.748,
+          -126.34,
+          -3.1
+        ],
+        "max": [
+          277.3,
+          -74.14,
+          12.235
+        ]
+      },
+      {
+        "id": "PCIE_8PIN_PWR",
+        "min": [
+          257.748,
+          -192.03,
+          -3.1
+        ],
+        "max": [
+          277.3,
+          -173.43,
+          12.235
+        ]
+      },
+      {
+        "id": "W_PUMP1",
+        "min": [
+          263.588,
+          -60.545,
+          -2.88
+        ],
+        "max": [
+          277.2,
+          -49.855,
+          6.479
+        ]
+      },
+      {
+        "id": "CHA_FAN2",
+        "min": [
+          263.588,
+          -71.785,
+          -2.88
+        ],
+        "max": [
+          277.2,
+          -61.095,
+          6.479
+        ]
+      },
+      {
+        "id": "RAD_FAN1",
+        "min": [
+          263.588,
+          -229.065,
+          -2.88
+        ],
+        "max": [
+          277.2,
+          -218.375,
+          6.479
+        ]
+      },
+      {
+        "id": "U20G_C6",
+        "min": [
+          264.206,
+          -146.885,
+          -2.53
+        ],
+        "max": [
+          277.11,
+          -132.595,
+          7.175
+        ]
+      },
+      {
+        "id": "U5G_E12",
+        "min": [
+          262.188,
+          -217.635,
+          -3.02
+        ],
+        "max": [
+          277.212,
+          -194.225,
+          9.325
+        ]
+      },
+      {
+        "id": "U20G_C18",
+        "min": [
+          264.206,
+          -166.845,
+          -2.53
+        ],
+        "max": [
+          277.11,
+          -152.555,
+          7.175
+        ]
+      },
+      {
+        "id": "U5G_E34",
+        "min": [
+          262.188,
+          -276.705,
+          -3.02
+        ],
+        "max": [
+          277.212,
+          -253.295,
+          9.325
+        ]
+      },
+      {
+        "id": "F_PANEL",
+        "min": [
+          264.868,
+          -290.4,
+          -2.97
+        ],
+        "max": [
+          277.11,
+          -275.8,
+          7.035
+        ]
+      },
+      {
+        "id": "ADD_GEN2_12",
+        "min": [
+          267.2,
+          -49.025,
+          0.25
+        ],
+        "max": [
+          277.198,
+          -40.255,
+          6.97
+        ]
+      },
+      {
+        "id": "QD_PCB",
+        "min": [
+          242.667,
+          -154.89,
+          4.23
+        ],
+        "max": [
+          245.073,
+          -21.48,
+          58.49
+        ]
+      },
+      {
+        "id": "M2_4",
+        "min": [
+          244.53,
+          -36.015,
+          28.62
+        ],
+        "max": [
+          250.015,
+          -27.875,
+          51.22
+        ]
+      },
+      {
+        "id": "BOSS_4",
+        "min": [
+          244.51,
+          -146.345,
+          26.31
+        ],
+        "max": [
+          250.812,
+          -24.43,
+          42.31
+        ]
+      },
+      {
+        "id": "PAD_4",
+        "min": [
+          249.643,
+          -106.88,
+          29.795
+        ],
+        "max": [
+          250.955,
+          -38.88,
+          50.045
+        ]
+      },
+      {
+        "id": "QD_HS1",
+        "min": [
+          244.548,
+          -157.3725,
+          14.408
+        ],
+        "max": [
+          253.38,
+          -19.049,
+          61.026
+        ]
+      },
+      {
+        "id": "M2_5",
+        "min": [
+          237.725,
+          -36.015,
+          12.98
+        ],
+        "max": [
+          243.21,
+          -27.875,
+          35.58
+        ]
+      },
+      {
+        "id": "BOSS_5",
+        "min": [
+          236.928,
+          -146.345,
+          21.89
+        ],
+        "max": [
+          243.23,
+          -24.43,
+          37.89
+        ]
+      },
+      {
+        "id": "PAD_5",
+        "min": [
+          236.785,
+          -106.88,
+          14.155
+        ],
+        "max": [
+          238.097,
+          -38.88,
+          34.405
+        ]
+      },
+      {
+        "id": "QD_HS2",
+        "min": [
+          234.397,
+          -159.478,
+          14.408
+        ],
+        "max": [
+          253.226,
+          -16.892,
+          61.7045
+        ]
+      },
+      {
+        "id": "H_PCB",
+        "min": [
+          -2,
+          -286.755,
+          4.173
+        ],
+        "max": [
+          208,
+          -283.384,
+          110
+        ]
+      },
+      {
+        "id": "H_BRACKET",
+        "min": [
+          -15.7865,
+          -298.169,
+          -2.21
+        ],
+        "max": [
+          10.003,
+          -280.586,
+          117.972
+        ]
+      },
+      {
+        "id": "M2_6",
+        "min": [
+          53.4489,
+          -290.497,
+          15.5507
+        ],
+        "max": [
+          72.7054,
+          -285.012,
+          37.0053
+        ]
+      },
+      {
+        "id": "BOSS_6",
+        "min": [
+          48.7497,
+          -291.294,
+          25.3977
+        ],
+        "max": [
+          152.7304,
+          -284.992,
+          108.4891
+        ]
+      },
+      {
+        "id": "PAD_6",
+        "min": [
+          62.3897,
+          -292.187,
+          23.1852
+        ],
+        "max": [
+          146.7795,
+          -290.875,
+          97.1779
+        ]
+      },
+      {
+        "id": "M2_7",
+        "min": [
+          93.049,
+          -290.497,
+          15.5507
+        ],
+        "max": [
+          112.3054,
+          -285.012,
+          37.0053
+        ]
+      },
+      {
+        "id": "BOSS_7",
+        "min": [
+          88.3498,
+          -291.294,
+          25.3977
+        ],
+        "max": [
+          192.3305,
+          -284.992,
+          108.4891
+        ]
+      },
+      {
+        "id": "PAD_7",
+        "min": [
+          101.9897,
+          -292.187,
+          23.1852
+        ],
+        "max": [
+          186.3795,
+          -290.875,
+          97.1779
+        ]
+      },
+      {
+        "id": "H_SINK",
+        "min": [
+          -1,
+          -300.854,
+          14
+        ],
+        "max": [
+          207,
+          -292.201,
+          110
+        ]
+      },
+      {
+        "id": "H_LATCH",
+        "min": [
+          1.6648,
+          -302.357,
+          14.3548
+        ],
+        "max": [
+          210.565,
+          -285.09,
+          97.5952
+        ]
+      },
+      {
+        "id": "TYPEC_H1",
+        "min": [
+          -5.05,
+          -33.51,
+          2.754
+        ],
+        "max": [
+          33.81,
+          -30.951,
+          39.85
+        ]
+      },
+      {
+        "id": "ANTENNA",
+        "min": [
+          -10.385,
+          -132.762,
+          5.195
+        ],
+        "max": [
+          0.252,
+          -124.216,
+          35.854
+        ]
+      },
+      {
+        "id": "RF_HOOD",
+        "min": [
+          -3.4289,
+          -134.366,
+          0.184
+        ],
+        "max": [
+          27.5305,
+          -122.612,
+          39.936
+        ]
+      },
+      {
+        "id": "IO_PLATE",
+        "min": [
+          -4.872,
+          -153.599,
+          -4.29
+        ],
+        "max": [
+          -2.986,
+          5.201,
+          43.55
+        ]
+      },
+      {
+        "id": "STAIRS",
+        "min": [
+          52.53,
+          -34.28,
+          -3.66
+        ],
+        "max": [
+          184.73,
+          -0.03,
+          38.399
+        ]
+      },
+      {
+        "id": "SPINE",
+        "min": [
+          64.35,
+          -157.39,
+          31.898
+        ],
+        "max": [
+          83.62,
+          -33.6,
+          40.01
+        ]
+      },
+      {
+        "id": "MAG1",
+        "min": [
+          12.77,
+          -12.21,
+          17.796
+        ],
+        "max": [
+          252.39,
+          0.883,
+          48.547
+        ]
+      },
+      {
+        "id": "LCD_FRAME",
+        "min": [
+          -5.29,
+          -153.54,
+          40.01
+        ],
+        "max": [
+          69.73,
+          5.123,
+          48.558
+        ]
+      },
+      {
+        "id": "LCD_FLEX",
+        "min": [
+          12,
+          -149.8778,
+          9.0741
+        ],
+        "max": [
+          54,
+          -40,
+          43.63
+        ]
+      },
+      {
+        "id": "LCD",
+        "min": [
+          -4.21,
+          -152.42,
+          47.75
+        ],
+        "max": [
+          68.58,
+          -13.54,
+          48.813
+        ]
+      },
+      {
+        "id": "LCD_GLASS",
+        "min": [
+          -4.21,
+          -152.42,
+          48.84
+        ],
+        "max": [
+          68.58,
+          -13.54,
+          49.369
+        ]
+      },
+      {
+        "id": "BACK_ARM",
+        "min": [
+          1,
+          -304,
+          -6.773
+        ],
+        "max": [
+          275.6,
+          -1.21,
+          -3.659
+        ]
+      },
+      {
+        "id": "EDGE",
+        "min": [
+          246.11,
+          -195.565,
+          -3.66
+        ],
+        "max": [
+          277.089,
+          -0.1195,
+          21.876
+        ]
+      },
+      {
+        "id": "Q_FAN",
+        "min": [
+          177.035,
+          -188.11,
+          16.231
+        ],
+        "max": [
+          218.705,
+          -175.518,
+          59.135
+        ]
+      },
+      {
+        "id": "Q_ROTOR",
+        "min": [
+          179.0651,
+          -187.09,
+          19.8566
+        ],
+        "max": [
+          216.6679,
+          -177.22,
+          56.929
+        ]
+      },
+      {
+        "id": "LIGHT",
+        "min": [
+          69.22,
+          -140.6,
+          40.31
+        ],
+        "max": [
+          70.78,
+          -47,
+          41.971
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "id": "rog-crosshair-x870e-glacial",
+    "engine": "glb",
+    "references": [
+      [
+        "华硕 · 规格与 CPU 分档",
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/spec/"
+      ],
+      [
+        "CPU 与最低 BIOS 支持表",
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/helpdesk_qvl_cpu/"
+      ],
+      [
+        "E27946 第二版 · 功能框图",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=79"
+      ],
+      [
+        "手册 17 · 通道分配",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=17"
+      ],
+      [
+        "手册 19 · 板面位置",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=19"
+      ],
+      [
+        "手册 22 · DDR5",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=22"
+      ],
+      [
+        "手册 24 · PCIe",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=24"
+      ],
+      [
+        "手册 27 · 风扇及泵",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=27"
+      ],
+      [
+        "手册 28 · 电源",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=28"
+      ],
+      [
+        "手册 29 · 板上 NVMe",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=29"
+      ],
+      [
+        "手册 29 · Q-DIMM.2",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=29"
+      ],
+      [
+        "手册 30 · SATA 与前置 Type-C",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=30"
+      ],
+      [
+        "手册 31 · USB 排针",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=31"
+      ],
+      [
+        "手册 39 · 后窗",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=39"
+      ],
+      [
+        "手册 48 · 磁盖",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=48"
+      ],
+      [
+        "手册 59 · 内存冷却",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=59"
+      ],
+      [
+        "手册 60 · 主板安装",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=60"
+      ],
+      [
+        "手册 61 · 板柱孔位",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=61"
+      ],
+      [
+        "手册 62 · 双盘卡",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=62"
+      ],
+      [
+        "手册 67 · 立卡",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=67"
+      ],
+      [
+        "手册 68 · 立卡螺柱",
+        "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=68"
+      ]
+    ],
+    "evidence": [
+      [
+        "ASUS · 正面",
+        "https://dlcdnwebimgs.asus.com/gain/EED05902-600D-4D1F-979B-CE73C4334101"
+      ],
+      [
+        "ASUS · 侧面",
+        "https://dlcdnwebimgs.asus.com/gain/9F77425E-568B-4EBB-9430-0566F49791EE"
+      ],
+      [
+        "ASUS · 斜视",
+        "https://dlcdnwebimgs.asus.com/gain/0DABD355-2E88-4788-B3B7-E253C31DC300"
+      ],
+      [
+        "ASUS · 背板",
+        "https://dlcdnwebimgs.asus.com/gain/C28A2034-E083-4444-9911-01C866A7837D"
+      ],
+      [
+        "Hardwareluxx · Hyper裸板",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/trusty_frontend_y0/asus_rog_crosshair_x870e_glacial_review_003_1920px.jpg"
+      ],
+      [
+        "Hardwareluxx · 斜视",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/rosy_signal_39/asus_rog_crosshair_x870e_glacial_review_006_1920px.jpg"
+      ],
+      [
+        "Hardwareluxx · VRM甲",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/humane_oc_r3/asus_rog_crosshair_x870e_glacial_review_012_1920px.jpg"
+      ],
+      [
+        "Hardwareluxx · 后窗",
+        "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/divine_foundry_bh/asus_rog_crosshair_x870e_glacial_review_019_1920px.jpg"
+      ],
+      [
+        "iXBT · 正面",
+        "https://www.ixbt.com/img/r30/00/02/95/26/scanfrontwithcooler.jpg"
+      ],
+      [
+        "iXBT · 正面裸板",
+        "https://www.ixbt.com/img/r30/00/02/95/26/scanfront.jpg"
+      ],
+      [
+        "iXBT · Q-DIMM.2开盖",
+        "https://www.ixbt.com/img/r30/00/02/95/26/dimm23.jpg"
+      ],
+      [
+        "iXBT · Q-DIMM.2背板",
+        "https://www.ixbt.com/img/r30/00/02/95/26/dimm24.jpg"
+      ],
+      [
+        "iXBT · Hyper合盖",
+        "https://www.ixbt.com/img/r30/00/02/95/26/hyperm22.jpg"
+      ],
+      [
+        "iXBT · Hyper开盖",
+        "https://www.ixbt.com/img/r30/00/02/95/26/hyperm23.jpg"
+      ],
+      [
+        "iXBT · RTL8127-A",
+        "https://www.ixbt.com/img/r30/00/02/95/26/realtekrtl812710gbit1.jpg"
+      ],
+      [
+        "iXBT · RTL8127-B",
+        "https://www.ixbt.com/img/r30/00/02/95/26/realtekrtl812710gbit2.jpg"
+      ],
+      [
+        "iXBT · PS7101",
+        "https://www.ixbt.com/img/r30/00/02/95/26/phisonps7101pci50redriver.jpg"
+      ]
+    ],
+    "targets": {
+      "cpu": "AM5",
+      "pch": "PCH_A",
+      "pch2": "PCH_B",
+      "ram": "DDR5",
+      "peg": "PCIEX16_1",
+      "lower": "PCIEX16_2",
+      "pcie": "PCIE",
+      "m2all": "M2",
+      "m1": "M2_1",
+      "m2": "M2_2",
+      "m3": "M2_3",
+      "m4": "M2_4",
+      "m5": "M2_5",
+      "m6": "M2_6",
+      "m7": "M2_7",
+      "qd": "QD_PCB",
+      "hyper": "H_PCB",
+      "sata": "SATA",
+      "usb4": "USB4",
+      "lan": "LAN1",
+      "wifi": "WIFI",
+      "wifiSlot": "E_KEY",
+      "antenna": "ANTENNA",
+      "bt": "WIFI",
+      "audio": "AUDIO",
+      "sio": "SIO",
+      "io": "IO_PLATE",
+      "ioBack": "IO_BACK",
+      "back": "CPU_BACK",
+      "mounts": "MOUNTS"
+    },
+    "parts": [
+      {
+        "id": "M2"
+      },
+      {
+        "id": "DDR5"
+      },
+      {
+        "id": "SATA"
+      },
+      {
+        "id": "PCIE"
+      },
+      {
+        "id": "MOUNTS"
+      },
+      {
+        "id": "IO_BACK"
+      },
+      {
+        "id": "USB"
+      },
+      {
+        "id": "PCB"
+      },
+      {
+        "id": "EYELETS"
+      },
+      {
+        "id": "AM5"
+      },
+      {
+        "id": "ILM"
+      },
+      {
+        "id": "AM5_CLIP_TOP"
+      },
+      {
+        "id": "AM5_SCREWS_TOP"
+      },
+      {
+        "id": "AM5_CLIP_BOTTOM"
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM"
+      },
+      {
+        "id": "CAP"
+      },
+      {
+        "id": "CPU_BACK"
+      },
+      {
+        "id": "CPU_WINDOW"
+      },
+      {
+        "id": "DDR5_A1"
+      },
+      {
+        "id": "DDR5_A2"
+      },
+      {
+        "id": "DDR5_B1"
+      },
+      {
+        "id": "DDR5_B2"
+      },
+      {
+        "id": "PCIEX16_1"
+      },
+      {
+        "id": "PEG_LOCK_1"
+      },
+      {
+        "id": "PCIEX16_2"
+      },
+      {
+        "id": "PEG_LOCK_2"
+      },
+      {
+        "id": "CPU_12V_1"
+      },
+      {
+        "id": "CPU_12V_2"
+      },
+      {
+        "id": "ATX_PWR"
+      },
+      {
+        "id": "PCIE_8PIN_PWR"
+      },
+      {
+        "id": "CHA_FAN1"
+      },
+      {
+        "id": "CPU_OPT"
+      },
+      {
+        "id": "CPU_FAN"
+      },
+      {
+        "id": "W_PUMP1"
+      },
+      {
+        "id": "CHA_FAN2"
+      },
+      {
+        "id": "RAD_FAN1"
+      },
+      {
+        "id": "W_PUMP2"
+      },
+      {
+        "id": "RAD_FAN2"
+      },
+      {
+        "id": "AIO_POGO"
+      },
+      {
+        "id": "U20G_C6"
+      },
+      {
+        "id": "U5G_E12"
+      },
+      {
+        "id": "U20G_C18"
+      },
+      {
+        "id": "U5G_E34"
+      },
+      {
+        "id": "SATA6G_1"
+      },
+      {
+        "id": "SATA6G_2"
+      },
+      {
+        "id": "SATA6G_E2"
+      },
+      {
+        "id": "SATA6G_E1"
+      },
+      {
+        "id": "USB_2829"
+      },
+      {
+        "id": "USB_1617"
+      },
+      {
+        "id": "USB_1415"
+      },
+      {
+        "id": "F_AUDIO"
+      },
+      {
+        "id": "F_PANEL"
+      },
+      {
+        "id": "ADD_GEN2_4"
+      },
+      {
+        "id": "ADD_GEN2_3"
+      },
+      {
+        "id": "ADD_GEN2_12"
+      },
+      {
+        "id": "START"
+      },
+      {
+        "id": "FLEXKEY"
+      },
+      {
+        "id": "BCLK_MINUS"
+      },
+      {
+        "id": "BCLK_PLUS"
+      },
+      {
+        "id": "RETRY_BUTTON"
+      },
+      {
+        "id": "SAFE_BOOT"
+      },
+      {
+        "id": "Q_CODE"
+      },
+      {
+        "id": "Q_LED"
+      },
+      {
+        "id": "PROBEIT"
+      },
+      {
+        "id": "RSVD_4"
+      },
+      {
+        "id": "LN2_MODE"
+      },
+      {
+        "id": "T_SENSOR"
+      },
+      {
+        "id": "ALT_PCIE_MODE"
+      },
+      {
+        "id": "BIOS_SWITCH"
+      },
+      {
+        "id": "M2_1"
+      },
+      {
+        "id": "BOSS_1"
+      },
+      {
+        "id": "PAD_1"
+      },
+      {
+        "id": "TRAY_1"
+      },
+      {
+        "id": "M2_2"
+      },
+      {
+        "id": "BOSS_2"
+      },
+      {
+        "id": "PAD_2"
+      },
+      {
+        "id": "TRAY_2"
+      },
+      {
+        "id": "M2_3"
+      },
+      {
+        "id": "BOSS_3"
+      },
+      {
+        "id": "PAD_3"
+      },
+      {
+        "id": "TRAY_3"
+      },
+      {
+        "id": "QD_SLOT"
+      },
+      {
+        "id": "QD_PCB"
+      },
+      {
+        "id": "M2_4"
+      },
+      {
+        "id": "BOSS_4"
+      },
+      {
+        "id": "PAD_4"
+      },
+      {
+        "id": "QD_HS1"
+      },
+      {
+        "id": "M2_5"
+      },
+      {
+        "id": "BOSS_5"
+      },
+      {
+        "id": "PAD_5"
+      },
+      {
+        "id": "QD_HS2"
+      },
+      {
+        "id": "H_PCB"
+      },
+      {
+        "id": "H_BRACKET"
+      },
+      {
+        "id": "M2_6"
+      },
+      {
+        "id": "BOSS_6"
+      },
+      {
+        "id": "PAD_6"
+      },
+      {
+        "id": "M2_7"
+      },
+      {
+        "id": "BOSS_7"
+      },
+      {
+        "id": "PAD_7"
+      },
+      {
+        "id": "H_SINK"
+      },
+      {
+        "id": "H_LATCH"
+      },
+      {
+        "id": "CLR_CMOS"
+      },
+      {
+        "id": "FLASHBACK"
+      },
+      {
+        "id": "TYPEC_H1"
+      },
+      {
+        "id": "TYPEC_SLOT"
+      },
+      {
+        "id": "U10G_C3"
+      },
+      {
+        "id": "U10G_C4"
+      },
+      {
+        "id": "U10G_E1"
+      },
+      {
+        "id": "U10G_E2"
+      },
+      {
+        "id": "U10G_E3"
+      },
+      {
+        "id": "U10G_EC1"
+      },
+      {
+        "id": "RJ45_2"
+      },
+      {
+        "id": "U10G_E4"
+      },
+      {
+        "id": "U10G_EC2"
+      },
+      {
+        "id": "RJ45_1"
+      },
+      {
+        "id": "U10G_21"
+      },
+      {
+        "id": "U10G_C22"
+      },
+      {
+        "id": "U10G_8"
+      },
+      {
+        "id": "U10G_9"
+      },
+      {
+        "id": "U10G_10"
+      },
+      {
+        "id": "U10G_C23"
+      },
+      {
+        "id": "JACK_MIC"
+      },
+      {
+        "id": "JACK_LINE_OUT"
+      },
+      {
+        "id": "SPDIF"
+      },
+      {
+        "id": "E_KEY"
+      },
+      {
+        "id": "WIFI"
+      },
+      {
+        "id": "WIFI_SOC"
+      },
+      {
+        "id": "WIFI_SHIELD"
+      },
+      {
+        "id": "ANTENNA"
+      },
+      {
+        "id": "WIFI_RF"
+      },
+      {
+        "id": "RF_HOOD"
+      },
+      {
+        "id": "IO_PLATE"
+      },
+      {
+        "id": "IND_N"
+      },
+      {
+        "id": "MOS_N"
+      },
+      {
+        "id": "MOS1"
+      },
+      {
+        "id": "IND_W"
+      },
+      {
+        "id": "MOS_W"
+      },
+      {
+        "id": "IND_S"
+      },
+      {
+        "id": "MOS_S"
+      },
+      {
+        "id": "FILTER"
+      },
+      {
+        "id": "MEM_VRM"
+      },
+      {
+        "id": "AUDIO_CAP"
+      },
+      {
+        "id": "ISOLATION"
+      },
+      {
+        "id": "PCH_A"
+      },
+      {
+        "id": "PCH_PAD_A"
+      },
+      {
+        "id": "PCH_B"
+      },
+      {
+        "id": "PCH_PAD_B"
+      },
+      {
+        "id": "RTC"
+      },
+      {
+        "id": "CR2032"
+      },
+      {
+        "id": "USB4"
+      },
+      {
+        "id": "LAN1"
+      },
+      {
+        "id": "LAN2"
+      },
+      {
+        "id": "PWM"
+      },
+      {
+        "id": "SATA_BRIDGE"
+      },
+      {
+        "id": "SIO"
+      },
+      {
+        "id": "AUDIO"
+      },
+      {
+        "id": "DAC"
+      },
+      {
+        "id": "PWM2"
+      },
+      {
+        "id": "TPU"
+      },
+      {
+        "id": "RDR1"
+      },
+      {
+        "id": "RDR2"
+      },
+      {
+        "id": "RDR3"
+      },
+      {
+        "id": "RDR4"
+      },
+      {
+        "id": "MUX_BANK"
+      },
+      {
+        "id": "HUB10"
+      },
+      {
+        "id": "HUB5"
+      },
+      {
+        "id": "CLOCK"
+      },
+      {
+        "id": "SPI"
+      },
+      {
+        "id": "MCU"
+      },
+      {
+        "id": "SMALL_IC"
+      },
+      {
+        "id": "SILK"
+      },
+      {
+        "id": "TRACES"
+      },
+      {
+        "id": "SMD_front"
+      },
+      {
+        "id": "SMD_back"
+      },
+      {
+        "id": "VRM_PAD"
+      },
+      {
+        "id": "VRM_N"
+      },
+      {
+        "id": "VRM_W"
+      },
+      {
+        "id": "HEATPIPE"
+      },
+      {
+        "id": "STAIRS"
+      },
+      {
+        "id": "SPINE"
+      },
+      {
+        "id": "MAG1"
+      },
+      {
+        "id": "LCD_FRAME"
+      },
+      {
+        "id": "LCD_FLEX"
+      },
+      {
+        "id": "LCD"
+      },
+      {
+        "id": "LCD_GLASS"
+      },
+      {
+        "id": "VAPOR"
+      },
+      {
+        "id": "VC_FINS"
+      },
+      {
+        "id": "PCH_BASE"
+      },
+      {
+        "id": "SINK23"
+      },
+      {
+        "id": "Q_RELEASE"
+      },
+      {
+        "id": "MAG3"
+      },
+      {
+        "id": "MAG4"
+      },
+      {
+        "id": "AUDIO_ARM"
+      },
+      {
+        "id": "BACK_ARM"
+      },
+      {
+        "id": "EDGE"
+      },
+      {
+        "id": "MAG2"
+      },
+      {
+        "id": "EF_FAN"
+      },
+      {
+        "id": "Q_FAN"
+      },
+      {
+        "id": "Q_ROTOR"
+      },
+      {
+        "id": "LIGHT"
+      }
+    ]
+  }
+}

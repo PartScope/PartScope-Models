@@ -5,6 +5,8 @@ description: Build, edit, validate or submit a PartScope hardware model with sou
 
 # PartScope modeling
 
+Before modeling and release, read the [visual review checklist](https://github.com/PartScope/PartScope/blob/main/docs/partscope-modeling/references/visual-review.md). Apply common, category, included module and defect checks. Overview sheets are an initial screen only. For new and revised models provide matched references, details and independent review in the local proof/visual.json for the final export.
+
 Read [CONTRIBUTING.md](../../../CONTRIBUTING.md). Use an adjacent PartScope checkout for the [workshop and per-category references](https://github.com/PartScope/PartScope/blob/main/docs/partscope-modeling/SKILL.md). Prefer the reader version pinned by this repository's CI for compatibility tests.
 
 ## Search completed products before making parts
