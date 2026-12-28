@@ -66,3 +66,12 @@ Save a frontal comparison and grazing close-ups from both ends. Check each disco
 ## Fan and radiator depth
 
 Record the complete envelope in `thickness` and `stackDepth`. Register `padDepth` on each fan and each stock radiator fan in millimetres. It is the combined axial protrusion of compressible pads or seals beyond rigid contacts on both sides. A flush insert contributes zero. Measure from the actual frame, sleeves and hard bosses. Keep screw heads, grilles, reservoirs and spacers in the clearance budget. Never add the depth of fans arranged side by side. Check the thickest mounted station with original, mixed and replacement fans. Verify the boundary with pads shown and removed, and record the uncompressed specification separately.
+
+
+## Factory fan hubs and prewired leads
+
+Trace every included fan from the motor to its connector in same-revision rear build footage. Record the source, timestamp, factory state and optional kits. Distinguish direct headers, passive chains and a powered hub. A hub badge or an ARGB controller alone does not establish PWM support.
+
+- For a powered PWM hub register `fanHub`, all keyed ports with position, axis, up, occupancy, tach and documented current limits, one `control` return to a real motherboard header and a `power` SATA inlet. Record lighting separately. Keep the SATA pigtail visible when stowing demonstration leads. Leave unverified limits unknown.
+- Use `ports[].slots` for preferences. Bind each prewired fan with `ports[].factory` containing its unique `slot`, `source`, `grade` (observed or inferred) and `via` waypoints in installed case millimetres. Match both plug tangents after straight sections. Register the captive segment as `lead.fixed` up to `lead.at`. Keep the PSU cable bend volume and occupied trays explicit.
+- Inspect both sides in the shipped viewer, with and without the radiator, fan swaps, disconnection, hub movement and blocked passages. Verify keyed seating and sweep full wire diameters through grommets, straps, hinges, tray walls and the top rail. Reuse a factory path only when the installed geometry, bends, length and neighbouring wires permit it. Prove a single board return and independent SATA power, release empty ports and report failed and unverified links separately.
