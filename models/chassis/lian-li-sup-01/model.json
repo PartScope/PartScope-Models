@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "lian-li-sup-01",
+  "version": "1.0.0",
+  "name": "SUP01",
+  "brand": "LIAN LI",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "c003944fd6c85fe5ea868a6f50bab6dd568154ff59ab9ba3f0a7f8442a0cc21b",
+    "cover.webp": "4beaec65c54ac0ce3b0d75be3ad07b13bf8fb10babd5fb509a6de18de61a660f",
+    "credits.json": "5ff85d2e885815a8521cbc72c3179b19cc10708cb6df2c6ebfeb0fb5ea486fd2",
+    "fit.glb.br": "d75ed6dfdf0d82ed6341573707f545b4d70cc633fe584ad760e9492235009a73",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "5aa264b95d59f61d2f77e0e04b371bddca4d5046ec4f093844edf6a85301952c",
+    "product.glb.br": "d75ed6dfdf0d82ed6341573707f545b4d70cc633fe584ad760e9492235009a73",
+    "product.json": "c65efbd7ebfd514f6fcc5566859bddefe653d5db64898e169cdc1f2e249a2bfe",
+    "sources.json": "799700c7b59fa37c9f3459195097936808c637e6af5cd22eaf009bdc7836c50f",
+    "vendor.webp": "78121fc1584af4a9854835c673f66e479662ad29b5b9fcfd8aeb2d665ee737ea",
+    "viewer.json": "f39af769c1fd0d9e212b6f7f7d4c7a4bfcde2fbe960dfc45be166caf1b319b75"
+  }
+}
