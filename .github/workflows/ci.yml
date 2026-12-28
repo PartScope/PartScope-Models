@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: PartScope/PartScope
-          ref: f9d3b38729074a66e5f1ed87e7c2859283ec29db
+          ref: dc7030169cb5869387da8f374070ce00ecfc14c8
           path: application
           persist-credentials: false
       - run: npm ci --prefix application --no-audit --no-fund
