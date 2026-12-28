@@ -1,0 +1,62 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 101,
+    "at": "2026-12-28T08:36:00.905Z"
+  },
+  "links": [
+    "https://storage-asset.msi.com/datasheet/vga/us/GeForce-RTX-5090-32G-LIGHTNING-Z.pdf",
+    [
+      "BRO 兄弟水冷 · 同卡拆解",
+      "https://www.bilibili.com/video/BV1U4d5B4EKU/?t=50",
+      "00:50 至 01:45，原装背板、PCB、铜底垫片和圆形泵。分体改装件未混入模型。"
+    ],
+    [
+      "KitGuru · 同型号实拍及 MSI 板图",
+      "https://www.kitguru.net/components/graphic-cards/dominic-moass/msi-rtx-5090-lightning-z-costs-5k-pulls-over-1000w/all/1/",
+      "MS-V530 VER:9.3 正背面、肩线与机内屏幕。"
+    ],
+    [
+      "Igor’s Lab · PCB 微距",
+      "https://www.igorslab.de/en/msi-geforce-rtx-5090-lightning-z-review-lightning-with-two-faces-and-the-battle-of-engineers-against-nvidias-walls/3/",
+      "核心供电、显存、两枚控制器和 ROM 字样。"
+    ],
+    [
+      "PTT PC_Shopping · 开箱及拆扇",
+      "https://www.ptt.cc/bbs/PC_Shopping/M.1777649013.A.2EB.html",
+      "45 cm 管长、12 扁管、两档鳍距、九叶风扇、双路连接器与 BIOS。"
+    ],
+    [
+      "TechSpot · 同版拆机",
+      "https://www.techspot.com/review/3087-msi-rtx-5090-lighting-z/",
+      "背板七颗螺丝、冷头十颗、挡板两颗。风扇导线共用管套。"
+    ],
+    [
+      "NVIDIA · Blackwell 白皮书",
+      "https://images.nvidia.cn/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf",
+      "附录 A 区分 GB202 满配和 RTX 5090 启用资源。"
+    ],
+    [
+      "TechPowerUp · GB202 裸片分析",
+      "https://www.techpowerup.com/331657/nvidia-gb202-blackwell-die-exposed-shows-the-massive-24-576-cuda-core-configuration",
+      "用于自绘功能分区，未嵌入原图。"
+    ]
+  ],
+  "notes": "微星 G5090-32LZ，MS-V530 VER:9.3。以同版裸板、BRO 原装拆解及量产卡实拍配准。额定卡身和冷排分别为 260 × 151 × 61、394 × 120 × 56 mm，挡板舌与软管另计。原装 8 英寸屏为静态样机图示。45 cm 开箱管长的起止点不详，装机估用 424 mm，曲率、端距、灯珠、泵腔、风扇电机、焊端及小件位置均有推断。包装内另附的竖装架和改装水冷套件不属于这里的显卡本体。",
+  "revision": "G5090-32LZ",
+  "adapter": "workbench",
+  "review": {
+    "parts": 101,
+    "triangles": 2171648,
+    "materials": 123,
+    "grades": {
+      "verified": 8,
+      "observed": 64,
+      "inferred": 29
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}

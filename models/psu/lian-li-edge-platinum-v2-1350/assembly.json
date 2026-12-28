@@ -1,0 +1,379 @@
+{
+  "name": "EDGE Platinum V2 1350W",
+  "info": {
+    "size": [
+      182,
+      86,
+      150
+    ],
+    "factor": "ATX",
+    "watts": 1350,
+    "eps": 3,
+    "gpu16": 1,
+    "gpu16Ports": 1,
+    "gpu16Sockets": 1,
+    "gpu16Type": "12V-2x6",
+    "shared8": 6,
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "rotor-magnet"
+        ],
+        "center": [
+          20.83797,
+          0,
+          25.245
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      }
+    ],
+    "bodyCenter": [
+      -2.66203,
+      0,
+      -0.245
+    ],
+    "outlets": {
+      "cpu-pcie-1": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          55.4,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "cpu-pcie-2": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          36.65,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "cpu-pcie-3": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          17.9,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "cpu-pcie-4": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          -0.85,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "cpu-pcie-5": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          -19.6,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "cpu-pcie-6": {
+        "role": "cpu-pcie",
+        "at": [
+          -69.06203,
+          -38.35,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "plug": [
+          17.88,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "peripheral-1": {
+        "role": "sata",
+        "at": [
+          -83.20203,
+          57.56,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "plug": [
+          13.6,
+          9.46
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "peripheral-2": {
+        "role": "sata",
+        "at": [
+          -83.20203,
+          43.04,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "plug": [
+          13.6,
+          9.46
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "peripheral-3": {
+        "role": "sata",
+        "at": [
+          -83.20203,
+          28.52,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "plug": [
+          13.6,
+          9.46
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "mb18": {
+        "role": "atx",
+        "at": [
+          -83.20203,
+          -2.61,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "plug": [
+          38.81,
+          9.55
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "mb10": {
+        "role": "atx",
+        "at": [
+          -83.20203,
+          -34.41,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "plug": [
+          22,
+          9.53
+        ],
+        "depth": 16,
+        "grade": "observed"
+      },
+      "gpu-hpp": {
+        "role": "gpu16",
+        "at": [
+          -75.11203,
+          -55.54,
+          -22.535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "sense": [
+          0,
+          1,
+          0
+        ],
+        "plug": [
+          18.84,
+          10.8
+        ],
+        "depth": 17,
+        "grade": "observed"
+      }
+    },
+    "gpuLead": {
+      "overallLength": 650,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view",
+      "part": "gpu-hpp"
+    },
+    "gpuLeads": [
+      {
+        "overallLength": 650,
+        "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view",
+        "part": "gpu-hpp"
+      }
+    ],
+    "gpuLeadShort": {
+      "overallLength": 200,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view",
+      "part": "gpu-hpp"
+    },
+    "cpuLead": {
+      "overallLength": 700,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view"
+    },
+    "atxLead": {
+      "overallLength": 600,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view"
+    },
+    "atxLeadShort": {
+      "overallLength": 200,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view"
+    },
+    "pcieLead": {
+      "overallLength": 550,
+      "source": "https://drive.google.com/file/d/1JizcpGo3Vzr3OQh_MwpsjTNcfKleWEc9/view",
+      "singles": 3,
+      "ports": [
+        "cpu-pcie-1",
+        "cpu-pcie-2",
+        "cpu-pcie-3",
+        "cpu-pcie-4",
+        "cpu-pcie-5",
+        "cpu-pcie-6"
+      ]
+    }
+  }
+}

@@ -19,6 +19,7 @@ export const categories = [
   'cooler',
   'bay',
   'aic',
+  'support',
 ]
 export const mib = 1024 ** 2
 export const maxAsset = 25 * mib

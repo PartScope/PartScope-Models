@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "havn-hs-360-vgpu",
+  "version": "1.0.1",
+  "name": "HS 360 VGPU",
+  "brand": "HAVN",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "63bc4b5ea94e432662819476054dab91f00165a5705b7ea4ad62a82af8b8a00f",
+    "cover.webp": "080153e711cfc40f30ff753ec03966aad6dfe8cd1b87f4086839fffd43707c7b",
+    "credits.json": "7d6b3f0d134c53bc0e7bcda2fe4216b2f62df90cdf149a314eb8eafe9f5afe0e",
+    "fit.glb.br": "bb9183d4a94a8171777d8b746ee5c9c66e5845972cd299da8013fcdf1fa31436",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "357bee10c6ba38641cdb17542d533f450bc5fa9302a26c8809e0b67f0405a0c7",
+    "product.glb.br": "bb9183d4a94a8171777d8b746ee5c9c66e5845972cd299da8013fcdf1fa31436",
+    "product.json": "5b4782cbca8a6831ef5c6443758fb65e3402a79e873e9ee8f4f1bf51fac93be3",
+    "sources.json": "72bebb6f2330ad1434bd734156f58ba681eea36f9d618bb8caca47b216f4cd55",
+    "vendor.webp": "bb195979cfb1d602fa5eea616cd060714e342295b4c28ceda0bcb8abcbdd5a1a",
+    "viewer.json": "a086556fd4f651f515ad2affd4139fae9751ee96bcb04f5d1c75af7096fd58c3"
+  }
+}

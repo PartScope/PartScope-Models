@@ -1,0 +1,3433 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "card-edge"
+      },
+      {
+        "id": "cn1"
+      },
+      {
+        "id": "jp1"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "routes"
+      },
+      {
+        "id": "board-screws"
+      },
+      {
+        "id": "board-posts"
+      },
+      {
+        "id": "pan"
+      },
+      {
+        "id": "pan-bosses"
+      },
+      {
+        "id": "lid"
+      },
+      {
+        "id": "lips"
+      },
+      {
+        "id": "cover-screws"
+      },
+      {
+        "id": "bracket"
+      },
+      {
+        "id": "ear"
+      },
+      {
+        "id": "bracket-tabs"
+      },
+      {
+        "id": "bracket-screws"
+      },
+      {
+        "id": "e1-pillars"
+      },
+      {
+        "id": "e1-screws"
+      },
+      {
+        "id": "e3-shoes"
+      },
+      {
+        "id": "e3-screws"
+      },
+      {
+        "id": "volute"
+      },
+      {
+        "id": "fan-inlet"
+      },
+      {
+        "id": "fan-base"
+      },
+      {
+        "id": "fan-bolts"
+      },
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "armature"
+      },
+      {
+        "id": "spindle"
+      },
+      {
+        "id": "bearing"
+      },
+      {
+        "id": "stator"
+      },
+      {
+        "id": "winding"
+      },
+      {
+        "id": "fan-pcb"
+      },
+      {
+        "id": "pwm-root"
+      },
+      {
+        "id": "pwm-lead"
+      },
+      {
+        "id": "cable-tie"
+      },
+      {
+        "id": "pwm-plug"
+      },
+      {
+        "id": "act"
+      },
+      {
+        "id": "pwr"
+      },
+      {
+        "id": "smd"
+      },
+      {
+        "id": "smt-pads"
+      },
+      {
+        "id": "gen"
+      },
+      {
+        "id": "legend"
+      }
+    ],
+    "shots": {
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "card-edge": {
+        "main": {
+          "view": "detail",
+          "target": "card-edge",
+          "frame": [
+            "card-edge"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.145,
+            -0.78,
+            0.82
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "cn1": {
+        "main": {
+          "view": "detail",
+          "target": "cn1",
+          "frame": [
+            "cn1"
+          ],
+          "fit": 1.46,
+          "direction": [
+            1,
+            0.02,
+            0.256
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "jp1": {
+        "main": {
+          "view": "detail",
+          "target": "jp1",
+          "frame": [
+            "jp1"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "legend",
+            "gen",
+            "cn1"
+          ],
+          "lit": []
+        }
+      },
+      "routes": {
+        "main": {
+          "view": "detail",
+          "target": "routes",
+          "frame": [
+            "routes"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "legend",
+            "gen",
+            "cn1"
+          ],
+          "lit": []
+        }
+      },
+      "board-screws": {
+        "main": {
+          "view": "detail",
+          "target": "board-screws",
+          "frame": [
+            "board-screws"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "board-posts": {
+        "main": {
+          "view": "detail",
+          "target": "board-posts",
+          "frame": [
+            "board-posts"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -0.18,
+            0.24,
+            -1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "pan",
+            "board-screws",
+            "pcb",
+            "legend",
+            "routes",
+            "lands"
+          ],
+          "lit": []
+        }
+      },
+      "pan": {
+        "main": {
+          "view": "detail",
+          "target": "pan",
+          "frame": [
+            "pan"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -0.18,
+            0.24,
+            -1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "pan-bosses": {
+        "main": {
+          "view": "detail",
+          "target": "pan-bosses",
+          "frame": [
+            "pan-bosses"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -0.18,
+            0.24,
+            -1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "pan"
+          ],
+          "lit": []
+        }
+      },
+      "lid": {
+        "main": {
+          "view": "detail",
+          "target": "lid",
+          "frame": [
+            "lid"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "lips": {
+        "main": {
+          "view": "detail",
+          "target": "lips",
+          "frame": [
+            "lips"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "cover-screws": {
+        "main": {
+          "view": "detail",
+          "target": "cover-screws",
+          "frame": [
+            "cover-screws"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips"
+          ],
+          "lit": []
+        }
+      },
+      "bracket": {
+        "main": {
+          "view": "detail",
+          "target": "bracket",
+          "frame": [
+            "bracket"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -1,
+            0.13,
+            0.15
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "ear": {
+        "main": {
+          "view": "detail",
+          "target": "ear",
+          "frame": [
+            "ear"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -1,
+            0.13,
+            0.15
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "bracket-tabs": {
+        "main": {
+          "view": "detail",
+          "target": "bracket-tabs",
+          "frame": [
+            "bracket-tabs"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -1,
+            0.13,
+            0.15
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "bracket-screws": {
+        "main": {
+          "view": "detail",
+          "target": "bracket-screws",
+          "frame": [
+            "bracket-screws"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -1,
+            0.13,
+            0.15
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "e1-pillars": {
+        "main": {
+          "view": "detail",
+          "target": "e1-pillars",
+          "frame": [
+            "e1-pillars"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "e1-screws": {
+        "main": {
+          "view": "detail",
+          "target": "e1-screws",
+          "frame": [
+            "e1-screws"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "e3-shoes": {
+        "main": {
+          "view": "detail",
+          "target": "e3-shoes",
+          "frame": [
+            "e3-shoes"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "e3-screws": {
+        "main": {
+          "view": "detail",
+          "target": "e3-screws",
+          "frame": [
+            "e3-screws"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "volute": {
+        "main": {
+          "view": "detail",
+          "target": "volute",
+          "frame": [
+            "volute"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "fan-inlet": {
+        "main": {
+          "view": "detail",
+          "target": "fan-inlet",
+          "frame": [
+            "fan-inlet"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "fan-base": {
+        "main": {
+          "view": "detail",
+          "target": "fan-base",
+          "frame": [
+            "fan-base"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller",
+            "armature",
+            "spindle"
+          ],
+          "lit": []
+        }
+      },
+      "fan-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "fan-bolts",
+          "frame": [
+            "fan-bolts"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts"
+          ],
+          "lit": []
+        }
+      },
+      "armature": {
+        "main": {
+          "view": "detail",
+          "target": "armature",
+          "frame": [
+            "armature"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller"
+          ],
+          "lit": []
+        }
+      },
+      "spindle": {
+        "main": {
+          "view": "detail",
+          "target": "spindle",
+          "frame": [
+            "spindle"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller"
+          ],
+          "lit": []
+        }
+      },
+      "bearing": {
+        "main": {
+          "view": "detail",
+          "target": "bearing",
+          "frame": [
+            "bearing"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller",
+            "armature",
+            "spindle"
+          ],
+          "lit": []
+        }
+      },
+      "stator": {
+        "main": {
+          "view": "detail",
+          "target": "stator",
+          "frame": [
+            "stator"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller",
+            "armature",
+            "spindle",
+            "winding"
+          ],
+          "lit": []
+        }
+      },
+      "winding": {
+        "main": {
+          "view": "detail",
+          "target": "winding",
+          "frame": [
+            "winding"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller",
+            "armature",
+            "spindle"
+          ],
+          "lit": []
+        }
+      },
+      "fan-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "fan-pcb",
+          "frame": [
+            "fan-pcb"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.184,
+            0.09,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws",
+            "fan-inlet",
+            "fan-bolts",
+            "impeller",
+            "armature",
+            "spindle",
+            "bearing",
+            "stator",
+            "winding"
+          ],
+          "lit": []
+        }
+      },
+      "pwm-root": {
+        "main": {
+          "view": "detail",
+          "target": "pwm-root",
+          "frame": [
+            "pwm-root"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "pwm-lead": {
+        "main": {
+          "view": "detail",
+          "target": "pwm-lead",
+          "frame": [
+            "pwm-lead"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "cable-tie": {
+        "main": {
+          "view": "detail",
+          "target": "cable-tie",
+          "frame": [
+            "cable-tie"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "pwm-plug": {
+        "main": {
+          "view": "detail",
+          "target": "pwm-plug",
+          "frame": [
+            "pwm-plug"
+          ],
+          "fit": 1.28,
+          "direction": [
+            -1,
+            -0.54,
+            0.43
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "act": {
+        "main": {
+          "view": "detail",
+          "target": "act",
+          "frame": [
+            "act"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "pwr": {
+        "main": {
+          "view": "detail",
+          "target": "pwr",
+          "frame": [
+            "pwr"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "smd": {
+        "main": {
+          "view": "detail",
+          "target": "smd",
+          "frame": [
+            "smd"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "smt-pads": {
+        "main": {
+          "view": "detail",
+          "target": "smt-pads",
+          "frame": [
+            "smt-pads"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "gen": {
+        "main": {
+          "view": "detail",
+          "target": "gen",
+          "frame": [
+            "gen"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      },
+      "legend": {
+        "main": {
+          "view": "detail",
+          "target": "legend",
+          "frame": [
+            "legend"
+          ],
+          "fit": 1.28,
+          "direction": [
+            0.087,
+            -0.21,
+            1
+          ],
+          "hidden": [
+            "lid",
+            "lips",
+            "cover-screws"
+          ],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "pcb": "pcb",
+      "card-edge": "card-edge",
+      "cn1": "cn1",
+      "jp1": "jp1",
+      "lands": "lands",
+      "routes": "routes",
+      "board-screws": "board-screws",
+      "board-posts": "board-posts",
+      "pan": "pan",
+      "pan-bosses": "pan-bosses",
+      "lid": "lid",
+      "lips": "lips",
+      "cover-screws": "cover-screws",
+      "bracket": "bracket",
+      "ear": "ear",
+      "bracket-tabs": "bracket-tabs",
+      "bracket-screws": "bracket-screws",
+      "e1-pillars": "e1-pillars",
+      "e1-screws": "e1-screws",
+      "e3-shoes": "e3-shoes",
+      "e3-screws": "e3-screws",
+      "volute": "volute",
+      "fan-inlet": "fan-inlet",
+      "fan-base": "fan-base",
+      "fan-bolts": "fan-bolts",
+      "impeller": "impeller",
+      "armature": "armature",
+      "spindle": "spindle",
+      "bearing": "bearing",
+      "stator": "stator",
+      "winding": "winding",
+      "fan-pcb": "fan-pcb",
+      "pwm-root": "pwm-root",
+      "pwm-lead": "pwm-lead",
+      "cable-tie": "cable-tie",
+      "pwm-plug": "pwm-plug",
+      "act": "act",
+      "pwr": "pwr",
+      "smd": "smd",
+      "smt-pads": "smt-pads",
+      "gen": "gen",
+      "legend": "legend"
+    },
+    "markers": [
+      {
+        "part": "pcb",
+        "owner": "pcb",
+        "origin": [
+          74.878,
+          61.09619,
+          -4.4385
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "cn1",
+        "owner": "cn1",
+        "origin": [
+          87.593,
+          43.85319,
+          0.9530000000000003
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "lid",
+        "owner": "lid",
+        "origin": [
+          156.02801,
+          52.09819,
+          9.7115
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "lips",
+        "owner": "lips",
+        "origin": [
+          157.0035,
+          52.11,
+          9.725885
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "cover-screws",
+        "owner": "cover-screws",
+        "origin": [
+          166.62194,
+          52.09819,
+          -0.43637999999999977
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.49,
+          -0.81,
+          1.36
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.075,
+          0.09,
+          -1
+        ],
+        "yaw": 0
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.019,
+          0.063,
+          1
+        ],
+        "hidden": [
+          "lid",
+          "lips",
+          "cover-screws",
+          "e1-pillars",
+          "e1-screws",
+          "e3-shoes",
+          "e3-screws"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          -0.42,
+          -1,
+          0.69
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "R27C V1.1 · 直通转接板",
+      "name": "R27C V1.1 · 直通转接板",
+      "subtitle": "R27C V1.1 · 直通转接板",
+      "title": "R27C V1.1 · 直通转接板",
+      "description": "外形尺寸和孔位依原厂 ADT-R27C-001。正面可见板号 V1.1，CN1 与 CN2 之间无可见协议转换芯片。五处开孔穿过板芯与两层阻焊。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "card-edge",
+      "part": "card-edge",
+      "label": "CN2 · PCIe 5.0 ×4 卡边",
+      "name": "CN2 · PCIe 5.0 ×4 卡边",
+      "subtitle": "CN2 · PCIe 5.0 ×4 卡边",
+      "title": "CN2 · PCIe 5.0 ×4 卡边",
+      "description": "使用工坊 CEM 5.0 ×4 版型。双面各 11 + 21 条硬金，1 mm 节距，键槽接入板体内的圆弧退刀口。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "cn1",
+      "part": "cn1",
+      "label": "CN1 · EDSFF 1C 共用卧座",
+      "name": "CN1 · EDSFF 1C 共用卧座",
+      "subtitle": "CN1 · EDSFF 1C 共用卧座",
+      "title": "CN1 · EDSFF 1C 共用卧座",
+      "description": "R27C 专用主机端，E1.S 与 E3.S 共用 0.60 mm 节距的 28 对触点。按 SFF-TA-1002 G=3.05 mm 低座变体复原，槽口向卡尾。两种盘用不同固定件，任一时刻只能接一块。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "port"
+    },
+    {
+      "id": "jp1",
+      "part": "jp1",
+      "label": "JP1 · 预留指示灯焊孔",
+      "name": "JP1 · 预留指示灯焊孔",
+      "subtitle": "JP1 · 预留指示灯焊孔",
+      "title": "JP1 · 预留指示灯焊孔",
+      "description": "实拍只见两处贯通焊孔，没有排针。V1.0 原理图标记 2.54 mm 间距、3V3AUX 经 R8 至 LED#，V1.1 的引线定义未复测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "port"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "安装环与信号过孔",
+      "name": "安装环与信号过孔",
+      "subtitle": "安装环与信号过孔",
+      "title": "安装环与信号过孔",
+      "description": "安装环和 CN1 焊端参照正面照片与 1C 机械图。阻焊下小孔的位置和背面焊盘形状为估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "routes",
+      "part": "routes",
+      "label": "PCIe 差分对与参考时钟",
+      "name": "PCIe 差分对与参考时钟",
+      "subtitle": "PCIe 差分对与参考时钟",
+      "title": "PCIe 差分对与参考时钟",
+      "description": "原理图 V1.0 显示 PET、PER 各四对和一对参考时钟。正面依可见走向，背面示意扇出。未实测走线、阻抗或层叠。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "trace"
+    },
+    {
+      "id": "board-screws",
+      "part": "board-screws",
+      "label": "五枚压板螺钉",
+      "name": "五枚压板螺钉",
+      "subtitle": "五枚压板螺钉",
+      "title": "五枚压板螺钉",
+      "description": "五枚黑色十字头固定载板。右侧中央一枚在 1C 插座下方，螺纹按实拍孔径估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "board-posts",
+      "part": "board-posts",
+      "label": "载板隔柱与承压环",
+      "name": "载板隔柱与承压环",
+      "subtitle": "载板隔柱与承压环",
+      "title": "载板隔柱与承压环",
+      "description": "根据卡边厚度、焊脚和底板间隙推定柱高。压板螺钉由正面装入。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "pan",
+      "part": "pan",
+      "label": "BK3 黑色承载底盘",
+      "name": "BK3 黑色承载底盘",
+      "subtitle": "BK3 黑色承载底盘",
+      "title": "BK3 黑色承载底盘",
+      "description": "同版实拍为长实心底盘，保留定位长孔、安装孔及 1C 口旁切口。R27C 无罩版的两块大矩形窗不在这版出现。厚度和内折边按 85 mm 外廓及盘厚拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "pan-bosses",
+      "part": "pan-bosses",
+      "label": "侧板螺母座与底边",
+      "name": "侧板螺母座与底边",
+      "subtitle": "侧板螺母座与底边",
+      "title": "侧板螺母座与底边",
+      "description": "侧向螺钉对应内折边的螺母座，尾面两枚水平紧固。安装部位可辨，内侧折弯半径和支座位置由端视图估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "lid",
+      "part": "lid",
+      "label": "金属整盖与进气口",
+      "name": "金属整盖与进气口",
+      "subtitle": "金属整盖与进气口",
+      "title": "金属整盖与进气口",
+      "description": "平整喷黑盖板，正面只有圆形吸入口。拆下长边和尾端螺钉后，盖板沿 +Z 离开，露出单个盘位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "lips",
+      "part": "lips",
+      "label": "上盖折边与卡尾缺口",
+      "name": "上盖折边与卡尾缺口",
+      "subtitle": "上盖折边与卡尾缺口",
+      "title": "上盖折边与卡尾缺口",
+      "description": "上、下两条折边随盖板离开。卡尾底角留独立缺口，四芯 PWM 线束从缺口引出。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "cover-screws",
+      "part": "cover-screws",
+      "label": "两侧及尾端盖板螺钉",
+      "name": "两侧及尾端盖板螺钉",
+      "subtitle": "两侧及尾端盖板螺钉",
+      "title": "两侧及尾端盖板螺钉",
+      "description": "依据三个侧视图分别布置，风扇引线处留有开口。实际螺距及攻牙深度待核。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "bracket",
+      "part": "bracket",
+      "label": "全高单槽挡板 · 十二道排风孔",
+      "name": "全高单槽挡板 · 十二道排风孔",
+      "subtitle": "全高单槽挡板 · 十二道排风孔",
+      "title": "全高单槽挡板 · 十二道排风孔",
+      "description": "按全高 121 mm 和实物正面数取十二条长圆孔。沿 -X 通向机外，底部收窄成导向舌。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "ear",
+      "part": "ear",
+      "label": "机箱固定耳与螺钉缺口",
+      "name": "机箱固定耳与螺钉缺口",
+      "subtitle": "机箱固定耳与螺钉缺口",
+      "title": "机箱固定耳与螺钉缺口",
+      "description": "折耳总厚向 21.6 mm，U 形侧开口对准标准固定点，耳片延伸到机箱外。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "bracket-tabs",
+      "part": "bracket-tabs",
+      "label": "两条挡板折脚",
+      "name": "两条挡板折脚",
+      "subtitle": "两条挡板折脚",
+      "title": "两条挡板折脚",
+      "description": "从挡板折入底盘，两处黑色螺钉将挡板和风道结合。依据同版装配图，仅下、中两脚折入。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "bracket-screws",
+      "part": "bracket-screws",
+      "label": "挡板到底盘的两处紧固",
+      "name": "挡板到底盘的两处紧固",
+      "subtitle": "挡板到底盘的两处紧固",
+      "title": "挡板到底盘的两处紧固",
+      "description": "由实拍挡板端露出的锁紧头配准，下脚和中脚分别落在底盘内侧。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "e1-pillars",
+      "part": "e1-pillars",
+      "label": "E1.S 带壳盘 · 黄铜双柱",
+      "name": "E1.S 带壳盘 · 黄铜双柱",
+      "subtitle": "E1.S 带壳盘 · 黄铜双柱",
+      "title": "E1.S 带壳盘 · 黄铜双柱",
+      "description": "按 D7-PS1010 耳片调整，孔轴相距 26.50 mm。采用同版照片的带壳盘固定方案，柱高为模型推算值。换装 E3.S 时取下。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "e1-screws",
+      "part": "e1-screws",
+      "label": "E1.S 耳片压紧件",
+      "name": "E1.S 耳片压紧件",
+      "subtitle": "E1.S 耳片压紧件",
+      "title": "E1.S 耳片压紧件",
+      "description": "由鳍片侧装入，帽沿落在直径 4.70 mm 的台阶孔内。螺纹及夹紧力未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "e3-shoes",
+      "part": "e3-shoes",
+      "label": "E3.S 端部托座",
+      "name": "E3.S 端部托座",
+      "subtitle": "E3.S 端部托座",
+      "title": "E3.S 端部托座",
+      "description": "按 CM9-R 端面两个 M3 孔和 R27C 尾端照片反推，托座通过底板长孔定位。随盘型号更换，未见同款 CM9-R 锁紧实拍。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "e3-screws",
+      "part": "e3-screws",
+      "label": "E3.S 端面螺钉",
+      "name": "E3.S 端面螺钉",
+      "subtitle": "E3.S 端面螺钉",
+      "title": "E3.S 端面螺钉",
+      "description": "两枚水平螺钉朝 -X 装入端面的 M3 孔，名义拧入量 3.25 mm。底座螺钉从底盘背面压紧。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "volute",
+      "part": "volute",
+      "label": "离心风机 · 渐扩蜗壳",
+      "name": "离心风机 · 渐扩蜗壳",
+      "subtitle": "离心风机 · 渐扩蜗壳",
+      "title": "离心风机 · 渐扩蜗壳",
+      "description": "由同版风扇照片确认方形直出口贴近盘尾，外周两处斜对角螺孔。气流从正面圆孔吸入，由 -X 向盘体和尾挡板送出。蜗壳内部截面根据进气口拟合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "fan-inlet",
+      "part": "fan-inlet",
+      "label": "蜗壳进风盖与方向箭头",
+      "name": "蜗壳进风盖与方向箭头",
+      "subtitle": "蜗壳进风盖与方向箭头",
+      "title": "蜗壳进风盖与方向箭头",
+      "description": "进气盖有浅筋、环形边和向挡板端的出风箭头。入口中心距上盖孔轴约 0.53 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "fan-base",
+      "part": "fan-base",
+      "label": "风机背壳及出线槽",
+      "name": "风机背壳及出线槽",
+      "subtitle": "风机背壳及出线槽",
+      "title": "风机背壳及出线槽",
+      "description": "按实拍底端出线补建背壳与电机承台。内部线束藏在背壳下面，未获得背壳拆解照。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-bolts",
+      "part": "fan-bolts",
+      "label": "风机对角固定件",
+      "name": "风机对角固定件",
+      "subtitle": "风机对角固定件",
+      "title": "风机对角固定件",
+      "description": "两枚十字头穿过风机斜对角安装耳并在底盘固定，中心距和杆长参考照片拟合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "29 片弯叶与塑料轮毂",
+      "name": "29 片弯叶与塑料轮毂",
+      "subtitle": "29 片弯叶与塑料轮毂",
+      "title": "29 片弯叶与塑料轮毂",
+      "description": "同版照片环形采样显示 29 个周期。沿轴高改变弯度与叶厚。依据出风方向从进气面看作逆时针演示，转速和叶尖半径按比例推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "armature",
+      "part": "armature",
+      "label": "钢杯与环形永磁体",
+      "name": "钢杯与环形永磁体",
+      "subtitle": "钢杯与环形永磁体",
+      "title": "钢杯与环形永磁体",
+      "description": "按薄型无刷风机外转子结构补建磁环、回磁钢杯和配重胶。随叶轮转动。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "spindle",
+      "part": "spindle",
+      "label": "叶轮转轴与挡圈",
+      "name": "叶轮转轴与挡圈",
+      "subtitle": "叶轮转轴与挡圈",
+      "title": "叶轮转轴与挡圈",
+      "description": "抛光轴从钢杯压入，轴线与叶轮及磁环相同，实际直径未测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "bearing",
+      "part": "bearing",
+      "label": "轴套和润滑密封",
+      "name": "轴套和润滑密封",
+      "subtitle": "轴套和润滑密封",
+      "title": "轴套和润滑密封",
+      "description": "常见含油铜套结构示意。轴承型式无同版拆解证明，软封与轴承座保持静止。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "stator",
+      "part": "stator",
+      "label": "定子铁芯 · 分层硅钢片",
+      "name": "定子铁芯 · 分层硅钢片",
+      "subtitle": "定子铁芯 · 分层硅钢片",
+      "title": "定子铁芯 · 分层硅钢片",
+      "description": "四槽叠片用于解释电磁驱动原理。没有磁极、绕组相数或槽数实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "winding",
+      "part": "winding",
+      "label": "定子漆包铜线圈",
+      "name": "定子漆包铜线圈",
+      "subtitle": "定子漆包铜线圈",
+      "title": "定子漆包铜线圈",
+      "description": "按四槽内定子分别绕制铜线并引回驱动板，反映绕组位置。未核实匝数和线径。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "fan-pcb",
+      "part": "fan-pcb",
+      "label": "圆形驱动板与测速回路",
+      "name": "圆形驱动板与测速回路",
+      "subtitle": "圆形驱动板与测速回路",
+      "title": "圆形驱动板与测速回路",
+      "description": "根据四线无刷风机补建圆形驱动板、测速传感器、驱动 IC 与贴片阻容。内部元件型号、脚位和布局均未证实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "pwm-root",
+      "part": "pwm-root",
+      "label": "机内四芯引线",
+      "name": "机内四芯引线",
+      "subtitle": "机内四芯引线",
+      "title": "机内四芯引线",
+      "description": "实拍可见风机下方四芯并行短段及右下角出线。电机到背壳内槽的路径为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "pwm-lead",
+      "part": "pwm-lead",
+      "label": "四芯 PWM 线束",
+      "name": "四芯 PWM 线束",
+      "subtitle": "四芯 PWM 线束",
+      "title": "四芯 PWM 线束",
+      "description": "实物为单独外引线。图鉴示意收线姿态，未取得线长和最小弯曲半径。装机时由卡尾出口重新接向主板。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "cable-tie",
+      "part": "cable-tie",
+      "label": "线束收纳扎带",
+      "name": "线束收纳扎带",
+      "subtitle": "线束收纳扎带",
+      "title": "线束收纳扎带",
+      "description": "按侧面实照表现扎束状态。装机时取下。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "pwm-plug",
+      "part": "pwm-plug",
+      "label": "四针 PWM 线端母头",
+      "name": "四针 PWM 线端母头",
+      "subtitle": "四针 PWM 线端母头",
+      "title": "四针 PWM 线端母头",
+      "description": "复用 2.54 mm 间距线端母头。四针插面朝 -X，反向四个线孔承接压接端子。电流和线长待核。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "port"
+    },
+    {
+      "id": "act",
+      "part": "act",
+      "label": "D1 · ACT 黄色指示灯",
+      "name": "D1 · ACT 黄色指示灯",
+      "subtitle": "D1 · ACT 黄色指示灯",
+      "title": "D1 · ACT 黄色指示灯",
+      "description": "原理图采用 LED_Y。厂方说明此板正常通电时两灯常亮，演示为静态点亮。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "light"
+    },
+    {
+      "id": "pwr",
+      "part": "pwr",
+      "label": "D2 · PWR 绿色指示灯",
+      "name": "D2 · PWR 绿色指示灯",
+      "subtitle": "D2 · PWR 绿色指示灯",
+      "title": "D2 · PWR 绿色指示灯",
+      "description": "按 V1.0 指示回路，D2 从 12 V 分支取电。用于状态显示，无可寻址 RGB。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "light"
+    },
+    {
+      "id": "smd",
+      "part": "smd",
+      "label": "R1–R9 与 C1、C2",
+      "name": "R1–R9 与 C1、C2",
+      "subtitle": "R1–R9 与 C1、C2",
+      "title": "R1–R9 与 C1、C2",
+      "description": "按同版正面密度布置。V1.0 原理图的两只 1 μF 滤波电容和 9 个电阻位供识别，R4、R5 与 JP1 在旧图标有 NA。本版按 V1.1 装配图放置 R4 与 R5，JP1 按实拍保留空孔，实际阻值待测。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "smd"
+    },
+    {
+      "id": "smt-pads",
+      "part": "smt-pads",
+      "label": "回流焊端与空位",
+      "name": "回流焊端与空位",
+      "subtitle": "回流焊端与空位",
+      "title": "回流焊端与空位",
+      "description": "实物双列贴装区和 1C 座后部可见空位，空焊盘不安装多余器件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "gen",
+      "part": "gen",
+      "label": "Gen-Z 1C 版别签与金色检验区",
+      "name": "Gen-Z 1C 版别签与金色检验区",
+      "subtitle": "Gen-Z 1C 版别签与金色检验区",
+      "title": "Gen-Z 1C 版别签与金色检验区",
+      "description": "按同版照片重排 Gen-Z 1C。右侧金色分格为检查区，不填写无法确认的批次码。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "legend",
+      "part": "legend",
+      "label": "板号、位号、合规标记与安装提示",
+      "name": "板号、位号、合规标记与安装提示",
+      "subtitle": "板号、位号、合规标记与安装提示",
+      "title": "板号、位号、合规标记与安装提示",
+      "description": "依据 R27C V1.1 正面实照重绘，SFF-TA-1002 1C 和两行 Adapter 指示正向可读。器件序列号和未确认的出厂编码留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "print"
+    }
+  ],
+  "data": {
+    "id": "adt-r27c-bk3",
+    "hash": "v-aa51cf0ea1554b",
+    "assetId": "v-aa51cf0ea1554b",
+    "dimensions": {
+      "width": 308.28592,
+      "height": 121.05519,
+      "depth": 21.645
+    },
+    "triangles": 300592,
+    "components": [
+      {
+        "id": "pcb",
+        "name": "R27C V1.1 · 直通转接板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "外形尺寸和孔位依原厂 ADT-R27C-001。正面可见板号 V1.1，CN1 与 CN2 之间无可见协议转换芯片。五处开孔穿过板芯与两层阻焊。",
+        "description": "外形尺寸和孔位依原厂 ADT-R27C-001。正面可见板号 V1.1，CN1 与 CN2 之间无可见协议转换芯片。五处开孔穿过板芯与两层阻焊。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "R27C V1.1 · 直通转接板",
+        "level": "observed",
+        "center": [
+          74.878,
+          61.09619,
+          -5.2385
+        ],
+        "size": [
+          36.32599,
+          75.026,
+          1.6
+        ]
+      },
+      {
+        "id": "card-edge",
+        "name": "CN2 · PCIe 5.0 ×4 卡边",
+        "kind": "contact",
+        "grade": "verified",
+        "detail": "使用工坊 CEM 5.0 ×4 版型。双面各 11 + 21 条硬金，1 mm 节距，键槽接入板体内的圆弧退刀口。",
+        "description": "使用工坊 CEM 5.0 ×4 版型。双面各 11 + 21 条硬金，1 mm 节距，键槽接入板体内的圆弧退刀口。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CN2 · PCIe 5.0 ×4 卡边",
+        "level": "verified",
+        "center": [
+          74.878,
+          102.09619,
+          -5.2385
+        ],
+        "size": [
+          34.3,
+          7,
+          1.57
+        ]
+      },
+      {
+        "id": "cn1",
+        "name": "CN1 · EDSFF 1C 共用卧座",
+        "kind": "port",
+        "grade": "observed",
+        "detail": "R27C 专用主机端，E1.S 与 E3.S 共用 0.60 mm 节距的 28 对触点。按 SFF-TA-1002 G=3.05 mm 低座变体复原，槽口向卡尾。两种盘用不同固定件，任一时刻只能接一块。",
+        "description": "R27C 专用主机端，E1.S 与 E3.S 共用 0.60 mm 节距的 28 对触点。按 SFF-TA-1002 G=3.05 mm 低座变体复原，槽口向卡尾。两种盘用不同固定件，任一时刻只能接一块。",
+        "explode": [
+          0,
+          0,
+          16
+        ],
+        "side": "front",
+        "label": "CN1 · EDSFF 1C 共用卧座",
+        "level": "observed",
+        "center": [
+          87.593,
+          43.85319,
+          -2.18775
+        ],
+        "size": [
+          11.53,
+          22.18,
+          6.2815
+        ]
+      },
+      {
+        "id": "jp1",
+        "name": "JP1 · 预留指示灯焊孔",
+        "kind": "port",
+        "grade": "observed",
+        "detail": "实拍只见两处贯通焊孔，没有排针。V1.0 原理图标记 2.54 mm 间距、3V3AUX 经 R8 至 LED#，V1.1 的引线定义未复测。",
+        "description": "实拍只见两处贯通焊孔，没有排针。V1.0 原理图标记 2.54 mm 间距、3V3AUX 经 R8 至 LED#，V1.1 的引线定义未复测。",
+        "explode": [
+          0,
+          0,
+          4
+        ],
+        "side": "front",
+        "label": "JP1 · 预留指示灯焊孔",
+        "level": "observed",
+        "center": [
+          83.308,
+          28.49619,
+          -5.2385
+        ],
+        "size": [
+          4.4641,
+          1.9241,
+          1.675
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "安装环与信号过孔",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "安装环和 CN1 焊端参照正面照片与 1C 机械图。阻焊下小孔的位置和背面焊盘形状为估计。",
+        "description": "安装环和 CN1 焊端参照正面照片与 1C 机械图。阻焊下小孔的位置和背面焊盘形状为估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "安装环与信号过孔",
+        "level": "inferred",
+        "center": [
+          74.878,
+          59.45389,
+          -5.229
+        ],
+        "size": [
+          35.89004,
+          71.30544,
+          1.675
+        ]
+      },
+      {
+        "id": "routes",
+        "name": "PCIe 差分对与参考时钟",
+        "kind": "trace",
+        "grade": "inferred",
+        "detail": "原理图 V1.0 显示 PET、PER 各四对和一对参考时钟。正面依可见走向，背面示意扇出。未实测走线、阻抗或层叠。",
+        "description": "原理图 V1.0 显示 PET、PER 各四对和一对参考时钟。正面依可见走向，背面示意扇出。未实测走线、阻抗或层叠。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "PCIe 差分对与参考时钟",
+        "level": "inferred",
+        "center": [
+          74.46975,
+          68.19569,
+          -5.2385
+        ],
+        "size": [
+          25.6035,
+          60.719,
+          1.622
+        ]
+      },
+      {
+        "id": "board-screws",
+        "name": "五枚压板螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "五枚黑色十字头固定载板。右侧中央一枚在 1C 插座下方，螺纹按实拍孔径估算。",
+        "description": "五枚黑色十字头固定载板。右侧中央一枚在 1C 插座下方，螺纹按实拍孔径估算。",
+        "explode": [
+          0,
+          0,
+          22
+        ],
+        "side": "front",
+        "label": "五枚压板螺钉",
+        "level": "observed",
+        "center": [
+          74.878,
+          58.71219,
+          -5.5005
+        ],
+        "size": [
+          34.34425,
+          68.27625,
+          4.22
+        ]
+      },
+      {
+        "id": "board-posts",
+        "name": "载板隔柱与承压环",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "根据卡边厚度、焊脚和底板间隙推定柱高。压板螺钉由正面装入。",
+        "description": "根据卡边厚度、焊脚和底板间隙推定柱高。压板螺钉由正面装入。",
+        "explode": [
+          0,
+          0,
+          -14
+        ],
+        "side": "back",
+        "label": "载板隔柱与承压环",
+        "level": "inferred",
+        "center": [
+          74.878,
+          58.71219,
+          -6.8775
+        ],
+        "size": [
+          35.66051,
+          69.59251,
+          1.622
+        ]
+      },
+      {
+        "id": "pan",
+        "name": "BK3 黑色承载底盘",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "同版实拍为长实心底盘，保留定位长孔、安装孔及 1C 口旁切口。R27C 无罩版的两块大矩形窗不在这版出现。厚度和内折边按 85 mm 外廓及盘厚拟合。",
+        "description": "同版实拍为长实心底盘，保留定位长孔、安装孔及 1C 口旁切口。R27C 无罩版的两块大矩形窗不在这版出现。厚度和内折边按 85 mm 外廓及盘厚拟合。",
+        "explode": [
+          0,
+          0,
+          -30
+        ],
+        "side": "back",
+        "label": "BK3 黑色承载底盘",
+        "level": "observed",
+        "center": [
+          154.188,
+          56.69619,
+          -8.4385
+        ],
+        "size": [
+          283.43198,
+          90.432,
+          1.5
+        ]
+      },
+      {
+        "id": "pan-bosses",
+        "name": "侧板螺母座与底边",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "侧向螺钉对应内折边的螺母座，尾面两枚水平紧固。安装部位可辨，内侧折弯半径和支座位置由端视图估计。",
+        "description": "侧向螺钉对应内折边的螺母座，尾面两枚水平紧固。安装部位可辨，内侧折弯半径和支座位置由端视图估计。",
+        "explode": [
+          0,
+          0,
+          -30
+        ],
+        "side": "back",
+        "label": "侧板螺母座与底边",
+        "level": "inferred",
+        "center": [
+          157.858,
+          52.09819,
+          -4.277
+        ],
+        "size": [
+          278.23999,
+          81.834,
+          11.043
+        ]
+      },
+      {
+        "id": "lid",
+        "name": "金属整盖与进气口",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "平整喷黑盖板，正面只有圆形吸入口。拆下长边和尾端螺钉后，盖板沿 +Z 离开，露出单个盘位。",
+        "description": "平整喷黑盖板，正面只有圆形吸入口。拆下长边和尾端螺钉后，盖板沿 +Z 离开，露出单个盘位。",
+        "explode": [
+          0,
+          0,
+          69
+        ],
+        "side": "front",
+        "label": "金属整盖与进气口",
+        "level": "observed",
+        "center": [
+          156.02801,
+          52.09819,
+          8.9615
+        ],
+        "size": [
+          280.98199,
+          81.182,
+          1.5
+        ]
+      },
+      {
+        "id": "lips",
+        "name": "上盖折边与卡尾缺口",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "上、下两条折边随盖板离开。卡尾底角留独立缺口，四芯 PWM 线束从缺口引出。",
+        "description": "上、下两条折边随盖板离开。卡尾底角留独立缺口，四芯 PWM 线束从缺口引出。",
+        "explode": [
+          0,
+          0,
+          69
+        ],
+        "side": "front",
+        "label": "上盖折边与卡尾缺口",
+        "level": "observed",
+        "center": [
+          157.0035,
+          52.11,
+          0.94369
+        ],
+        "size": [
+          283.04902,
+          85.11239,
+          17.56439
+        ]
+      },
+      {
+        "id": "cover-screws",
+        "name": "两侧及尾端盖板螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "依据三个侧视图分别布置，风扇引线处留有开口。实际螺距及攻牙深度待核。",
+        "description": "依据三个侧视图分别布置，风扇引线处留有开口。实际螺距及攻牙深度待核。",
+        "explode": [
+          18,
+          0,
+          85
+        ],
+        "side": "front",
+        "label": "两侧及尾端盖板螺钉",
+        "level": "observed",
+        "center": [
+          166.62194,
+          52.09819,
+          -2.7885
+        ],
+        "size": [
+          265.39211,
+          86.42,
+          4.70424
+        ]
+      },
+      {
+        "id": "bracket",
+        "name": "全高单槽挡板 · 十二道排风孔",
+        "kind": "bracket",
+        "grade": "verified",
+        "detail": "按全高 121 mm 和实物正面数取十二条长圆孔。沿 -X 通向机外，底部收窄成导向舌。",
+        "description": "按全高 121 mm 和实物正面数取十二条长圆孔。沿 -X 通向机外，底部收窄成导向舌。",
+        "explode": [
+          -35,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "全高单槽挡板 · 十二道排风孔",
+        "level": "verified",
+        "center": [
+          11.958,
+          61.26819,
+          0.0005
+        ],
+        "size": [
+          1,
+          119.574,
+          21.644
+        ]
+      },
+      {
+        "id": "ear",
+        "name": "机箱固定耳与螺钉缺口",
+        "kind": "bracket",
+        "grade": "observed",
+        "detail": "折耳总厚向 21.6 mm，U 形侧开口对准标准固定点，耳片延伸到机箱外。",
+        "description": "折耳总厚向 21.6 mm，U 形侧开口对准标准固定点，耳片延伸到机箱外。",
+        "explode": [
+          -35,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "机箱固定耳与螺钉缺口",
+        "level": "observed",
+        "center": [
+          6.2331,
+          0.75809,
+          -1.2695
+        ],
+        "size": [
+          12.46619,
+          1.51619,
+          19.106
+        ]
+      },
+      {
+        "id": "bracket-tabs",
+        "name": "两条挡板折脚",
+        "kind": "bracket",
+        "grade": "observed",
+        "detail": "从挡板折入底盘，两处黑色螺钉将挡板和风道结合。依据同版装配图，仅下、中两脚折入。",
+        "description": "从挡板折入底盘，两处黑色螺钉将挡板和风道结合。依据同版装配图，仅下、中两脚折入。",
+        "explode": [
+          -35,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "两条挡板折脚",
+        "level": "observed",
+        "center": [
+          17.75441,
+          55.49319,
+          -6.8746
+        ],
+        "size": [
+          12.60719,
+          90.06,
+          1.51419
+        ]
+      },
+      {
+        "id": "bracket-screws",
+        "name": "挡板到底盘的两处紧固",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "由实拍挡板端露出的锁紧头配准，下脚和中脚分别落在底盘内侧。",
+        "description": "由实拍挡板端露出的锁紧头配准，下脚和中脚分别落在底盘内侧。",
+        "explode": [
+          -31,
+          0,
+          20
+        ],
+        "side": "front",
+        "label": "挡板到底盘的两处紧固",
+        "level": "observed",
+        "center": [
+          20.878,
+          76.51819,
+          -7.4645
+        ],
+        "size": [
+          4.82424,
+          44.82425,
+          3.28
+        ]
+      },
+      {
+        "id": "e1-pillars",
+        "name": "E1.S 带壳盘 · 黄铜双柱",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "按 D7-PS1010 耳片调整，孔轴相距 26.50 mm。采用同版照片的带壳盘固定方案，柱高为模型推算值。换装 E3.S 时取下。",
+        "description": "按 D7-PS1010 耳片调整，孔轴相距 26.50 mm。采用同版照片的带壳盘固定方案，柱高为模型推算值。换装 E3.S 时取下。",
+        "explode": [
+          0,
+          -11,
+          17
+        ],
+        "side": "front",
+        "label": "E1.S 带壳盘 · 黄铜双柱",
+        "level": "inferred",
+        "center": [
+          202.928,
+          48.23819,
+          -4.39615
+        ],
+        "size": [
+          5.55223,
+          32.05223,
+          11.0547
+        ]
+      },
+      {
+        "id": "e1-screws",
+        "name": "E1.S 耳片压紧件",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "由鳍片侧装入，帽沿落在直径 4.70 mm 的台阶孔内。螺纹及夹紧力未实测。",
+        "description": "由鳍片侧装入，帽沿落在直径 4.70 mm 的台阶孔内。螺纹及夹紧力未实测。",
+        "explode": [
+          0,
+          -11,
+          39
+        ],
+        "side": "front",
+        "label": "E1.S 耳片压紧件",
+        "level": "inferred",
+        "center": [
+          202.928,
+          48.23819,
+          -0.1188
+        ],
+        "size": [
+          4.17424,
+          30.67424,
+          6.5
+        ]
+      },
+      {
+        "id": "e3-shoes",
+        "name": "E3.S 端部托座",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "按 CM9-R 端面两个 M3 孔和 R27C 尾端照片反推，托座通过底板长孔定位。随盘型号更换，未见同款 CM9-R 锁紧实拍。",
+        "description": "按 CM9-R 端面两个 M3 孔和 R27C 尾端照片反推，托座通过底板长孔定位。随盘型号更换，未见同款 CM9-R 锁紧实拍。",
+        "explode": [
+          0,
+          9,
+          17
+        ],
+        "side": "front",
+        "label": "E3.S 端部托座",
+        "level": "inferred",
+        "center": [
+          203.32194,
+          55.15119,
+          -3.5485
+        ],
+        "size": [
+          6.28212,
+          73.23,
+          12.76
+        ]
+      },
+      {
+        "id": "e3-screws",
+        "name": "E3.S 端面螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "两枚水平螺钉朝 -X 装入端面的 M3 孔，名义拧入量 3.25 mm。底座螺钉从底盘背面压紧。",
+        "description": "两枚水平螺钉朝 -X 装入端面的 M3 孔，名义拧入量 3.25 mm。底座螺钉从底盘背面压紧。",
+        "explode": [
+          10,
+          9,
+          26
+        ],
+        "side": "front",
+        "label": "E3.S 端面螺钉",
+        "level": "inferred",
+        "center": [
+          202.14101,
+          55.15119,
+          -1.5288
+        ],
+        "size": [
+          10.436,
+          72.62425,
+          4.62424
+        ]
+      },
+      {
+        "id": "volute",
+        "name": "离心风机 · 渐扩蜗壳",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "由同版风扇照片确认方形直出口贴近盘尾，外周两处斜对角螺孔。气流从正面圆孔吸入，由 -X 向盘体和尾挡板送出。蜗壳内部截面根据进气口拟合。",
+        "description": "由同版风扇照片确认方形直出口贴近盘尾，外周两处斜对角螺孔。气流从正面圆孔吸入，由 -X 向盘体和尾挡板送出。蜗壳内部截面根据进气口拟合。",
+        "explode": [
+          32,
+          0,
+          9
+        ],
+        "side": "front",
+        "label": "离心风机 · 渐扩蜗壳",
+        "level": "observed",
+        "center": [
+          255.02354,
+          52.62979,
+          0.6806
+        ],
+        "size": [
+          78.13669,
+          75.93601,
+          12.35687
+        ]
+      },
+      {
+        "id": "fan-inlet",
+        "name": "蜗壳进风盖与方向箭头",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "进气盖有浅筋、环形边和向挡板端的出风箭头。入口中心距上盖孔轴约 0.53 mm。",
+        "description": "进气盖有浅筋、环形边和向挡板端的出风箭头。入口中心距上盖孔轴约 0.53 mm。",
+        "explode": [
+          32,
+          0,
+          50
+        ],
+        "side": "front",
+        "label": "蜗壳进风盖与方向箭头",
+        "level": "observed",
+        "center": [
+          254.72321,
+          52.6298,
+          7.44893
+        ],
+        "size": [
+          77.54802,
+          75.94801,
+          1.1798
+        ]
+      },
+      {
+        "id": "fan-base",
+        "name": "风机背壳及出线槽",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "按实拍底端出线补建背壳与电机承台。内部线束藏在背壳下面，未获得背壳拆解照。",
+        "description": "按实拍底端出线补建背壳与电机承台。内部线束藏在背壳下面，未获得背壳拆解照。",
+        "explode": [
+          32,
+          0,
+          -20
+        ],
+        "side": "back",
+        "label": "风机背壳及出线槽",
+        "level": "inferred",
+        "center": [
+          254.7232,
+          52.6298,
+          -6.59317
+        ],
+        "size": [
+          77.524,
+          75.924,
+          2.19067
+        ]
+      },
+      {
+        "id": "fan-bolts",
+        "name": "风机对角固定件",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "两枚十字头穿过风机斜对角安装耳并在底盘固定，中心距和杆长参考照片拟合。",
+        "description": "两枚十字头穿过风机斜对角安装耳并在底盘固定，中心距和杆长参考照片拟合。",
+        "explode": [
+          32,
+          0,
+          62
+        ],
+        "side": "front",
+        "label": "风机对角固定件",
+        "level": "observed",
+        "center": [
+          256.5232,
+          51.12979,
+          -0.02207
+        ],
+        "size": [
+          60.36424,
+          61.36424,
+          16.56568
+        ]
+      },
+      {
+        "id": "impeller",
+        "name": "29 片弯叶与塑料轮毂",
+        "kind": "fan",
+        "grade": "observed",
+        "detail": "同版照片环形采样显示 29 个周期。沿轴高改变弯度与叶厚。依据出风方向从进气面看作逆时针演示，转速和叶尖半径按比例推定。",
+        "description": "同版照片环形采样显示 29 个周期。沿轴高改变弯度与叶厚。依据出风方向从进气面看作逆时针演示，转速和叶尖半径按比例推定。",
+        "explode": [
+          32,
+          0,
+          34
+        ],
+        "side": "front",
+        "label": "29 片弯叶与塑料轮毂",
+        "level": "observed",
+        "center": [
+          255.52321,
+          52.62979,
+          1.43538
+        ],
+        "size": [
+          61.62808,
+          61.62807,
+          11.91209
+        ]
+      },
+      {
+        "id": "armature",
+        "name": "钢杯与环形永磁体",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按薄型无刷风机外转子结构补建磁环、回磁钢杯和配重胶。随叶轮转动。",
+        "description": "按薄型无刷风机外转子结构补建磁环、回磁钢杯和配重胶。随叶轮转动。",
+        "explode": [
+          32,
+          0,
+          21
+        ],
+        "side": "front",
+        "label": "钢杯与环形永磁体",
+        "level": "inferred",
+        "center": [
+          255.5232,
+          52.62979,
+          2.25598
+        ],
+        "size": [
+          31.13408,
+          31.13408,
+          8.28868
+        ]
+      },
+      {
+        "id": "spindle",
+        "name": "叶轮转轴与挡圈",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "抛光轴从钢杯压入，轴线与叶轮及磁环相同，实际直径未测。",
+        "description": "抛光轴从钢杯压入，轴线与叶轮及磁环相同，实际直径未测。",
+        "explode": [
+          32,
+          0,
+          27
+        ],
+        "side": "front",
+        "label": "叶轮转轴与挡圈",
+        "level": "inferred",
+        "center": [
+          255.5232,
+          52.62979,
+          0.85829
+        ],
+        "size": [
+          3.07005,
+          3.07006,
+          13.18668
+        ]
+      },
+      {
+        "id": "bearing",
+        "name": "轴套和润滑密封",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "常见含油铜套结构示意。轴承型式无同版拆解证明，软封与轴承座保持静止。",
+        "description": "常见含油铜套结构示意。轴承型式无同版拆解证明，软封与轴承座保持静止。",
+        "explode": [
+          32,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "轴套和润滑密封",
+        "level": "inferred",
+        "center": [
+          255.5232,
+          52.62979,
+          0.04308
+        ],
+        "size": [
+          6.57439,
+          6.57439,
+          10.63794
+        ]
+      },
+      {
+        "id": "stator",
+        "name": "定子铁芯 · 分层硅钢片",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "四槽叠片用于解释电磁驱动原理。没有磁极、绕组相数或槽数实测。",
+        "description": "四槽叠片用于解释电磁驱动原理。没有磁极、绕组相数或槽数实测。",
+        "explode": [
+          32,
+          0,
+          2
+        ],
+        "side": "front",
+        "label": "定子铁芯 · 分层硅钢片",
+        "level": "inferred",
+        "center": [
+          255.52321,
+          52.62979,
+          2.05404
+        ],
+        "size": [
+          23.68405,
+          23.68404,
+          5.31583
+        ]
+      },
+      {
+        "id": "winding",
+        "name": "定子漆包铜线圈",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "按四槽内定子分别绕制铜线并引回驱动板，反映绕组位置。未核实匝数和线径。",
+        "description": "按四槽内定子分别绕制铜线并引回驱动板，反映绕组位置。未核实匝数和线径。",
+        "explode": [
+          32,
+          0,
+          2
+        ],
+        "side": "front",
+        "label": "定子漆包铜线圈",
+        "level": "inferred",
+        "center": [
+          255.52306,
+          52.62965,
+          0.51794
+        ],
+        "size": [
+          21.188,
+          21.188,
+          10.18413
+        ]
+      },
+      {
+        "id": "fan-pcb",
+        "name": "圆形驱动板与测速回路",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "根据四线无刷风机补建圆形驱动板、测速传感器、驱动 IC 与贴片阻容。内部元件型号、脚位和布局均未证实。",
+        "description": "根据四线无刷风机补建圆形驱动板、测速传感器、驱动 IC 与贴片阻容。内部元件型号、脚位和布局均未证实。",
+        "explode": [
+          32,
+          0,
+          -10
+        ],
+        "side": "front",
+        "label": "圆形驱动板与测速回路",
+        "level": "inferred",
+        "center": [
+          255.5232,
+          52.62979,
+          -4.47888
+        ],
+        "size": [
+          28.57811,
+          28.57811,
+          1.77194
+        ]
+      },
+      {
+        "id": "pwm-root",
+        "name": "机内四芯引线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "实拍可见风机下方四芯并行短段及右下角出线。电机到背壳内槽的路径为推定。",
+        "description": "实拍可见风机下方四芯并行短段及右下角出线。电机到背壳内槽的路径为推定。",
+        "explode": [
+          32,
+          0,
+          -15
+        ],
+        "side": "front",
+        "label": "机内四芯引线",
+        "level": "observed",
+        "center": [
+          275.91505,
+          77.03232,
+          -3.28945
+        ],
+        "size": [
+          45.22594,
+          28.81416,
+          8.49652
+        ]
+      },
+      {
+        "id": "pwm-lead",
+        "name": "四芯 PWM 线束",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "实物为单独外引线。图鉴示意收线姿态，未取得线长和最小弯曲半径。装机时由卡尾出口重新接向主板。",
+        "description": "实物为单独外引线。图鉴示意收线姿态，未取得线长和最小弯曲半径。装机时由卡尾出口重新接向主板。",
+        "explode": [
+          39,
+          -20,
+          0
+        ],
+        "side": "front",
+        "label": "四芯 PWM 线束",
+        "level": "inferred",
+        "center": [
+          269.10696,
+          101.36975,
+          0.65532
+        ],
+        "size": [
+          78.35791,
+          21.90103,
+          10.84516
+        ]
+      },
+      {
+        "id": "cable-tie",
+        "name": "线束收纳扎带",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "按侧面实照表现扎束状态。装机时取下。",
+        "description": "按侧面实照表现扎束状态。装机时取下。",
+        "explode": [
+          39,
+          -20,
+          0
+        ],
+        "side": "front",
+        "label": "线束收纳扎带",
+        "level": "observed",
+        "center": [
+          278.233,
+          107.78619,
+          -1.1785
+        ],
+        "size": [
+          1.89001,
+          11.258,
+          6.308
+        ]
+      },
+      {
+        "id": "pwm-plug",
+        "name": "四针 PWM 线端母头",
+        "kind": "port",
+        "grade": "verified",
+        "detail": "复用 2.54 mm 间距线端母头。四针插面朝 -X，反向四个线孔承接压接端子。电流和线长待核。",
+        "description": "复用 2.54 mm 间距线端母头。四针插面朝 -X，反向四个线孔承接压接端子。电流和线长待核。",
+        "explode": [
+          39,
+          -20,
+          0
+        ],
+        "side": "front",
+        "label": "四针 PWM 线端母头",
+        "level": "verified",
+        "center": [
+          226.628,
+          108.53619,
+          -0.5785
+        ],
+        "size": [
+          12.7,
+          5.822,
+          10.8
+        ]
+      },
+      {
+        "id": "act",
+        "name": "D1 · ACT 黄色指示灯",
+        "kind": "light",
+        "grade": "verified",
+        "detail": "原理图采用 LED_Y。厂方说明此板正常通电时两灯常亮，演示为静态点亮。",
+        "description": "原理图采用 LED_Y。厂方说明此板正常通电时两灯常亮，演示为静态点亮。",
+        "explode": [
+          0,
+          0,
+          9
+        ],
+        "side": "front",
+        "label": "D1 · ACT 黄色指示灯",
+        "level": "verified",
+        "center": [
+          72.975,
+          26.49819,
+          -4.0535
+        ],
+        "size": [
+          1.79,
+          0.83501,
+          0.594
+        ]
+      },
+      {
+        "id": "pwr",
+        "name": "D2 · PWR 绿色指示灯",
+        "kind": "light",
+        "grade": "verified",
+        "detail": "按 V1.0 指示回路，D2 从 12 V 分支取电。用于状态显示，无可寻址 RGB。",
+        "description": "按 V1.0 指示回路，D2 从 12 V 分支取电。用于状态显示，无可寻址 RGB。",
+        "explode": [
+          0,
+          0,
+          9
+        ],
+        "side": "front",
+        "label": "D2 · PWR 绿色指示灯",
+        "level": "verified",
+        "center": [
+          65.575,
+          26.49819,
+          -4.0535
+        ],
+        "size": [
+          1.79,
+          0.83501,
+          0.594
+        ]
+      },
+      {
+        "id": "smd",
+        "name": "R1–R9 与 C1、C2",
+        "kind": "smd",
+        "grade": "observed",
+        "detail": "按同版正面密度布置。V1.0 原理图的两只 1 μF 滤波电容和 9 个电阻位供识别，R4、R5 与 JP1 在旧图标有 NA。本版按 V1.1 装配图放置 R4 与 R5，JP1 按实拍保留空孔，实际阻值待测。",
+        "description": "按同版正面密度布置。V1.0 原理图的两只 1 μF 滤波电容和 9 个电阻位供识别，R4、R5 与 JP1 在旧图标有 NA。本版按 V1.1 装配图放置 R4 与 R5，JP1 按实拍保留空孔，实际阻值待测。",
+        "explode": [
+          0,
+          0,
+          7
+        ],
+        "side": "front",
+        "label": "R1–R9 与 C1、C2",
+        "level": "observed",
+        "center": [
+          69.275,
+          35.55869,
+          -3.9485
+        ],
+        "size": [
+          9,
+          15.921,
+          0.8
+        ]
+      },
+      {
+        "id": "smt-pads",
+        "name": "回流焊端与空位",
+        "kind": "solder",
+        "grade": "observed",
+        "detail": "实物双列贴装区和 1C 座后部可见空位，空焊盘不安装多余器件。",
+        "description": "实物双列贴装区和 1C 座后部可见空位，空焊盘不安装多余器件。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "回流焊端与空位",
+        "level": "observed",
+        "center": [
+          69.275,
+          34.80869,
+          -4.3945
+        ],
+        "size": [
+          9.506,
+          17.5,
+          0.089
+        ]
+      },
+      {
+        "id": "gen",
+        "name": "Gen-Z 1C 版别签与金色检验区",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按同版照片重排 Gen-Z 1C。右侧金色分格为检查区，不填写无法确认的批次码。",
+        "description": "按同版照片重排 Gen-Z 1C。右侧金色分格为检查区，不填写无法确认的批次码。",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "side": "front",
+        "label": "Gen-Z 1C 版别签与金色检验区",
+        "level": "observed",
+        "center": [
+          87.246,
+          75.96619,
+          -4.381
+        ],
+        "size": [
+          8.254,
+          17.688,
+          0.105
+        ]
+      },
+      {
+        "id": "legend",
+        "name": "板号、位号、合规标记与安装提示",
+        "kind": "print",
+        "grade": "observed",
+        "detail": "依据 R27C V1.1 正面实照重绘，SFF-TA-1002 1C 和两行 Adapter 指示正向可读。器件序列号和未确认的出厂编码留空。",
+        "description": "依据 R27C V1.1 正面实照重绘，SFF-TA-1002 1C 和两行 Adapter 指示正向可读。器件序列号和未确认的出厂编码留空。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "板号、位号、合规标记与安装提示",
+        "level": "observed",
+        "center": [
+          74.878,
+          60.09619,
+          -4.4205
+        ],
+        "size": [
+          36.3,
+          73,
+          0
+        ]
+      }
+    ],
+    "skill": {
+      "category": "aic",
+      "scopeNote": "R27C-BK3 全高单槽版，V1.1 板号按拆机照。由 2025-12-11 原厂装配图量取插合基准和盖板标高，重建外罩、叶轮与单盘端口。D7-PS1010 15 mm 的鳍片预计顶盖约 0.62 mm，演示拆盖安装。CM9-R 7.5 mm 在模型中可合盖。紧固件内侧、转子内部、散热表现和实际线长待核。线路功能参考 V1.0 原理图，JP1 按 V1.1 实拍保留空位。",
+      "hide": [
+        "lid",
+        "lips",
+        "cover-screws",
+        "e1-pillars",
+        "e1-screws",
+        "e3-shoes",
+        "e3-screws"
+      ],
+      "port": [
+        -1,
+        0.04,
+        0.024
+      ],
+      "focus": [
+        "pcb",
+        "cn1"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world",
+      "packages": [
+        {
+          "id": "blower-drive",
+          "parts": [
+            "fan-pcb"
+          ],
+          "label": "隐藏的风机驱动电路及测速器",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": ""
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "同版照片只能看到风机外壳和引线，驱动板没有裸板微距。内部芯片按通用小型无刷驱动封装示意，不添加任何文字或不可证实的批次。",
+          "installedNote": "",
+          "sample": false,
+          "images": {}
+        }
+      ]
+    },
+    "spin": [
+      "impeller",
+      "armature",
+      "spindle"
+    ],
+    "shafts": {
+      "impeller": [
+        255.5232,
+        52.6298
+      ],
+      "armature": [
+        255.5232,
+        52.6298
+      ],
+      "spindle": [
+        255.5232,
+        52.6298
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "armature",
+          "spindle"
+        ],
+        "center": [
+          101.38024,
+          7.8978,
+          0.0615
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 410,
+        "sign": 1
+      }
+    ]
+  },
+  "assembly": {
+    "id": "adt-r27c-bk3",
+    "sku": "R27C-BK3",
+    "category": "aic",
+    "rev": "1.0.0",
+    "hash": "v-aa51cf0ea1554b",
+    "areas": [
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "R27C V1.1 · 直通转接板",
+        "name": "R27C V1.1 · 直通转接板",
+        "subtitle": "R27C V1.1 · 直通转接板",
+        "title": "R27C V1.1 · 直通转接板",
+        "description": "外形尺寸和孔位依原厂 ADT-R27C-001。正面可见板号 V1.1，CN1 与 CN2 之间无可见协议转换芯片。五处开孔穿过板芯与两层阻焊。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "card-edge",
+        "part": "card-edge",
+        "label": "CN2 · PCIe 5.0 ×4 卡边",
+        "name": "CN2 · PCIe 5.0 ×4 卡边",
+        "subtitle": "CN2 · PCIe 5.0 ×4 卡边",
+        "title": "CN2 · PCIe 5.0 ×4 卡边",
+        "description": "使用工坊 CEM 5.0 ×4 版型。双面各 11 + 21 条硬金，1 mm 节距，键槽接入板体内的圆弧退刀口。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "cn1",
+        "part": "cn1",
+        "label": "CN1 · EDSFF 1C 共用卧座",
+        "name": "CN1 · EDSFF 1C 共用卧座",
+        "subtitle": "CN1 · EDSFF 1C 共用卧座",
+        "title": "CN1 · EDSFF 1C 共用卧座",
+        "description": "R27C 专用主机端，E1.S 与 E3.S 共用 0.60 mm 节距的 28 对触点。按 SFF-TA-1002 G=3.05 mm 低座变体复原，槽口向卡尾。两种盘用不同固定件，任一时刻只能接一块。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "port"
+      },
+      {
+        "id": "jp1",
+        "part": "jp1",
+        "label": "JP1 · 预留指示灯焊孔",
+        "name": "JP1 · 预留指示灯焊孔",
+        "subtitle": "JP1 · 预留指示灯焊孔",
+        "title": "JP1 · 预留指示灯焊孔",
+        "description": "实拍只见两处贯通焊孔，没有排针。V1.0 原理图标记 2.54 mm 间距、3V3AUX 经 R8 至 LED#，V1.1 的引线定义未复测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "port"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "安装环与信号过孔",
+        "name": "安装环与信号过孔",
+        "subtitle": "安装环与信号过孔",
+        "title": "安装环与信号过孔",
+        "description": "安装环和 CN1 焊端参照正面照片与 1C 机械图。阻焊下小孔的位置和背面焊盘形状为估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "routes",
+        "part": "routes",
+        "label": "PCIe 差分对与参考时钟",
+        "name": "PCIe 差分对与参考时钟",
+        "subtitle": "PCIe 差分对与参考时钟",
+        "title": "PCIe 差分对与参考时钟",
+        "description": "原理图 V1.0 显示 PET、PER 各四对和一对参考时钟。正面依可见走向，背面示意扇出。未实测走线、阻抗或层叠。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "trace"
+      },
+      {
+        "id": "board-screws",
+        "part": "board-screws",
+        "label": "五枚压板螺钉",
+        "name": "五枚压板螺钉",
+        "subtitle": "五枚压板螺钉",
+        "title": "五枚压板螺钉",
+        "description": "五枚黑色十字头固定载板。右侧中央一枚在 1C 插座下方，螺纹按实拍孔径估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "board-posts",
+        "part": "board-posts",
+        "label": "载板隔柱与承压环",
+        "name": "载板隔柱与承压环",
+        "subtitle": "载板隔柱与承压环",
+        "title": "载板隔柱与承压环",
+        "description": "根据卡边厚度、焊脚和底板间隙推定柱高。压板螺钉由正面装入。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "pan",
+        "part": "pan",
+        "label": "BK3 黑色承载底盘",
+        "name": "BK3 黑色承载底盘",
+        "subtitle": "BK3 黑色承载底盘",
+        "title": "BK3 黑色承载底盘",
+        "description": "同版实拍为长实心底盘，保留定位长孔、安装孔及 1C 口旁切口。R27C 无罩版的两块大矩形窗不在这版出现。厚度和内折边按 85 mm 外廓及盘厚拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "pan-bosses",
+        "part": "pan-bosses",
+        "label": "侧板螺母座与底边",
+        "name": "侧板螺母座与底边",
+        "subtitle": "侧板螺母座与底边",
+        "title": "侧板螺母座与底边",
+        "description": "侧向螺钉对应内折边的螺母座，尾面两枚水平紧固。安装部位可辨，内侧折弯半径和支座位置由端视图估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "lid",
+        "part": "lid",
+        "label": "金属整盖与进气口",
+        "name": "金属整盖与进气口",
+        "subtitle": "金属整盖与进气口",
+        "title": "金属整盖与进气口",
+        "description": "平整喷黑盖板，正面只有圆形吸入口。拆下长边和尾端螺钉后，盖板沿 +Z 离开，露出单个盘位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "lips",
+        "part": "lips",
+        "label": "上盖折边与卡尾缺口",
+        "name": "上盖折边与卡尾缺口",
+        "subtitle": "上盖折边与卡尾缺口",
+        "title": "上盖折边与卡尾缺口",
+        "description": "上、下两条折边随盖板离开。卡尾底角留独立缺口，四芯 PWM 线束从缺口引出。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "cover-screws",
+        "part": "cover-screws",
+        "label": "两侧及尾端盖板螺钉",
+        "name": "两侧及尾端盖板螺钉",
+        "subtitle": "两侧及尾端盖板螺钉",
+        "title": "两侧及尾端盖板螺钉",
+        "description": "依据三个侧视图分别布置，风扇引线处留有开口。实际螺距及攻牙深度待核。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "bracket",
+        "part": "bracket",
+        "label": "全高单槽挡板 · 十二道排风孔",
+        "name": "全高单槽挡板 · 十二道排风孔",
+        "subtitle": "全高单槽挡板 · 十二道排风孔",
+        "title": "全高单槽挡板 · 十二道排风孔",
+        "description": "按全高 121 mm 和实物正面数取十二条长圆孔。沿 -X 通向机外，底部收窄成导向舌。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "ear",
+        "part": "ear",
+        "label": "机箱固定耳与螺钉缺口",
+        "name": "机箱固定耳与螺钉缺口",
+        "subtitle": "机箱固定耳与螺钉缺口",
+        "title": "机箱固定耳与螺钉缺口",
+        "description": "折耳总厚向 21.6 mm，U 形侧开口对准标准固定点，耳片延伸到机箱外。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "bracket-tabs",
+        "part": "bracket-tabs",
+        "label": "两条挡板折脚",
+        "name": "两条挡板折脚",
+        "subtitle": "两条挡板折脚",
+        "title": "两条挡板折脚",
+        "description": "从挡板折入底盘，两处黑色螺钉将挡板和风道结合。依据同版装配图，仅下、中两脚折入。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "bracket-screws",
+        "part": "bracket-screws",
+        "label": "挡板到底盘的两处紧固",
+        "name": "挡板到底盘的两处紧固",
+        "subtitle": "挡板到底盘的两处紧固",
+        "title": "挡板到底盘的两处紧固",
+        "description": "由实拍挡板端露出的锁紧头配准，下脚和中脚分别落在底盘内侧。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "e1-pillars",
+        "part": "e1-pillars",
+        "label": "E1.S 带壳盘 · 黄铜双柱",
+        "name": "E1.S 带壳盘 · 黄铜双柱",
+        "subtitle": "E1.S 带壳盘 · 黄铜双柱",
+        "title": "E1.S 带壳盘 · 黄铜双柱",
+        "description": "按 D7-PS1010 耳片调整，孔轴相距 26.50 mm。采用同版照片的带壳盘固定方案，柱高为模型推算值。换装 E3.S 时取下。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "e1-screws",
+        "part": "e1-screws",
+        "label": "E1.S 耳片压紧件",
+        "name": "E1.S 耳片压紧件",
+        "subtitle": "E1.S 耳片压紧件",
+        "title": "E1.S 耳片压紧件",
+        "description": "由鳍片侧装入，帽沿落在直径 4.70 mm 的台阶孔内。螺纹及夹紧力未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "e3-shoes",
+        "part": "e3-shoes",
+        "label": "E3.S 端部托座",
+        "name": "E3.S 端部托座",
+        "subtitle": "E3.S 端部托座",
+        "title": "E3.S 端部托座",
+        "description": "按 CM9-R 端面两个 M3 孔和 R27C 尾端照片反推，托座通过底板长孔定位。随盘型号更换，未见同款 CM9-R 锁紧实拍。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "e3-screws",
+        "part": "e3-screws",
+        "label": "E3.S 端面螺钉",
+        "name": "E3.S 端面螺钉",
+        "subtitle": "E3.S 端面螺钉",
+        "title": "E3.S 端面螺钉",
+        "description": "两枚水平螺钉朝 -X 装入端面的 M3 孔，名义拧入量 3.25 mm。底座螺钉从底盘背面压紧。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "volute",
+        "part": "volute",
+        "label": "离心风机 · 渐扩蜗壳",
+        "name": "离心风机 · 渐扩蜗壳",
+        "subtitle": "离心风机 · 渐扩蜗壳",
+        "title": "离心风机 · 渐扩蜗壳",
+        "description": "由同版风扇照片确认方形直出口贴近盘尾，外周两处斜对角螺孔。气流从正面圆孔吸入，由 -X 向盘体和尾挡板送出。蜗壳内部截面根据进气口拟合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "fan-inlet",
+        "part": "fan-inlet",
+        "label": "蜗壳进风盖与方向箭头",
+        "name": "蜗壳进风盖与方向箭头",
+        "subtitle": "蜗壳进风盖与方向箭头",
+        "title": "蜗壳进风盖与方向箭头",
+        "description": "进气盖有浅筋、环形边和向挡板端的出风箭头。入口中心距上盖孔轴约 0.53 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "fan-base",
+        "part": "fan-base",
+        "label": "风机背壳及出线槽",
+        "name": "风机背壳及出线槽",
+        "subtitle": "风机背壳及出线槽",
+        "title": "风机背壳及出线槽",
+        "description": "按实拍底端出线补建背壳与电机承台。内部线束藏在背壳下面，未获得背壳拆解照。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-bolts",
+        "part": "fan-bolts",
+        "label": "风机对角固定件",
+        "name": "风机对角固定件",
+        "subtitle": "风机对角固定件",
+        "title": "风机对角固定件",
+        "description": "两枚十字头穿过风机斜对角安装耳并在底盘固定，中心距和杆长参考照片拟合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "29 片弯叶与塑料轮毂",
+        "name": "29 片弯叶与塑料轮毂",
+        "subtitle": "29 片弯叶与塑料轮毂",
+        "title": "29 片弯叶与塑料轮毂",
+        "description": "同版照片环形采样显示 29 个周期。沿轴高改变弯度与叶厚。依据出风方向从进气面看作逆时针演示，转速和叶尖半径按比例推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "armature",
+        "part": "armature",
+        "label": "钢杯与环形永磁体",
+        "name": "钢杯与环形永磁体",
+        "subtitle": "钢杯与环形永磁体",
+        "title": "钢杯与环形永磁体",
+        "description": "按薄型无刷风机外转子结构补建磁环、回磁钢杯和配重胶。随叶轮转动。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "spindle",
+        "part": "spindle",
+        "label": "叶轮转轴与挡圈",
+        "name": "叶轮转轴与挡圈",
+        "subtitle": "叶轮转轴与挡圈",
+        "title": "叶轮转轴与挡圈",
+        "description": "抛光轴从钢杯压入，轴线与叶轮及磁环相同，实际直径未测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "bearing",
+        "part": "bearing",
+        "label": "轴套和润滑密封",
+        "name": "轴套和润滑密封",
+        "subtitle": "轴套和润滑密封",
+        "title": "轴套和润滑密封",
+        "description": "常见含油铜套结构示意。轴承型式无同版拆解证明，软封与轴承座保持静止。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "stator",
+        "part": "stator",
+        "label": "定子铁芯 · 分层硅钢片",
+        "name": "定子铁芯 · 分层硅钢片",
+        "subtitle": "定子铁芯 · 分层硅钢片",
+        "title": "定子铁芯 · 分层硅钢片",
+        "description": "四槽叠片用于解释电磁驱动原理。没有磁极、绕组相数或槽数实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "winding",
+        "part": "winding",
+        "label": "定子漆包铜线圈",
+        "name": "定子漆包铜线圈",
+        "subtitle": "定子漆包铜线圈",
+        "title": "定子漆包铜线圈",
+        "description": "按四槽内定子分别绕制铜线并引回驱动板，反映绕组位置。未核实匝数和线径。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "fan-pcb",
+        "part": "fan-pcb",
+        "label": "圆形驱动板与测速回路",
+        "name": "圆形驱动板与测速回路",
+        "subtitle": "圆形驱动板与测速回路",
+        "title": "圆形驱动板与测速回路",
+        "description": "根据四线无刷风机补建圆形驱动板、测速传感器、驱动 IC 与贴片阻容。内部元件型号、脚位和布局均未证实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "pwm-root",
+        "part": "pwm-root",
+        "label": "机内四芯引线",
+        "name": "机内四芯引线",
+        "subtitle": "机内四芯引线",
+        "title": "机内四芯引线",
+        "description": "实拍可见风机下方四芯并行短段及右下角出线。电机到背壳内槽的路径为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "pwm-lead",
+        "part": "pwm-lead",
+        "label": "四芯 PWM 线束",
+        "name": "四芯 PWM 线束",
+        "subtitle": "四芯 PWM 线束",
+        "title": "四芯 PWM 线束",
+        "description": "实物为单独外引线。图鉴示意收线姿态，未取得线长和最小弯曲半径。装机时由卡尾出口重新接向主板。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "cable-tie",
+        "part": "cable-tie",
+        "label": "线束收纳扎带",
+        "name": "线束收纳扎带",
+        "subtitle": "线束收纳扎带",
+        "title": "线束收纳扎带",
+        "description": "按侧面实照表现扎束状态。装机时取下。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "pwm-plug",
+        "part": "pwm-plug",
+        "label": "四针 PWM 线端母头",
+        "name": "四针 PWM 线端母头",
+        "subtitle": "四针 PWM 线端母头",
+        "title": "四针 PWM 线端母头",
+        "description": "复用 2.54 mm 间距线端母头。四针插面朝 -X，反向四个线孔承接压接端子。电流和线长待核。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "port"
+      },
+      {
+        "id": "act",
+        "part": "act",
+        "label": "D1 · ACT 黄色指示灯",
+        "name": "D1 · ACT 黄色指示灯",
+        "subtitle": "D1 · ACT 黄色指示灯",
+        "title": "D1 · ACT 黄色指示灯",
+        "description": "原理图采用 LED_Y。厂方说明此板正常通电时两灯常亮，演示为静态点亮。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "light"
+      },
+      {
+        "id": "pwr",
+        "part": "pwr",
+        "label": "D2 · PWR 绿色指示灯",
+        "name": "D2 · PWR 绿色指示灯",
+        "subtitle": "D2 · PWR 绿色指示灯",
+        "title": "D2 · PWR 绿色指示灯",
+        "description": "按 V1.0 指示回路，D2 从 12 V 分支取电。用于状态显示，无可寻址 RGB。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "light"
+      },
+      {
+        "id": "smd",
+        "part": "smd",
+        "label": "R1–R9 与 C1、C2",
+        "name": "R1–R9 与 C1、C2",
+        "subtitle": "R1–R9 与 C1、C2",
+        "title": "R1–R9 与 C1、C2",
+        "description": "按同版正面密度布置。V1.0 原理图的两只 1 μF 滤波电容和 9 个电阻位供识别，R4、R5 与 JP1 在旧图标有 NA。本版按 V1.1 装配图放置 R4 与 R5，JP1 按实拍保留空孔，实际阻值待测。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "smd"
+      },
+      {
+        "id": "smt-pads",
+        "part": "smt-pads",
+        "label": "回流焊端与空位",
+        "name": "回流焊端与空位",
+        "subtitle": "回流焊端与空位",
+        "title": "回流焊端与空位",
+        "description": "实物双列贴装区和 1C 座后部可见空位，空焊盘不安装多余器件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "gen",
+        "part": "gen",
+        "label": "Gen-Z 1C 版别签与金色检验区",
+        "name": "Gen-Z 1C 版别签与金色检验区",
+        "subtitle": "Gen-Z 1C 版别签与金色检验区",
+        "title": "Gen-Z 1C 版别签与金色检验区",
+        "description": "按同版照片重排 Gen-Z 1C。右侧金色分格为检查区，不填写无法确认的批次码。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "legend",
+        "part": "legend",
+        "label": "板号、位号、合规标记与安装提示",
+        "name": "板号、位号、合规标记与安装提示",
+        "subtitle": "板号、位号、合规标记与安装提示",
+        "title": "板号、位号、合规标记与安装提示",
+        "description": "依据 R27C V1.1 正面实照重绘，SFF-TA-1002 1C 和两行 Adapter 指示正向可读。器件序列号和未确认的出厂编码留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "print"
+      }
+    ],
+    "scope": "R27C-BK3 全高单槽版，V1.1 板号按拆机照。由 2025-12-11 原厂装配图量取插合基准和盖板标高，重建外罩、叶轮与单盘端口。D7-PS1010 15 mm 的鳍片预计顶盖约 0.62 mm，演示拆盖安装。CM9-R 7.5 mm 在模型中可合盖。紧固件内侧、转子内部、散热表现和实际线长待核。线路功能参考 V1.0 原理图，JP1 按 V1.1 实拍保留空位。",
+    "width": 308.28592,
+    "height": 121.05519,
+    "depth": 21.645,
+    "missing": [],
+    "dies": []
+  }
+}

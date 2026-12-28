@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 42,
+    "at": "2026-12-28T08:34:38.223Z"
+  },
+  "links": [
+    "https://www.adt.link/product/R27V5-Adapter.html",
+    [
+      "尔达特 · 同板图纸与配件",
+      "https://www.adtlink.cn/cn/product/R27V5-Adapter.html",
+      "核对 R27C 载板、JP1、两灯与专用紧固包。"
+    ],
+    [
+      "ADT-Link · 三维装配尺寸",
+      "https://www.adt.link/download/ADT_R27x_3D.zip",
+      "仅测量 R27C-BK3 20251211 的参考坐标，公开包不含原图纸。"
+    ],
+    [
+      "ServeTheHome · 拆盖及端口",
+      "https://www.servethehome.com/adt-r27c-bk3-edsff-e1-s-and-e3-s-to-pcie-slot-review/",
+      "2026-08-16 样本，V1.1 板和四针外引线。"
+    ],
+    [
+      "ServeTheHome · 两种盘分别试装",
+      "https://www.servethehome.com/adt-r27c-bk3-edsff-e1-s-and-e3-s-to-pcie-slot-review/2/",
+      "实拍样例与本工位验证的两盘型号不同。重负载下有过热降速记录。"
+    ],
+    [
+      "SNIA · SFF-TA-1002 Rev 1.6a",
+      "https://members.snia.org/document/dl/27231",
+      "图 5-10、5-11、5-15 和表 5-1。"
+    ]
+  ],
+  "notes": "R27C-BK3 全高单槽版，V1.1 板号按拆机照。由 2025-12-11 原厂装配图量取插合基准和盖板标高，重建外罩、叶轮与单盘端口。D7-PS1010 15 mm 的鳍片预计顶盖约 0.62 mm，演示拆盖安装。CM9-R 7.5 mm 在模型中可合盖。紧固件内侧、转子内部、散热表现和实际线长待核。线路功能参考 V1.0 原理图，JP1 按 V1.1 实拍保留空位。",
+  "revision": "R27C-BK3",
+  "adapter": "workbench",
+  "review": {
+    "parts": 42,
+    "triangles": 300592,
+    "materials": 50,
+    "grades": {
+      "verified": 5,
+      "observed": 21,
+      "inferred": 16
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}
