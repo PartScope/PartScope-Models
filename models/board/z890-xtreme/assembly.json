@@ -569,12 +569,14 @@
         "primary": true,
         "lanes": 16,
         "gen": 5,
-        "uses": [
-          "gpu",
-          "nvme"
-        ],
         "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-XTREME-AI-TOP/sp",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.com/Motherboard/Z890-AORUS-XTREME-AI-TOP/sp Full-length closed socket."
       },
       {
         "id": "PCIEX8",
@@ -584,15 +586,19 @@
         "lanes": 8,
         "gen": 5,
         "sharesPrimary": 8,
-        "uses": [
-          "gpu",
-          "nvme"
-        ],
         "url": "https://www.gigabyte.com/Motherboard/Z890-AORUS-XTREME-AI-TOP/sp",
         "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 6 个后窗的槽中心距板顶 263.86 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。 插入前先卸下覆盖两个下槽的 AI TOP 磁吸饰板。",
         "coverParts": [
           "AI_SHIELD"
-        ]
+        ],
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [
+          "AI_SHIELD"
+        ],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.com/Motherboard/Z890-AORUS-XTREME-AI-TOP/sp Full-length closed socket. Remove AI_SHIELD on insertion."
       },
       {
         "id": "PCIEX4",
@@ -605,7 +611,16 @@
         "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。 插入前先卸下覆盖两个下槽的 AI TOP 磁吸饰板。",
         "coverParts": [
           "AI_SHIELD"
-        ]
+        ],
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [
+          "AI_SHIELD"
+        ],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.com/Motherboard/Z890-AORUS-XTREME-AI-TOP/sp Full-length closed socket. Remove AI_SHIELD on insertion.",
+        "disabledByM2": "M2L_SB"
       }
     ],
     "mount": {

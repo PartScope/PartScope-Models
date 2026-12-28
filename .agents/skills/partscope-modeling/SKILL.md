@@ -41,3 +41,28 @@ Use `npm run unpack -- <id>` for an existing model or `npm run import` for a new
 - External fan brackets use a measured `bracketReach` along `into` from the mounting face to the chassis wall. Preserve the exterior datum and a separate thickness limit. Retain the bracket with the fan and inspect the rear plugs and power lead in the assembled pose.
 - If the riser host plug replaces a rear blank, declare `host.covers` with an offset in millimetres along the follow axis and the cover IDs for each opening. Include zero. Check that only the occupied blank is removed and that the plug cannot sit between openings. Keep the GPU-end covers independent.
 - Check paired hoses against the physical lip of every opening, the side panel, the full swept fan volume and each other. Record the minimum surface clearance after subtracting the tube radius. A solved centerline alone cannot verify a folded edge.
+
+## PCIe slot surveys and removable parts
+
+Survey every front and rear PCIe socket, including chipset slots. Enter each seat in `rig.json` under `info.rules.frame.seats[id].at` and its survey in `info.expansionSlots`. A board with no sockets needs `noExpansionSlots` and a reason in `slotEvidence`.
+
+- Separate wired `lanes`, physical `mechanical` width and `gen`. Record CPU dependencies, lane splits, M.2 exclusions and reduced link modes. Apply the same insertion test to GPUs and add-in cards. A full-length slot wired for ×4 can take an ×16 edge.
+- Verify `open` with an end-on photo of the actual revision and a GLB section. Measure usable edge length from the leading end of the fingers along the slot to the first fixed obstruction. Record `maxLength` in mm for open slots and null for closed ones. Record the largest tested edge width in `maxEdge`. Check the insertion sweep and seated position against batteries, M.2 sockets, cooling bases, network modules, inductors, locks and solder joints. Check the card body separately.
+- List removable trim, attached screws and pads by owner ID in `removableParts`. List permanent obstacles in `fixedBlockers`. Use disjoint arrays, even when empty. Record the manual page, photo angle and clearance measurement in `survey`. Keep these owners independently selectable in both exports. On insertion remove only the required covers and restore them on removal. Removing a cover must preserve any installed drive and all lane exclusions.
+- Try short and long cards in each slot and swap the order of two GPUs. Verify slot covers, collisions, adjacent thickness, rear windows, cabling, link speed, bifurcation and saved builds. Regress the complete board library and keep evidence of accepted and blocked placements.
+
+## Build footage, modes and cable routing
+
+Watch an installation or teardown of the same case revision before modeling. Record the URL, type and a precise observation or timestamp in the station's `routing-guide.json` under `videos`. For every layout list the orientation, mounts, replacements, tradeoffs and checks in `modes`. Distinguish factory support, observed modifications and estimates. Check the riser host slot separately from rear window count and profile. Exercise sliding panels, removable racks, two radiators together and any displaced stock fans.
+
+Cover atx, eps, gpu, pcie, sata, sataData, ac, pwm, pump, argb, usb2, usb3, typeE, audio, frontPanel, display, riser, hose and gpu-hose in `routes`. Provide the ordered passages and anchors in `via`, practical instructions in `route` and observed or inferred `basis`. Explain every inapplicable family with `na`. Transfer measured holes, rear channels, straps and keepouts to the solver. Run `node tools/ps-wiring.mjs products/<station> --guide`. Regress every case and layout, separating missing ports, disconnected lines, conductor length overruns, visible crossings, intersections and unknowns. Keep front, rear and connector close-ups.
+
+## Raised badges and lettering
+
+Check the mounting surface of each separate stroke, emblem, diffuser and hub badge. Record the supporting part and the contact geometry in the marks review. Derive each base from the local shell surface, including slopes, steps and bevels. Join contrasting finishes along a shared boundary. A carrier, standoff or adhesive layer needs visible evidence or an explicit estimate. Preserve cutouts and airflow.
+
+Save a frontal comparison and grazing close-ups from both ends. Check each disconnected island against the exported support triangles in the full model and the installed asset. Report unsupported islands, maximum gap and any penetration, with the numerical tolerance. Test the installed, exploded and spinning states as applicable. Reject floating strokes and unsupported stacked layers even if the front view looks correct.
+
+## Fan and radiator depth
+
+Record the complete envelope in `thickness` and `stackDepth`. Register `padDepth` on each fan and each stock radiator fan in millimetres. It is the combined axial protrusion of compressible pads or seals beyond rigid contacts on both sides. A flush insert contributes zero. Measure from the actual frame, sleeves and hard bosses. Keep screw heads, grilles, reservoirs and spacers in the clearance budget. Never add the depth of fans arranged side by side. Check the thickest mounted station with original, mixed and replacement fans. Verify the boundary with pads shown and removed, and record the uncompressed specification separately.

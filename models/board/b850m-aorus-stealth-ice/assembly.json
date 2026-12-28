@@ -123,12 +123,14 @@
         "mechanical": 16,
         "lanes": 16,
         "gen": 5,
-        "uses": [
-          "gpu",
-          "nvme"
-        ],
         "source": "CPU",
-        "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=10"
+        "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=10",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH-ICE/sp Full-length closed socket."
       },
       {
         "id": "PCIEX4",
@@ -137,7 +139,14 @@
         "lanes": 4,
         "gen": 4,
         "source": "B850",
-        "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=10"
+        "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b850m-aorus-stealth-ice_1002_e.pdf#page=10",
+        "primary": false,
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.com/Motherboard/B850M-AORUS-STEALTH-ICE/sp Full-length closed socket."
       }
     ],
     "slots": [

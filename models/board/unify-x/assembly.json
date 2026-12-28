@@ -387,7 +387,13 @@
         "lanes": 16,
         "gen": 5,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
-        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 2 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 2 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification Full-length closed socket."
       },
       {
         "id": "PCI_E2",
@@ -398,7 +404,13 @@
         "gen": 5,
         "sharesPrimary": 8,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
-        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 5 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 5 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification Full-length closed socket."
       },
       {
         "id": "PCI_E3",
@@ -409,7 +421,17 @@
         "gen": 4,
         "disabledByM2": "M2_5",
         "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
-        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 6 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 6 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。",
+        "open": true,
+        "maxEdge": 4,
+        "maxLength": 41.24,
+        "removableParts": [
+          "COVER5"
+        ],
+        "fixedBlockers": [
+          "M2_5"
+        ],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification Open end, measured from the leading contact edge. Remove COVER5 on insertion. Fixed: M2_5."
       },
       {
         "id": "PCI_E4",
@@ -419,7 +441,15 @@
         "lanes": 4,
         "gen": 3,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification",
-        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 7 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。"
+        "detail": "按实测板孔与 PCIe CEM 4.0 草案图 86、87 对齐，防呆键距板左边 57.10 mm。第 7 个后窗，金手指插合基准高 4.05 mm，内槽底留 1.037 mm。槽位和机构按工程装配推定，未取得原厂机械图。",
+        "open": true,
+        "maxEdge": 16,
+        "maxLength": 102.14,
+        "removableParts": [],
+        "fixedBlockers": [
+          "JDASH1"
+        ],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification Open end, measured from the leading contact edge. Fixed: JDASH1."
       }
     ],
     "mount": {
@@ -624,13 +654,13 @@
         {
           "id": "VRM_TOWER",
           "min": [
-            33.76,
+            38.35,
             -146.21,
             1.218
           ],
           "max": [
             72.72,
-            -9.63,
+            -14.07,
             40.239
           ]
         },
@@ -792,6 +822,360 @@
         }
       ],
       "compactThickness": 1.752
-    }
+    },
+    "headers": [
+      {
+        "id": "CPU_PWR1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          49.09,
+          6.94,
+          12.728
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "volts": 12,
+        "pin1": [
+          55.39,
+          9.04
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=51"
+      },
+      {
+        "id": "CPU_PWR2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          67.93,
+          6.94,
+          12.728
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "volts": 12,
+        "pin1": [
+          74.23,
+          9.04
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=51"
+      },
+      {
+        "id": "ATX_PWR1",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          236.64,
+          92.35,
+          12.728
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 4.2,
+        "pin1": [
+          234.54,
+          115.45
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=51"
+      },
+      {
+        "id": "CPU_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          195.21,
+          5.45,
+          9.86564
+        ],
+        "seat": [
+          195.21,
+          5.45,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "usage": "cpu",
+        "amps": 2,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          199.02,
+          5.45
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "PUMP_SYS1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          207.92,
+          5.45,
+          9.86564
+        ],
+        "seat": [
+          207.92,
+          5.45,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "usage": "pump",
+        "amps": 3,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          211.73,
+          5.45
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          220.81,
+          5.45,
+          9.86564
+        ],
+        "seat": [
+          220.81,
+          5.45,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "usage": "chassis",
+        "amps": 1,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          224.62,
+          5.45
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "SYS_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          239.88,
+          18.67,
+          9.86564
+        ],
+        "seat": [
+          239.88,
+          18.67,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "usage": "chassis",
+        "amps": 1,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          239.88,
+          22.48
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "SYS_FAN3",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          125.6,
+          298.79,
+          9.86564
+        ],
+        "seat": [
+          125.6,
+          298.79,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "usage": "chassis",
+        "amps": 1,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          121.79,
+          298.79
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "SYS_FAN4",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          93.43,
+          298.79,
+          9.86564
+        ],
+        "seat": [
+          93.43,
+          298.79,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "usage": "chassis",
+        "amps": 1,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          89.62,
+          298.79
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "SYS_FAN5",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          80.27,
+          298.79,
+          9.86564
+        ],
+        "seat": [
+          80.27,
+          298.79,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "usage": "chassis",
+        "amps": 1,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          76.46,
+          298.79
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      },
+      {
+        "id": "PUMP_SYS2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          182.03,
+          298.79,
+          9.86564
+        ],
+        "seat": [
+          182.03,
+          298.79,
+          2.423
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "usage": "pump",
+        "amps": 3,
+        "volts": 12,
+        "pitch": 2.54,
+        "pin1": [
+          178.22,
+          298.79
+        ],
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EUNIFY-XMAX_English.pdf#page=57"
+      }
+    ]
   }
 }

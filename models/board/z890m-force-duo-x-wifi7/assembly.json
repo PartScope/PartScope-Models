@@ -62,13 +62,15 @@
         "lanes": 16,
         "gen": 5,
         "primary": true,
-        "uses": [
-          "gpu",
-          "nvme"
-        ],
         "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=8",
         "origin": "CPU",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 1 个后窗的槽中心距板顶 162.26 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 1 个后窗的槽中心距板顶 162.26 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/sp Full-length closed socket."
       },
       {
         "id": "PCIEX4",
@@ -79,7 +81,13 @@
         "primary": false,
         "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=8",
         "origin": "Z890",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 4 个后窗的槽中心距板顶 223.22 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 4 个后窗的槽中心距板顶 223.22 mm。卡边基准高度 4.085 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7/sp Full-length closed socket."
       }
     ],
     "headers": [
@@ -429,6 +437,32 @@
           237.72
         ],
         "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=21"
+      },
+      {
+        "id": "F_PANEL",
+        "type": "panel",
+        "pins": 9,
+        "at": [
+          219.99,
+          237.83,
+          8.451
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "pin1": [
+          214.91,
+          239.1
+        ],
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890m-f-d-x-w7_1001_sc.pdf?v=11577ba407e185e34a05dc640067d9a8#page=24"
       }
     ],
     "slots": [

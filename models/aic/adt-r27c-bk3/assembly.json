@@ -1854,6 +1854,809 @@
             }
           ]
         }
+      },
+      "b850m-aorus-stealth-ice@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        },
+        "PCIEX4": {
+          "windows": [],
+          "obstacles": [
+            "GUARD_EXT"
+          ],
+          "interference": [
+            {
+              "key": "bracket",
+              "id": "GUARD_EXT",
+              "ranges": [
+                [
+                  3.4,
+                  5.2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "edition-20@1.1.5": {
+        "PCIE1": {
+          "windows": [],
+          "obstacles": [
+            "AUDIO_RAIL"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_RAIL",
+              "ranges": [
+                [
+                  3.33,
+                  5.13
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "Q_DOG_1",
+              "ranges": [
+                [
+                  3.33,
+                  3.402
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIE2": {
+          "windows": [],
+          "obstacles": [
+            "AUDIO_RAIL"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_RAIL",
+              "ranges": [
+                [
+                  3.33,
+                  5.13
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "Q_DOG_2",
+              "ranges": [
+                [
+                  3.33,
+                  3.402
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "maxsun-b850bkb-wifi@1.0.3": {
+        "PCIEX4": {
+          "windows": [
+            [
+              3.6918,
+              5.2
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_CAP",
+              "ranges": [
+                [
+                  3.4,
+                  3.6918
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "meg-x870e-godlike-max-1091a12401c045@1.1.6": {
+        "PCI_E1": {
+          "windows": [
+            [
+              4.63852,
+              4.804
+            ]
+          ],
+          "obstacles": [
+            "AUDIO_GUARD",
+            "PCH_SINK"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  4.32599
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "CLIP1",
+              "ranges": [
+                [
+                  3.004,
+                  3.917
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "COVER234",
+              "ranges": [
+                [
+                  3.004,
+                  3.28538
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PCH_SINK",
+              "ranges": [
+                [
+                  3.004,
+                  4.00896
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PYRAMID",
+              "ranges": [
+                [
+                  3.004,
+                  3.39362
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "PCH_SINK",
+              "ranges": [
+                [
+                  3.004,
+                  4.63852
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E2": {
+          "windows": [],
+          "obstacles": [
+            "AUDIO_GUARD",
+            "GODLIKE"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  4.32599
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "CLIP2",
+              "ranges": [
+                [
+                  3.004,
+                  3.917
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "COVER5",
+              "ranges": [
+                [
+                  3.004,
+                  3.39362
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PCH_SINK",
+              "ranges": [
+                [
+                  3.004,
+                  4.00334
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PYRAMID",
+              "ranges": [
+                [
+                  3.004,
+                  3.37924
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "GODLIKE",
+              "ranges": [
+                [
+                  3.004,
+                  4.22872
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "PYRAMID",
+              "ranges": [
+                [
+                  3.004,
+                  3.9609
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "GODLIKE",
+              "ranges": [
+                [
+                  3.004,
+                  4.804
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E3": {
+          "windows": [
+            [
+              4.32599,
+              4.804
+            ]
+          ],
+          "obstacles": [
+            "AUDIO_GUARD"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  4.32599
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "COVER5",
+              "ranges": [
+                [
+                  3.004,
+                  3.37924
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PCH_SINK",
+              "ranges": [
+                [
+                  3.004,
+                  3.98895
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "COVER5",
+              "ranges": [
+                [
+                  3.004,
+                  4.0213
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "PYRAMID",
+              "ranges": [
+                [
+                  3.004,
+                  3.40925
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "mpg-z890i-edge-ti-wifi@1.1.7": {
+        "PCI_E1": {
+          "windows": [
+            [
+              4.222,
+              5.073
+            ]
+          ],
+          "obstacles": [
+            "PEG_LOCK"
+          ],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "PEG_LOCK",
+              "ranges": [
+                [
+                  3.273,
+                  4.222
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "rog-crosshair-x670e-gene@1.1.6": {
+        "PCIEX16_1": {
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        },
+        "PCIEX1": {
+          "windows": [
+            [
+              3.572,
+              5.2
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "SATA6G_3",
+              "ranges": [
+                [
+                  3.4,
+                  3.572
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "romed4id-2t@1.1.5": {
+        "pcie7": {
+          "windows": [
+            [
+              3.384,
+              5.184
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        }
+      },
+      "tachyon-ice@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              4.3661,
+              5.151
+            ]
+          ],
+          "obstacles": [
+            "Z890"
+          ],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "M2_SB_ARMOR",
+              "ranges": [
+                [
+                  3.351,
+                  3.71537
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "Z890",
+              "ranges": [
+                [
+                  3.351,
+                  4.13779
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "Z890",
+              "ranges": [
+                [
+                  3.351,
+                  4.3661
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX8": {
+          "windows": [
+            [
+              4.82396,
+              5.151
+            ]
+          ],
+          "obstacles": [
+            "Z890"
+          ],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "SATA3_45",
+              "ranges": [
+                [
+                  3.351,
+                  3.998
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "Z890",
+              "ranges": [
+                [
+                  3.351,
+                  4.22497
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "Z890",
+              "ranges": [
+                [
+                  3.351,
+                  4.82396
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "unify-x@1.1.7": {
+        "PCI_E1": {
+          "windows": [
+            [
+              4.7911,
+              5.099
+            ]
+          ],
+          "obstacles": [
+            "PCI_E1",
+            "EZ_TRIM"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.299,
+                  3.72699
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.299,
+                  4.7911
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "EZ_TRIM",
+              "ranges": [
+                [
+                  3.299,
+                  4.06
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "EZ_TRIM",
+              "ranges": [
+                [
+                  3.299,
+                  4.701
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E2": {
+          "windows": [
+            [
+              4.141,
+              5.099
+            ]
+          ],
+          "obstacles": [
+            "PCI_E2"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.299,
+                  3.76399
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "PCI_E2",
+              "ranges": [
+                [
+                  3.299,
+                  4.141
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "COVER34",
+              "ranges": [
+                [
+                  3.299,
+                  3.62807
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E3": {
+          "windows": [
+            [
+              3.76399,
+              5.099
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.299,
+                  3.76399
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E4": {
+          "windows": [
+            [
+              3.299,
+              5.099
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        }
+      },
+      "x14sra-t-e5b73e31f72c41@1.1.6": {
+        "slot6": {
+          "windows": [
+            [
+              4.18099,
+              5.184
+            ]
+          ],
+          "obstacles": [
+            "can-6",
+            "can-7"
+          ],
+          "interference": [
+            {
+              "key": "pan",
+              "id": "can-6",
+              "ranges": [
+                [
+                  3.384,
+                  4.17399
+                ]
+              ]
+            },
+            {
+              "key": "pan",
+              "id": "can-7",
+              "ranges": [
+                [
+                  3.384,
+                  4.18099
+                ]
+              ]
+            }
+          ]
+        },
+        "slot4": {
+          "windows": [
+            [
+              3.384,
+              5.184
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        },
+        "slot3": {
+          "windows": [
+            [
+              3.384,
+              5.184
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        },
+        "slot1": {
+          "windows": [
+            [
+              3.384,
+              5.184
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        }
+      },
+      "z890-xtreme@1.1.6": {
+        "PCIEX16": {
+          "windows": [
+            [
+              4.62874,
+              5.116
+            ]
+          ],
+          "obstacles": [
+            "M2_STACK",
+            "ARM_LINK"
+          ],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "ARM_LINK",
+              "ranges": [
+                [
+                  3.316,
+                  3.94874
+                ]
+              ]
+            },
+            {
+              "key": "lips",
+              "id": "M2_STACK",
+              "ranges": [
+                [
+                  3.316,
+                  4.22794
+                ]
+              ]
+            },
+            {
+              "key": "cover-screws",
+              "id": "ARM_LINK",
+              "ranges": [
+                [
+                  3.316,
+                  4.62874
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX8": {
+          "windows": [
+            [
+              3.316,
+              5.116
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        },
+        "PCIEX4": {
+          "windows": [
+            [
+              3.316,
+              5.116
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        }
+      },
+      "z890m-force-duo-x-wifi7@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              3.98067,
+              5.112
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "PCIEX16_LOCK",
+              "ranges": [
+                [
+                  3.312,
+                  3.98067
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX4": {
+          "windows": [
+            [
+              3.98067,
+              5.112
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "lips",
+              "id": "PCIEX4_LOCK",
+              "ranges": [
+                [
+                  3.312,
+                  3.98067
+                ]
+              ]
+            }
+          ]
+        }
       }
     }
   },
