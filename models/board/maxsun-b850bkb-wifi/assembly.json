@@ -117,12 +117,14 @@
         "mechanical": 16,
         "lanes": 16,
         "gen": 5,
-        "uses": [
-          "gpu",
-          "nvme"
-        ],
         "source": "CPU",
-        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.maxsun.com.cn/2025/1023/6648.html Full-length closed socket."
       },
       {
         "id": "PCIEX4",
@@ -131,7 +133,16 @@
         "lanes": 4,
         "gen": 4,
         "source": "B850",
-        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9"
+        "url": "https://download.maxsun.com.cn:8443/mb/bios/MS-TerminatorB850BKBWIFI/MS-TerminatorB850BKBWIFI_A0.pdf#page=9",
+        "primary": false,
+        "open": true,
+        "maxEdge": 16,
+        "maxLength": 92.044,
+        "removableParts": [],
+        "fixedBlockers": [
+          "SFF8654"
+        ],
+        "survey": "https://www.maxsun.com.cn/2025/1023/6648.html Open end, measured from the leading contact edge. Fixed: SFF8654."
       }
     ],
     "slots": [

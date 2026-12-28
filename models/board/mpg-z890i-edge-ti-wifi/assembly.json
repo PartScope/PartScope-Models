@@ -672,6 +672,33 @@
         }
       ],
       "compactThickness": 1.965
-    }
+    },
+    "expansionSlots": [
+      {
+        "id": "PCI_E1",
+        "position": 1,
+        "primary": true,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.msi.com/Motherboard/MPG-Z890I-EDGE-TI-WIFI/Specification Full-length closed socket.",
+        "linkModes": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            4,
+            4
+          ]
+        ]
+      }
+    ]
   }
 }

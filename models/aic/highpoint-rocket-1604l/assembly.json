@@ -1471,7 +1471,1421 @@
         }
       ],
       "length": 167,
-      "note": "已卸下五颗背面螺钉、散热块、上垫和风扇，四个盘位及旋扣仍在。完成安装后请复位散热总成再上电。满四盘需 CPU 和目标插槽均支持 ×4/×4/×4/×4，且在 BIOS 中启用。PT5161L 负责信号恢复，无法代替主板拆分。安装 M.2 裸盘后按盘厚选垫并锁回五颗螺钉。"
+      "note": "已卸下五颗背面螺钉、散热块、上垫和风扇，四个盘位及旋扣仍在。完成安装后请复位散热总成再上电。满四盘需 CPU 和目标插槽均支持 ×4/×4/×4/×4，且在 BIOS 中启用。PT5161L 负责信号恢复，无法代替主板拆分。安装 M.2 裸盘后按盘厚选垫并锁回五颗螺钉。",
+      "boardChecks": {
+        "b850m-aorus-stealth-ice@1.1.5": {
+          "PCIEX16": {
+            "windows": [
+              [
+                4.248,
+                5.2
+              ]
+            ],
+            "obstacles": [
+              "PCIEX16"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX16",
+                "ranges": [
+                  [
+                    3.4,
+                    4.248
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIEX4": {
+            "windows": [
+              [
+                4.208,
+                5.2
+              ]
+            ],
+            "obstacles": [
+              "PCIEX4"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX4",
+                "ranges": [
+                  [
+                    3.4,
+                    4.208
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "edition-20@1.1.5": {
+          "PCIE1": {
+            "windows": [],
+            "obstacles": [
+              "PCIE1",
+              "AUDIO_RAIL"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIE1",
+                "ranges": [
+                  [
+                    3.33,
+                    4.138
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "Q_DOG_1",
+                "ranges": [
+                  [
+                    4.442,
+                    5.13
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_RAIL",
+                "ranges": [
+                  [
+                    3.33,
+                    5.13
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIE2": {
+            "windows": [],
+            "obstacles": [
+              "PCIE2",
+              "AUDIO_RAIL"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIE2",
+                "ranges": [
+                  [
+                    3.33,
+                    4.138
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "Q_DOG_2",
+                "ranges": [
+                  [
+                    4.442,
+                    5.13
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_RAIL",
+                "ranges": [
+                  [
+                    3.33,
+                    5.13
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "maxsun-b850bkb-wifi@1.0.3": {
+          "PCIEX4": {
+            "windows": [
+              [
+                4.024,
+                5.2
+              ]
+            ],
+            "obstacles": [],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX4",
+                "ranges": [
+                  [
+                    3.4,
+                    4.024
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "meg-x870e-godlike-max-1091a12401c045@1.1.6": {
+          "PCI_E1": {
+            "windows": [],
+            "obstacles": [
+              "AUDIO_GUARD"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCI_E1",
+                "ranges": [
+                  [
+                    3.004,
+                    3.812
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "CLIP1",
+                "ranges": [
+                  [
+                    3.004,
+                    3.28358
+                  ],
+                  [
+                    4.502,
+                    4.804
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.004,
+                    4.628
+                  ]
+                ]
+              },
+              {
+                "key": "bracket",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.004,
+                    3.151
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCI_E2": {
+            "windows": [],
+            "obstacles": [
+              "AUDIO_GUARD"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCI_E2",
+                "ranges": [
+                  [
+                    3.004,
+                    3.812
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "CLIP2",
+                "ranges": [
+                  [
+                    3.004,
+                    3.28358
+                  ],
+                  [
+                    4.502,
+                    4.804
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_PASSIVE",
+                "ranges": [
+                  [
+                    3.004,
+                    3.141
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.004,
+                    4.628
+                  ]
+                ]
+              },
+              {
+                "key": "bracket",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.004,
+                    3.151
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "mpg-z890i-edge-ti-wifi@1.1.7": {
+          "PCI_E1": {
+            "windows": [
+              [
+                4.081,
+                5.073
+              ]
+            ],
+            "obstacles": [],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCI_E1",
+                "ranges": [
+                  [
+                    3.273,
+                    4.081
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "rog-crosshair-x670e-gene@1.1.6": {
+          "PCIEX16_1": {
+            "windows": [
+              [
+                4.248,
+                5.2
+              ]
+            ],
+            "obstacles": [
+              "PCIEX16_1"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX16_1",
+                "ranges": [
+                  [
+                    3.4,
+                    4.248
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "romed4id-2t@1.1.5": {
+          "pcie7": {
+            "windows": [
+              [
+                4.192,
+                5.184
+              ]
+            ],
+            "obstacles": [
+              "pcie7"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "pcie7",
+                "ranges": [
+                  [
+                    3.384,
+                    4.192
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "tachyon-ice@1.1.5": {
+          "PCIEX16": {
+            "windows": [
+              [
+                4.159,
+                5.151
+              ]
+            ],
+            "obstacles": [
+              "PCIEX16"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX16",
+                "ranges": [
+                  [
+                    3.351,
+                    4.159
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIEX8": {
+            "windows": [
+              [
+                4.159,
+                5.151
+              ]
+            ],
+            "obstacles": [
+              "PCIEX8"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX8",
+                "ranges": [
+                  [
+                    3.351,
+                    4.159
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "unify-x@1.1.7": {
+          "PCI_E1": {
+            "windows": [
+              [
+                4.107,
+                5.099
+              ]
+            ],
+            "obstacles": [
+              "PCI_E1",
+              "AUDIO_GUARD"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCI_E1",
+                "ranges": [
+                  [
+                    3.299,
+                    4.107
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.299,
+                    4.066
+                  ]
+                ]
+              },
+              {
+                "key": "silk",
+                "id": "PCI_E1",
+                "ranges": [
+                  [
+                    3.299,
+                    3.7591
+                  ]
+                ]
+              },
+              {
+                "key": "silk-back",
+                "id": "PCI_E1",
+                "ranges": [
+                  [
+                    3.299,
+                    3.7591
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCI_E2": {
+            "windows": [
+              [
+                4.107,
+                5.099
+              ]
+            ],
+            "obstacles": [
+              "PCI_E2",
+              "AUDIO_GUARD"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCI_E2",
+                "ranges": [
+                  [
+                    3.299,
+                    4.107
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "AUDIO_GUARD",
+                "ranges": [
+                  [
+                    3.299,
+                    4.066
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCI_E4": {
+            "windows": [
+              [
+                3.299,
+                5.099
+              ]
+            ],
+            "obstacles": [],
+            "interference": []
+          }
+        },
+        "x14sra-t-e5b73e31f72c41@1.1.6": {
+          "slot6": {
+            "windows": [],
+            "obstacles": [
+              "slot6",
+              "can-6",
+              "can-7"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "slot6",
+                "ranges": [
+                  [
+                    3.384,
+                    4.192
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "slot6-latch",
+                "ranges": [
+                  [
+                    4.482,
+                    5.184
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "can-6",
+                "ranges": [
+                  [
+                    3.384,
+                    4.476
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "can-7",
+                "ranges": [
+                  [
+                    3.384,
+                    4.483
+                  ]
+                ]
+              }
+            ]
+          },
+          "slot4": {
+            "windows": [
+              [
+                4.192,
+                5.184
+              ]
+            ],
+            "obstacles": [
+              "slot4"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "slot4",
+                "ranges": [
+                  [
+                    3.384,
+                    4.192
+                  ]
+                ]
+              }
+            ]
+          },
+          "slot3": {
+            "windows": [
+              [
+                4.192,
+                4.482
+              ]
+            ],
+            "obstacles": [
+              "slot3"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "slot3",
+                "ranges": [
+                  [
+                    3.384,
+                    4.192
+                  ]
+                ]
+              },
+              {
+                "key": "pcb",
+                "id": "slot3-latch",
+                "ranges": [
+                  [
+                    4.482,
+                    5.184
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "z890-xtreme@1.1.6": {
+          "PCIEX16": {
+            "windows": [],
+            "obstacles": [
+              "PCIEX16"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX16",
+                "ranges": [
+                  [
+                    3.316,
+                    5.116
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIEX8": {
+            "windows": [],
+            "obstacles": [
+              "PCIEX8"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX8",
+                "ranges": [
+                  [
+                    3.316,
+                    5.116
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIEX4": {
+            "windows": [
+              [
+                4.355,
+                5.116
+              ]
+            ],
+            "obstacles": [
+              "PCIEX4"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX4",
+                "ranges": [
+                  [
+                    3.316,
+                    4.355
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "z890m-force-duo-x-wifi7@1.1.5": {
+          "PCIEX16": {
+            "windows": [
+              [
+                4.289,
+                5.112
+              ]
+            ],
+            "obstacles": [
+              "PCIEX16"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX16",
+                "ranges": [
+                  [
+                    3.312,
+                    4.289
+                  ]
+                ]
+              }
+            ]
+          },
+          "PCIEX4": {
+            "windows": [
+              [
+                4.12,
+                5.112
+              ]
+            ],
+            "obstacles": [
+              "PCIEX4"
+            ],
+            "interference": [
+              {
+                "key": "pcb",
+                "id": "PCIEX4",
+                "ranges": [
+                  [
+                    3.312,
+                    4.12
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "boardChecks": {
+      "b850m-aorus-stealth-ice@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              4.248,
+              5.2
+            ]
+          ],
+          "obstacles": [
+            "PCIEX16"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX16",
+              "ranges": [
+                [
+                  3.4,
+                  4.248
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX4": {
+          "windows": [
+            [
+              4.208,
+              5.2
+            ]
+          ],
+          "obstacles": [
+            "PCIEX4"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX4",
+              "ranges": [
+                [
+                  3.4,
+                  4.208
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "edition-20@1.1.5": {
+        "PCIE1": {
+          "windows": [],
+          "obstacles": [
+            "PCIE1",
+            "AUDIO_RAIL"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIE1",
+              "ranges": [
+                [
+                  3.33,
+                  4.138
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "Q_DOG_1",
+              "ranges": [
+                [
+                  4.442,
+                  5.13
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_RAIL",
+              "ranges": [
+                [
+                  3.33,
+                  5.13
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIE2": {
+          "windows": [],
+          "obstacles": [
+            "PCIE2",
+            "AUDIO_RAIL"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIE2",
+              "ranges": [
+                [
+                  3.33,
+                  4.138
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "Q_DOG_2",
+              "ranges": [
+                [
+                  4.442,
+                  5.13
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_RAIL",
+              "ranges": [
+                [
+                  3.33,
+                  5.13
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "maxsun-b850bkb-wifi@1.0.3": {
+        "PCIEX4": {
+          "windows": [
+            [
+              4.024,
+              5.2
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX4",
+              "ranges": [
+                [
+                  3.4,
+                  4.024
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "meg-x870e-godlike-max-1091a12401c045@1.1.6": {
+        "PCI_E1": {
+          "windows": [],
+          "obstacles": [
+            "AUDIO_GUARD"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.004,
+                  3.812
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "CLIP1",
+              "ranges": [
+                [
+                  3.004,
+                  3.28358
+                ],
+                [
+                  4.502,
+                  4.804
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  4.628
+                ]
+              ]
+            },
+            {
+              "key": "bracket",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  3.151
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E2": {
+          "windows": [],
+          "obstacles": [
+            "AUDIO_GUARD"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCI_E2",
+              "ranges": [
+                [
+                  3.004,
+                  3.812
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "CLIP2",
+              "ranges": [
+                [
+                  3.004,
+                  3.28358
+                ],
+                [
+                  4.502,
+                  4.804
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_PASSIVE",
+              "ranges": [
+                [
+                  3.004,
+                  3.141
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  4.628
+                ]
+              ]
+            },
+            {
+              "key": "bracket",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.004,
+                  3.151
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "mpg-z890i-edge-ti-wifi@1.1.7": {
+        "PCI_E1": {
+          "windows": [
+            [
+              4.081,
+              5.073
+            ]
+          ],
+          "obstacles": [],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.273,
+                  4.081
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "rog-crosshair-x670e-gene@1.1.6": {
+        "PCIEX16_1": {
+          "windows": [
+            [
+              4.248,
+              5.2
+            ]
+          ],
+          "obstacles": [
+            "PCIEX16_1"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX16_1",
+              "ranges": [
+                [
+                  3.4,
+                  4.248
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "romed4id-2t@1.1.5": {
+        "pcie7": {
+          "windows": [
+            [
+              4.192,
+              5.184
+            ]
+          ],
+          "obstacles": [
+            "pcie7"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "pcie7",
+              "ranges": [
+                [
+                  3.384,
+                  4.192
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "tachyon-ice@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              4.159,
+              5.151
+            ]
+          ],
+          "obstacles": [
+            "PCIEX16"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX16",
+              "ranges": [
+                [
+                  3.351,
+                  4.159
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX8": {
+          "windows": [
+            [
+              4.159,
+              5.151
+            ]
+          ],
+          "obstacles": [
+            "PCIEX8"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX8",
+              "ranges": [
+                [
+                  3.351,
+                  4.159
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "unify-x@1.1.7": {
+        "PCI_E1": {
+          "windows": [
+            [
+              4.107,
+              5.099
+            ]
+          ],
+          "obstacles": [
+            "PCI_E1",
+            "AUDIO_GUARD"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.299,
+                  4.107
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.299,
+                  4.066
+                ]
+              ]
+            },
+            {
+              "key": "silk",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.299,
+                  3.7591
+                ]
+              ]
+            },
+            {
+              "key": "silk-back",
+              "id": "PCI_E1",
+              "ranges": [
+                [
+                  3.299,
+                  3.7591
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E2": {
+          "windows": [
+            [
+              4.107,
+              5.099
+            ]
+          ],
+          "obstacles": [
+            "PCI_E2",
+            "AUDIO_GUARD"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCI_E2",
+              "ranges": [
+                [
+                  3.299,
+                  4.107
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "AUDIO_GUARD",
+              "ranges": [
+                [
+                  3.299,
+                  4.066
+                ]
+              ]
+            }
+          ]
+        },
+        "PCI_E4": {
+          "windows": [
+            [
+              3.299,
+              5.099
+            ]
+          ],
+          "obstacles": [],
+          "interference": []
+        }
+      },
+      "x14sra-t-e5b73e31f72c41@1.1.6": {
+        "slot6": {
+          "windows": [],
+          "obstacles": [
+            "slot6",
+            "can-6",
+            "can-7"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "slot6",
+              "ranges": [
+                [
+                  3.384,
+                  4.192
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "slot6-latch",
+              "ranges": [
+                [
+                  4.482,
+                  5.184
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "can-6",
+              "ranges": [
+                [
+                  3.384,
+                  4.476
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "can-7",
+              "ranges": [
+                [
+                  3.384,
+                  4.483
+                ]
+              ]
+            }
+          ]
+        },
+        "slot4": {
+          "windows": [
+            [
+              4.192,
+              5.184
+            ]
+          ],
+          "obstacles": [
+            "slot4"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "slot4",
+              "ranges": [
+                [
+                  3.384,
+                  4.192
+                ]
+              ]
+            }
+          ]
+        },
+        "slot3": {
+          "windows": [
+            [
+              4.192,
+              4.482
+            ]
+          ],
+          "obstacles": [
+            "slot3"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "slot3",
+              "ranges": [
+                [
+                  3.384,
+                  4.192
+                ]
+              ]
+            },
+            {
+              "key": "pcb",
+              "id": "slot3-latch",
+              "ranges": [
+                [
+                  4.482,
+                  5.184
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "z890-xtreme@1.1.6": {
+        "PCIEX16": {
+          "windows": [],
+          "obstacles": [
+            "PCIEX16"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX16",
+              "ranges": [
+                [
+                  3.316,
+                  5.116
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX8": {
+          "windows": [],
+          "obstacles": [
+            "PCIEX8"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX8",
+              "ranges": [
+                [
+                  3.316,
+                  5.116
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX4": {
+          "windows": [
+            [
+              4.355,
+              5.116
+            ]
+          ],
+          "obstacles": [
+            "PCIEX4"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX4",
+              "ranges": [
+                [
+                  3.316,
+                  4.355
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "z890m-force-duo-x-wifi7@1.1.5": {
+        "PCIEX16": {
+          "windows": [
+            [
+              4.289,
+              5.112
+            ]
+          ],
+          "obstacles": [
+            "PCIEX16"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX16",
+              "ranges": [
+                [
+                  3.312,
+                  4.289
+                ]
+              ]
+            }
+          ]
+        },
+        "PCIEX4": {
+          "windows": [
+            [
+              4.12,
+              5.112
+            ]
+          ],
+          "obstacles": [
+            "PCIEX4"
+          ],
+          "interference": [
+            {
+              "key": "pcb",
+              "id": "PCIEX4",
+              "ranges": [
+                [
+                  3.312,
+                  4.12
+                ]
+              ]
+            }
+          ]
+        }
+      }
     }
   },
   "example": {

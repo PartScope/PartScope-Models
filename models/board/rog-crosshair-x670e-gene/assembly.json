@@ -114,7 +114,13 @@
         "lanes": 16,
         "gen": 5,
         "source": "CPU",
-        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=21"
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/spec/ Full-length closed socket."
       },
       {
         "id": "PCIEX1",
@@ -123,7 +129,17 @@
         "lanes": 1,
         "gen": 4,
         "source": "X670",
-        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=21"
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20CROSSHAIR%20X670E%20GENE/E21171_ROG_CROSSHAIR_X670E_GENE_UM_V2_WEB.pdf#page=21",
+        "primary": false,
+        "open": true,
+        "maxEdge": 4,
+        "maxLength": 44.729,
+        "removableParts": [],
+        "fixedBlockers": [
+          "X670_BASE",
+          "X670_SINK"
+        ],
+        "survey": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-gene-model/spec/ Open end, measured from the leading contact edge. Fixed: X670_BASE, X670_SINK."
       }
     ],
     "slots": [

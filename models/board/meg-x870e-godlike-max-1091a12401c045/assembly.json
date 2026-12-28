@@ -1070,7 +1070,13 @@
         "lanes": 16,
         "gen": 5,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 2 个后窗的槽中心距板顶 182.58 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification Full-length closed socket."
       },
       {
         "id": "PCI_E2",
@@ -1081,7 +1087,13 @@
         "gen": 5,
         "sharesPrimary": 8,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 6 个后窗的槽中心距板顶 263.86 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 6 个后窗的槽中心距板顶 263.86 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification Full-length closed socket."
       },
       {
         "id": "PCI_E3",
@@ -1093,7 +1105,22 @@
         "limitedByM2": "M2_4",
         "sharedLanes": 2,
         "url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification",
-        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。"
+        "detail": "以 PCB 左上角为装机原点，按 PCIe CEM 4.0 草案图 86、87 配准。防呆键距后缘约 57.10 mm，第 7 个后窗的槽中心距板顶 284.18 mm。卡边基准高度 4.050 mm。槽宽与电气通道按主板资料分别登记。装配位置为工程重建，非实物公差。",
+        "open": true,
+        "maxEdge": 8,
+        "maxLength": 52.455,
+        "removableParts": [
+          "COVER5",
+          "M2_PAD5"
+        ],
+        "fixedBlockers": [
+          "M2_CLIP5"
+        ],
+        "removeAboveEdge": 4,
+        "clearanceRequiresEmpty": [
+          "M2_5"
+        ],
+        "survey": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification Open end, measured from the leading contact edge. Remove COVER5, M2_PAD5 for edges wider than x4. Fixed: M2_CLIP5."
       }
     ]
   }

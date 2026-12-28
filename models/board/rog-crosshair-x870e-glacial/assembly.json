@@ -119,7 +119,15 @@
         "url": "https://cdn.multitronic.fi/media/b/d/mmo_139192582_1781176136_9922_4041763.pdf#page=24",
         "coverParts": [
           "MAG3"
-        ]
+        ],
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [
+          "MAG3"
+        ],
+        "fixedBlockers": [],
+        "survey": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/spec/ Full-length closed socket. Remove MAG3 on insertion."
       },
       {
         "id": "PCIEX16_2",
@@ -136,7 +144,22 @@
           "source": "X870E",
           "gen": 3,
           "lanes": 4
-        }
+        },
+        "primary": false,
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [
+          "MAG4"
+        ],
+        "fixedBlockers": [],
+        "survey": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-glacial/spec/ Full-length closed socket. Remove MAG4 on insertion.",
+        "linkModes": [
+          [
+            4,
+            4
+          ]
+        ]
       }
     ],
     "slots": [
