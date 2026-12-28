@@ -68,7 +68,7 @@ export function publishModel({ manifest: m, files }, write, order, labels) {
     }
   } else {
     product.modelUrl = resolve(e.geometry)
-    if (['fan', 'cooler', 'psu', 'board', 'aic', 'gpu'].includes(m.category))
+    if (['fan', 'cooler', 'psu', 'board', 'aic', 'gpu', 'support'].includes(m.category))
       bundle.geometrySha256 = geometryHash
     if (m.adapter === 'workbench') product.viewerUrl = resolve(e.viewer)
     if (m.adapter === 'assembly') product.assemblyUrl = resolve(e.viewer)

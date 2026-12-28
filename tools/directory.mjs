@@ -22,6 +22,7 @@ const categories = {
   chassis: ['Cases', '机箱'],
   cooler: ['CPU coolers', 'CPU 散热器'],
   bay: ['Drive cages', '光驱扩展'],
+  support: ['GPU supports', '显卡支架'],
   aic: ['Expansion cards', '扩展卡'],
 }
 const repo = 'https://github.com/PartScope/PartScope-Models'

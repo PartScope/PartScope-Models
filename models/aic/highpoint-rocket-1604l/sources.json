@@ -1,0 +1,62 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 49,
+    "at": "2026-12-28T09:05:10.647Z"
+  },
+  "links": [
+    "https://www.highpoint-tech.com/nvme-switch-aic/gen5/rocket-1604l",
+    [
+      "HighPoint · Datasheet v1.01",
+      "https://download.highpoint-tech.com/www/HighPoint-Download/Document/Datasheet/Rocket/R1600%267600/Datasheet_Rocket%201604L_v1.01_26_03_10.pdf",
+      "卡体尺寸、总线和端口"
+    ],
+    [
+      "HighPoint · 兼容表",
+      "https://download.highpoint-tech.com/www/HighPoint-Download/Document/Compatibility%20list/Rocket/R1604L_Compatibility_List_V1.00_2026_02_27.pdf",
+      "第 2–6 页列特定主板与插槽，第 7 页列无散热片 990 PRO。"
+    ],
+    [
+      "HighPoint · QIG v1.01",
+      "https://www.manualslib.com/manual/4503798/Highpoint-Rocket-1604l.html",
+      "第 5–11 页的拆盖、装盘和固件设置"
+    ],
+    [
+      "StorageReview · 四盘实测",
+      "https://www.storagereview.com/review/highpoint-rocket-1604l-review-four-gen5-m-2-ssds-one-slot-55-6gb-s",
+      "盖内、四盘、板背"
+    ],
+    [
+      "PC Masters · 芯片近照",
+      "https://www.pcmasters.net/review/133715536-highpoint-rocket-1604l-test-pcie-5-0-aic-mit-56-gbps-speed-review.html",
+      "PT5161L、U6、安装与挡片细节"
+    ],
+    [
+      "新唐 · M487SIDAE",
+      "https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m487-ethernet-series/m487sidae/",
+      "LQFP64 封装"
+    ],
+    [
+      "峰际科技 · 厂商名",
+      "https://trade.1111.com.tw/Comp_Info?vNo=173661",
+      "中文厂名参照台湾地区名称。"
+    ]
+  ],
+  "notes": "R1604L 全高单槽。按 HighPoint 原厂图、StorageReview 四盘和盖内照片、PC Masters 同版芯片微距配准。主机必须支持目标插槽的 ×4/×4/×4/×4 拆分才能同时识别四盘。默认示范 2280 旋扣位置，短盘需手动移扣。小器件、走线、内层焊球、风机内部与旋向、导热垫压缩和紧固尺寸为推定。未验证具体平台固件或实机温度。",
+  "revision": "R1604L",
+  "adapter": "workbench",
+  "review": {
+    "parts": 49,
+    "triangles": 452359,
+    "materials": 71,
+    "grades": {
+      "verified": 7,
+      "observed": 32,
+      "inferred": 10
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}
