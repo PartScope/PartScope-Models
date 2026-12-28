@@ -1,0 +1,121 @@
+{
+  "name": "GPU Bracket LCD 4.58 Black",
+  "info": {
+    "size": [
+      62,
+      170.6,
+      47.3
+    ],
+    "footprint": [
+      62,
+      19
+    ],
+    "padSize": [
+      8.74,
+      21.78
+    ],
+    "bounds": {
+      "min": [
+        -34.9225,
+        -85.30001,
+        -23.65
+      ],
+      "max": [
+        27.0775,
+        85.30001,
+        23.65
+      ]
+    },
+    "column": {
+      "min": [
+        -32.9725,
+        -80.40001,
+        2.95
+      ],
+      "max": [
+        25.2275,
+        85.30001,
+        16.97
+      ]
+    },
+    "minHeight": 20,
+    "maxHeight": 160,
+    "base": [
+      -3.9225,
+      -85.30001,
+      8.45
+    ],
+    "pad": [
+      -26.5225,
+      -16.30001,
+      -12.48
+    ],
+    "moving": [
+      "arm",
+      "pad",
+      "hand-screw"
+    ],
+    "fitHidden": [
+      "c-plug",
+      "cable",
+      "header",
+      "converter",
+      "a-plug",
+      "adapter-9"
+    ],
+    "display": true,
+    "magneticOnly": true,
+    "lead": {
+      "kind": "usb2",
+      "at": [
+        32.0975,
+        -16.90001,
+        10.7
+      ],
+      "dir": [
+        0,
+        1,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "length": 780,
+      "diameter": 3.12,
+      "straight": 10,
+      "minBend": 10,
+      "connector": [
+        25.2275,
+        -29.50001,
+        10.7
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "source": "https://download.thermalright.com/manuals/GPUBRACKETLCD4.58BLACK.pdf",
+      "note": "出线点取直角护套末端。外径、最短直段和弯曲半径按展示线推算，实际需量测。"
+    },
+    "spec": "https://www.thermalright.com/product/gpu-bracket-lcd-4-58-black/",
+    "manual": "https://download.thermalright.com/manuals/GPUBRACKETLCD4.58BLACK.pdf"
+  },
+  "example": {
+    "chassis": "cm-haf-ii-500",
+    "board": "rog-crosshair-x670e-gene",
+    "cpu": "ryzen-9-9950x3d2-dual-edition",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "dimmSlot": "DIMM_A",
+    "drive": "s990-2tb-bare",
+    "gpu": "zephyr-rtx-4070-itx",
+    "support": "tr-gpu-bracket-lcd-458",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "cooler": "v8-ace-3dhp",
+    "psuMount": "ns",
+    "coolerTurn": 0,
+    "omitCard": false
+  }
+}

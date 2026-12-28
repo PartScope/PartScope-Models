@@ -1,0 +1,2297 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "foot"
+      },
+      {
+        "id": "magnet"
+      },
+      {
+        "id": "sole"
+      },
+      {
+        "id": "guide"
+      },
+      {
+        "id": "casework"
+      },
+      {
+        "id": "back"
+      },
+      {
+        "id": "wordmark"
+      },
+      {
+        "id": "arm"
+      },
+      {
+        "id": "pad"
+      },
+      {
+        "id": "hand-screw"
+      },
+      {
+        "id": "glass"
+      },
+      {
+        "id": "mask"
+      },
+      {
+        "id": "display"
+      },
+      {
+        "id": "polarizer"
+      },
+      {
+        "id": "lightguide"
+      },
+      {
+        "id": "cassette"
+      },
+      {
+        "id": "lcd-board"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "decoupling"
+      },
+      {
+        "id": "flex"
+      },
+      {
+        "id": "usb-c"
+      },
+      {
+        "id": "socket-board"
+      },
+      {
+        "id": "c-plug"
+      },
+      {
+        "id": "cable"
+      },
+      {
+        "id": "header"
+      },
+      {
+        "id": "converter"
+      },
+      {
+        "id": "adapter-9"
+      },
+      {
+        "id": "a-plug"
+      }
+    ],
+    "shots": {
+      "foot": {
+        "main": {
+          "view": "detail",
+          "target": "foot",
+          "frame": [
+            "foot"
+          ],
+          "direction": [
+            0.32,
+            -0.47,
+            1
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "magnet": {
+        "main": {
+          "view": "detail",
+          "target": "magnet",
+          "frame": [
+            "magnet"
+          ],
+          "direction": [
+            0.23,
+            -1,
+            -0.26
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9",
+            "sole"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "sole": {
+        "main": {
+          "view": "detail",
+          "target": "sole",
+          "frame": [
+            "sole"
+          ],
+          "direction": [
+            0.23,
+            -1,
+            -0.26
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "guide": {
+        "main": {
+          "view": "detail",
+          "target": "guide",
+          "frame": [
+            "guide"
+          ],
+          "direction": [
+            -0.51,
+            0.23,
+            1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "casework": {
+        "main": {
+          "view": "detail",
+          "target": "casework",
+          "frame": [
+            "casework"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "back": {
+        "main": {
+          "view": "detail",
+          "target": "back",
+          "frame": [
+            "back"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "wordmark": {
+        "main": {
+          "view": "detail",
+          "target": "wordmark",
+          "frame": [
+            "wordmark"
+          ],
+          "direction": [
+            0.25,
+            0.09,
+            1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "arm": {
+        "main": {
+          "view": "detail",
+          "target": "arm",
+          "frame": [
+            "arm",
+            "pad"
+          ],
+          "direction": [
+            -0.63,
+            0.68,
+            -1
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "pad": {
+        "main": {
+          "view": "detail",
+          "target": "pad",
+          "frame": [
+            "pad"
+          ],
+          "direction": [
+            -0.36,
+            0.75,
+            -1
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "hand-screw": {
+        "main": {
+          "view": "detail",
+          "target": "hand-screw",
+          "frame": [
+            "hand-screw"
+          ],
+          "direction": [
+            -0.62,
+            0.34,
+            1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "glass": {
+        "main": {
+          "view": "detail",
+          "target": "glass",
+          "frame": [
+            "glass"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "mask": {
+        "main": {
+          "view": "detail",
+          "target": "mask",
+          "frame": [
+            "mask"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "display": {
+        "main": {
+          "view": "detail",
+          "target": "display",
+          "frame": [
+            "display"
+          ],
+          "direction": [
+            0.13,
+            0.08,
+            1
+          ],
+          "hidden": [
+            "glass"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "polarizer": {
+        "main": {
+          "view": "detail",
+          "target": "polarizer",
+          "frame": [
+            "polarizer"
+          ],
+          "direction": [
+            0.36,
+            0.24,
+            1
+          ],
+          "hidden": [
+            "casework",
+            "glass",
+            "mask",
+            "display"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "lightguide": {
+        "main": {
+          "view": "detail",
+          "target": "lightguide",
+          "frame": [
+            "lightguide"
+          ],
+          "direction": [
+            0.42,
+            0.27,
+            1
+          ],
+          "hidden": [
+            "casework",
+            "glass",
+            "mask",
+            "display",
+            "polarizer"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "cassette": {
+        "main": {
+          "view": "detail",
+          "target": "cassette",
+          "frame": [
+            "cassette"
+          ],
+          "direction": [
+            0.45,
+            0.17,
+            1
+          ],
+          "hidden": [
+            "casework",
+            "glass",
+            "mask",
+            "display",
+            "polarizer",
+            "lightguide"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 0
+        }
+      },
+      "lcd-board": {
+        "main": {
+          "view": "detail",
+          "target": "lcd-board",
+          "frame": [
+            "lcd-board"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "decoupling": {
+        "main": {
+          "view": "detail",
+          "target": "decoupling",
+          "frame": [
+            "decoupling"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "flex": {
+        "main": {
+          "view": "detail",
+          "target": "flex",
+          "frame": [
+            "flex"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ]
+        }
+      },
+      "usb-c": {
+        "main": {
+          "view": "detail",
+          "target": "usb-c",
+          "frame": [
+            "usb-c"
+          ],
+          "direction": [
+            1,
+            0.13,
+            0.15
+          ],
+          "hidden": [
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.05,
+          "yaw": 0
+        }
+      },
+      "socket-board": {
+        "main": {
+          "view": "detail",
+          "target": "socket-board",
+          "frame": [
+            "socket-board"
+          ],
+          "direction": [
+            0.35,
+            0.24,
+            -1
+          ],
+          "hidden": [
+            "back",
+            "c-plug",
+            "cable",
+            "header",
+            "converter",
+            "a-plug",
+            "adapter-9"
+          ],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "c-plug": {
+        "main": {
+          "view": "detail",
+          "target": "c-plug",
+          "frame": [
+            "c-plug"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "cable": {
+        "main": {
+          "view": "detail",
+          "target": "cable",
+          "frame": [
+            "cable"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "header": {
+        "main": {
+          "view": "detail",
+          "target": "header",
+          "frame": [
+            "header"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "converter": {
+        "main": {
+          "view": "detail",
+          "target": "converter",
+          "frame": [
+            "converter"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "adapter-9": {
+        "main": {
+          "view": "detail",
+          "target": "adapter-9",
+          "frame": [
+            "adapter-9"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      },
+      "a-plug": {
+        "main": {
+          "view": "detail",
+          "target": "a-plug",
+          "frame": [
+            "a-plug"
+          ],
+          "direction": [
+            0.3,
+            0.18,
+            -1
+          ],
+          "hidden": [],
+          "lit": [],
+          "fit": 1.37,
+          "yaw": 170
+        }
+      }
+    },
+    "pick": {
+      "foot": "foot",
+      "magnet": "magnet",
+      "sole": "sole",
+      "guide": "guide",
+      "casework": "casework",
+      "back": "back",
+      "wordmark": "wordmark",
+      "arm": "arm",
+      "pad": "pad",
+      "hand-screw": "hand-screw",
+      "glass": "glass",
+      "mask": "mask",
+      "display": "display",
+      "polarizer": "polarizer",
+      "lightguide": "lightguide",
+      "cassette": "cassette",
+      "lcd-board": "lcd-board",
+      "controller": "controller",
+      "decoupling": "decoupling",
+      "flex": "flex",
+      "usb-c": "usb-c",
+      "socket-board": "socket-board",
+      "c-plug": "c-plug",
+      "cable": "cable",
+      "header": "header",
+      "converter": "converter",
+      "adapter-9": "adapter-9",
+      "a-plug": "a-plug"
+    },
+    "markers": [
+      {
+        "part": "back",
+        "owner": "back",
+        "origin": [
+          36.575,
+          82.85001,
+          2.9499999999999997
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "arm",
+        "owner": "arm",
+        "origin": [
+          8.4,
+          104.60001,
+          -23.65
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "pad",
+        "owner": "pad",
+        "origin": [
+          8.4,
+          102.10001,
+          -23.37
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "c-plug",
+        "owner": "c-plug",
+        "origin": [
+          62.105,
+          111.32751,
+          14.125
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "cable",
+        "owner": "cable",
+        "origin": [
+          42.49073,
+          83.94356,
+          -17.50382
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "header",
+        "owner": "header",
+        "origin": [
+          21.2,
+          149.07001,
+          -18.805
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.43,
+          0.17,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          -0.29,
+          0.22,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.08,
+          0.08,
+          -1
+        ],
+        "hidden": [
+          "back",
+          "c-plug",
+          "cable",
+          "header",
+          "converter",
+          "a-plug",
+          "adapter-9"
+        ],
+        "yaw": 170
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.79,
+          0.28,
+          1
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "foot",
+      "part": "foot",
+      "label": "磁座外壳",
+      "name": "磁座外壳",
+      "subtitle": "磁座外壳",
+      "title": "磁座外壳",
+      "description": "蓝图显示外宽 62 mm，侧面配准深约 19 mm。放在未被底扇、护线孔或斜面打断的钢板上，检查磁吸与防滑。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "magnet",
+      "part": "magnet",
+      "label": "磁吸嵌件",
+      "name": "磁吸嵌件",
+      "subtitle": "磁吸嵌件",
+      "title": "磁吸嵌件",
+      "description": "报道确认底座能磁吸。两处圆形嵌件用于说明吸附原理，数量、尺寸、材质和磁力均未公开。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "sole",
+      "part": "sole",
+      "label": "底面防滑层",
+      "name": "底面防滑层",
+      "subtitle": "底面防滑层",
+      "title": "底面防滑层",
+      "description": "足底按薄防滑层示意，底面为高度零点。接触位置应避开凸头螺钉和风扇叶片，实际摩擦力需现场确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "guide",
+      "part": "guide",
+      "label": "左侧升降长槽",
+      "name": "左侧升降长槽",
+      "subtitle": "左侧升降长槽",
+      "title": "左侧升降长槽",
+      "description": "紧固螺钉由前方穿槽，托臂在背面贴靠。圆头长孔按尺寸图复原为约 3.3 × 143.4 mm。移动前先松开旋钮。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "casework",
+      "part": "casework",
+      "label": "CNC 铝合金立柱",
+      "name": "CNC 铝合金立柱",
+      "subtitle": "CNC 铝合金立柱",
+      "title": "CNC 铝合金立柱",
+      "description": "正面朝侧透面板，长槽朝左。黑色铝壳右侧为竖向 USB-C 开口。壳壁厚度、内框和接合方式据外形配准推断。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "back",
+      "part": "back",
+      "label": "立柱背盖",
+      "name": "立柱背盖",
+      "subtitle": "立柱背盖",
+      "title": "立柱背盖",
+      "description": "手册装配示意中背面为连续平面。背盖分缝、接合方式和内部台阶未获拆解确认，未补造外露螺钉与铭牌。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cover"
+    },
+    {
+      "id": "wordmark",
+      "part": "wordmark",
+      "label": "利民方形标志",
+      "name": "利民方形标志",
+      "subtitle": "利民方形标志",
+      "title": "利民方形标志",
+      "description": "依官方前视图描出横条和两块方形的轮廓，按玻璃下方约 12.8 mm 见方的标记定位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "arm",
+      "part": "arm",
+      "label": "滑动金属托臂",
+      "name": "滑动金属托臂",
+      "subtitle": "滑动金属托臂",
+      "title": "滑动金属托臂",
+      "description": "手册 B 件。方根贴在滑轨背面，承托面朝上，螺钉从正面压紧。仅接触显卡外框坚固区域，避开风扇和线缆。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "pad",
+      "part": "pad",
+      "label": "托臂防滑垫",
+      "name": "托臂防滑垫",
+      "subtitle": "托臂防滑垫",
+      "title": "托臂防滑垫",
+      "description": "开箱实拍可见独立长条软垫。承重点取软垫上表面几何中心，距底面预置 69 mm。垫厚和材料按图推测。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "mount"
+    },
+    {
+      "id": "hand-screw",
+      "part": "hand-screw",
+      "label": "滚花手拧紧固螺钉",
+      "name": "滚花手拧紧固螺钉",
+      "subtitle": "滚花手拧紧固螺钉",
+      "title": "滚花手拧紧固螺钉",
+      "description": "手册 C 件。无槽平头，外圈直纹防滑。圆周约 Ø8 mm；杆径、螺距、啮合长度按 3.3 mm 槽宽推断，不能据此选购紧固件。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "glass",
+      "part": "glass",
+      "label": "2.5D 弧边盖玻璃",
+      "name": "2.5D 弧边盖玻璃",
+      "subtitle": "2.5D 弧边盖玻璃",
+      "title": "2.5D 弧边盖玻璃",
+      "description": "盖板按黑版尺寸图复原，外缘连续圆角。镀膜反射、透射率和厚度是用于展示的估计值。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "glass"
+    },
+    {
+      "id": "mask",
+      "part": "mask",
+      "label": "屏幕黑色遮光边",
+      "name": "屏幕黑色遮光边",
+      "subtitle": "屏幕黑色遮光边",
+      "title": "屏幕黑色遮光边",
+      "description": "盖板背面环绕有效显示区的宽黑边。长边开口对准 1∶3 画面，保留上、下端宽边。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "trim"
+    },
+    {
+      "id": "display",
+      "part": "display",
+      "label": "4.58 英寸 LCD 竖屏",
+      "name": "4.58 英寸 LCD 竖屏",
+      "subtitle": "4.58 英寸 LCD 竖屏",
+      "title": "4.58 英寸 LCD 竖屏",
+      "description": "320 × 960 像素，峰值亮度 500 尼特。屏内金色曲线及 CPU 读数为依官方装机图自绘的静态示例，不读取本机传感器。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "polarizer",
+      "part": "polarizer",
+      "label": "扩散膜与偏光层",
+      "name": "扩散膜与偏光层",
+      "subtitle": "扩散膜与偏光层",
+      "title": "扩散膜与偏光层",
+      "description": "按透射式液晶显示模组的一般层次表示，未拆解确认膜层数量与排列。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "plate"
+    },
+    {
+      "id": "lightguide",
+      "part": "lightguide",
+      "label": "侧入式背光组件",
+      "name": "侧入式背光组件",
+      "subtitle": "侧入式背光组件",
+      "title": "侧入式背光组件",
+      "description": "按窄条面板推定为单边导光。灯源与反射片用于解释光路，灯珠颗数、位置及光学参数未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "plate"
+    },
+    {
+      "id": "cassette",
+      "part": "cassette",
+      "label": "显示模组托盘",
+      "name": "显示模组托盘",
+      "subtitle": "显示模组托盘",
+      "title": "显示模组托盘",
+      "description": "估算薄金属托盘和底部软排线让位孔，用以交代显示层与控制板间的空间关系。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "plate"
+    },
+    {
+      "id": "lcd-board",
+      "part": "lcd-board",
+      "label": "显示控制板",
+      "name": "显示控制板",
+      "subtitle": "显示控制板",
+      "title": "显示控制板",
+      "description": "以 USB 传输和驱动窄条 LCD 所需的功能分区估算。板形、层数、所用控制器和连接方式尚无本版拆解。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "board"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "显示控制器封装示意",
+      "name": "显示控制器封装示意",
+      "subtitle": "显示控制器封装示意",
+      "title": "显示控制器封装示意",
+      "description": "以通用 7 mm QFN 说明控制器与焊脚占位。没有同版拆机图，封装引脚、型号、批次与内部逻辑未知，未编造字码。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "chip"
+    },
+    {
+      "id": "decoupling",
+      "part": "decoupling",
+      "label": "控制板贴片器件",
+      "name": "控制板贴片器件",
+      "subtitle": "控制板贴片器件",
+      "title": "控制板贴片器件",
+      "description": "依据显示驱动及电源旁路功能示意双端贴片位置，未确认容量、数量和分布。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "flex",
+      "part": "flex",
+      "label": "液晶柔性排线",
+      "name": "液晶柔性排线",
+      "subtitle": "液晶柔性排线",
+      "title": "液晶柔性排线",
+      "description": "下沿引出后折回驱动板，铜箔端指用于表达插接方向。端子数、排线宽度与路径为工程示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "usb-c",
+      "part": "usb-c",
+      "label": "右侧 USB-C 接口",
+      "name": "右侧 USB-C 接口",
+      "subtitle": "右侧 USB-C 接口",
+      "title": "右侧 USB-C 接口",
+      "description": "手册明确右侧 USB-C 连接主板 USB 2.0。插入轴沿 −X，插口长边竖向。采用公共库双面舌板结构，精确触点数量和后部封装未知。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "socket-board",
+      "part": "socket-board",
+      "label": "接口小板与连接线",
+      "name": "接口小板与连接线",
+      "subtitle": "接口小板与连接线",
+      "title": "接口小板与连接线",
+      "description": "右侧开孔和屏幕后腔决定了这组参考结构的方向。子板、内部线序和焊点位置均未经拆机确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "board"
+    },
+    {
+      "id": "c-plug",
+      "part": "c-plug",
+      "label": "直角 USB-C 插头",
+      "name": "直角 USB-C 插头",
+      "subtitle": "直角 USB-C 插头",
+      "title": "直角 USB-C 插头",
+      "description": "实拍可见直角插头的包胶转向和上出线。按 USB 2.0 Type-C 配合端重建，护套尺寸与接触簧片为示意。观察接口时先从右方拔出。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cable",
+      "part": "cable",
+      "label": "780 mm USB 编织线",
+      "name": "780 mm USB 编织线",
+      "subtitle": "780 mm USB 编织线",
+      "title": "780 mm USB 编织线",
+      "description": "随附主线一端为直角 USB-C，另一端为主板 USB 2.0 线端。长度据国行报道，外径与收纳盘绕为示意。装机时需解开线束，并保留弯头拔插空间。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "header",
+      "part": "header",
+      "label": "USB 2.0 主板线端",
+      "name": "USB 2.0 主板线端",
+      "subtitle": "USB 2.0 主板线端",
+      "title": "USB 2.0 主板线端",
+      "description": "手册 D 件末端，2×5 孔缺 9 脚的防呆母座。主板接口紧张时可改接所附 E 转接线。单路接线为示意，封堵位置按公排对向配合校正。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "converter",
+      "part": "converter",
+      "label": "备用 USB 转接短线",
+      "name": "备用 USB 转接短线",
+      "subtitle": "备用 USB 转接短线",
+      "title": "备用 USB 转接短线",
+      "description": "手册 E 件。主板 9 针端口不足时，将 D 的母端接到这条短线上，再把 Type-A 插入外部 USB 端口。短线长度和收纳姿态为示意。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "adapter-9",
+      "part": "adapter-9",
+      "label": "转接线 9 针公端",
+      "name": "转接线 9 针公端",
+      "subtitle": "转接线 9 针公端",
+      "title": "转接线 9 针公端",
+      "description": "与主线母座对接。沿插口向外观察排针和缺位，护壳、包胶及针尾包覆深度依常见结构推断。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "a-plug",
+      "part": "a-plug",
+      "label": "转接线 Type-A 公端",
+      "name": "转接线 Type-A 公端",
+      "subtitle": "转接线 Type-A 公端",
+      "title": "转接线 Type-A 公端",
+      "description": "开箱可见四芯 A 插头型式及顶部锁孔。作为外置 USB 接法，穿线后需核对侧板、插头与防夹余量。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    }
+  ],
+  "data": {
+    "id": "tr-gpu-bracket-lcd-458",
+    "hash": "v-0acc06ad5ee14d",
+    "assetId": "v-0acc06ad5ee14d",
+    "dimensions": {
+      "width": 69.845,
+      "height": 170.60001,
+      "depth": 47.3
+    },
+    "triangles": 184706,
+    "components": [
+      {
+        "id": "foot",
+        "label": "磁座外壳",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "蓝图显示外宽 62 mm，侧面配准深约 19 mm。放在未被底扇、护线孔或斜面打断的钢板上，检查磁吸与防滑。",
+        "explode": [
+          0,
+          -15,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          31,
+          167.85001,
+          8.45
+        ],
+        "size": [
+          62,
+          4.3,
+          19
+        ]
+      },
+      {
+        "id": "magnet",
+        "label": "磁吸嵌件",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "报道确认底座能磁吸。两处圆形嵌件用于说明吸附原理，数量、尺寸、材质和磁力均未公开。",
+        "explode": [
+          0,
+          -25,
+          0
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          31,
+          169.13001,
+          8.45
+        ],
+        "size": [
+          48.00116,
+          1.7,
+          12.00116
+        ]
+      },
+      {
+        "id": "sole",
+        "label": "底面防滑层",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "足底按薄防滑层示意，底面为高度零点。接触位置应避开凸头螺钉和风扇叶片，实际摩擦力需现场确认。",
+        "explode": [
+          0,
+          -35,
+          0
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          31,
+          170.30001,
+          8.45
+        ],
+        "size": [
+          61.4,
+          0.6,
+          18.4
+        ]
+      },
+      {
+        "id": "guide",
+        "label": "左侧升降长槽",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "紧固螺钉由前方穿槽，托臂在背面贴靠。圆头长孔按尺寸图复原为约 3.3 × 143.4 mm。移动前先松开旋钮。",
+        "explode": [
+          -28,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          7.475,
+          83.60001,
+          9.575
+        ],
+        "size": [
+          11.05,
+          164.20001,
+          13.25
+        ]
+      },
+      {
+        "id": "casework",
+        "label": "CNC 铝合金立柱",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "正面朝侧透面板，长槽朝左。黑色铝壳右侧为竖向 USB-C 开口。壳壁厚度、内框和接合方式据外形配准推断。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          36.575,
+          82.85001,
+          9.575
+        ],
+        "size": [
+          47.15,
+          165.70002,
+          13.25
+        ]
+      },
+      {
+        "id": "back",
+        "label": "立柱背盖",
+        "kind": "cover",
+        "grade": "inferred",
+        "detail": "手册装配示意中背面为连续平面。背盖分缝、接合方式和内部台阶未获拆解确认，未补造外露螺钉与铭牌。",
+        "explode": [
+          0,
+          0,
+          -27
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          36.575,
+          82.85001,
+          3.55
+        ],
+        "size": [
+          43.88,
+          162.35998,
+          1.2
+        ]
+      },
+      {
+        "id": "wordmark",
+        "label": "利民方形标志",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "依官方前视图描出横条和两块方形的轮廓，按玻璃下方约 12.8 mm 见方的标记定位。",
+        "explode": [
+          0,
+          0,
+          16
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          36.5,
+          149.25751,
+          16.141
+        ],
+        "size": [
+          12.8,
+          12.665,
+          0.058
+        ]
+      },
+      {
+        "id": "arm",
+        "label": "滑动金属托臂",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "手册 B 件。方根贴在滑轨背面，承托面朝上，螺钉从正面压紧。仅接触显卡外框坚固区域，避开风扇和线缆。",
+        "explode": [
+          -28,
+          0,
+          -32
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          8.4,
+          104.60001,
+          -10.35
+        ],
+        "size": [
+          9.55,
+          9.8,
+          26.6
+        ]
+      },
+      {
+        "id": "pad",
+        "label": "托臂防滑垫",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "开箱实拍可见独立长条软垫。承重点取软垫上表面几何中心，距底面预置 69 mm。垫厚和材料按图推测。",
+        "explode": [
+          -28,
+          15,
+          -32
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          8.4,
+          102.10001,
+          -12.48
+        ],
+        "size": [
+          8.74,
+          1,
+          21.78
+        ]
+      },
+      {
+        "id": "hand-screw",
+        "label": "滚花手拧紧固螺钉",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "手册 C 件。无槽平头，外圈直纹防滑。圆周约 Ø8 mm；杆径、螺距、啮合长度按 3.3 mm 槽宽推断，不能据此选购紧固件。",
+        "explode": [
+          -28,
+          0,
+          32
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          8.4,
+          104.60001,
+          11.32
+        ],
+        "size": [
+          7.99,
+          7.99,
+          24.66
+        ]
+      },
+      {
+        "id": "glass",
+        "label": "2.5D 弧边盖玻璃",
+        "kind": "glass",
+        "grade": "observed",
+        "detail": "盖板按黑版尺寸图复原，外缘连续圆角。镀膜反射、透射率和厚度是用于展示的估计值。",
+        "explode": [
+          0,
+          0,
+          80
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          36.5,
+          67.70001,
+          16.59
+        ],
+        "size": [
+          45.12,
+          130.25001,
+          0.76
+        ]
+      },
+      {
+        "id": "mask",
+        "label": "屏幕黑色遮光边",
+        "kind": "trim",
+        "grade": "observed",
+        "detail": "盖板背面环绕有效显示区的宽黑边。长边开口对准 1∶3 画面，保留上、下端宽边。",
+        "explode": [
+          0,
+          0,
+          66
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          36.5,
+          67.70001,
+          16.154
+        ],
+        "size": [
+          43.74,
+          129.6,
+          0.092
+        ]
+      },
+      {
+        "id": "display",
+        "label": "4.58 英寸 LCD 竖屏",
+        "kind": "panel",
+        "grade": "verified",
+        "detail": "320 × 960 像素，峰值亮度 500 尼特。屏内金色曲线及 CPU 读数为依官方装机图自绘的静态示例，不读取本机传感器。",
+        "explode": [
+          0,
+          0,
+          52
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          36.5,
+          67.70001,
+          15.699
+        ],
+        "size": [
+          39.32,
+          113.8,
+          0.718
+        ]
+      },
+      {
+        "id": "polarizer",
+        "label": "扩散膜与偏光层",
+        "kind": "plate",
+        "grade": "inferred",
+        "detail": "按透射式液晶显示模组的一般层次表示，未拆解确认膜层数量与排列。",
+        "explode": [
+          0,
+          0,
+          39
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          36.5,
+          67.70001,
+          15.17
+        ],
+        "size": [
+          39.39,
+          113.99999,
+          0.27
+        ]
+      },
+      {
+        "id": "lightguide",
+        "label": "侧入式背光组件",
+        "kind": "plate",
+        "grade": "inferred",
+        "detail": "按窄条面板推定为单边导光。灯源与反射片用于解释光路，灯珠颗数、位置及光学参数未知。",
+        "explode": [
+          0,
+          0,
+          27
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          36.5,
+          67.70001,
+          14.2565
+        ],
+        "size": [
+          39.42,
+          113.90001,
+          1.437
+        ]
+      },
+      {
+        "id": "cassette",
+        "label": "显示模组托盘",
+        "kind": "plate",
+        "grade": "inferred",
+        "detail": "估算薄金属托盘和底部软排线让位孔，用以交代显示层与控制板间的空间关系。",
+        "explode": [
+          0,
+          0,
+          13
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          36.5,
+          67.70001,
+          13.27
+        ],
+        "size": [
+          41.43,
+          119,
+          0.48
+        ]
+      },
+      {
+        "id": "lcd-board",
+        "label": "显示控制板",
+        "kind": "board",
+        "grade": "inferred",
+        "detail": "以 USB 传输和驱动窄条 LCD 所需的功能分区估算。板形、层数、所用控制器和连接方式尚无本版拆解。",
+        "explode": [
+          0,
+          0,
+          -8
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          35,
+          75.60001,
+          10.4
+        ],
+        "size": [
+          35,
+          52,
+          5.26
+        ]
+      },
+      {
+        "id": "controller",
+        "label": "显示控制器封装示意",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "以通用 7 mm QFN 说明控制器与焊脚占位。没有同版拆机图，封装引脚、型号、批次与内部逻辑未知，未编造字码。",
+        "explode": [
+          0,
+          0,
+          -16
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          35,
+          75.60001,
+          7.447
+        ],
+        "size": [
+          7,
+          7,
+          1.006
+        ]
+      },
+      {
+        "id": "decoupling",
+        "label": "控制板贴片器件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "依据显示驱动及电源旁路功能示意双端贴片位置，未确认容量、数量和分布。",
+        "explode": [
+          0,
+          0,
+          -13
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          35,
+          75.60001,
+          7.71
+        ],
+        "size": [
+          11.19,
+          11.19,
+          0.48
+        ]
+      },
+      {
+        "id": "flex",
+        "label": "液晶柔性排线",
+        "kind": "connector",
+        "grade": "inferred",
+        "detail": "下沿引出后折回驱动板，铜箔端指用于表达插接方向。端子数、排线宽度与路径为工程示意。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          28.5,
+          111.68251,
+          11.4725
+        ],
+        "size": [
+          14.1,
+          27.925,
+          4.645
+        ]
+      },
+      {
+        "id": "usb-c",
+        "label": "右侧 USB-C 接口",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "手册明确右侧 USB-C 连接主板 USB 2.0。插入轴沿 −X，插口长边竖向。采用公共库双面舌板结构，精确触点数量和后部封装未知。",
+        "explode": [
+          33,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          52.8,
+          114.80001,
+          10.7
+        ],
+        "size": [
+          14.275,
+          9.58,
+          3.71
+        ]
+      },
+      {
+        "id": "socket-board",
+        "label": "接口小板与连接线",
+        "kind": "board",
+        "grade": "inferred",
+        "detail": "右侧开孔和屏幕后腔决定了这组参考结构的方向。子板、内部线序和焊点位置均未经拆机确认。",
+        "explode": [
+          12,
+          0,
+          -7
+        ],
+        "side": "back",
+        "level": "inferred",
+        "center": [
+          45.145,
+          111.19251,
+          8.63
+        ],
+        "size": [
+          4.66,
+          22.175,
+          8.12
+        ]
+      },
+      {
+        "id": "c-plug",
+        "label": "直角 USB-C 插头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "实拍可见直角插头的包胶转向和上出线。按 USB 2.0 Type-C 配合端重建，护套尺寸与接触簧片为示意。观察接口时先从右方拔出。",
+        "explode": [
+          58,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          62.105,
+          111.32751,
+          10.7
+        ],
+        "size": [
+          15.48,
+          18.255,
+          6.85
+        ]
+      },
+      {
+        "id": "cable",
+        "label": "780 mm USB 编织线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "随附主线一端为直角 USB-C，另一端为主板 USB 2.0 线端。长度据国行报道，外径与收纳盘绕为示意。装机时需解开线束，并保留弯头拔插空间。",
+        "explode": [
+          58,
+          0,
+          0
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          42.49073,
+          83.94356,
+          -2.62191
+        ],
+        "size": [
+          52.10032,
+          113.31332,
+          29.76382
+        ]
+      },
+      {
+        "id": "header",
+        "label": "USB 2.0 主板线端",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "手册 D 件末端，2×5 孔缺 9 脚的防呆母座。主板接口紧张时可改接所附 E 转接线。单路接线为示意，封堵位置按公排对向配合校正。",
+        "explode": [
+          58,
+          0,
+          0
+        ],
+        "side": "back",
+        "level": "verified",
+        "center": [
+          21.2,
+          149.07001,
+          -15.95
+        ],
+        "size": [
+          12.88,
+          20.06,
+          5.71
+        ]
+      },
+      {
+        "id": "converter",
+        "label": "备用 USB 转接短线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "手册 E 件。主板 9 针端口不足时，将 D 的母端接到这条短线上，再把 Type-A 插入外部 USB 端口。短线长度和收纳姿态为示意。",
+        "explode": [
+          20,
+          0,
+          -55
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          42.75,
+          152.36045,
+          -6.55
+        ],
+        "size": [
+          27.04177,
+          21.52089,
+          3.12
+        ]
+      },
+      {
+        "id": "adapter-9",
+        "label": "转接线 9 针公端",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "与主线母座对接。沿插口向外观察排针和缺位，护壳、包胶及针尾包覆深度依常见结构推断。",
+        "explode": [
+          20,
+          0,
+          -55
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          30.75,
+          134.87691,
+          -6.55
+        ],
+        "size": [
+          14.85,
+          17.0262,
+          7.34
+        ]
+      },
+      {
+        "id": "a-plug",
+        "label": "转接线 Type-A 公端",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "开箱可见四芯 A 插头型式及顶部锁孔。作为外置 USB 接法，穿线后需核对侧板、插头与防夹余量。",
+        "explode": [
+          20,
+          0,
+          -55
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          54.75,
+          129.18251,
+          -6.62138
+        ],
+        "size": [
+          14.47,
+          27.165,
+          6.78276
+        ]
+      }
+    ],
+    "skill": {
+      "category": "support",
+      "scopeNote": "黑版支架本体宽 62、高 170.6、含螺钉及托臂深 47.3 mm。右侧弯头使展示宽度增至约 69.8 mm。主线收在背后，另列转接线，装机时隐藏收纳姿态。底面至托垫的 20–160 mm 基准由报道与尺寸图推算。实际吸附力、承载值、螺纹、背盖、磁体、内部电路与线束细节未经拆解。屏内为自绘静态示例。",
+      "hide": [
+        "back",
+        "c-plug",
+        "cable",
+        "header",
+        "converter",
+        "a-plug",
+        "adapter-9"
+      ],
+      "port": [
+        1,
+        0.08,
+        0.16
+      ],
+      "focus": [
+        "arm",
+        "pad"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world",
+      "packages": [
+        {
+          "id": "tr-lcd-driver",
+          "parts": [
+            "controller"
+          ],
+          "label": "控制器示意 · 无字样依据",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": ""
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "官方手册没有显示内板，未取得同款控制器清晰图、字码或批次。采用 QFN 的一般外形示意，保留定位点，不附借样字层。",
+          "installedNote": "",
+          "sample": false,
+          "images": {}
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "id": "tr-gpu-bracket-lcd-458",
+    "sku": "GPU BRACKET LCD 4.58 BLACK",
+    "category": "support",
+    "rev": "1.0.1",
+    "hash": "v-0acc06ad5ee14d",
+    "areas": [
+      {
+        "id": "foot",
+        "part": "foot",
+        "label": "磁座外壳",
+        "name": "磁座外壳",
+        "subtitle": "磁座外壳",
+        "title": "磁座外壳",
+        "description": "蓝图显示外宽 62 mm，侧面配准深约 19 mm。放在未被底扇、护线孔或斜面打断的钢板上，检查磁吸与防滑。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "magnet",
+        "part": "magnet",
+        "label": "磁吸嵌件",
+        "name": "磁吸嵌件",
+        "subtitle": "磁吸嵌件",
+        "title": "磁吸嵌件",
+        "description": "报道确认底座能磁吸。两处圆形嵌件用于说明吸附原理，数量、尺寸、材质和磁力均未公开。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "sole",
+        "part": "sole",
+        "label": "底面防滑层",
+        "name": "底面防滑层",
+        "subtitle": "底面防滑层",
+        "title": "底面防滑层",
+        "description": "足底按薄防滑层示意，底面为高度零点。接触位置应避开凸头螺钉和风扇叶片，实际摩擦力需现场确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "guide",
+        "part": "guide",
+        "label": "左侧升降长槽",
+        "name": "左侧升降长槽",
+        "subtitle": "左侧升降长槽",
+        "title": "左侧升降长槽",
+        "description": "紧固螺钉由前方穿槽，托臂在背面贴靠。圆头长孔按尺寸图复原为约 3.3 × 143.4 mm。移动前先松开旋钮。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "casework",
+        "part": "casework",
+        "label": "CNC 铝合金立柱",
+        "name": "CNC 铝合金立柱",
+        "subtitle": "CNC 铝合金立柱",
+        "title": "CNC 铝合金立柱",
+        "description": "正面朝侧透面板，长槽朝左。黑色铝壳右侧为竖向 USB-C 开口。壳壁厚度、内框和接合方式据外形配准推断。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "back",
+        "part": "back",
+        "label": "立柱背盖",
+        "name": "立柱背盖",
+        "subtitle": "立柱背盖",
+        "title": "立柱背盖",
+        "description": "手册装配示意中背面为连续平面。背盖分缝、接合方式和内部台阶未获拆解确认，未补造外露螺钉与铭牌。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cover"
+      },
+      {
+        "id": "wordmark",
+        "part": "wordmark",
+        "label": "利民方形标志",
+        "name": "利民方形标志",
+        "subtitle": "利民方形标志",
+        "title": "利民方形标志",
+        "description": "依官方前视图描出横条和两块方形的轮廓，按玻璃下方约 12.8 mm 见方的标记定位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "arm",
+        "part": "arm",
+        "label": "滑动金属托臂",
+        "name": "滑动金属托臂",
+        "subtitle": "滑动金属托臂",
+        "title": "滑动金属托臂",
+        "description": "手册 B 件。方根贴在滑轨背面，承托面朝上，螺钉从正面压紧。仅接触显卡外框坚固区域，避开风扇和线缆。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "pad",
+        "part": "pad",
+        "label": "托臂防滑垫",
+        "name": "托臂防滑垫",
+        "subtitle": "托臂防滑垫",
+        "title": "托臂防滑垫",
+        "description": "开箱实拍可见独立长条软垫。承重点取软垫上表面几何中心，距底面预置 69 mm。垫厚和材料按图推测。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "mount"
+      },
+      {
+        "id": "hand-screw",
+        "part": "hand-screw",
+        "label": "滚花手拧紧固螺钉",
+        "name": "滚花手拧紧固螺钉",
+        "subtitle": "滚花手拧紧固螺钉",
+        "title": "滚花手拧紧固螺钉",
+        "description": "手册 C 件。无槽平头，外圈直纹防滑。圆周约 Ø8 mm；杆径、螺距、啮合长度按 3.3 mm 槽宽推断，不能据此选购紧固件。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "glass",
+        "part": "glass",
+        "label": "2.5D 弧边盖玻璃",
+        "name": "2.5D 弧边盖玻璃",
+        "subtitle": "2.5D 弧边盖玻璃",
+        "title": "2.5D 弧边盖玻璃",
+        "description": "盖板按黑版尺寸图复原，外缘连续圆角。镀膜反射、透射率和厚度是用于展示的估计值。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "glass"
+      },
+      {
+        "id": "mask",
+        "part": "mask",
+        "label": "屏幕黑色遮光边",
+        "name": "屏幕黑色遮光边",
+        "subtitle": "屏幕黑色遮光边",
+        "title": "屏幕黑色遮光边",
+        "description": "盖板背面环绕有效显示区的宽黑边。长边开口对准 1∶3 画面，保留上、下端宽边。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "trim"
+      },
+      {
+        "id": "display",
+        "part": "display",
+        "label": "4.58 英寸 LCD 竖屏",
+        "name": "4.58 英寸 LCD 竖屏",
+        "subtitle": "4.58 英寸 LCD 竖屏",
+        "title": "4.58 英寸 LCD 竖屏",
+        "description": "320 × 960 像素，峰值亮度 500 尼特。屏内金色曲线及 CPU 读数为依官方装机图自绘的静态示例，不读取本机传感器。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "polarizer",
+        "part": "polarizer",
+        "label": "扩散膜与偏光层",
+        "name": "扩散膜与偏光层",
+        "subtitle": "扩散膜与偏光层",
+        "title": "扩散膜与偏光层",
+        "description": "按透射式液晶显示模组的一般层次表示，未拆解确认膜层数量与排列。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "plate"
+      },
+      {
+        "id": "lightguide",
+        "part": "lightguide",
+        "label": "侧入式背光组件",
+        "name": "侧入式背光组件",
+        "subtitle": "侧入式背光组件",
+        "title": "侧入式背光组件",
+        "description": "按窄条面板推定为单边导光。灯源与反射片用于解释光路，灯珠颗数、位置及光学参数未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "plate"
+      },
+      {
+        "id": "cassette",
+        "part": "cassette",
+        "label": "显示模组托盘",
+        "name": "显示模组托盘",
+        "subtitle": "显示模组托盘",
+        "title": "显示模组托盘",
+        "description": "估算薄金属托盘和底部软排线让位孔，用以交代显示层与控制板间的空间关系。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "plate"
+      },
+      {
+        "id": "lcd-board",
+        "part": "lcd-board",
+        "label": "显示控制板",
+        "name": "显示控制板",
+        "subtitle": "显示控制板",
+        "title": "显示控制板",
+        "description": "以 USB 传输和驱动窄条 LCD 所需的功能分区估算。板形、层数、所用控制器和连接方式尚无本版拆解。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "board"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "显示控制器封装示意",
+        "name": "显示控制器封装示意",
+        "subtitle": "显示控制器封装示意",
+        "title": "显示控制器封装示意",
+        "description": "以通用 7 mm QFN 说明控制器与焊脚占位。没有同版拆机图，封装引脚、型号、批次与内部逻辑未知，未编造字码。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "chip"
+      },
+      {
+        "id": "decoupling",
+        "part": "decoupling",
+        "label": "控制板贴片器件",
+        "name": "控制板贴片器件",
+        "subtitle": "控制板贴片器件",
+        "title": "控制板贴片器件",
+        "description": "依据显示驱动及电源旁路功能示意双端贴片位置，未确认容量、数量和分布。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "flex",
+        "part": "flex",
+        "label": "液晶柔性排线",
+        "name": "液晶柔性排线",
+        "subtitle": "液晶柔性排线",
+        "title": "液晶柔性排线",
+        "description": "下沿引出后折回驱动板，铜箔端指用于表达插接方向。端子数、排线宽度与路径为工程示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "usb-c",
+        "part": "usb-c",
+        "label": "右侧 USB-C 接口",
+        "name": "右侧 USB-C 接口",
+        "subtitle": "右侧 USB-C 接口",
+        "title": "右侧 USB-C 接口",
+        "description": "手册明确右侧 USB-C 连接主板 USB 2.0。插入轴沿 −X，插口长边竖向。采用公共库双面舌板结构，精确触点数量和后部封装未知。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "socket-board",
+        "part": "socket-board",
+        "label": "接口小板与连接线",
+        "name": "接口小板与连接线",
+        "subtitle": "接口小板与连接线",
+        "title": "接口小板与连接线",
+        "description": "右侧开孔和屏幕后腔决定了这组参考结构的方向。子板、内部线序和焊点位置均未经拆机确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "board"
+      },
+      {
+        "id": "c-plug",
+        "part": "c-plug",
+        "label": "直角 USB-C 插头",
+        "name": "直角 USB-C 插头",
+        "subtitle": "直角 USB-C 插头",
+        "title": "直角 USB-C 插头",
+        "description": "实拍可见直角插头的包胶转向和上出线。按 USB 2.0 Type-C 配合端重建，护套尺寸与接触簧片为示意。观察接口时先从右方拔出。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cable",
+        "part": "cable",
+        "label": "780 mm USB 编织线",
+        "name": "780 mm USB 编织线",
+        "subtitle": "780 mm USB 编织线",
+        "title": "780 mm USB 编织线",
+        "description": "随附主线一端为直角 USB-C，另一端为主板 USB 2.0 线端。长度据国行报道，外径与收纳盘绕为示意。装机时需解开线束，并保留弯头拔插空间。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "header",
+        "part": "header",
+        "label": "USB 2.0 主板线端",
+        "name": "USB 2.0 主板线端",
+        "subtitle": "USB 2.0 主板线端",
+        "title": "USB 2.0 主板线端",
+        "description": "手册 D 件末端，2×5 孔缺 9 脚的防呆母座。主板接口紧张时可改接所附 E 转接线。单路接线为示意，封堵位置按公排对向配合校正。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "converter",
+        "part": "converter",
+        "label": "备用 USB 转接短线",
+        "name": "备用 USB 转接短线",
+        "subtitle": "备用 USB 转接短线",
+        "title": "备用 USB 转接短线",
+        "description": "手册 E 件。主板 9 针端口不足时，将 D 的母端接到这条短线上，再把 Type-A 插入外部 USB 端口。短线长度和收纳姿态为示意。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "adapter-9",
+        "part": "adapter-9",
+        "label": "转接线 9 针公端",
+        "name": "转接线 9 针公端",
+        "subtitle": "转接线 9 针公端",
+        "title": "转接线 9 针公端",
+        "description": "与主线母座对接。沿插口向外观察排针和缺位，护壳、包胶及针尾包覆深度依常见结构推断。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "a-plug",
+        "part": "a-plug",
+        "label": "转接线 Type-A 公端",
+        "name": "转接线 Type-A 公端",
+        "subtitle": "转接线 Type-A 公端",
+        "title": "转接线 Type-A 公端",
+        "description": "开箱可见四芯 A 插头型式及顶部锁孔。作为外置 USB 接法，穿线后需核对侧板、插头与防夹余量。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      }
+    ],
+    "scope": "黑版支架本体宽 62、高 170.6、含螺钉及托臂深 47.3 mm。右侧弯头使展示宽度增至约 69.8 mm。主线收在背后，另列转接线，装机时隐藏收纳姿态。底面至托垫的 20–160 mm 基准由报道与尺寸图推算。实际吸附力、承载值、螺纹、背盖、磁体、内部电路与线束细节未经拆解。屏内为自绘静态示例。",
+    "width": 69.845,
+    "height": 170.60001,
+    "depth": 47.3,
+    "missing": [],
+    "dies": []
+  }
+}
