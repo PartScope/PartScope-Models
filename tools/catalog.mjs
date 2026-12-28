@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import { directory, scriptPolicy } from './directory.mjs'
-import { englishText } from './translations.mjs'
+import { collectLabels, englishText } from './translations.mjs'
 import { gzipSync } from 'node:zlib'
 import { join, extname } from 'node:path'
 import { digest, maxAsset, put, readSource, requireThat } from './source.mjs'
@@ -15,7 +15,7 @@ export function mapReferences(node, map) {
 
 // Transport uses the hash of the stored bytes. Calibration uses the hash of
 // the decoded GLB, so changing compression cannot invalidate a fit measurement.
-export function publishModel({ manifest: m, files }, write, order) {
+export function publishModel({ manifest: m, files }, write, order, labels) {
   const links = new Map(),
     visiting = new Set()
   const resolve = (path) => {
@@ -24,7 +24,12 @@ export function publishModel({ manifest: m, files }, write, order) {
     requireThat(record && !visiting.has(path), 'Missing or recursive package link: ' + path)
     visiting.add(path)
     let bytes = record.bytes
-    if (path.endsWith('.json')) bytes = Buffer.from(JSON.stringify(mapReferences(JSON.parse(bytes), resolve)))
+    if (path.endsWith('.json')) {
+      const content = mapReferences(JSON.parse(bytes), resolve)
+      // Some captions only exist in the lazily fetched viewer or study.
+      if (labels && (path === e.viewer || path === e.study)) collectLabels(content, labels)
+      bytes = Buffer.from(JSON.stringify(content))
+    }
     const url = write(bytes, path.endsWith('.glb') ? '.psbr' : extname(path))
     links.set(path, url)
     visiting.delete(path)
@@ -96,13 +101,17 @@ export function build(items, target) {
     }
     return path
   }
+  const deferred = []
   const products = [],
     entries = []
   for (const item of items) {
-    const { product, entry } = publishModel(readSource(item), write, products.length + 1)
+    const labels = new Set()
+    const { product, entry } = publishModel(readSource(item), write, products.length + 1, labels)
+    deferred.push(labels)
     products.push(product)
     entries.push(entry)
   }
+  const locales = englishText(products, deferred, write)
   const raw = Buffer.from(JSON.stringify(products))
   requireThat(raw.length <= 64 * 1024 * 1024, 'Decompressed catalog exceeds the supported reader size')
   const encoded = gzipSync(raw, { level: 9 })
@@ -115,7 +124,7 @@ export function build(items, target) {
     revision,
     mode: 'static',
     details,
-    locales: englishText(products, write),
+    locales,
     entries,
     sizes,
   }

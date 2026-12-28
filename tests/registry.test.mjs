@@ -130,6 +130,15 @@ test('registry lists only reachable, content-addressed resources and can be deco
   }
   assert.equal(JSON.stringify(products).includes('pkg:/'), false)
 })
+test('on-demand package inspection labels are included in the English catalog', (t) => {
+  const dir = workspace(t)
+  const gpu = discover().find((item) => item.doc.id === 'zephyr-rtx-4070-itx')
+  const { locales, details } = build([gpu], dir)
+  const [product] = JSON.parse(gunzipSync(readFileSync(join(dir, details))))
+  assert.ok(product._bundle.viewerLabels.includes('功率级与控制器'))
+  const labels = new Map(JSON.parse(gunzipSync(readFileSync(join(dir, locales.en)))))
+  assert.equal(labels.get('功率级与控制器'), 'Power stages and controllers')
+})
 test('the model directory treats contributed product names as plain text', () => {
   const html = card({
     category: 'cpu',
