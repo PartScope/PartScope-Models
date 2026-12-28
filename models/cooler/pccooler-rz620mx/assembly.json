@@ -1,0 +1,596 @@
+{
+  "name": "RZ620M X",
+  "info": {
+    "size": [
+      94,
+      104,
+      118.5
+    ],
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1150",
+      "LGA1151",
+      "LGA1155",
+      "LGA1156",
+      "LGA1200",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "contact": [
+      -0.19,
+      0.00247,
+      -51.4425
+    ],
+    "offset": [
+      0,
+      0,
+      59.25
+    ],
+    "mountTurns": [
+      0,
+      2
+    ],
+    "orientationUrl": "https://www.pccooler.com/documents/17/202603100911092505.pdf",
+    "manual": "https://www.pccooler.com/documents/17/202603100911092505.pdf",
+    "spec": "https://www.pccooler.com/details/RZ620M-X?id=308",
+    "zones": [
+      {
+        "id": "out-stack",
+        "label": "出风塔 · 交错波纹鳍片",
+        "role": "fins",
+        "min": [
+          -46.98568,
+          -51.945,
+          27.109
+        ],
+        "max": [
+          -13.27497,
+          51.945,
+          108.066
+        ]
+      },
+      {
+        "id": "in-stack",
+        "label": "进风塔 · 交错波纹鳍片",
+        "role": "fins",
+        "min": [
+          13.27497,
+          -51.945,
+          27.109
+        ],
+        "max": [
+          46.98568,
+          51.945,
+          108.066
+        ]
+      },
+      {
+        "id": "pipe-1",
+        "label": "六毫米热管 1",
+        "role": "pipe",
+        "min": [
+          -33.77493,
+          -42.635,
+          2.05521
+        ],
+        "max": [
+          33.77556,
+          -13.115,
+          113.13
+        ]
+      },
+      {
+        "id": "pipe-2",
+        "label": "六毫米热管 2",
+        "role": "pipe",
+        "min": [
+          -35.13128,
+          -29.535,
+          2.10565
+        ],
+        "max": [
+          35.13128,
+          -6.67565,
+          113.13
+        ]
+      },
+      {
+        "id": "pipe-3",
+        "label": "六毫米热管 3",
+        "role": "pipe",
+        "min": [
+          -33.35744,
+          -16.535,
+          2.10868
+        ],
+        "max": [
+          33.35744,
+          -0.23868,
+          113.13
+        ]
+      },
+      {
+        "id": "pipe-4",
+        "label": "六毫米热管 4",
+        "role": "pipe",
+        "min": [
+          -33.35744,
+          0.23868,
+          2.10868
+        ],
+        "max": [
+          33.35744,
+          16.535,
+          113.13
+        ]
+      },
+      {
+        "id": "pipe-5",
+        "label": "六毫米热管 5",
+        "role": "pipe",
+        "min": [
+          -35.13128,
+          6.67565,
+          2.10565
+        ],
+        "max": [
+          35.13128,
+          29.535,
+          113.13
+        ]
+      },
+      {
+        "id": "pipe-6",
+        "label": "六毫米热管 6",
+        "role": "pipe",
+        "min": [
+          -33.77493,
+          13.115,
+          2.05521
+        ],
+        "max": [
+          33.77556,
+          42.635,
+          113.13
+        ]
+      },
+      {
+        "id": "cold-plate",
+        "label": "镀镍铜底接触面",
+        "min": [
+          -17.374,
+          -20.324,
+          0
+        ],
+        "max": [
+          17.374,
+          20.324,
+          1.44
+        ]
+      },
+      {
+        "id": "block",
+        "label": "六槽焊合底座",
+        "min": [
+          -17.365,
+          -21.224,
+          1.446
+        ],
+        "max": [
+          17.365,
+          21.224,
+          11.06263
+        ]
+      },
+      {
+        "id": "bridge",
+        "label": "底座两侧压翼",
+        "min": [
+          -17.125,
+          -43.705,
+          5.845
+        ],
+        "max": [
+          17.12507,
+          43.705,
+          9.175
+        ]
+      },
+      {
+        "id": "springs",
+        "label": "弹簧锁紧螺钉",
+        "min": [
+          -4.18,
+          -42.18,
+          5.76
+        ],
+        "max": [
+          4.18,
+          42.18,
+          17.64
+        ]
+      },
+      {
+        "id": "out-carrier",
+        "label": "出风塔 · 卡扣承座",
+        "min": [
+          -45.722,
+          -50.632,
+          108.102
+        ],
+        "max": [
+          -14.408,
+          50.632,
+          113.46
+        ]
+      },
+      {
+        "id": "in-carrier",
+        "label": "进风塔 · 卡扣承座",
+        "min": [
+          14.408,
+          -50.632,
+          108.102
+        ],
+        "max": [
+          45.722,
+          50.632,
+          113.46
+        ]
+      },
+      {
+        "id": "fan",
+        "label": "100 mm 中置风扇",
+        "role": "fan",
+        "min": [
+          -12.5,
+          -50.072,
+          11.32
+        ],
+        "max": [
+          12.5,
+          50.78308,
+          111.32
+        ]
+      },
+      {
+        "id": "top",
+        "label": "快拆顶盖",
+        "min": [
+          -47,
+          -52,
+          99.11
+        ],
+        "max": [
+          47,
+          52,
+          118.515
+        ]
+      },
+      {
+        "id": "amd",
+        "label": "AMD 扣具",
+        "min": [
+          -32.75495,
+          -49.31813,
+          -12.05
+        ],
+        "max": [
+          32.75495,
+          49.30367,
+          12.665
+        ]
+      },
+      {
+        "id": "intel",
+        "label": "Intel 扣具",
+        "min": [
+          -44.71215,
+          -44.71215,
+          -15.63
+        ],
+        "max": [
+          44.71215,
+          44.71215,
+          13.955
+        ]
+      }
+    ],
+    "mountKits": [
+      {
+        "sockets": [
+          "AM4",
+          "AM5"
+        ],
+        "ids": [
+          "am-bars",
+          "am-studs",
+          "am-knobs"
+        ],
+        "zones": [
+          "amd"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1700",
+          "LGA1851"
+        ],
+        "ids": [
+          "intel-bars",
+          "intel-studs",
+          "intel-knobs",
+          "intel-backplate"
+        ],
+        "zones": [
+          "intel"
+        ]
+      }
+    ],
+    "fixedParts": [
+      "am-bars",
+      "am-studs",
+      "am-knobs",
+      "intel-bars",
+      "intel-studs",
+      "intel-knobs",
+      "intel-backplate"
+    ],
+    "fanCenter": [
+      0,
+      0,
+      61.32
+    ],
+    "fanParts": [
+      "fan-frame",
+      "fan-inpads",
+      "fan-outpads",
+      "fan-side",
+      "fan-brace",
+      "fan-leads",
+      "fan-label",
+      "fan-impeller",
+      "fan-hub",
+      "fan-cup",
+      "fan-magnet",
+      "fan-shaft",
+      "fan-bearing",
+      "fan-stator",
+      "fan-coils",
+      "fan-pcb",
+      "fan-driver",
+      "fan-hall",
+      "fan-smd",
+      "fan-cord",
+      "fan-plug"
+    ],
+    "clipParts": [
+      "lid-hooks"
+    ],
+    "fitHidden": [
+      "fan-cord",
+      "fan-plug",
+      "argb-cord",
+      "argb-plug"
+    ],
+    "stockFan": {
+      "size": 100,
+      "pitch": 82.5,
+      "thickness": 25,
+      "padDepth": 0.64
+    },
+    "fanSites": [
+      {
+        "id": "middle",
+        "label": "中置风扇",
+        "mount": "bracket",
+        "at": [
+          -12.5,
+          0,
+          61.32
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "flow": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "size": 100,
+        "pitch": 82.5,
+        "holes": [
+          [
+            -12.5,
+            -41.25,
+            20.07
+          ],
+          [
+            -12.5,
+            -41.25,
+            102.57
+          ],
+          [
+            -12.5,
+            41.25,
+            20.07
+          ],
+          [
+            -12.5,
+            41.25,
+            102.57
+          ]
+        ],
+        "owner": "lid-hooks",
+        "frame": "fan-frame",
+        "rotor": "fan-impeller",
+        "center": [
+          0,
+          0,
+          61.32
+        ],
+        "stockThickness": 25,
+        "padDepth": 0.64,
+        "maxThickness": 25,
+        "fanParts": [
+          "fan-frame",
+          "fan-inpads",
+          "fan-outpads",
+          "fan-side",
+          "fan-brace",
+          "fan-leads",
+          "fan-label",
+          "fan-impeller",
+          "fan-hub",
+          "fan-cup",
+          "fan-magnet",
+          "fan-shaft",
+          "fan-bearing",
+          "fan-stator",
+          "fan-coils",
+          "fan-pcb",
+          "fan-driver",
+          "fan-hall",
+          "fan-smd",
+          "fan-cord",
+          "fan-plug"
+        ],
+        "fanZones": [
+          "fan"
+        ],
+        "clipParts": [
+          "lid-hooks"
+        ],
+        "clipZones": [
+          "top"
+        ],
+        "source": "https://www.pccooler.com/documents/17/202603100911092505.pdf",
+        "replaceable": false
+      }
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-impeller",
+          "fan-hub",
+          "fan-cup",
+          "fan-magnet",
+          "fan-shaft"
+        ],
+        "center": [
+          -0.19,
+          0.00247,
+          9.8775
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "sign": 1,
+        "rpm": 3000
+      }
+    ],
+    "fanLeads": [
+      {
+        "id": "middle",
+        "registeredFanSite": "middle",
+        "label": "CPS 100 mm PWM",
+        "origin": [
+          -10.51,
+          50.62,
+          17.69
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "fixed": [
+          [
+            -11.31,
+            12,
+            47.62
+          ],
+          [
+            -11.31,
+            23,
+            35.11
+          ],
+          [
+            -11.31,
+            33,
+            19.32
+          ],
+          [
+            -10.51,
+            50.62,
+            17.69
+          ]
+        ],
+        "strainRadius": 1.31,
+        "wireLength": 290,
+        "radius": 1.31,
+        "pins": 4,
+        "pitch": 2.54,
+        "volts": 12,
+        "amps": 0.11,
+        "ampBasis": "maximum",
+        "exitGrade": "inferred",
+        "source": "https://www.pccooler.com/details/RZ620M-X?id=308",
+        "note": "原配扇线根按拆卸照定位，可用线长为估计。"
+      }
+    ],
+    "lightLead": {
+      "id": "top-argb",
+      "origin": [
+        15.55,
+        -52,
+        21.8
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "length": 350,
+      "radius": 1.28,
+      "hideWhenRouted": [
+        "argb-cord",
+        "argb-plug"
+      ],
+      "source": "https://www.pccooler.com/details/RZ620M-X?id=308",
+      "datumGrade": "inferred",
+      "volts": 5,
+      "pins": 3,
+      "amps": 0.25,
+      "ampBasis": "maximum",
+      "ledCount": 5
+    }
+  },
+  "example": {
+    "chassis": "antec-flux-pro-noctua-edition",
+    "board": "z890m-force-duo-x-wifi7",
+    "cpu": "core-ultra-5-225f",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "gpu": "geforce-rtx-5070-fe",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "cooler": "pccooler-rz620mx",
+    "coolerTurn": 0,
+    "omitCard": true,
+    "psuMount": "rear-far",
+    "removedTrays": [
+      "combo-1"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "authors": [
+    "PartScope contributors"
+  ],
+  "changes": [
+    "Initial public model of the standard NH-D15 G2 with eight heat pipes, twin towers, two independently driven NF-A14x25r G2 fans and AMD and Intel mounting kits. Curvature, hardware compression, internal motor details and cable bends are estimates. Fit tests use the public host models."
+  ],
+  "thirdParty": [
+    "Noctua, the owl symbol, product names, certification marks and other trademarks identify the depicted product and remain the property of their respective owners. No endorsement or trademark rights are implied. PartScope contributors redrew the markings.",
+    "Reference photographs, manuals, vendor CAD and original brand files are excluded.",
+    "PartScope contributors adapted the impeller, inlet, motor, bearings, four struts and electronics from the PartScope NF-A14x25 G2 PWM model, version 1.0.0, under CC BY-SA 4.0. The round frame, pads, clips, cable bends and PPA and PPB labels were rebuilt. https://github.com/PartScope/PartScope-Models/tree/main/models/fan/nf-a14x25-g2-pwm",
+    "PartScope contributors created the PWM fan receptacle 1.0.1 and QFN-16 package 1.0.0. Their pose and finish were adapted to this model.",
+    "KiCad library contributors, Packages3D. The 0603 resistor and capacitor were tessellated and integrated under CC BY-SA 4.0 with the KiCad library exception. See licenses/KICAD-LICENSE.txt and licenses/KICAD-SOURCES.txt."
+  ],
+  "source": "https://github.com/PartScope/PartScope-Models/tree/main/models/cooler/noctua-nh-d15-g2"
+}
