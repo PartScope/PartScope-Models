@@ -1,0 +1,5380 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "io-fasten"
+      },
+      {
+        "id": "DP1"
+      },
+      {
+        "id": "springs"
+      },
+      {
+        "id": "aux-screw"
+      },
+      {
+        "id": "bridge"
+      },
+      {
+        "id": "coldplate"
+      },
+      {
+        "id": "paste"
+      },
+      {
+        "id": "memory-pads"
+      },
+      {
+        "id": "power-pads"
+      },
+      {
+        "id": "fins"
+      },
+      {
+        "id": "pipe-a"
+      },
+      {
+        "id": "pipe-b"
+      },
+      {
+        "id": "HDMI1"
+      },
+      {
+        "id": "HDMI2"
+      },
+      {
+        "id": "bracket"
+      },
+      {
+        "id": "bracket-lp"
+      },
+      {
+        "id": "PWR8"
+      },
+      {
+        "id": "fan-header"
+      },
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "X16"
+      },
+      {
+        "id": "fan-1"
+      },
+      {
+        "id": "motor-1"
+      },
+      {
+        "id": "bearing-1"
+      },
+      {
+        "id": "shroud"
+      },
+      {
+        "id": "intake"
+      },
+      {
+        "id": "spine"
+      },
+      {
+        "id": "carrier"
+      },
+      {
+        "id": "GB206"
+      },
+      {
+        "id": "fan-2"
+      },
+      {
+        "id": "motor-2"
+      },
+      {
+        "id": "bearing-2"
+      },
+      {
+        "id": "fan-3"
+      },
+      {
+        "id": "motor-3"
+      },
+      {
+        "id": "bearing-3"
+      },
+      {
+        "id": "fan-loom"
+      },
+      {
+        "id": "fan-plug"
+      },
+      {
+        "id": "package-decoupling"
+      },
+      {
+        "id": "M1"
+      },
+      {
+        "id": "M2"
+      },
+      {
+        "id": "M3"
+      },
+      {
+        "id": "M4"
+      },
+      {
+        "id": "vrm-core"
+      },
+      {
+        "id": "inductors"
+      },
+      {
+        "id": "vrm-memory"
+      },
+      {
+        "id": "filter"
+      },
+      {
+        "id": "logic"
+      },
+      {
+        "id": "front-passives"
+      },
+      {
+        "id": "rear-print"
+      },
+      {
+        "id": "rear-filter"
+      },
+      {
+        "id": "rear-passives"
+      },
+      {
+        "id": "rear-stickers"
+      },
+      {
+        "id": "test-points"
+      },
+      {
+        "id": "shroud-screws"
+      }
+    ],
+    "shots": {
+      "io-fasten": {
+        "main": {
+          "view": "detail",
+          "target": "io-fasten",
+          "frame": [
+            "io-fasten"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "DP1": {
+        "main": {
+          "view": "detail",
+          "target": "DP1",
+          "frame": [
+            "DP1"
+          ],
+          "direction": [
+            -1,
+            0.018,
+            0.052
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "springs": {
+        "main": {
+          "view": "detail",
+          "target": "springs",
+          "frame": [
+            "springs"
+          ],
+          "direction": [
+            0.1,
+            0.12,
+            -1
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "aux-screw": {
+        "main": {
+          "view": "detail",
+          "target": "aux-screw",
+          "frame": [
+            "aux-screw"
+          ],
+          "direction": [
+            0.1,
+            0.12,
+            -1
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "bridge": {
+        "main": {
+          "view": "detail",
+          "target": "bridge",
+          "frame": [
+            "bridge"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "coldplate": {
+        "main": {
+          "view": "detail",
+          "target": "coldplate",
+          "frame": [
+            "coldplate"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "paste": {
+        "main": {
+          "view": "detail",
+          "target": "paste",
+          "frame": [
+            "paste"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "memory-pads": {
+        "main": {
+          "view": "detail",
+          "target": "memory-pads",
+          "frame": [
+            "memory-pads"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "power-pads": {
+        "main": {
+          "view": "detail",
+          "target": "power-pads",
+          "frame": [
+            "power-pads"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "fins": {
+        "main": {
+          "view": "detail",
+          "target": "fins",
+          "frame": [
+            "fins"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "pipe-a": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-a",
+          "frame": [
+            "pipe-a"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "pipe-b": {
+        "main": {
+          "view": "detail",
+          "target": "pipe-b",
+          "frame": [
+            "pipe-b"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "HDMI1": {
+        "main": {
+          "view": "detail",
+          "target": "HDMI1",
+          "frame": [
+            "HDMI1"
+          ],
+          "direction": [
+            -1,
+            0.018,
+            0.052
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "HDMI2": {
+        "main": {
+          "view": "detail",
+          "target": "HDMI2",
+          "frame": [
+            "HDMI2"
+          ],
+          "direction": [
+            -1,
+            0.018,
+            0.052
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "bracket": {
+        "main": {
+          "view": "detail",
+          "target": "bracket",
+          "frame": [
+            "bracket"
+          ],
+          "direction": [
+            -1,
+            0.083,
+            0.154
+          ],
+          "hidden": [
+            "bracket-lp"
+          ],
+          "yaw": 0,
+          "fit": 1.18,
+          "lit": []
+        }
+      },
+      "bracket-lp": {
+        "main": {
+          "view": "detail",
+          "target": "bracket-lp",
+          "frame": [
+            "bracket-lp"
+          ],
+          "direction": [
+            -1,
+            0.083,
+            0.154
+          ],
+          "hidden": [
+            "bracket"
+          ],
+          "yaw": 0,
+          "fit": 1.18,
+          "lit": []
+        }
+      },
+      "PWR8": {
+        "main": {
+          "view": "detail",
+          "target": "PWR8",
+          "frame": [
+            "PWR8"
+          ],
+          "direction": [
+            1,
+            0.036,
+            0.103
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "fan-header": {
+        "main": {
+          "view": "detail",
+          "target": "fan-header",
+          "frame": [
+            "fan-header"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "X16": {
+        "main": {
+          "view": "detail",
+          "target": "X16",
+          "frame": [
+            "X16"
+          ],
+          "direction": [
+            0,
+            -0.18,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.33,
+          "lit": []
+        }
+      },
+      "fan-1": {
+        "main": {
+          "view": "detail",
+          "target": "fan-1",
+          "frame": [
+            "fan-1"
+          ],
+          "direction": [
+            0.025,
+            -0.027,
+            1
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.29,
+          "lit": []
+        }
+      },
+      "motor-1": {
+        "main": {
+          "view": "detail",
+          "target": "motor-1",
+          "frame": [
+            "motor-1"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-1",
+            "shroud",
+            "intake"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "bearing-1": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-1",
+          "frame": [
+            "bearing-1"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-1",
+            "shroud",
+            "intake",
+            "motor-1"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "shroud": {
+        "main": {
+          "view": "detail",
+          "target": "shroud",
+          "frame": [
+            "shroud"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "intake": {
+        "main": {
+          "view": "detail",
+          "target": "intake",
+          "frame": [
+            "intake"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "spine": {
+        "main": {
+          "view": "detail",
+          "target": "spine",
+          "frame": [
+            "spine"
+          ],
+          "direction": [
+            0.04,
+            1,
+            0.16
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.26,
+          "lit": []
+        }
+      },
+      "carrier": {
+        "main": {
+          "view": "detail",
+          "target": "carrier",
+          "frame": [
+            "carrier"
+          ],
+          "direction": [
+            0.145,
+            0.396,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.25,
+          "lit": []
+        }
+      },
+      "GB206": {
+        "main": {
+          "view": "detail",
+          "target": "GB206",
+          "frame": [
+            "GB206"
+          ],
+          "direction": [
+            0.016,
+            -0.01,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": []
+        }
+      },
+      "fan-2": {
+        "main": {
+          "view": "detail",
+          "target": "fan-2",
+          "frame": [
+            "fan-2"
+          ],
+          "direction": [
+            0.025,
+            -0.027,
+            1
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.29,
+          "lit": []
+        }
+      },
+      "motor-2": {
+        "main": {
+          "view": "detail",
+          "target": "motor-2",
+          "frame": [
+            "motor-2"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-2",
+            "shroud",
+            "intake"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "bearing-2": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-2",
+          "frame": [
+            "bearing-2"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-2",
+            "shroud",
+            "intake",
+            "motor-2"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "fan-3": {
+        "main": {
+          "view": "detail",
+          "target": "fan-3",
+          "frame": [
+            "fan-3"
+          ],
+          "direction": [
+            0.025,
+            -0.027,
+            1
+          ],
+          "hidden": [],
+          "yaw": 0,
+          "fit": 1.29,
+          "lit": []
+        }
+      },
+      "motor-3": {
+        "main": {
+          "view": "detail",
+          "target": "motor-3",
+          "frame": [
+            "motor-3"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-3",
+            "shroud",
+            "intake"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "bearing-3": {
+        "main": {
+          "view": "detail",
+          "target": "bearing-3",
+          "frame": [
+            "bearing-3"
+          ],
+          "direction": [
+            0.28,
+            0.33,
+            1
+          ],
+          "hidden": [
+            "fan-3",
+            "shroud",
+            "intake",
+            "motor-3"
+          ],
+          "yaw": 0,
+          "fit": 1.27,
+          "lit": []
+        }
+      },
+      "fan-loom": {
+        "main": {
+          "view": "detail",
+          "target": "fan-loom",
+          "frame": [
+            "fan-loom"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "fan-plug": {
+        "main": {
+          "view": "detail",
+          "target": "fan-plug",
+          "frame": [
+            "fan-plug"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "shroud-screws"
+          ]
+        }
+      },
+      "package-decoupling": {
+        "main": {
+          "view": "detail",
+          "target": "package-decoupling",
+          "frame": [
+            "package-decoupling"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "M1": {
+        "main": {
+          "view": "detail",
+          "target": "M1",
+          "frame": [
+            "M1"
+          ],
+          "direction": [
+            0.016,
+            -0.01,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": []
+        }
+      },
+      "M2": {
+        "main": {
+          "view": "detail",
+          "target": "M2",
+          "frame": [
+            "M2"
+          ],
+          "direction": [
+            0.016,
+            -0.01,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": []
+        }
+      },
+      "M3": {
+        "main": {
+          "view": "detail",
+          "target": "M3",
+          "frame": [
+            "M3"
+          ],
+          "direction": [
+            0.016,
+            -0.01,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": []
+        }
+      },
+      "M4": {
+        "main": {
+          "view": "detail",
+          "target": "M4",
+          "frame": [
+            "M4"
+          ],
+          "direction": [
+            0.016,
+            -0.01,
+            1
+          ],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ],
+          "yaw": 0,
+          "fit": 1.32,
+          "lit": []
+        }
+      },
+      "vrm-core": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-core",
+          "frame": [
+            "vrm-core"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "inductors": {
+        "main": {
+          "view": "detail",
+          "target": "inductors",
+          "frame": [
+            "inductors"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "vrm-memory": {
+        "main": {
+          "view": "detail",
+          "target": "vrm-memory",
+          "frame": [
+            "vrm-memory"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "filter": {
+        "main": {
+          "view": "detail",
+          "target": "filter",
+          "frame": [
+            "filter"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "logic": {
+        "main": {
+          "view": "detail",
+          "target": "logic",
+          "frame": [
+            "logic"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "front-passives": {
+        "main": {
+          "view": "detail",
+          "target": "front-passives",
+          "frame": [
+            "front-passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "rear-print": {
+        "main": {
+          "view": "detail",
+          "target": "rear-print",
+          "frame": [
+            "rear-print"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "rear-filter": {
+        "main": {
+          "view": "detail",
+          "target": "rear-filter",
+          "frame": [
+            "rear-filter"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "rear-passives": {
+        "main": {
+          "view": "detail",
+          "target": "rear-passives",
+          "frame": [
+            "rear-passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "rear-stickers": {
+        "main": {
+          "view": "detail",
+          "target": "rear-stickers",
+          "frame": [
+            "rear-stickers"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "test-points": {
+        "main": {
+          "view": "detail",
+          "target": "test-points",
+          "frame": [
+            "test-points"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug",
+            "shroud-screws"
+          ]
+        }
+      },
+      "shroud-screws": {
+        "main": {
+          "view": "detail",
+          "target": "shroud-screws",
+          "frame": [
+            "shroud-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "io-fasten",
+            "springs",
+            "aux-screw",
+            "bridge",
+            "coldplate",
+            "paste",
+            "memory-pads",
+            "power-pads",
+            "fins",
+            "pipe-a",
+            "pipe-b",
+            "bracket",
+            "bracket-lp",
+            "fan-1",
+            "motor-1",
+            "bearing-1",
+            "shroud",
+            "intake",
+            "spine",
+            "carrier",
+            "fan-2",
+            "motor-2",
+            "bearing-2",
+            "fan-3",
+            "motor-3",
+            "bearing-3",
+            "fan-loom",
+            "fan-plug"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "io-fasten": "io-fasten",
+      "DP1": "DP1",
+      "springs": "springs",
+      "aux-screw": "aux-screw",
+      "bridge": "bridge",
+      "coldplate": "coldplate",
+      "paste": "paste",
+      "memory-pads": "memory-pads",
+      "power-pads": "power-pads",
+      "fins": "fins",
+      "pipe-a": "pipe-a",
+      "pipe-b": "pipe-b",
+      "HDMI1": "HDMI1",
+      "HDMI2": "HDMI2",
+      "bracket": "bracket",
+      "bracket-lp": "bracket-lp",
+      "PWR8": "PWR8",
+      "fan-header": "fan-header",
+      "pcb": "pcb",
+      "X16": "X16",
+      "fan-1": "fan-1",
+      "motor-1": "motor-1",
+      "bearing-1": "bearing-1",
+      "shroud": "shroud",
+      "intake": "intake",
+      "spine": "spine",
+      "carrier": "carrier",
+      "GB206": "GB206",
+      "fan-2": "fan-2",
+      "motor-2": "motor-2",
+      "bearing-2": "bearing-2",
+      "fan-3": "fan-3",
+      "motor-3": "motor-3",
+      "bearing-3": "bearing-3",
+      "fan-loom": "fan-loom",
+      "fan-plug": "fan-plug",
+      "package-decoupling": "package-decoupling",
+      "M1": "M1",
+      "M2": "M2",
+      "M3": "M3",
+      "M4": "M4",
+      "vrm-core": "vrm-core",
+      "inductors": "inductors",
+      "vrm-memory": "vrm-memory",
+      "filter": "filter",
+      "logic": "logic",
+      "front-passives": "front-passives",
+      "rear-print": "rear-print",
+      "rear-filter": "rear-filter",
+      "rear-passives": "rear-passives",
+      "rear-stickers": "rear-stickers",
+      "test-points": "test-points",
+      "shroud-screws": "shroud-screws"
+    },
+    "markers": [
+      {
+        "part": "springs",
+        "owner": "springs",
+        "origin": [
+          102.843,
+          75.32,
+          -19.7615
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "aux-screw",
+        "owner": "aux-screw",
+        "origin": [
+          37.043,
+          66.27,
+          -18.3815
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "bracket",
+        "owner": "bracket",
+        "origin": [
+          6.7205,
+          60.0325,
+          19.761499999999998
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "bracket-lp",
+        "owner": "bracket-lp",
+        "origin": [
+          7.3955,
+          80.4425,
+          19.761499999999998
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "PWR8",
+        "owner": "PWR8",
+        "origin": [
+          177.17476,
+          49.17,
+          -5.6754999999999995
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "fan-1",
+        "owner": "fan-1",
+        "origin": [
+          48.85369,
+          65.65872,
+          16.683500000000002
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.774,
+          0.815,
+          1.079
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0.115,
+          0.066,
+          -1
+        ],
+        "yaw": 0
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.03,
+          0.06,
+          1
+        ],
+        "hidden": [
+          "io-fasten",
+          "springs",
+          "aux-screw",
+          "bridge",
+          "coldplate",
+          "paste",
+          "memory-pads",
+          "power-pads",
+          "fins",
+          "pipe-a",
+          "pipe-b",
+          "bracket",
+          "bracket-lp",
+          "fan-1",
+          "motor-1",
+          "bearing-1",
+          "shroud",
+          "intake",
+          "spine",
+          "carrier",
+          "fan-2",
+          "motor-2",
+          "bearing-2",
+          "fan-3",
+          "motor-3",
+          "bearing-3",
+          "fan-loom",
+          "fan-plug",
+          "shroud-screws"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          -0.28,
+          -1,
+          0.491
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "io-fasten",
+      "part": "io-fasten",
+      "label": "接口座顶脚与三颗锁紧螺钉",
+      "name": "接口座顶脚与三颗锁紧螺钉",
+      "subtitle": "接口座顶脚与三颗锁紧螺钉",
+      "title": "接口座顶脚与三颗锁紧螺钉",
+      "description": "原厂图可辨三个十字头，分别压在三个接口上方。螺柱长度、支脚和螺纹规格按外形估算。更换挡板时沿用同一组安装点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "DP1",
+      "part": "DP1",
+      "label": "DisplayPort 2.1a",
+      "name": "DisplayPort 2.1a",
+      "subtitle": "DisplayPort 2.1a",
+      "title": "DisplayPort 2.1a",
+      "description": "靠近折耳的全尺寸单斜角接口，20 个触点。金属罩与接口锁片按标准件装配，隐藏焊脚取自背面焊点位置估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "springs",
+      "part": "springs",
+      "label": "核心压簧与垫圈",
+      "name": "核心压簧与垫圈",
+      "subtitle": "核心压簧与垫圈",
+      "title": "核心压簧与垫圈",
+      "description": "裸板背面横跨核心区的四处压簧。十字槽、绝缘垫和压缩后的圈数按比例示意。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "aux-screw",
+      "part": "aux-screw",
+      "label": "挡板端固定螺钉",
+      "name": "挡板端固定螺钉",
+      "subtitle": "挡板端固定螺钉",
+      "title": "挡板端固定螺钉",
+      "description": "后视靠近输出接口的两个小固定点。内侧螺柱长度按散热器与板面距离推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "bridge",
+      "part": "bridge",
+      "label": "散热底板与压紧耳",
+      "name": "散热底板与压紧耳",
+      "subtitle": "散热底板与压紧耳",
+      "title": "散热底板与压紧耳",
+      "description": "按侧面观察到的台阶与六个安装点建立支承面。底板弯折方式和隐藏支柱按配合空间估算。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cooling"
+    },
+    {
+      "id": "coldplate",
+      "part": "coldplate",
+      "label": "GPU 接触铜座",
+      "name": "GPU 接触铜座",
+      "subtitle": "GPU 接触铜座",
+      "title": "GPU 接触铜座",
+      "description": "按 GPU 裸片和周边封装留空，底部凸台抵住导热界面。接触面及底座材料为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cooling"
+    },
+    {
+      "id": "paste",
+      "part": "paste",
+      "label": "核心导热界面",
+      "name": "核心导热界面",
+      "subtitle": "核心导热界面",
+      "title": "核心导热界面",
+      "description": "介于 GB206 和接触底座之间，实际涂布范围与配方未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "memory-pads",
+      "part": "memory-pads",
+      "label": "显存导热垫",
+      "name": "显存导热垫",
+      "subtitle": "显存导热垫",
+      "title": "显存导热垫",
+      "description": "四片导热垫与各显存中心对准。未拆机测量厚度。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "power-pads",
+      "part": "power-pads",
+      "label": "供电区导热垫与压条",
+      "name": "供电区导热垫与压条",
+      "subtitle": "供电区导热垫与压条",
+      "title": "供电区导热垫与压条",
+      "description": "沿功率级和电感分别设置两种高度。避开邻近板端器件，实际接触范围待实物验证。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "fins",
+      "part": "fins",
+      "label": "铝制横向鳍片组",
+      "name": "铝制横向鳍片组",
+      "subtitle": "铝制横向鳍片组",
+      "title": "铝制横向鳍片组",
+      "description": "金属鳍片按肩部实拍排布，沿卡长方向重复，在供电和端子处让位。片数、扣边与管道穿孔为图像估值。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cooling"
+    },
+    {
+      "id": "pipe-a",
+      "part": "pipe-a",
+      "label": "外围热管",
+      "name": "外围热管",
+      "subtitle": "外围热管",
+      "title": "外围热管",
+      "description": "上肩可见银色热管、靠挡板端的弧形回弯和尾端封头。模型按一根折返管连接内外侧，内部走向待核对。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cooling"
+    },
+    {
+      "id": "pipe-b",
+      "part": "pipe-b",
+      "label": "中部热管",
+      "name": "中部热管",
+      "subtitle": "中部热管",
+      "title": "中部热管",
+      "description": "从正面叶片间隙可见金属管，在鳍片底部形成第二路示意。隐藏管路与实际根数未经拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cooling"
+    },
+    {
+      "id": "HDMI1",
+      "part": "HDMI1",
+      "label": "HDMI 2.1 · 1",
+      "name": "HDMI 2.1 · 1",
+      "subtitle": "HDMI 2.1 · 1",
+      "title": "HDMI 2.1 · 1",
+      "description": "居中的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "HDMI2",
+      "part": "HDMI2",
+      "label": "HDMI 2.1 · 2",
+      "name": "HDMI 2.1 · 2",
+      "subtitle": "HDMI 2.1 · 2",
+      "title": "HDMI 2.1 · 2",
+      "description": "靠近卡舌的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "bracket",
+      "part": "bracket",
+      "label": "全高双槽挡板",
+      "name": "全高双槽挡板",
+      "subtitle": "全高双槽挡板",
+      "title": "全高双槽挡板",
+      "description": "端面标示 304 不锈钢。上端四排双窗，下端为不等长通孔，右缘有折回加强筋。双舌和折耳按端面图与标准安装基准复原。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "bracket-lp",
+      "part": "bracket-lp",
+      "label": "半高双槽挡板",
+      "name": "半高双槽挡板",
+      "subtitle": "半高双槽挡板",
+      "title": "半高双槽挡板",
+      "description": "随卡附带的 LP 替换件。按 79.20 mm 包络和三个固定座重建，折耳孔位和通风孔外形待原件实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "PWR8",
+      "part": "PWR8",
+      "label": "尾置 PCIe 8 针供电座",
+      "name": "尾置 PCIe 8 针供电座",
+      "subtitle": "尾置 PCIe 8 针供电座",
+      "title": "尾置 PCIe 8 针供电座",
+      "description": "插合面朝卡尾，锁扣朝 PCB 背面。板沿为卡扣开槽，两排焊脚穿过主板。针距取 4.2 mm，弯脚半径和腔深为估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-header",
+      "part": "fan-header",
+      "label": "板尾风扇插座",
+      "name": "板尾风扇插座",
+      "subtitle": "板尾风扇插座",
+      "title": "板尾风扇插座",
+      "description": "风扇线束位于两个裸铜孔之间。按尾部特写拟合外框，七个位置用于表示接线间距，未核实引脚功能。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "CG15225BFIP · R1.00 双面电路板",
+      "name": "CG15225BFIP · R1.00 双面电路板",
+      "subtitle": "CG15225BFIP · R1.00 双面电路板",
+      "title": "CG15225BFIP · R1.00 双面电路板",
+      "description": "同版实拍可见裸露背面、四颗弹簧螺钉、尾部两个未用的镀铜孔和朝向板尾的供电缺口。以卡边为基准配准，板厚取 1.5 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "X16",
+      "part": "X16",
+      "label": "PCI Express 5.0 · ×16 外形",
+      "name": "PCI Express 5.0 · ×16 外形",
+      "subtitle": "PCI Express 5.0 · ×16 外形",
+      "title": "PCI Express 5.0 · ×16 外形",
+      "description": "采用 84.3 mm 全长卡边，保留正反两侧各 82 个触点、键槽与插入端倒角。此款 RTX 5060 使用 ×8 电气链路。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "fan-1",
+      "part": "fan-1",
+      "label": "挡板侧七叶风扇",
+      "name": "挡板侧七叶风扇",
+      "subtitle": "挡板侧七叶风扇",
+      "title": "挡板侧七叶风扇",
+      "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "motor-1",
+      "part": "motor-1",
+      "label": "挡板侧风扇定子",
+      "name": "挡板侧风扇定子",
+      "subtitle": "挡板侧风扇定子",
+      "title": "挡板侧风扇定子",
+      "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "bearing-1",
+      "part": "bearing-1",
+      "label": "挡板侧双滚珠轴承",
+      "name": "挡板侧双滚珠轴承",
+      "subtitle": "挡板侧双滚珠轴承",
+      "title": "挡板侧双滚珠轴承",
+      "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "shroud",
+      "part": "shroud",
+      "label": "圆角环绕式导风罩",
+      "name": "圆角环绕式导风罩",
+      "subtitle": "圆角环绕式导风罩",
+      "title": "圆角环绕式导风罩",
+      "description": "双槽短卡三孔进风。外周连续弧面，内侧下沉，尾部为横向防滑筋。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "intake",
+      "part": "intake",
+      "label": "三联进风面板",
+      "name": "三联进风面板",
+      "subtitle": "三联进风面板",
+      "title": "三联进风面板",
+      "description": "正面中央四段加强区与叶尖外缘相切。两扇间有细齿状横筋。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "spine",
+      "part": "spine",
+      "label": "上肩 · GEFORCE RTX 与 ASUS",
+      "name": "上肩 · GEFORCE RTX 与 ASUS",
+      "subtitle": "上肩 · GEFORCE RTX 与 ASUS",
+      "title": "上肩 · GEFORCE RTX 与 ASUS",
+      "description": "显卡竖装时的阅读方向按原厂侧照校正。字标为独立透明层。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "carrier",
+      "part": "carrier",
+      "label": "风扇安装钢片",
+      "name": "风扇安装钢片",
+      "subtitle": "风扇安装钢片",
+      "title": "风扇安装钢片",
+      "description": "银色托板位于鳍片与风扇之间。星形支撑臂和隐藏装配柱按三处电机轴心布置，卡尾开槽让线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "GB206",
+      "part": "GB206",
+      "label": "NVIDIA GB206 · 图形核心",
+      "name": "NVIDIA GB206 · 图形核心",
+      "subtitle": "NVIDIA GB206 · 图形核心",
+      "title": "NVIDIA GB206 · 图形核心",
+      "description": "本卡规格为 3840 个 CUDA 核心。参考同代 RTX 5060 的 GB206 封装，以同版背面孔位和陶瓷电容阵列估计中心。裸片边长和周围电容布局未获同卡拆解确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "fan-2",
+      "part": "fan-2",
+      "label": "中央七叶风扇",
+      "name": "中央七叶风扇",
+      "subtitle": "中央七叶风扇",
+      "title": "中央七叶风扇",
+      "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "motor-2",
+      "part": "motor-2",
+      "label": "中央风扇定子",
+      "name": "中央风扇定子",
+      "subtitle": "中央风扇定子",
+      "title": "中央风扇定子",
+      "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "bearing-2",
+      "part": "bearing-2",
+      "label": "中央双滚珠轴承",
+      "name": "中央双滚珠轴承",
+      "subtitle": "中央双滚珠轴承",
+      "title": "中央双滚珠轴承",
+      "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "fan-3",
+      "part": "fan-3",
+      "label": "卡尾七叶风扇",
+      "name": "卡尾七叶风扇",
+      "subtitle": "卡尾七叶风扇",
+      "title": "卡尾七叶风扇",
+      "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "motor-3",
+      "part": "motor-3",
+      "label": "卡尾风扇定子",
+      "name": "卡尾风扇定子",
+      "subtitle": "卡尾风扇定子",
+      "title": "卡尾风扇定子",
+      "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "bearing-3",
+      "part": "bearing-3",
+      "label": "卡尾双滚珠轴承",
+      "name": "卡尾双滚珠轴承",
+      "subtitle": "卡尾双滚珠轴承",
+      "title": "卡尾双滚珠轴承",
+      "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "fan-loom",
+      "part": "fan-loom",
+      "label": "三扇线束与收束带",
+      "name": "三扇线束与收束带",
+      "subtitle": "三扇线束与收束带",
+      "title": "三扇线束与收束带",
+      "description": "三颗马达的引线沿下框汇合，贴紧托架，从卡尾缺口接至 PCB。尾端按拆解视图拟合，隐藏的分支和并线位置为示意，不提供针脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-plug",
+      "part": "fan-plug",
+      "label": "卡尾风扇线插头",
+      "name": "卡尾风扇线插头",
+      "subtitle": "卡尾风扇线插头",
+      "title": "卡尾风扇线插头",
+      "description": "黑色线端壳体垂直接入卡尾板座。七处出线孔按尾部照片估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "package-decoupling",
+      "part": "package-decoupling",
+      "label": "核心封装去耦",
+      "name": "核心封装去耦",
+      "subtitle": "核心封装去耦",
+      "title": "核心封装去耦",
+      "description": "载板四边的小型贴片电容随封装移动，数量与精确位置按同代芯片估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "M1",
+      "part": "M1",
+      "label": "M1 · GDDR7 2 GB",
+      "name": "M1 · GDDR7 2 GB",
+      "subtitle": "M1 · GDDR7 2 GB",
+      "title": "M1 · GDDR7 2 GB",
+      "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "M2",
+      "part": "M2",
+      "label": "M2 · GDDR7 2 GB",
+      "name": "M2 · GDDR7 2 GB",
+      "subtitle": "M2 · GDDR7 2 GB",
+      "title": "M2 · GDDR7 2 GB",
+      "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "M3",
+      "part": "M3",
+      "label": "M3 · GDDR7 2 GB",
+      "name": "M3 · GDDR7 2 GB",
+      "subtitle": "M3 · GDDR7 2 GB",
+      "title": "M3 · GDDR7 2 GB",
+      "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "M4",
+      "part": "M4",
+      "label": "M4 · GDDR7 2 GB",
+      "name": "M4 · GDDR7 2 GB",
+      "subtitle": "M4 · GDDR7 2 GB",
+      "title": "M4 · GDDR7 2 GB",
+      "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "vrm-core",
+      "part": "vrm-core",
+      "label": "核心供电功率级",
+      "name": "核心供电功率级",
+      "subtitle": "核心供电功率级",
+      "title": "核心供电功率级",
+      "description": "同厂 RTX 5060 参考板使用四路核心供电。这里按 5 mm 方形功率级复原机械封装和底部焊端，实际方案及型号尚待核实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "inductors",
+      "part": "inductors",
+      "label": "屏蔽合金电感",
+      "name": "屏蔽合金电感",
+      "subtitle": "屏蔽合金电感",
+      "title": "屏蔽合金电感",
+      "description": "贴装端子折向底面。位置依背面滤波电容与鳍片避让区估计，未推断电感值。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "vrm-memory",
+      "part": "vrm-memory",
+      "label": "显存侧供电",
+      "name": "显存侧供电",
+      "subtitle": "显存侧供电",
+      "title": "显存侧供电",
+      "description": "以同代显卡右侧两组降压电路为参照。上、下桥的排布和开关器件封装只表示结构。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "filter",
+      "part": "filter",
+      "label": "输入与输出滤波电容",
+      "name": "输入与输出滤波电容",
+      "subtitle": "输入与输出滤波电容",
+      "title": "输入与输出滤波电容",
+      "description": "板尾侧照可见银色罐体。各滤波区以直径 6.3 mm 贴片铝罐表达，位置和数量为推断，未添加容量或批次。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "logic",
+      "part": "logic",
+      "label": "控制器与辅助稳压",
+      "name": "控制器与辅助稳压",
+      "subtitle": "控制器与辅助稳压",
+      "title": "控制器与辅助稳压",
+      "description": "供电控制和辅助电源的紧凑封装，按同厂同代板的类型布局。引脚和定位点用于识别外形，未确认料号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "front-passives",
+      "part": "front-passives",
+      "label": "板面滤波与信号小件",
+      "name": "板面滤波与信号小件",
+      "subtitle": "板面滤波与信号小件",
+      "title": "板面滤波与信号小件",
+      "description": "陶瓷电容、片式电阻、镀锡端头与空焊框分开建模。显存、核心和供电区的小件不表示实测网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "rear-print",
+      "part": "rear-print",
+      "label": "背面丝印与版本标签",
+      "name": "背面丝印与版本标签",
+      "subtitle": "背面丝印与版本标签",
+      "title": "背面丝印与版本标签",
+      "description": "裸露 PCB 上的 ASUS、HDMI、板号 CG15225BFIP R1.00 与认证标记按同版照片重绘。序列号、唯一条码和不可读行留空。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "rear-filter",
+      "part": "rear-filter",
+      "label": "背面贴片聚合物电容",
+      "name": "背面贴片聚合物电容",
+      "subtitle": "背面贴片聚合物电容",
+      "title": "背面贴片聚合物电容",
+      "description": "两侧可见成组贴片电容与空焊位。按照片中 330 和极性条复原，反光下的批次码留空。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "component"
+    },
+    {
+      "id": "rear-passives",
+      "part": "rear-passives",
+      "label": "背面去耦与信号小件",
+      "name": "背面去耦与信号小件",
+      "subtitle": "背面去耦与信号小件",
+      "title": "背面去耦与信号小件",
+      "description": "背面电容阵列、镀锡端头、空焊盘与电阻按样卡照片分区配准。个别微小器件的位置和数量为推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "component"
+    },
+    {
+      "id": "rear-stickers",
+      "part": "rear-stickers",
+      "label": "产品标签",
+      "name": "产品标签",
+      "subtitle": "产品标签",
+      "title": "产品标签",
+      "description": "背面的三处标签按照片比例重建，产品编号保留。个体序号、二维码和无法辨认的印刷均省略。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "test-points",
+      "part": "test-points",
+      "label": "测试点与供电焊位",
+      "name": "测试点与供电焊位",
+      "subtitle": "测试点与供电焊位",
+      "title": "测试点与供电焊位",
+      "description": "GPU、MEM、PEX_VDD 等测试点与裸铜环按背面照片复原。未确定实际电路连接。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "contact"
+    },
+    {
+      "id": "shroud-screws",
+      "part": "shroud-screws",
+      "label": "导风罩角柱与固定螺钉",
+      "name": "导风罩角柱与固定螺钉",
+      "subtitle": "导风罩角柱与固定螺钉",
+      "title": "导风罩角柱与固定螺钉",
+      "description": "卡尾露出的黑色紧固点与薄板固定住外罩。柱高与螺纹止深为估值。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    }
+  ],
+  "study": {
+    "microscopy": [
+      {
+        "id": "gb206-study",
+        "family": "blackwell",
+        "area": "GB206",
+        "name": "GB206 · Blackwell",
+        "subtitle": "RTX 5060 逻辑架构",
+        "die": "GB206",
+        "relationship": "same-chip",
+        "description": "按公开资源数量绘制功能框图。图形位置与裸片显微结构无关。",
+        "proof": {
+          "source": "gb206-blocks",
+          "detail": "公开评测中的 GB206 规格表及 NVIDIA RTX 5060 参数。"
+        },
+        "orientation": "左侧为运算单元，右侧为存储、主机和显示接口。",
+        "layers": [
+          {
+            "id": "architecture",
+            "kind": "architecture",
+            "name": "GB206 · 功能架构",
+            "source": "gb206-blocks",
+            "crop": [
+              0,
+              0,
+              1800,
+              1060
+            ],
+            "caption": "仅表示启用的资源和接口。",
+            "regions": [
+              {
+                "id": "sm",
+                "label": "流式多处理器",
+                "description": "共启用 30 个 SM，合计 3840 个 CUDA 核心。方格方便核对数量，排列与芯片物理位置无关。",
+                "grade": "documented",
+                "source": "gb206-blocks",
+                "detail": "根据 NVIDIA 与 ComputerBase 公布的 RTX 5060 资源绘制。图中位置只表达功能分组。",
+                "points": [
+                  [
+                    0.035555555555555556,
+                    0.15849056603773584
+                  ],
+                  [
+                    0.6077777777777778,
+                    0.15849056603773584
+                  ],
+                  [
+                    0.6077777777777778,
+                    0.8745283018867924
+                  ],
+                  [
+                    0.035555555555555556,
+                    0.8745283018867924
+                  ]
+                ]
+              },
+              {
+                "id": "bus0",
+                "label": "显存接口",
+                "description": "每针 28 Gbps，128 位总线的理论带宽为每秒 448 GB。",
+                "grade": "documented",
+                "source": "gb206-blocks",
+                "detail": "根据 NVIDIA 与 ComputerBase 公布的 RTX 5060 资源绘制。图中位置只表达功能分组。",
+                "points": [
+                  [
+                    0.6277777777777778,
+                    0.15849056603773584
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.15849056603773584
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.38207547169811323
+                  ],
+                  [
+                    0.6277777777777778,
+                    0.38207547169811323
+                  ]
+                ]
+              },
+              {
+                "id": "bus1",
+                "label": "主机接口",
+                "description": "八条数据通道经全长金手指连接主机。",
+                "grade": "documented",
+                "source": "gb206-blocks",
+                "detail": "根据 NVIDIA 与 ComputerBase 公布的 RTX 5060 资源绘制。图中位置只表达功能分组。",
+                "points": [
+                  [
+                    0.6277777777777778,
+                    0.4047169811320755
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.4047169811320755
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.6283018867924528
+                  ],
+                  [
+                    0.6277777777777778,
+                    0.6283018867924528
+                  ]
+                ]
+              },
+              {
+                "id": "bus2",
+                "label": "显示引擎",
+                "description": "本卡可由两个 HDMI 接口和一个 DisplayPort 接口同时输出。",
+                "grade": "documented",
+                "source": "gb206-blocks",
+                "detail": "根据 NVIDIA 与 ComputerBase 公布的 RTX 5060 资源绘制。图中位置只表达功能分组。",
+                "points": [
+                  [
+                    0.6277777777777778,
+                    0.6509433962264151
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.6509433962264151
+                  ],
+                  [
+                    0.9616666666666667,
+                    0.8745283018867924
+                  ],
+                  [
+                    0.6277777777777778,
+                    0.8745283018867924
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "gb206-blocks",
+        "url": "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-5060-test.92811/",
+        "title": "GB206 · RTX 5060",
+        "width": 1800,
+        "height": 1060,
+        "image": "pkg:/lens-gb206-blocks.webp"
+      }
+    ]
+  },
+  "data": {
+    "id": "asus-rtx-5060-lp",
+    "hash": "v-be22bcbfe2a836",
+    "assetId": "v-be22bcbfe2a836",
+    "dimensions": {
+      "width": 187.143,
+      "height": 120.065,
+      "depth": 39.523
+    },
+    "triangles": 955648,
+    "components": [
+      {
+        "id": "io-fasten",
+        "name": "接口座顶脚与三颗锁紧螺钉",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "原厂图可辨三个十字头，分别压在三个接口上方。螺柱长度、支脚和螺纹规格按外形估算。更换挡板时沿用同一组安装点。",
+        "description": "原厂图可辨三个十字头，分别压在三个接口上方。螺柱长度、支脚和螺纹规格按外形估算。更换挡板时沿用同一组安装点。",
+        "explode": [
+          -37,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "接口座顶脚与三颗锁紧螺钉",
+        "level": "inferred",
+        "center": [
+          12.335,
+          71.695,
+          -6.08762
+        ],
+        "size": [
+          5.366,
+          46.29217,
+          6.58376
+        ]
+      },
+      {
+        "id": "DP1",
+        "name": "DisplayPort 2.1a",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "靠近折耳的全尺寸单斜角接口，20 个触点。金属罩与接口锁片按标准件装配，隐藏焊脚取自背面焊点位置估计。",
+        "description": "靠近折耳的全尺寸单斜角接口，20 个触点。金属罩与接口锁片按标准件装配，隐藏焊脚取自背面焊点位置估计。",
+        "explode": [
+          -8,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "DisplayPort 2.1a",
+        "level": "observed",
+        "center": [
+          18.1305,
+          51.17,
+          -13.003
+        ],
+        "size": [
+          13.575,
+          17.154,
+          8.913
+        ]
+      },
+      {
+        "id": "springs",
+        "name": "核心压簧与垫圈",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "裸板背面横跨核心区的四处压簧。十字槽、绝缘垫和压缩后的圈数按比例示意。",
+        "description": "裸板背面横跨核心区的四处压簧。十字槽、绝缘垫和压缩后的圈数按比例示意。",
+        "explode": [
+          0,
+          0,
+          -40
+        ],
+        "side": "back",
+        "label": "核心压簧与垫圈",
+        "level": "observed",
+        "center": [
+          102.843,
+          75.32,
+          -13.3405
+        ],
+        "size": [
+          89.99411,
+          32.8941,
+          12.842
+        ]
+      },
+      {
+        "id": "aux-screw",
+        "name": "挡板端固定螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "后视靠近输出接口的两个小固定点。内侧螺柱长度按散热器与板面距离推定。",
+        "description": "后视靠近输出接口的两个小固定点。内侧螺柱长度按散热器与板面距离推定。",
+        "explode": [
+          0,
+          0,
+          -23
+        ],
+        "side": "back",
+        "label": "挡板端固定螺钉",
+        "level": "observed",
+        "center": [
+          37.043,
+          66.27,
+          -12.6505
+        ],
+        "size": [
+          4.7481,
+          49.9481,
+          11.462
+        ]
+      },
+      {
+        "id": "bridge",
+        "name": "散热底板与压紧耳",
+        "kind": "cooling",
+        "grade": "inferred",
+        "detail": "按侧面观察到的台阶与六个安装点建立支承面。底板弯折方式和隐藏支柱按配合空间估算。",
+        "description": "按侧面观察到的台阶与六个安装点建立支承面。底板弯折方式和隐藏支柱按配合空间估算。",
+        "explode": [
+          0,
+          0,
+          33
+        ],
+        "side": "front",
+        "label": "散热底板与压紧耳",
+        "level": "inferred",
+        "center": [
+          91.133,
+          66.82,
+          -10.80175
+        ],
+        "size": [
+          114.39,
+          52.31,
+          9.2845
+        ]
+      },
+      {
+        "id": "coldplate",
+        "name": "GPU 接触铜座",
+        "kind": "cooling",
+        "grade": "inferred",
+        "detail": "按 GPU 裸片和周边封装留空，底部凸台抵住导热界面。接触面及底座材料为推定。",
+        "description": "按 GPU 裸片和周边封装留空，底部凸台抵住导热界面。接触面及底座材料为推定。",
+        "explode": [
+          0,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "GPU 接触铜座",
+        "level": "inferred",
+        "center": [
+          109.4375,
+          68.7375,
+          -10.654
+        ],
+        "size": [
+          46.959,
+          46.805,
+          5.36
+        ]
+      },
+      {
+        "id": "paste",
+        "name": "核心导热界面",
+        "kind": "pad",
+        "grade": "inferred",
+        "detail": "介于 GB206 和接触底座之间，实际涂布范围与配方未知。",
+        "description": "介于 GB206 和接触底座之间，实际涂布范围与配方未知。",
+        "explode": [
+          0,
+          0,
+          12
+        ],
+        "side": "front",
+        "label": "核心导热界面",
+        "level": "inferred",
+        "center": [
+          102.843,
+          75.32,
+          -13.4125
+        ],
+        "size": [
+          13.60001,
+          12.94,
+          0.153
+        ]
+      },
+      {
+        "id": "memory-pads",
+        "name": "显存导热垫",
+        "kind": "pad",
+        "grade": "inferred",
+        "detail": "四片导热垫与各显存中心对准。未拆机测量厚度。",
+        "description": "四片导热垫与各显存中心对准。未拆机测量厚度。",
+        "explode": [
+          0,
+          0,
+          16
+        ],
+        "side": "front",
+        "label": "显存导热垫",
+        "level": "inferred",
+        "center": [
+          110.593,
+          67.595,
+          -13.8165
+        ],
+        "size": [
+          44.17999,
+          44.13,
+          1.273
+        ]
+      },
+      {
+        "id": "power-pads",
+        "name": "供电区导热垫与压条",
+        "kind": "pad",
+        "grade": "inferred",
+        "detail": "沿功率级和电感分别设置两种高度。避开邻近板端器件，实际接触范围待实物验证。",
+        "description": "沿功率级和电感分别设置两种高度。避开邻近板端器件，实际接触范围待实物验证。",
+        "explode": [
+          0,
+          0,
+          17
+        ],
+        "side": "front",
+        "label": "供电区导热垫与压条",
+        "level": "inferred",
+        "center": [
+          51.46775,
+          68.82,
+          -11.39
+        ],
+        "size": [
+          12.3735,
+          33.81,
+          6.833
+        ]
+      },
+      {
+        "id": "fins",
+        "name": "铝制横向鳍片组",
+        "kind": "cooling",
+        "grade": "observed",
+        "detail": "金属鳍片按肩部实拍排布，沿卡长方向重复，在供电和端子处让位。片数、扣边与管道穿孔为图像估值。",
+        "description": "金属鳍片按肩部实拍排布，沿卡长方向重复，在供电和端子处让位。片数、扣边与管道穿孔为图像估值。",
+        "explode": [
+          0,
+          0,
+          49
+        ],
+        "side": "front",
+        "label": "铝制横向鳍片组",
+        "level": "observed",
+        "center": [
+          101.453,
+          65.9995,
+          -1.3495
+        ],
+        "size": [
+          143.56601,
+          54.507,
+          9.606
+        ]
+      },
+      {
+        "id": "pipe-a",
+        "name": "外围热管",
+        "kind": "cooling",
+        "grade": "inferred",
+        "detail": "上肩可见银色热管、靠挡板端的弧形回弯和尾端封头。模型按一根折返管连接内外侧，内部走向待核对。",
+        "description": "上肩可见银色热管、靠挡板端的弧形回弯和尾端封头。模型按一根折返管连接内外侧，内部走向待核对。",
+        "explode": [
+          0,
+          40,
+          44
+        ],
+        "side": "front",
+        "label": "外围热管",
+        "level": "inferred",
+        "center": [
+          98.054,
+          67.175,
+          -0.7955
+        ],
+        "size": [
+          164.65399,
+          49.92436,
+          5.272
+        ]
+      },
+      {
+        "id": "pipe-b",
+        "name": "中部热管",
+        "kind": "cooling",
+        "grade": "inferred",
+        "detail": "从正面叶片间隙可见金属管，在鳍片底部形成第二路示意。隐藏管路与实际根数未经拆解确认。",
+        "description": "从正面叶片间隙可见金属管，在鳍片底部形成第二路示意。隐藏管路与实际根数未经拆解确认。",
+        "explode": [
+          0,
+          -40,
+          44
+        ],
+        "side": "front",
+        "label": "中部热管",
+        "level": "inferred",
+        "center": [
+          100.329,
+          68.185,
+          -0.7955
+        ],
+        "size": [
+          157.32,
+          19.99282,
+          5.272
+        ]
+      },
+      {
+        "id": "HDMI1",
+        "name": "HDMI 2.1 · 1",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "居中的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "description": "居中的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "explode": [
+          -8,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "HDMI 2.1 · 1",
+        "level": "observed",
+        "center": [
+          17.886,
+          72.22,
+          -13.333
+        ],
+        "size": [
+          13.086,
+          15.554,
+          8.253
+        ]
+      },
+      {
+        "id": "HDMI2",
+        "name": "HDMI 2.1 · 2",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "靠近卡舌的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "description": "靠近卡舌的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "explode": [
+          -8,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "HDMI 2.1 · 2",
+        "level": "observed",
+        "center": [
+          17.886,
+          92.22,
+          -13.333
+        ],
+        "size": [
+          13.086,
+          15.554,
+          8.253
+        ]
+      },
+      {
+        "id": "bracket",
+        "name": "全高双槽挡板",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "端面标示 304 不锈钢。上端四排双窗，下端为不等长通孔，右缘有折回加强筋。双舌和折耳按端面图与标准安装基准复原。",
+        "description": "端面标示 304 不锈钢。上端四排双窗，下端为不等长通孔，右缘有折回加强筋。双舌和折耳按端面图与标准安装基准复原。",
+        "explode": [
+          -24,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "全高双槽挡板",
+        "level": "observed",
+        "center": [
+          6.7205,
+          60.0325,
+          0.2885
+        ],
+        "size": [
+          13.441,
+          120.065,
+          38.946
+        ]
+      },
+      {
+        "id": "bracket-lp",
+        "name": "半高双槽挡板",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "随卡附带的 LP 替换件。按 79.20 mm 包络和三个固定座重建，折耳孔位和通风孔外形待原件实测。",
+        "description": "随卡附带的 LP 替换件。按 79.20 mm 包络和三个固定座重建，折耳孔位和通风孔外形待原件实测。",
+        "explode": [
+          -24,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "半高双槽挡板",
+        "level": "inferred",
+        "center": [
+          7.3955,
+          80.4425,
+          0.2885
+        ],
+        "size": [
+          12.091,
+          79.245,
+          38.946
+        ]
+      },
+      {
+        "id": "PWR8",
+        "name": "尾置 PCIe 8 针供电座",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "插合面朝卡尾，锁扣朝 PCB 背面。板沿为卡扣开槽，两排焊脚穿过主板。针距取 4.2 mm，弯脚半径和腔深为估计。",
+        "description": "插合面朝卡尾，锁扣朝 PCB 背面。板沿为卡扣开槽，两排焊脚穿过主板。针距取 4.2 mm，弯脚半径和腔深为估计。",
+        "explode": [
+          18,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "尾置 PCIe 8 针供电座",
+        "level": "observed",
+        "center": [
+          177.17476,
+          49.17,
+          -11.9325
+        ],
+        "size": [
+          19.93648,
+          18.05799,
+          12.514
+        ]
+      },
+      {
+        "id": "fan-header",
+        "name": "板尾风扇插座",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "风扇线束位于两个裸铜孔之间。按尾部特写拟合外框，七个位置用于表示接线间距，未核实引脚功能。",
+        "description": "风扇线束位于两个裸铜孔之间。按尾部特写拟合外框，七个位置用于表示接线间距，未核实引脚功能。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "label": "板尾风扇插座",
+        "level": "observed",
+        "center": [
+          183.4385,
+          76.07,
+          -13.44075
+        ],
+        "size": [
+          6.491,
+          16.842,
+          4.2425
+        ]
+      },
+      {
+        "id": "pcb",
+        "name": "CG15225BFIP · R1.00 双面电路板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "同版实拍可见裸露背面、四颗弹簧螺钉、尾部两个未用的镀铜孔和朝向板尾的供电缺口。以卡边为基准配准，板厚取 1.5 mm。",
+        "description": "同版实拍可见裸露背面、四颗弹簧螺钉、尾部两个未用的镀铜孔和朝向板尾的供电缺口。以卡边为基准配准，板厚取 1.5 mm。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CG15225BFIP · R1.00 双面电路板",
+        "level": "observed",
+        "center": [
+          100.468,
+          70.765,
+          -16.3195
+        ],
+        "size": [
+          173.10199,
+          62.842,
+          1.591
+        ]
+      },
+      {
+        "id": "X16",
+        "name": "PCI Express 5.0 · ×16 外形",
+        "kind": "contact",
+        "grade": "verified",
+        "detail": "采用 84.3 mm 全长卡边，保留正反两侧各 82 个触点、键槽与插入端倒角。此款 RTX 5060 使用 ×8 电气链路。",
+        "description": "采用 84.3 mm 全长卡边，保留正反两侧各 82 个触点、键槽与插入端倒角。此款 RTX 5060 使用 ×8 电气链路。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "PCI Express 5.0 · ×16 外形",
+        "level": "verified",
+        "center": [
+          99.628,
+          102.37,
+          -16.3195
+        ],
+        "size": [
+          84.3,
+          7,
+          1.57
+        ]
+      },
+      {
+        "id": "fan-1",
+        "name": "挡板侧七叶风扇",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "explode": [
+          0,
+          0,
+          117
+        ],
+        "side": "front",
+        "label": "挡板侧七叶风扇",
+        "level": "observed",
+        "center": [
+          48.85369,
+          65.65872,
+          11.525
+        ],
+        "size": [
+          48.16031,
+          47.82237,
+          10.317
+        ]
+      },
+      {
+        "id": "motor-1",
+        "name": "挡板侧风扇定子",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "explode": [
+          0,
+          0,
+          82
+        ],
+        "side": "front",
+        "label": "挡板侧风扇定子",
+        "level": "inferred",
+        "center": [
+          48.843,
+          65.47,
+          9.91327
+        ],
+        "size": [
+          21.84,
+          21.84,
+          8.76553
+        ]
+      },
+      {
+        "id": "bearing-1",
+        "name": "挡板侧双滚珠轴承",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "explode": [
+          0,
+          0,
+          98
+        ],
+        "side": "front",
+        "label": "挡板侧双滚珠轴承",
+        "level": "inferred",
+        "center": [
+          48.843,
+          65.47,
+          11.0705
+        ],
+        "size": [
+          6.84031,
+          6.84031,
+          8.28
+        ]
+      },
+      {
+        "id": "shroud",
+        "name": "圆角环绕式导风罩",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "双槽短卡三孔进风。外周连续弧面，内侧下沉，尾部为横向防滑筋。",
+        "description": "双槽短卡三孔进风。外周连续弧面，内侧下沉，尾部为横向防滑筋。",
+        "explode": [
+          0,
+          0,
+          148
+        ],
+        "side": "front",
+        "label": "圆角环绕式导风罩",
+        "level": "observed",
+        "center": [
+          99.7295,
+          65.472,
+          11.1975
+        ],
+        "size": [
+          174.823,
+          56.528,
+          13.634
+        ]
+      },
+      {
+        "id": "intake",
+        "name": "三联进风面板",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "正面中央四段加强区与叶尖外缘相切。两扇间有细齿状横筋。",
+        "description": "正面中央四段加强区与叶尖外缘相切。两扇间有细齿状横筋。",
+        "explode": [
+          0,
+          0,
+          162
+        ],
+        "side": "front",
+        "label": "三联进风面板",
+        "level": "observed",
+        "center": [
+          102.763,
+          65.47,
+          17.3665
+        ],
+        "size": [
+          163.25,
+          46.3,
+          1.632
+        ]
+      },
+      {
+        "id": "spine",
+        "name": "上肩 · GEFORCE RTX 与 ASUS",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "显卡竖装时的阅读方向按原厂侧照校正。字标为独立透明层。",
+        "description": "显卡竖装时的阅读方向按原厂侧照校正。字标为独立透明层。",
+        "explode": [
+          0,
+          45,
+          148
+        ],
+        "side": "front",
+        "label": "上肩 · GEFORCE RTX 与 ASUS",
+        "level": "observed",
+        "center": [
+          101.153,
+          37.404,
+          10.8805
+        ],
+        "size": [
+          158.646,
+          0.592,
+          11.846
+        ]
+      },
+      {
+        "id": "carrier",
+        "name": "风扇安装钢片",
+        "kind": "frame",
+        "grade": "inferred",
+        "detail": "银色托板位于鳍片与风扇之间。星形支撑臂和隐藏装配柱按三处电机轴心布置，卡尾开槽让线。",
+        "description": "银色托板位于鳍片与风扇之间。星形支撑臂和隐藏装配柱按三处电机轴心布置，卡尾开槽让线。",
+        "explode": [
+          0,
+          0,
+          70
+        ],
+        "side": "front",
+        "label": "风扇安装钢片",
+        "level": "inferred",
+        "center": [
+          100.048,
+          65.5,
+          4.5075
+        ],
+        "size": [
+          171.22,
+          55.93,
+          2.034
+        ]
+      },
+      {
+        "id": "GB206",
+        "name": "NVIDIA GB206 · 图形核心",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "本卡规格为 3840 个 CUDA 核心。参考同代 RTX 5060 的 GB206 封装，以同版背面孔位和陶瓷电容阵列估计中心。裸片边长和周围电容布局未获同卡拆解确认。",
+        "description": "本卡规格为 3840 个 CUDA 核心。参考同代 RTX 5060 的 GB206 封装，以同版背面孔位和陶瓷电容阵列估计中心。裸片边长和周围电容布局未获同卡拆解确认。",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "side": "front",
+        "label": "NVIDIA GB206 · 图形核心",
+        "level": "inferred",
+        "center": [
+          102.843,
+          75.32,
+          -14.53275
+        ],
+        "size": [
+          32.082,
+          32.082,
+          2.0705
+        ]
+      },
+      {
+        "id": "fan-2",
+        "name": "中央七叶风扇",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "explode": [
+          0,
+          0,
+          117
+        ],
+        "side": "front",
+        "label": "中央七叶风扇",
+        "level": "observed",
+        "center": [
+          103.13102,
+          65.47775,
+          11.525
+        ],
+        "size": [
+          47.8139,
+          48.15539,
+          10.317
+        ]
+      },
+      {
+        "id": "motor-2",
+        "name": "中央风扇定子",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "explode": [
+          0,
+          0,
+          82
+        ],
+        "side": "front",
+        "label": "中央风扇定子",
+        "level": "inferred",
+        "center": [
+          102.943,
+          65.47,
+          9.91327
+        ],
+        "size": [
+          21.84,
+          21.84,
+          8.76553
+        ]
+      },
+      {
+        "id": "bearing-2",
+        "name": "中央双滚珠轴承",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "explode": [
+          0,
+          0,
+          98
+        ],
+        "side": "front",
+        "label": "中央双滚珠轴承",
+        "level": "inferred",
+        "center": [
+          102.943,
+          65.47,
+          11.0705
+        ],
+        "size": [
+          6.8403,
+          6.84031,
+          8.28
+        ]
+      },
+      {
+        "id": "fan-3",
+        "name": "卡尾七叶风扇",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "explode": [
+          0,
+          0,
+          117
+        ],
+        "side": "front",
+        "label": "卡尾七叶风扇",
+        "level": "observed",
+        "center": [
+          157.08462,
+          65.37073,
+          11.525
+        ],
+        "size": [
+          48.11237,
+          47.99821,
+          10.317
+        ]
+      },
+      {
+        "id": "motor-3",
+        "name": "卡尾风扇定子",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "explode": [
+          0,
+          0,
+          82
+        ],
+        "side": "front",
+        "label": "卡尾风扇定子",
+        "level": "inferred",
+        "center": [
+          157.043,
+          65.47,
+          9.91327
+        ],
+        "size": [
+          21.84,
+          21.84,
+          8.76553
+        ]
+      },
+      {
+        "id": "bearing-3",
+        "name": "卡尾双滚珠轴承",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "explode": [
+          0,
+          0,
+          98
+        ],
+        "side": "front",
+        "label": "卡尾双滚珠轴承",
+        "level": "inferred",
+        "center": [
+          157.043,
+          65.47,
+          11.0705
+        ],
+        "size": [
+          6.8403,
+          6.84031,
+          8.28
+        ]
+      },
+      {
+        "id": "fan-loom",
+        "name": "三扇线束与收束带",
+        "kind": "connector",
+        "grade": "inferred",
+        "detail": "三颗马达的引线沿下框汇合，贴紧托架，从卡尾缺口接至 PCB。尾端按拆解视图拟合，隐藏的分支和并线位置为示意，不提供针脚定义。",
+        "description": "三颗马达的引线沿下框汇合，贴紧托架，从卡尾缺口接至 PCB。尾端按拆解视图拟合，隐藏的分支和并线位置为示意，不提供针脚定义。",
+        "explode": [
+          0,
+          -25,
+          70
+        ],
+        "side": "front",
+        "label": "三扇线束与收束带",
+        "level": "inferred",
+        "center": [
+          116.11088,
+          80.84259,
+          -1.59234
+        ],
+        "size": [
+          135.99955,
+          21.86382,
+          16.33431
+        ]
+      },
+      {
+        "id": "fan-plug",
+        "name": "卡尾风扇线插头",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "黑色线端壳体垂直接入卡尾板座。七处出线孔按尾部照片估算。",
+        "description": "黑色线端壳体垂直接入卡尾板座。七处出线孔按尾部照片估算。",
+        "explode": [
+          0,
+          0,
+          33
+        ],
+        "side": "front",
+        "label": "卡尾风扇线插头",
+        "level": "observed",
+        "center": [
+          183.943,
+          76.07,
+          -10.605
+        ],
+        "size": [
+          3.29399,
+          14.544,
+          2.549
+        ]
+      },
+      {
+        "id": "package-decoupling",
+        "name": "核心封装去耦",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "载板四边的小型贴片电容随封装移动，数量与精确位置按同代芯片估计。",
+        "description": "载板四边的小型贴片电容随封装移动，数量与精确位置按同代芯片估计。",
+        "explode": [
+          0,
+          0,
+          6
+        ],
+        "side": "front",
+        "label": "核心封装去耦",
+        "level": "inferred",
+        "center": [
+          102.843,
+          75.32,
+          -14.07674
+        ],
+        "size": [
+          17.61255,
+          17.13769,
+          0.37152
+        ]
+      },
+      {
+        "id": "M1",
+        "name": "M1 · GDDR7 2 GB",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "explode": [
+          0,
+          0,
+          3.8
+        ],
+        "side": "front",
+        "label": "M1 · GDDR7 2 GB",
+        "level": "inferred",
+        "center": [
+          95.343,
+          51.37,
+          -15.014
+        ],
+        "size": [
+          14,
+          12,
+          1.111
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "M2 · GDDR7 2 GB",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "explode": [
+          0,
+          0,
+          3.8
+        ],
+        "side": "front",
+        "label": "M2 · GDDR7 2 GB",
+        "level": "inferred",
+        "center": [
+          110.343,
+          51.37,
+          -15.014
+        ],
+        "size": [
+          14,
+          12,
+          1.111
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "M3 · GDDR7 2 GB",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "explode": [
+          0,
+          0,
+          3.8
+        ],
+        "side": "front",
+        "label": "M3 · GDDR7 2 GB",
+        "level": "inferred",
+        "center": [
+          126.843,
+          67.82,
+          -15.014
+        ],
+        "size": [
+          12,
+          14,
+          1.111
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "M4 · GDDR7 2 GB",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "explode": [
+          0,
+          0,
+          3.8
+        ],
+        "side": "front",
+        "label": "M4 · GDDR7 2 GB",
+        "level": "inferred",
+        "center": [
+          126.843,
+          82.82,
+          -15.014
+        ],
+        "size": [
+          12,
+          14,
+          1.111
+        ]
+      },
+      {
+        "id": "vrm-core",
+        "name": "核心供电功率级",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "同厂 RTX 5060 参考板使用四路核心供电。这里按 5 mm 方形功率级复原机械封装和底部焊端，实际方案及型号尚待核实。",
+        "description": "同厂 RTX 5060 参考板使用四路核心供电。这里按 5 mm 方形功率级复原机械封装和底部焊端，实际方案及型号尚待核实。",
+        "explode": [
+          0,
+          0,
+          3.3
+        ],
+        "side": "front",
+        "label": "核心供电功率级",
+        "level": "inferred",
+        "center": [
+          47.843,
+          68.82,
+          -15.188
+        ],
+        "size": [
+          5,
+          31.1,
+          0.763
+        ]
+      },
+      {
+        "id": "inductors",
+        "name": "屏蔽合金电感",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "贴装端子折向底面。位置依背面滤波电容与鳍片避让区估计，未推断电感值。",
+        "description": "贴装端子折向底面。位置依背面滤波电容与鳍片避让区估计，未推断电感值。",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "side": "front",
+        "label": "屏蔽合金电感",
+        "level": "inferred",
+        "center": [
+          97.223,
+          68.82,
+          -13.3105
+        ],
+        "size": [
+          92.11601,
+          33.356,
+          4.482
+        ]
+      },
+      {
+        "id": "vrm-memory",
+        "name": "显存侧供电",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "以同代显卡右侧两组降压电路为参照。上、下桥的排布和开关器件封装只表示结构。",
+        "description": "以同代显卡右侧两组降压电路为参照。上、下桥的排布和开关器件封装只表示结构。",
+        "explode": [
+          0,
+          0,
+          3
+        ],
+        "side": "front",
+        "label": "显存侧供电",
+        "level": "inferred",
+        "center": [
+          148.178,
+          75.72,
+          -15.109
+        ],
+        "size": [
+          7.81001,
+          17.15,
+          0.901
+        ]
+      },
+      {
+        "id": "filter",
+        "name": "输入与输出滤波电容",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "板尾侧照可见银色罐体。各滤波区以直径 6.3 mm 贴片铝罐表达，位置和数量为推断，未添加容量或批次。",
+        "description": "板尾侧照可见银色罐体。各滤波区以直径 6.3 mm 贴片铝罐表达，位置和数量为推断，未添加容量或批次。",
+        "explode": [
+          0,
+          0,
+          3
+        ],
+        "side": "front",
+        "label": "输入与输出滤波电容",
+        "level": "inferred",
+        "center": [
+          103.408,
+          66.685,
+          -12.0195
+        ],
+        "size": [
+          151.85,
+          44.65,
+          7.1
+        ]
+      },
+      {
+        "id": "logic",
+        "name": "控制器与辅助稳压",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "供电控制和辅助电源的紧凑封装，按同厂同代板的类型布局。引脚和定位点用于识别外形，未确认料号。",
+        "description": "供电控制和辅助电源的紧凑封装，按同厂同代板的类型布局。引脚和定位点用于识别外形，未确认料号。",
+        "explode": [
+          0,
+          0,
+          2.1
+        ],
+        "side": "front",
+        "label": "控制器与辅助稳压",
+        "level": "inferred",
+        "center": [
+          102.858,
+          54.965,
+          -15.109
+        ],
+        "size": [
+          118.23,
+          22.21,
+          0.901
+        ]
+      },
+      {
+        "id": "front-passives",
+        "name": "板面滤波与信号小件",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "陶瓷电容、片式电阻、镀锡端头与空焊框分开建模。显存、核心和供电区的小件不表示实测网络。",
+        "description": "陶瓷电容、片式电阻、镀锡端头与空焊框分开建模。显存、核心和供电区的小件不表示实测网络。",
+        "explode": [
+          0,
+          0,
+          1.38
+        ],
+        "side": "front",
+        "label": "板面滤波与信号小件",
+        "level": "inferred",
+        "center": [
+          103.408,
+          67.91367,
+          -15.17306
+        ],
+        "size": [
+          152.36001,
+          50.18133,
+          0.78288
+        ]
+      },
+      {
+        "id": "rear-print",
+        "name": "背面丝印与版本标签",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "裸露 PCB 上的 ASUS、HDMI、板号 CG15225BFIP R1.00 与认证标记按同版照片重绘。序列号、唯一条码和不可读行留空。",
+        "description": "裸露 PCB 上的 ASUS、HDMI、板号 CG15225BFIP R1.00 与认证标记按同版照片重绘。序列号、唯一条码和不可读行留空。",
+        "explode": [
+          0,
+          0,
+          -0.12
+        ],
+        "side": "back",
+        "label": "背面丝印与版本标签",
+        "level": "observed",
+        "center": [
+          114.04448,
+          70.2625,
+          -17.0875
+        ],
+        "size": [
+          141.73705,
+          59.505,
+          0.022
+        ]
+      },
+      {
+        "id": "rear-filter",
+        "name": "背面贴片聚合物电容",
+        "kind": "component",
+        "grade": "observed",
+        "detail": "两侧可见成组贴片电容与空焊位。按照片中 330 和极性条复原，反光下的批次码留空。",
+        "description": "两侧可见成组贴片电容与空焊位。按照片中 330 和极性条复原，反光下的批次码留空。",
+        "explode": [
+          0,
+          0,
+          -4
+        ],
+        "side": "back",
+        "label": "背面贴片聚合物电容",
+        "level": "observed",
+        "center": [
+          101.1255,
+          62.86,
+          -18.0585
+        ],
+        "size": [
+          106.465,
+          41.72,
+          1.956
+        ]
+      },
+      {
+        "id": "rear-passives",
+        "name": "背面去耦与信号小件",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "背面电容阵列、镀锡端头、空焊盘与电阻按样卡照片分区配准。个别微小器件的位置和数量为推定。",
+        "description": "背面电容阵列、镀锡端头、空焊盘与电阻按样卡照片分区配准。个别微小器件的位置和数量为推定。",
+        "explode": [
+          0,
+          0,
+          -2.45
+        ],
+        "side": "back",
+        "label": "背面去耦与信号小件",
+        "level": "inferred",
+        "center": [
+          100.32814,
+          66.91672,
+          -17.40246
+        ],
+        "size": [
+          166.33379,
+          50.09144,
+          0.62192
+        ]
+      },
+      {
+        "id": "rear-stickers",
+        "name": "产品标签",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "背面的三处标签按照片比例重建，产品编号保留。个体序号、二维码和无法辨认的印刷均省略。",
+        "description": "背面的三处标签按照片比例重建，产品编号保留。个体序号、二维码和无法辨认的印刷均省略。",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "side": "back",
+        "label": "产品标签",
+        "level": "observed",
+        "center": [
+          85.233,
+          69.9025,
+          -17.146
+        ],
+        "size": [
+          112.032,
+          43.967,
+          0.121
+        ]
+      },
+      {
+        "id": "test-points",
+        "name": "测试点与供电焊位",
+        "kind": "contact",
+        "grade": "observed",
+        "detail": "GPU、MEM、PEX_VDD 等测试点与裸铜环按背面照片复原。未确定实际电路连接。",
+        "description": "GPU、MEM、PEX_VDD 等测试点与裸铜环按背面照片复原。未确定实际电路连接。",
+        "explode": [
+          0,
+          0,
+          -0.32
+        ],
+        "side": "back",
+        "label": "测试点与供电焊位",
+        "level": "observed",
+        "center": [
+          98.863,
+          68.698,
+          -17.10225
+        ],
+        "size": [
+          158.14,
+          40.656,
+          0.0585
+        ]
+      },
+      {
+        "id": "shroud-screws",
+        "name": "导风罩角柱与固定螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "卡尾露出的黑色紧固点与薄板固定住外罩。柱高与螺纹止深为估值。",
+        "description": "卡尾露出的黑色紧固点与薄板固定住外罩。柱高与螺纹止深为估值。",
+        "explode": [
+          0,
+          0,
+          54
+        ],
+        "side": "front",
+        "label": "导风罩角柱与固定螺钉",
+        "level": "inferred",
+        "center": [
+          99.92547,
+          65.54747,
+          8.7305
+        ],
+        "size": [
+          167.96576,
+          53.23576,
+          12.84
+        ]
+      }
+    ],
+    "skill": {
+      "category": "gpu",
+      "scopeNote": "华硕 RTX5060-O8G-LP-BRK，OC 版。以原厂三视图与同型号背面实拍配准。卡尾 8 针沿长度方向插接，标称尺寸不含挡板折耳与插头。全高挡板按原厂图，半高折耳和通风孔推定。散热器下的芯片、供电器件与热管走向为结构示意。字标按可见轮廓重绘，省略不可辨批号。",
+      "hide": [
+        "io-fasten",
+        "springs",
+        "aux-screw",
+        "bridge",
+        "coldplate",
+        "paste",
+        "memory-pads",
+        "power-pads",
+        "fins",
+        "pipe-a",
+        "pipe-b",
+        "bracket",
+        "bracket-lp",
+        "fan-1",
+        "motor-1",
+        "bearing-1",
+        "shroud",
+        "intake",
+        "spine",
+        "carrier",
+        "fan-2",
+        "motor-2",
+        "bearing-2",
+        "fan-3",
+        "motor-3",
+        "bearing-3",
+        "fan-loom",
+        "fan-plug",
+        "shroud-screws"
+      ],
+      "defaultHidden": [
+        "bracket-lp"
+      ],
+      "port": [
+        -1,
+        0,
+        0
+      ],
+      "focus": [
+        "PWR8",
+        "fan-plug",
+        "fan-3"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world",
+      "packages": [
+        {
+          "id": "gpu",
+          "parts": [
+            "GB206"
+          ],
+          "label": "GB206 图形核心",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": "UNIKO’s Hardware · ASUS PRIME RTX 5060 8GB OC",
+            "url": "https://unikoshardware.com/2025/10/asus-prime-rtx-5060-8gb-oc-review.html"
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "同厂 PRIME 版作为封装参考。这里重绘 NVIDIA 字标用于识别，LP 版芯片修订与刻字尚未核实，省略批次及型号行。",
+          "installedNote": "",
+          "sample": false,
+          "images": {
+            "installedInk": {
+              "url": "pkg:/plate-0.webp",
+              "width": 2400,
+              "height": 2400,
+              "alpha": true
+            }
+          }
+        },
+        {
+          "id": "dram",
+          "parts": [
+            "M1",
+            "M2",
+            "M3",
+            "M4"
+          ],
+          "label": "GDDR7 颗粒",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": "UNIKO’s Hardware · ASUS PRIME RTX 5060 8GB OC",
+            "url": "https://unikoshardware.com/2025/10/asus-prime-rtx-5060-8gb-oc-review.html"
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "依据 8 GB、128 位规格和同厂拆解采用四颗 16 Gb 的机械示意。无同版近照，未填厂商及批号。",
+          "installedNote": "",
+          "sample": false,
+          "images": {}
+        },
+        {
+          "id": "power",
+          "parts": [
+            "vrm-core",
+            "vrm-memory",
+            "logic"
+          ],
+          "label": "降压器件与控制器",
+          "grade": "inferred",
+          "relationship": "unresolved",
+          "source": {
+            "title": "UNIKO’s Hardware · ASUS PRIME RTX 5060 8GB OC",
+            "url": "https://unikoshardware.com/2025/10/asus-prime-rtx-5060-8gb-oc-review.html"
+          },
+          "lines": [],
+          "installedLines": [],
+          "note": "同代参考卡可见分立控制器及两组供电。未确认 LP 板上具体器件，表面保持无字。",
+          "installedNote": "",
+          "sample": false,
+          "images": {}
+        }
+      ]
+    },
+    "spin": [
+      "fan-1",
+      "fan-2",
+      "fan-3"
+    ],
+    "shafts": {
+      "fan-1": [
+        48.843,
+        65.47
+      ],
+      "fan-2": [
+        102.943,
+        65.47
+      ],
+      "fan-3": [
+        157.043,
+        65.47
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "fan-1"
+        ],
+        "center": [
+          -44.7285,
+          -5.4375,
+          11.7805
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-2"
+        ],
+        "center": [
+          9.3715,
+          -5.4375,
+          11.7805
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-3"
+        ],
+        "center": [
+          63.4715,
+          -5.4375,
+          11.7805
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      }
+    ],
+    "inserts": {
+      "label": "PCIe 挡板",
+      "default": "full",
+      "options": [
+        {
+          "id": "full",
+          "label": "全高挡板",
+          "ids": [
+            "bracket"
+          ]
+        },
+        {
+          "id": "low",
+          "label": "半高挡板",
+          "ids": [
+            "bracket-lp"
+          ]
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "id": "asus-rtx-5060-lp",
+    "sku": "RTX5060-O8G-LP-BRK",
+    "category": "gpu",
+    "rev": "1.1.0",
+    "hash": "v-be22bcbfe2a836",
+    "areas": [
+      {
+        "id": "io-fasten",
+        "part": "io-fasten",
+        "label": "接口座顶脚与三颗锁紧螺钉",
+        "name": "接口座顶脚与三颗锁紧螺钉",
+        "subtitle": "接口座顶脚与三颗锁紧螺钉",
+        "title": "接口座顶脚与三颗锁紧螺钉",
+        "description": "原厂图可辨三个十字头，分别压在三个接口上方。螺柱长度、支脚和螺纹规格按外形估算。更换挡板时沿用同一组安装点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "DP1",
+        "part": "DP1",
+        "label": "DisplayPort 2.1a",
+        "name": "DisplayPort 2.1a",
+        "subtitle": "DisplayPort 2.1a",
+        "title": "DisplayPort 2.1a",
+        "description": "靠近折耳的全尺寸单斜角接口，20 个触点。金属罩与接口锁片按标准件装配，隐藏焊脚取自背面焊点位置估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "springs",
+        "part": "springs",
+        "label": "核心压簧与垫圈",
+        "name": "核心压簧与垫圈",
+        "subtitle": "核心压簧与垫圈",
+        "title": "核心压簧与垫圈",
+        "description": "裸板背面横跨核心区的四处压簧。十字槽、绝缘垫和压缩后的圈数按比例示意。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "aux-screw",
+        "part": "aux-screw",
+        "label": "挡板端固定螺钉",
+        "name": "挡板端固定螺钉",
+        "subtitle": "挡板端固定螺钉",
+        "title": "挡板端固定螺钉",
+        "description": "后视靠近输出接口的两个小固定点。内侧螺柱长度按散热器与板面距离推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "bridge",
+        "part": "bridge",
+        "label": "散热底板与压紧耳",
+        "name": "散热底板与压紧耳",
+        "subtitle": "散热底板与压紧耳",
+        "title": "散热底板与压紧耳",
+        "description": "按侧面观察到的台阶与六个安装点建立支承面。底板弯折方式和隐藏支柱按配合空间估算。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cooling"
+      },
+      {
+        "id": "coldplate",
+        "part": "coldplate",
+        "label": "GPU 接触铜座",
+        "name": "GPU 接触铜座",
+        "subtitle": "GPU 接触铜座",
+        "title": "GPU 接触铜座",
+        "description": "按 GPU 裸片和周边封装留空，底部凸台抵住导热界面。接触面及底座材料为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cooling"
+      },
+      {
+        "id": "paste",
+        "part": "paste",
+        "label": "核心导热界面",
+        "name": "核心导热界面",
+        "subtitle": "核心导热界面",
+        "title": "核心导热界面",
+        "description": "介于 GB206 和接触底座之间，实际涂布范围与配方未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "memory-pads",
+        "part": "memory-pads",
+        "label": "显存导热垫",
+        "name": "显存导热垫",
+        "subtitle": "显存导热垫",
+        "title": "显存导热垫",
+        "description": "四片导热垫与各显存中心对准。未拆机测量厚度。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "power-pads",
+        "part": "power-pads",
+        "label": "供电区导热垫与压条",
+        "name": "供电区导热垫与压条",
+        "subtitle": "供电区导热垫与压条",
+        "title": "供电区导热垫与压条",
+        "description": "沿功率级和电感分别设置两种高度。避开邻近板端器件，实际接触范围待实物验证。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "fins",
+        "part": "fins",
+        "label": "铝制横向鳍片组",
+        "name": "铝制横向鳍片组",
+        "subtitle": "铝制横向鳍片组",
+        "title": "铝制横向鳍片组",
+        "description": "金属鳍片按肩部实拍排布，沿卡长方向重复，在供电和端子处让位。片数、扣边与管道穿孔为图像估值。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cooling"
+      },
+      {
+        "id": "pipe-a",
+        "part": "pipe-a",
+        "label": "外围热管",
+        "name": "外围热管",
+        "subtitle": "外围热管",
+        "title": "外围热管",
+        "description": "上肩可见银色热管、靠挡板端的弧形回弯和尾端封头。模型按一根折返管连接内外侧，内部走向待核对。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cooling"
+      },
+      {
+        "id": "pipe-b",
+        "part": "pipe-b",
+        "label": "中部热管",
+        "name": "中部热管",
+        "subtitle": "中部热管",
+        "title": "中部热管",
+        "description": "从正面叶片间隙可见金属管，在鳍片底部形成第二路示意。隐藏管路与实际根数未经拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cooling"
+      },
+      {
+        "id": "HDMI1",
+        "part": "HDMI1",
+        "label": "HDMI 2.1 · 1",
+        "name": "HDMI 2.1 · 1",
+        "subtitle": "HDMI 2.1 · 1",
+        "title": "HDMI 2.1 · 1",
+        "description": "居中的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "HDMI2",
+        "part": "HDMI2",
+        "label": "HDMI 2.1 · 2",
+        "name": "HDMI 2.1 · 2",
+        "subtitle": "HDMI 2.1 · 2",
+        "title": "HDMI 2.1 · 2",
+        "description": "靠近卡舌的全尺寸双斜角接口。两排共 19 个触点，斜角朝向电路板。壳体焊脚和插入深度按同版照片估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "bracket",
+        "part": "bracket",
+        "label": "全高双槽挡板",
+        "name": "全高双槽挡板",
+        "subtitle": "全高双槽挡板",
+        "title": "全高双槽挡板",
+        "description": "端面标示 304 不锈钢。上端四排双窗，下端为不等长通孔，右缘有折回加强筋。双舌和折耳按端面图与标准安装基准复原。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "bracket-lp",
+        "part": "bracket-lp",
+        "label": "半高双槽挡板",
+        "name": "半高双槽挡板",
+        "subtitle": "半高双槽挡板",
+        "title": "半高双槽挡板",
+        "description": "随卡附带的 LP 替换件。按 79.20 mm 包络和三个固定座重建，折耳孔位和通风孔外形待原件实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "PWR8",
+        "part": "PWR8",
+        "label": "尾置 PCIe 8 针供电座",
+        "name": "尾置 PCIe 8 针供电座",
+        "subtitle": "尾置 PCIe 8 针供电座",
+        "title": "尾置 PCIe 8 针供电座",
+        "description": "插合面朝卡尾，锁扣朝 PCB 背面。板沿为卡扣开槽，两排焊脚穿过主板。针距取 4.2 mm，弯脚半径和腔深为估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-header",
+        "part": "fan-header",
+        "label": "板尾风扇插座",
+        "name": "板尾风扇插座",
+        "subtitle": "板尾风扇插座",
+        "title": "板尾风扇插座",
+        "description": "风扇线束位于两个裸铜孔之间。按尾部特写拟合外框，七个位置用于表示接线间距，未核实引脚功能。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "CG15225BFIP · R1.00 双面电路板",
+        "name": "CG15225BFIP · R1.00 双面电路板",
+        "subtitle": "CG15225BFIP · R1.00 双面电路板",
+        "title": "CG15225BFIP · R1.00 双面电路板",
+        "description": "同版实拍可见裸露背面、四颗弹簧螺钉、尾部两个未用的镀铜孔和朝向板尾的供电缺口。以卡边为基准配准，板厚取 1.5 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "X16",
+        "part": "X16",
+        "label": "PCI Express 5.0 · ×16 外形",
+        "name": "PCI Express 5.0 · ×16 外形",
+        "subtitle": "PCI Express 5.0 · ×16 外形",
+        "title": "PCI Express 5.0 · ×16 外形",
+        "description": "采用 84.3 mm 全长卡边，保留正反两侧各 82 个触点、键槽与插入端倒角。此款 RTX 5060 使用 ×8 电气链路。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "fan-1",
+        "part": "fan-1",
+        "label": "挡板侧七叶风扇",
+        "name": "挡板侧七叶风扇",
+        "subtitle": "挡板侧七叶风扇",
+        "title": "挡板侧七叶风扇",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "motor-1",
+        "part": "motor-1",
+        "label": "挡板侧风扇定子",
+        "name": "挡板侧风扇定子",
+        "subtitle": "挡板侧风扇定子",
+        "title": "挡板侧风扇定子",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "bearing-1",
+        "part": "bearing-1",
+        "label": "挡板侧双滚珠轴承",
+        "name": "挡板侧双滚珠轴承",
+        "subtitle": "挡板侧双滚珠轴承",
+        "title": "挡板侧双滚珠轴承",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "shroud",
+        "part": "shroud",
+        "label": "圆角环绕式导风罩",
+        "name": "圆角环绕式导风罩",
+        "subtitle": "圆角环绕式导风罩",
+        "title": "圆角环绕式导风罩",
+        "description": "双槽短卡三孔进风。外周连续弧面，内侧下沉，尾部为横向防滑筋。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "intake",
+        "part": "intake",
+        "label": "三联进风面板",
+        "name": "三联进风面板",
+        "subtitle": "三联进风面板",
+        "title": "三联进风面板",
+        "description": "正面中央四段加强区与叶尖外缘相切。两扇间有细齿状横筋。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "spine",
+        "part": "spine",
+        "label": "上肩 · GEFORCE RTX 与 ASUS",
+        "name": "上肩 · GEFORCE RTX 与 ASUS",
+        "subtitle": "上肩 · GEFORCE RTX 与 ASUS",
+        "title": "上肩 · GEFORCE RTX 与 ASUS",
+        "description": "显卡竖装时的阅读方向按原厂侧照校正。字标为独立透明层。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "carrier",
+        "part": "carrier",
+        "label": "风扇安装钢片",
+        "name": "风扇安装钢片",
+        "subtitle": "风扇安装钢片",
+        "title": "风扇安装钢片",
+        "description": "银色托板位于鳍片与风扇之间。星形支撑臂和隐藏装配柱按三处电机轴心布置，卡尾开槽让线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "GB206",
+        "part": "GB206",
+        "label": "NVIDIA GB206 · 图形核心",
+        "name": "NVIDIA GB206 · 图形核心",
+        "subtitle": "NVIDIA GB206 · 图形核心",
+        "title": "NVIDIA GB206 · 图形核心",
+        "description": "本卡规格为 3840 个 CUDA 核心。参考同代 RTX 5060 的 GB206 封装，以同版背面孔位和陶瓷电容阵列估计中心。裸片边长和周围电容布局未获同卡拆解确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "fan-2",
+        "part": "fan-2",
+        "label": "中央七叶风扇",
+        "name": "中央七叶风扇",
+        "subtitle": "中央七叶风扇",
+        "title": "中央七叶风扇",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "motor-2",
+        "part": "motor-2",
+        "label": "中央风扇定子",
+        "name": "中央风扇定子",
+        "subtitle": "中央风扇定子",
+        "title": "中央风扇定子",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "bearing-2",
+        "part": "bearing-2",
+        "label": "中央双滚珠轴承",
+        "name": "中央双滚珠轴承",
+        "subtitle": "中央双滚珠轴承",
+        "title": "中央双滚珠轴承",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "fan-3",
+        "part": "fan-3",
+        "label": "卡尾七叶风扇",
+        "name": "卡尾七叶风扇",
+        "subtitle": "卡尾七叶风扇",
+        "title": "卡尾七叶风扇",
+        "description": "由进风面看，三把风扇均按逆时针演示。叶根到叶尖的轮廓取自正视图，叶片扭角、前缘高度及旋向据斜照推定。轮毂标、轴和磁环随叶轮转动。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "motor-3",
+        "part": "motor-3",
+        "label": "卡尾风扇定子",
+        "name": "卡尾风扇定子",
+        "subtitle": "卡尾风扇定子",
+        "title": "卡尾风扇定子",
+        "description": "固定盘支承驱动板、铁芯及铜绕组。外转子与定子间留有气隙。磁极数、绕线和驱动元件按空间示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "bearing-3",
+        "part": "bearing-3",
+        "label": "卡尾双滚珠轴承",
+        "name": "卡尾双滚珠轴承",
+        "subtitle": "卡尾双滚珠轴承",
+        "title": "卡尾双滚珠轴承",
+        "description": "官方注明双滚珠轴承。本处显示两列滚珠、内外圈与防尘片，滚珠数量、轴径与具体结构未获实测。慢转时轴承以剖解位置静置。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "fan-loom",
+        "part": "fan-loom",
+        "label": "三扇线束与收束带",
+        "name": "三扇线束与收束带",
+        "subtitle": "三扇线束与收束带",
+        "title": "三扇线束与收束带",
+        "description": "三颗马达的引线沿下框汇合，贴紧托架，从卡尾缺口接至 PCB。尾端按拆解视图拟合，隐藏的分支和并线位置为示意，不提供针脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-plug",
+        "part": "fan-plug",
+        "label": "卡尾风扇线插头",
+        "name": "卡尾风扇线插头",
+        "subtitle": "卡尾风扇线插头",
+        "title": "卡尾风扇线插头",
+        "description": "黑色线端壳体垂直接入卡尾板座。七处出线孔按尾部照片估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "package-decoupling",
+        "part": "package-decoupling",
+        "label": "核心封装去耦",
+        "name": "核心封装去耦",
+        "subtitle": "核心封装去耦",
+        "title": "核心封装去耦",
+        "description": "载板四边的小型贴片电容随封装移动，数量与精确位置按同代芯片估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "M1",
+        "part": "M1",
+        "label": "M1 · GDDR7 2 GB",
+        "name": "M1 · GDDR7 2 GB",
+        "subtitle": "M1 · GDDR7 2 GB",
+        "title": "M1 · GDDR7 2 GB",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "M2",
+        "part": "M2",
+        "label": "M2 · GDDR7 2 GB",
+        "name": "M2 · GDDR7 2 GB",
+        "subtitle": "M2 · GDDR7 2 GB",
+        "title": "M2 · GDDR7 2 GB",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "M3",
+        "part": "M3",
+        "label": "M3 · GDDR7 2 GB",
+        "name": "M3 · GDDR7 2 GB",
+        "subtitle": "M3 · GDDR7 2 GB",
+        "title": "M3 · GDDR7 2 GB",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "M4",
+        "part": "M4",
+        "label": "M4 · GDDR7 2 GB",
+        "name": "M4 · GDDR7 2 GB",
+        "subtitle": "M4 · GDDR7 2 GB",
+        "title": "M4 · GDDR7 2 GB",
+        "description": "8 GB、128 位、28 Gbps。按同代 4 颗 16 Gb 器件的组合建模，未确认本卡这批颗粒的厂商及丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "vrm-core",
+        "part": "vrm-core",
+        "label": "核心供电功率级",
+        "name": "核心供电功率级",
+        "subtitle": "核心供电功率级",
+        "title": "核心供电功率级",
+        "description": "同厂 RTX 5060 参考板使用四路核心供电。这里按 5 mm 方形功率级复原机械封装和底部焊端，实际方案及型号尚待核实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "inductors",
+        "part": "inductors",
+        "label": "屏蔽合金电感",
+        "name": "屏蔽合金电感",
+        "subtitle": "屏蔽合金电感",
+        "title": "屏蔽合金电感",
+        "description": "贴装端子折向底面。位置依背面滤波电容与鳍片避让区估计，未推断电感值。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "vrm-memory",
+        "part": "vrm-memory",
+        "label": "显存侧供电",
+        "name": "显存侧供电",
+        "subtitle": "显存侧供电",
+        "title": "显存侧供电",
+        "description": "以同代显卡右侧两组降压电路为参照。上、下桥的排布和开关器件封装只表示结构。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "filter",
+        "part": "filter",
+        "label": "输入与输出滤波电容",
+        "name": "输入与输出滤波电容",
+        "subtitle": "输入与输出滤波电容",
+        "title": "输入与输出滤波电容",
+        "description": "板尾侧照可见银色罐体。各滤波区以直径 6.3 mm 贴片铝罐表达，位置和数量为推断，未添加容量或批次。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "logic",
+        "part": "logic",
+        "label": "控制器与辅助稳压",
+        "name": "控制器与辅助稳压",
+        "subtitle": "控制器与辅助稳压",
+        "title": "控制器与辅助稳压",
+        "description": "供电控制和辅助电源的紧凑封装，按同厂同代板的类型布局。引脚和定位点用于识别外形，未确认料号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "front-passives",
+        "part": "front-passives",
+        "label": "板面滤波与信号小件",
+        "name": "板面滤波与信号小件",
+        "subtitle": "板面滤波与信号小件",
+        "title": "板面滤波与信号小件",
+        "description": "陶瓷电容、片式电阻、镀锡端头与空焊框分开建模。显存、核心和供电区的小件不表示实测网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "rear-print",
+        "part": "rear-print",
+        "label": "背面丝印与版本标签",
+        "name": "背面丝印与版本标签",
+        "subtitle": "背面丝印与版本标签",
+        "title": "背面丝印与版本标签",
+        "description": "裸露 PCB 上的 ASUS、HDMI、板号 CG15225BFIP R1.00 与认证标记按同版照片重绘。序列号、唯一条码和不可读行留空。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "rear-filter",
+        "part": "rear-filter",
+        "label": "背面贴片聚合物电容",
+        "name": "背面贴片聚合物电容",
+        "subtitle": "背面贴片聚合物电容",
+        "title": "背面贴片聚合物电容",
+        "description": "两侧可见成组贴片电容与空焊位。按照片中 330 和极性条复原，反光下的批次码留空。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "component"
+      },
+      {
+        "id": "rear-passives",
+        "part": "rear-passives",
+        "label": "背面去耦与信号小件",
+        "name": "背面去耦与信号小件",
+        "subtitle": "背面去耦与信号小件",
+        "title": "背面去耦与信号小件",
+        "description": "背面电容阵列、镀锡端头、空焊盘与电阻按样卡照片分区配准。个别微小器件的位置和数量为推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "component"
+      },
+      {
+        "id": "rear-stickers",
+        "part": "rear-stickers",
+        "label": "产品标签",
+        "name": "产品标签",
+        "subtitle": "产品标签",
+        "title": "产品标签",
+        "description": "背面的三处标签按照片比例重建，产品编号保留。个体序号、二维码和无法辨认的印刷均省略。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "test-points",
+        "part": "test-points",
+        "label": "测试点与供电焊位",
+        "name": "测试点与供电焊位",
+        "subtitle": "测试点与供电焊位",
+        "title": "测试点与供电焊位",
+        "description": "GPU、MEM、PEX_VDD 等测试点与裸铜环按背面照片复原。未确定实际电路连接。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "contact"
+      },
+      {
+        "id": "shroud-screws",
+        "part": "shroud-screws",
+        "label": "导风罩角柱与固定螺钉",
+        "name": "导风罩角柱与固定螺钉",
+        "subtitle": "导风罩角柱与固定螺钉",
+        "title": "导风罩角柱与固定螺钉",
+        "description": "卡尾露出的黑色紧固点与薄板固定住外罩。柱高与螺纹止深为估值。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      }
+    ],
+    "scope": "华硕 RTX5060-O8G-LP-BRK，OC 版。以原厂三视图与同型号背面实拍配准。卡尾 8 针沿长度方向插接，标称尺寸不含挡板折耳与插头。全高挡板按原厂图，半高折耳和通风孔推定。散热器下的芯片、供电器件与热管走向为结构示意。字标按可见轮廓重绘，省略不可辨批号。",
+    "width": 187.143,
+    "height": 120.065,
+    "depth": 39.523,
+    "missing": [],
+    "dies": [
+      {
+        "id": "gb206-study",
+        "area": "GB206",
+        "name": "GB206 · Blackwell",
+        "die": "GB206",
+        "relationship": "same-chip",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ]
+  }
+}
