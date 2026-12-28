@@ -1,0 +1,250 @@
+{
+  "name": "NF-A20 PWM",
+  "info": {
+    "diameter": 200,
+    "frameWidth": 200,
+    "thickness": 32,
+    "nominal": 30,
+    "padDepth": 2,
+    "pitch": 154,
+    "center": [
+      10.1725,
+      12.1,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "mountPatterns": [
+      {
+        "pitch": [
+          154,
+          154
+        ],
+        "holes": [
+          [
+            87.1725,
+            89.1,
+            0
+          ],
+          [
+            -66.8275,
+            89.1,
+            0
+          ],
+          [
+            -66.8275,
+            -64.9,
+            0
+          ],
+          [
+            87.1725,
+            -64.9,
+            0
+          ]
+        ]
+      },
+      {
+        "pitch": [
+          170,
+          170
+        ],
+        "holes": [
+          [
+            95.1725,
+            97.1,
+            0
+          ],
+          [
+            -74.8275,
+            97.1,
+            0
+          ],
+          [
+            -74.8275,
+            -72.9,
+            0
+          ],
+          [
+            95.1725,
+            -72.9,
+            0
+          ]
+        ]
+      },
+      {
+        "pitch": [
+          110,
+          180
+        ],
+        "holes": [
+          [
+            65.1725,
+            102.1,
+            0
+          ],
+          [
+            -44.8275,
+            102.1,
+            0
+          ],
+          [
+            -44.8275,
+            -77.9,
+            0
+          ],
+          [
+            65.1725,
+            -77.9,
+            0
+          ]
+        ]
+      },
+      {
+        "pitch": [
+          180,
+          110
+        ],
+        "holes": [
+          [
+            100.1725,
+            67.1,
+            0
+          ],
+          [
+            -79.8275,
+            67.1,
+            0
+          ],
+          [
+            -79.8275,
+            -42.9,
+            0
+          ],
+          [
+            100.1725,
+            -42.9,
+            0
+          ]
+        ]
+      }
+    ],
+    "mountNote": "前后各 16 孔，坐标单位 mm，沿 GLB 世界轴。以 center 为转子中心，减去该值即为相对孔位。两组方孔和一组横竖双向矩形，名义直径 4.3 mm。硬框限厚 30 mm，保留角垫自由厚度 32 mm。",
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "blade-8",
+          "blade-9",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle"
+        ],
+        "center": [
+          10.1725,
+          12.1,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 800,
+        "sign": 1
+      }
+    ],
+    "padIds": [
+      "pad-front-1",
+      "pad-back-1",
+      "pad-front-2",
+      "pad-back-2",
+      "pad-front-3",
+      "pad-back-3",
+      "pad-front-4",
+      "pad-back-4"
+    ],
+    "fitHidden": [
+      "na-av3",
+      "na-av4",
+      "fan-screws",
+      "na-rc6",
+      "na-yc1",
+      "na-ec1",
+      "lead",
+      "pwm"
+    ],
+    "exit": [
+      -89.9275,
+      -30.95,
+      -13.25
+    ],
+    "exitAxis": [
+      -1,
+      0,
+      0
+    ],
+    "exitGrade": "observed",
+    "wireLength": 200,
+    "extensionLength": 300,
+    "wireLengthNote": "原线 200 mm，接随附 NA-EC1 后共 500 mm。出口取自左下线槽，线径、保护直段和弯曲半径为装机估值。",
+    "source": "https://www.noctua.at/en/products/nf-a20-pwm/specifications",
+    "ratingSource": "https://cdn.noctua.at/media/73165231/Noctua%20NF-A20%20PWM%20Specification.pdf#page=4",
+    "amps": 0.08,
+    "ampBasis": "maximum",
+    "pins": 4,
+    "volts": 12,
+    "radius": 2.05,
+    "fromStraight": 5,
+    "toStraight": 7,
+    "minBendRadius": 12,
+    "bendGrade": "inferred",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  },
+  "example": {
+    "chassis": "masterframe-400-mesh-gold",
+    "board": "z890m-force-duo-x-wifi7",
+    "cpu": "core-ultra-5-225f",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "drive": "s990-2tb-bare",
+    "gpu": "geforce-rtx-5070-fe",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "cooler": "thermalright-pa120-mini-black",
+    "fan": "noctua-nf-a20-pwm",
+    "fanSlot": "bottom-200-a",
+    "psuMount": "3a",
+    "fans": [
+      {
+        "slot": "bottom-200-a",
+        "id": "noctua-nf-a20-pwm"
+      },
+      {
+        "slot": "bottom-200-b",
+        "id": "noctua-nf-a20-pwm"
+      }
+    ]
+  }
+}

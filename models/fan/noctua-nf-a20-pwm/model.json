@@ -1,0 +1,35 @@
+{
+  "schema": "partscope/model@1",
+  "id": "noctua-nf-a20-pwm",
+  "version": "1.0.0",
+  "name": "NF-A20 PWM",
+  "brand": "Noctua",
+  "category": "fan",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "ce40e3591069b8dace786ca1a8cc4f9ecafc33b328b8914e2e79b95d3da6af56",
+    "cover.webp": "1d5c96bc5c67fd4fee057b2f7d6d6886cf6ba42a4dd719acee1af078821cf17c",
+    "credits.json": "b4ef421e732137fd0f3b889eff0d5f14aa78d11ceb15390b9df537e3fe3ca035",
+    "fit.glb.br": "4de5a0adb912803bf4756f3dafeeffc0a495fb02e3c0fe18a3522c160344baeb",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/KICAD-LICENSE.txt": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f",
+    "licenses/KICAD-SOURCES.txt": "87458ae65ce38b83b7dba5800339f6ec1fa9873e0a8aa3b2417f5f6a0c69052c",
+    "licenses/NOTICE.txt": "3c18ff4de94b6a575caef67e67cdbaff165ee34507db3157d5977ffc4cc32b6b",
+    "product.glb.br": "4de5a0adb912803bf4756f3dafeeffc0a495fb02e3c0fe18a3522c160344baeb",
+    "product.json": "a59b8d284f856147418b71038a8e4b21653f114d595ca77fc17de713ef00bd58",
+    "sources.json": "111e3444fe1949acde8a11c8ea03abd25707039807fc2eb90f33d61c99623cb2",
+    "vendor.webp": "d4071dfd6c9e36395b5e78ec405b0f0d8b9415b244007cd62eab702c8c231693",
+    "viewer.json": "88f5a38804d9868ade8b50412fb12af9c5de4da1c959128caf8ec7e518c41167"
+  }
+}

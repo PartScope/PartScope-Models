@@ -1838,7 +1838,63 @@
               -115.4315,
               41.11253,
               -64.825
-            ]
+            ],
+            "follow": {
+              "ids": [
+                "host"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "min": -20.32,
+              "max": 0,
+              "paths": [
+                {
+                  "mount": "inner",
+                  "offset": 0,
+                  "owner": "ribbon-0",
+                  "length": 190,
+                  "bend": 7.728
+                },
+                {
+                  "mount": "inner",
+                  "offset": -20.32,
+                  "owner": "drop-0",
+                  "length": 190,
+                  "bend": 7.1
+                },
+                {
+                  "mount": "mid",
+                  "offset": 0,
+                  "owner": "ribbon-20",
+                  "length": 190,
+                  "bend": 8.063
+                },
+                {
+                  "mount": "mid",
+                  "offset": -20.32,
+                  "owner": "drop-20",
+                  "length": 190,
+                  "bend": 7.094
+                },
+                {
+                  "mount": "outer",
+                  "offset": 0,
+                  "owner": "ribbon-40",
+                  "length": 190,
+                  "bend": 8.012
+                },
+                {
+                  "mount": "outer",
+                  "offset": -20.32,
+                  "owner": "drop-40",
+                  "length": 190,
+                  "bend": 6.81
+                }
+              ]
+            }
           },
           "positions": [
             {
@@ -1865,7 +1921,10 @@
               ],
               "hide": [
                 "ribbon-20",
-                "ribbon-40"
+                "ribbon-40",
+                "drop-0",
+                "drop-20",
+                "drop-40"
               ],
               "id": "inner",
               "label": "靠内参考",
@@ -1905,7 +1964,10 @@
               ],
               "hide": [
                 "ribbon-0",
-                "ribbon-40"
+                "ribbon-40",
+                "drop-0",
+                "drop-20",
+                "drop-40"
               ],
               "id": "mid",
               "label": "外移 20 mm",
@@ -1945,7 +2007,10 @@
               ],
               "hide": [
                 "ribbon-0",
-                "ribbon-20"
+                "ribbon-20",
+                "drop-0",
+                "drop-20",
+                "drop-40"
               ],
               "id": "outer",
               "label": "外移 40 mm",
