@@ -582,7 +582,27 @@
             }
           ],
           "bendGrade": "inferred",
-          "minBendRadius": 41.67
+          "minBendRadius": 41.67,
+          "swivel": {
+            "pivot": [
+              7.83735,
+              -62.2665,
+              -24.04519
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "parts": [
+              "pump-port-1",
+              "pump-collar-1"
+            ],
+            "min": -75,
+            "max": 20,
+            "radius": 7.57,
+            "grade": "inferred"
+          }
         },
         {
           "id": "hose-2",
@@ -623,7 +643,27 @@
             }
           ],
           "bendGrade": "inferred",
-          "minBendRadius": 41.67
+          "minBendRadius": 41.67,
+          "swivel": {
+            "pivot": [
+              7.83735,
+              -85.4665,
+              -24.04519
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "parts": [
+              "pump-port-2",
+              "pump-collar-2"
+            ],
+            "min": -20,
+            "max": 75,
+            "radius": 7.57,
+            "grade": "inferred"
+          }
         }
       ],
       "note": "背面 12 孔阵列中心是安装基准。水室端偏置、接管外径及弯曲路径为金款实拍近似，压套自由端之间的模型管长均为 400 mm，按当前装配姿态采样的最小中心线弯曲半径约 41.67 mm。该值仅作可调整的布管求解参考，未获得厂家允值，实际装机需复核。"
