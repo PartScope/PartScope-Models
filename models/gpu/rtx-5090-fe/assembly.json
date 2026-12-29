@@ -1,0 +1,705 @@
+{
+  "name": "GeForce RTX 5090 Founders Edition",
+  "info": {
+    "size": [
+      304,
+      137,
+      40
+    ],
+    "slots": 2,
+    "bracketSlots": 2,
+    "removeSlots": 2,
+    "gen": 5,
+    "lanes": 16,
+    "tgp": 575,
+    "minimum": 1000,
+    "gpu16": 1,
+    "rad": 0,
+    "edge": {
+      "id": "X16",
+      "center": [
+        -57.8825,
+        -57.8765,
+        -15.5
+      ],
+      "tip": [
+        -57.8825,
+        -61.3765,
+        -15.5
+      ],
+      "out": [
+        0,
+        -1,
+        0
+      ],
+      "size": [
+        84.3,
+        7,
+        1.57
+      ]
+    },
+    "rearPlate": {
+      "profile": "full",
+      "sheet": 0.835,
+      "points": [
+        {
+          "at": [
+            -152.01250000000002,
+            43.6585,
+            -15.185
+          ],
+          "radius": 2.27,
+          "travel": 1.06
+        },
+        {
+          "at": [
+            -152.01250000000002,
+            43.6585,
+            5.135
+          ],
+          "radius": 2.27,
+          "travel": 1.06
+        }
+      ]
+    },
+    "bodyBounds": {
+      "min": [
+        -146.1675,
+        -61.3765,
+        -20
+      ],
+      "max": [
+        157.8325,
+        75.6235,
+        20
+      ]
+    },
+    "powerSocket": {
+      "type": "12v-2x6",
+      "id": "J2",
+      "pins": 16,
+      "at": [
+        47.92074,
+        70.03705,
+        0.213
+      ],
+      "out": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "up": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "grade": "observed"
+    },
+    "rotors": [
+      {
+        "ids": [
+          "fan1-rotor"
+        ],
+        "center": [
+          -84.1475,
+          13.6235,
+          12.215
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan2-rotor"
+        ],
+        "center": [
+          96.6125,
+          13.6235,
+          12.215
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      }
+    ],
+    "notes": [
+      "按 304 mm 长、137 mm 高和双槽卡身配准。建议整机电源 1000 W。",
+      "单个 12V-2×6 从上肩沿卡尾方向斜向插入。装机采用支持 600 W 的原生供电线，弯曲和侧板净空须依实际线材复核。"
+    ],
+    "cableBounds": {
+      "version": 1,
+      "frame": {
+        "base": "edge.tip",
+        "tip": [
+          -57.8825,
+          -61.3765,
+          -15.5
+        ],
+        "unit": "mm",
+        "axes": [
+          "tail",
+          "awayFromBoard",
+          "fanSide"
+        ]
+      },
+      "boxes": [
+        {
+          "id": "lower-body",
+          "owner": "pcb",
+          "min": [
+            -87.475,
+            13,
+            -4.5
+          ],
+          "max": [
+            215.715,
+            117.63,
+            35.5
+          ]
+        },
+        {
+          "id": "left-wing",
+          "owner": "nose",
+          "min": [
+            -87.475,
+            117.63,
+            -4.5
+          ],
+          "max": [
+            96.501,
+            137,
+            35.5
+          ]
+        },
+        {
+          "id": "right-wing",
+          "owner": "tail",
+          "min": [
+            121.389,
+            117.63,
+            -4.5
+          ],
+          "max": [
+            215.715,
+            137,
+            35.5
+          ]
+        },
+        {
+          "id": "well-bottom",
+          "owner": "shoulder",
+          "min": [
+            96.501,
+            117.63,
+            -4.5
+          ],
+          "max": [
+            121.389,
+            137,
+            3.889
+          ]
+        },
+        {
+          "id": "well-top",
+          "owner": "shoulder",
+          "min": [
+            96.501,
+            117.63,
+            27.57
+          ],
+          "max": [
+            121.389,
+            137,
+            35.5
+          ]
+        },
+        {
+          "id": "well-base",
+          "owner": "J2",
+          "min": [
+            96.501,
+            117.63,
+            3.889
+          ],
+          "max": [
+            121.389,
+            124.2,
+            27.57
+          ]
+        }
+      ]
+    },
+    "boardChecks": {
+      "pro-ws-wrx90e-sage-se@1.0.0": {
+        "PCIE1": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE2": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE3": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE4": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE5": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE6": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE7": {
+          "boardSha256": "a0a1a9ec6349fea34a555412871a9c7a37aa0c177071c27af9ee65996f69e9b8",
+          "nominal": 4.173,
+          "range": [
+            4.173,
+            5.2
+          ],
+          "windows": [
+            [
+              4.173,
+              4.317
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "asrock-b850i-lightning-wifi@1.0.0": {
+        "PCIEX16": {
+          "boardSha256": "b046f4f54c80c2683e422c741e755b70f5756c684402827e7e0ff201af347122",
+          "nominal": 4.173,
+          "range": [
+            3.4,
+            5.2
+          ],
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "z890-xtreme@1.0.7": {
+        "PCIEX16": {
+          "boardSha256": "56ed9ca6956c6788eee25d83dde8e5e0f0185c802bf02b71f8c7770ba3083c10",
+          "nominal": 4.05,
+          "range": [
+            3.316,
+            5.116
+          ],
+          "windows": [
+            [
+              3.316,
+              5.116
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIEX8": {
+          "boardSha256": "56ed9ca6956c6788eee25d83dde8e5e0f0185c802bf02b71f8c7770ba3083c10",
+          "nominal": 4.05,
+          "range": [
+            3.316,
+            5.116
+          ],
+          "windows": [
+            [
+              3.316,
+              5.116
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIEX4": {
+          "boardSha256": "56ed9ca6956c6788eee25d83dde8e5e0f0185c802bf02b71f8c7770ba3083c10",
+          "nominal": 4.05,
+          "range": [
+            3.316,
+            5.116
+          ],
+          "windows": [
+            [
+              3.316,
+              5.116
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "unify-x@1.0.10": {
+        "PCI_E1": {
+          "boardSha256": "5bdb7f4fff1f35eb8b8af50cc6df793057f0320b436303831a35be2e5ad4001b",
+          "nominal": 4.05,
+          "range": [
+            3.299,
+            5.099
+          ],
+          "windows": [
+            [
+              3.299,
+              5.099
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCI_E2": {
+          "boardSha256": "5bdb7f4fff1f35eb8b8af50cc6df793057f0320b436303831a35be2e5ad4001b",
+          "nominal": 4.05,
+          "range": [
+            3.299,
+            5.099
+          ],
+          "windows": [
+            [
+              3.299,
+              5.099
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "meg-x870e-godlike-max-1091a12401c045@1.0.7": {
+        "PCI_E1": {
+          "boardSha256": "d8746b88d48e83b6dfd9f57a5ce234915c15c6a4d5916c9b19574aecf1eef65b",
+          "nominal": 4.05,
+          "range": [
+            3.004,
+            4.804
+          ],
+          "windows": [
+            [
+              3.004,
+              4.529
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCI_E2": {
+          "boardSha256": "d8746b88d48e83b6dfd9f57a5ce234915c15c6a4d5916c9b19574aecf1eef65b",
+          "nominal": 4.05,
+          "range": [
+            3.004,
+            4.804
+          ],
+          "windows": [
+            [
+              3.004,
+              4.529
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "z890m-force-duo-x-wifi7@1.0.6": {
+        "PCIEX16": {
+          "boardSha256": "5cda694d95437414bbeefa369c8bae73d359e614881a7cf09c5f406d99f4a14c",
+          "nominal": 4.085,
+          "range": [
+            3.312,
+            5.112
+          ],
+          "windows": [
+            [
+              3.312,
+              5.112
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIEX4": {
+          "boardSha256": "5cda694d95437414bbeefa369c8bae73d359e614881a7cf09c5f406d99f4a14c",
+          "nominal": 4.085,
+          "range": [
+            3.312,
+            5.112
+          ],
+          "windows": [
+            [
+              3.312,
+              5.112
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "x14sra-t-e5b73e31f72c41@1.0.6": {
+        "slot6": {
+          "boardSha256": "8e0bd4c850cd13ec5c57ac8475d7e50330210fb54b217d8e5f2b275e1cd6c8b8",
+          "nominal": 4.167,
+          "range": [
+            3.384,
+            5.184
+          ],
+          "windows": [
+            [
+              3.384,
+              4.509
+            ]
+          ],
+          "obstacles": []
+        },
+        "slot3": {
+          "boardSha256": "8e0bd4c850cd13ec5c57ac8475d7e50330210fb54b217d8e5f2b275e1cd6c8b8",
+          "nominal": 4.167,
+          "range": [
+            3.384,
+            5.184
+          ],
+          "windows": [
+            [
+              3.384,
+              4.509
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "tachyon-ice@1.0.5": {
+        "PCIEX16": {
+          "boardSha256": "72356c3c1702360cf083b7fc14879cf7f618be7f73375608df2121f2856d888a",
+          "nominal": 4.134,
+          "range": [
+            3.351,
+            5.151
+          ],
+          "windows": [
+            [
+              3.351,
+              5.151
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIEX8": {
+          "boardSha256": "72356c3c1702360cf083b7fc14879cf7f618be7f73375608df2121f2856d888a",
+          "nominal": 4.134,
+          "range": [
+            3.351,
+            5.151
+          ],
+          "windows": [
+            [
+              3.351,
+              5.151
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "romed4id-2t@1.0.5": {
+        "pcie7": {
+          "boardSha256": "f5c4589d591638306f033f116397481e9e2aa3663705c2751e9c6f19f0b03b81",
+          "nominal": 4.167,
+          "range": [
+            3.384,
+            5.184
+          ],
+          "windows": [
+            [
+              3.384,
+              5.184
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "rog-crosshair-x670e-gene@1.0.6": {
+        "PCIEX16_1": {
+          "boardSha256": "6256965a3e31f721063f34cc8d7fdac5bf42afcf84840e8266a4fc459ed2571a",
+          "nominal": 4.173,
+          "range": [
+            3.4,
+            5.2
+          ],
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "mpg-z890i-edge-ti-wifi@1.0.7": {
+        "PCI_E1": {
+          "boardSha256": "1a6edc283973e8860b20ad871da2b10eb4d5af166435bac463b825caa3992c96",
+          "nominal": 4.121,
+          "range": [
+            3.273,
+            5.073
+          ],
+          "windows": [
+            [
+              3.273,
+              5.073
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "edition-20@1.0.5": {
+        "PCIE1": {
+          "boardSha256": "dea5e343c35234d3eff719f719980005287dbbdf2398d2d0b8138f3881b54f9e",
+          "nominal": 4.113,
+          "range": [
+            3.33,
+            5.13
+          ],
+          "windows": [
+            [
+              3.33,
+              4.469
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIE2": {
+          "boardSha256": "dea5e343c35234d3eff719f719980005287dbbdf2398d2d0b8138f3881b54f9e",
+          "nominal": 4.113,
+          "range": [
+            3.33,
+            5.13
+          ],
+          "windows": [
+            [
+              3.33,
+              4.469
+            ]
+          ],
+          "obstacles": []
+        }
+      },
+      "b850m-aorus-stealth-ice@1.0.5": {
+        "PCIEX16": {
+          "boardSha256": "d765c48d68140488b99131a4bd366709572ec53dc1c5a556bd65e5a0b8246375",
+          "nominal": 4.173,
+          "range": [
+            3.4,
+            5.2
+          ],
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": []
+        },
+        "PCIEX4": {
+          "boardSha256": "d765c48d68140488b99131a4bd366709572ec53dc1c5a556bd65e5a0b8246375",
+          "nominal": 4.173,
+          "range": [
+            3.4,
+            5.2
+          ],
+          "windows": [
+            [
+              3.4,
+              5.2
+            ]
+          ],
+          "obstacles": []
+        }
+      }
+    }
+  },
+  "example": {
+    "chassis": "antec-flux-pro-noctua-edition",
+    "board": "rog-crosshair-x670e-gene",
+    "cpu": "ryzen-9-9950x3d2-dual-edition",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "gpu": "rtx-5090-fe",
+    "psu": "prime-tx-1600-noctua-edition",
+    "cooler": "v8-ace-3dhp",
+    "psuMount": "rear-far",
+    "omitCard": true,
+    "fans": [],
+    "removedTrays": [
+      "combo-1"
+    ]
+  }
+}

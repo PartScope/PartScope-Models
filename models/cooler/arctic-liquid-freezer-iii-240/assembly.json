@@ -1,0 +1,972 @@
+{
+  "name": "Liquid Freezer III 240 Black",
+  "info": {
+    "size": [
+      91,
+      108.5,
+      68.5
+    ],
+    "contact": [
+      75,
+      -61.60049,
+      -72.92644
+    ],
+    "offset": [
+      0,
+      -6.45,
+      34.25
+    ],
+    "spec": "https://www.arctic.de/en/Liquid-Freezer-III-240/ACFRE00134A",
+    "manual": "https://support.arctic.de/liquid-freezer-iii-240r2",
+    "sockets": [
+      "AM4",
+      "AM5",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "mountTurns": [
+      0
+    ],
+    "orientationUrl": "https://support.arctic.de/liquid-freezer-iii-240r2",
+    "mountKits": [
+      {
+        "sockets": [
+          "LGA1851",
+          "LGA1700"
+        ],
+        "ids": [
+          "intel-frame",
+          "intel-bolts"
+        ],
+        "zones": [
+          "intel-west",
+          "intel-east",
+          "intel-beam"
+        ],
+        "replaceILM": true,
+        "contact": [
+          75,
+          -61.60049,
+          -72.92644
+        ]
+      },
+      {
+        "sockets": [
+          "AM4",
+          "AM5"
+        ],
+        "ids": [
+          "amd-bars",
+          "amd-posts",
+          "amd-bolts"
+        ],
+        "zones": [
+          "amd-west",
+          "amd-east"
+        ],
+        "contact": [
+          75,
+          -56.60049,
+          -72.92644
+        ]
+      }
+    ],
+    "fixedParts": [
+      "intel-frame",
+      "intel-bolts",
+      "amd-bars",
+      "amd-posts",
+      "amd-bolts"
+    ],
+    "fanParts": [
+      "fan-1-frame",
+      "fan-1-brace",
+      "fan-1-root",
+      "fan-1-rotor",
+      "fan-1-hub",
+      "fan-1-label",
+      "fan-1-cup",
+      "fan-1-shaft",
+      "fan-1-bearing",
+      "fan-1-core",
+      "fan-1-coils",
+      "fan-1-pcb",
+      "fan-1-driver",
+      "fan-1-screws",
+      "fan-1-lead",
+      "fan-2-frame",
+      "fan-2-brace",
+      "fan-2-root",
+      "fan-2-rotor",
+      "fan-2-hub",
+      "fan-2-label",
+      "fan-2-cup",
+      "fan-2-shaft",
+      "fan-2-bearing",
+      "fan-2-core",
+      "fan-2-coils",
+      "fan-2-pcb",
+      "fan-2-driver",
+      "fan-2-screws",
+      "fan-2-lead"
+    ],
+    "fanCenter": [
+      -74.5,
+      144,
+      39.5
+    ],
+    "clipParts": [],
+    "fitHidden": [
+      "rad-loom",
+      "fan-1-lead",
+      "fan-2-lead",
+      "cpu-lead",
+      "split-lead",
+      "rail-screws",
+      "fan-taps",
+      "rail-washers",
+      "torx",
+      "mx6"
+    ],
+    "zones": [
+      {
+        "id": "plate",
+        "label": "铜底和铲齿腔",
+        "min": [
+          -22.903,
+          -20.873,
+          0
+        ],
+        "max": [
+          22.903,
+          20.873,
+          15.04
+        ]
+      },
+      {
+        "id": "clamp",
+        "label": "压桥及限位柱",
+        "min": [
+          -37.94945,
+          -16.046,
+          2.91
+        ],
+        "max": [
+          37.94945,
+          16.046,
+          25.92
+        ]
+      },
+      {
+        "id": "pump",
+        "label": "泵壳及下腔",
+        "min": [
+          -24.15,
+          -38.805,
+          2.72
+        ],
+        "max": [
+          24.15,
+          -12.34968,
+          50.876
+        ]
+      },
+      {
+        "id": "spigot",
+        "label": "双路弯头座",
+        "min": [
+          -23.995,
+          -60.7,
+          12.25
+        ],
+        "max": [
+          27.698,
+          -37.69,
+          50.79
+        ]
+      },
+      {
+        "id": "outlet",
+        "label": "可换插头",
+        "min": [
+          -28.75665,
+          -42.67521,
+          19.84
+        ],
+        "max": [
+          32.2,
+          -16.13266,
+          37.62245
+        ]
+      },
+      {
+        "id": "head",
+        "label": "盖圈与进风格栅",
+        "min": [
+          -45.5,
+          -43.2,
+          43.1
+        ],
+        "max": [
+          45.5,
+          47.8,
+          68.5
+        ]
+      },
+      {
+        "id": "front",
+        "label": "微扇与北侧导风管",
+        "min": [
+          -31,
+          7.3,
+          6.23
+        ],
+        "max": [
+          31,
+          47.8,
+          43.1
+        ]
+      },
+      {
+        "id": "south",
+        "label": "后侧罩肩",
+        "min": [
+          -33,
+          -39.72,
+          31.2
+        ],
+        "max": [
+          33,
+          -15,
+          43.1
+        ]
+      },
+      {
+        "id": "port-1",
+        "label": "左回转弯头",
+        "min": [
+          -10.469999999999999,
+          -58.08,
+          30.2
+        ],
+        "max": [
+          0.46999999999999975,
+          -46.58,
+          41.04
+        ]
+      },
+      {
+        "id": "port-2",
+        "label": "右回转弯头",
+        "min": [
+          13.530000000000001,
+          -58.08,
+          30.2
+        ],
+        "max": [
+          24.47,
+          -46.58,
+          41.04
+        ]
+      },
+      {
+        "id": "intel-west",
+        "label": "Intel 西侧承座",
+        "min": [
+          -38.33,
+          -35.3,
+          -5.66
+        ],
+        "max": [
+          -25.17,
+          35.3,
+          5.7
+        ]
+      },
+      {
+        "id": "amd-west",
+        "label": "AMD 西侧扣条",
+        "min": [
+          -37.67,
+          -44.65,
+          -9.2
+        ],
+        "max": [
+          -22.15,
+          54.66,
+          7.46
+        ]
+      },
+      {
+        "id": "duct-west",
+        "label": "西侧出风口",
+        "min": [
+          -45.510000000000005,
+          -18.94,
+          6.23
+        ],
+        "max": [
+          -26.25,
+          26.02,
+          43.1
+        ]
+      },
+      {
+        "id": "intel-east",
+        "label": "Intel 东侧承座",
+        "min": [
+          25.17,
+          -35.3,
+          -5.66
+        ],
+        "max": [
+          38.33,
+          35.3,
+          5.7
+        ]
+      },
+      {
+        "id": "amd-east",
+        "label": "AMD 东侧扣条",
+        "min": [
+          22.15,
+          -44.65,
+          -9.2
+        ],
+        "max": [
+          37.67,
+          54.66,
+          7.46
+        ]
+      },
+      {
+        "id": "duct-east",
+        "label": "东侧出风口",
+        "min": [
+          26.25,
+          -18.94,
+          6.23
+        ],
+        "max": [
+          45.510000000000005,
+          26.02,
+          43.1
+        ]
+      },
+      {
+        "id": "intel-beam",
+        "label": "Intel 接触框",
+        "min": [
+          -25.5,
+          -36.51,
+          -6.76
+        ],
+        "max": [
+          25.5,
+          36.51,
+          -0.46
+        ]
+      }
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-1-rotor",
+          "fan-1-hub",
+          "fan-1-shaft",
+          "fan-1-cup"
+        ],
+        "center": [
+          -59.5,
+          82.39951,
+          -33.42644
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1800,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "fan-2-rotor",
+          "fan-2-hub",
+          "fan-2-shaft",
+          "fan-2-cup"
+        ],
+        "center": [
+          60.5,
+          82.39951,
+          -33.42644
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1800,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "vrm-rotor",
+          "vrm-cup",
+          "vrm-shaft"
+        ],
+        "center": [
+          75,
+          -45.50049,
+          -40.47644
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 2500,
+        "sign": 1
+      },
+      {
+        "ids": [
+          "pump-wheel"
+        ],
+        "center": [
+          75,
+          -93.30049,
+          -41.40644
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "rpm": 2800,
+        "sign": 1
+      }
+    ],
+    "radiator": {
+      "mount": {
+        "owner": "rad-rear",
+        "version": 1,
+        "bore": 3.56,
+        "depth": 3.24,
+        "holes": [
+          [
+            -7.5,
+            52.5
+          ],
+          [
+            -112.5,
+            52.5
+          ],
+          [
+            -112.5,
+            -52.5
+          ],
+          [
+            -7.5,
+            -52.5
+          ],
+          [
+            112.5,
+            52.5
+          ],
+          [
+            7.5,
+            52.5
+          ],
+          [
+            7.5,
+            -52.5
+          ],
+          [
+            112.5,
+            -52.5
+          ]
+        ],
+        "fastener": {
+          "shaft": 3.01,
+          "major": 3.39,
+          "head": 7.3,
+          "height": 2.22,
+          "insert": 2.73,
+          "grade": "inferred"
+        }
+      },
+      "size": [
+        277,
+        120,
+        38
+      ],
+      "center": [
+        0,
+        82.39951,
+        -64.92644
+      ],
+      "at": [
+        0.5,
+        82.39951,
+        -83.92644
+      ],
+      "into": [
+        0,
+        0,
+        1
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "span": 240,
+      "fanThickness": 25,
+      "stackDepth": 66,
+      "parts": [
+        "rad-side",
+        "rad-rear",
+        "rad-face",
+        "rad-tank",
+        "rad-return",
+        "rad-divider",
+        "rad-flat",
+        "rad-edges",
+        "rad-fins-1",
+        "rad-fins-2",
+        "rad-fins-3",
+        "rad-port-1",
+        "rad-port-2",
+        "rad-loom",
+        "fan-1-frame",
+        "fan-1-brace",
+        "fan-1-root",
+        "fan-1-rotor",
+        "fan-1-hub",
+        "fan-1-label",
+        "fan-1-cup",
+        "fan-1-shaft",
+        "fan-1-bearing",
+        "fan-1-core",
+        "fan-1-coils",
+        "fan-1-pcb",
+        "fan-1-driver",
+        "fan-1-screws",
+        "fan-1-lead",
+        "fan-2-frame",
+        "fan-2-brace",
+        "fan-2-root",
+        "fan-2-rotor",
+        "fan-2-hub",
+        "fan-2-label",
+        "fan-2-cup",
+        "fan-2-shaft",
+        "fan-2-bearing",
+        "fan-2-core",
+        "fan-2-coils",
+        "fan-2-pcb",
+        "fan-2-driver",
+        "fan-2-screws",
+        "fan-2-lead"
+      ],
+      "fans": [
+        {
+          "label": "P12 PWM · 管口端",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "frame": "fan-1-frame",
+          "rotor": "fan-1-rotor",
+          "extra": [
+            "fan-1-brace",
+            "fan-1-root",
+            "fan-1-hub",
+            "fan-1-label",
+            "fan-1-cup",
+            "fan-1-shaft",
+            "fan-1-bearing",
+            "fan-1-core",
+            "fan-1-coils",
+            "fan-1-pcb",
+            "fan-1-driver",
+            "fan-1-lead"
+          ],
+          "screws": "fan-1-screws",
+          "fastenerParts": [
+            "fan-1-screws"
+          ],
+          "fastenerDepth": 3,
+          "fastener": {
+            "shaft": 3.02,
+            "major": 3.354,
+            "head": 8.04,
+            "height": 3,
+            "insert": 2.54,
+            "grade": "inferred"
+          },
+          "size": 120,
+          "thickness": 25,
+          "frameDepth": 25,
+          "padDepth": 0,
+          "pitch": 105,
+          "flow": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            -59.5,
+            82.39951,
+            -33.42644
+          ],
+          "holes": [
+            [
+              -7,
+              134.89952,
+              -33.42644
+            ],
+            [
+              -112,
+              134.89952,
+              -33.42644
+            ],
+            [
+              -112,
+              29.89951,
+              -33.42644
+            ],
+            [
+              -7,
+              29.89951,
+              -33.42644
+            ]
+          ],
+          "exit": [
+            -29.6,
+            142.39952,
+            -43.75644
+          ]
+        },
+        {
+          "label": "P12 PWM · 折返端",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "frame": "fan-2-frame",
+          "rotor": "fan-2-rotor",
+          "extra": [
+            "fan-2-brace",
+            "fan-2-root",
+            "fan-2-hub",
+            "fan-2-label",
+            "fan-2-cup",
+            "fan-2-shaft",
+            "fan-2-bearing",
+            "fan-2-core",
+            "fan-2-coils",
+            "fan-2-pcb",
+            "fan-2-driver",
+            "fan-2-lead"
+          ],
+          "screws": "fan-2-screws",
+          "fastenerParts": [
+            "fan-2-screws"
+          ],
+          "fastenerDepth": 3,
+          "fastener": {
+            "shaft": 3.02,
+            "major": 3.354,
+            "head": 8.04,
+            "height": 3,
+            "insert": 2.54,
+            "grade": "inferred"
+          },
+          "size": 120,
+          "thickness": 25,
+          "frameDepth": 25,
+          "padDepth": 0,
+          "pitch": 105,
+          "flow": [
+            0,
+            0,
+            -1
+          ],
+          "center": [
+            60.5,
+            82.39951,
+            -33.42644
+          ],
+          "holes": [
+            [
+              113,
+              134.89952,
+              -33.42644
+            ],
+            [
+              8,
+              134.89952,
+              -33.42644
+            ],
+            [
+              8,
+              29.89951,
+              -33.42644
+            ],
+            [
+              113,
+              29.89951,
+              -33.42644
+            ]
+          ],
+          "exit": [
+            90.4,
+            142.39952,
+            -43.75644
+          ]
+        }
+      ],
+      "hoses": [
+        {
+          "id": "hose-1",
+          "fromOwner": "port-1",
+          "fromAxis": [
+            0,
+            0,
+            1
+          ],
+          "toAxis": [
+            0,
+            0,
+            1
+          ],
+          "toOwner": "rad-port-2",
+          "collar": [
+            {
+              "offset": 0,
+              "length": 8.6,
+              "radius": 9.16
+            },
+            {
+              "offset": 8.6,
+              "length": 6.8,
+              "radius": 8.68
+            },
+            {
+              "offset": 15.4,
+              "length": 4.4,
+              "radius": 6.52
+            }
+          ],
+          "nominal": 450,
+          "length": 450,
+          "radius": 6.2,
+          "innerDiameter": 6,
+          "minBendRadius": 34,
+          "bendGrade": "inferred",
+          "fromStraight": 7,
+          "toStraight": 7,
+          "inletCollar": [
+            {
+              "offset": 0,
+              "length": 8.6,
+              "radius": 9.16
+            },
+            {
+              "offset": 8.6,
+              "length": 6.8,
+              "radius": 8.76
+            },
+            {
+              "offset": 15.4,
+              "length": 4.4,
+              "radius": 6.52
+            },
+            {
+              "offset": 19.8,
+              "length": 11.48,
+              "radius": 4.72
+            }
+          ],
+          "from": [
+            70,
+            -114.33049,
+            -6.00644
+          ],
+          "to": [
+            -129.12,
+            94.84951,
+            -26.12644
+          ],
+          "swivel": {
+            "pivot": [
+              70,
+              -114.33049,
+              -37.28644
+            ],
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "parts": [
+              "port-1"
+            ],
+            "min": -5,
+            "max": 55,
+            "radius": 9.16,
+            "grade": "inferred"
+          }
+        },
+        {
+          "id": "hose-2",
+          "fromOwner": "port-2",
+          "fromAxis": [
+            0,
+            0,
+            1
+          ],
+          "toAxis": [
+            0,
+            0,
+            1
+          ],
+          "toOwner": "rad-port-1",
+          "collar": [
+            {
+              "offset": 0,
+              "length": 8.6,
+              "radius": 9.16
+            },
+            {
+              "offset": 8.6,
+              "length": 6.8,
+              "radius": 8.68
+            },
+            {
+              "offset": 15.4,
+              "length": 4.4,
+              "radius": 6.52
+            }
+          ],
+          "nominal": 450,
+          "length": 450,
+          "radius": 6.2,
+          "innerDiameter": 6,
+          "minBendRadius": 34,
+          "bendGrade": "inferred",
+          "fromStraight": 7,
+          "toStraight": 7,
+          "inletCollar": [
+            {
+              "offset": 0,
+              "length": 8.6,
+              "radius": 9.16
+            },
+            {
+              "offset": 8.6,
+              "length": 6.8,
+              "radius": 8.76
+            },
+            {
+              "offset": 15.4,
+              "length": 4.4,
+              "radius": 6.52
+            },
+            {
+              "offset": 19.8,
+              "length": 11.48,
+              "radius": 4.72
+            }
+          ],
+          "from": [
+            94,
+            -114.33049,
+            -6.00644
+          ],
+          "to": [
+            -129.12,
+            69.94952,
+            -26.12644
+          ],
+          "swivel": {
+            "pivot": [
+              94,
+              -114.33049,
+              -37.28644
+            ],
+            "axis": [
+              0,
+              -1,
+              0
+            ],
+            "parts": [
+              "port-2"
+            ],
+            "min": -55,
+            "max": 5,
+            "radius": 9.16,
+            "grade": "inferred"
+          }
+        }
+      ],
+      "note": "38 mm 铝排 + 25 mm 硬框 P12 + 3 mm 钉帽。2D 总厚 66 mm，规格表为 65.5 mm。限厚按 66 mm。换薄扇必须另配长度合适的螺钉并复核啮合，原装长钉可能损伤扁管。实装检查端箱、双口和软管余量。"
+    },
+    "loopLeads": {
+      "version": 1,
+      "fixed": [
+        {
+          "id": "cpu",
+          "part": "control-plug",
+          "at": [
+            32.2,
+            -26.92,
+            23.04
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "fromStraight": 6,
+          "exitGrade": "inferred",
+          "usage": "cpu",
+          "device": "Liquid Freezer III · CPU",
+          "location": "泵体右侧控制插头",
+          "radius": 2.21,
+          "wireLength": 250,
+          "length": 250,
+          "amps": 0.6,
+          "ampBasis": "rated",
+          "note": "原配一体线，泵、VRM 与双排扇额定合计 0.60 A。线长 250 mm 为装机估值，未测起动峰值。换扇后须按新扇负载及接法重新校核。"
+        }
+      ]
+    },
+    "notes": [
+      "接头朝南。AMD 保留背板、卸下塑料扣条，冷板中心相对热盖向南移 5 mm。Intel 取下原加载机构、保留背板，以定位三角装入配套压框。先插控制线，再交替拧紧压桥。",
+      "Z890M FORCE DUO X WIFI7 与 MPG Z890I EDGE TI WIFI 的模型上，接触框外侧与供电元件相交。装这两款前须核查实物。",
+      "原配两把 P12 PWM，无灯。默认一体控制线接 CPU_FAN，四个负载额定合计 0.60 A。独立控制线为替代附件。接口限流、线长余量和换扇后的接法需复查。",
+      "最高水室应高于泵。双管中心线各 450 mm。独立弯头按外摆 55°、内摆 5° 留量，避免同时内转互碰。108.5 mm 标到转接座止动板，直立管套外缘另伸约 1.2 mm。端部实际插深、转角限位与挠曲半径未实测。另查 M.2、供电散热罩及提篮拆装空间。"
+    ]
+  },
+  "example": {
+    "board": "rog-crosshair-x670e-gene",
+    "cpu": "ryzen-9-9950x3d2-dual-edition",
+    "memory": "kvr56u46bs8-16",
+    "drive": "s990-2tb-bare",
+    "gpu": "geforce-rtx-5070-fe",
+    "cooler": "arctic-liquid-freezer-iii-240",
+    "psu": "fsp-hydro-ti-pro-1000w",
+    "chassis": "define-7-xl-black-solid",
+    "count": 2,
+    "omitCard": false,
+    "psuMount": "shift-open",
+    "caseProfile": "open",
+    "rail": "top-240",
+    "flipRail": true,
+    "pumpTurn": 0
+  }
+}

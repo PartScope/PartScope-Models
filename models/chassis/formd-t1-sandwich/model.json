@@ -1,0 +1,32 @@
+{
+  "schema": "partscope/model@1",
+  "id": "formd-t1-sandwich",
+  "version": "1.0.1",
+  "name": "T1 Sandwich",
+  "brand": "FormD",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "626fabe3ecaa00f19289ca8ddd4b47133c57ebe28310d0b1e1960431e206a774",
+    "cover.webp": "bc5d9bb39e9f0be914a9f2ca53e6a083408400dd6ff3cc4d6b21768fa4053115",
+    "credits.json": "516e774d1083ae3d0fb448e15ec7b3d1662eb7cda05acfd9f68553c2877dca39",
+    "fit.glb.br": "fd62637f7d4cbfea1b0259017c590c1ebf397171b39a2f1da418f7b2cebac15f",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "fec17f3875fb541c15a81fad14566f68cd9f3130f36f5d8ee32495bbc8b30973",
+    "product.glb.br": "fd62637f7d4cbfea1b0259017c590c1ebf397171b39a2f1da418f7b2cebac15f",
+    "product.json": "ff518631374890ffd4ce55cddf06c8a72e3a27b8fe7e3e149d224e5b53093ea7",
+    "sources.json": "56b7ed790ed3dfd9c4fc98f0a45f6e7edd65819c0b7245f29bbbd1388aeaed1d",
+    "viewer.json": "b082b01020c22b0915573657b8f5f5e193b7ee57bd9c6d84eefc13f139ec00fe"
+  }
+}

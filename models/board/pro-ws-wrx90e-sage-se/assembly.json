@@ -1,0 +1,1505 @@
+{
+  "name": "Pro WS WRX90E-SAGE SE",
+  "info": {
+    "socket": "sTR5",
+    "shape": "SSI EEB",
+    "w": 330.2,
+    "h": 304.8,
+    "spec": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+    "manual": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=1",
+    "qvl": "https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/helpdesk_qvl_cpu?model2Name=Pro-WS-WRX90E-SAGE-SE",
+    "cpu": {
+      "Ryzen Threadripper PRO 9995WX": "1106",
+      "Ryzen Threadripper PRO 9985WX": "1106",
+      "Ryzen Threadripper PRO 9975WX": "1106",
+      "Ryzen Threadripper PRO 9965WX": "1106",
+      "Ryzen Threadripper PRO 9955WX": "1106",
+      "Ryzen Threadripper PRO 7995WX": "all",
+      "Ryzen Threadripper PRO 7985WX": "all",
+      "Ryzen Threadripper PRO 7975WX": "all",
+      "Ryzen Threadripper PRO 7965WX": "all",
+      "Ryzen Threadripper PRO 7955WX": "all"
+    },
+    "eps": 2,
+    "minimum": 2,
+    "powerUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+    "type": "DDR5",
+    "buffered": true,
+    "positions": 8,
+    "channels": 8,
+    "memUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=20",
+    "one": [
+      "A1"
+    ],
+    "two": [
+      "A1",
+      "E1"
+    ],
+    "four": [
+      "A1",
+      "B1",
+      "E1",
+      "F1"
+    ],
+    "six": [
+      "A1",
+      "B1",
+      "C1",
+      "E1",
+      "F1",
+      "G1"
+    ],
+    "eight": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G1",
+      "H1"
+    ],
+    "peg": "PCIE1",
+    "gen": 5,
+    "slots": [
+      {
+        "name": "M2_1",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "sata": false,
+        "formats": [
+          2242,
+          2260,
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M2_2",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "sata": false,
+        "formats": [
+          2242,
+          2260,
+          2280,
+          22110
+        ]
+      },
+      {
+        "name": "M2_3",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "sata": false,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      },
+      {
+        "name": "M2_4",
+        "origin": "CPU",
+        "gen": 5,
+        "width": 4,
+        "sata": false,
+        "formats": [
+          2242,
+          2260,
+          2280
+        ]
+      }
+    ],
+    "diskUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=26",
+    "gpuShare": [],
+    "headers": [
+      {
+        "id": "CPU_1",
+        "type": "eps8",
+        "pins": 8,
+        "at": [
+          74.63,
+          27.08,
+          12.768
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+        "note": "独立 CPU EPS12V，配合另一组 8 针。"
+      },
+      {
+        "id": "CPU_2",
+        "type": "eps8",
+        "pins": 8,
+        "at": [
+          292.23,
+          6.76,
+          12.768
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+        "note": "独立 CPU EPS12V，配合另一组 8 针。"
+      },
+      {
+        "id": "CPU_PCIE1",
+        "type": "pcie8",
+        "pins": 8,
+        "at": [
+          74.63,
+          6.76,
+          12.822
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=57",
+        "note": "双电源专用，按手册以 CPU 转 PCIe 线连接。",
+        "dualPsuOnly": true,
+        "adapter": "CPU-to-PCIe"
+      },
+      {
+        "id": "CPU_PCIE2",
+        "type": "pcie8",
+        "pins": 8,
+        "at": [
+          259.63,
+          6.76,
+          12.822
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=57",
+        "note": "双电源专用，按手册以 CPU 转 PCIe 线连接。",
+        "dualPsuOnly": true,
+        "adapter": "CPU-to-PCIe"
+      },
+      {
+        "id": "ATX",
+        "type": "atx24",
+        "pins": 24,
+        "at": [
+          324.53,
+          88.15,
+          12.822
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+        "note": "24 针主供电。"
+      },
+      {
+        "id": "PCIE_PWR1",
+        "type": "pcie8",
+        "pins": 8,
+        "at": [
+          324.53,
+          52.729,
+          12.822
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+        "note": "双显卡及以上，两只辅助 8 针一起接入。",
+        "minGpus": 2
+      },
+      {
+        "id": "PCIE_PWR2",
+        "type": "pcie8",
+        "pins": 8,
+        "at": [
+          324.53,
+          124.39,
+          12.822
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=56",
+        "note": "双显卡及以上，两只辅助 8 针一起接入。",
+        "minGpus": 2
+      },
+      {
+        "id": "CPU_FAN",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          327.15,
+          27.1,
+          9.8426
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "cpu",
+        "seat": [
+          327.15,
+          27.1,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CPU_OPT",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          327.15,
+          37.9,
+          9.8426
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "cpu",
+        "seat": [
+          327.15,
+          37.9,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "W_PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          274.48,
+          3.21,
+          9.8426
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "pump",
+        "seat": [
+          274.48,
+          3.21,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CHA_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          310.58,
+          90.52,
+          9.8426
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "chassis",
+        "seat": [
+          310.58,
+          90.52,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CHA_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          244.53,
+          300.19,
+          9.8426
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "chassis",
+        "seat": [
+          244.53,
+          300.19,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CHA_FAN3",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          255.78,
+          300.19,
+          9.8426
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "chassis",
+        "seat": [
+          255.78,
+          300.19,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CHA_FAN4",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          130.98,
+          300.4,
+          9.8426
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "chassis",
+        "seat": [
+          130.98,
+          300.4,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "CHA_FAN5",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          81.35,
+          143.87,
+          9.8426
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=23",
+        "usage": "chassis",
+        "seat": [
+          81.35,
+          143.87,
+          2.4
+        ],
+        "amperes": 3,
+        "watts": 36
+      },
+      {
+        "id": "F_AUDIO",
+        "type": "audio",
+        "pins": 9,
+        "at": [
+          46.28,
+          300.42,
+          8.4724
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "USB_E12",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          215.17,
+          300.54,
+          8.4724
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "USB_E34",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          230.69,
+          300.54,
+          8.4724
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "F_PANEL",
+        "type": "panel",
+        "pins": 9,
+        "at": [
+          291.31,
+          299.72,
+          8.4724
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "TPM",
+        "type": "tpm",
+        "pins": 13,
+        "at": [
+          82.12,
+          129.17,
+          8.4724
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "USB_C",
+        "type": "type-e",
+        "pins": 20,
+        "at": [
+          322.93,
+          142.79,
+          11.292
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "USB_89",
+        "type": "usb19",
+        "pins": 19,
+        "at": [
+          330.472,
+          257.533,
+          4.586
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "SATA6G_1",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          330.82,
+          203.63,
+          4.348
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16",
+        "owner": "SATA1"
+      },
+      {
+        "id": "SATA6G_2",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          330.82,
+          203.63,
+          11.936
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16",
+        "owner": "SATA1"
+      },
+      {
+        "id": "SATA6G_3",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          330.82,
+          186.96,
+          4.348
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16",
+        "owner": "SATA2"
+      },
+      {
+        "id": "SATA6G_4",
+        "type": "sata",
+        "pins": 7,
+        "at": [
+          330.82,
+          186.96,
+          11.936
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16",
+        "owner": "SATA2"
+      },
+      {
+        "id": "SLIMSAS_1",
+        "type": "slimsas",
+        "pins": 38,
+        "at": [
+          330.2,
+          236.25,
+          3.5
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      },
+      {
+        "id": "SLIMSAS_2",
+        "type": "slimsas",
+        "pins": 38,
+        "at": [
+          330.2,
+          220.25,
+          3.5
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=16"
+      }
+    ],
+    "expansionSlots": [
+      {
+        "id": "PCIE1",
+        "position": 1,
+        "primary": true,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_1 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y162.26。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE2",
+        "position": 2,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_2 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y182.58。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE3",
+        "position": 3,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_3 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y202.9。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE4",
+        "position": 4,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_4 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y223.22。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE5",
+        "position": 5,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_5 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y243.54。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE6",
+        "position": 6,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 8,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_6 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y263.86。机械 ×16，电气 ×8。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      },
+      {
+        "id": "PCIE7",
+        "position": 7,
+        "primary": false,
+        "mechanical": 16,
+        "lanes": 16,
+        "gen": 5,
+        "source": "CPU",
+        "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf#page=21",
+        "open": false,
+        "maxEdge": 16,
+        "maxLength": null,
+        "removableParts": [],
+        "fixedBlockers": [],
+        "survey": "E27563 1-7 至 1-9 与 A-1，原厂正视和侧视，PCIEX16(G5)_7 的右端钢甲和快拆扣封闭，插座主体 89 mm，卡尾中心在 X86.94、Y284.18。机械 ×16，电气 ×16。尾扣位于 X131.44 外。M.2 装甲避开连接器本体，扩展卡厚度和相邻插槽另查。https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/"
+      }
+    ],
+    "hint": "单路 sTR5，八通道 RDIMM，PRO 9000 WX 需 BIOS 1106 或更新。按手册连接双 EPS 与 24 针。双显卡及以上增加两根 PCIe 辅助线，双电源转接线不能作为普通附加负载。",
+    "rules": {
+      "packageTurnDeg": 180,
+      "frame": {
+        "seats": {
+          "PCIE1": {
+            "at": [
+              86.94,
+              162.26,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE2": {
+            "at": [
+              86.94,
+              182.58,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE3": {
+            "at": [
+              86.94,
+              202.9,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE4": {
+            "at": [
+              86.94,
+              223.22,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE5": {
+            "at": [
+              86.94,
+              243.54,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE6": {
+            "at": [
+              86.94,
+              263.86,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "PCIE7": {
+            "at": [
+              86.94,
+              284.18,
+              4.173
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "H1": {
+            "at": [
+              158.55,
+              3.72,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "G1": {
+            "at": [
+              158.55,
+              11.84,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "F1": {
+            "at": [
+              158.55,
+              19.96,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "E1": {
+            "at": [
+              158.55,
+              28.08,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "A1": {
+            "at": [
+              158.55,
+              126.44,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "B1": {
+            "at": [
+              158.55,
+              134.56,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "C1": {
+            "at": [
+              158.55,
+              142.68,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          "D1": {
+            "at": [
+              158.55,
+              150.8,
+              5.1
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          }
+        },
+        "contactOffset": 0,
+        "coolerHoles": {
+          "points": [
+            [
+              -53.5,
+              32.6
+            ],
+            [
+              -53.5,
+              -32.6
+            ],
+            [
+              51.5,
+              23
+            ],
+            [
+              51.5,
+              -23
+            ]
+          ],
+          "maskOffset": 0,
+          "thickness": 1.6,
+          "shoulder": 6.25,
+          "diameter": 3.65
+        }
+      }
+    },
+    "rotors": [
+      {
+        "ids": [
+          "VRMW_FAN"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          -115.04,
+          53.525,
+          2.959
+        ],
+        "sign": -1,
+        "rpm": 870
+      },
+      {
+        "ids": [
+          "VRME_FAN"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          99.9,
+          51.299,
+          2.959
+        ],
+        "sign": -1,
+        "rpm": 870
+      },
+      {
+        "ids": [
+          "SSD_FAN"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          135.223,
+          -67.075,
+          -8.0895
+        ],
+        "sign": -1,
+        "rpm": 870
+      }
+    ],
+    "mount": {
+      "width": 330.2,
+      "height": 304.8,
+      "thickness": 1.6,
+      "holes": [
+        [
+          33.02,
+          -6.35
+        ],
+        [
+          237.49,
+          -6.35
+        ],
+        [
+          322.58,
+          -6.35
+        ],
+        [
+          10.16,
+          -163.83
+        ],
+        [
+          165.1,
+          -163.83
+        ],
+        [
+          322.58,
+          -163.83
+        ],
+        [
+          10.16,
+          -288.29
+        ],
+        [
+          165.1,
+          -288.29
+        ],
+        [
+          237.49,
+          -288.29
+        ],
+        [
+          322.58,
+          -293.37
+        ]
+      ],
+      "io": {
+        "id": "IO_SHIELD",
+        "min": [
+          -6.384,
+          -157.22,
+          -4.34
+        ],
+        "max": [
+          -1.338,
+          10.3,
+          45.97
+        ]
+      },
+      "cpu": {
+        "id": "STR5",
+        "min": [
+          116,
+          -108.35,
+          0
+        ],
+        "max": [
+          196,
+          -45.85,
+          3.6
+        ]
+      },
+      "peg": {
+        "id": "PCIE1",
+        "min": [
+          42.367,
+          -167.5125,
+          0.095
+        ],
+        "max": [
+          131.513,
+          -157.0075,
+          11.448
+        ]
+      },
+      "outliers": [
+        {
+          "id": "BACKPLATE",
+          "min": [
+            0.92,
+            -257.52,
+            -6.343
+          ],
+          "max": [
+            329.41,
+            -1.27,
+            -4.97
+          ]
+        },
+        {
+          "id": "STR5_BACK",
+          "min": [
+            100.4,
+            -115.69,
+            -6.412
+          ],
+          "max": [
+            211.6,
+            -38.51,
+            -1.6
+          ]
+        },
+        {
+          "id": "BACK_SCREWS",
+          "min": [
+            33.49,
+            -249.65,
+            -7.27
+          ],
+          "max": [
+            297.61,
+            -42.49,
+            -1.6
+          ]
+        },
+        {
+          "id": "SLIMSAS_1",
+          "min": [
+            313.24,
+            -243.555,
+            0.002
+          ],
+          "max": [
+            330.2,
+            -228.945,
+            7.339
+          ]
+        },
+        {
+          "id": "SLIMSAS_2",
+          "min": [
+            313.24,
+            -227.555,
+            0.002
+          ],
+          "max": [
+            330.2,
+            -212.945,
+            7.339
+          ]
+        },
+        {
+          "id": "SATA1",
+          "min": [
+            314.11,
+            -211.8725,
+            0.0755
+          ],
+          "max": [
+            333.049,
+            -195.3875,
+            16.3459
+          ]
+        },
+        {
+          "id": "SATA2",
+          "min": [
+            314.11,
+            -195.2025,
+            0.0755
+          ],
+          "max": [
+            333.049,
+            -178.7175,
+            16.3459
+          ]
+        },
+        {
+          "id": "ATX",
+          "min": [
+            319.504,
+            -114.2035,
+            -3.071
+          ],
+          "max": [
+            330.368,
+            -62.0965,
+            12.822
+          ]
+        },
+        {
+          "id": "PCIE_PWR1",
+          "min": [
+            319.504,
+            -61.9825,
+            -3.071
+          ],
+          "max": [
+            330.368,
+            -43.4755,
+            12.822
+          ]
+        },
+        {
+          "id": "PCIE_PWR2",
+          "min": [
+            319.504,
+            -133.6435,
+            -3.071
+          ],
+          "max": [
+            330.368,
+            -115.1365,
+            12.822
+          ]
+        },
+        {
+          "id": "USB_89",
+          "min": [
+            313,
+            -269.248,
+            0.04
+          ],
+          "max": [
+            330.472,
+            -245.818,
+            9.001
+          ]
+        },
+        {
+          "id": "IO_SHIELD",
+          "min": [
+            -6.384,
+            -157.22,
+            -4.34
+          ],
+          "max": [
+            -1.338,
+            10.3,
+            45.97
+          ]
+        },
+        {
+          "id": "VGA",
+          "min": [
+            -9.469,
+            -89.927,
+            -1.5035
+          ],
+          "max": [
+            12.87,
+            -78.207,
+            36.9947
+          ]
+        },
+        {
+          "id": "MIC",
+          "min": [
+            -6.838,
+            -149.8016,
+            25.8137
+          ],
+          "max": [
+            14.97,
+            -139.9446,
+            36.3417
+          ]
+        },
+        {
+          "id": "IO_HOOD",
+          "min": [
+            -6.1125,
+            -176.6454,
+            0.313
+          ],
+          "max": [
+            28.5869,
+            10.26,
+            45.602
+          ]
+        },
+        {
+          "id": "GRILLE_W",
+          "min": [
+            25.251,
+            -152.212,
+            28.742
+          ],
+          "max": [
+            68.74,
+            4.384,
+            36.394
+          ]
+        },
+        {
+          "id": "GRILLE_W_FIX",
+          "min": [
+            26.194,
+            -151.486,
+            29.567
+          ],
+          "max": [
+            67.201,
+            3.185,
+            37.14
+          ]
+        },
+        {
+          "id": "GRILLE_E",
+          "min": [
+            240.94,
+            -156.876,
+            27.877
+          ],
+          "max": [
+            282.51,
+            -13.587,
+            35.529
+          ]
+        },
+        {
+          "id": "GRILLE_E_FIX",
+          "min": [
+            244.544,
+            -156.046,
+            28.702
+          ],
+          "max": [
+            281.612,
+            -14.055,
+            36.275
+          ]
+        }
+      ]
+    }
+  }
+}
