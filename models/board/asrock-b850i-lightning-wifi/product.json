@@ -1,0 +1,1554 @@
+{
+  "id": "asrock-b850i-lightning-wifi",
+  "type": 0,
+  "sku": "B850I Lightning WiFi",
+  "name": "B850I Lightning WiFi",
+  "brand": "ASRock",
+  "cn": "华擎",
+  "url": "https://www.asrock.com/mb/AMD/B850I%20Lightning%20WiFi/",
+  "chip": "B850",
+  "socket": "AM5",
+  "tags": [
+    "B850",
+    "AM5",
+    "Mini-ITX",
+    "DDR5",
+    "Wi-Fi 6E"
+  ],
+  "specs": [
+    [
+      "平台与内存",
+      [
+        [
+          "版型",
+          "Mini-ITX · 170 × 170 mm",
+          85
+        ],
+        [
+          "处理器",
+          "AM5 · Ryzen 9000 / 8000 / 7000",
+          9
+        ],
+        [
+          "芯片组",
+          "AMD B850 · PROM21",
+          37
+        ],
+        [
+          "内存",
+          "2 × DDR5 UDIMM · 128 GB",
+          1
+        ],
+        [
+          "频率",
+          "最高 8200+ MT/s（超频）",
+          18
+        ]
+      ]
+    ],
+    [
+      "扩展与存储",
+      [
+        [
+          "PCIE1",
+          "CPU · PCIe 5.0 ×16",
+          65
+        ],
+        [
+          "M2_1",
+          "CPU · 2280 · Gen5 ×4",
+          39
+        ],
+        [
+          "M2_2",
+          "B850 · 2280 · Gen4 ×4",
+          41
+        ],
+        [
+          "SATA",
+          "2 × 6 Gb/s",
+          2
+        ]
+      ]
+    ],
+    [
+      "网络与外设",
+      [
+        [
+          "有线网络",
+          "Killer E3100G · 2.5 GbE",
+          49
+        ],
+        [
+          "无线网络",
+          "Wi-Fi 6E · 蓝牙 5.2",
+          76
+        ],
+        [
+          "音频",
+          "ALC1220 · 光纤输出",
+          35
+        ],
+        [
+          "HDMI",
+          "HDMI 2.1 · 4K 120 Hz",
+          69
+        ],
+        [
+          "后窗",
+          "8 × USB，含 1 × Type-C",
+          91
+        ],
+        [
+          "前置",
+          "1 × USB-C，4 × USB-A",
+          7
+        ],
+        [
+          "后置 Type-C",
+          "10 Gb/s · DP 1.4a",
+          68
+        ]
+      ]
+    ],
+    [
+      "供电与接线",
+      [
+        [
+          "供电",
+          "10+1+1 相",
+          8
+        ],
+        [
+          "主供电",
+          "24 针 ATX",
+          21
+        ],
+        [
+          "CPU 供电",
+          "8 针 EPS",
+          20
+        ],
+        [
+          "风扇与泵",
+          "CPU、机箱、水泵各 1 个",
+          22
+        ],
+        [
+          "灯带",
+          "2 × 可寻址 5 V",
+          24
+        ],
+        [
+          "固件",
+          "BIOS Flashback",
+          74
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "M.2 · 两条 2280",
+      "M.2 · 两条 2280",
+      "两条 2280，前座接处理器，背座接芯片组。"
+    ],
+    [
+      "DDR5 双通道",
+      "DDR5 双通道",
+      "双通道，每通道一条 288 针插槽。支持 ECC 和非 ECC 无缓冲 DDR5，最大容量 128 GB。实际速率随处理器、固件与内存配置变化。"
+    ],
+    [
+      "双口 SATA",
+      "双口 SATA",
+      "两个直立 6 Gb/s 接口。"
+    ],
+    [
+      "PCIE1 · 正面金属槽",
+      "PCIE1 · 正面金属槽",
+      "CPU 直连的唯一扩展槽，金属包边、闭尾。Ryzen 9000 和 7000 最高 Gen5 ×16，Phoenix 1 为 Gen4 ×8，Phoenix 2 为 Gen4 ×4。"
+    ],
+    [
+      "后窗接口",
+      "后窗接口",
+      "垂直后窗按原版逐口开孔，保留网口、四组 USB、显示、音频、刷写按键和天线座。"
+    ],
+    [
+      "安装孔",
+      "安装孔",
+      "四个机箱安装孔，AM5 安装孔距 54 × 90 mm。"
+    ],
+    [
+      "板面排针",
+      "板面排针",
+      "供电、前置 USB、风扇、灯带与系统面板。"
+    ],
+    [
+      "USB · 前后端口",
+      "USB · 前后端口",
+      "后置八口和前置五口。常规 USB32_TC1 支持 10 Gb/s 数据和 DP 替代模式。"
+    ],
+    [
+      "供电 · 10+1+1 相",
+      "供电 · 10+1+1 相",
+      "同版拆解可见沿左侧竖排十一组、顶部一组。官方电气分配为 10+1+1 相，通道位置未公开。"
+    ],
+    [
+      "AM5 · LGA1718",
+      "AM5 · LGA1718",
+      "触点弹片排布在中央退让窗周围。安装时对齐防呆三角标，打开压杆、放入处理器，再闭合加载框。盖片随安装移除。"
+    ],
+    [
+      "AM5 金属加载框",
+      "AM5 金属加载框",
+      "锁杆从右侧释放。固定在独立的四颗框架螺钉上，和散热器螺孔分开。"
+    ],
+    [
+      "Phantom Gaming 针床防护盖",
+      "Phantom Gaming 针床防护盖",
+      "按官方带盖图核对字版。处理器就位后移除，空板运输前装回。"
+    ],
+    [
+      "AM5 上扣条",
+      "AM5 上扣条",
+      "CPU 上沿的挂耳式原厂扣条。螺柱式散热器一般需拆除这一对塑料扣条。"
+    ],
+    [
+      "上扣条螺钉",
+      "上扣条螺钉",
+      "一对十字螺钉，拆卸后保留主板背面的金属承力板。"
+    ],
+    [
+      "AM5 下扣条",
+      "AM5 下扣条",
+      "CPU 下沿挂钩。和上扣条成组使用。"
+    ],
+    [
+      "下扣条螺钉",
+      "下扣条螺钉",
+      "一对十字螺钉，拧入 AM5 背板上的下排螺柱。"
+    ],
+    [
+      "AM5 承力背板",
+      "AM5 承力背板",
+      "背面压花钢板，四个支点承受散热器压力，中央留出电容窗口。"
+    ],
+    [
+      "CPU 背面去耦窗",
+      "CPU 背面去耦窗",
+      "背板开窗内的去耦电容。密度和朝向按 AM5 模组拟合。"
+    ],
+    [
+      "DDR5_A1 · 通道 A",
+      "DDR5_A1 · 通道 A",
+      "靠近处理器的 288 针内存槽，支持 DDR5 ECC 及非 ECC 无缓冲内存。"
+    ],
+    [
+      "DDR5_B1 · 通道 B",
+      "DDR5_B1 · 通道 B",
+      "靠近主电源的第二通道。两条内存共用 128 GB 容量上限，超频频率取决于处理器和套装。"
+    ],
+    [
+      "ATX12V1 · 8 针",
+      "ATX12V1 · 8 针",
+      "为处理器供电。使用 EPS 4+4 针电源线，确认卡扣锁紧。"
+    ],
+    [
+      "ATXPWR1 · 24 针",
+      "ATXPWR1 · 24 针",
+      "主电源线垂直插入右侧 24 针座，卡舌朝向外侧。"
+    ],
+    [
+      "CPU_FAN1 · 4 针",
+      "CPU_FAN1 · 4 针",
+      "处理器风扇座，支持自动识别三针和四针风扇。额定上限 3 A、36 W。"
+    ],
+    [
+      "AIO_PUMP · 4 针",
+      "AIO_PUMP · 4 针",
+      "水泵或风扇的供电与调速接口。最高 3 A、36 W。"
+    ],
+    [
+      "ADDR_LED1 · 5 V",
+      "ADDR_LED1 · 5 V",
+      "第一组可寻址 LED 接口，注意供电端和空位方向。"
+    ],
+    [
+      "ADDR_LED2 · 5 V",
+      "ADDR_LED2 · 5 V",
+      "第二组 3 针可寻址灯带插针。板载彩色 PG 图案为覆膜。"
+    ],
+    [
+      "PANEL1 · 系统面板",
+      "PANEL1 · 系统面板",
+      "开关机、复位、电源灯和硬盘活动灯共用此座。"
+    ],
+    [
+      "HD_AUDIO1 · 前置音频",
+      "HD_AUDIO1 · 前置音频",
+      "左下边缘的前置耳机和麦克风排针，接至 ALC1220。"
+    ],
+    [
+      "USB_5_6 · USB 2.0",
+      "USB_5_6 · USB 2.0",
+      "一组排针可接两个前置 USB 2.0 端口，单口最高 480 Mb/s。"
+    ],
+    [
+      "USB32_TC2 · Type-E",
+      "USB32_TC2 · Type-E",
+      "机箱前置 USB-C 连接器，由 B850 提供 5 Gb/s。"
+    ],
+    [
+      "USB32_4_5 · 19 针",
+      "USB32_4_5 · 19 针",
+      "一组带护框的插座可接两路前置 USB 3.2 Gen 1，单口 5 Gb/s。"
+    ],
+    [
+      "SATA3_2",
+      "SATA3_2",
+      "靠上的 SATA 6 Gb/s 直立座，数据来自 B850。"
+    ],
+    [
+      "SATA3_1",
+      "SATA3_1",
+      "靠下的 SATA 6 Gb/s 直立座，两口支持 RAID 0 和 RAID 1。"
+    ],
+    [
+      "Nuvoton NCT6686D",
+      "Nuvoton NCT6686D",
+      "按手册框图接 eSPI。封装与位置依据相邻排针和实拍可见区拟合。"
+    ],
+    [
+      "UART1 测试区",
+      "UART1 测试区",
+      "前视照片可辨测试位置，未登记为面向用户的外设连接器。"
+    ],
+    [
+      "Realtek ALC1220",
+      "Realtek ALC1220",
+      "机箱和后置音频的 HD Audio 编解码器，型号来自手册，封装细节拟合。"
+    ],
+    [
+      "音频电容",
+      "音频电容",
+      "两颗电容位于板底边靠近音频编解码器，外壳和端子结构取自相近封装。"
+    ],
+    [
+      "AMD B850 · PROM21",
+      "AMD B850 · PROM21",
+      "原厂框图列出一颗 PROM21。位置据正面 M.2 散热底板估算，封装内细节为同类器件示意。"
+    ],
+    [
+      "芯片组导热垫",
+      "芯片组导热垫",
+      "芯片组导热垫按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "M2_1 · Blazing M.2",
+      "M2_1 · Blazing M.2",
+      "CPU 直连，2280 M-Key。9000 和 7000 系列最高 PCIe 5.0 ×4，8000 系列最高 4.0 ×4。手册推荐优先安装。"
+    ],
+    [
+      "正面 2280 固定柱",
+      "正面 2280 固定柱",
+      "在 M2_1 的右端固定硬盘。装回上盖前先核实贴片高度。"
+    ],
+    [
+      "M2_2 · Hyper M.2",
+      "M2_2 · Hyper M.2",
+      "背面 2280 M-Key，芯片组提供 PCIe 4.0 ×4。装入机箱前留意托盘与散热片的距离。"
+    ],
+    [
+      "背面 2280 固定柱",
+      "背面 2280 固定柱",
+      "背面 M2_2 右端支撑，装机前先核对底板净空。"
+    ],
+    [
+      "主供电导热垫",
+      "主供电导热垫",
+      "主供电导热垫按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "数字 PWM 控制器",
+      "数字 PWM 控制器",
+      "由供电布局推定，具体控制器料号与相位映射未公开。"
+    ],
+    [
+      "UEFI 闪存",
+      "UEFI 闪存",
+      "按框图的 SPI ROM 表示，字版和位置未通过拆解确认。"
+    ],
+    [
+      "CHA_FAN1 · 4 针",
+      "CHA_FAN1 · 4 针",
+      "机箱风扇座位于左下侧，额定上限 3 A、36 W。"
+    ],
+    [
+      "T_SENSOR1",
+      "T_SENSOR1",
+      "两针热敏电阻测温线接口。"
+    ],
+    [
+      "SPEAKER1",
+      "SPEAKER1",
+      "机箱蜂鸣器排针，靠近前置音频座。"
+    ],
+    [
+      "Killer E3100G",
+      "Killer E3100G",
+      "网卡控制器通过芯片组 PCIe 3.0 ×1 连接，背面位置和字版为推定。"
+    ],
+    [
+      "背面控制芯片",
+      "背面控制芯片",
+      "依照背面器件密度估计，不标注未确认的料号。"
+    ],
+    [
+      "可寻址灯光控制电路",
+      "可寻址灯光控制电路",
+      "按两路 5 V 排针附近的控制区拟合，封装型号未确认。"
+    ],
+    [
+      "CLRCMOS1",
+      "CLRCMOS1",
+      "按手册断电后使用这对跳线针清除固件设置。"
+    ],
+    [
+      "智能功率级 1",
+      "智能功率级 1",
+      "第 1 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 2",
+      "智能功率级 2",
+      "第 2 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 3",
+      "智能功率级 3",
+      "第 3 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 4",
+      "智能功率级 4",
+      "第 4 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 5",
+      "智能功率级 5",
+      "第 5 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 6",
+      "智能功率级 6",
+      "第 6 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 7",
+      "智能功率级 7",
+      "第 7 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 8",
+      "智能功率级 8",
+      "第 8 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 9",
+      "智能功率级 9",
+      "第 9 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 10",
+      "智能功率级 10",
+      "第 10 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 11",
+      "智能功率级 11",
+      "第 11 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "智能功率级 12",
+      "智能功率级 12",
+      "第 12 个供电位置，按卸甲图中的电感和功率封装阵列配准。编号仅用于定位，未推断具体电气相序。"
+    ],
+    [
+      "PCIE1 · PCIe 5.0 ×16",
+      "PCIE1 · PCIe 5.0 ×16",
+      "CPU 直连的唯一扩展槽，金属包边、闭尾。Ryzen 9000 和 7000 最高 Gen5 ×16，Phoenix 1 为 Gen4 ×8，Phoenix 2 为 Gen4 ×4。"
+    ],
+    [
+      "PCIE1 尾锁",
+      "PCIE1 尾锁",
+      "位于金属槽尾右侧，取卡前先解开卡扣。"
+    ],
+    [
+      "Killer 2.5G LAN",
+      "Killer 2.5G LAN",
+      "RJ45 网口，Killer E3100G，速率可协商至 2.5 Gb/s。"
+    ],
+    [
+      "USB32_TC1 · 后置 USB-C",
+      "USB32_TC1 · 后置 USB-C",
+      "USB 3.2 Gen 2，支持 DP 1.4a 替代模式。手册列出部分处理器最高 40 Gb/s，实际以 CPU 和固件为准。"
+    ],
+    [
+      "HDMI 2.1",
+      "HDMI 2.1",
+      "处理器集显输出，最高 4K 120 Hz。需处理器支持集成显示。"
+    ],
+    [
+      "USB32_23 · Lightning Gaming",
+      "USB32_23 · Lightning Gaming",
+      "两枚橙色 10 Gb/s USB-A，由处理器提供，其中一口用于 BIOS Flashback。"
+    ],
+    [
+      "USB_1 至 USB_4",
+      "USB_1 至 USB_4",
+      "四口黑色 USB 2.0 叠座，连接芯片组。"
+    ],
+    [
+      "后置麦克风输入",
+      "后置麦克风输入",
+      "镀金 3.5 mm 模拟麦克风输入。"
+    ],
+    [
+      "后置线路输出",
+      "后置线路输出",
+      "镀金 3.5 mm 模拟音频输出，支持阻抗检测。"
+    ],
+    [
+      "BIOS Flashback",
+      "BIOS Flashback",
+      "后置固件刷写键，配合手册指定的 USB 口使用。"
+    ],
+    [
+      "M2_WIFI_1 · 竖插 Key E",
+      "M2_WIFI_1 · 竖插 Key E",
+      "一条 2230 接口供预装 Wi-Fi 模块，与两条 NVMe 硬盘座分开。"
+    ],
+    [
+      "Wi-Fi 6E · 蓝牙 5.2",
+      "Wi-Fi 6E · 蓝牙 5.2",
+      "预装 2230 竖直模块，支持双路天线。实际频段取决于当地法规和系统。"
+    ],
+    [
+      "无线射频芯片",
+      "无线射频芯片",
+      "屏蔽盖内主控与射频区域示意，未确认批次和丝印。"
+    ],
+    [
+      "无线卡内屏蔽盖",
+      "无线卡内屏蔽盖",
+      "无线卡内屏蔽盖按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "双天线接口",
+      "双天线接口",
+      "双路螺纹射频接头，外接 2T2R 天线。"
+    ],
+    [
+      "双路射频线",
+      "双路射频线",
+      "双路射频线按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "无线模块屏蔽罩",
+      "无线模块屏蔽罩",
+      "金属外罩包覆竖插无线模块与同轴线，天线从后窗引出。"
+    ],
+    [
+      "RTC 电池",
+      "RTC 电池",
+      "后窗旁的包膜纽扣电池，位置按同版拆解图的线束推定。"
+    ],
+    [
+      "电池插头",
+      "电池插头",
+      "两针线束接回 RTC 供电电路。"
+    ],
+    [
+      "机箱与散热器安装孔",
+      "机箱与散热器安装孔",
+      "四个机箱定位孔和四个 AM5 螺柱孔双面贯通。CPU 散热器孔距 54 × 90 mm。"
+    ],
+    [
+      "B850I Lightning WiFi · 170 × 170 mm",
+      "B850I Lightning WiFi · 170 × 170 mm",
+      "华擎 Phantom Gaming 系列 Mini-ITX 主板，8 层深色阻焊，AM5 插座和双通道 DDR5。基材厚度按 1.6 mm 配准。"
+    ],
+    [
+      "供电散热器",
+      "供电散热器",
+      "上层弧形型材靠后窗，较低台阶伸向电感。按同版斜视照片估算高度。"
+    ],
+    [
+      "Phantom Gaming 饰罩",
+      "Phantom Gaming 饰罩",
+      "紫蓝渐变的 PG 覆膜随铝制护罩整体取下，表面采用静态反光。"
+    ],
+    [
+      "Blazing M.2 可拆上盖",
+      "Blazing M.2 可拆上盖",
+      "取下上盖即可在 M2_1 安装 2280 固态硬盘，底部芯片组散热件保留。"
+    ],
+    [
+      "B850 散热底板",
+      "B850 散热底板",
+      "位于正面硬盘下方，保留固定孔位及上缘齿片。卸甲照片确认独立于硬盘顶盖。"
+    ],
+    [
+      "板面型号与接口丝印",
+      "板面型号与接口丝印",
+      "依照原厂正面图重排板号和主要接口名称。"
+    ],
+    [
+      "一体式后置 I/O 挡板",
+      "一体式后置 I/O 挡板",
+      "垂直后窗按原版逐口开孔，保留网口、四组 USB、显示、音频、刷写按键和天线座。"
+    ],
+    [
+      "USB32_1 · 5 Gb/s",
+      "USB32_1 · 5 Gb/s",
+      "网口下方蓝色 USB-A 接口，来自 B850。"
+    ],
+    [
+      "光纤 S/PDIF",
+      "光纤 S/PDIF",
+      "方形光纤数码音频输出。"
+    ],
+    [
+      "正面贴片阻容",
+      "正面贴片阻容",
+      "正面贴片阻容按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "背面贴片阻容",
+      "背面贴片阻容",
+      "背面贴片阻容按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "背面铜箔纹理",
+      "背面铜箔纹理",
+      "背面铜箔纹理按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "辅助电源与滤波组",
+      "辅助电源与滤波组",
+      "辅助电源与滤波组按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "散热片固定螺钉",
+      "散热片固定螺钉",
+      "散热片固定螺钉按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "M2_1 导热垫",
+      "M2_1 导热垫",
+      "M2_1 导热垫按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "M2_1 装甲支柱",
+      "M2_1 装甲支柱",
+      "左侧螺柱支撑装甲，拆盘时保留柱体。"
+    ],
+    [
+      "末端功率级导热垫",
+      "末端功率级导热垫",
+      "末端功率级导热垫按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "LR15 / LR45 合金电感",
+      "LR15 / LR45 合金电感",
+      "同版拆解可见沿左侧竖排十一组、顶部一组。官方电气分配为 10+1+1 相，通道位置未公开。"
+    ],
+    [
+      "输出端去耦电容",
+      "输出端去耦电容",
+      "输出端去耦电容按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "输入滤波电容",
+      "输入滤波电容",
+      "输入滤波电容按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "测量焊盘",
+      "测量焊盘",
+      "测量焊盘按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "时钟器件",
+      "时钟器件",
+      "时钟器件按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "辅助稳压器",
+      "辅助稳压器",
+      "按同版卸甲实拍的小型供电器件示意，内部分配未公开。"
+    ],
+    [
+      "RTC 电池线束",
+      "RTC 电池线束",
+      "红黑双线沿无线模块旁接回主板，线长和弯曲形状据实拍拟合。"
+    ],
+    [
+      "音频区分隔线",
+      "音频区分隔线",
+      "音频区分隔线按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ],
+    [
+      "背面小封装",
+      "背面小封装",
+      "同版背面 M.2 邻近器件，封装和丝印未确认。"
+    ],
+    [
+      "背面焊点",
+      "背面焊点",
+      "背面焊点按同版照片、装配接触面及邻近器件拟合。遮挡部分、内部连接和物料批次未公开。"
+    ]
+  ],
+  "note": "华擎 B850I Lightning WiFi 黑色 Mini-ITX，按原厂手册、带盖与无盖照片和同版卸甲图重建。正面 PCIE1，正背面各一条 2280，PG 为反光覆膜。PCB 厚度、遮挡结构、控制器位置、背面小元件、内部接线及印字为估算。通道显示为逻辑连接，未取得内层布线和厂内料表。",
+  "evidence": [
+    [
+      "ASRock B850I Lightning WiFi · 用户手册",
+      "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf",
+      "第 2 至 11 页核实通道、接线和背面方向，27 页为单条 B1 优先，50 与 54 页为硬盘安装。"
+    ],
+    [
+      "ASRock · 处理器支持",
+      "https://www.asrock.com/mb/AMD/B850I%20Lightning%20WiFi/#CPU",
+      "分型号固件版本以厂商实时表格为准。"
+    ],
+    [
+      "第一槽中心线相对于孔 C 的几何换算",
+      "https://electronics.stackexchange.com/questions/732581/where-to-place-the-pcie-slot-on-a-mini-itx-board",
+      "0.062 英寸向上偏移，中心 Y 按 162.26 mm 配准。"
+    ],
+    [
+      "ASRock 原厂 · 包装和主板",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L1).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "ASRock 原厂 · 正面带盖",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L2).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "ASRock 原厂 · 正面针床",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L3).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "ASRock 原厂 · 左侧接口",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L4).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "ASRock 原厂 · 三分之四视角",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L5).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "ASRock 原厂 · 后窗正视",
+      "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L6).png",
+      "接口定位、覆膜和装甲轮廓。"
+    ],
+    [
+      "Tech4Gamers · 卸甲与 PCB 实拍",
+      "https://tech4gamers.com/asrock-phantom-gaming-b850i-lighting-wifi-review/",
+      "照片核对 11 + 1 电感的物理位置、M2_1 底板、前置排针以及背面 M2_2。"
+    ],
+    [
+      "Tom’s Hardware · 实测与连接器说明",
+      "https://www.tomshardware.com/pc-components/motherboards/asrock-b850i-lightning-wifi-review",
+      "实物和定位参考。具体端口速率以型号手册为准。"
+    ],
+    [
+      "ASRock · 品牌图形来源",
+      "https://commons.wikimedia.org/wiki/File:ASRock_Logo.svg",
+      "来自华擎手册字标的矢量副本，仅用于本型号识别。"
+    ],
+    [
+      "贴片电容 0603 / 1608 · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "Copyright (C) 2017, kicad StepUp · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ],
+    [
+      "贴片电容 0402 / 1005 · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "Copyright (C) 2017, kicad StepUp · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ],
+    [
+      "贴片电容 0201 / 0603 · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Capacitor_SMD.3dshapes/C_0201_0603Metric.step",
+      "Copyright (C) 2017, kicad StepUp · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ],
+    [
+      "1 × 4 直排针 · 2.54 mm · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step",
+      "Copyright (C) 2017, kicad StepUp · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ],
+    [
+      "1 × 2 直排针 · 2.54 mm · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "Copyright (C) 2017, kicad StepUp · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ],
+    [
+      "SOIC-8 3.9x4.9mm P1.27mm · KiCad",
+      "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/4a6e8abdfbf6755da658a166776997053f93cb63/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "Copyright (C) 2025, KiCAD · CC-BY-SA-4.0+KiCad · 4a6e8abdfbf6755da658a166776997053f93cb63"
+    ]
+  ],
+  "keywords": [
+    "B850I Lightning WiFi"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "optics": {
+    "id": "asrock-b850i-lightning-wifi",
+    "rev": "1.0.0",
+    "dies": [
+      {
+        "id": "inspect-lan",
+        "area": "LAN",
+        "name": "Killer E3100G",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 49
+      },
+      {
+        "id": "inspect-codec",
+        "area": "CODEC",
+        "name": "Realtek ALC1220",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 35
+      },
+      {
+        "id": "inspect-sio",
+        "area": "SIO",
+        "name": "NCT6686D",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 33
+      },
+      {
+        "id": "inspect-pch",
+        "area": "PCH",
+        "name": "AMD B850",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 37
+      },
+      {
+        "id": "inspect-am5",
+        "area": "AM5",
+        "name": "AM5 · LGA1718",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 9
+      },
+      {
+        "id": "inspect-power",
+        "area": "SPS_4",
+        "name": "供电链路",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 56
+      },
+      {
+        "id": "inspect-radio",
+        "area": "WIFI",
+        "name": "无线模块",
+        "die": "封装和装配位置",
+        "relationship": "same-device",
+        "kind": "package",
+        "architecture": false,
+        "part": 76
+      }
+    ]
+  },
+  "boardFit": {
+    "width": 170,
+    "height": 170,
+    "thickness": 1.6,
+    "holes": [
+      [
+        33.02,
+        -6.35
+      ],
+      [
+        165.1,
+        -6.35
+      ],
+      [
+        10.16,
+        -163.83
+      ],
+      [
+        165.1,
+        -163.83
+      ]
+    ],
+    "io": {
+      "id": "IO_PLATE",
+      "min": [
+        -2.205,
+        -154.465,
+        -3.12
+      ],
+      "max": [
+        1.04,
+        4.865,
+        42.32
+      ]
+    },
+    "cpu": {
+      "id": "AM5",
+      "min": [
+        60.5,
+        -96.4045,
+        0.04
+      ],
+      "max": [
+        111.5,
+        -44.7955,
+        4.81
+      ]
+    },
+    "peg": {
+      "id": "PCIEX16",
+      "min": [
+        42.41,
+        -166.494,
+        -3.048
+      ],
+      "max": [
+        131.81,
+        -158.026,
+        11.284
+      ]
+    },
+    "outliers": [
+      {
+        "id": "AM5_SCREWS_TOP",
+        "min": [
+          55.2969,
+          -29.3031,
+          -4.5
+        ],
+        "max": [
+          116.7031,
+          -21.897,
+          10.04
+        ]
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM",
+        "min": [
+          55.2969,
+          -119.303,
+          -4.5
+        ],
+        "max": [
+          116.7031,
+          -111.8969,
+          10.04
+        ]
+      },
+      {
+        "id": "CPU_BACK",
+        "min": [
+          53.74,
+          -122.9,
+          -5.528
+        ],
+        "max": [
+          118.26,
+          -18.3,
+          2.357
+        ]
+      },
+      {
+        "id": "M2_B",
+        "min": [
+          46.13,
+          -156.8,
+          -7.11
+        ],
+        "max": [
+          54.27,
+          -134.2,
+          -1.625
+        ]
+      },
+      {
+        "id": "M2_HOLD_2",
+        "min": [
+          128.1655,
+          -148.4537,
+          -6.619
+        ],
+        "max": [
+          134.1055,
+          -142.5463,
+          -1.64
+        ]
+      },
+      {
+        "id": "BACK_IC",
+        "min": [
+          32.49,
+          -95.845,
+          -3.619
+        ],
+        "max": [
+          40.31,
+          -87.155,
+          -1.613
+        ]
+      },
+      {
+        "id": "RF_HOOD",
+        "min": [
+          -0.372,
+          -140.606,
+          0.235
+        ],
+        "max": [
+          26.3415,
+          -128.194,
+          35.343
+        ]
+      },
+      {
+        "id": "VRM_COVER",
+        "min": [
+          -4.2,
+          -146.6,
+          31.6
+        ],
+        "max": [
+          23.59,
+          1.9,
+          42.515
+        ]
+      },
+      {
+        "id": "IO_PLATE",
+        "min": [
+          -2.205,
+          -154.465,
+          -3.12
+        ],
+        "max": [
+          1.04,
+          4.865,
+          42.32
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "id": "asrock-b850i-lightning-wifi",
+    "engine": "glb",
+    "references": [
+      [
+        "华擎 · 产品规格",
+        "https://www.asrock.com/mb/AMD/B850I%20Lightning%20WiFi/"
+      ],
+      [
+        "华擎 · CPU 支持表",
+        "https://www.asrock.com/mb/AMD/B850I%20Lightning%20WiFi/#CPU"
+      ],
+      [
+        "Tech4Gamers · 同版拆解和供电实拍",
+        "https://tech4gamers.com/asrock-phantom-gaming-b850i-lighting-wifi-review/"
+      ],
+      [
+        "Tom’s Hardware · 实物测试",
+        "https://www.tomshardware.com/pc-components/motherboards/asrock-b850i-lightning-wifi-review"
+      ],
+      [
+        "华擎手册 · 处理器与扩展槽",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=6"
+      ],
+      [
+        "华擎手册 · 显示和网络",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=7"
+      ],
+      [
+        "华擎手册 · USB 与双面 NVMe",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=8"
+      ],
+      [
+        "华擎手册 · 风扇额定值",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=9"
+      ],
+      [
+        "华擎手册 · 主板正面",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=10"
+      ],
+      [
+        "华擎手册 · 背面盘位",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=11"
+      ],
+      [
+        "华擎手册 · 后置 I/O",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=13"
+      ],
+      [
+        "华擎手册 · 处理器与芯片组框图",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=15"
+      ],
+      [
+        "华擎手册 · 内存安装",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=31"
+      ],
+      [
+        "华擎手册 · 显卡安装",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=37"
+      ],
+      [
+        "华擎手册 · 板载接口",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=43"
+      ],
+      [
+        "华擎手册 · 正面硬盘",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=54"
+      ],
+      [
+        "华擎手册 · 背面硬盘",
+        "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=58"
+      ]
+    ],
+    "evidence": [
+      [
+        "华擎 · 原厂产品图 1",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L1).png"
+      ],
+      [
+        "华擎 · 原厂产品图 2",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L2).png"
+      ],
+      [
+        "华擎 · 原厂产品图 3",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L3).png"
+      ],
+      [
+        "华擎 · 原厂产品图 4",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L4).png"
+      ],
+      [
+        "华擎 · 原厂产品图 5",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L5).png"
+      ],
+      [
+        "华擎 · 原厂产品图 6",
+        "https://www.asrock.com/mb/photo/B850I%20Lightning%20WiFi(L6).png"
+      ]
+    ],
+    "targets": {
+      "cpu": "AM5",
+      "pch": "PCH",
+      "ram": "DDR5",
+      "peg": "PCIEX16",
+      "pcie": "PCIE",
+      "m2all": "M2",
+      "m1": "M2_A",
+      "m2": "M2_B",
+      "sata": "SATA",
+      "sata0": "SATA1",
+      "sata1": "SATA2",
+      "wifi": "WIFI",
+      "wifiSlot": "E_KEY",
+      "antenna": "ANTENNA",
+      "bt": "WIFI",
+      "audio": "CODEC",
+      "sio": "SIO",
+      "io": "IO_PLATE",
+      "ioBack": "IO_BACK",
+      "back": "CPU_BACK",
+      "mounts": "MOUNTS",
+      "headers": "HEADERS",
+      "usb": "USB",
+      "frontC": "F_TYPE_E",
+      "rearC": "USB_C_REAR",
+      "display": "HDMI",
+      "lan": "LAN",
+      "blue": "USB31",
+      "rj": "RJ45",
+      "a": "DDR5_A1",
+      "b": "DDR5_B1",
+      "hdmi": "HDMI",
+      "cDisplay": "USB_C_REAR",
+      "orange": "USB10_A",
+      "frontA": "F_USB3",
+      "usbRear": "USB2_REAR",
+      "usbFront": "F_USB1",
+      "mic": "JACK_LINE_IN",
+      "jack": "JACK_LINE_OUT",
+      "spdif": "SPDIF",
+      "jackFront": "F_AUDIO",
+      "rom": "M_BIOS"
+    },
+    "parts": [
+      {
+        "id": "M2"
+      },
+      {
+        "id": "DDR5"
+      },
+      {
+        "id": "SATA"
+      },
+      {
+        "id": "PCIE"
+      },
+      {
+        "id": "IO_BACK"
+      },
+      {
+        "id": "MOUNTS"
+      },
+      {
+        "id": "HEADERS"
+      },
+      {
+        "id": "USB"
+      },
+      {
+        "id": "VRM"
+      },
+      {
+        "id": "AM5"
+      },
+      {
+        "id": "ILM"
+      },
+      {
+        "id": "CAP"
+      },
+      {
+        "id": "AM5_CLIP_TOP"
+      },
+      {
+        "id": "AM5_SCREWS_TOP"
+      },
+      {
+        "id": "AM5_CLIP_BOTTOM"
+      },
+      {
+        "id": "AM5_SCREWS_BOTTOM"
+      },
+      {
+        "id": "CPU_BACK"
+      },
+      {
+        "id": "CPU_WINDOW"
+      },
+      {
+        "id": "DDR5_A1"
+      },
+      {
+        "id": "DDR5_B1"
+      },
+      {
+        "id": "EPS"
+      },
+      {
+        "id": "ATX"
+      },
+      {
+        "id": "CPU_FAN"
+      },
+      {
+        "id": "PUMP"
+      },
+      {
+        "id": "ARGB"
+      },
+      {
+        "id": "ARGB_2"
+      },
+      {
+        "id": "F_PANEL"
+      },
+      {
+        "id": "F_AUDIO"
+      },
+      {
+        "id": "F_USB1"
+      },
+      {
+        "id": "F_TYPE_E"
+      },
+      {
+        "id": "F_USB3"
+      },
+      {
+        "id": "SATA2"
+      },
+      {
+        "id": "SATA1"
+      },
+      {
+        "id": "SIO"
+      },
+      {
+        "id": "UART1"
+      },
+      {
+        "id": "CODEC"
+      },
+      {
+        "id": "AUDIO_CAP"
+      },
+      {
+        "id": "PCH"
+      },
+      {
+        "id": "PCH_PAD"
+      },
+      {
+        "id": "M2_A"
+      },
+      {
+        "id": "M2_HOLD_1"
+      },
+      {
+        "id": "M2_B"
+      },
+      {
+        "id": "M2_HOLD_2"
+      },
+      {
+        "id": "VRM_PAD"
+      },
+      {
+        "id": "PWM"
+      },
+      {
+        "id": "M_BIOS"
+      },
+      {
+        "id": "SYS_FAN1"
+      },
+      {
+        "id": "T_SENSOR1"
+      },
+      {
+        "id": "SPEAKER1"
+      },
+      {
+        "id": "LAN"
+      },
+      {
+        "id": "BACK_IC"
+      },
+      {
+        "id": "LED_CTRL"
+      },
+      {
+        "id": "CLR_CMOS"
+      },
+      {
+        "id": "SPS_1"
+      },
+      {
+        "id": "SPS_2"
+      },
+      {
+        "id": "SPS_3"
+      },
+      {
+        "id": "SPS_4"
+      },
+      {
+        "id": "SPS_5"
+      },
+      {
+        "id": "SPS_6"
+      },
+      {
+        "id": "SPS_7"
+      },
+      {
+        "id": "SPS_8"
+      },
+      {
+        "id": "SPS_9"
+      },
+      {
+        "id": "SPS_10"
+      },
+      {
+        "id": "SPS_11"
+      },
+      {
+        "id": "SPS_12"
+      },
+      {
+        "id": "PCIEX16"
+      },
+      {
+        "id": "PEG_LOCK"
+      },
+      {
+        "id": "RJ45"
+      },
+      {
+        "id": "USB_C_REAR"
+      },
+      {
+        "id": "HDMI"
+      },
+      {
+        "id": "USB10_A"
+      },
+      {
+        "id": "USB2_REAR"
+      },
+      {
+        "id": "JACK_LINE_IN"
+      },
+      {
+        "id": "JACK_LINE_OUT"
+      },
+      {
+        "id": "BIOS_FLASH"
+      },
+      {
+        "id": "E_KEY"
+      },
+      {
+        "id": "WIFI"
+      },
+      {
+        "id": "WIFI_IC"
+      },
+      {
+        "id": "WIFI_SHIELD"
+      },
+      {
+        "id": "ANTENNA"
+      },
+      {
+        "id": "WIFI_RF"
+      },
+      {
+        "id": "RF_HOOD"
+      },
+      {
+        "id": "BAT"
+      },
+      {
+        "id": "BATTERY"
+      },
+      {
+        "id": "EYELETS"
+      },
+      {
+        "id": "PCB"
+      },
+      {
+        "id": "VRM_SINK"
+      },
+      {
+        "id": "VRM_COVER"
+      },
+      {
+        "id": "M2_SINK"
+      },
+      {
+        "id": "PCH_SINK"
+      },
+      {
+        "id": "SILK"
+      },
+      {
+        "id": "IO_PLATE"
+      },
+      {
+        "id": "USB31"
+      },
+      {
+        "id": "SPDIF"
+      },
+      {
+        "id": "FRONT_RC"
+      },
+      {
+        "id": "BACK_RC"
+      },
+      {
+        "id": "TRACES"
+      },
+      {
+        "id": "POWER"
+      },
+      {
+        "id": "BACK_MOUNT"
+      },
+      {
+        "id": "M2_PAD"
+      },
+      {
+        "id": "M2_BASE"
+      },
+      {
+        "id": "VRM_UPPER_PAD"
+      },
+      {
+        "id": "VRM_CHOKE"
+      },
+      {
+        "id": "VRM_OUT"
+      },
+      {
+        "id": "VRM_IN"
+      },
+      {
+        "id": "TEST"
+      },
+      {
+        "id": "OSC"
+      },
+      {
+        "id": "AUX_PWM"
+      },
+      {
+        "id": "RTC_LEAD"
+      },
+      {
+        "id": "ISOLATION"
+      },
+      {
+        "id": "BACK_IC_AUX"
+      },
+      {
+        "id": "BGA_PADS"
+      }
+    ]
+  },
+  "brandMark": {
+    "src": "pkg:/vendor.webp",
+    "cn": "华擎",
+    "width": 98
+  }
+}

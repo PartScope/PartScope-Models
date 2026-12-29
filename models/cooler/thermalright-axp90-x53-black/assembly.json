@@ -1,0 +1,1831 @@
+{
+  "name": "AXP90-X53 BLACK",
+  "info": {
+    "size": [
+      94.5,
+      95,
+      53
+    ],
+    "sockets": [
+      "AM5",
+      "AM4",
+      "LGA1700",
+      "LGA1851",
+      "LGA1156",
+      "LGA1155",
+      "LGA1151",
+      "LGA1150",
+      "LGA1200"
+    ],
+    "contact": [
+      3.58703,
+      3.16003,
+      -18.291
+    ],
+    "offset": [
+      0,
+      0,
+      26.5
+    ],
+    "fanCenter": [
+      0,
+      0,
+      45.5
+    ],
+    "fanParts": [
+      "fan-frame",
+      "fan-shoes",
+      "fan-pads",
+      "fan-blades",
+      "fan-hub",
+      "fan-disc",
+      "fan-struts",
+      "fan-rating",
+      "fan-leads",
+      "fan-wire",
+      "fan-plug",
+      "fan-shell",
+      "fan-magnet",
+      "fan-shaft",
+      "fan-bearing",
+      "fan-stator",
+      "fan-copper",
+      "fan-pcb",
+      "fan-driver",
+      "fan-sensor",
+      "fan-smd"
+    ],
+    "clipParts": [
+      "wire-south",
+      "wire-north"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-blades",
+          "fan-hub",
+          "fan-disc",
+          "fan-shell",
+          "fan-magnet",
+          "fan-shaft"
+        ],
+        "center": [
+          3.58703,
+          3.16003,
+          27.209
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": -1,
+        "rpm": 2700
+      }
+    ],
+    "fitHidden": [
+      "fan-wire",
+      "fan-plug"
+    ],
+    "mountKits": [
+      {
+        "sockets": [
+          "AM5",
+          "AM4"
+        ],
+        "ids": [
+          "amd-bars",
+          "amd-posts",
+          "amd-nuts",
+          "amd-washers"
+        ],
+        "retainClips": false,
+        "zones": [
+          "amd-bars"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1700",
+          "LGA1851"
+        ],
+        "ids": [
+          "intel-bars",
+          "intel-posts",
+          "intel-nuts",
+          "intel-washers",
+          "intel-back"
+        ],
+        "retainClips": false,
+        "zones": [
+          "intel-bars"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1156",
+          "LGA1155",
+          "LGA1151",
+          "LGA1150",
+          "LGA1200"
+        ],
+        "ids": [
+          "legacy-bars",
+          "legacy-posts",
+          "legacy-nuts",
+          "legacy-washers",
+          "legacy-back"
+        ],
+        "retainClips": false,
+        "zones": [
+          "legacy-bars"
+        ]
+      }
+    ],
+    "fixedParts": [
+      "amd-bars",
+      "amd-posts",
+      "amd-nuts",
+      "amd-washers",
+      "intel-bars",
+      "intel-posts",
+      "intel-nuts",
+      "intel-washers",
+      "intel-back",
+      "legacy-bars",
+      "legacy-posts",
+      "legacy-nuts",
+      "legacy-washers",
+      "legacy-back"
+    ],
+    "mountTurns": [
+      0,
+      2
+    ],
+    "orientationUrl": "https://download.thermalright.com/manuals/AXP90-X53BLACK.pdf",
+    "spec": "https://www.thermalright.com/product/axp90-x53-black/",
+    "manual": "https://download.thermalright.com/manuals/AXP90-X53BLACK.pdf",
+    "stockFan": {
+      "size": 92,
+      "pitch": 82.5,
+      "thickness": 15,
+      "padDepth": 0.672
+    },
+    "zones": [
+      {
+        "id": "end-left",
+        "label": "左端护片和卡口",
+        "role": "fins",
+        "min": [
+          -42.55,
+          -47.488,
+          5.16
+        ],
+        "max": [
+          -40.309,
+          47.488,
+          37.99
+        ]
+      },
+      {
+        "id": "fins-left",
+        "label": "左弯管区黑色铝鳍片",
+        "role": "fins",
+        "min": [
+          -40.95,
+          -47.488,
+          5.16
+        ],
+        "max": [
+          -17.909,
+          47.488,
+          37.99
+        ]
+      },
+      {
+        "id": "fins-core",
+        "label": "中央黑色铝鳍片组",
+        "role": "fins",
+        "min": [
+          -18.55,
+          -47.488,
+          5.16
+        ],
+        "max": [
+          20.491,
+          47.488,
+          37.99
+        ]
+      },
+      {
+        "id": "fins-right",
+        "label": "右弯管区黑色铝鳍片",
+        "role": "fins",
+        "min": [
+          19.85,
+          -47.488,
+          5.16
+        ],
+        "max": [
+          42.891,
+          47.488,
+          37.99
+        ]
+      },
+      {
+        "id": "end-right",
+        "label": "右端护片和卡口",
+        "role": "fins",
+        "min": [
+          42.25,
+          -47.48,
+          5.16
+        ],
+        "max": [
+          42.55,
+          47.48,
+          37.99
+        ]
+      },
+      {
+        "id": "top-fan",
+        "label": "TL-9015B 上置扇",
+        "role": "fan",
+        "min": [
+          -46,
+          -46,
+          38
+        ],
+        "max": [
+          46,
+          46,
+          53
+        ]
+      },
+      {
+        "id": "base",
+        "label": "C1100 镀镍铜底",
+        "min": [
+          -18,
+          -27.5,
+          0
+        ],
+        "max": [
+          18,
+          27.5,
+          2.02
+        ]
+      },
+      {
+        "id": "channels",
+        "label": "压接管槽",
+        "min": [
+          -18,
+          -27.52,
+          2.02
+        ],
+        "max": [
+          18,
+          27.52,
+          5.17
+        ]
+      },
+      {
+        "id": "amd-bars",
+        "label": "AM5 / AM4 扣条",
+        "min": [
+          -30.26,
+          -48.33,
+          2.835
+        ],
+        "max": [
+          30.26,
+          48.33,
+          4.689
+        ]
+      },
+      {
+        "id": "intel-bars",
+        "label": "LGA 1700 / 1851 扣条",
+        "min": [
+          -42.32,
+          -42.66,
+          2.835
+        ],
+        "max": [
+          42.32,
+          42.66,
+          4.689
+        ]
+      },
+      {
+        "id": "legacy-bars",
+        "label": "LGA 115x / 1200 扣条",
+        "min": [
+          -40.82,
+          -41.16,
+          2.835
+        ],
+        "max": [
+          40.82,
+          41.16,
+          4.689
+        ]
+      },
+      {
+        "id": "wire-south-1-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -41.66,
+          -41.66,
+          48.79
+        ],
+        "max": [
+          -40.84,
+          -40.84,
+          51.3025
+        ]
+      },
+      {
+        "id": "wire-south-1-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -41.66,
+          -41.66,
+          50.4825
+        ],
+        "max": [
+          -40.84,
+          -40.84,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-2-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -46.654,
+          -41.66,
+          52.175
+        ],
+        "max": [
+          -40.84,
+          -40.84,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-3-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -41.66,
+          51.93
+        ],
+        "max": [
+          -45.834,
+          -39.7,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-4-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -40.52,
+          49.62
+        ],
+        "max": [
+          -46.31,
+          -35.61,
+          52.75
+        ]
+      },
+      {
+        "id": "wire-south-4-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -36.43,
+          47.31
+        ],
+        "max": [
+          -46.31,
+          -31.52,
+          50.44
+        ]
+      },
+      {
+        "id": "wire-south-5-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -34.74333,
+          44.93167
+        ],
+        "max": [
+          -46.31,
+          -31.52,
+          48.13
+        ]
+      },
+      {
+        "id": "wire-south-5-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -37.14667,
+          42.55333
+        ],
+        "max": [
+          -46.31,
+          -33.92333,
+          45.75167
+        ]
+      },
+      {
+        "id": "wire-south-5-2",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -39.55,
+          40.175
+        ],
+        "max": [
+          -46.31,
+          -36.32667,
+          43.37333
+        ]
+      },
+      {
+        "id": "wire-south-5-3",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -41.95333,
+          37.79667
+        ],
+        "max": [
+          -46.31,
+          -38.73,
+          40.995
+        ]
+      },
+      {
+        "id": "wire-south-5-4",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -44.35667,
+          35.41833
+        ],
+        "max": [
+          -46.31,
+          -41.13333,
+          38.61667
+        ]
+      },
+      {
+        "id": "wire-south-5-5",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -46.76,
+          33.04
+        ],
+        "max": [
+          -46.31,
+          -43.53667,
+          36.23833
+        ]
+      },
+      {
+        "id": "wire-south-6-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          -47.87,
+          31.81
+        ],
+        "max": [
+          -44.8,
+          -45.94,
+          33.86
+        ]
+      },
+      {
+        "id": "wire-south-7-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -45.62,
+          -47.87,
+          31.74
+        ],
+        "max": [
+          -42.56,
+          -46.65,
+          32.63
+        ]
+      },
+      {
+        "id": "wire-south-8-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -43.38,
+          -47.47,
+          31.74
+        ],
+        "max": [
+          -41.53,
+          -46.27,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-south-9-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -42.35,
+          -47.09,
+          31.74
+        ],
+        "max": [
+          42.35,
+          -46.27,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-south-10-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          41.53,
+          -47.47,
+          31.74
+        ],
+        "max": [
+          43.38,
+          -46.27,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-south-11-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          42.56,
+          -47.87,
+          31.74
+        ],
+        "max": [
+          45.62,
+          -46.65,
+          32.63
+        ]
+      },
+      {
+        "id": "wire-south-12-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          44.8,
+          -47.87,
+          31.81
+        ],
+        "max": [
+          47.13,
+          -45.94,
+          33.86
+        ]
+      },
+      {
+        "id": "wire-south-13-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -46.76,
+          33.04
+        ],
+        "max": [
+          47.13,
+          -43.53667,
+          36.23833
+        ]
+      },
+      {
+        "id": "wire-south-13-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -44.35667,
+          35.41833
+        ],
+        "max": [
+          47.13,
+          -41.13333,
+          38.61667
+        ]
+      },
+      {
+        "id": "wire-south-13-2",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -41.95333,
+          37.79667
+        ],
+        "max": [
+          47.13,
+          -38.73,
+          40.995
+        ]
+      },
+      {
+        "id": "wire-south-13-3",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -39.55,
+          40.175
+        ],
+        "max": [
+          47.13,
+          -36.32667,
+          43.37333
+        ]
+      },
+      {
+        "id": "wire-south-13-4",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -37.14667,
+          42.55333
+        ],
+        "max": [
+          47.13,
+          -33.92333,
+          45.75167
+        ]
+      },
+      {
+        "id": "wire-south-13-5",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -34.74333,
+          44.93167
+        ],
+        "max": [
+          47.13,
+          -31.52,
+          48.13
+        ]
+      },
+      {
+        "id": "wire-south-14-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -36.43,
+          47.31
+        ],
+        "max": [
+          47.13,
+          -31.52,
+          50.44
+        ]
+      },
+      {
+        "id": "wire-south-14-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          -40.52,
+          49.62
+        ],
+        "max": [
+          47.13,
+          -35.61,
+          52.75
+        ]
+      },
+      {
+        "id": "wire-south-15-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          45.834,
+          -41.66,
+          51.93
+        ],
+        "max": [
+          47.13,
+          -39.7,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-16-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          -41.66,
+          52.175
+        ],
+        "max": [
+          46.654,
+          -40.84,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-17-0",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          -41.66,
+          50.4825
+        ],
+        "max": [
+          41.66,
+          -40.84,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-south-17-1",
+        "label": "下侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          -41.66,
+          48.79
+        ],
+        "max": [
+          41.66,
+          -40.84,
+          51.3025
+        ]
+      },
+      {
+        "id": "wire-north-1-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -41.66,
+          40.84,
+          48.79
+        ],
+        "max": [
+          -40.84,
+          41.66,
+          51.3025
+        ]
+      },
+      {
+        "id": "wire-north-1-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -41.66,
+          40.84,
+          50.4825
+        ],
+        "max": [
+          -40.84,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-2-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -46.654,
+          40.84,
+          52.175
+        ],
+        "max": [
+          -40.84,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-3-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          39.7,
+          51.93
+        ],
+        "max": [
+          -45.834,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-4-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          35.61,
+          49.62
+        ],
+        "max": [
+          -46.31,
+          40.52,
+          52.75
+        ]
+      },
+      {
+        "id": "wire-north-4-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          31.52,
+          47.31
+        ],
+        "max": [
+          -46.31,
+          36.43,
+          50.44
+        ]
+      },
+      {
+        "id": "wire-north-5-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          31.52,
+          44.93167
+        ],
+        "max": [
+          -46.31,
+          34.74333,
+          48.13
+        ]
+      },
+      {
+        "id": "wire-north-5-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          33.92333,
+          42.55333
+        ],
+        "max": [
+          -46.31,
+          37.14667,
+          45.75167
+        ]
+      },
+      {
+        "id": "wire-north-5-2",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          36.32667,
+          40.175
+        ],
+        "max": [
+          -46.31,
+          39.55,
+          43.37333
+        ]
+      },
+      {
+        "id": "wire-north-5-3",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          38.73,
+          37.79667
+        ],
+        "max": [
+          -46.31,
+          41.95333,
+          40.995
+        ]
+      },
+      {
+        "id": "wire-north-5-4",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          41.13333,
+          35.41833
+        ],
+        "max": [
+          -46.31,
+          44.35667,
+          38.61667
+        ]
+      },
+      {
+        "id": "wire-north-5-5",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          43.53667,
+          33.04
+        ],
+        "max": [
+          -46.31,
+          46.76,
+          36.23833
+        ]
+      },
+      {
+        "id": "wire-north-6-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -47.13,
+          45.94,
+          31.81
+        ],
+        "max": [
+          -44.8,
+          47.87,
+          33.86
+        ]
+      },
+      {
+        "id": "wire-north-7-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -45.62,
+          46.65,
+          31.74
+        ],
+        "max": [
+          -42.56,
+          47.87,
+          32.63
+        ]
+      },
+      {
+        "id": "wire-north-8-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -43.38,
+          46.27,
+          31.74
+        ],
+        "max": [
+          -41.53,
+          47.47,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-north-9-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          -42.35,
+          46.27,
+          31.74
+        ],
+        "max": [
+          42.35,
+          47.09,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-north-10-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          41.53,
+          46.27,
+          31.74
+        ],
+        "max": [
+          43.38,
+          47.47,
+          32.56
+        ]
+      },
+      {
+        "id": "wire-north-11-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          42.56,
+          46.65,
+          31.74
+        ],
+        "max": [
+          45.62,
+          47.87,
+          32.63
+        ]
+      },
+      {
+        "id": "wire-north-12-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          44.8,
+          45.94,
+          31.81
+        ],
+        "max": [
+          47.13,
+          47.87,
+          33.86
+        ]
+      },
+      {
+        "id": "wire-north-13-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          43.53667,
+          33.04
+        ],
+        "max": [
+          47.13,
+          46.76,
+          36.23833
+        ]
+      },
+      {
+        "id": "wire-north-13-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          41.13333,
+          35.41833
+        ],
+        "max": [
+          47.13,
+          44.35667,
+          38.61667
+        ]
+      },
+      {
+        "id": "wire-north-13-2",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          38.73,
+          37.79667
+        ],
+        "max": [
+          47.13,
+          41.95333,
+          40.995
+        ]
+      },
+      {
+        "id": "wire-north-13-3",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          36.32667,
+          40.175
+        ],
+        "max": [
+          47.13,
+          39.55,
+          43.37333
+        ]
+      },
+      {
+        "id": "wire-north-13-4",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          33.92333,
+          42.55333
+        ],
+        "max": [
+          47.13,
+          37.14667,
+          45.75167
+        ]
+      },
+      {
+        "id": "wire-north-13-5",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          31.52,
+          44.93167
+        ],
+        "max": [
+          47.13,
+          34.74333,
+          48.13
+        ]
+      },
+      {
+        "id": "wire-north-14-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          31.52,
+          47.31
+        ],
+        "max": [
+          47.13,
+          36.43,
+          50.44
+        ]
+      },
+      {
+        "id": "wire-north-14-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          46.31,
+          35.61,
+          49.62
+        ],
+        "max": [
+          47.13,
+          40.52,
+          52.75
+        ]
+      },
+      {
+        "id": "wire-north-15-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          45.834,
+          39.7,
+          51.93
+        ],
+        "max": [
+          47.13,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-16-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          40.84,
+          52.175
+        ],
+        "max": [
+          46.654,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-17-0",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          40.84,
+          50.4825
+        ],
+        "max": [
+          41.66,
+          41.66,
+          52.995
+        ]
+      },
+      {
+        "id": "wire-north-17-1",
+        "label": "上侧风扇钢丝扣",
+        "role": "clip",
+        "min": [
+          40.84,
+          40.84,
+          48.79
+        ],
+        "max": [
+          41.66,
+          41.66,
+          51.3025
+        ]
+      },
+      {
+        "id": "pipe-left-low-0",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左外回路",
+        "min": [
+          -44.71671,
+          6.465,
+          2.21
+        ],
+        "max": [
+          47.08,
+          18.41351,
+          8.45637
+        ]
+      },
+      {
+        "id": "pipe-left-low-1",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左外回路",
+        "min": [
+          -47.20568,
+          8.28455,
+          8.00121
+        ],
+        "max": [
+          44.24999,
+          25.79308,
+          14.22205
+        ]
+      },
+      {
+        "id": "pipe-left-low-2",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左外回路",
+        "min": [
+          -47.23741,
+          15.85246,
+          13.7841
+        ],
+        "max": [
+          45.36,
+          35.38938,
+          21.63704
+        ]
+      },
+      {
+        "id": "pipe-left-low-3",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左外回路",
+        "min": [
+          -44.73319,
+          25.30178,
+          21.18354
+        ],
+        "max": [
+          46.93999,
+          37.24,
+          27.42
+        ]
+      },
+      {
+        "id": "pipe-left-low-4",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左外回路",
+        "min": [
+          -30.29572,
+          34.24,
+          27.40263
+        ],
+        "max": [
+          44.87,
+          34.27848,
+          27.42
+        ]
+      },
+      {
+        "id": "pipe-left-high-0",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左内回路",
+        "min": [
+          -43.24996,
+          -6.62009,
+          2.21
+        ],
+        "max": [
+          47.08,
+          -0.155,
+          8.44352
+        ]
+      },
+      {
+        "id": "pipe-left-high-1",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左内回路",
+        "min": [
+          -46.60614,
+          -9.14915,
+          8.04925
+        ],
+        "max": [
+          44.24999,
+          -0.44642,
+          14.21137
+        ]
+      },
+      {
+        "id": "pipe-left-high-2",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左内回路",
+        "min": [
+          -47.24932,
+          -14.40044,
+          13.80213
+        ],
+        "max": [
+          -40.12306,
+          -2.41107,
+          21.63345
+        ]
+      },
+      {
+        "id": "pipe-left-high-3",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左内回路",
+        "min": [
+          -46.80833,
+          -18.7671,
+          21.186
+        ],
+        "max": [
+          -30.04298,
+          -6.93351,
+          27.85921
+        ]
+      },
+      {
+        "id": "pipe-left-high-4",
+        "role": "pipe",
+        "label": "Ø6 热管 · 左内回路",
+        "min": [
+          -43.77707,
+          -20.12,
+          27.40878
+        ],
+        "max": [
+          46.93999,
+          -11.60241,
+          33.86
+        ]
+      },
+      {
+        "id": "pipe-right-low-0",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右外回路",
+        "min": [
+          -47.08001,
+          -18.41351,
+          2.21
+        ],
+        "max": [
+          44.7167,
+          -6.465,
+          8.45637
+        ]
+      },
+      {
+        "id": "pipe-right-low-1",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右外回路",
+        "min": [
+          -44.25001,
+          -25.79308,
+          8.00121
+        ],
+        "max": [
+          47.20567,
+          -8.28455,
+          14.22205
+        ]
+      },
+      {
+        "id": "pipe-right-low-2",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右外回路",
+        "min": [
+          -45.36001,
+          -35.38938,
+          13.7841
+        ],
+        "max": [
+          47.2374,
+          -15.85246,
+          21.63704
+        ]
+      },
+      {
+        "id": "pipe-right-low-3",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右外回路",
+        "min": [
+          -46.94,
+          -37.24,
+          21.18354
+        ],
+        "max": [
+          44.73318,
+          -25.30178,
+          27.42
+        ]
+      },
+      {
+        "id": "pipe-right-low-4",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右外回路",
+        "min": [
+          -44.87001,
+          -34.27848,
+          27.40263
+        ],
+        "max": [
+          30.29571,
+          -34.24,
+          27.42
+        ]
+      },
+      {
+        "id": "pipe-right-high-0",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右内回路",
+        "min": [
+          -47.08001,
+          0.155,
+          2.21
+        ],
+        "max": [
+          43.24995,
+          6.62009,
+          8.44352
+        ]
+      },
+      {
+        "id": "pipe-right-high-1",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右内回路",
+        "min": [
+          -44.25001,
+          0.44642,
+          8.04925
+        ],
+        "max": [
+          46.60612,
+          9.14915,
+          14.21137
+        ]
+      },
+      {
+        "id": "pipe-right-high-2",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右内回路",
+        "min": [
+          40.12305,
+          2.41107,
+          13.80213
+        ],
+        "max": [
+          47.24931,
+          14.40044,
+          21.63345
+        ]
+      },
+      {
+        "id": "pipe-right-high-3",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右内回路",
+        "min": [
+          30.04297,
+          6.93351,
+          21.186
+        ],
+        "max": [
+          46.80831,
+          18.7671,
+          27.85921
+        ]
+      },
+      {
+        "id": "pipe-right-high-4",
+        "role": "pipe",
+        "label": "Ø6 热管 · 右内回路",
+        "min": [
+          -46.94,
+          11.60241,
+          27.40878
+        ],
+        "max": [
+          43.77706,
+          20.12,
+          33.86
+        ]
+      }
+    ],
+    "fanLeads": [
+      {
+        "id": "top",
+        "registeredFanSite": "top",
+        "label": "TL-9015B",
+        "owner": "fan-wire",
+        "fixed": "fan-leads",
+        "connector": "fan-plug",
+        "hideWhenRouted": [
+          "fan-wire",
+          "fan-plug"
+        ],
+        "origin": [
+          50.2,
+          -31.43,
+          42.31
+        ],
+        "exit": [
+          50.2,
+          -31.43,
+          42.31
+        ],
+        "glbOrigin": [
+          53.78703,
+          -28.26997,
+          24.019
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "exitAxis": [
+          1,
+          0,
+          0
+        ],
+        "exitGrade": "inferred",
+        "radius": 1.43,
+        "strandRadius": 0.431,
+        "wireLength": 165,
+        "length": 165,
+        "lead": 165,
+        "pins": 4,
+        "pitch": 2.54,
+        "volts": 12,
+        "amps": 0.18,
+        "watts": 2.16,
+        "ampBasis": "rated",
+        "ratedAmps": 0.18,
+        "control": "PWM",
+        "blades": 9,
+        "flow": [
+          0,
+          0,
+          -1
+        ],
+        "rgb": false,
+        "daisyChain": false,
+        "source": "https://www.thermalright.com/product/axp90-x53-black/",
+        "plug": {
+          "kind": "female",
+          "pitch": 2.54,
+          "pins": 4,
+          "size": [
+            10.8,
+            5.822,
+            12.7
+          ],
+          "opening": [
+            0,
+            0.36,
+            -6.35
+          ],
+          "wire": [
+            0,
+            0,
+            1
+          ],
+          "guide": [
+            0,
+            1,
+            0
+          ],
+          "pin1": [
+            3.81,
+            0.36,
+            -6.35
+          ],
+          "parkedCenter": [
+            -58.2,
+            -33.8,
+            38.97
+          ]
+        },
+        "note": "引线约 165 mm 为图鉴摆线长度估计，实物长度与启动电流未公开。"
+      }
+    ],
+    "note": "黑色铝鳍片版，接触面到风扇顶面 53 mm。图鉴默认 AM5，保留金属背板。180° 为对称孔位推演。请核对供电散热片和板背紧固件。图示短柱与 M2.5 螺母按同系列估算，须实测螺柱尾端和机箱中板余量。",
+    "fanSites": [
+      {
+        "id": "top",
+        "label": "TL-9015B 上置扇",
+        "at": [
+          0,
+          0,
+          38
+        ],
+        "into": [
+          0,
+          0,
+          1
+        ],
+        "flow": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "size": 92,
+        "pitch": 82.5,
+        "stockThickness": 15,
+        "maxThickness": 15,
+        "mount": "wire",
+        "fanParts": [
+          "fan-frame",
+          "fan-shoes",
+          "fan-pads",
+          "fan-blades",
+          "fan-hub",
+          "fan-disc",
+          "fan-struts",
+          "fan-rating",
+          "fan-leads",
+          "fan-wire",
+          "fan-plug",
+          "fan-shell",
+          "fan-magnet",
+          "fan-shaft",
+          "fan-bearing",
+          "fan-stator",
+          "fan-copper",
+          "fan-pcb",
+          "fan-driver",
+          "fan-sensor",
+          "fan-smd"
+        ],
+        "clipParts": [
+          "wire-south",
+          "wire-north"
+        ],
+        "holes": [
+          [
+            -41.25,
+            -41.25,
+            38
+          ],
+          [
+            -41.25,
+            41.25,
+            38
+          ],
+          [
+            41.25,
+            -41.25,
+            38
+          ],
+          [
+            41.25,
+            41.25,
+            38
+          ]
+        ],
+        "fanZones": [
+          "top-fan"
+        ],
+        "clipZones": [
+          "wire-south-1-0",
+          "wire-south-1-1",
+          "wire-south-2-0",
+          "wire-south-3-0",
+          "wire-south-4-0",
+          "wire-south-4-1",
+          "wire-south-5-0",
+          "wire-south-5-1",
+          "wire-south-5-2",
+          "wire-south-5-3",
+          "wire-south-5-4",
+          "wire-south-5-5",
+          "wire-south-6-0",
+          "wire-south-7-0",
+          "wire-south-8-0",
+          "wire-south-9-0",
+          "wire-south-10-0",
+          "wire-south-11-0",
+          "wire-south-12-0",
+          "wire-south-13-0",
+          "wire-south-13-1",
+          "wire-south-13-2",
+          "wire-south-13-3",
+          "wire-south-13-4",
+          "wire-south-13-5",
+          "wire-south-14-0",
+          "wire-south-14-1",
+          "wire-south-15-0",
+          "wire-south-16-0",
+          "wire-south-17-0",
+          "wire-south-17-1",
+          "wire-north-1-0",
+          "wire-north-1-1",
+          "wire-north-2-0",
+          "wire-north-3-0",
+          "wire-north-4-0",
+          "wire-north-4-1",
+          "wire-north-5-0",
+          "wire-north-5-1",
+          "wire-north-5-2",
+          "wire-north-5-3",
+          "wire-north-5-4",
+          "wire-north-5-5",
+          "wire-north-6-0",
+          "wire-north-7-0",
+          "wire-north-8-0",
+          "wire-north-9-0",
+          "wire-north-10-0",
+          "wire-north-11-0",
+          "wire-north-12-0",
+          "wire-north-13-0",
+          "wire-north-13-1",
+          "wire-north-13-2",
+          "wire-north-13-3",
+          "wire-north-13-4",
+          "wire-north-13-5",
+          "wire-north-14-0",
+          "wire-north-14-1",
+          "wire-north-15-0",
+          "wire-north-16-0",
+          "wire-north-17-0",
+          "wire-north-17-1"
+        ],
+        "note": "同尺寸和孔距的薄扇可试放。原钢丝扣须核对角垫开口、厚度和卡紧行程。",
+        "source": "https://www.thermalright.com/product/axp90-x53-black/",
+        "replaceable": true
+      }
+    ]
+  },
+  "example": {
+    "chassis": "eixa-v99",
+    "caseProfile": "bkb",
+    "board": "maxsun-b850bkb-wifi",
+    "cpu": "cpu",
+    "psu": "corsair-sf1000",
+    "psuMount": "sfx",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "gpu": "zephyr-rtx-4070-itx",
+    "cooler": "thermalright-axp90-x53-black",
+    "coolerTurn": 0,
+    "omitCard": true
+  }
+}

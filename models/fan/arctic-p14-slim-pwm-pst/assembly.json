@@ -1,0 +1,170 @@
+{
+  "name": "P14 Slim PWM PST",
+  "info": {
+    "diameter": 140,
+    "frameWidth": 140,
+    "thickness": 16,
+    "nominal": 16,
+    "padDepth": 0,
+    "pitch": 125,
+    "mountingHoleDiameter": 4.3,
+    "caseFastenerDiameter": 3,
+    "caseFastenerGrade": "inferred",
+    "caseFastenerNote": "原厂孔距 125 × 125 mm，孔径 4.3 mm，坐标沿 GLB 世界轴，单位 mm。减去 center 得到相对转轴孔位。124.5 mm 方孔支架每孔偏心约 0.354 mm。建议另购 M3 对穿螺栓和适配螺母，需核实钉头、夹长和支架空间。此方案待核实，随附螺钉不按 M3 处理。",
+    "mountSource": "https://support.arctic.de/products/p14slimpwmpst/techdocs/20240510_P14%20Slim%20Assembly%20-%202D%20drawing.pdf",
+    "center": [
+      -8.12381,
+      -7.40731,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "mountPatterns": [
+      {
+        "pitch": [
+          125,
+          125
+        ],
+        "holes": [
+          [
+            54.37619,
+            55.09269,
+            0
+          ],
+          [
+            -70.62381,
+            55.09269,
+            0
+          ],
+          [
+            -70.62381,
+            -69.90731,
+            0
+          ],
+          [
+            54.37619,
+            -69.90731,
+            0
+          ]
+        ]
+      }
+    ],
+    "mountNote": "原厂孔距 125 × 125 mm，孔径 4.3 mm，坐标沿 GLB 世界轴，单位 mm。减去 center 得到相对转轴孔位。124.5 mm 方孔支架每孔偏心约 0.354 mm。建议另购 M3 对穿螺栓和适配螺母，需核实钉头、夹长和支架空间。此方案待核实，随附螺钉不按 M3 处理。",
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "rim",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle",
+          "roundel"
+        ],
+        "center": [
+          -8.12381,
+          -7.40731,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 1800,
+        "sign": 1
+      }
+    ],
+    "padIds": [],
+    "fitHidden": [
+      "fan-screws",
+      "rad-screws",
+      "spacers",
+      "lead",
+      "pwm",
+      "branch",
+      "pst"
+    ],
+    "exit": [
+      -33.02381,
+      -77.49731,
+      -6.665
+    ],
+    "exitAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exitGrade": "observed",
+    "wireLength": 400,
+    "wireLengthNote": "黑色主线 400 mm。PST 的 80 mm 支路为下游风扇分接，不能延长至主板的可达距离。安装时从下沿固定线根重新布线。线径和弯曲半径是估计值。",
+    "source": "https://www.arctic.de/en/P14-Slim-PWM-PST/ACFAN00268A",
+    "ratingSource": "https://www.arctic.de/media/34/82/c3/1690274860/Spec_Sheet_P14_Slim_PWM_PST_EN.pdf#page=1",
+    "amps": 0.19,
+    "ampBasis": "rated",
+    "pins": 4,
+    "volts": 12,
+    "radius": 2.264,
+    "fromStraight": 5,
+    "toStraight": 7,
+    "minBendRadius": 10,
+    "bendGrade": "inferred",
+    "pst": {
+      "length": 80,
+      "pins": [
+        1,
+        2,
+        4
+      ],
+      "pitch": 2.54,
+      "volts": 12,
+      "source": "https://www.arctic.de/en/P14-Slim-PWM-PST/ACFAN00268A",
+      "grade": "observed"
+    },
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  },
+  "example": {
+    "board": "mpg-z890i-edge-ti-wifi",
+    "cpu": "core-ultra-5-225f",
+    "memory": "kvr56u46bs8-16",
+    "drive": "s990-2tb-bare",
+    "gpu": "zephyr-rtx-4070-itx",
+    "cooler": "axp120-x67",
+    "psu": "corsair-sf1000",
+    "chassis": "eixa-v99",
+    "count": 1,
+    "psuMount": "sfx",
+    "riserMount": "standard",
+    "caseProfile": "a4",
+    "fans": [
+      {
+        "id": "arctic-p14-slim-pwm-pst",
+        "slot": "front-140"
+      }
+    ],
+    "fan": "arctic-p14-slim-pwm-pst",
+    "fanSlot": "front-140"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 30,
+    "at": "2026-12-29T02:35:53.802Z"
+  },
+  "links": [
+    "https://www.kingston.com/datasheets/KF556C40BB-16.pdf",
+    [
+      "e2e4 · 同频 2 × 16 GB 样品",
+      "https://e2e4online.ru/articles/6591/",
+      "同系列套装的外观、规格贴签及 Thaiphoon 读数。颗粒与电源管理器型号仅属该样品。"
+    ],
+    [
+      "Overclockers.ua · 同造型拆甲",
+      "https://www.overclockers.ua/memory/kingston-fury-beast-kf560c40bbk2-32/",
+      "6000 MT/s 的同造型套装。用于导热垫、夹扣与背面贴签位置，不沿用其颗粒。"
+    ],
+    [
+      "Micron · 16 Gb DDR5 Rev D",
+      "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7969/16gb-ddr5-sdram-dierevd.pdf",
+      "图 7 的 RZ 外形、焊球和封装。"
+    ],
+    [
+      "Sweetwater · 同品牌封装及元件对照",
+      "https://www.sweetwater.com/store/detail/KVR56U46BS8-16--kingston-16gb-ddr5-5600-valueram-memory-module-16gb",
+      "同品牌 1Rx8 DDR5 的 RZ 封装和电感。不同产品，不沿用批号。"
+    ]
+  ],
+  "notes": "黑色无灯 16 GB 单条。按原厂工程图重建外形。同频 2 × 16 GB 套装的读数用于推定 Micron RZ、Richtek 电源管理器与 SPD5118，单品批次可能不同。导热贴参考同系列拆甲，板上细节借用同品牌 1Rx8 参考板。贴签重排规格，未复制序列号，矩阵仅示意印刷区域。",
+  "revision": "KF556C40BB-16",
+  "adapter": "workbench",
+  "review": {
+    "parts": 30,
+    "triangles": 456660,
+    "materials": 42,
+    "grades": {
+      "verified": 2,
+      "observed": 2,
+      "inferred": 26
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}
