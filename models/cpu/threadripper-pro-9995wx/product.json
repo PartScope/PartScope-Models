@@ -1,0 +1,558 @@
+{
+  "id": "threadripper-pro-9995wx",
+  "type": 1,
+  "sku": "100-100001361WOF",
+  "name": "AMD Ryzen Threadripper PRO 9995WX",
+  "brand": "AMD",
+  "cn": "锐龙线程撕裂者 PRO 9995WX",
+  "url": "https://www.amd.com/en/products/processors/workstations/ryzen-threadripper/9000-wx-series/amd-ryzen-threadripper-pro-9995wx.html",
+  "chip": "Zen 5",
+  "socket": "sTR5",
+  "form": "LGA4844",
+  "memory": "DDR5",
+  "tags": [
+    "Shimada Peak",
+    "96 核 192 线程",
+    "384 MB L3",
+    "8 通道 DDR5",
+    "sTR5"
+  ],
+  "specs": [
+    [
+      "产品与平台",
+      [
+        [
+          "架构",
+          "Zen 5 · Shimada Peak"
+        ],
+        [
+          "盒装编号",
+          "100-100001361WOF"
+        ],
+        [
+          "热盖编号",
+          "100-000001361",
+          19
+        ],
+        [
+          "封装",
+          "75.4 × 58.5 mm · 不含载架",
+          0
+        ],
+        [
+          "插座",
+          "sTR5 · 4,844 枚触盘",
+          1
+        ],
+        [
+          "载架",
+          "SP6 · REV-D",
+          2
+        ],
+        [
+          "支持芯片组",
+          "WRX90、TRX50、Pro 695"
+        ],
+        [
+          "默认 TDP",
+          "350 W"
+        ],
+        [
+          "最高工作温度",
+          "95 °C"
+        ],
+        [
+          "盒装散热器",
+          "不随附"
+        ]
+      ]
+    ],
+    [
+      "核心与缓存",
+      [
+        [
+          "核心 / 线程",
+          "96 / 192"
+        ],
+        [
+          "基础频率",
+          "2.5 GHz"
+        ],
+        [
+          "最高加速频率",
+          "5.4 GHz"
+        ],
+        [
+          "计算芯粒",
+          "12 片 · 每片 8 核 · TSMC 4 nm",
+          4
+        ],
+        [
+          "L1 总量",
+          "7,680 KB"
+        ],
+        [
+          "L2 总量",
+          "96 MB · 每核 1 MB"
+        ],
+        [
+          "L3 总量",
+          "384 MB · 每片 32 MB",
+          15
+        ],
+        [
+          "封装总芯粒",
+          "13 片"
+        ]
+      ]
+    ],
+    [
+      "内存与互连",
+      [
+        [
+          "I/O 芯粒",
+          "1 片 · TSMC 6 nm",
+          16
+        ],
+        [
+          "内存类型",
+          "8 通道 DDR5 ECC RDIMM"
+        ],
+        [
+          "内存数据率",
+          "最高 6,400 MT/s"
+        ],
+        [
+          "PCIe 原生通道",
+          "总计 148 条 · 可用 144 条"
+        ],
+        [
+          "PCIe 5.0",
+          "最多 128 条，视平台而定"
+        ],
+        [
+          "图形输出",
+          "需要独立显卡"
+        ]
+      ]
+    ],
+    [
+      "结构细节",
+      [
+        [
+          "顶盖字版",
+          "CL 2518PGT 样本",
+          19
+        ],
+        [
+          "热界面",
+          "13 个接触区 · 推定",
+          17
+        ],
+        [
+          "背面去耦",
+          "33 件 · 同款背照",
+          0
+        ],
+        [
+          "倒装焊点",
+          "外围截面示意",
+          3
+        ],
+        [
+          "支脚粘合",
+          "四处胶道 · 推定",
+          18
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "有机载板与双面去耦",
+      "有机载板与双面去耦",
+      "75.4 × 58.5 mm 封装。背面照片有五列七行小器件，两个对角换成金属环，合计 33 颗。将端电极、焊脚与器件都保留在基板分件内，移盖和分解时一同移动。正面 175 处去耦和开盖后的可见走线按同接口 12 CCD 示意图估算，厚度和电气参数未由物料表验证。"
+    ],
+    [
+      "4,844 枚 sTR5 镀金触盘",
+      "4,844 枚 sTR5 镀金触盘",
+      "图中是处理器背面的扁平金盘，主板触针从下方接触。原价屋同款背照中四区各 1,211 盘，中央留出十字和去耦岛。ASCII 的 9970X 同接口样本另作配准验证，4,844 个位置均吻合。拍照方向转换到盖面只翻一次，不对触盘分配信号名称。"
+    ],
+    [
+      "橙色 SP6 安装载架",
+      "橙色 SP6 安装载架",
+      "同款样本上标有 CARRIER FRAME SP6、DO NOT REMOVE 和 D/C:25077 REV-D。左侧拉耳、上下两道导轨和贯通箭孔帮助对准轨框。装入 WRX90E-SAGE SE 后拉耳位于右边，A1 转到右上。载架与处理器一同工作，单独隐藏载架可以查看封装边沿。外形按同型号正反面和斜照配准，背肋高度与夹持间隙为估计。"
+    ],
+    [
+      "倒装焊点与底填胶",
+      "倒装焊点与底填胶",
+      "每片硅的有源层向下连接载板。外围焊点、中心填充和外缘弯月面解释倒装结构，未取得 9995WX 的凸点图、内部布线和材料剖面，间距、数量与层厚只作示意。"
+    ],
+    [
+      "CCD 01 · 左上组",
+      "CCD 01 · 左上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 02 · 左上组",
+      "CCD 02 · 左上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 03 · 左上组",
+      "CCD 03 · 左上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 04 · 右上组",
+      "CCD 04 · 右上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 05 · 右上组",
+      "CCD 05 · 右上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 06 · 右上组",
+      "CCD 06 · 右上组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 07 · 左下组",
+      "CCD 07 · 左下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 08 · 左下组",
+      "CCD 08 · 左下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 09 · 左下组",
+      "CCD 09 · 左下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 10 · 右下组",
+      "CCD 10 · 右下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 11 · 右下组",
+      "CCD 11 · 右下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "CCD 12 · 右下组",
+      "CCD 12 · 右下组",
+      "这片 4 nm 计算芯粒包含八个 Zen 5 核心，可执行 16 条硬件线程。每核有 1 MB 私有 L2，八核共享 32 MB L3。12 片合计 96 核、192 线程和 384 MB L3。编号按图中从左至右列出，非 AMD 核心编号。尺寸和朝向按同封装投影和同代 CCD 面积推算。"
+    ],
+    [
+      "中央 I/O 芯粒",
+      "中央 I/O 芯粒",
+      "中央 6 nm I/O 芯粒接入两侧 12 片 CCD，并提供 8 通道 DDR5 RDIMM、PCIe 5.0 和其他 I/O。使用 WRX90 时可发挥完整通道配置。轮廓和相对朝向取同接口资料作推定。"
+    ],
+    [
+      "13 处芯粒热界面",
+      "13 处芯粒热界面",
+      "按各芯粒背硅边界缩进约 0.1 mm，露出分开的传热区。模型以金属热界面和盖底润湿区说明传热路径，厚度与实际接合形状未获同批次切片验证。开盖时该层随上方遮挡一起收起。"
+    ],
+    [
+      "支脚胶道",
+      "支脚胶道",
+      "胶道只在热盖的四处脚面与载板之间。短边中段保留可从侧面看到的悬口，上下中槽避开橙色定位舌。实际胶量和接合范围属推定。"
+    ],
+    [
+      "镀镍铜盖与激光标识",
+      "镀镍铜盖与激光标识",
+      "按 ASCII 实拍的 CL 2518PGT 样本复原 AMD、THREADRIPPER、PRO 和散片号 100-000001361。热盖长边有两阶肩台和两处内凹槽，短边两脚间有底腔。载架与热盖分开。盖体约 4.1 mm，内部铣腔、脚厚与承压标高为试装估计。"
+    ]
+  ],
+  "note": "按 ASCII 拍摄的 CL 2518PGT 与原价屋同型号正背照重建顶盖、橙色载架、4,844 枚触盘和 33 颗背面贴片。75.4 × 58.5 mm 指载板，外廓另含左侧拉耳。AMD 确认 12 颗 Zen 5 计算芯粒和一颗 I/O 芯粒的配置。芯粒位置与正面去耦沿用同插座满配示意作推定，接合、盖腔、夹持和高度按实拍比例及机械参考估算。显微分区参照同款资料自绘，不代表实际走线。",
+  "evidence": [
+    [
+      "ASCII · 9995WX 顶面、载架和 sTR5 背面对照",
+      "https://weekly.ascii.jp/elem/000/004/309/4309586/",
+      ""
+    ],
+    [
+      "原价屋 · 9995WX 同款正反实拍",
+      "https://www.coolpc.com.tw/tw/shop/cpu/ryzen-threadripper-pro-9000wx/",
+      ""
+    ],
+    [
+      "LOTES · SP6 接口机械资料第 40–41 页",
+      "https://kaztech.jp/wp-content/uploads/2024/05/Lotes-socket-introduction_E1_230131-1.pdf#page=40",
+      ""
+    ],
+    [
+      "Tom’s Hardware · SP6 封装外形和交错节距",
+      "https://www.tomshardware.com/news/amd-preps-sp6-socket-for-lower-power-epyc-genoa-cpus",
+      ""
+    ],
+    [
+      "TechPowerUp · 极客湾 9995WX 改装样本保留的侧缘与热盖厚度",
+      "https://www.techpowerup.com/346050/amd-ryzen-threadripper-pro-9995wx-oc-draws-1-300-w-under-direct-die-watercooling",
+      ""
+    ],
+    [
+      "Kurnal 与 Tony Yu 经 PCGH · 9995WX CCD 和 IOD 显微对照",
+      "https://www.pcgameshardware.de/CPU-CPU-154106/News/AMD-Ryzen-Threadripper-Pro-9995WX-Die-Shots-1478156/",
+      ""
+    ],
+    [
+      "AMD 经 Gamers Nexus · 同接口上一代 12 CCD 封装示意",
+      "https://gamersnexus.net/news/new-amd-threadripper-7980x-7970x-7960x-threadripper-pro-cpus-announced",
+      ""
+    ],
+    [
+      "Tom’s Hardware · 同代 Zen 5 计算芯粒面积参照",
+      "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-5-9600x-cpu-review",
+      ""
+    ],
+    [
+      "AMD · 9000 WX 系列发布资料",
+      "https://www.amd.com/en/blogs/2025/amd-introduces-new-zen-5-based-ryzen-threadripper-pro.html",
+      ""
+    ],
+    [
+      "ASUS · Pro WS WRX90E-SAGE SE 使用手册",
+      "https://dlcdnets.asus.com/pub/ASUS/mb/SocketsTR5/Pro_WS_WRX90E-SAGE_SE/E27563_Pro_WS_WRX90E-SAGE_SE_EM_V4_WEB.pdf",
+      ""
+    ],
+    [
+      "LOTES · Socket SP6 接口尺寸",
+      "https://kaztech.jp/wp-content/uploads/2024/05/Lotes-socket-introduction_E1_230131-1.pdf",
+      "第 40–41 页。4844 针、0.94 × 0.81 交错节距、SAM 压框及 69.6 × 51.9 mm 窗口，参照 Pro WS WRX90E-SAGE SE 插座结构。"
+    ],
+    [
+      "极客湾经 Tom’s Hardware · 裸载板投影",
+      "https://www.tomshardware.com/pc-components/cpus/amds-96-core-beast-with-watercooling-engraved-into-cpu-joins-car-and-industrial-parts-in-a-2-000w-direct-die-cooling-setup-usd12-000-cpu-runs-at-5-3-ghz-devours-1-300w-and-still-runs-cooler-than-your-gaming-pc",
+      "只取去除载架后可见的板边、端部缺口和热盖上下台阶。"
+    ],
+    [
+      "ASUS · WRX90E-SAGE SE 装机方向",
+      "https://dlcdnwebimgs.asus.com/gain/096fe01b-a516-48d6-833b-46901887982d/",
+      "对应 Pro WS WRX90E-SAGE SE。板端锁紧三角在右上，左为铰链，装机相对正读字样旋转 180°。"
+    ]
+  ],
+  "keywords": [
+    "100-100001361WOF"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "assembly": {
+    "id": "threadripper-pro-9995wx",
+    "sku": "100-100001361WOF",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-a35f1e3c21384b",
+    "scope": "按 ASCII 拍摄的 CL 2518PGT 与原价屋同型号正背照重建顶盖、橙色载架、4,844 枚触盘和 33 颗背面贴片。75.4 × 58.5 mm 指载板，外廓另含左侧拉耳。AMD 确认 12 颗 Zen 5 计算芯粒和一颗 I/O 芯粒的配置。芯粒位置与正面去耦沿用同插座满配示意作推定，接合、盖腔、夹持和高度按实拍比例及机械参考估算。显微分区参照同款资料自绘，不代表实际走线。",
+    "width": 97.42,
+    "height": 69.8,
+    "depth": 6.273,
+    "missing": [],
+    "dies": [
+      {
+        "id": "tr5-ccd-1",
+        "area": "ccd-1",
+        "name": "CCD 01 · 左上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-2",
+        "area": "ccd-2",
+        "name": "CCD 02 · 左上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-3",
+        "area": "ccd-3",
+        "name": "CCD 03 · 左上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-4",
+        "area": "ccd-4",
+        "name": "CCD 04 · 右上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-5",
+        "area": "ccd-5",
+        "name": "CCD 05 · 右上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-6",
+        "area": "ccd-6",
+        "name": "CCD 06 · 右上组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-7",
+        "area": "ccd-7",
+        "name": "CCD 07 · 左下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-8",
+        "area": "ccd-8",
+        "name": "CCD 08 · 左下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-9",
+        "area": "ccd-9",
+        "name": "CCD 09 · 左下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-10",
+        "area": "ccd-10",
+        "name": "CCD 10 · 右下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-11",
+        "area": "ccd-11",
+        "name": "CCD 11 · 右下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-ccd-12",
+        "area": "ccd-12",
+        "name": "CCD 12 · 右下组",
+        "die": "Zen 5 计算芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "tr5-iod",
+        "area": "iod",
+        "name": "中央 I/O 芯粒",
+        "die": "中央 I/O 芯粒",
+        "relationship": "same-device",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ],
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate"
+      },
+      {
+        "id": "lands",
+        "part": "lands"
+      },
+      {
+        "id": "carrier",
+        "part": "carrier"
+      },
+      {
+        "id": "attach",
+        "part": "attach"
+      },
+      {
+        "id": "ccd-1",
+        "part": "ccd-1"
+      },
+      {
+        "id": "ccd-2",
+        "part": "ccd-2"
+      },
+      {
+        "id": "ccd-3",
+        "part": "ccd-3"
+      },
+      {
+        "id": "ccd-4",
+        "part": "ccd-4"
+      },
+      {
+        "id": "ccd-5",
+        "part": "ccd-5"
+      },
+      {
+        "id": "ccd-6",
+        "part": "ccd-6"
+      },
+      {
+        "id": "ccd-7",
+        "part": "ccd-7"
+      },
+      {
+        "id": "ccd-8",
+        "part": "ccd-8"
+      },
+      {
+        "id": "ccd-9",
+        "part": "ccd-9"
+      },
+      {
+        "id": "ccd-10",
+        "part": "ccd-10"
+      },
+      {
+        "id": "ccd-11",
+        "part": "ccd-11"
+      },
+      {
+        "id": "ccd-12",
+        "part": "ccd-12"
+      },
+      {
+        "id": "iod",
+        "part": "iod"
+      },
+      {
+        "id": "tim",
+        "part": "tim"
+      },
+      {
+        "id": "seal",
+        "part": "seal"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs"
+      }
+    ]
+  }
+}

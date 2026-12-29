@@ -1,0 +1,67 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 65,
+    "at": "2026-12-29T08:49:00.324Z"
+  },
+  "links": [
+    "https://www.kingston.com/datasheets/KSM56R46BD4-64HA.pdf",
+    [
+      "Kingston · 上市通知",
+      "https://media.kingston.com/pcn/PCN_KSM56R46BD4-64HA_N.pdf",
+      "JEDEC 名称与 2Rx4、Hynix A 版。"
+    ],
+    [
+      "Kingston Memory Shop · 2Rx4 商品图",
+      "https://www.kingstonmemoryshop.co.uk/kingston-ksm56r46bd4-64ha-64gb-ddr5-5600mt-s-ecc-registered-memory-ram-dimm",
+      "按 2025 图库版本复原商品正面、中央白标和元件排布。量产批次的贴签可能不同。"
+    ],
+    [
+      "SK hynix · 16 Gb DDR5 SDRAM",
+      "https://uttc.com.tw/wp-content/uploads/2025/12/Consumer_CP16GD5_H5CG448%EF%BC%866AGBDJXxxx_Rev.1.1_1anm.pdf",
+      "第 11、18、19、437 页。×4 A 版的 82 球、球位与尺寸。"
+    ],
+    [
+      "SK hynix · 同规格 64 GB 2Rx4 样片",
+      "https://www.ebay.com/itm/407298396845",
+      "另一品牌 HMCG94AGBRA177N。仅用其正反面判断封装字版与背面小件分布。"
+    ],
+    [
+      "Renesas · RCD 参考封装",
+      "https://www.renesas.com/en/products/rg5r256/part-details/rg5r256a1c0gby-bc0",
+      "5600 级，240 端、8.7 × 13.5 mm 的封装对照。"
+    ],
+    [
+      "Renesas · 服务器 PMIC 外形",
+      "https://www.renesas.com/en/products/p8900/part-details/p8900-x0z001fng",
+      "36 端低矮 FCQFN，用于类比，实装厂商未证实。"
+    ],
+    [
+      "Renesas · 温感封装",
+      "https://www.renesas.com/en/package/ahr6",
+      "0.8 × 1.3 mm，六球。器件型号未证实。"
+    ],
+    [
+      "Richtek · 扁平电感的双端占地",
+      "https://www.richtek.com/assets/product_file/RTQ5162/RTQ5162_DS-00.pdf",
+      "第 55 页表 15。低矮同尺寸外形作参考，型号和安装高度推定。"
+    ]
+  ],
+  "notes": "Kingston 4811423A Rev. A 所列 64 GB 2Rx4 单条，绿色裸板。40 颗 SK hynix 16 Gb A-die，双子通道各 40 位。中央白贴和板边印字取自 2Rx4 商品图库，批次贴签可有差别。基础字码按原厂 5600 分档推定。异机样本字面仅供对照。供电、SPD、温感与 RCD 的供应商、焊位和高度为封装类比。510 个阻容及排阻、板面铜皮与覆膜过孔为几何推断。未获得同批 SPD 转储、内层布线和序列信息。",
+  "revision": "KSM56R46BD4-64HA",
+  "adapter": "workbench",
+  "review": {
+    "parts": 65,
+    "triangles": 1537016,
+    "materials": 33,
+    "grades": {
+      "verified": 42,
+      "observed": 5,
+      "inferred": 18
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}

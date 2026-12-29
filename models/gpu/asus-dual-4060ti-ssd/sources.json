@@ -1,0 +1,82 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 74,
+    "at": "2026-12-29T11:02:14.784Z"
+  },
+  "links": [
+    "https://www.asus.com/ie/motherboards-components/graphics-cards/dual/dual-rtx4060ti-o8g-ssd/",
+    [
+      "华硕 · 技术规格",
+      "https://www.asus.com/ie/motherboards-components/graphics-cards/dual/dual-rtx4060ti-o8g-ssd/techspec/",
+      "核对 OC 和默认频率、单 8 针、端口、显存、标称尺寸和推荐电源。"
+    ],
+    [
+      "华硕 · SSD 安装说明 Q22914 V2",
+      "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/SSD_Installation_Guide_for_Dual_GeForce_RTX_4060_Ti_SSD.pdf?model=DUAL-RTX4060TI-O8G-SSD",
+      "第 1 页铺垫与揭膜，第 2 页插盘、顺时针旋紧 Q-Latch、盖回和锁两颗螺钉。"
+    ],
+    [
+      "华硕 · 主板兼容性清单",
+      "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/Support_page_Compatible_Motherboard_List_for_Dual_GeForce_RTX_4060_Ti_SSD.pdf?model=DUAL-RTX4060TI-O8G-SSD",
+      "第 1 页分道与资源共享说明。第 2 页列有 X670E GENE，建议使用最新 BIOS。"
+    ],
+    [
+      "华硕 · SSD 兼容性清单",
+      "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Manual/Support_page_Compatible_SSD_List_for_Dual_GeForce_RTX4060Ti_SSD_EN.pdf",
+      "第 3 页列出 Samsung 990 PRO 2 TB MZ-V9P2T0B，PCIe 4.0 ×4。"
+    ],
+    [
+      "华硕 · 供电与 SSD 实际速率",
+      "https://press.asus.com/news/press-releases/asus-dual-geforce-rtx-4060-ti-ssd-m2-nvme-thermal-performance/",
+      "GPU 本身为 Gen 4，主板和盘都兼容时，独立 NVMe 分支可达 Gen 5。"
+    ],
+    [
+      "Comptoir Hardware · 同款拆解",
+      "https://www.comptoir-hardware.com/articles/cartes-graphiques/47525-test-asus-rtx-4060-ti-dual-ssd-oc.html?start=1",
+      "同版正面裸板、显存、铜底、四根热管、压条和背板。"
+    ],
+    [
+      "NichePCGamer · 引 PCGH 同款裸板",
+      "https://www.nichepcgamer.com/archives/asus-dual-geforce-rtx-4060-ti-ssd-oc-benchmark.html",
+      "交叉核对封装朝向、四角护垫和 AD106 标记。"
+    ],
+    [
+      "PC Gamer · 同款评测",
+      "https://www.pcgamer.com/hardware/graphics-cards/asus-dual-geforce-rtx-4060-ti-ssd-oc-review-benchmarks-performance/",
+      "160 W 参考值、显卡 PCIe 4.0 ×8 及 Gen 5 NVMe 实测。"
+    ],
+    [
+      "Hardwareluxx · AD106 架构",
+      "https://www.hardwareluxx.de/index.php/artikel/hardware/grafikkarten/61026-geforce-rtx-4060-ti-mit-8-gb-im-test.html",
+      "三组 GPC，4060 Ti 启用 34 个 SM。自绘示意图不表达实际熔断位置。"
+    ],
+    [
+      "NVIDIA · 40 系列显存组织",
+      "https://www.nvidia.com/en-in/geforce/news/rtx-40-series-vram-video-memory-explained/",
+      "8 GB 版使用四颗 16 Gb GDDR6，32 MB 二级缓存、128 位和 288 GB/s。"
+    ],
+    [
+      "Molex · 45586 连接器机械图",
+      "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/455/45586/455860006_sd.pdf",
+      "用于复核卡肩插座间距和外形。实际接头厂商未知，孔键和反扣方向依本卡肩部正视。"
+    ]
+  ],
+  "notes": "DUAL-RTX4060TI-O8G-SSD，8 GB OC 带空置 2280 NVMe 插槽。外观、板面、铜底、开窗与背盖按同版实拍配准。华硕标称 227.2 × 123.24 × 49.6 mm，模型全包络另含挡板舌片、折耳和局部 SSD 凸盖。热管回弯、背面小件、焊球、滚珠、绕组、叶片扭角与旋向按可见结构推定。批次与序号略去。显微页为自绘功能图。试装只检查几何，识盘及速率须核对主板 CPU 通道、固件分道与共享资源。",
+  "revision": "DUAL-RTX4060TI-O8G-SSD",
+  "adapter": "workbench",
+  "review": {
+    "parts": 74,
+    "triangles": 1154552,
+    "materials": 128,
+    "grades": {
+      "verified": 6,
+      "observed": 45,
+      "inferred": 23
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}

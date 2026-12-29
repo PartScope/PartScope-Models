@@ -1,0 +1,649 @@
+{
+  "name": "RM1000x SHIFT",
+  "info": {
+    "size": [
+      180,
+      86,
+      150
+    ],
+    "factor": "ATX",
+    "watts": 1000,
+    "eps": 2,
+    "gpu16": 1,
+    "gpu16Type": "12VHPWR",
+    "gpu16Ports": 2,
+    "gpu16Sockets": 0,
+    "shared8": 7,
+    "bodyCenter": [
+      -2.2238,
+      -0.234,
+      0.12
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "rotor-ring"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          -2.2238,
+          -0.234,
+          28.47
+        ],
+        "sign": 1
+      }
+    ],
+    "outlets": {
+      "mb18": {
+        "role": "atx",
+        "at": [
+          -72.9738,
+          73.806,
+          -13.16
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          27.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "mb10": {
+        "role": "atx",
+        "at": [
+          -58.3838,
+          73.806,
+          -19.12
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          15.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-1": {
+        "role": "cpu-pcie",
+        "at": [
+          -43.8838,
+          73.806,
+          -20.62
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-2": {
+        "role": "cpu-pcie",
+        "at": [
+          -58.3838,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-3": {
+        "role": "cpu-pcie",
+        "at": [
+          -43.8838,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-4": {
+        "role": "cpu-pcie",
+        "at": [
+          -29.3838,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-5": {
+        "role": "cpu-pcie",
+        "at": [
+          -15.1938,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-6": {
+        "role": "cpu-pcie",
+        "at": [
+          25.5262,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "cpu-pcie-7": {
+        "role": "cpu-pcie",
+        "at": [
+          44.1562,
+          73.806,
+          0.36
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 3,
+        "plug": [
+          12.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-1": {
+        "role": "sata",
+        "at": [
+          -29.3838,
+          73.806,
+          -22.12
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-2": {
+        "role": "sata",
+        "at": [
+          -16.8238,
+          73.806,
+          -20.1
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-3": {
+        "role": "sata",
+        "at": [
+          -1.2238,
+          73.806,
+          -20.1
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-4": {
+        "role": "sata",
+        "at": [
+          14.3762,
+          73.806,
+          -20.1
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-5": {
+        "role": "sata",
+        "at": [
+          29.9762,
+          73.806,
+          -20.1
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      },
+      "peripheral-6": {
+        "role": "sata",
+        "at": [
+          45.5762,
+          73.806,
+          -20.1
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "plug": [
+          9.95,
+          6.93
+        ],
+        "depth": 14.35,
+        "grade": "observed"
+      }
+    },
+    "sideClearance": 30,
+    "sideClearanceSource": "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/definitive-list-of-cases-compatible-with-rmx-shift-psus/",
+    "sideClearanceAxis": [
+      0,
+      1,
+      0
+    ],
+    "sideClearanceGrade": "verified",
+    "gpuLead": {
+      "pitch": 3,
+      "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+      "overallLength": 650,
+      "ports": [
+        "cpu-pcie-1",
+        "cpu-pcie-2",
+        "cpu-pcie-3",
+        "cpu-pcie-4",
+        "cpu-pcie-5",
+        "cpu-pcie-6",
+        "cpu-pcie-7"
+      ]
+    },
+    "gpuLeads": [
+      {
+        "pitch": 3,
+        "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+        "overallLength": 650,
+        "ports": [
+          "cpu-pcie-1",
+          "cpu-pcie-2",
+          "cpu-pcie-3",
+          "cpu-pcie-4",
+          "cpu-pcie-5",
+          "cpu-pcie-6",
+          "cpu-pcie-7"
+        ]
+      }
+    ],
+    "cpuLead": {
+      "pitch": 3,
+      "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+      "fromStraight": 5,
+      "overallLength": 650
+    },
+    "atxLead": {
+      "pitch": 3,
+      "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+      "fromStraight": 5,
+      "overallLength": 610
+    },
+    "pcieLead": {
+      "pitch": 3,
+      "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+      "fromStraight": 5,
+      "overallLength": 650,
+      "singles": 3,
+      "ports": [
+        "cpu-pcie-1",
+        "cpu-pcie-2",
+        "cpu-pcie-3",
+        "cpu-pcie-4",
+        "cpu-pcie-5",
+        "cpu-pcie-6",
+        "cpu-pcie-7"
+      ],
+      "twinLength": 650
+    },
+    "sataPlugs": 16,
+    "molex": 8,
+    "sataLead": {
+      "pitch": 3,
+      "source": "https://www.corsair.com/us/en/p/psu/cp-9020253-na/rm1000x-shift-80-plus-gold-fully-modular-atx-power-supply-cp-9020253-na",
+      "overallLength": 800,
+      "lengths": [
+        455,
+        115,
+        115,
+        115
+      ],
+      "count": 4,
+      "pins": 6,
+      "parts": [
+        "peripheral-1",
+        "peripheral-2",
+        "peripheral-3",
+        "peripheral-4",
+        "peripheral-5",
+        "peripheral-6"
+      ]
+    },
+    "cableInventory": [
+      {
+        "role": "atx",
+        "qty": 1,
+        "device": "24-pin",
+        "segments": [
+          610
+        ],
+        "sourcePlugs": [
+          18,
+          10
+        ],
+        "awg": "16–18"
+      },
+      {
+        "role": "eps",
+        "qty": 2,
+        "device": "4+4",
+        "segments": [
+          650
+        ],
+        "sourcePlugs": [
+          8
+        ],
+        "awg": "18"
+      },
+      {
+        "role": "gpu",
+        "qty": 1,
+        "device": "12VHPWR (12+4)",
+        "segments": [
+          650
+        ],
+        "sourcePlugs": [
+          8,
+          8
+        ],
+        "awg": "16",
+        "sample": [
+          660
+        ]
+      },
+      {
+        "role": "pcie",
+        "qty": 3,
+        "device": "6+2",
+        "segments": [
+          650
+        ],
+        "sourcePlugs": [
+          8
+        ],
+        "awg": "16",
+        "sample": [
+          660
+        ]
+      },
+      {
+        "role": "pcie",
+        "qty": 2,
+        "device": "2×(6+2)",
+        "segments": [
+          650,
+          100
+        ],
+        "sourcePlugs": [
+          8
+        ],
+        "awg": "16–18",
+        "sample": [
+          660,
+          100
+        ],
+        "note": "官网表分段 600+100 与总长 750 不符。按 QSG 总长与同款实测第二段 100 反推第一段 650，未作为独立单头配额。"
+      },
+      {
+        "role": "sata",
+        "qty": 4,
+        "device": "4×SATA",
+        "segments": [
+          455,
+          115,
+          115,
+          115
+        ],
+        "sourcePlugs": [
+          6
+        ],
+        "awg": "18",
+        "sample": [
+          460,
+          110,
+          110,
+          110
+        ]
+      },
+      {
+        "role": "pata",
+        "qty": 2,
+        "device": "4×PATA",
+        "segments": [
+          450,
+          100,
+          100,
+          100
+        ],
+        "sourcePlugs": [
+          6
+        ],
+        "awg": "18"
+      },
+      {
+        "role": "ac",
+        "qty": 1,
+        "device": "IEC C13",
+        "sample": [
+          1400
+        ],
+        "awg": "16",
+        "note": "同版评测样本实测，地区市电端与线长不保证相同。"
+      }
+    ],
+    "leadTolerance": 10,
+    "source": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RMxShift_Series_Web_QSG_AA.pdf"
+  },
+  "example": {
+    "board": "mpg-z890i-edge-ti-wifi",
+    "cpu": "core-ultra-5-225f",
+    "memory": "kvr56u46bs8-16",
+    "drive": "s990-2tb-bare",
+    "gpu": "zephyr-rtx-4070-itx",
+    "cooler": "thermalright-ss135",
+    "psu": "rm1000x-shift",
+    "chassis": "define-7-xl-black-solid",
+    "count": 2,
+    "omitCard": false,
+    "psuMount": "twin-open",
+    "caseProfile": "open",
+    "wireBend": 64,
+    "coolerTurn": 0
+  }
+}
