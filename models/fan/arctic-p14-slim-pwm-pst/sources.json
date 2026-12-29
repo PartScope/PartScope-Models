@@ -1,0 +1,57 @@
+{
+  "workflow": {
+    "kind": "station",
+    "parts": 40,
+    "at": "2026-12-29T02:35:57.981Z"
+  },
+  "links": [
+    "https://www.arctic.de/en/P14-Slim-PWM-PST/ACFAN00268A",
+    [
+      "ARCTIC · 机械安装图",
+      "https://support.arctic.de/products/p14slimpwmpst/techdocs/20240510_P14%20Slim%20Assembly%20-%202D%20drawing.pdf",
+      "2024 年 5 月 10 日版，125 mm 孔距、Ø4.3 mm、两侧法兰各 3 mm。"
+    ],
+    [
+      "ARCTIC · 规格书",
+      "https://www.arctic.de/media/34/82/c3/1690274860/Spec_Sheet_P14_Slim_PWM_PST_EN.pdf#page=1",
+      "第一页给出针序、附件与气动参数。第二页旧式背架未用作本模型的结构依据。"
+    ],
+    [
+      "ARCTIC · 安装说明",
+      "https://support.arctic.de/en/p14slimpwmpst",
+      "进排风方向、按需加垫、PST 分支和共享接口电流。"
+    ],
+    [
+      "HWCooling · 叶轮修订说明",
+      "https://www.hwcooling.net/en/arctic-tweaked-the-p14-slim-pwm-pst-fan-but-didnt-mention-it/",
+      "Rev.2 采用连叶环。早期独立叶尖版与本模型的叶轮和支臂不同。"
+    ],
+    [
+      "OCinside · PST 实拍",
+      "https://www.ocinside.de/review/arctic_p14_slim_pwm_pst/3/",
+      "早期样本只作同规格线端外观和三根支路导线的参照。"
+    ],
+    [
+      "ARCTIC · FDB 剖面",
+      "https://www.arctic.de/media/e7/8b/13/1652350398/P14_SLIM_PWM_PST_fluid_dynamic_bearing_EN.jpg",
+      "钢轴、润滑介质、精密轴套及电机相对布置。"
+    ]
+  ],
+  "notes": "ACFAN00268A 黑色 Rev.2 连叶环版。按 2024 年原厂图及同版照片重建七叶、直支臂、轴标与出风面铭牌。框厚 16 mm，无默认角垫。进风面靠近机壳或冷排时应核查叶轮间隙，必要时按手册加垫片。叶片扭转、环隙、线槽和孔边细节为图片拟合。轴承依原厂液态轴承剖面还原。电机极槽数、磁路、平衡胶、绕组、卡片、驱动板及芯片布局按工程原理示意。线材收束仅为展示，插头采用兼容标准件，螺钉和选装垫片尺寸为估计。原厂孔距 125 × 125 mm，孔径 4.3 mm，坐标沿 GLB 世界轴，单位 mm。减去 center 得到相对转轴孔位。124.5 mm 方孔支架每孔偏心约 0.354 mm。建议另购 M3 对穿螺栓和适配螺母，需核实钉头、夹长和支架空间。此方案待核实，随附螺钉不按 M3 处理。",
+  "revision": "ACFAN00268A",
+  "adapter": "workbench",
+  "review": {
+    "parts": 40,
+    "triangles": 459618,
+    "materials": 37,
+    "grades": {
+      "verified": 5,
+      "observed": 20,
+      "inferred": 15
+    },
+    "thumbnail": {
+      "recipe": "studio-2",
+      "renderer": "webgl"
+    }
+  }
+}
