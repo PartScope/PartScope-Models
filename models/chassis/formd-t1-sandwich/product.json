@@ -1619,6 +1619,34 @@
         ]
       },
       {
+        "owner": "fan-rail-gpu-rear",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -123.337,
+          56.947,
+          -59.12
+        ],
+        "max": [
+          -120.363,
+          59.921,
+          -57.339
+        ]
+      },
+      {
+        "owner": "fan-rail-gpu-front",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -15.177,
+          56.947,
+          -59.12
+        ],
+        "max": [
+          -12.203,
+          59.921,
+          -57.339
+        ]
+      },
+      {
         "owner": "aio-rail-gpu",
         "label": "顶架折边",
         "min": [
@@ -1658,6 +1686,34 @@
           2.63,
           64.264,
           -59.167
+        ]
+      },
+      {
+        "owner": "aio-rail-gpu-rear",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -123.337,
+          56.947,
+          -59.12
+        ],
+        "max": [
+          -120.363,
+          59.921,
+          -57.339
+        ]
+      },
+      {
+        "owner": "aio-rail-gpu-front",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -15.177,
+          56.947,
+          -59.12
+        ],
+        "max": [
+          -12.203,
+          59.921,
+          -57.339
         ]
       },
       {
@@ -1801,6 +1857,34 @@
         ]
       },
       {
+        "owner": "fan-rail-mb-rear",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -123.337,
+          56.947,
+          57.305
+        ],
+        "max": [
+          -120.363,
+          59.921,
+          59.086
+        ]
+      },
+      {
+        "owner": "fan-rail-mb-front",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -15.177,
+          56.947,
+          57.305
+        ],
+        "max": [
+          -12.203,
+          59.921,
+          59.086
+        ]
+      },
+      {
         "owner": "aio-rail-mb",
         "label": "顶架折边",
         "min": [
@@ -1840,6 +1924,34 @@
           2.63,
           64.264,
           59.863
+        ]
+      },
+      {
+        "owner": "aio-rail-mb-rear",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -123.337,
+          56.947,
+          57.305
+        ],
+        "max": [
+          -120.363,
+          59.921,
+          59.086
+        ]
+      },
+      {
+        "owner": "aio-rail-mb-front",
+        "label": "顶架固定螺钉内端",
+        "min": [
+          -15.177,
+          56.947,
+          57.305
+        ],
+        "max": [
+          -12.203,
+          59.921,
+          59.086
         ]
       },
       {
@@ -5787,16 +5899,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x47-full",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -5878,16 +5998,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x47-full",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -6896,6 +7024,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -6935,6 +7091,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -7078,6 +7262,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -7117,6 +7329,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -11122,16 +11362,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -12140,6 +12388,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -12179,6 +12455,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -12322,6 +12626,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -12361,6 +12693,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -16386,16 +16746,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -17404,6 +17772,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -17443,6 +17839,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -17586,6 +18010,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -17625,6 +18077,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -21608,16 +22088,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -22626,6 +23114,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -22665,6 +23181,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -22808,6 +23352,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -22847,6 +23419,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -26859,16 +27459,24 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "gpu": "asus-rtx-5060-lp",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -27877,6 +28485,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -27916,6 +28552,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -28059,6 +28723,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -28098,6 +28790,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -32077,15 +32797,23 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -33094,6 +33822,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -33133,6 +33889,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -33276,6 +34060,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -33315,6 +34127,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -37337,15 +38177,23 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -38354,6 +39202,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -38393,6 +39269,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -38536,6 +39440,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -38575,6 +39507,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -42545,15 +43505,23 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -42637,66 +43605,66 @@
                 },
                 {
                   "id": "upper-rear",
-                  "owner": "fan-rail-gpu",
-                  "label": "机尾顶架靠侧板的上缘",
-                  "role": "channel",
-                  "at": [
-                    -106.37,
-                    97.984,
-                    -60.017
-                  ],
-                  "size": [
-                    30,
-                    14,
-                    9
-                  ]
-                },
-                {
-                  "id": "upper-front",
-                  "owner": "fan-rail-gpu",
-                  "label": "主板端扇框上缘前角",
-                  "role": "channel",
-                  "at": [
-                    4.63,
-                    98.984,
-                    -60.017
-                  ],
-                  "size": [
-                    29,
-                    14,
-                    9
-                  ]
-                },
-                {
-                  "id": "upper-bend",
-                  "owner": "fan-rail-gpu",
-                  "label": "靠电源端顶架的余弯区",
+                  "owner": "ac-inlet",
+                  "label": "机尾交流口与后扇之间的转弯区",
                   "role": "slack",
                   "at": [
-                    19.63,
-                    97.984,
-                    -4.917
+                    -116.37,
+                    67.984,
+                    -53.017
                   ],
                   "size": [
-                    18,
-                    18,
-                    36
+                    17,
+                    19,
+                    16
+                  ]
+                },
+                {
+                  "id": "upper-cross",
+                  "owner": "strut-mb",
+                  "label": "后扇与机尾之间的横向空隙",
+                  "role": "window",
+                  "at": [
+                    -121.37,
+                    66.984,
+                    15.983
+                  ],
+                  "size": [
+                    12,
+                    26,
+                    37
+                  ]
+                },
+                {
+                  "id": "upper-board",
+                  "owner": "strut-mb",
+                  "label": "顶架下方靠主板的上缘",
+                  "role": "channel",
+                  "at": [
+                    -72.37,
+                    47.984,
+                    29.983
+                  ],
+                  "size": [
+                    45,
+                    13,
+                    22
                   ]
                 },
                 {
                   "id": "upper-bay",
-                  "owner": "psu-cradle",
-                  "label": "模组面靠主板侧的下折区",
-                  "role": "window",
+                  "owner": "strut-mb",
+                  "label": "内存上方朝电源的回弯区",
+                  "role": "slack",
                   "at": [
-                    22.63,
-                    32.984,
-                    5.083
+                    19.63,
+                    45.984,
+                    35.983
                   ],
                   "size": [
-                    18,
-                    58,
-                    20
+                    26,
+                    19,
+                    33
                   ]
                 },
                 {
@@ -42721,14 +43689,14 @@
                   "label": "主板边与电源之间",
                   "role": "channel",
                   "at": [
-                    21.03,
-                    0.984,
-                    5.083
+                    21.63,
+                    -10.016,
+                    4.083
                   ],
                   "size": [
-                    15,
-                    46,
-                    20
+                    16,
+                    54,
+                    27
                   ]
                 },
                 {
@@ -42737,13 +43705,13 @@
                   "label": "电源托架后方回弯",
                   "role": "slack",
                   "at": [
-                    11.03,
-                    -63.016,
-                    5.083
+                    10.63,
+                    -64.016,
+                    3.083
                   ],
                   "size": [
-                    20,
-                    45,
+                    22,
+                    47,
                     20
                   ]
                 },
@@ -43007,15 +43975,15 @@
                   "family": "ac",
                   "via": [
                     "upper-rear",
-                    "upper-front",
-                    "upper-bend",
+                    "upper-cross",
+                    "upper-board",
                     "upper-bay",
                     "sfx-lane",
                     "sfx-return"
                   ],
                   "steps": [
                     "拆下顶架，交流延长线穿入机尾后，先把侧出护套的弯位留在显卡端。板后过程参照同版拆开照片，视频只看得见两端。",
-                    "窄档横架接近侧网，试沿顶架靠侧板的上缘收线，再绕过后扇前角。此段由实模间隙推定，须固定在扇框外缘且不挡叶轮。安装厚风扇或冷排时需重新评估。",
+                    "窄档横架靠近侧网。根据实模间隙推定，可从机尾与后扇之间转向主板侧，沿顶架下方绕过内存上缘，再沿电源后缘下行。固定时避开扇叶、顶架螺钉和 CPU 供电线。换装冷排后要重新核对水室和软管。",
                     "再插电源底部的直角弯头，确认开关能拨动，线束不压在底盖或风扇叶轮上。"
                   ],
                   "evidence": [
@@ -43626,6 +44594,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -43665,6 +44661,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -43808,6 +44832,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -43847,6 +44899,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -47846,15 +48926,23 @@
             "memory": "kvr56u46bs8-16",
             "count": 1,
             "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
             "cooler": "axp90-x53",
             "psu": "corsair-sf1000",
             "fan": "nf-a12x25-g2-pwm",
             "fanSlot": "roof-rear",
+            "bareFan": true,
             "fans": [
               {
                 "id": "nf-a12x25-g2-pwm",
                 "slot": "roof-rear",
                 "quarter": 3,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x25-g2-pwm",
+                "slot": "roof-front",
+                "quarter": 1,
                 "bare": true
               }
             ],
@@ -47938,66 +49026,66 @@
                 },
                 {
                   "id": "upper-rear",
-                  "owner": "fan-rail-gpu",
-                  "label": "机尾顶架靠侧板的上缘",
-                  "role": "channel",
-                  "at": [
-                    -106.37,
-                    97.984,
-                    -60.017
-                  ],
-                  "size": [
-                    30,
-                    14,
-                    9
-                  ]
-                },
-                {
-                  "id": "upper-front",
-                  "owner": "fan-rail-gpu",
-                  "label": "主板端扇框上缘前角",
-                  "role": "channel",
-                  "at": [
-                    4.63,
-                    98.984,
-                    -60.017
-                  ],
-                  "size": [
-                    29,
-                    14,
-                    9
-                  ]
-                },
-                {
-                  "id": "upper-bend",
-                  "owner": "fan-rail-gpu",
-                  "label": "靠电源端顶架的余弯区",
+                  "owner": "ac-inlet",
+                  "label": "机尾交流口与后扇之间的转弯区",
                   "role": "slack",
                   "at": [
-                    19.63,
-                    97.984,
-                    -9.917
+                    -116.37,
+                    67.984,
+                    -53.017
                   ],
                   "size": [
-                    18,
-                    18,
-                    36
+                    17,
+                    19,
+                    16
+                  ]
+                },
+                {
+                  "id": "upper-cross",
+                  "owner": "strut-mb",
+                  "label": "后扇与机尾之间的横向空隙",
+                  "role": "window",
+                  "at": [
+                    -121.37,
+                    66.984,
+                    15.983
+                  ],
+                  "size": [
+                    12,
+                    26,
+                    37
+                  ]
+                },
+                {
+                  "id": "upper-board",
+                  "owner": "strut-mb",
+                  "label": "顶架下方靠主板的上缘",
+                  "role": "channel",
+                  "at": [
+                    -72.37,
+                    47.984,
+                    29.983
+                  ],
+                  "size": [
+                    45,
+                    13,
+                    22
                   ]
                 },
                 {
                   "id": "upper-bay",
-                  "owner": "psu-cradle",
-                  "label": "模组面靠主板侧的下折区",
-                  "role": "window",
+                  "owner": "strut-mb",
+                  "label": "内存上方朝电源的回弯区",
+                  "role": "slack",
                   "at": [
-                    22.63,
-                    32.984,
-                    0.083
+                    19.63,
+                    45.984,
+                    35.983
                   ],
                   "size": [
-                    18,
-                    58,
-                    20
+                    26,
+                    19,
+                    33
                   ]
                 },
                 {
@@ -48022,14 +49110,14 @@
                   "label": "主板边与电源之间",
                   "role": "channel",
                   "at": [
-                    21.03,
-                    0.984,
-                    0.083
+                    21.63,
+                    -10.016,
+                    -0.917
                   ],
                   "size": [
-                    15,
-                    46,
-                    20
+                    16,
+                    54,
+                    27
                   ]
                 },
                 {
@@ -48038,13 +49126,13 @@
                   "label": "电源托架后方回弯",
                   "role": "slack",
                   "at": [
-                    11.03,
-                    -63.016,
-                    0.083
+                    10.63,
+                    -64.016,
+                    -1.917
                   ],
                   "size": [
-                    20,
-                    45,
+                    22,
+                    47,
                     20
                   ]
                 },
@@ -48308,15 +49396,15 @@
                   "family": "ac",
                   "via": [
                     "upper-rear",
-                    "upper-front",
-                    "upper-bend",
+                    "upper-cross",
+                    "upper-board",
                     "upper-bay",
                     "sfx-lane",
                     "sfx-return"
                   ],
                   "steps": [
                     "拆下顶架，交流延长线穿入机尾后，先把侧出护套的弯位留在显卡端。板后过程参照同版拆开照片，视频只看得见两端。",
-                    "窄档横架接近侧网，试沿顶架靠侧板的上缘收线，再绕过后扇前角。此段由实模间隙推定，须固定在扇框外缘且不挡叶轮。安装厚风扇或冷排时需重新评估。",
+                    "窄档横架靠近侧网。根据实模间隙推定，可从机尾与后扇之间转向主板侧，沿顶架下方绕过内存上缘，再沿电源后缘下行。固定时避开扇叶、顶架螺钉和 CPU 供电线。换装冷排后要重新核对水室和软管。",
                     "再插电源底部的直角弯头，确认开关能拨动，线束不压在底盖或风扇叶轮上。"
                   ],
                   "evidence": [
@@ -48927,6 +50015,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "fan-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
                 "owner": "aio-rail-gpu",
                 "label": "顶架折边",
                 "min": [
@@ -48966,6 +50082,34 @@
                   2.63,
                   64.264,
                   -59.167
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  -57.339
+                ]
+              },
+              {
+                "owner": "aio-rail-gpu-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  -59.12
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  -57.339
                 ]
               },
               {
@@ -49109,6 +50253,34 @@
                 ]
               },
               {
+                "owner": "fan-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "fan-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
                 "owner": "aio-rail-mb",
                 "label": "顶架折边",
                 "min": [
@@ -49148,6 +50320,34 @@
                   2.63,
                   64.264,
                   59.863
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-rear",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -123.337,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -120.363,
+                  59.921,
+                  59.086
+                ]
+              },
+              {
+                "owner": "aio-rail-mb-front",
+                "label": "顶架固定螺钉内端",
+                "min": [
+                  -15.177,
+                  56.947,
+                  57.305
+                ],
+                "max": [
+                  -12.203,
+                  59.921,
+                  59.086
                 ]
               },
               {
@@ -53245,8 +54445,8 @@
     "id": "formd-t1-sandwich",
     "sku": "T1 SW V2.1",
     "category": "chassis",
-    "rev": "1.0.1",
-    "hash": "v-e255101239b349",
+    "rev": "1.0.2",
+    "hash": "v-847002411fd846",
     "scope": "FormD T1 Sandwich V2.1，黑色 CNC 阳极氧化侧网与 PCIe 4.0 ×16 银蓝转接线。主板与显卡背靠背，顶部排风。十档间距按配置器和 V8 手册配准。机身尺寸不含脚垫、尾部入口与手拧件。孔径、局部铣深、隐藏紧固件、线束收纳和补片安装按图推定。风扇、冷排、电源及其紧固件另配。USB-C、后部按钮、侧装水冷架与旅行套件均为选件。",
     "width": 340.26,
     "height": 223.968,

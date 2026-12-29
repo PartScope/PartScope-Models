@@ -1,0 +1,1515 @@
+{
+  "name": "VIDA 240 SLIM",
+  "info": {
+    "size": [
+      74,
+      74,
+      41
+    ],
+    "contact": [
+      -37.63699,
+      -69.57912,
+      -67.8458
+    ],
+    "offset": [
+      0,
+      0,
+      20.5
+    ],
+    "spec": "https://gzhls.at/blob/ldb/d/2/5/2/1591df42d5567e8dd22ca19fe2189584a4c2.pdf#page=1",
+    "manual": "https://gzhls.at/blob/ldb/f/f/e/c/0daf05ee620ff6d283697cbcd6be41f365e0.pdf",
+    "sockets": [
+      "AM5",
+      "AM4",
+      "LGA1700",
+      "LGA1851"
+    ],
+    "mountKits": [
+      {
+        "sockets": [
+          "AM5",
+          "AM4"
+        ],
+        "ids": [
+          "amd-bracket",
+          "amd-posts",
+          "amd-springs",
+          "amd-nuts"
+        ],
+        "mountTurns": [
+          0,
+          2
+        ],
+        "retainClips": false,
+        "zones": [
+          "spine",
+          "bridge-s",
+          "leg-sw",
+          "bolt-sw",
+          "leg-se",
+          "bolt-se",
+          "bridge-n",
+          "leg-nw",
+          "bolt-nw",
+          "leg-ne",
+          "bolt-ne"
+        ],
+        "orientationUrl": "https://gzhls.at/blob/ldb/f/f/e/c/0daf05ee620ff6d283697cbcd6be41f365e0.pdf#page=4"
+      },
+      {
+        "sockets": [
+          "LGA1700",
+          "LGA1851"
+        ],
+        "ids": [
+          "intel-bracket",
+          "intel-posts",
+          "intel-springs",
+          "intel-nuts",
+          "intel-back",
+          "intel-pads"
+        ],
+        "mountTurns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "retainClips": false,
+        "zones": [
+          "i-spine",
+          "i-bridge-s",
+          "i-leg-sw",
+          "i-bolt-sw",
+          "i-leg-se",
+          "i-bolt-se",
+          "i-bridge-n",
+          "i-leg-nw",
+          "i-bolt-nw",
+          "i-leg-ne",
+          "i-bolt-ne"
+        ],
+        "orientationUrl": "https://gzhls.at/blob/ldb/f/f/e/c/0daf05ee620ff6d283697cbcd6be41f365e0.pdf#page=6",
+        "source": "https://www.newegg.com/silverstone-liquid-cooling-system/p/13C-0060-000C0"
+      }
+    ],
+    "mountTurns": [
+      0,
+      2
+    ],
+    "orientationUrl": "https://gzhls.at/blob/ldb/f/f/e/c/0daf05ee620ff6d283697cbcd6be41f365e0.pdf#page=4",
+    "fixedParts": [
+      "amd-posts",
+      "amd-springs",
+      "amd-nuts",
+      "intel-posts",
+      "intel-springs",
+      "intel-nuts",
+      "intel-back",
+      "intel-pads"
+    ],
+    "fanParts": [
+      "fan-1-frame",
+      "fan-1-pads",
+      "fan-1-brace",
+      "fan-1-root",
+      "fan-1-rotor",
+      "fan-1-hub",
+      "fan-1-magnet",
+      "fan-1-shaft",
+      "fan-1-bearing",
+      "fan-1-pcb",
+      "fan-1-driver",
+      "fan-1-stator",
+      "fan-1-winding",
+      "fan-1-lights",
+      "fan-1-label",
+      "fan-1-screws",
+      "fan-1-pwm",
+      "fan-1-argb",
+      "fan-2-frame",
+      "fan-2-pads",
+      "fan-2-brace",
+      "fan-2-root",
+      "fan-2-rotor",
+      "fan-2-hub",
+      "fan-2-magnet",
+      "fan-2-shaft",
+      "fan-2-bearing",
+      "fan-2-pcb",
+      "fan-2-driver",
+      "fan-2-stator",
+      "fan-2-winding",
+      "fan-2-lights",
+      "fan-2-label",
+      "fan-2-screws",
+      "fan-2-pwm",
+      "fan-2-argb"
+    ],
+    "fanCenter": [
+      -22,
+      147,
+      30
+    ],
+    "clipParts": [],
+    "fitHidden": [
+      "rail-short",
+      "led-controller",
+      "sata-input",
+      "led-branch",
+      "pump-wire",
+      "head-led",
+      "fan-1-pwm",
+      "fan-1-argb",
+      "fan-2-pwm",
+      "fan-2-argb",
+      "pwm-y",
+      "led-sync"
+    ],
+    "zones": [
+      {
+        "id": "base",
+        "label": "铜底及水道腔",
+        "min": [
+          -30,
+          -30,
+          0
+        ],
+        "max": [
+          30,
+          30,
+          8
+        ]
+      },
+      {
+        "id": "body-0",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -18.458843108084782,
+          -37,
+          8
+        ],
+        "max": [
+          18.458843108084782,
+          -32.06666666666666,
+          41
+        ]
+      },
+      {
+        "id": "body-1",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -25.15516293372441,
+          -32.06666666666666,
+          8
+        ],
+        "max": [
+          25.15516293372441,
+          -27.13333333333333,
+          41
+        ]
+      },
+      {
+        "id": "body-2",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -29.6,
+          -27.133333333333333,
+          8
+        ],
+        "max": [
+          29.6,
+          -22.2,
+          41
+        ]
+      },
+      {
+        "id": "body-3",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -32.724031264839944,
+          -22.2,
+          8
+        ],
+        "max": [
+          32.724031264839944,
+          -17.266666666666666,
+          41
+        ]
+      },
+      {
+        "id": "body-4",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -34.883934538536344,
+          -17.266666666666666,
+          8
+        ],
+        "max": [
+          34.883934538536344,
+          -12.333333333333332,
+          41
+        ]
+      },
+      {
+        "id": "body-5",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -36.252448193191036,
+          -12.333333333333332,
+          8
+        ],
+        "max": [
+          36.252448193191036,
+          -7.399999999999999,
+          41
+        ]
+      },
+      {
+        "id": "body-6",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -36.91768621616956,
+          -7.399999999999999,
+          8
+        ],
+        "max": [
+          36.91768621616956,
+          -2.466666666666665,
+          41
+        ]
+      },
+      {
+        "id": "body-7",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -37,
+          -2.4666666666666686,
+          8
+        ],
+        "max": [
+          37,
+          2.466666666666665,
+          41
+        ]
+      },
+      {
+        "id": "body-8",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -36.91768621616956,
+          2.4666666666666686,
+          8
+        ],
+        "max": [
+          36.91768621616956,
+          7.400000000000002,
+          41
+        ]
+      },
+      {
+        "id": "body-9",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -36.252448193191036,
+          7.399999999999999,
+          8
+        ],
+        "max": [
+          36.252448193191036,
+          12.333333333333332,
+          41
+        ]
+      },
+      {
+        "id": "body-10",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -34.883934538536344,
+          12.333333333333336,
+          8
+        ],
+        "max": [
+          34.883934538536344,
+          17.26666666666667,
+          41
+        ]
+      },
+      {
+        "id": "body-11",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -32.724031264839944,
+          17.266666666666666,
+          8
+        ],
+        "max": [
+          32.724031264839944,
+          22.2,
+          41
+        ]
+      },
+      {
+        "id": "body-12",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -29.599999999999998,
+          22.200000000000003,
+          8
+        ],
+        "max": [
+          29.599999999999998,
+          27.133333333333336,
+          41
+        ]
+      },
+      {
+        "id": "body-13",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -25.155162933724398,
+          27.13333333333334,
+          8
+        ],
+        "max": [
+          25.155162933724398,
+          32.06666666666668,
+          41
+        ]
+      },
+      {
+        "id": "body-14",
+        "label": "圆筒主壳及折面透光盖",
+        "min": [
+          -18.458843108084782,
+          32.06666666666666,
+          8
+        ],
+        "max": [
+          18.458843108084782,
+          37,
+          41
+        ]
+      },
+      {
+        "id": "seat-s",
+        "label": "进回水固定接头",
+        "min": [
+          -38.8,
+          -19.5,
+          5.2
+        ],
+        "max": [
+          -29,
+          -8.5,
+          16
+        ]
+      },
+      {
+        "id": "seat-n",
+        "label": "进回水固定接头",
+        "min": [
+          -38.8,
+          8.5,
+          5.2
+        ],
+        "max": [
+          -29,
+          19.5,
+          16
+        ]
+      },
+      {
+        "id": "port-1",
+        "label": "弯头支点 1",
+        "min": [
+          -50.4,
+          8.6,
+          5.2
+        ],
+        "max": [
+          -39.6,
+          19.4,
+          16
+        ]
+      },
+      {
+        "id": "port-2",
+        "label": "弯头支点 2",
+        "min": [
+          -50.4,
+          -19.4,
+          5.2
+        ],
+        "max": [
+          -39.6,
+          -8.6,
+          16
+        ]
+      },
+      {
+        "id": "i-spine",
+        "label": "Intel I 型滑架侧梁",
+        "min": [
+          21.2,
+          -27.9,
+          6
+        ],
+        "max": [
+          29,
+          27.9,
+          7.9
+        ]
+      },
+      {
+        "id": "i-bridge-s",
+        "label": "Intel 横向压条",
+        "min": [
+          -27,
+          -28.9,
+          6
+        ],
+        "max": [
+          27,
+          -21.1,
+          7.9
+        ]
+      },
+      {
+        "id": "i-leg-sw",
+        "label": "Intel 压条支臂",
+        "min": [
+          -43.2,
+          -43.2,
+          6
+        ],
+        "max": [
+          -22.8,
+          -22.8,
+          7.9
+        ]
+      },
+      {
+        "id": "i-leg-se",
+        "label": "Intel 压条支臂",
+        "min": [
+          22.8,
+          -43.2,
+          6
+        ],
+        "max": [
+          43.2,
+          -22.8,
+          7.9
+        ]
+      },
+      {
+        "id": "i-bolt-sw",
+        "label": "Intel E 型螺柱及压帽",
+        "min": [
+          -43.3,
+          -43.3,
+          -14.4
+        ],
+        "max": [
+          -34.7,
+          -34.7,
+          19.65
+        ]
+      },
+      {
+        "id": "i-bolt-se",
+        "label": "Intel E 型螺柱及压帽",
+        "min": [
+          34.7,
+          -43.3,
+          -14.4
+        ],
+        "max": [
+          43.3,
+          -34.7,
+          19.65
+        ]
+      },
+      {
+        "id": "i-bridge-n",
+        "label": "Intel 横向压条",
+        "min": [
+          -27,
+          21.1,
+          6
+        ],
+        "max": [
+          27,
+          28.9,
+          7.9
+        ]
+      },
+      {
+        "id": "i-leg-nw",
+        "label": "Intel 压条支臂",
+        "min": [
+          -43.2,
+          22.8,
+          6
+        ],
+        "max": [
+          -22.8,
+          43.2,
+          7.9
+        ]
+      },
+      {
+        "id": "i-leg-ne",
+        "label": "Intel 压条支臂",
+        "min": [
+          22.8,
+          22.8,
+          6
+        ],
+        "max": [
+          43.2,
+          43.2,
+          7.9
+        ]
+      },
+      {
+        "id": "i-bolt-nw",
+        "label": "Intel E 型螺柱及压帽",
+        "min": [
+          -43.3,
+          34.7,
+          -14.4
+        ],
+        "max": [
+          -34.7,
+          43.3,
+          19.65
+        ]
+      },
+      {
+        "id": "i-bolt-ne",
+        "label": "Intel E 型螺柱及压帽",
+        "min": [
+          34.7,
+          34.7,
+          -14.4
+        ],
+        "max": [
+          43.3,
+          43.3,
+          19.65
+        ]
+      },
+      {
+        "id": "spine",
+        "label": "AMD 压条侧梁",
+        "min": [
+          21.2,
+          -45,
+          6
+        ],
+        "max": [
+          29,
+          45,
+          7.9
+        ]
+      },
+      {
+        "id": "leg-sw",
+        "label": "AMD 压条支臂",
+        "min": [
+          -31,
+          -45,
+          6
+        ],
+        "max": [
+          -23,
+          -25,
+          7.9
+        ]
+      },
+      {
+        "id": "leg-se",
+        "label": "AMD 压条支臂",
+        "min": [
+          23,
+          -45,
+          6
+        ],
+        "max": [
+          31,
+          -25,
+          7.9
+        ]
+      },
+      {
+        "id": "bridge-s",
+        "label": "AMD 横向压条",
+        "min": [
+          -31.4,
+          -28.9,
+          6
+        ],
+        "max": [
+          31.4,
+          -21.1,
+          7.9
+        ]
+      },
+      {
+        "id": "bolt-sw",
+        "label": "AMD 背板锁柱",
+        "min": [
+          -31.3,
+          -49.3,
+          -9.224
+        ],
+        "max": [
+          -22.7,
+          -40.7,
+          21.5
+        ]
+      },
+      {
+        "id": "bolt-se",
+        "label": "AMD 背板锁柱",
+        "min": [
+          22.7,
+          -49.3,
+          -9.224
+        ],
+        "max": [
+          31.3,
+          -40.7,
+          21.5
+        ]
+      },
+      {
+        "id": "leg-nw",
+        "label": "AMD 压条支臂",
+        "min": [
+          -31,
+          25,
+          6
+        ],
+        "max": [
+          -23,
+          45,
+          7.9
+        ]
+      },
+      {
+        "id": "leg-ne",
+        "label": "AMD 压条支臂",
+        "min": [
+          23,
+          25,
+          6
+        ],
+        "max": [
+          31,
+          45,
+          7.9
+        ]
+      },
+      {
+        "id": "bridge-n",
+        "label": "AMD 横向压条",
+        "min": [
+          -31.4,
+          21.1,
+          6
+        ],
+        "max": [
+          31.4,
+          28.9,
+          7.9
+        ]
+      },
+      {
+        "id": "bolt-nw",
+        "label": "AMD 背板锁柱",
+        "min": [
+          -31.3,
+          40.7,
+          -9.224
+        ],
+        "max": [
+          -22.7,
+          49.3,
+          21.5
+        ]
+      },
+      {
+        "id": "bolt-ne",
+        "label": "AMD 背板锁柱",
+        "min": [
+          22.7,
+          40.7,
+          -9.224
+        ],
+        "max": [
+          31.3,
+          49.3,
+          21.5
+        ]
+      }
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-1-rotor",
+          "fan-1-hub",
+          "fan-1-magnet",
+          "fan-1-shaft"
+        ],
+        "center": [
+          -59.63699,
+          77.42088,
+          -37.8458
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1,
+        "rpm": 1800
+      },
+      {
+        "ids": [
+          "fan-2-rotor",
+          "fan-2-hub",
+          "fan-2-magnet",
+          "fan-2-shaft"
+        ],
+        "center": [
+          60.36301,
+          77.42088,
+          -37.8458
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1,
+        "rpm": 1800
+      },
+      {
+        "ids": [
+          "pump-wheel"
+        ],
+        "center": [
+          60.36301,
+          77.42088,
+          -53.8458
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1,
+        "rpm": 4200
+      }
+    ],
+    "radiator": {
+      "mount": {
+        "owner": "rad-rear",
+        "version": 1,
+        "bore": 3.56,
+        "depth": 3.3,
+        "holes": [
+          [
+            -112.5,
+            -52.5
+          ],
+          [
+            -7.5,
+            -52.5
+          ],
+          [
+            -7.5,
+            52.5
+          ],
+          [
+            -112.5,
+            52.5
+          ],
+          [
+            7.5,
+            -52.5
+          ],
+          [
+            112.5,
+            -52.5
+          ],
+          [
+            112.5,
+            52.5
+          ],
+          [
+            7.5,
+            52.5
+          ]
+        ],
+        "fastener": {
+          "shaft": 3.01,
+          "major": 3.35,
+          "head": 7.4,
+          "height": 2.35,
+          "insert": 2.65,
+          "length": 18,
+          "grade": "inferred"
+        }
+      },
+      "size": [
+        275,
+        120,
+        22
+      ],
+      "center": [
+        3.36301,
+        77.42088,
+        -56.8458
+      ],
+      "at": [
+        0.36301,
+        77.42088,
+        -67.8458
+      ],
+      "into": [
+        0,
+        0,
+        1
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "span": 240,
+      "fanThickness": 15.4,
+      "stackDepth": 39.75,
+      "envelopeDepth": 40.35,
+      "parts": [
+        "rad-rear",
+        "rad-face",
+        "rad-side",
+        "rad-feed",
+        "rad-return",
+        "rad-filler",
+        "rad-pipes",
+        "rad-fins-a",
+        "rad-fins-b",
+        "rad-fins-c",
+        "rad-port-1",
+        "rad-port-2",
+        "pump-cover",
+        "pump-body",
+        "pump-wheel",
+        "pump-stator",
+        "pump-coils",
+        "pump-board",
+        "pump-root",
+        "pump-wire",
+        "fan-1-frame",
+        "fan-1-pads",
+        "fan-1-brace",
+        "fan-1-root",
+        "fan-1-rotor",
+        "fan-1-hub",
+        "fan-1-magnet",
+        "fan-1-shaft",
+        "fan-1-bearing",
+        "fan-1-pcb",
+        "fan-1-driver",
+        "fan-1-stator",
+        "fan-1-winding",
+        "fan-1-lights",
+        "fan-1-label",
+        "fan-1-screws",
+        "fan-1-pwm",
+        "fan-1-argb",
+        "fan-2-frame",
+        "fan-2-pads",
+        "fan-2-brace",
+        "fan-2-root",
+        "fan-2-rotor",
+        "fan-2-hub",
+        "fan-2-magnet",
+        "fan-2-shaft",
+        "fan-2-bearing",
+        "fan-2-pcb",
+        "fan-2-driver",
+        "fan-2-stator",
+        "fan-2-winding",
+        "fan-2-lights",
+        "fan-2-label",
+        "fan-2-screws",
+        "fan-2-pwm",
+        "fan-2-argb"
+      ],
+      "fans": [
+        {
+          "label": "CC12015H12S · 回水端",
+          "center": [
+            -59.63699,
+            77.42088,
+            -37.8458
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "frame": "fan-1-frame",
+          "rotor": "fan-1-rotor",
+          "extra": [
+            "fan-1-pads",
+            "fan-1-brace",
+            "fan-1-root",
+            "fan-1-hub",
+            "fan-1-magnet",
+            "fan-1-shaft",
+            "fan-1-bearing",
+            "fan-1-pcb",
+            "fan-1-driver",
+            "fan-1-stator",
+            "fan-1-winding",
+            "fan-1-lights",
+            "fan-1-label",
+            "fan-1-pwm",
+            "fan-1-argb"
+          ],
+          "screws": "fan-1-screws",
+          "fastenerParts": [
+            "fan-1-screws"
+          ],
+          "fastenerDepth": 2.35,
+          "fastener": {
+            "shaft": 3.01,
+            "major": 3.35,
+            "head": 7.4,
+            "height": 2.35,
+            "insert": 2.6,
+            "length": 18,
+            "grade": "inferred"
+          },
+          "size": 120,
+          "thickness": 15.4,
+          "padDepth": 0.6,
+          "frameDepth": 15.4,
+          "bareFrameDepth": 15.4,
+          "envelopeDepth": 16,
+          "padOverhang": 0.6,
+          "padParts": [
+            "fan-1-pads"
+          ],
+          "mountDepth": 17.75,
+          "pitch": 105,
+          "flow": [
+            0,
+            0,
+            -1
+          ],
+          "holes": [
+            [
+              -112.13699,
+              24.92088,
+              -37.8458
+            ],
+            [
+              -7.13699,
+              24.92088,
+              -37.8458
+            ],
+            [
+              -7.13699,
+              129.92088,
+              -37.8458
+            ],
+            [
+              -112.13699,
+              129.92088,
+              -37.8458
+            ]
+          ],
+          "exit": [
+            -119.63699,
+            99.42088,
+            -39.8458
+          ]
+        },
+        {
+          "label": "CC12015H12S · 泵端",
+          "center": [
+            60.36301,
+            77.42088,
+            -37.8458
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "frame": "fan-2-frame",
+          "rotor": "fan-2-rotor",
+          "extra": [
+            "fan-2-pads",
+            "fan-2-brace",
+            "fan-2-root",
+            "fan-2-hub",
+            "fan-2-magnet",
+            "fan-2-shaft",
+            "fan-2-bearing",
+            "fan-2-pcb",
+            "fan-2-driver",
+            "fan-2-stator",
+            "fan-2-winding",
+            "fan-2-lights",
+            "fan-2-label",
+            "fan-2-pwm",
+            "fan-2-argb"
+          ],
+          "screws": "fan-2-screws",
+          "fastenerParts": [
+            "fan-2-screws"
+          ],
+          "fastenerDepth": 2.35,
+          "fastener": {
+            "shaft": 3.01,
+            "major": 3.35,
+            "head": 7.4,
+            "height": 2.35,
+            "insert": 2.6,
+            "length": 18,
+            "grade": "inferred"
+          },
+          "size": 120,
+          "thickness": 15.4,
+          "padDepth": 0.6,
+          "frameDepth": 15.4,
+          "bareFrameDepth": 15.4,
+          "envelopeDepth": 16,
+          "padOverhang": 0.6,
+          "padParts": [
+            "fan-2-pads"
+          ],
+          "mountDepth": 17.75,
+          "pitch": 105,
+          "flow": [
+            0,
+            0,
+            -1
+          ],
+          "holes": [
+            [
+              7.86301,
+              24.92088,
+              -37.8458
+            ],
+            [
+              112.86301,
+              24.92088,
+              -37.8458
+            ],
+            [
+              112.86301,
+              129.92088,
+              -37.8458
+            ],
+            [
+              7.86301,
+              129.92088,
+              -37.8458
+            ]
+          ],
+          "exit": [
+            120.36301,
+            55.42088,
+            -39.8458
+          ]
+        }
+      ],
+      "hoses": [
+        {
+          "id": "hose-1",
+          "fromOwner": "port-1",
+          "fromAxis": [
+            0,
+            0,
+            1
+          ],
+          "toAxis": [
+            0,
+            0,
+            1
+          ],
+          "toOwner": "rad-port-1",
+          "from": [
+            -82.63699,
+            -55.57912,
+            -36.8458
+          ],
+          "to": [
+            130.86301,
+            77.42088,
+            -34.8458
+          ],
+          "length": 375,
+          "nominal": 400,
+          "lengthGrade": "inferred",
+          "lengthSource": "https://www.coolpc.com.tw/mkt/da/silverstone/vida-240-slim/coolpc-vida240-slim-06.jpg",
+          "lengthNote": "原厂仅称 400 mm，未标测点。实拍按 105 mm 孔距与排体校正中线，估算压套间净段 375 mm，复核 360 至 390 mm。",
+          "radius": 6.5,
+          "minBendRadius": 35,
+          "bendGrade": "inferred",
+          "fromStraight": 6,
+          "toStraight": 6,
+          "collar": [
+            {
+              "offset": 0,
+              "length": 11,
+              "radius": 7.4
+            }
+          ],
+          "inletCollar": [
+            {
+              "offset": 0,
+              "length": 12.5,
+              "radius": 7.55
+            },
+            {
+              "offset": 12.5,
+              "length": 7.9,
+              "radius": 5.25
+            }
+          ],
+          "swivel": {
+            "pivot": [
+              -82.63699,
+              -55.57912,
+              -57.2458
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ],
+            "parts": [
+              "port-1"
+            ],
+            "min": -75,
+            "max": 90,
+            "radius": 7.55,
+            "grade": "inferred"
+          }
+        },
+        {
+          "id": "hose-2",
+          "fromOwner": "port-2",
+          "fromAxis": [
+            0,
+            0,
+            1
+          ],
+          "toAxis": [
+            0,
+            0,
+            1
+          ],
+          "toOwner": "rad-port-2",
+          "from": [
+            -82.63699,
+            -83.57912,
+            -36.8458
+          ],
+          "to": [
+            130.86301,
+            39.42088,
+            -34.8458
+          ],
+          "length": 375,
+          "nominal": 400,
+          "lengthGrade": "inferred",
+          "lengthSource": "https://www.coolpc.com.tw/mkt/da/silverstone/vida-240-slim/coolpc-vida240-slim-06.jpg",
+          "lengthNote": "原厂仅称 400 mm，未标测点。实拍按 105 mm 孔距与排体校正中线，估算压套间净段 375 mm，复核 360 至 390 mm。",
+          "radius": 6.5,
+          "minBendRadius": 35,
+          "bendGrade": "inferred",
+          "fromStraight": 6,
+          "toStraight": 6,
+          "collar": [
+            {
+              "offset": 0,
+              "length": 11,
+              "radius": 7.4
+            }
+          ],
+          "inletCollar": [
+            {
+              "offset": 0,
+              "length": 12.5,
+              "radius": 7.55
+            },
+            {
+              "offset": 12.5,
+              "length": 7.9,
+              "radius": 5.25
+            }
+          ],
+          "swivel": {
+            "pivot": [
+              -82.63699,
+              -83.57912,
+              -57.2458
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ],
+            "parts": [
+              "port-2"
+            ],
+            "min": -90,
+            "max": 75,
+            "radius": 7.55,
+            "grade": "inferred"
+          }
+        }
+      ],
+      "note": "名义 22 mm 铝排和 16 mm 原扇，另计 2.35 mm 钉头。装机按刚性框厚 15.4 mm 计算，双面角垫外伸合计约 0.6 mm 不计入安装厚度。净合厚 37.4 mm，含钉帽约 39.75 mm。18 mm 杆在无附加夹层时估计插入 2.6 mm。换扇需按夹层厚度另配合适长度的螺钉，先复核插深及扁管距离。"
+    },
+    "loopLeads": {
+      "version": 1,
+      "fixed": [],
+      "radiator": [
+        {
+          "id": "pump",
+          "at": [
+            90,
+            54,
+            -1.8
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "part": "pump-root",
+          "usage": "pump",
+          "location": "排背泵盖旁向管端悬出",
+          "device": "VIDA 240 SLIM · 三相六极泵",
+          "radius": 1.27,
+          "fromStraight": 4,
+          "exitGrade": "inferred",
+          "pins": 3,
+          "volts": 12,
+          "pitch": 2.54,
+          "amps": 0.39,
+          "ratedAmps": 0.39,
+          "ampBasis": "rated",
+          "wireLength": 340,
+          "lengthGrade": "inferred",
+          "source": "https://gzhls.at/blob/ldb/d/2/5/2/1591df42d5567e8dd22ca19fe2189584a4c2.pdf#page=1",
+          "note": "冷排背侧 2510 三针直流泵线由四钉盖靠管端侧面引出。按同款照片可跨排背至管端，估计在槽前向上并沿 +X 切向出线。0.39 A 为额定值，起动峰值未知。按同版折线束估算全线约 400 mm，固定段约 60 mm，余长须实测。"
+        }
+      ],
+      "fanChain": {
+        "usage": "cpu",
+        "location": "原装 120 × 16 mm 薄扇",
+        "device": "CC12015H12S",
+        "offset": [
+          -60,
+          22,
+          -2
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "exits": [
+          {
+            "offset": [
+              -60,
+              22,
+              -2
+            ],
+            "axis": [
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "offset": [
+              60,
+              -22,
+              -2
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "limit": 1,
+        "pins": 4,
+        "volts": 12,
+        "pitch": 2.54,
+        "labelAmps": 0.32,
+        "amps": 0.32,
+        "ampBasis": "label",
+        "wireLength": 330,
+        "lengthGrade": "inferred",
+        "radius": 1.43,
+        "fromStraight": 4,
+        "exitGrade": "inferred",
+        "source": "https://www.enostech.com/silverstone-vida-240-slim-aio-review/",
+        "note": "两扇独立出线。背标 DC12V 0.32AMP，双扇合计 0.64 A，起动峰值未知。两扇均沿宽肋线槽向外转入双法兰内侧，再往各自端箱引出。线长按折束照片估计，已扣除框内固定线。可接原配一分二线。"
+      },
+      "splitter": {
+        "id": "pwm-y",
+        "trunk": 5,
+        "branches": [
+          150,
+          150
+        ],
+        "tach": 0,
+        "grade": "inferred",
+        "source": "https://www.coolpc.com.tw/tw/shop/cooler/water-cooling/silverstone-vida-240-slim/",
+        "note": "原配 PWM Y 线在主板端四针母头尾部即分叉。编织段按实物图插头和 90 mm 扣具孔距估算，单路测速假设待核。"
+      },
+      "argb": [
+        {
+          "pins": 3,
+          "cores": 3,
+          "volts": 5,
+          "radius": 1.24,
+          "fromStraight": 4,
+          "exitGrade": "inferred",
+          "lengthGrade": "inferred",
+          "chain": true,
+          "connector": "sst-argb-3",
+          "outputLength": 45,
+          "source": "https://www.enostech.com/silverstone-vida-240-slim-aio-review/",
+          "id": "head-led",
+          "base": "head",
+          "part": "head-root",
+          "at": [
+            -38,
+            0,
+            9
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "wireLength": 320,
+          "location": "冷头双水口之间",
+          "device": "VIDA 冷头灯板",
+          "note": "单根三芯线从双接头之间引出，近端子分出专用公母对接头。输入长与末端分支估计，灯板负载未知。"
+        },
+        {
+          "pins": 3,
+          "cores": 3,
+          "volts": 5,
+          "radius": 1.24,
+          "fromStraight": 4,
+          "exitGrade": "inferred",
+          "lengthGrade": "inferred",
+          "chain": true,
+          "connector": "sst-argb-3",
+          "outputLength": 45,
+          "source": "https://www.enostech.com/silverstone-vida-240-slim-aio-review/",
+          "id": "rad-1-led",
+          "base": "rad-1",
+          "part": "fan-1-root",
+          "at": [
+            -60,
+            26,
+            -2
+          ],
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "wireLength": 330,
+          "location": "薄扇 1 灯线",
+          "device": "CC12015H12S · ARGB",
+          "note": "三芯灯线与 PWM 独立。末端专用公母头支持串接，输入长和末端分支估计，灯板负载未知。"
+        },
+        {
+          "pins": 3,
+          "cores": 3,
+          "volts": 5,
+          "radius": 1.24,
+          "fromStraight": 4,
+          "exitGrade": "inferred",
+          "lengthGrade": "inferred",
+          "chain": true,
+          "connector": "sst-argb-3",
+          "outputLength": 45,
+          "source": "https://www.enostech.com/silverstone-vida-240-slim-aio-review/",
+          "id": "rad-2-led",
+          "base": "rad-2",
+          "part": "fan-2-root",
+          "at": [
+            60,
+            -26,
+            -2
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "wireLength": 330,
+          "location": "薄扇 2 灯线",
+          "device": "CC12015H12S · ARGB",
+          "note": "三芯灯线与 PWM 独立。末端专用公母头支持串接，输入长和末端分支估计，灯板负载未知。"
+        }
+      ],
+      "argbAdapter": {
+        "id": "led-sync",
+        "connector": "sst-argb-3",
+        "board": "5v-4-1",
+        "wireLength": 250,
+        "grade": "inferred",
+        "source": "https://www.coolpc.com.tw/tw/shop/cooler/water-cooling/silverstone-vida-240-slim/",
+        "note": "原配专用灯串转 5 V 三针缺位母头，另有连续三孔兼容支线。线长依照片估算。原配 SATA 取电手控器为替代方案。"
+      }
+    },
+    "notes": [
+      "Intel 1700 使用 L 背板、E 交叉滚花柱、I 滑架和 C 弹簧帽。1851 依据同型号后续兼容表沿用 78 mm 孔阵。四向按方形孔阵推演，核对压杆、内存与 M.2 散热片。",
+      "AM4/AM5 保留原装背板，拆去两条塑料挂钩，装四柱和 AMD 滑入压架，交叉锁紧。机头顶盖能独立转动。以出管朝左为零度，转向时另查内存、供电散热罩和弯头。",
+      "两根橡胶管标称各 400 mm。厂家未标测点。按同款实拍校正和压套长度估计，可用软管净段约 375 mm。弯头向外 90° 与向内 75°、管外径 13 mm 和最小弯曲半径 35 mm 为装机估计，插深与实物限位待核。",
+      "排内泵独立 3 针直流供电。原配双扇 4 针 PWM 可经 Y 线共用 CPU_FAN。三组灯串接后转 5 V 三针缺位灯口，或用随附 SATA 控制器。线长和灯电流需实测。"
+    ]
+  },
+  "example": {
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "cpu",
+    "memory": "kvr56u46bs8-16",
+    "drive": "s990-2tb-bare",
+    "gpu": "asus-rtx-5060-lp",
+    "cooler": "silverstone-vida-240-slim",
+    "psu": "corsair-sf1000",
+    "chassis": "formd-t1-sandwich",
+    "count": 1,
+    "dimmSlot": "DIMMB1",
+    "omitCard": true,
+    "riserMount": "standard",
+    "caseProfile": "slot200",
+    "rail": "top-240",
+    "pumpTurn": 2
+  }
+}
