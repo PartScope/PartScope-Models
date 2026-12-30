@@ -1054,6 +1054,336 @@
         }
       ],
       "compactThickness": 1.765
-    }
+    },
+    "headers": [
+      {
+        "id": "EPS1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          57.17,
+          6.3,
+          12.78
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=31",
+        "volts": 12
+      },
+      {
+        "id": "EPS2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          77.47,
+          6.28,
+          12.78
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=31",
+        "volts": 12
+      },
+      {
+        "id": "ATX24",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          278.04,
+          100.44,
+          4.99
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=31"
+      },
+      {
+        "id": "FAN_HEADERS",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          200.16,
+          3.35,
+          9.82964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          200.16,
+          3.35,
+          2.387
+        ],
+        "usage": "cpu",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled",
+        "sharedControl": "A"
+      },
+      {
+        "id": "CPU_OPT",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          189.26,
+          3.35,
+          9.82964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          189.26,
+          3.35,
+          2.387
+        ],
+        "usage": "cpu-opt",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled",
+        "sharedControl": "A"
+      },
+      {
+        "id": "CHA_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          178.46,
+          3.36,
+          9.82964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          178.46,
+          3.36,
+          2.387
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled"
+      },
+      {
+        "id": "CHA_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          277.19,
+          65.39,
+          2.94
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          269.34,
+          65.39,
+          2.94
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled"
+      },
+      {
+        "id": "RAD_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          277.19,
+          223.62,
+          2.94
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          269.34,
+          223.62,
+          2.94
+        ],
+        "usage": "radiator",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled",
+        "sharedControl": "B"
+      },
+      {
+        "id": "RAD_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          269.3,
+          299.02,
+          9.82964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          269.3,
+          299.02,
+          2.387
+        ],
+        "usage": "radiator",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "Q-Fan Controlled",
+        "sharedControl": "B"
+      },
+      {
+        "id": "W_PUMP_PLUS1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          277.19,
+          54.48,
+          2.94
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          269.34,
+          54.48,
+          2.94
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 3,
+        "watts": 36,
+        "defaultSpeed": "Full Speed"
+      },
+      {
+        "id": "W_PUMP_PLUS2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          241.52,
+          299.12,
+          9.82964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=30",
+        "seat": [
+          241.52,
+          299.12,
+          2.387
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 3,
+        "watts": 36,
+        "defaultSpeed": "Full Speed"
+      }
+    ]
   }
 }

@@ -684,6 +684,359 @@
         }
       ],
       "compactThickness": 1.744
-    }
+    },
+    "headers": [
+      {
+        "id": "EPS1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          34.09,
+          39.66,
+          12.37
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=23",
+        "volts": 12
+      },
+      {
+        "id": "EPS2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          34.09,
+          18.65,
+          12.37
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=23",
+        "volts": 12
+      },
+      {
+        "id": "ATX24",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          286.101,
+          213,
+          5.19
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=23"
+      },
+      {
+        "id": "CPU_FAN",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          202.32794,
+          40.7415,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          202.32794,
+          40.7415,
+          2.447
+        ],
+        "usage": "cpu",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "CPU_OPT",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          202.32277,
+          48.29298,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          202.32277,
+          48.29298,
+          2.447
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "acceptsFan": true
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          44.28816,
+          6.15661,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          44.28816,
+          6.15661,
+          2.447
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "SYS_FAN2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          225.84002,
+          20.21479,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          225.84002,
+          20.21479,
+          2.447
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "SYS_FAN3",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          210.96492,
+          163.53267,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          210.96492,
+          163.53267,
+          2.447
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "SYS_FAN4",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          215.65,
+          298.3,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          215.65,
+          298.3,
+          2.447
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "FAN5_PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          42.51,
+          298.3,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          42.51,
+          298.3,
+          2.447
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "acceptsFan": true
+      },
+      {
+        "id": "FAN6_PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          27.52677,
+          165.03676,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          27.52677,
+          165.03676,
+          2.447
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "acceptsFan": true
+      },
+      {
+        "id": "FAN7_PUMP",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          233.56862,
+          20.20588,
+          9.88964
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-tachyon-ice_1003_e.pdf#page=25",
+        "seat": [
+          233.56862,
+          20.20588,
+          2.447
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "acceptsFan": true
+      }
+    ]
   }
 }
