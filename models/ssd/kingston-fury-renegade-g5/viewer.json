@@ -1,0 +1,3484 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "fingers"
+      },
+      {
+        "id": "mount"
+      },
+      {
+        "id": "test"
+      },
+      {
+        "id": "traces"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "nand-f1"
+      },
+      {
+        "id": "nand-f2"
+      },
+      {
+        "id": "nand-b1"
+      },
+      {
+        "id": "nand-b2"
+      },
+      {
+        "id": "dram"
+      },
+      {
+        "id": "input-ic"
+      },
+      {
+        "id": "buck-1"
+      },
+      {
+        "id": "buck-2"
+      },
+      {
+        "id": "buck-3"
+      },
+      {
+        "id": "buck-4"
+      },
+      {
+        "id": "buck-b1"
+      },
+      {
+        "id": "buck-b2"
+      },
+      {
+        "id": "inductors-f"
+      },
+      {
+        "id": "inductors-b"
+      },
+      {
+        "id": "clock"
+      },
+      {
+        "id": "bypass-f"
+      },
+      {
+        "id": "bypass-b"
+      },
+      {
+        "id": "signal-f"
+      },
+      {
+        "id": "signal-b"
+      },
+      {
+        "id": "front-label"
+      },
+      {
+        "id": "back-label"
+      }
+    ],
+    "shots": {
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "fingers": {
+        "main": {
+          "view": "detail",
+          "target": "fingers",
+          "frame": [
+            "fingers"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "mount": {
+        "main": {
+          "view": "detail",
+          "target": "mount",
+          "frame": [
+            "mount"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "test": {
+        "main": {
+          "view": "detail",
+          "target": "test",
+          "frame": [
+            "test"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "traces": {
+        "main": {
+          "view": "detail",
+          "target": "traces",
+          "frame": [
+            "traces"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "nand-f1": {
+        "main": {
+          "view": "detail",
+          "target": "nand-f1",
+          "frame": [
+            "nand-f1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "nand-f2": {
+        "main": {
+          "view": "detail",
+          "target": "nand-f2",
+          "frame": [
+            "nand-f2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "nand-b1": {
+        "main": {
+          "view": "detail",
+          "target": "nand-b1",
+          "frame": [
+            "nand-b1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "nand-b2": {
+        "main": {
+          "view": "detail",
+          "target": "nand-b2",
+          "frame": [
+            "nand-b2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "dram": {
+        "main": {
+          "view": "detail",
+          "target": "dram",
+          "frame": [
+            "dram"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "input-ic": {
+        "main": {
+          "view": "detail",
+          "target": "input-ic",
+          "frame": [
+            "input-ic"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-1": {
+        "main": {
+          "view": "detail",
+          "target": "buck-1",
+          "frame": [
+            "buck-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-2": {
+        "main": {
+          "view": "detail",
+          "target": "buck-2",
+          "frame": [
+            "buck-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-3": {
+        "main": {
+          "view": "detail",
+          "target": "buck-3",
+          "frame": [
+            "buck-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-4": {
+        "main": {
+          "view": "detail",
+          "target": "buck-4",
+          "frame": [
+            "buck-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-b1": {
+        "main": {
+          "view": "detail",
+          "target": "buck-b1",
+          "frame": [
+            "buck-b1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "buck-b2": {
+        "main": {
+          "view": "detail",
+          "target": "buck-b2",
+          "frame": [
+            "buck-b2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "inductors-f": {
+        "main": {
+          "view": "detail",
+          "target": "inductors-f",
+          "frame": [
+            "inductors-f"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "inductors-b": {
+        "main": {
+          "view": "detail",
+          "target": "inductors-b",
+          "frame": [
+            "inductors-b"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "clock": {
+        "main": {
+          "view": "detail",
+          "target": "clock",
+          "frame": [
+            "clock"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "bypass-f": {
+        "main": {
+          "view": "detail",
+          "target": "bypass-f",
+          "frame": [
+            "bypass-f"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "bypass-b": {
+        "main": {
+          "view": "detail",
+          "target": "bypass-b",
+          "frame": [
+            "bypass-b"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "signal-f": {
+        "main": {
+          "view": "detail",
+          "target": "signal-f",
+          "frame": [
+            "signal-f"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "signal-b": {
+        "main": {
+          "view": "detail",
+          "target": "signal-b",
+          "frame": [
+            "signal-b"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "front-label",
+            "back-label"
+          ]
+        }
+      },
+      "front-label": {
+        "main": {
+          "view": "detail",
+          "target": "front-label",
+          "frame": [
+            "front-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "back-label": {
+        "main": {
+          "view": "detail",
+          "target": "back-label",
+          "frame": [
+            "back-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      }
+    },
+    "pick": {
+      "pcb": "pcb",
+      "fingers": "fingers",
+      "mount": "mount",
+      "test": "test",
+      "traces": "traces",
+      "lands": "lands",
+      "controller": "controller",
+      "nand-f1": "nand-f1",
+      "nand-f2": "nand-f2",
+      "nand-b1": "nand-b1",
+      "nand-b2": "nand-b2",
+      "dram": "dram",
+      "input-ic": "input-ic",
+      "buck-1": "buck-1",
+      "buck-2": "buck-2",
+      "buck-3": "buck-3",
+      "buck-4": "buck-4",
+      "buck-b1": "buck-b1",
+      "buck-b2": "buck-b2",
+      "inductors-f": "inductors-f",
+      "inductors-b": "inductors-b",
+      "clock": "clock",
+      "bypass-f": "bypass-f",
+      "bypass-b": "bypass-b",
+      "signal-f": "signal-f",
+      "signal-b": "signal-b",
+      "front-label": "front-label",
+      "back-label": "back-label"
+    },
+    "markers": [
+      {
+        "part": "controller",
+        "owner": "controller",
+        "origin": [
+          55.2,
+          11.28,
+          1.7069999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "nand-f2",
+        "owner": "nand-f2",
+        "origin": [
+          38.65,
+          11.6,
+          1.7069999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "front-label",
+        "owner": "front-label",
+        "origin": [
+          38.08,
+          10.96,
+          1.825
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "back-label",
+        "owner": "back-label",
+        "origin": [
+          41.33,
+          10.93,
+          -1.825
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.358,
+          -0.772,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.03,
+          -0.115,
+          1
+        ],
+        "hidden": [
+          "front-label",
+          "back-label"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.35,
+          -1.18,
+          0.56
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "双面 M.2 2280 黑色印制板",
+      "name": "双面 M.2 2280 黑色印制板",
+      "subtitle": "双面 M.2 2280 黑色印制板",
+      "title": "双面 M.2 2280 黑色印制板",
+      "description": "以 SFYR2D/8T1 拆标照片配准。标称长宽 80 × 22 mm。板厚按 0.8 mm，短边开 M 键和固定半孔。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "fingers",
+      "part": "fingers",
+      "label": "M 键双面镀金触片",
+      "name": "M 键双面镀金触片",
+      "subtitle": "M 键双面镀金触片",
+      "title": "M 键双面镀金触片",
+      "description": "固定 0.50 mm 节距，正面 34 位、背面 33 位。共用标准触点的外形与镀层。保留 67 位公件原始几何。背面 15 条较暗的位置依据同版拆解作表面色调区别，未判定其电气连通状态。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "edge"
+    },
+    {
+      "id": "mount",
+      "part": "mount",
+      "label": "尾端接地半环",
+      "name": "尾端接地半环",
+      "subtitle": "尾端接地半环",
+      "title": "尾端接地半环",
+      "description": "固定槽以尾边中点定位，螺柱和压紧件由主板提供。背面接地铜面较正面宽。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ground"
+    },
+    {
+      "id": "test",
+      "part": "test",
+      "label": "尾部测试点与接地过孔",
+      "name": "尾部测试点与接地过孔",
+      "subtitle": "尾部测试点与接地过孔",
+      "title": "尾部测试点与接地过孔",
+      "description": "两列六行测试点，第一定位焊盘为方形。另一侧有两处独立圆、方焊点。镀层和钻径按裸板近照估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "traces",
+      "part": "traces",
+      "label": "双面走线与导通过孔",
+      "name": "双面走线与导通过孔",
+      "subtitle": "双面走线与导通过孔",
+      "title": "双面走线与导通过孔",
+      "description": "高速线扇出和背面密集扇孔区在去标照片可见。走线止于封装边缘，未读取内层网络和阻抗。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "routing"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "芯片焊盘阵列",
+      "name": "芯片焊盘阵列",
+      "subtitle": "芯片焊盘阵列",
+      "title": "芯片焊盘阵列",
+      "description": "正背面芯片下的镀层焊盘。焊球排布按对应封装和可见基板外形估算，未取得实盘钢网或 X 光资料。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "慧荣 SM2508G AC 主控",
+      "name": "慧荣 SM2508G AC 主控",
+      "subtitle": "慧荣 SM2508G AC 主控",
+      "title": "慧荣 SM2508G AC 主控",
+      "description": "慧荣 SM2508G AC。八条 NAND 通道，主机侧 PCIe 5.0 ×4，6 nm。金属盖台阶、外缘开口、基板和焊球独立成形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "controller"
+    },
+    {
+      "id": "nand-f1",
+      "part": "nand-f1",
+      "label": "正面 2 TB 闪存 · 尾端",
+      "name": "正面 2 TB 闪存 · 尾端",
+      "subtitle": "正面 2 TB 闪存 · 尾端",
+      "title": "正面 2 TB 闪存 · 尾端",
+      "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "nand-f2",
+      "part": "nand-f2",
+      "label": "正面 2 TB 闪存 · 内侧",
+      "name": "正面 2 TB 闪存 · 内侧",
+      "subtitle": "正面 2 TB 闪存 · 内侧",
+      "title": "正面 2 TB 闪存 · 内侧",
+      "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "nand-b1",
+      "part": "nand-b1",
+      "label": "背面 2 TB 闪存 · 尾端",
+      "name": "背面 2 TB 闪存 · 尾端",
+      "subtitle": "背面 2 TB 闪存 · 尾端",
+      "title": "背面 2 TB 闪存 · 尾端",
+      "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "nand-b2",
+      "part": "nand-b2",
+      "label": "背面 2 TB 闪存 · 内侧",
+      "name": "背面 2 TB 闪存 · 内侧",
+      "subtitle": "背面 2 TB 闪存 · 内侧",
+      "title": "背面 2 TB 闪存 · 内侧",
+      "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "nand"
+    },
+    {
+      "id": "dram",
+      "part": "dram",
+      "label": "美光 LPDDR4 缓存 · 8 GB",
+      "name": "美光 LPDDR4 缓存 · 8 GB",
+      "subtitle": "美光 LPDDR4 缓存 · 8 GB",
+      "title": "美光 LPDDR4 缓存 · 8 GB",
+      "description": "PCEVA 背面可读美光 D8CJN，按对应 MT53E2G32D4DE 的 64 Gb LPDDR4、14.5 × 10 × 1.14 mm、200 球建模。其他样品可能不同。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "dram"
+    },
+    {
+      "id": "input-ic",
+      "part": "input-ic",
+      "label": "端子旁电源 IC",
+      "name": "端子旁电源 IC",
+      "subtitle": "端子旁电源 IC",
+      "title": "端子旁电源 IC",
+      "description": "局部按 KitGuru 同版端子近照核验字形与位置。首行仅转录无歧义部分，末位数字根据同版样本，控制功能推断。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "buck-1",
+      "part": "buck-1",
+      "label": "正面稳压器 1",
+      "name": "正面稳压器 1",
+      "subtitle": "正面稳压器 1",
+      "title": "正面稳压器 1",
+      "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "buck-2",
+      "part": "buck-2",
+      "label": "正面稳压器 2",
+      "name": "正面稳压器 2",
+      "subtitle": "正面稳压器 2",
+      "title": "正面稳压器 2",
+      "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "buck-3",
+      "part": "buck-3",
+      "label": "正面稳压器 3",
+      "name": "正面稳压器 3",
+      "subtitle": "正面稳压器 3",
+      "title": "正面稳压器 3",
+      "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "buck-4",
+      "part": "buck-4",
+      "label": "正面稳压器 4",
+      "name": "正面稳压器 4",
+      "subtitle": "正面稳压器 4",
+      "title": "正面稳压器 4",
+      "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "buck-b1",
+      "part": "buck-b1",
+      "label": "背面小型 IC 1",
+      "name": "背面小型 IC 1",
+      "subtitle": "背面小型 IC 1",
+      "title": "背面小型 IC 1",
+      "description": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "buck-b2",
+      "part": "buck-b2",
+      "label": "背面小型 IC 2",
+      "name": "背面小型 IC 2",
+      "subtitle": "背面小型 IC 2",
+      "title": "背面小型 IC 2",
+      "description": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "power"
+    },
+    {
+      "id": "inductors-f",
+      "part": "inductors-f",
+      "label": "正面 · 四组磁性器件",
+      "name": "正面 · 四组磁性器件",
+      "subtitle": "正面 · 四组磁性器件",
+      "title": "正面 · 四组磁性器件",
+      "description": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "inductors-b",
+      "part": "inductors-b",
+      "label": "背面 · 两组磁性器件",
+      "name": "背面 · 两组磁性器件",
+      "subtitle": "背面 · 两组磁性器件",
+      "title": "背面 · 两组磁性器件",
+      "description": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "inductor"
+    },
+    {
+      "id": "clock",
+      "part": "clock",
+      "label": "微型晶振封装",
+      "name": "微型晶振封装",
+      "subtitle": "微型晶振封装",
+      "title": "微型晶振封装",
+      "description": "顶边主控附近的浅色带盖小封装。按位置和轮廓推测为时钟参考，未确认频率或丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "clock"
+    },
+    {
+      "id": "bypass-f",
+      "part": "bypass-f",
+      "label": "正面 · 闪存与主控去耦",
+      "name": "正面 · 闪存与主控去耦",
+      "subtitle": "正面 · 闪存与主控去耦",
+      "title": "正面 · 闪存与主控去耦",
+      "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "bypass-b",
+      "part": "bypass-b",
+      "label": "背面 · 缓存与闪存去耦",
+      "name": "背面 · 缓存与闪存去耦",
+      "subtitle": "背面 · 缓存与闪存去耦",
+      "title": "背面 · 缓存与闪存去耦",
+      "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "signal-f",
+      "part": "signal-f",
+      "label": "主机侧微型阻容",
+      "name": "主机侧微型阻容",
+      "subtitle": "主机侧微型阻容",
+      "title": "主机侧微型阻容",
+      "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "signal-b",
+      "part": "signal-b",
+      "label": "背面阻容与反馈网络",
+      "name": "背面阻容与反馈网络",
+      "subtitle": "背面阻容与反馈网络",
+      "title": "背面阻容与反馈网络",
+      "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "front-label",
+      "part": "front-label",
+      "label": "FURY 正面银字薄标",
+      "name": "FURY 正面银字薄标",
+      "subtitle": "FURY 正面银字薄标",
+      "title": "FURY 正面银字薄标",
+      "description": "黑色薄标，轮廓线、FURY 和 RENEGADE G5 按同版标识重绘。下方可见金属盖主控与两包闪存。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "back-label",
+      "part": "back-label",
+      "label": "8192 GB 背面铭牌",
+      "name": "8192 GB 背面铭牌",
+      "subtitle": "8192 GB 背面铭牌",
+      "title": "8192 GB 背面铭牌",
+      "description": "按同一款评测样品的 SFYR2D/8T1、供电、追溯行、码图和合规标识复原，非用户设备编号。贴合曲率为估计。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    }
+  ],
+  "study": {
+    "microscopy": [
+      {
+        "id": "lens-controller",
+        "family": "controller",
+        "area": "controller",
+        "name": "SM2508G AC 主控",
+        "subtitle": "功能架构示意",
+        "die": "SM2508G AC 主控",
+        "relationship": "comparison",
+        "description": "以慧荣 SM2508 公开架构为依据。图中位置表示连接关系，未按裸片的版图或面积绘制。",
+        "proof": {
+          "source": "sm-map",
+          "detail": "以慧荣 SM2508 公开架构为依据。图中位置表示连接关系，未按裸片的版图或面积绘制。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "sm-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "以慧荣 SM2508 公开架构为依据。图中位置表示连接关系，未按裸片的版图或面积绘制。",
+            "regions": [
+              {
+                "id": "host",
+                "label": "主机接口",
+                "description": "四条 PCIe 5.0 线路与主机交换 NVMe 命令和数据。",
+                "grade": "documented",
+                "source": "sm-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.055114,
+                    0.2
+                  ],
+                  [
+                    0.182386,
+                    0.2
+                  ],
+                  [
+                    0.182386,
+                    0.812963
+                  ],
+                  [
+                    0.055114,
+                    0.812963
+                  ]
+                ]
+              },
+              {
+                "id": "queues",
+                "label": "NVMe 命令队列",
+                "description": "主机通过提交队列交付命令，控制器通过完成队列反馈处理结果。",
+                "grade": "documented",
+                "source": "sm-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.220455,
+                    0.237963
+                  ],
+                  [
+                    0.341477,
+                    0.237963
+                  ],
+                  [
+                    0.341477,
+                    0.806481
+                  ],
+                  [
+                    0.220455,
+                    0.806481
+                  ]
+                ]
+              },
+              {
+                "id": "cores",
+                "label": "四核 Cortex-R8",
+                "description": "固件在四个 Arm Cortex-R8 核心上协调请求、地址管理与闪存调度。",
+                "grade": "documented",
+                "source": "sm-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.4,
+                    0.235185
+                  ],
+                  [
+                    0.636364,
+                    0.235185
+                  ],
+                  [
+                    0.636364,
+                    0.643519
+                  ],
+                  [
+                    0.4,
+                    0.643519
+                  ]
+                ]
+              },
+              {
+                "id": "cache",
+                "label": "缓存接口",
+                "description": "通过板上连接访问背面的美光 D8CJN，用于地址映射等控制器数据。",
+                "grade": "documented",
+                "source": "sm-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.401136,
+                    0.699074
+                  ],
+                  [
+                    0.635795,
+                    0.699074
+                  ],
+                  [
+                    0.635795,
+                    0.808333
+                  ],
+                  [
+                    0.401136,
+                    0.808333
+                  ]
+                ]
+              },
+              {
+                "id": "nand",
+                "label": "八条闪存通道",
+                "description": "PCEVA 样品的 FlashID 列出 8 通道。慧荣给出的通道速率上限为 3600 MT/s。",
+                "grade": "documented",
+                "source": "sm-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.689205,
+                    0.203704
+                  ],
+                  [
+                    0.938068,
+                    0.203704
+                  ],
+                  [
+                    0.938068,
+                    0.815741
+                  ],
+                  [
+                    0.689205,
+                    0.815741
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-nand-f1",
+        "family": "nand-f1",
+        "area": "nand-f1",
+        "name": "正面 BiCS8 闪存 1",
+        "subtitle": "功能架构示意",
+        "die": "正面 BiCS8 闪存 1",
+        "relationship": "comparison",
+        "description": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+        "proof": {
+          "source": "bics-map",
+          "detail": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "bics-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+            "regions": [
+              {
+                "id": "plane-0",
+                "label": "存储平面 1",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.535185
+                  ],
+                  [
+                    0.046023,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-1",
+                "label": "存储平面 2",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.535185
+                  ],
+                  [
+                    0.28125,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-2",
+                "label": "存储平面 3",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.836111
+                  ],
+                  [
+                    0.046023,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "plane-3",
+                "label": "存储平面 4",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.836111
+                  ],
+                  [
+                    0.28125,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "array",
+                "label": "存储阵列",
+                "description": "堆叠字线围绕垂直沟道，形成三维闪存阵列。总字线层数为 218。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.596296
+                  ],
+                  [
+                    0.564205,
+                    0.596296
+                  ]
+                ]
+              },
+              {
+                "id": "cu",
+                "label": "铜键合面",
+                "description": "上方阵列晶圆与下方控制电路晶圆分开加工，通过铜焊盘面对面连接。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.671296
+                  ],
+                  [
+                    0.564205,
+                    0.671296
+                  ]
+                ]
+              },
+              {
+                "id": "cmos",
+                "label": "CMOS 外围电路",
+                "description": "负责选通、感测、数据传输和编程控制，位于阵列下方。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.836111
+                  ],
+                  [
+                    0.564205,
+                    0.836111
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-nand-f2",
+        "family": "nand-f2",
+        "area": "nand-f2",
+        "name": "正面 BiCS8 闪存 2",
+        "subtitle": "功能架构示意",
+        "die": "正面 BiCS8 闪存 2",
+        "relationship": "comparison",
+        "description": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+        "proof": {
+          "source": "bics-map",
+          "detail": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "bics-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+            "regions": [
+              {
+                "id": "plane-0",
+                "label": "存储平面 1",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.535185
+                  ],
+                  [
+                    0.046023,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-1",
+                "label": "存储平面 2",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.535185
+                  ],
+                  [
+                    0.28125,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-2",
+                "label": "存储平面 3",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.836111
+                  ],
+                  [
+                    0.046023,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "plane-3",
+                "label": "存储平面 4",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.836111
+                  ],
+                  [
+                    0.28125,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "array",
+                "label": "存储阵列",
+                "description": "堆叠字线围绕垂直沟道，形成三维闪存阵列。总字线层数为 218。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.596296
+                  ],
+                  [
+                    0.564205,
+                    0.596296
+                  ]
+                ]
+              },
+              {
+                "id": "cu",
+                "label": "铜键合面",
+                "description": "上方阵列晶圆与下方控制电路晶圆分开加工，通过铜焊盘面对面连接。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.671296
+                  ],
+                  [
+                    0.564205,
+                    0.671296
+                  ]
+                ]
+              },
+              {
+                "id": "cmos",
+                "label": "CMOS 外围电路",
+                "description": "负责选通、感测、数据传输和编程控制，位于阵列下方。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.836111
+                  ],
+                  [
+                    0.564205,
+                    0.836111
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-nand-b1",
+        "family": "nand-b1",
+        "area": "nand-b1",
+        "name": "背面 BiCS8 闪存 1",
+        "subtitle": "功能架构示意",
+        "die": "背面 BiCS8 闪存 1",
+        "relationship": "comparison",
+        "description": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+        "proof": {
+          "source": "bics-map",
+          "detail": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "bics-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+            "regions": [
+              {
+                "id": "plane-0",
+                "label": "存储平面 1",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.535185
+                  ],
+                  [
+                    0.046023,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-1",
+                "label": "存储平面 2",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.535185
+                  ],
+                  [
+                    0.28125,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-2",
+                "label": "存储平面 3",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.836111
+                  ],
+                  [
+                    0.046023,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "plane-3",
+                "label": "存储平面 4",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.836111
+                  ],
+                  [
+                    0.28125,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "array",
+                "label": "存储阵列",
+                "description": "堆叠字线围绕垂直沟道，形成三维闪存阵列。总字线层数为 218。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.596296
+                  ],
+                  [
+                    0.564205,
+                    0.596296
+                  ]
+                ]
+              },
+              {
+                "id": "cu",
+                "label": "铜键合面",
+                "description": "上方阵列晶圆与下方控制电路晶圆分开加工，通过铜焊盘面对面连接。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.671296
+                  ],
+                  [
+                    0.564205,
+                    0.671296
+                  ]
+                ]
+              },
+              {
+                "id": "cmos",
+                "label": "CMOS 外围电路",
+                "description": "负责选通、感测、数据传输和编程控制，位于阵列下方。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.836111
+                  ],
+                  [
+                    0.564205,
+                    0.836111
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-nand-b2",
+        "family": "nand-b2",
+        "area": "nand-b2",
+        "name": "背面 BiCS8 闪存 2",
+        "subtitle": "功能架构示意",
+        "die": "背面 BiCS8 闪存 2",
+        "relationship": "comparison",
+        "description": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+        "proof": {
+          "source": "bics-map",
+          "detail": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "bics-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "PCEVA 记录的单颗裸片为 1 Tb。图中把 218 层字线分组画出，以便观察层间关系。",
+            "regions": [
+              {
+                "id": "plane-0",
+                "label": "存储平面 1",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.271296
+                  ],
+                  [
+                    0.2625,
+                    0.535185
+                  ],
+                  [
+                    0.046023,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-1",
+                "label": "存储平面 2",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.271296
+                  ],
+                  [
+                    0.497727,
+                    0.535185
+                  ],
+                  [
+                    0.28125,
+                    0.535185
+                  ]
+                ]
+              },
+              {
+                "id": "plane-2",
+                "label": "存储平面 3",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.046023,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.572222
+                  ],
+                  [
+                    0.2625,
+                    0.836111
+                  ],
+                  [
+                    0.046023,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "plane-3",
+                "label": "存储平面 4",
+                "description": "该样品每颗 1 Tb TLC 裸片的四个逻辑平面之一。每个存储单元保存三比特。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.28125,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.572222
+                  ],
+                  [
+                    0.497727,
+                    0.836111
+                  ],
+                  [
+                    0.28125,
+                    0.836111
+                  ]
+                ]
+              },
+              {
+                "id": "array",
+                "label": "存储阵列",
+                "description": "堆叠字线围绕垂直沟道，形成三维闪存阵列。总字线层数为 218。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.27037
+                  ],
+                  [
+                    0.942045,
+                    0.596296
+                  ],
+                  [
+                    0.564205,
+                    0.596296
+                  ]
+                ]
+              },
+              {
+                "id": "cu",
+                "label": "铜键合面",
+                "description": "上方阵列晶圆与下方控制电路晶圆分开加工，通过铜焊盘面对面连接。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.6
+                  ],
+                  [
+                    0.942045,
+                    0.671296
+                  ],
+                  [
+                    0.564205,
+                    0.671296
+                  ]
+                ]
+              },
+              {
+                "id": "cmos",
+                "label": "CMOS 外围电路",
+                "description": "负责选通、感测、数据传输和编程控制，位于阵列下方。",
+                "grade": "documented",
+                "source": "bics-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.564205,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.682407
+                  ],
+                  [
+                    0.942045,
+                    0.836111
+                  ],
+                  [
+                    0.564205,
+                    0.836111
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-dram",
+        "family": "dram",
+        "area": "dram",
+        "name": "D8CJN 缓存",
+        "subtitle": "功能架构示意",
+        "die": "D8CJN 缓存",
+        "relationship": "comparison",
+        "description": "美光标注 64 Gb、200 球 TFBGA 和四颗元件。图中展示容量组成和外形，未推断内部堆叠位置或电气球位。",
+        "proof": {
+          "source": "ram-map",
+          "detail": "美光标注 64 Gb、200 球 TFBGA 和四颗元件。图中展示容量组成和外形，未推断内部堆叠位置或电气球位。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "layout",
+            "kind": "architecture",
+            "name": "功能分区",
+            "source": "ram-map",
+            "crop": [
+              0,
+              0,
+              1760,
+              1080
+            ],
+            "caption": "美光标注 64 Gb、200 球 TFBGA 和四颗元件。图中展示容量组成和外形，未推断内部堆叠位置或电气球位。",
+            "regions": [
+              {
+                "id": "mem-0",
+                "label": "存储元件 1",
+                "description": "原厂该料号含四颗存储元件。这里按容量构成展开，位置仅为说明。",
+                "grade": "approximate",
+                "source": "ram-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.089773,
+                    0.268519
+                  ],
+                  [
+                    0.327273,
+                    0.268519
+                  ],
+                  [
+                    0.327273,
+                    0.512037
+                  ],
+                  [
+                    0.089773,
+                    0.512037
+                  ]
+                ]
+              },
+              {
+                "id": "mem-1",
+                "label": "存储元件 2",
+                "description": "原厂该料号含四颗存储元件。这里按容量构成展开，位置仅为说明。",
+                "grade": "approximate",
+                "source": "ram-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.340909,
+                    0.268519
+                  ],
+                  [
+                    0.578409,
+                    0.268519
+                  ],
+                  [
+                    0.578409,
+                    0.512037
+                  ],
+                  [
+                    0.340909,
+                    0.512037
+                  ]
+                ]
+              },
+              {
+                "id": "mem-2",
+                "label": "存储元件 3",
+                "description": "原厂该料号含四颗存储元件。这里按容量构成展开，位置仅为说明。",
+                "grade": "approximate",
+                "source": "ram-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.089773,
+                    0.540741
+                  ],
+                  [
+                    0.327273,
+                    0.540741
+                  ],
+                  [
+                    0.327273,
+                    0.784259
+                  ],
+                  [
+                    0.089773,
+                    0.784259
+                  ]
+                ]
+              },
+              {
+                "id": "mem-3",
+                "label": "存储元件 4",
+                "description": "原厂该料号含四颗存储元件。这里按容量构成展开，位置仅为说明。",
+                "grade": "approximate",
+                "source": "ram-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.340909,
+                    0.540741
+                  ],
+                  [
+                    0.578409,
+                    0.540741
+                  ],
+                  [
+                    0.578409,
+                    0.784259
+                  ],
+                  [
+                    0.340909,
+                    0.784259
+                  ]
+                ]
+              },
+              {
+                "id": "bus",
+                "label": "规格与缓存容量",
+                "description": "部件号 MT53E2G32D4DE-046 WT:C，2 Gb ×32，容量为 8 GB。",
+                "grade": "documented",
+                "source": "ram-map",
+                "detail": "边界标示说明图中的功能组，不代表实物裸片面积或掩模位置。",
+                "points": [
+                  [
+                    0.665909,
+                    0.241667
+                  ],
+                  [
+                    0.939773,
+                    0.241667
+                  ],
+                  [
+                    0.939773,
+                    0.832407
+                  ],
+                  [
+                    0.665909,
+                    0.832407
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "sm-map",
+        "url": "https://www.siliconmotion.com/products/ssd%20controller/detail",
+        "title": "SM2508G AC    /    主机、缓存与八条闪存通道 · PartScope 自绘图",
+        "width": 1760,
+        "height": 1080,
+        "image": "pkg:/lens-sm-map.webp"
+      },
+      {
+        "id": "bics-map",
+        "url": "https://www.pceva.com.cn/article/7284-1.html",
+        "title": "BiCS8    /    四平面 TLC 与铜直接键合 · PartScope 自绘图",
+        "width": 1760,
+        "height": 1080,
+        "image": "pkg:/lens-bics-map.webp"
+      },
+      {
+        "id": "ram-map",
+        "url": "https://www.micron.com/products/memory/lpddr-components/lpddr4/part-catalog/part-detail/mt53e2g32d4de-046-wt-c",
+        "title": "D8CJN    /    64 Gb 独立缓存封装 · PartScope 自绘图",
+        "width": 1760,
+        "height": 1080,
+        "image": "pkg:/lens-ram-map.webp"
+      }
+    ]
+  },
+  "data": {
+    "id": "kingston-fury-renegade-g5",
+    "hash": "v-be9ea8fb3b0f4a",
+    "assetId": "v-be9ea8fb3b0f4a",
+    "dimensions": {
+      "width": 80,
+      "height": 22,
+      "depth": 3.65
+    },
+    "triangles": 211242,
+    "components": [
+      {
+        "id": "pcb",
+        "name": "双面 M.2 2280 黑色印制板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "以 SFYR2D/8T1 拆标照片配准。标称长宽 80 × 22 mm。板厚按 0.8 mm，短边开 M 键和固定半孔。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "双面 M.2 2280 黑色印制板",
+        "level": "observed",
+        "center": [
+          40,
+          11,
+          0
+        ],
+        "size": [
+          80,
+          22,
+          0.822
+        ]
+      },
+      {
+        "id": "fingers",
+        "name": "M 键双面镀金触片",
+        "kind": "edge",
+        "grade": "verified",
+        "detail": "固定 0.50 mm 节距，正面 34 位、背面 33 位。共用标准触点的外形与镀层。保留 67 位公件原始几何。背面 15 条较暗的位置依据同版拆解作表面色调区别，未判定其电气连通状态。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "M 键双面镀金触片",
+        "level": "verified",
+        "center": [
+          78.815,
+          11,
+          0
+        ],
+        "size": [
+          2.23,
+          18.85,
+          0.8
+        ]
+      },
+      {
+        "id": "mount",
+        "name": "尾端接地半环",
+        "kind": "ground",
+        "grade": "observed",
+        "detail": "固定槽以尾边中点定位，螺柱和压紧件由主板提供。背面接地铜面较正面宽。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "尾端接地半环",
+        "level": "observed",
+        "center": [
+          1.93,
+          11,
+          0
+        ],
+        "size": [
+          3.86,
+          5.74,
+          0.828
+        ]
+      },
+      {
+        "id": "test",
+        "name": "尾部测试点与接地过孔",
+        "kind": "pad",
+        "grade": "observed",
+        "detail": "两列六行测试点，第一定位焊盘为方形。另一侧有两处独立圆、方焊点。镀层和钻径按裸板近照估算。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "尾部测试点与接地过孔",
+        "level": "observed",
+        "center": [
+          1.78,
+          11.00763,
+          0
+        ],
+        "size": [
+          2.098,
+          20.10474,
+          0.838
+        ]
+      },
+      {
+        "id": "traces",
+        "name": "双面走线与导通过孔",
+        "kind": "routing",
+        "grade": "inferred",
+        "detail": "高速线扇出和背面密集扇孔区在去标照片可见。走线止于封装边缘，未读取内层网络和阻抗。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "双面走线与导通过孔",
+        "level": "inferred",
+        "center": [
+          42.75,
+          11.4955,
+          0
+        ],
+        "size": [
+          69.6,
+          17.626,
+          0.826
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "芯片焊盘阵列",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "正背面芯片下的镀层焊盘。焊球排布按对应封装和可见基板外形估算，未取得实盘钢网或 X 光资料。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "芯片焊盘阵列",
+        "level": "inferred",
+        "center": [
+          38.2445,
+          11.047,
+          0
+        ],
+        "size": [
+          75.094,
+          20.411,
+          0.858
+        ]
+      },
+      {
+        "id": "controller",
+        "name": "慧荣 SM2508G AC 主控",
+        "kind": "controller",
+        "grade": "observed",
+        "detail": "慧荣 SM2508G AC。八条 NAND 通道，主机侧 PCIe 5.0 ×4，6 nm。金属盖台阶、外缘开口、基板和焊球独立成形。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          7.5
+        ],
+        "label": "慧荣 SM2508G AC 主控",
+        "level": "observed",
+        "center": [
+          55.2,
+          11.28,
+          1.0665
+        ],
+        "size": [
+          15.05,
+          14.95,
+          1.281
+        ]
+      },
+      {
+        "id": "nand-f1",
+        "name": "正面 2 TB 闪存 · 尾端",
+        "kind": "nand",
+        "grade": "observed",
+        "detail": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          5.4
+        ],
+        "label": "正面 2 TB 闪存 · 尾端",
+        "level": "observed",
+        "center": [
+          24.05,
+          11.6,
+          1.0665
+        ],
+        "size": [
+          14.15,
+          18.02,
+          1.281
+        ]
+      },
+      {
+        "id": "nand-f2",
+        "name": "正面 2 TB 闪存 · 内侧",
+        "kind": "nand",
+        "grade": "observed",
+        "detail": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          5.4
+        ],
+        "label": "正面 2 TB 闪存 · 内侧",
+        "level": "observed",
+        "center": [
+          38.65,
+          11.6,
+          1.0665
+        ],
+        "size": [
+          14.15,
+          18.02,
+          1.281
+        ]
+      },
+      {
+        "id": "nand-b1",
+        "name": "背面 2 TB 闪存 · 尾端",
+        "kind": "nand",
+        "grade": "observed",
+        "detail": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -5.4
+        ],
+        "label": "背面 2 TB 闪存 · 尾端",
+        "level": "observed",
+        "center": [
+          24.05,
+          11.47,
+          -1.0665
+        ],
+        "size": [
+          14.15,
+          18.02,
+          1.281
+        ]
+      },
+      {
+        "id": "nand-b2",
+        "name": "背面 2 TB 闪存 · 内侧",
+        "kind": "nand",
+        "grade": "observed",
+        "detail": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -5.4
+        ],
+        "label": "背面 2 TB 闪存 · 内侧",
+        "level": "observed",
+        "center": [
+          38.65,
+          11.47,
+          -1.0665
+        ],
+        "size": [
+          14.15,
+          18.02,
+          1.281
+        ]
+      },
+      {
+        "id": "dram",
+        "name": "美光 LPDDR4 缓存 · 8 GB",
+        "kind": "dram",
+        "grade": "observed",
+        "detail": "PCEVA 背面可读美光 D8CJN，按对应 MT53E2G32D4DE 的 64 Gb LPDDR4、14.5 × 10 × 1.14 mm、200 球建模。其他样品可能不同。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -6.3
+        ],
+        "label": "美光 LPDDR4 缓存 · 8 GB",
+        "level": "observed",
+        "center": [
+          65.85,
+          16.05,
+          -0.9885
+        ],
+        "size": [
+          14.5,
+          10,
+          1.125
+        ]
+      },
+      {
+        "id": "input-ic",
+        "name": "端子旁电源 IC",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "局部按 KitGuru 同版端子近照核验字形与位置。首行仅转录无歧义部分，末位数字根据同版样本，控制功能推断。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "label": "端子旁电源 IC",
+        "level": "inferred",
+        "center": [
+          74.31,
+          19.42,
+          0.6965
+        ],
+        "size": [
+          2.561,
+          2.204,
+          0.593
+        ]
+      },
+      {
+        "id": "buck-1",
+        "name": "正面稳压器 1",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "label": "正面稳压器 1",
+        "level": "inferred",
+        "center": [
+          8.95,
+          6.27,
+          0.669
+        ],
+        "size": [
+          2.221,
+          1.48,
+          0.538
+        ]
+      },
+      {
+        "id": "buck-2",
+        "name": "正面稳压器 2",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "label": "正面稳压器 2",
+        "level": "inferred",
+        "center": [
+          8.48,
+          16.32,
+          0.669
+        ],
+        "size": [
+          2.221,
+          1.48,
+          0.538
+        ]
+      },
+      {
+        "id": "buck-3",
+        "name": "正面稳压器 3",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "label": "正面稳压器 3",
+        "level": "inferred",
+        "center": [
+          56.2,
+          1.7,
+          0.669
+        ],
+        "size": [
+          2.221,
+          1.48,
+          0.538
+        ]
+      },
+      {
+        "id": "buck-4",
+        "name": "正面稳压器 4",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.5
+        ],
+        "label": "正面稳压器 4",
+        "level": "inferred",
+        "center": [
+          70.7,
+          1.8,
+          0.669
+        ],
+        "size": [
+          2.221,
+          1.48,
+          0.538
+        ]
+      },
+      {
+        "id": "buck-b1",
+        "name": "背面小型 IC 1",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -3.5
+        ],
+        "label": "背面小型 IC 1",
+        "level": "inferred",
+        "center": [
+          67.58,
+          6.82,
+          -0.669
+        ],
+        "size": [
+          2.421,
+          1.61,
+          0.538
+        ]
+      },
+      {
+        "id": "buck-b2",
+        "name": "背面小型 IC 2",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -3.5
+        ],
+        "label": "背面小型 IC 2",
+        "level": "inferred",
+        "center": [
+          50,
+          1.94,
+          -0.669
+        ],
+        "size": [
+          2.421,
+          1.61,
+          0.538
+        ]
+      },
+      {
+        "id": "inductors-f",
+        "name": "正面 · 四组磁性器件",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          3.48
+        ],
+        "label": "正面 · 四组磁性器件",
+        "level": "inferred",
+        "center": [
+          39.48,
+          8.88,
+          0.9385
+        ],
+        "size": [
+          58.88,
+          15.97,
+          1.035
+        ]
+      },
+      {
+        "id": "inductors-b",
+        "name": "背面 · 两组磁性器件",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -3.48
+        ],
+        "label": "背面 · 两组磁性器件",
+        "level": "inferred",
+        "center": [
+          58.5675,
+          5.195,
+          -0.9595
+        ],
+        "size": [
+          13.375,
+          8.37,
+          1.077
+        ]
+      },
+      {
+        "id": "clock",
+        "name": "微型晶振封装",
+        "kind": "clock",
+        "grade": "inferred",
+        "detail": "顶边主控附近的浅色带盖小封装。按位置和轮廓推测为时钟参考，未确认频率或丝印。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "label": "微型晶振封装",
+        "level": "inferred",
+        "center": [
+          61.39,
+          1.82,
+          0.6865
+        ],
+        "size": [
+          1.33,
+          1.64,
+          0.573
+        ]
+      },
+      {
+        "id": "bypass-f",
+        "name": "正面 · 闪存与主控去耦",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.55
+        ],
+        "label": "正面 · 闪存与主控去耦",
+        "level": "inferred",
+        "center": [
+          39.4,
+          11.065,
+          0.829
+        ],
+        "size": [
+          63.26,
+          19.77,
+          0.8
+        ]
+      },
+      {
+        "id": "bypass-b",
+        "name": "背面 · 缓存与闪存去耦",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -2.55
+        ],
+        "label": "背面 · 缓存与闪存去耦",
+        "level": "inferred",
+        "center": [
+          43.24,
+          10.845,
+          -0.829
+        ],
+        "size": [
+          54.02,
+          19.45,
+          0.8
+        ]
+      },
+      {
+        "id": "signal-f",
+        "name": "主机侧微型阻容",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          2.55
+        ],
+        "label": "主机侧微型阻容",
+        "level": "inferred",
+        "center": [
+          38.2445,
+          11.075,
+          0.604
+        ],
+        "size": [
+          75.069,
+          20.33,
+          0.35
+        ]
+      },
+      {
+        "id": "signal-b",
+        "name": "背面阻容与反馈网络",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -2.55
+        ],
+        "label": "背面阻容与反馈网络",
+        "level": "inferred",
+        "center": [
+          45.344,
+          11.243,
+          -0.579
+        ],
+        "size": [
+          58.478,
+          19.894,
+          0.3
+        ]
+      },
+      {
+        "id": "front-label",
+        "name": "FURY 正面银字薄标",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "黑色薄标，轮廓线、FURY 和 RENEGADE G5 按同版标识重绘。下方可见金属盖主控与两包闪存。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          15.1
+        ],
+        "label": "FURY 正面银字薄标",
+        "level": "observed",
+        "center": [
+          38.08,
+          10.96,
+          1.7665
+        ],
+        "size": [
+          68.35001,
+          19.99,
+          0.117
+        ]
+      },
+      {
+        "id": "back-label",
+        "name": "8192 GB 背面铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按同一款评测样品的 SFYR2D/8T1、供电、追溯行、码图和合规标识复原，非用户设备编号。贴合曲率为估计。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          -15.1
+        ],
+        "label": "8192 GB 背面铭牌",
+        "level": "observed",
+        "center": [
+          41.33,
+          10.93,
+          -1.6885
+        ],
+        "size": [
+          69.49001,
+          17.09,
+          0.273
+        ]
+      }
+    ],
+    "skill": {
+      "category": "ssd",
+      "scopeNote": "SFYR2D/8T1 双面 8 TB，依 PCEVA 的剥标实拍和 FlashID 记录。正、背各两颗 2 TB，背面 D8CJN 对应 8 GB LPDDR4。其他评测的缓存容量有分歧，以这块样品的印字为准。薄标形变、封装下焊球、部分电源器件功能和阻焊下布线属图测推定。未对实盘读写。",
+      "hide": [
+        "front-label",
+        "back-label"
+      ],
+      "port": [
+        0.785,
+        -0.3,
+        1
+      ],
+      "focus": [
+        "controller",
+        "nand-f2"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "kingston-fury-renegade-g5",
+    "sku": "SFYR2D/8T1",
+    "category": "ssd",
+    "rev": "1.0.0",
+    "hash": "v-be9ea8fb3b0f4a",
+    "areas": [
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "双面 M.2 2280 黑色印制板",
+        "name": "双面 M.2 2280 黑色印制板",
+        "subtitle": "双面 M.2 2280 黑色印制板",
+        "title": "双面 M.2 2280 黑色印制板",
+        "description": "以 SFYR2D/8T1 拆标照片配准。标称长宽 80 × 22 mm。板厚按 0.8 mm，短边开 M 键和固定半孔。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "fingers",
+        "part": "fingers",
+        "label": "M 键双面镀金触片",
+        "name": "M 键双面镀金触片",
+        "subtitle": "M 键双面镀金触片",
+        "title": "M 键双面镀金触片",
+        "description": "固定 0.50 mm 节距，正面 34 位、背面 33 位。共用标准触点的外形与镀层。保留 67 位公件原始几何。背面 15 条较暗的位置依据同版拆解作表面色调区别，未判定其电气连通状态。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "edge"
+      },
+      {
+        "id": "mount",
+        "part": "mount",
+        "label": "尾端接地半环",
+        "name": "尾端接地半环",
+        "subtitle": "尾端接地半环",
+        "title": "尾端接地半环",
+        "description": "固定槽以尾边中点定位，螺柱和压紧件由主板提供。背面接地铜面较正面宽。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ground"
+      },
+      {
+        "id": "test",
+        "part": "test",
+        "label": "尾部测试点与接地过孔",
+        "name": "尾部测试点与接地过孔",
+        "subtitle": "尾部测试点与接地过孔",
+        "title": "尾部测试点与接地过孔",
+        "description": "两列六行测试点，第一定位焊盘为方形。另一侧有两处独立圆、方焊点。镀层和钻径按裸板近照估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "traces",
+        "part": "traces",
+        "label": "双面走线与导通过孔",
+        "name": "双面走线与导通过孔",
+        "subtitle": "双面走线与导通过孔",
+        "title": "双面走线与导通过孔",
+        "description": "高速线扇出和背面密集扇孔区在去标照片可见。走线止于封装边缘，未读取内层网络和阻抗。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "routing"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "芯片焊盘阵列",
+        "name": "芯片焊盘阵列",
+        "subtitle": "芯片焊盘阵列",
+        "title": "芯片焊盘阵列",
+        "description": "正背面芯片下的镀层焊盘。焊球排布按对应封装和可见基板外形估算，未取得实盘钢网或 X 光资料。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "慧荣 SM2508G AC 主控",
+        "name": "慧荣 SM2508G AC 主控",
+        "subtitle": "慧荣 SM2508G AC 主控",
+        "title": "慧荣 SM2508G AC 主控",
+        "description": "慧荣 SM2508G AC。八条 NAND 通道，主机侧 PCIe 5.0 ×4，6 nm。金属盖台阶、外缘开口、基板和焊球独立成形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "controller"
+      },
+      {
+        "id": "nand-f1",
+        "part": "nand-f1",
+        "label": "正面 2 TB 闪存 · 尾端",
+        "name": "正面 2 TB 闪存 · 尾端",
+        "subtitle": "正面 2 TB 闪存 · 尾端",
+        "title": "正面 2 TB 闪存 · 尾端",
+        "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "nand-f2",
+        "part": "nand-f2",
+        "label": "正面 2 TB 闪存 · 内侧",
+        "name": "正面 2 TB 闪存 · 内侧",
+        "subtitle": "正面 2 TB 闪存 · 内侧",
+        "title": "正面 2 TB 闪存 · 内侧",
+        "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "nand-b1",
+        "part": "nand-b1",
+        "label": "背面 2 TB 闪存 · 尾端",
+        "name": "背面 2 TB 闪存 · 尾端",
+        "subtitle": "背面 2 TB 闪存 · 尾端",
+        "title": "背面 2 TB 闪存 · 尾端",
+        "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "nand-b2",
+        "part": "nand-b2",
+        "label": "背面 2 TB 闪存 · 内侧",
+        "name": "背面 2 TB 闪存 · 内侧",
+        "subtitle": "背面 2 TB 闪存 · 内侧",
+        "title": "背面 2 TB 闪存 · 内侧",
+        "description": "FS02T08UCT1-81。双面共四包，每包 2 TB。FlashID 表明该样本使用铠侠 218 层 3D TLC，每片 1 Tb。封装下的引脚布局为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "nand"
+      },
+      {
+        "id": "dram",
+        "part": "dram",
+        "label": "美光 LPDDR4 缓存 · 8 GB",
+        "name": "美光 LPDDR4 缓存 · 8 GB",
+        "subtitle": "美光 LPDDR4 缓存 · 8 GB",
+        "title": "美光 LPDDR4 缓存 · 8 GB",
+        "description": "PCEVA 背面可读美光 D8CJN，按对应 MT53E2G32D4DE 的 64 Gb LPDDR4、14.5 × 10 × 1.14 mm、200 球建模。其他样品可能不同。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "dram"
+      },
+      {
+        "id": "input-ic",
+        "part": "input-ic",
+        "label": "端子旁电源 IC",
+        "name": "端子旁电源 IC",
+        "subtitle": "端子旁电源 IC",
+        "title": "端子旁电源 IC",
+        "description": "局部按 KitGuru 同版端子近照核验字形与位置。首行仅转录无歧义部分，末位数字根据同版样本，控制功能推断。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "buck-1",
+        "part": "buck-1",
+        "label": "正面稳压器 1",
+        "name": "正面稳压器 1",
+        "subtitle": "正面稳压器 1",
+        "title": "正面稳压器 1",
+        "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "buck-2",
+        "part": "buck-2",
+        "label": "正面稳压器 2",
+        "name": "正面稳压器 2",
+        "subtitle": "正面稳压器 2",
+        "title": "正面稳压器 2",
+        "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "buck-3",
+        "part": "buck-3",
+        "label": "正面稳压器 3",
+        "name": "正面稳压器 3",
+        "subtitle": "正面稳压器 3",
+        "title": "正面稳压器 3",
+        "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "buck-4",
+        "part": "buck-4",
+        "label": "正面稳压器 4",
+        "name": "正面稳压器 4",
+        "subtitle": "正面稳压器 4",
+        "title": "正面稳压器 4",
+        "description": "对应电感附近的细小芯片。原片字高不足，未确定供电轨和型号，仅标定位点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "buck-b1",
+        "part": "buck-b1",
+        "label": "背面小型 IC 1",
+        "name": "背面小型 IC 1",
+        "subtitle": "背面小型 IC 1",
+        "title": "背面小型 IC 1",
+        "description": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "buck-b2",
+        "part": "buck-b2",
+        "label": "背面小型 IC 2",
+        "name": "背面小型 IC 2",
+        "subtitle": "背面小型 IC 2",
+        "title": "背面小型 IC 2",
+        "description": "原片中字样低于可读分辨率，保留定位点，器件用途依据周边推断。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "power"
+      },
+      {
+        "id": "inductors-f",
+        "part": "inductors-f",
+        "label": "正面 · 四组磁性器件",
+        "name": "正面 · 四组磁性器件",
+        "subtitle": "正面 · 四组磁性器件",
+        "title": "正面 · 四组磁性器件",
+        "description": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "inductors-b",
+        "part": "inductors-b",
+        "label": "背面 · 两组磁性器件",
+        "name": "背面 · 两组磁性器件",
+        "subtitle": "背面 · 两组磁性器件",
+        "title": "背面 · 两组磁性器件",
+        "description": "依据相邻开关芯片、陶瓷电容和黑色或灰色顶面识别。单体尺寸由 80 mm 盘长换算，电感量与供电网络未知。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "inductor"
+      },
+      {
+        "id": "clock",
+        "part": "clock",
+        "label": "微型晶振封装",
+        "name": "微型晶振封装",
+        "subtitle": "微型晶振封装",
+        "title": "微型晶振封装",
+        "description": "顶边主控附近的浅色带盖小封装。按位置和轮廓推测为时钟参考，未确认频率或丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "clock"
+      },
+      {
+        "id": "bypass-f",
+        "part": "bypass-f",
+        "label": "正面 · 闪存与主控去耦",
+        "name": "正面 · 闪存与主控去耦",
+        "subtitle": "正面 · 闪存与主控去耦",
+        "title": "正面 · 闪存与主控去耦",
+        "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "bypass-b",
+        "part": "bypass-b",
+        "label": "背面 · 缓存与闪存去耦",
+        "name": "背面 · 缓存与闪存去耦",
+        "subtitle": "背面 · 缓存与闪存去耦",
+        "title": "背面 · 缓存与闪存去耦",
+        "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "signal-f",
+        "part": "signal-f",
+        "label": "主机侧微型阻容",
+        "name": "主机侧微型阻容",
+        "subtitle": "主机侧微型阻容",
+        "title": "主机侧微型阻容",
+        "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "signal-b",
+        "part": "signal-b",
+        "label": "背面阻容与反馈网络",
+        "name": "背面阻容与反馈网络",
+        "subtitle": "背面阻容与反馈网络",
+        "title": "背面阻容与反馈网络",
+        "description": "从同容量拆板照片标注较大的贴片，一部分微型封装按成对金属端头识别。逐个以 KiCad 公件安装。封装号、阻容类别和数值未由电路图证实。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "front-label",
+        "part": "front-label",
+        "label": "FURY 正面银字薄标",
+        "name": "FURY 正面银字薄标",
+        "subtitle": "FURY 正面银字薄标",
+        "title": "FURY 正面银字薄标",
+        "description": "黑色薄标，轮廓线、FURY 和 RENEGADE G5 按同版标识重绘。下方可见金属盖主控与两包闪存。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "back-label",
+        "part": "back-label",
+        "label": "8192 GB 背面铭牌",
+        "name": "8192 GB 背面铭牌",
+        "subtitle": "8192 GB 背面铭牌",
+        "title": "8192 GB 背面铭牌",
+        "description": "按同一款评测样品的 SFYR2D/8T1、供电、追溯行、码图和合规标识复原，非用户设备编号。贴合曲率为估计。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      }
+    ],
+    "scope": "SFYR2D/8T1 双面 8 TB，依 PCEVA 的剥标实拍和 FlashID 记录。正、背各两颗 2 TB，背面 D8CJN 对应 8 GB LPDDR4。其他评测的缓存容量有分歧，以这块样品的印字为准。薄标形变、封装下焊球、部分电源器件功能和阻焊下布线属图测推定。未对实盘读写。",
+    "width": 80,
+    "height": 22,
+    "depth": 3.65,
+    "missing": [],
+    "dies": [
+      {
+        "id": "lens-controller",
+        "area": "controller",
+        "name": "SM2508G AC 主控",
+        "die": "SM2508G AC 主控",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-f1",
+        "area": "nand-f1",
+        "name": "正面 BiCS8 闪存 1",
+        "die": "正面 BiCS8 闪存 1",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-f2",
+        "area": "nand-f2",
+        "name": "正面 BiCS8 闪存 2",
+        "die": "正面 BiCS8 闪存 2",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-b1",
+        "area": "nand-b1",
+        "name": "背面 BiCS8 闪存 1",
+        "die": "背面 BiCS8 闪存 1",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-b2",
+        "area": "nand-b2",
+        "name": "背面 BiCS8 闪存 2",
+        "die": "背面 BiCS8 闪存 2",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-dram",
+        "area": "dram",
+        "name": "D8CJN 缓存",
+        "die": "D8CJN 缓存",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ]
+  }
+}

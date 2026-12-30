@@ -1,0 +1,418 @@
+{
+  "id": "sk-hynix-pcb01",
+  "type": 4,
+  "sku": "HFS002TFM9X179N GL",
+  "name": "PCB01 2TB",
+  "brand": "SK hynix",
+  "cn": "固态硬盘",
+  "url": "https://product.skhynix.com/products/ssd/cssd/pcb01_pvc10.go",
+  "chip": "SK hynix ALISTAR",
+  "form": "M.2 2280",
+  "capacity": "2 TB",
+  "bus": "PCIe 5.0 ×4",
+  "cell": "238L 3D TLC",
+  "memory": "2 GB LPDDR4",
+  "cooling": "无附加散热片",
+  "grade": "OEM",
+  "maker": "SK hynix",
+  "tags": [
+    "PCB01",
+    "2 TB",
+    "M.2 2280",
+    "PCIe 5.0 ×4",
+    "Lenovo OEM",
+    "单面满贴"
+  ],
+  "specs": [
+    [
+      "型号与版本 / Model and revision",
+      [
+        [
+          "产品编号 / Part number",
+          "HFS002TFM9X179N GL",
+          17
+        ],
+        [
+          "整机厂版本 / OEM",
+          "Lenovo G5P · HW Rev 1",
+          17
+        ],
+        [
+          "联想备件号 / Lenovo FRU",
+          "5SS1D71721 · SSS1D71521",
+          17
+        ],
+        [
+          "容量 / Capacity",
+          "2 TB",
+          5
+        ],
+        [
+          "标称供电 / DC rating",
+          "3.3 V ⎓ 3.5 A",
+          17
+        ],
+        [
+          "厂商列示功耗 / Vendor power figure",
+          "10 W @ 2 TB"
+        ]
+      ]
+    ],
+    [
+      "接口与性能 / Interface and performance",
+      [
+        [
+          "盘端接口 / Connector",
+          "M.2 2280 · M Key · 67 pins",
+          1
+        ],
+        [
+          "协议 / Protocol",
+          "PCIe 5.0 ×4 · NVMe 2.0",
+          8
+        ],
+        [
+          "顺序读取上限 / Max sequential read",
+          "14,000 MB/s"
+        ],
+        [
+          "顺序写入上限 / Max sequential write",
+          "12,000 MB/s"
+        ],
+        [
+          "随机读写上限 / Max random read / write",
+          "2,000,000 / 2,000,000 IOPS"
+        ],
+        [
+          "数据范围 / Measurement basis",
+          "SK hynix 标称，主机配置与负载会影响实速"
+        ]
+      ]
+    ],
+    [
+      "芯片与供电 / Silicon and power",
+      [
+        [
+          "主控 / Controller",
+          "SK hynix ALISTAR · ACNT093",
+          8
+        ],
+        [
+          "闪存 / NAND",
+          "V8 · 238L 3D TLC · 2 × 1 TB",
+          5
+        ],
+        [
+          "颗粒字样 / Package marking",
+          "H25T3TDG8C X682",
+          6
+        ],
+        [
+          "独立缓存 / DRAM",
+          "2 GB LPDDR4-4266 · H9HCNNNBKUML XRNEE",
+          7
+        ],
+        [
+          "电源管理 / PMIC",
+          "可辨 GNHG，末两位未确认",
+          9
+        ],
+        [
+          "辅助电源 / Auxiliary regulator",
+          "EGEG1A",
+          10
+        ]
+      ]
+    ],
+    [
+      "装配与核对 / Installation and evidence",
+      [
+        [
+          "板卡尺寸 / Dimensions",
+          "80 × 22 × ≈2.30 mm",
+          0
+        ],
+        [
+          "贴装方式 / Population",
+          "正面两处闪存位均已装配，背面无封装",
+          6
+        ],
+        [
+          "尾端固定 / Retention",
+          "2280 半圆开口，双面接地环",
+          2
+        ],
+        [
+          "散热器 / Heatsink",
+          "原盘无附加散热片，装机请核对主板导热垫",
+          17
+        ],
+        [
+          "铭牌 / Label",
+          "序号、EUI 和 PSID 已遮去，矩阵仅含公开产品信息",
+          17
+        ],
+        [
+          "证据范围 / Scope",
+          "封装位置与字样参考实拍，层高、焊球、布线和遮挡区域推定",
+          0
+        ]
+      ]
+    ]
+  ],
+  "parts": [
+    [
+      "黑色阻焊板 · 2280",
+      "黑色阻焊板 · 2280",
+      "80 × 22 mm。板尾半圆开口和插头肩部按揭标照配准。芯板、两面阻焊与双面硬金总厚按 M.2 标称 0.8 mm 复原。"
+    ],
+    [
+      "M 键插头 · 67 触点",
+      "M 键插头 · 67 触点",
+      "库件 34 + 33 枚接点，0.50 mm 节距。短舌在正面下侧，两面同一镀层。+X 为插入方向。"
+    ],
+    [
+      "板尾接地环",
+      "板尾接地环",
+      "左侧半圆切口半径 1.75 mm。两面露铜及镀层宽度不等。螺钉和承台属于主机。"
+    ],
+    [
+      "工装孔与探针触点",
+      "工装孔与探针触点",
+      "板尾两列各五个贯通孔，第一个为方形焊盘。另有两处圆形检测点。未推断信号定义。"
+    ],
+    [
+      "表层线路与过孔",
+      "表层线路与过孔",
+      "依据金指扇出、芯片周边和背面实拍的线束走向还原低差浮雕。标贴下方与信号分配为示意，不用作电路图。"
+    ],
+    [
+      "闪存 1 · 1 TB",
+      "闪存 1 · 1 TB",
+      "V8 系列 238 层 TLC，H25T3TDG8C X682 单包 1 TB，两包同面，字向相同。 外形参照同版特写，球栅疏密和叠高为结构推定。"
+    ],
+    [
+      "闪存 2 · 1 TB",
+      "闪存 2 · 1 TB",
+      "V8 系列 238 层 TLC，H25T3TDG8C X682 单包 1 TB，两包同面，字向相同。 外形参照同版特写，球栅疏密和叠高为结构推定。"
+    ],
+    [
+      "LPDDR4 · 2 GB",
+      "LPDDR4 · 2 GB",
+      "单包 H9HCNNNBKUML XRNEE，16 Gb 即 2 GB LPDDR4。靠板下缘，文字倒向金指的另一侧。 外形参照同版特写，球栅疏密和叠高为结构推定。"
+    ],
+    [
+      "Alistar · ACNT093",
+      "Alistar · ACNT093",
+      "17.14 mm 方形基板、黑色模封体和左下削角的金属封帽。盖面依照 ALISTAR ACNT093 样品压印。 外形参照同版特写，球栅疏密和叠高为结构推定。"
+    ],
+    [
+      "多路电源管理 · GNHG",
+      "多路电源管理 · GNHG",
+      "主电源管理芯片近照的首行可辨。周边包含两处灰色磁件和多枚旁路电容。"
+    ],
+    [
+      "辅助调压 IC · EGEG1A",
+      "辅助调压 IC · EGEG1A",
+      "上缘辅助电源芯片，按样品字向配置。物料全称及具体工作电压未确认。"
+    ],
+    [
+      "电源区小型 IC",
+      "电源区小型 IC",
+      "两处小封装均可见引脚，二次代码未能完整辨认，具体功能推定。"
+    ],
+    [
+      "接口侧小型 IC",
+      "接口侧小型 IC",
+      "两处小封装均可见引脚，二次代码未能完整辨认，具体功能推定。"
+    ],
+    [
+      "闪存端阻容",
+      "闪存端阻容",
+      "同机裸板各区域按可见两端焊点定位。采用 0201、0402、0603 近似封装，阻容值及部分功能未实测。"
+    ],
+    [
+      "供电滤波与旁路",
+      "供电滤波与旁路",
+      "同机裸板各区域按可见两端焊点定位。采用 0201、0402、0603 近似封装，阻容值及部分功能未实测。"
+    ],
+    [
+      "主控及总线阻容",
+      "主控及总线阻容",
+      "同机裸板各区域按可见两端焊点定位。采用 0201、0402、0603 近似封装，阻容值及部分功能未实测。"
+    ],
+    [
+      "六组功率磁件与大容量滤波件",
+      "六组功率磁件与大容量滤波件",
+      "两只灰色功率件、四只大型滤波件照实物外形分列在 PMIC 与相邻调压 IC 周围。包壳参数和具体电感量未测。"
+    ],
+    [
+      "PCB01 · Lenovo 白色规格贴",
+      "PCB01 · Lenovo 白色规格贴",
+      "Lenovo G5P 白标标出 2TB、FRU 5SS1D71721、3.3 V 和硬件 Rev 1。追溯字符已隐去，矩阵仅编码公开型号。贴材厚 0.105 mm 为估值。"
+    ]
+  ],
+  "note": "HFS002TFM9X179N GL，Lenovo FRU 5SS1D71721，HW Rev 1。量产黑板，正面一张白标，背面 LTS 环印。按 2025 年 3 月实拍重绘，设备专有序号、EUI 和 PSID 已遮去，矩阵只编码公开型号。主控、两包闪存及 LPDDR4 有同版揭标近照。厚度、焊球、布线、被遮挡的小器件位置及用途依据同平台实物估算。显微图为功能示意。",
+  "evidence": [
+    [
+      "PCI-SIG · SK hynix NVMe PCB01",
+      "https://pcisig.com/sk-hynix-nvme-pcb01",
+      "认证样品支持 PCIe 5.0、每通道 32 GT/s、四通道。"
+    ],
+    [
+      "SK hynix · 238-layer 4D NAND",
+      "https://news.skhynix.com/en/sk-hynix-develops-worlds-highest-238-layer-4d-nand-flash/",
+      "V8 闪存的 TLC、238 层及外围电路下置设计。"
+    ],
+    [
+      "韩国国立电波研究院 · PCB01M280S",
+      "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-HNX-PCB01M280S",
+      "与铭牌上的型号认证行核对。"
+    ],
+    [
+      "然天一 · 两款 2 TB OEM 盘拆解",
+      "https://www.bilibili.com/video/BV1MrqzBEENF/?t=695",
+      "11 分 35 秒起可读金属盖 ALISTAR ACNT093、LPDDR4 型号、两处 H25T3TDG8C X682 及辅助电源印字。"
+    ],
+    [
+      "Yahoo! フリマ · PCB01 2TB",
+      "https://paypayfleamarket.yahoo.co.jp/item/z518911622",
+      "HFS002TFM9X179N GL，2025 年 3 月量产实物，白标正面、无标背面和尾端孔组。"
+    ],
+    [
+      "Kleinanzeigen · HFS002TFM9X179N",
+      "https://www.kleinanzeigen.de/s-anzeige/sk-hynix-pcb01-2tb-nvme-ssd-pcie-5-0-x4-nur-2-std-/3586138924-225-1220",
+      "同料号独立样品及 CrystalDiskInfo，用于复核固件、容量、接口和硬件修订。"
+    ],
+    [
+      "BenchLife · Platinum P51 与 PCB01",
+      "https://benchlife.info/sk-hynix-platinum-p51-pcie-5-0-nvme-ssd-review/",
+      "对照同平台八通道控制器和两包闪存的布局。采用 PCB01 的 OEM 规格和标签。"
+    ],
+    [
+      "SK hynix · PCB01 开发公告",
+      "https://news.skhynix.co.kr/pcb01-development/",
+      "绿色展示板仅核对器件拓扑。量产 OEM 黑板用整张白标。"
+    ]
+  ],
+  "keywords": [
+    "HFS002TFM9X179N GL"
+  ],
+  "scripted": true,
+  "rotating": false,
+  "assembly": {
+    "id": "sk-hynix-pcb01",
+    "sku": "HFS002TFM9X179N GL",
+    "category": "ssd",
+    "rev": "1.0.0",
+    "hash": "v-1e007599ad964a",
+    "scope": "HFS002TFM9X179N GL，Lenovo FRU 5SS1D71721，HW Rev 1。量产黑板，正面一张白标，背面 LTS 环印。按 2025 年 3 月实拍重绘，设备专有序号、EUI 和 PSID 已遮去，矩阵只编码公开型号。主控、两包闪存及 LPDDR4 有同版揭标近照。厚度、焊球、布线、被遮挡的小器件位置及用途依据同平台实物估算。显微图为功能示意。",
+    "width": 80,
+    "height": 22,
+    "depth": 2.3,
+    "missing": [],
+    "dies": [
+      {
+        "id": "lens-controller",
+        "area": "controller",
+        "name": "ALISTAR ACNT093",
+        "die": "ALISTAR · ACNT093",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-1",
+        "area": "nand-1",
+        "name": "V8 TLC · 1",
+        "die": "V8 · 238L TLC",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand-2",
+        "area": "nand-2",
+        "name": "V8 TLC · 2",
+        "die": "V8 · 238L TLC",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ],
+    "areas": [
+      {
+        "id": "pcb",
+        "part": "pcb"
+      },
+      {
+        "id": "m2",
+        "part": "m2"
+      },
+      {
+        "id": "mount",
+        "part": "mount"
+      },
+      {
+        "id": "test",
+        "part": "test"
+      },
+      {
+        "id": "copper",
+        "part": "copper"
+      },
+      {
+        "id": "nand-1",
+        "part": "nand-1"
+      },
+      {
+        "id": "nand-2",
+        "part": "nand-2"
+      },
+      {
+        "id": "dram",
+        "part": "dram"
+      },
+      {
+        "id": "controller",
+        "part": "controller"
+      },
+      {
+        "id": "pmic",
+        "part": "pmic"
+      },
+      {
+        "id": "regulator",
+        "part": "regulator"
+      },
+      {
+        "id": "rail-1",
+        "part": "rail-1"
+      },
+      {
+        "id": "rail-2",
+        "part": "rail-2"
+      },
+      {
+        "id": "nand-rc",
+        "part": "nand-rc"
+      },
+      {
+        "id": "supply-rc",
+        "part": "supply-rc"
+      },
+      {
+        "id": "host-rc",
+        "part": "host-rc"
+      },
+      {
+        "id": "power-L",
+        "part": "power-L"
+      },
+      {
+        "id": "oem-label",
+        "part": "oem-label"
+      }
+    ]
+  }
+}
