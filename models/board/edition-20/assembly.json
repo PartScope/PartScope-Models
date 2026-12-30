@@ -796,12 +796,12 @@
           "id": "TOP_RAIL",
           "min": [
             50.375,
-            -10.08,
+            -13.18,
             12.28
           ],
           "max": [
             256.165,
-            2.04,
+            -1.06,
             40.52
           ]
         },
@@ -1077,7 +1077,11 @@
         ],
         "pitch": 4.2,
         "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=31",
-        "volts": 12
+        "volts": 12,
+        "powerCover": "TOP_RAIL",
+        "hide": [
+          "TOP_RAIL"
+        ]
       },
       {
         "id": "EPS2",
@@ -1100,7 +1104,11 @@
         ],
         "pitch": 4.2,
         "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=31",
-        "volts": 12
+        "volts": 12,
+        "powerCover": "TOP_RAIL",
+        "hide": [
+          "TOP_RAIL"
+        ]
       },
       {
         "id": "ATX24",
@@ -1155,7 +1163,11 @@
         "amps": 1,
         "watts": 12,
         "defaultSpeed": "Q-Fan Controlled",
-        "sharedControl": "A"
+        "sharedControl": "A",
+        "hide": [
+          "CPU_FAN_CAP",
+          "TOP_RAIL"
+        ]
       },
       {
         "id": "CPU_OPT",
@@ -1188,7 +1200,11 @@
         "amps": 1,
         "watts": 12,
         "defaultSpeed": "Q-Fan Controlled",
-        "sharedControl": "A"
+        "sharedControl": "A",
+        "hide": [
+          "CPU_OPT_CAP",
+          "TOP_RAIL"
+        ]
       },
       {
         "id": "CHA_FAN1",
@@ -1220,7 +1236,11 @@
         "volts": 12,
         "amps": 1,
         "watts": 12,
-        "defaultSpeed": "Q-Fan Controlled"
+        "defaultSpeed": "Q-Fan Controlled",
+        "hide": [
+          "CHA_FAN1_CAP",
+          "TOP_RAIL"
+        ]
       },
       {
         "id": "CHA_FAN2",
@@ -1318,7 +1338,10 @@
         "amps": 1,
         "watts": 12,
         "defaultSpeed": "Q-Fan Controlled",
-        "sharedControl": "B"
+        "sharedControl": "B",
+        "hide": [
+          "RAD_FAN2_CAP"
+        ]
       },
       {
         "id": "W_PUMP_PLUS1",
@@ -1382,8 +1405,577 @@
         "volts": 12,
         "amps": 3,
         "watts": 36,
-        "defaultSpeed": "Full Speed"
+        "defaultSpeed": "Full Speed",
+        "hide": [
+          "W_PUMP_PLUS2_CAP"
+        ]
+      },
+      {
+        "id": "PANEL",
+        "type": "panel",
+        "pins": 9,
+        "at": [
+          277.19,
+          283.66,
+          2.82
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=37"
+      },
+      {
+        "id": "U5G_E12",
+        "type": "usb19",
+        "pins": 19,
+        "at": [
+          278.47,
+          205.57,
+          3.75
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=34"
+      },
+      {
+        "id": "U5G_E34",
+        "type": "usb19",
+        "pins": 19,
+        "at": [
+          278.34,
+          264.38,
+          3.75
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=34"
+      },
+      {
+        "id": "U20G_C6",
+        "type": "type-e",
+        "pins": 20,
+        "at": [
+          278.18,
+          139.83,
+          2.871
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=33"
+      },
+      {
+        "id": "U20G_C18",
+        "type": "type-e",
+        "pins": 20,
+        "at": [
+          278.18,
+          159.74,
+          2.871
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=33"
+      },
+      {
+        "id": "F_AUDIO",
+        "type": "audio",
+        "pins": 9,
+        "at": [
+          46.45,
+          300.06,
+          2.462
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=36"
+      },
+      {
+        "id": "ADD_GEN2_4",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          80.49,
+          301.46,
+          2.462
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "volts": 5,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=35"
+      },
+      {
+        "id": "ADD_GEN2_3",
+        "type": "argb",
+        "pins": 3,
+        "at": [
+          94.59,
+          301.5,
+          2.462
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "volts": 5,
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=35"
+      },
+      {
+        "id": "USB_2829",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          177.66,
+          298.72,
+          2.56
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=34"
+      },
+      {
+        "id": "USB_1617",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          212.48,
+          298.66,
+          2.56
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=34"
+      },
+      {
+        "id": "USB_1415",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          228.26,
+          298.63,
+          2.56
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "source": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/SocketAM5/ROG_CROSSHAIR_X870E_EDITION_20/E28013_ROG_CROSSHAIR_X870E_EDITION_20_EM_WEB.pdf#page=34"
       }
-    ]
+    ],
+    "routingContours": {
+      "version": 1,
+      "shapes": {
+        "TOP_RAIL": [
+          [
+            -102.896,
+            -6.061,
+            10.729,
+            102.896,
+            6.061,
+            14.121
+          ],
+          [
+            100.909,
+            -5.891,
+            -1.471,
+            102.891,
+            5.911,
+            10.731
+          ],
+          [
+            100.909,
+            1.389,
+            -14.121,
+            102.891,
+            5.911,
+            -1.469
+          ],
+          [
+            -102.861,
+            -6.001,
+            -3.371,
+            65.731,
+            -4.499,
+            10.731
+          ],
+          [
+            71.729,
+            -6.001,
+            -3.371,
+            79.141,
+            -4.499,
+            10.731
+          ],
+          [
+            79.139,
+            -6.001,
+            3.779,
+            94.981,
+            -4.499,
+            10.731
+          ],
+          [
+            98.879,
+            -6.001,
+            3.779,
+            102.861,
+            -4.499,
+            10.731
+          ],
+          [
+            -101.231,
+            -2.981,
+            10.359,
+            -96.889,
+            1.361,
+            10.731
+          ],
+          [
+            89.079,
+            -2.981,
+            10.359,
+            93.421,
+            1.361,
+            10.731
+          ]
+        ],
+        "VRM_SINK": [
+          [
+            -54.906,
+            77.952,
+            10.278,
+            -50.694,
+            78.148,
+            11.039
+          ],
+          [
+            -54.906,
+            77.752,
+            10.278,
+            -50.694,
+            77.953,
+            11.039
+          ],
+          [
+            -65.801,
+            74.252,
+            -9.802,
+            67.501,
+            77.753,
+            11.039
+          ],
+          [
+            -65.801,
+            67.852,
+            -11.039,
+            67.501,
+            74.253,
+            10.934
+          ],
+          [
+            -65.801,
+            60.852,
+            -11.039,
+            67.501,
+            67.853,
+            9.559
+          ],
+          [
+            -65.801,
+            51.852,
+            -9.802,
+            67.501,
+            60.853,
+            9.539
+          ],
+          [
+            -67.501,
+            9.852,
+            -11.039,
+            -31.399,
+            51.853,
+            9.539
+          ],
+          [
+            -67.501,
+            -40.148,
+            -11.039,
+            -31.399,
+            9.853,
+            9.539
+          ],
+          [
+            -67.501,
+            -78.148,
+            -11.039,
+            -31.399,
+            -40.147,
+            9.559
+          ]
+        ],
+        "EDGE_COVER": [
+          [
+            -8.169,
+            -97.661,
+            -0.492,
+            10.286,
+            -77.313,
+            15.501
+          ],
+          [
+            -8.169,
+            -77.316,
+            -13.337,
+            10.274,
+            -73.243,
+            15.501
+          ],
+          [
+            -8.169,
+            -73.246,
+            -13.591,
+            10.286,
+            -56.967,
+            13.006
+          ],
+          [
+            -8.169,
+            -56.97,
+            -5.741,
+            10.274,
+            -48.828,
+            12.995
+          ],
+          [
+            -8.169,
+            -48.831,
+            -13.591,
+            10.286,
+            -28.483,
+            13.006
+          ],
+          [
+            -8.169,
+            -28.486,
+            0.718,
+            10.286,
+            24.416,
+            12.932
+          ],
+          [
+            -8.169,
+            24.413,
+            -13.591,
+            10.314,
+            56.97,
+            12.932
+          ],
+          [
+            -8.169,
+            56.967,
+            -15.501,
+            10.286,
+            77.316,
+            12.932
+          ],
+          [
+            -8.739,
+            77.313,
+            -15.501,
+            10.274,
+            81.385,
+            12.932
+          ],
+          [
+            -10.314,
+            81.382,
+            -15.501,
+            10.274,
+            85.454,
+            12.932
+          ],
+          [
+            -10.314,
+            85.451,
+            -15.501,
+            10.274,
+            97.661,
+            -2.258
+          ]
+        ],
+        "IO_COVER": [
+          [
+            -26.251,
+            84.064,
+            -20.636,
+            26.251,
+            87.156,
+            20.996
+          ],
+          [
+            -26.251,
+            77.204,
+            19.194,
+            26.251,
+            84.066,
+            21.466
+          ],
+          [
+            -26.251,
+            73.404,
+            19.194,
+            26.251,
+            77.206,
+            20.996
+          ],
+          [
+            -26.251,
+            69.254,
+            19.194,
+            26.251,
+            73.406,
+            20.996
+          ],
+          [
+            -26.251,
+            69.004,
+            -9.446,
+            26.251,
+            69.256,
+            20.996
+          ],
+          [
+            -26.251,
+            65.404,
+            -9.616,
+            26.251,
+            69.006,
+            20.996
+          ],
+          [
+            -26.251,
+            59.204,
+            -9.616,
+            26.251,
+            65.406,
+            20.996
+          ],
+          [
+            -26.251,
+            35.204,
+            -9.616,
+            26.251,
+            59.206,
+            20.996
+          ],
+          [
+            -26.251,
+            -43.796,
+            -9.616,
+            26.251,
+            35.206,
+            20.996
+          ],
+          [
+            -26.251,
+            -72.796,
+            -9.616,
+            26.251,
+            -43.794,
+            20.996
+          ],
+          [
+            -26.251,
+            -87.156,
+            -21.466,
+            26.251,
+            -72.794,
+            21.466
+          ]
+        ]
+      }
+    }
   }
 }

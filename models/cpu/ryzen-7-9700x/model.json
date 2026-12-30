@@ -1,0 +1,36 @@
+{
+  "schema": "partscope/model@1",
+  "id": "ryzen-7-9700x",
+  "version": "1.0.0",
+  "name": "AMD Ryzen 7 9700X",
+  "brand": "AMD",
+  "category": "cpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "1c76ac9daee9d77656184bb6a4de36048adeaab3a82999499560a39b72b0e275",
+    "cover.webp": "a63ae0d5ab329a36b814364671cf4af8334c1ba15ab14fde3e6bd185a0eb379e",
+    "credits.json": "66ecc978db4d3e1082c3ba51b86b3ccd6ac3a0bfea6aeb3d5ee1cc23e414049d",
+    "fit.glb.br": "56f590c0250260825d944e44dcaf778ea76be056ec03f749e64074165f720f8c",
+    "lens-ccd.webp": "b0d05734356ae4924de97e58ea952b01a816c3225daf761ac9ff2da3f0e16134",
+    "lens-iod.webp": "6901298aa3e8c527282bfc8f9b0d73d62a15e45597bc682b5e999748c5331912",
+    "lens-poly.webp": "7b0afc4acf3a930ed25e14160bf121232a2292844597f8795d91639024c66e08",
+    "lens-section-source.webp": "1b85a4e0514a4169902b59e1479c5ab9432bc60f53fe1b3e29b2641e91be1b39",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "d934467ca52000415298e0e6483056e80acc70dca783fca69be1a493321655f9",
+    "product.glb.br": "32841dd96e5aea9f4c212be76b9f4886511f5ebf77b19e24d79f2562b15092fd",
+    "product.json": "097ba5b1a4ef7952f89d64526351fe3714900a87c6f5b9b80bbb15c942fd63c5",
+    "sources.json": "7217eb66bd03e91691df3b5772a308635d05f36395e4df10027d8a3f5de6bd02",
+    "viewer.json": "8b0d097f16a3e964c2851584dedd02ee2a6fa1b2611e926f0acc7bb56ca2d196"
+  }
+}

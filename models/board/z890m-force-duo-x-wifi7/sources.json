@@ -200,9 +200,22 @@
     "https://www.gigabyte.cn/Motherboard/Z890M-FORCE-DUO-X-WIFI7",
     "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=90",
     "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=92",
-    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=94"
+    "https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=94",
+    "https://gamersnexus.net/cpus/intel-unbends-its-cpus-285k-rl-ilm-vs-standard-ilm-laser-pressure-thermal-benchmarks"
   ],
-  "notes": "技嘉 Z890M FORCE DUO X WIFI7，244 × 244 mm，按 PCB Rev. 1.0 建模。参考原厂 1001 版手册、正面图、后窗图及同款背面和局部拆卸实拍。遮挡的供电、电气网络和固定件尺寸为推定。仅描绘可见导线和示意表层铜箔。 按主板安装方向对齐 PCIe 插槽、防呆键、相邻锁件与通道图，复查显卡和扩展卡插合。按实拍投影分层校核后窗装甲压边及两组双层 SATA，端子、外壳和卡扣保持成组。保留 FORCE 高浮雕及其与大型散热器的净空风险。按 PCIe CEM 4.0 草案图 33、35、37 校对板面至槽腔底、触簧峰高及键槽两侧 1 mm 间距。触簧形状为工程重建，保留原有装针数量。插入范围仅表示槽底和触点投影，卡体、挡片及机箱需另检。按安装孔背面焊环及接地焊点复测六角柱与小圆柱的刚性承面。未计焊料受压或板材挠曲。按装入机箱后的朝向更新铜柱、主槽及外廓坐标。复核实体绕序、倒角、端面法线和微型触点。模型尺寸用于装机预览。 将 CQDIMM 引线定位到内存槽实面。 按在用显卡逐槽复算 PCIe 插入行程和障碍。",
+  "notes": "技嘉 Z890M FORCE DUO X WIFI7，244 × 244 mm，按 PCB Rev. 1.0 建模。参考原厂 1001 版手册、正面图、后窗图及同款背面和局部拆卸实拍。遮挡的供电、电气网络和固定件尺寸为推定。仅描绘可见导线和示意表层铜箔。 按主板安装方向对齐 PCIe 插槽、防呆键、相邻锁件与通道图，复查显卡和扩展卡插合。按实拍投影分层校核后窗装甲压边及两组双层 SATA，端子、外壳和卡扣保持成组。保留 FORCE 高浮雕及其与大型散热器的净空风险。按 PCIe CEM 4.0 草案图 33、35、37 校对板面至槽腔底、触簧峰高及键槽两侧 1 mm 间距。触簧形状为工程重建，保留原有装针数量。插入范围仅表示槽底和触点投影，卡体、挡片及机箱需另检。按安装孔背面焊环及接地焊点复测六角柱与小圆柱的刚性承面。未计焊料受压或板材挠曲。按装入机箱后的朝向更新铜柱、主槽及外廓坐标。复核实体绕序、倒角、端面法线和微型触点。模型尺寸用于装机预览。 将 CQDIMM 引线定位到内存槽实面。 按在用显卡逐槽复算 PCIe 插入行程和障碍。 冲压压框保留底端铰链与锁杆。两侧弯折压舌向内搭接处理器顶盖的侧耳。压舌轮廓依据同平台扣具照片推定，厚度与弯曲处按装配间隙拟合。",
   "revision": "Z890M FORCE DUO X WIFI7",
-  "adapter": "workbench"
+  "adapter": "workbench",
+  "inspections": [
+    {
+      "from": "5cda694d95437414bbeefa369c8bae73d359e614881a7cf09c5f406d99f4a14c",
+      "to": "145140d9375980dc3d49c4bc032d1fd072e3f80551384c98c1df4f0a754739ef",
+      "before": 1642010,
+      "after": 1643630,
+      "note": "冲压压框保留底端铰链与锁杆。两侧弯折压舌向内搭接处理器顶盖的侧耳。压舌轮廓依据同平台扣具照片推定，厚度与弯曲处按装配间隙拟合。",
+      "links": [
+        "https://gamersnexus.net/cpus/intel-unbends-its-cpus-285k-rl-ilm-vs-standard-ilm-laser-pressure-thermal-benchmarks"
+      ]
+    }
+  ]
 }

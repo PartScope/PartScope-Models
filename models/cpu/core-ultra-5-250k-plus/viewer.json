@@ -1,0 +1,3315 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "marks"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "rim-discs"
+      },
+      {
+        "id": "upper-lsc"
+      },
+      {
+        "id": "middle-lsc"
+      },
+      {
+        "id": "lower-lsc"
+      },
+      {
+        "id": "edge-left"
+      },
+      {
+        "id": "edge-right"
+      },
+      {
+        "id": "fanout"
+      },
+      {
+        "id": "bond"
+      },
+      {
+        "id": "base"
+      },
+      {
+        "id": "bumps"
+      },
+      {
+        "id": "compute"
+      },
+      {
+        "id": "io"
+      },
+      {
+        "id": "soc"
+      },
+      {
+        "id": "graphics"
+      },
+      {
+        "id": "north-fill"
+      },
+      {
+        "id": "south-fill"
+      },
+      {
+        "id": "tim"
+      },
+      {
+        "id": "seal"
+      },
+      {
+        "id": "ihs"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "marks": {
+        "main": {
+          "view": "detail",
+          "target": "marks",
+          "frame": [
+            "marks"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "rim-discs": {
+        "main": {
+          "view": "detail",
+          "target": "rim-discs",
+          "frame": [
+            "rim-discs"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "upper-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "upper-lsc",
+          "frame": [
+            "upper-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "middle-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "middle-lsc",
+          "frame": [
+            "middle-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "lower-lsc": {
+        "main": {
+          "view": "detail",
+          "target": "lower-lsc",
+          "frame": [
+            "lower-lsc"
+          ],
+          "direction": [
+            0.072,
+            -0.17,
+            -1
+          ],
+          "fit": 1.38,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "edge-left": {
+        "main": {
+          "view": "detail",
+          "target": "edge-left",
+          "frame": [
+            "edge-left"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "edge-right": {
+        "main": {
+          "view": "detail",
+          "target": "edge-right",
+          "frame": [
+            "edge-right"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "fanout": {
+        "main": {
+          "view": "detail",
+          "target": "fanout",
+          "frame": [
+            "fanout"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "bond": {
+        "main": {
+          "view": "detail",
+          "target": "bond",
+          "frame": [
+            "bond"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill",
+            "bumps",
+            "base"
+          ],
+          "lit": []
+        }
+      },
+      "base": {
+        "main": {
+          "view": "detail",
+          "target": "base",
+          "frame": [
+            "base"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill",
+            "bumps"
+          ],
+          "lit": []
+        }
+      },
+      "bumps": {
+        "main": {
+          "view": "detail",
+          "target": "bumps",
+          "frame": [
+            "bumps"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal",
+            "compute",
+            "io",
+            "soc",
+            "graphics",
+            "north-fill",
+            "south-fill"
+          ],
+          "lit": []
+        }
+      },
+      "compute": {
+        "main": {
+          "view": "detail",
+          "target": "compute",
+          "frame": [
+            "compute"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "io": {
+        "main": {
+          "view": "detail",
+          "target": "io",
+          "frame": [
+            "io"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "soc": {
+        "main": {
+          "view": "detail",
+          "target": "soc",
+          "frame": [
+            "soc"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "graphics": {
+        "main": {
+          "view": "detail",
+          "target": "graphics",
+          "frame": [
+            "graphics"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "north-fill": {
+        "main": {
+          "view": "detail",
+          "target": "north-fill",
+          "frame": [
+            "north-fill"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "south-fill": {
+        "main": {
+          "view": "detail",
+          "target": "south-fill",
+          "frame": [
+            "south-fill"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs",
+            "tim",
+            "seal"
+          ],
+          "lit": []
+        }
+      },
+      "tim": {
+        "main": {
+          "view": "detail",
+          "target": "tim",
+          "frame": [
+            "tim"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "seal": {
+        "main": {
+          "view": "detail",
+          "target": "seal",
+          "frame": [
+            "seal"
+          ],
+          "direction": [
+            0.11,
+            -0.26,
+            1
+          ],
+          "fit": 1.38,
+          "hidden": [
+            "ihs"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            -0.344,
+            0.037,
+            1.134
+          ],
+          "fit": 1.22,
+          "hidden": [],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "marks": "marks",
+      "lands": "lands",
+      "rim-discs": "rim-discs",
+      "upper-lsc": "upper-lsc",
+      "middle-lsc": "middle-lsc",
+      "lower-lsc": "lower-lsc",
+      "edge-left": "edge-left",
+      "edge-right": "edge-right",
+      "fanout": "fanout",
+      "bond": "bond",
+      "base": "base",
+      "bumps": "bumps",
+      "compute": "compute",
+      "io": "io",
+      "soc": "soc",
+      "graphics": "graphics",
+      "north-fill": "north-fill",
+      "south-fill": "south-fill",
+      "tim": "tim",
+      "seal": "seal",
+      "ihs": "ihs"
+    },
+    "markers": [
+      {
+        "part": "compute",
+        "owner": "compute",
+        "origin": [
+          20.861,
+          16.285,
+          0.18549999999999997
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          18.75,
+          22.2035,
+          2.4905
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.31,
+          0.043,
+          1.24
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.015,
+          -0.039,
+          1
+        ],
+        "hidden": [
+          "ihs",
+          "tim",
+          "seal"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.94,
+          -0.42,
+          0.362
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "双面有机载板",
+      "name": "双面有机载板",
+      "subtitle": "双面有机载板",
+      "title": "双面有机载板",
+      "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "marks",
+      "part": "marks",
+      "label": "定位三角和光学基准",
+      "name": "定位三角和光学基准",
+      "subtitle": "定位三角和光学基准",
+      "title": "定位三角和光学基准",
+      "description": "定位角在正面左下，背照在右下。三枚边缘金点和背面中央的对角圆点用于核查翻面方向。单件码及右缘追溯字样未沿用。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "1,851 枚镀金触盘",
+      "name": "1,851 枚镀金触盘",
+      "subtitle": "1,851 枚镀金触盘",
+      "title": "1,851 枚镀金触盘",
+      "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "rim-discs",
+      "part": "rim-discs",
+      "label": "侧缘 105 枚圆形金盘",
+      "name": "侧缘 105 枚圆形金盘",
+      "subtitle": "侧缘 105 枚圆形金盘",
+      "title": "侧缘 105 枚圆形金盘",
+      "description": "背视左侧 54 枚、右侧 51 枚小圆盘。两侧独立于 1,851 个连接盘，未赋予电气用途。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "upper-lsc",
+      "part": "upper-lsc",
+      "label": "背面上部 · 密集小件",
+      "name": "背面上部 · 密集小件",
+      "subtitle": "背面上部 · 密集小件",
+      "title": "背面上部 · 密集小件",
+      "description": "同版中央去耦岛的该区域采用 71 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "middle-lsc",
+      "part": "middle-lsc",
+      "label": "背面上部 · 大型去耦件",
+      "name": "背面上部 · 大型去耦件",
+      "subtitle": "背面上部 · 大型去耦件",
+      "title": "背面上部 · 大型去耦件",
+      "description": "同版中央去耦岛的该区域采用 17 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "lower-lsc",
+      "part": "lower-lsc",
+      "label": "背面下部 · 错列去耦件",
+      "name": "背面下部 · 错列去耦件",
+      "subtitle": "背面下部 · 错列去耦件",
+      "title": "背面下部 · 错列去耦件",
+      "description": "同版中央去耦岛的该区域采用 32 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-left",
+      "part": "edge-left",
+      "label": "正面左侧 · 三组边缘电容",
+      "name": "正面左侧 · 三组边缘电容",
+      "subtitle": "正面左侧 · 三组边缘电容",
+      "title": "正面左侧 · 三组边缘电容",
+      "description": "上两枚、中两枚，下方六枚贴片件。金属端帽、陶瓷介质及回流焊脚按实物轮廓表现，不标容值。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "edge-right",
+      "part": "edge-right",
+      "label": "正面右下 · 一对边缘电容",
+      "name": "正面右下 · 一对边缘电容",
+      "subtitle": "正面右下 · 一对边缘电容",
+      "title": "正面右下 · 一对边缘电容",
+      "description": "右下两枚贴片件位于盖脚外。横向放置，金属端帽与两端焊脚分开。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "fanout",
+      "part": "fanout",
+      "label": "阻焊层下的扇出线带",
+      "name": "阻焊层下的扇出线带",
+      "subtitle": "阻焊层下的扇出线带",
+      "title": "阻焊层下的扇出线带",
+      "description": "沿外缘可见的斜向线带、覆铜分区和微点表示表层结构。热盖下的走向为工艺示意，未绘制电气网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "surface"
+    },
+    {
+      "id": "bond",
+      "part": "bond",
+      "label": "封装焊合与底填",
+      "name": "封装焊合与底填",
+      "subtitle": "封装焊合与底填",
+      "title": "封装焊合与底填",
+      "description": "倒装焊点将基础片连接到有机板，外围底填形成胶环。仅展开一圈代表性焊点，间距和数量不表示实际网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "base",
+      "part": "base",
+      "label": "Foveros 基础芯粒",
+      "name": "Foveros 基础芯粒",
+      "subtitle": "Foveros 基础芯粒",
+      "title": "Foveros 基础芯粒",
+      "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "bumps",
+      "part": "bumps",
+      "label": "片间微凸点与底填",
+      "name": "片间微凸点与底填",
+      "subtitle": "片间微凸点与底填",
+      "title": "片间微凸点与底填",
+      "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "compute",
+      "part": "compute",
+      "label": "计算芯粒 · 6P + 12E",
+      "name": "计算芯粒 · 6P + 12E",
+      "subtitle": "计算芯粒 · 6P + 12E",
+      "title": "计算芯粒 · 6P + 12E",
+      "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "io",
+      "part": "io",
+      "label": "I/O 芯粒",
+      "name": "I/O 芯粒",
+      "subtitle": "I/O 芯粒",
+      "title": "I/O 芯粒",
+      "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "soc",
+      "part": "soc",
+      "label": "SoC 芯粒",
+      "name": "SoC 芯粒",
+      "subtitle": "SoC 芯粒",
+      "title": "SoC 芯粒",
+      "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "graphics",
+      "part": "graphics",
+      "label": "图形芯粒 · 4 Xe 核心",
+      "name": "图形芯粒 · 4 Xe 核心",
+      "subtitle": "图形芯粒 · 4 Xe 核心",
+      "title": "图形芯粒 · 4 Xe 核心",
+      "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "north-fill",
+      "part": "north-fill",
+      "label": "上缘填充硅片",
+      "name": "上缘填充硅片",
+      "subtitle": "上缘填充硅片",
+      "title": "上缘填充硅片",
+      "description": "I/O 片上方的独立惰性硅体。与邻近有源芯粒补齐高度，分担盖底接触压力。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "south-fill",
+      "part": "south-fill",
+      "label": "底角填充硅片",
+      "name": "底角填充硅片",
+      "subtitle": "底角填充硅片",
+      "title": "底角填充硅片",
+      "description": "图形片右侧的窄填充片。按同代开盖和显微对照重建，不分配计算功能。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "tim",
+      "part": "tim",
+      "label": "热盖下的导热界面",
+      "name": "热盖下的导热界面",
+      "subtitle": "热盖下的导热界面",
+      "title": "热盖下的导热界面",
+      "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "seal",
+      "part": "seal",
+      "label": "热盖周边胶层",
+      "name": "热盖周边胶层",
+      "subtitle": "热盖周边胶层",
+      "title": "热盖周边胶层",
+      "description": "分段胶轨连接镀镍盖和有机板。沿长短边布置，留出胶层断口。胶宽和厚度按开盖样本估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "gasket"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "镀镍铜热扩散盖",
+      "name": "镀镍铜热扩散盖",
+      "subtitle": "镀镍铜热扩散盖",
+      "title": "镀镍铜热扩散盖",
+      "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ihs"
+    }
+  ],
+  "study": {
+    "microscopy": [
+      {
+        "id": "core-ultra-5-250k-plus-compute",
+        "family": "arrow-lake-s-b0",
+        "area": "compute",
+        "name": "计算芯粒 · 6P + 12E",
+        "subtitle": "封装剖面示意",
+        "die": "Arrow Lake-S B0 · 计算芯粒 · 6P + 12E",
+        "relationship": "comparison",
+        "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "section-source",
+          "detail": "自绘层序图。层厚与面积不按比例。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim",
+                "label": "热界面",
+                "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.39554
+                  ],
+                  [
+                    0.08068,
+                    0.39554
+                  ]
+                ]
+              },
+              {
+                "id": "compute",
+                "label": "计算  ·  6P + 12E",
+                "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.49911
+                  ],
+                  [
+                    0.08068,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "soc",
+                "label": "SoC",
+                "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.36761,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.49911
+                  ],
+                  [
+                    0.36761,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "I/O",
+                "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.52955,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.49911
+                  ],
+                  [
+                    0.52955,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "graphics",
+                "label": "图形  ·  4 Xe",
+                "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.65909,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.49911
+                  ],
+                  [
+                    0.65909,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "bumps",
+                "label": "片间接合",
+                "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.57411
+                  ],
+                  [
+                    0.08068,
+                    0.57411
+                  ]
+                ]
+              },
+              {
+                "id": "base",
+                "label": "Foveros 基础片",
+                "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,851 枚触盘",
+                "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "core-ultra-5-250k-plus-soc",
+        "family": "arrow-lake-s-b0",
+        "area": "soc",
+        "name": "SoC 芯粒",
+        "subtitle": "封装剖面示意",
+        "die": "Arrow Lake-S B0 · SoC 芯粒",
+        "relationship": "comparison",
+        "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "section-source",
+          "detail": "自绘层序图。层厚与面积不按比例。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim",
+                "label": "热界面",
+                "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.39554
+                  ],
+                  [
+                    0.08068,
+                    0.39554
+                  ]
+                ]
+              },
+              {
+                "id": "compute",
+                "label": "计算  ·  6P + 12E",
+                "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.49911
+                  ],
+                  [
+                    0.08068,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "soc",
+                "label": "SoC",
+                "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.36761,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.49911
+                  ],
+                  [
+                    0.36761,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "I/O",
+                "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.52955,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.49911
+                  ],
+                  [
+                    0.52955,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "graphics",
+                "label": "图形  ·  4 Xe",
+                "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.65909,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.49911
+                  ],
+                  [
+                    0.65909,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "bumps",
+                "label": "片间接合",
+                "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.57411
+                  ],
+                  [
+                    0.08068,
+                    0.57411
+                  ]
+                ]
+              },
+              {
+                "id": "base",
+                "label": "Foveros 基础片",
+                "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,851 枚触盘",
+                "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "core-ultra-5-250k-plus-io",
+        "family": "arrow-lake-s-b0",
+        "area": "io",
+        "name": "I/O 芯粒",
+        "subtitle": "封装剖面示意",
+        "die": "Arrow Lake-S B0 · I/O 芯粒",
+        "relationship": "comparison",
+        "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "section-source",
+          "detail": "自绘层序图。层厚与面积不按比例。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim",
+                "label": "热界面",
+                "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.39554
+                  ],
+                  [
+                    0.08068,
+                    0.39554
+                  ]
+                ]
+              },
+              {
+                "id": "compute",
+                "label": "计算  ·  6P + 12E",
+                "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.49911
+                  ],
+                  [
+                    0.08068,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "soc",
+                "label": "SoC",
+                "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.36761,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.49911
+                  ],
+                  [
+                    0.36761,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "I/O",
+                "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.52955,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.49911
+                  ],
+                  [
+                    0.52955,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "graphics",
+                "label": "图形  ·  4 Xe",
+                "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.65909,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.49911
+                  ],
+                  [
+                    0.65909,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "bumps",
+                "label": "片间接合",
+                "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.57411
+                  ],
+                  [
+                    0.08068,
+                    0.57411
+                  ]
+                ]
+              },
+              {
+                "id": "base",
+                "label": "Foveros 基础片",
+                "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,851 枚触盘",
+                "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "core-ultra-5-250k-plus-graphics",
+        "family": "arrow-lake-s-b0",
+        "area": "graphics",
+        "name": "图形芯粒 · 4 Xe 核心",
+        "subtitle": "封装剖面示意",
+        "die": "Arrow Lake-S B0 · 图形芯粒 · 4 Xe 核心",
+        "relationship": "comparison",
+        "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "section-source",
+          "detail": "自绘层序图。层厚与面积不按比例。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim",
+                "label": "热界面",
+                "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.39554
+                  ],
+                  [
+                    0.08068,
+                    0.39554
+                  ]
+                ]
+              },
+              {
+                "id": "compute",
+                "label": "计算  ·  6P + 12E",
+                "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.49911
+                  ],
+                  [
+                    0.08068,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "soc",
+                "label": "SoC",
+                "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.36761,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.49911
+                  ],
+                  [
+                    0.36761,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "I/O",
+                "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.52955,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.49911
+                  ],
+                  [
+                    0.52955,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "graphics",
+                "label": "图形  ·  4 Xe",
+                "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.65909,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.49911
+                  ],
+                  [
+                    0.65909,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "bumps",
+                "label": "片间接合",
+                "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.57411
+                  ],
+                  [
+                    0.08068,
+                    0.57411
+                  ]
+                ]
+              },
+              {
+                "id": "base",
+                "label": "Foveros 基础片",
+                "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,851 枚触盘",
+                "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "core-ultra-5-250k-plus-base",
+        "family": "arrow-lake-s-b0",
+        "area": "base",
+        "name": "Foveros 基础芯粒",
+        "subtitle": "封装剖面示意",
+        "die": "Arrow Lake-S B0 · Foveros 基础芯粒",
+        "relationship": "comparison",
+        "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "section-source",
+          "detail": "自绘层序图。层厚与面积不按比例。"
+        },
+        "orientation": "图中功能分区不代表封装内的实际布局和朝向。",
+        "layers": [
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim",
+                "label": "热界面",
+                "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.39554
+                  ],
+                  [
+                    0.08068,
+                    0.39554
+                  ]
+                ]
+              },
+              {
+                "id": "compute",
+                "label": "计算  ·  6P + 12E",
+                "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.41071
+                  ],
+                  [
+                    0.35966,
+                    0.49911
+                  ],
+                  [
+                    0.08068,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "soc",
+                "label": "SoC",
+                "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.36761,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.41071
+                  ],
+                  [
+                    0.52159,
+                    0.49911
+                  ],
+                  [
+                    0.36761,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "I/O",
+                "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.52955,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.41071
+                  ],
+                  [
+                    0.65114,
+                    0.49911
+                  ],
+                  [
+                    0.52955,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "graphics",
+                "label": "图形  ·  4 Xe",
+                "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.65909,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.41071
+                  ],
+                  [
+                    0.91932,
+                    0.49911
+                  ],
+                  [
+                    0.65909,
+                    0.49911
+                  ]
+                ]
+              },
+              {
+                "id": "bumps",
+                "label": "片间接合",
+                "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.51339
+                  ],
+                  [
+                    0.91932,
+                    0.57411
+                  ],
+                  [
+                    0.08068,
+                    0.57411
+                  ]
+                ]
+              },
+              {
+                "id": "base",
+                "label": "Foveros 基础片",
+                "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.58839
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,851 枚触盘",
+                "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "ref",
+        "url": "https://wccftech.com/intel-core-ultra-9-285k-cpu-detailed-die-shots-3nm-arrow-lake-compared-10nm-raptor-lake/",
+        "title": "Tony Yu / Wccftech · Arrow Lake-S 显微照片与架构",
+        "width": 1,
+        "height": 1
+      },
+      {
+        "id": "core-order",
+        "url": "https://www.techpowerup.com/327961/die-shots-of-intel-core-ultra-arrow-lake-s-surface-thanks-to-asus",
+        "title": "TechPowerUp · 性能核和能效核簇的排列",
+        "width": 1,
+        "height": 1
+      },
+      {
+        "id": "specs",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+        "title": "Intel Core Ultra 5 250K Plus · 厂商规格",
+        "width": 1,
+        "height": 1
+      },
+      {
+        "id": "section-source",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+        "title": "PartScope 自绘 · Core Ultra 5 250K Plus 封装剖面示意",
+        "width": 1760,
+        "height": 1120,
+        "image": "pkg:/lens-section-source.webp"
+      }
+    ]
+  },
+  "data": {
+    "id": "core-ultra-5-250k-plus",
+    "hash": "v-adf8ee7934354f",
+    "assetId": "v-adf8ee7934354f",
+    "dimensions": {
+      "width": 37.5,
+      "height": 45,
+      "depth": 4.981
+    },
+    "triangles": 597206,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "双面有机载板",
+        "label": "双面有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.3645
+        ],
+        "size": [
+          37.5,
+          45,
+          1.17
+        ]
+      },
+      {
+        "id": "marks",
+        "name": "定位三角和光学基准",
+        "label": "定位三角和光学基准",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "定位角在正面左下，背照在右下。三枚边缘金点和背面中央的对角圆点用于核查翻面方向。单件码及右缘追溯字样未沿用。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.665,
+          22.5995,
+          -1.3655
+        ],
+        "size": [
+          36.64,
+          44.061,
+          1.21
+        ]
+      },
+      {
+        "id": "lands",
+        "name": "1,851 枚镀金触盘",
+        "label": "1,851 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.9675
+        ],
+        "size": [
+          35.08512,
+          43.08,
+          0.036
+        ]
+      },
+      {
+        "id": "rim-discs",
+        "name": "侧缘 105 枚圆形金盘",
+        "label": "侧缘 105 枚圆形金盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "背视左侧 54 枚、右侧 51 枚小圆盘。两侧独立于 1,851 个连接盘，未赋予电气用途。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.5,
+          -1.9675
+        ],
+        "size": [
+          36.57,
+          42.96134,
+          0.036
+        ]
+      },
+      {
+        "id": "upper-lsc",
+        "name": "背面上部 · 密集小件",
+        "label": "背面上部 · 密集小件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同版中央去耦岛的该区域采用 71 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          20.96,
+          16.4,
+          -2.12
+        ],
+        "size": [
+          7.479,
+          11.216,
+          0.341
+        ]
+      },
+      {
+        "id": "middle-lsc",
+        "name": "背面上部 · 大型去耦件",
+        "label": "背面上部 · 大型去耦件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同版中央去耦岛的该区域采用 17 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.969,
+          16.18,
+          -2.22
+        ],
+        "size": [
+          8.827,
+          10.705,
+          0.541
+        ]
+      },
+      {
+        "id": "lower-lsc",
+        "name": "背面下部 · 错列去耦件",
+        "label": "背面下部 · 错列去耦件",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同版中央去耦岛的该区域采用 32 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.33225,
+          27.95925,
+          -2.22
+        ],
+        "size": [
+          10.2605,
+          10.9775,
+          0.541
+        ]
+      },
+      {
+        "id": "edge-left",
+        "name": "正面左侧 · 三组边缘电容",
+        "label": "正面左侧 · 三组边缘电容",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "上两枚、中两枚，下方六枚贴片件。金属端帽、陶瓷介质及回流焊脚按实物轮廓表现，不标容值。",
+        "explode": [
+          0,
+          0,
+          3.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          1.91,
+          24.655,
+          -0.479
+        ],
+        "size": [
+          1.311,
+          33.192,
+          0.601
+        ]
+      },
+      {
+        "id": "edge-right",
+        "name": "正面右下 · 一对边缘电容",
+        "label": "正面右下 · 一对边缘电容",
+        "kind": "capacitor",
+        "grade": "observed",
+        "detail": "右下两枚贴片件位于盖脚外。横向放置，金属端帽与两端焊脚分开。",
+        "explode": [
+          0,
+          0,
+          3.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          35.47,
+          40.095,
+          -0.529
+        ],
+        "size": [
+          1.102,
+          1.372,
+          0.501
+        ]
+      },
+      {
+        "id": "fanout",
+        "name": "阻焊层下的扇出线带",
+        "label": "阻焊层下的扇出线带",
+        "kind": "surface",
+        "grade": "inferred",
+        "detail": "沿外缘可见的斜向线带、覆铜分区和微点表示表层结构。热盖下的走向为工艺示意，未绘制电气网络。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.82136,
+          23.30579,
+          -1.3635
+        ],
+        "size": [
+          35.86372,
+          39.84161,
+          1.182
+        ]
+      },
+      {
+        "id": "bond",
+        "name": "封装焊合与底填",
+        "label": "封装焊合与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "倒装焊点将基础片连接到有机板，外围底填形成胶环。仅展开一圈代表性焊点，间距和数量不表示实际网络。",
+        "explode": [
+          0,
+          0,
+          2.4
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.51,
+          21.55,
+          -0.6645
+        ],
+        "size": [
+          13.164,
+          26.71,
+          0.23
+        ]
+      },
+      {
+        "id": "base",
+        "name": "Foveros 基础芯粒",
+        "label": "Foveros 基础芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+        "explode": [
+          0,
+          0,
+          5
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.51,
+          21.553,
+          -0.5395
+        ],
+        "size": [
+          11.69,
+          25.336,
+          0.21
+        ]
+      },
+      {
+        "id": "bumps",
+        "name": "片间微凸点与底填",
+        "label": "片间微凸点与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+        "explode": [
+          0,
+          0,
+          7.6
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.519,
+          21.556,
+          -0.409
+        ],
+        "size": [
+          11.298,
+          24.976,
+          0.051
+        ]
+      },
+      {
+        "id": "compute",
+        "name": "计算芯粒 · 6P + 12E",
+        "label": "计算芯粒 · 6P + 12E",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          20.861,
+          16.285,
+          -0.099
+        ],
+        "size": [
+          7.682,
+          14.52,
+          0.569
+        ]
+      },
+      {
+        "id": "io",
+        "name": "I/O 芯粒",
+        "label": "I/O 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+        "explode": [
+          0,
+          0,
+          15.4
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          15.42,
+          19.2175,
+          -0.099
+        ],
+        "size": [
+          3.056,
+          8.655,
+          0.569
+        ]
+      },
+      {
+        "id": "soc",
+        "name": "SoC 芯粒",
+        "label": "SoC 芯粒",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.297,
+          27.608,
+          -0.099
+        ],
+        "size": [
+          10.81,
+          7.98,
+          0.569
+        ]
+      },
+      {
+        "id": "graphics",
+        "name": "图形芯粒 · 4 Xe 核心",
+        "label": "图形芯粒 · 4 Xe 核心",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+        "explode": [
+          0,
+          0,
+          10.9
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.89,
+          32.88,
+          -0.099
+        ],
+        "size": [
+          10.228,
+          2.414,
+          0.569
+        ]
+      },
+      {
+        "id": "north-fill",
+        "name": "上缘填充硅片",
+        "label": "上缘填充硅片",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "I/O 片上方的独立惰性硅体。与邻近有源芯粒补齐高度，分担盖底接触压力。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          15.362,
+          11.922,
+          -0.099
+        ],
+        "size": [
+          3.172,
+          5.794,
+          0.569
+        ]
+      },
+      {
+        "id": "south-fill",
+        "name": "底角填充硅片",
+        "label": "底角填充硅片",
+        "kind": "die",
+        "grade": "inferred",
+        "detail": "图形片右侧的窄填充片。按同代开盖和显微对照重建，不分配计算功能。",
+        "explode": [
+          0,
+          0,
+          13.1
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          24.669,
+          32.88,
+          -0.099
+        ],
+        "size": [
+          1.186,
+          2.414,
+          0.569
+        ]
+      },
+      {
+        "id": "tim",
+        "name": "热盖下的导热界面",
+        "label": "热盖下的导热界面",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+        "explode": [
+          0,
+          0,
+          23.5
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          19.519,
+          21.556,
+          0.277
+        ],
+        "size": [
+          11.376,
+          24.952,
+          0.183
+        ]
+      },
+      {
+        "id": "seal",
+        "name": "热盖周边胶层",
+        "label": "热盖周边胶层",
+        "kind": "gasket",
+        "grade": "inferred",
+        "detail": "分段胶轨连接镀镍盖和有机板。沿长短边布置，留出胶层断口。胶宽和厚度按开盖样本估计。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "inferred",
+        "center": [
+          18.74825,
+          22.1915,
+          -0.703
+        ],
+        "size": [
+          29.7875,
+          40.899,
+          0.153
+        ]
+      },
+      {
+        "id": "ihs",
+        "name": "镀镍铜热扩散盖",
+        "label": "镀镍铜热扩散盖",
+        "kind": "ihs",
+        "grade": "observed",
+        "detail": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+        "explode": [
+          0,
+          0,
+          32
+        ],
+        "side": "front",
+        "hotspot": true,
+        "level": "observed",
+        "center": [
+          18.75,
+          22.2035,
+          0.932
+        ],
+        "size": [
+          35.938,
+          41.867,
+          3.117
+        ]
+      }
+    ],
+    "skill": {
+      "category": "cpu",
+      "scopeNote": "Intel Core Ultra 5 250K Plus · SA4UZ。B0 母片启用 6P + 12E，共享 30 MB L3，四个 Xe 核心。正背照对应所列型号。中心去耦岛和外侧贴片采用同版封装模板，料值、焊脚和微小偏移为估计。 裸片、胶层、底填及焊料的厚度按层序估算。个体批次、产地、序列号和矩阵未绘制。",
+      "hide": [
+        "ihs",
+        "tim",
+        "seal"
+      ],
+      "port": [
+        0.03,
+        -1,
+        0.142
+      ],
+      "focus": [
+        "compute"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "core-ultra-5-250k-plus",
+    "sku": "Core Ultra 5 250K Plus",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-adf8ee7934354f",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "双面有机载板",
+        "name": "双面有机载板",
+        "subtitle": "双面有机载板",
+        "title": "双面有机载板",
+        "description": "37.5 × 45 mm 有机载板，正读热盖时上下缺口均靠右。两面阻焊和浅色层芯分别建模，内层结构为示意。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "marks",
+        "part": "marks",
+        "label": "定位三角和光学基准",
+        "name": "定位三角和光学基准",
+        "subtitle": "定位三角和光学基准",
+        "title": "定位三角和光学基准",
+        "description": "定位角在正面左下，背照在右下。三枚边缘金点和背面中央的对角圆点用于核查翻面方向。单件码及右缘追溯字样未沿用。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "1,851 枚镀金触盘",
+        "name": "1,851 枚镀金触盘",
+        "subtitle": "1,851 枚镀金触盘",
+        "title": "1,851 枚镀金触盘",
+        "description": "44 列、54 行、0.8 mm 节距，1,851 个斜圆角金盘，另有 525 处缺位。中央去耦区及偏心的阶梯边界按背照保留。未映射信号名。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "rim-discs",
+        "part": "rim-discs",
+        "label": "侧缘 105 枚圆形金盘",
+        "name": "侧缘 105 枚圆形金盘",
+        "subtitle": "侧缘 105 枚圆形金盘",
+        "title": "侧缘 105 枚圆形金盘",
+        "description": "背视左侧 54 枚、右侧 51 枚小圆盘。两侧独立于 1,851 个连接盘，未赋予电气用途。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "upper-lsc",
+        "part": "upper-lsc",
+        "label": "背面上部 · 密集小件",
+        "name": "背面上部 · 密集小件",
+        "subtitle": "背面上部 · 密集小件",
+        "title": "背面上部 · 密集小件",
+        "description": "同版中央去耦岛的该区域采用 71 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "middle-lsc",
+        "part": "middle-lsc",
+        "label": "背面上部 · 大型去耦件",
+        "name": "背面上部 · 大型去耦件",
+        "subtitle": "背面上部 · 大型去耦件",
+        "title": "背面上部 · 大型去耦件",
+        "description": "同版中央去耦岛的该区域采用 17 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "lower-lsc",
+        "part": "lower-lsc",
+        "label": "背面下部 · 错列去耦件",
+        "name": "背面下部 · 错列去耦件",
+        "subtitle": "背面下部 · 错列去耦件",
+        "title": "背面下部 · 错列去耦件",
+        "description": "同版中央去耦岛的该区域采用 32 枚贴片件布置。浅色端帽、陶瓷体、焊料和空区分开。尺寸、微量间距与容值未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-left",
+        "part": "edge-left",
+        "label": "正面左侧 · 三组边缘电容",
+        "name": "正面左侧 · 三组边缘电容",
+        "subtitle": "正面左侧 · 三组边缘电容",
+        "title": "正面左侧 · 三组边缘电容",
+        "description": "上两枚、中两枚，下方六枚贴片件。金属端帽、陶瓷介质及回流焊脚按实物轮廓表现，不标容值。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "edge-right",
+        "part": "edge-right",
+        "label": "正面右下 · 一对边缘电容",
+        "name": "正面右下 · 一对边缘电容",
+        "subtitle": "正面右下 · 一对边缘电容",
+        "title": "正面右下 · 一对边缘电容",
+        "description": "右下两枚贴片件位于盖脚外。横向放置，金属端帽与两端焊脚分开。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "fanout",
+        "part": "fanout",
+        "label": "阻焊层下的扇出线带",
+        "name": "阻焊层下的扇出线带",
+        "subtitle": "阻焊层下的扇出线带",
+        "title": "阻焊层下的扇出线带",
+        "description": "沿外缘可见的斜向线带、覆铜分区和微点表示表层结构。热盖下的走向为工艺示意，未绘制电气网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "surface"
+      },
+      {
+        "id": "bond",
+        "part": "bond",
+        "label": "封装焊合与底填",
+        "name": "封装焊合与底填",
+        "subtitle": "封装焊合与底填",
+        "title": "封装焊合与底填",
+        "description": "倒装焊点将基础片连接到有机板，外围底填形成胶环。仅展开一圈代表性焊点，间距和数量不表示实际网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "base",
+        "part": "base",
+        "label": "Foveros 基础芯粒",
+        "name": "Foveros 基础芯粒",
+        "subtitle": "Foveros 基础芯粒",
+        "title": "Foveros 基础芯粒",
+        "description": "Foveros 基础片位于上层四颗有源芯粒与载板之间。硅层和再布线层按层序分离，细部厚度未测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "bumps",
+        "part": "bumps",
+        "label": "片间微凸点与底填",
+        "name": "片间微凸点与底填",
+        "subtitle": "片间微凸点与底填",
+        "title": "片间微凸点与底填",
+        "description": "上层计算、图形、I/O 和 SoC 片经片间微凸点与基础片互连。边缘凸点和填充树脂展示连接关系，数量与尺寸仅作示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "compute",
+        "part": "compute",
+        "label": "计算芯粒 · 6P + 12E",
+        "name": "计算芯粒 · 6P + 12E",
+        "subtitle": "计算芯粒 · 6P + 12E",
+        "title": "计算芯粒 · 6P + 12E",
+        "description": "B0 计算母片有 8 个 Lion Cove 性能核位置和 4 个四核 Skymont 能效簇。6P + 12E，共 18 线程，30 MB L2 和 30 MB L3。具体屏蔽位置未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "io",
+        "part": "io",
+        "label": "I/O 芯粒",
+        "name": "I/O 芯粒",
+        "subtitle": "I/O 芯粒",
+        "title": "I/O 芯粒",
+        "description": "I/O 片位于计算片左侧，与 SoC 片共同提供平台连接。处理器对外最多 24 条 PCIe 通道，实际分配随主板布线变化。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "soc",
+        "part": "soc",
+        "label": "SoC 芯粒",
+        "name": "SoC 芯粒",
+        "subtitle": "SoC 芯粒",
+        "title": "SoC 芯粒",
+        "description": "系统芯粒承载内存控制、片间互连与平台逻辑。双通道 DDR5 最高 7200 MT/s，Intel AI Boost 峰值 13 TOPS（INT8）。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "graphics",
+        "part": "graphics",
+        "label": "图形芯粒 · 4 Xe 核心",
+        "name": "图形芯粒 · 4 Xe 核心",
+        "subtitle": "图形芯粒 · 4 Xe 核心",
+        "title": "图形芯粒 · 4 Xe 核心",
+        "description": "Intel Graphics · 4 Xe 核心，最高 1.9 GHz。图形片位于短边，与 SoC 相邻。显示接口数量取决于具体主板。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "north-fill",
+        "part": "north-fill",
+        "label": "上缘填充硅片",
+        "name": "上缘填充硅片",
+        "subtitle": "上缘填充硅片",
+        "title": "上缘填充硅片",
+        "description": "I/O 片上方的独立惰性硅体。与邻近有源芯粒补齐高度，分担盖底接触压力。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "south-fill",
+        "part": "south-fill",
+        "label": "底角填充硅片",
+        "name": "底角填充硅片",
+        "subtitle": "底角填充硅片",
+        "title": "底角填充硅片",
+        "description": "图形片右侧的窄填充片。按同代开盖和显微对照重建，不分配计算功能。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "tim",
+        "part": "tim",
+        "label": "热盖下的导热界面",
+        "name": "热盖下的导热界面",
+        "subtitle": "热盖下的导热界面",
+        "title": "热盖下的导热界面",
+        "description": "局部热界面连接各芯粒背面与散热盖底腔。开盖时一起移开，避免挡住计算、SoC、I/O 和图形片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "seal",
+        "part": "seal",
+        "label": "热盖周边胶层",
+        "name": "热盖周边胶层",
+        "subtitle": "热盖周边胶层",
+        "title": "热盖周边胶层",
+        "description": "分段胶轨连接镀镍盖和有机板。沿长短边布置，留出胶层断口。胶宽和厚度按开盖样本估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "gasket"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "镀镍铜热扩散盖",
+        "name": "镀镍铜热扩散盖",
+        "subtitle": "镀镍铜热扩散盖",
+        "title": "镀镍铜热扩散盖",
+        "description": "Core Ultra 5 250K Plus · SA4UZ。按同款实拍重新排印。双耳受力，上缘有双框标，左下带定位三角。工作顶面距触点面 4.464 mm。底腔、支脚高度按侧照和装配关系推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ihs"
+      }
+    ],
+    "scope": "Intel Core Ultra 5 250K Plus · SA4UZ。B0 母片启用 6P + 12E，共享 30 MB L3，四个 Xe 核心。正背照对应所列型号。中心去耦岛和外侧贴片采用同版封装模板，料值、焊脚和微小偏移为估计。 裸片、胶层、底填及焊料的厚度按层序估算。个体批次、产地、序列号和矩阵未绘制。",
+    "width": 37.5,
+    "height": 45,
+    "depth": 4.981,
+    "missing": [],
+    "dies": [
+      {
+        "id": "core-ultra-5-250k-plus-compute",
+        "area": "compute",
+        "name": "计算芯粒 · 6P + 12E",
+        "die": "Arrow Lake-S B0 · 计算芯粒 · 6P + 12E",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      },
+      {
+        "id": "core-ultra-5-250k-plus-soc",
+        "area": "soc",
+        "name": "SoC 芯粒",
+        "die": "Arrow Lake-S B0 · SoC 芯粒",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      },
+      {
+        "id": "core-ultra-5-250k-plus-io",
+        "area": "io",
+        "name": "I/O 芯粒",
+        "die": "Arrow Lake-S B0 · I/O 芯粒",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      },
+      {
+        "id": "core-ultra-5-250k-plus-graphics",
+        "area": "graphics",
+        "name": "图形芯粒 · 4 Xe 核心",
+        "die": "Arrow Lake-S B0 · 图形芯粒 · 4 Xe 核心",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      },
+      {
+        "id": "core-ultra-5-250k-plus-base",
+        "area": "base",
+        "name": "Foveros 基础芯粒",
+        "die": "Arrow Lake-S B0 · Foveros 基础芯粒",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ]
+  }
+}

@@ -207,16 +207,18 @@
         ],
         "up": [
           0,
-          1,
+          -1,
           0
         ],
-        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=43",
+        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=48",
         "usage": "cpu",
         "seat": [
           118.9,
           4.8,
           2.4
-        ]
+        ],
+        "amps": 3,
+        "volts": 12
       },
       {
         "id": "PUMP",
@@ -234,16 +236,19 @@
         ],
         "up": [
           0,
-          1,
+          -1,
           0
         ],
-        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=43",
+        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=48",
         "usage": "pump",
         "seat": [
           130.2,
           4.8,
           2.4
-        ]
+        ],
+        "amps": 3,
+        "volts": 12,
+        "acceptsFan": true
       },
       {
         "id": "SYS_FAN1",
@@ -260,17 +265,19 @@
           1
         ],
         "up": [
-          1,
+          -1,
           0,
           0
         ],
-        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=43",
+        "source": "https://download.asrock.com/Manual/B850I%20Lightning%20WiFi.pdf#page=47",
         "usage": "chassis",
         "seat": [
           30.8,
           150.6,
           2.4
-        ]
+        ],
+        "amps": 3,
+        "volts": 12
       },
       {
         "id": "ARGB",
