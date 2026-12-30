@@ -4,7 +4,7 @@
     "diameter": 180,
     "thickness": 40,
     "pattern": "haf-ii-500-rear-180",
-    "mountNote": "HAF II 500 原配后部 180 mm 专用安装，孔距据正照约 165 mm。异机安装与螺孔公差须实测。",
+    "mountNote": "HAF II 500 原配后扇。四孔中心距按正照估算为 165 × 165 mm，异机安装请核对螺钉直径、长度与装配公差。",
     "center": [
       -9.46192,
       0,
@@ -89,6 +89,37 @@
     "source": "https://www.1foteam.com/ressources/site/document/product/presentation-de-la-gamme-pour-cooler-master-haf-ii-500-noir_16473.pdf#page=4",
     "amps": 0.3,
     "ampBasis": "maximum",
-    "padDepth": 0.61
+    "padDepth": 0.61,
+    "pitch": 165,
+    "mountPatterns": [
+      {
+        "pitch": [
+          165,
+          165
+        ],
+        "holes": [
+          [
+            73.03808,
+            82.5,
+            0
+          ],
+          [
+            -91.96192,
+            82.5,
+            0
+          ],
+          [
+            -91.96192,
+            -82.5,
+            0
+          ],
+          [
+            73.03808,
+            -82.5,
+            0
+          ]
+        ]
+      }
+    ]
   }
 }
