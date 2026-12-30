@@ -1106,6 +1106,170 @@
         }
       ],
       "compactThickness": 1.775
-    }
+    },
+    "headers": [
+      {
+        "id": "EPS1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          52.286,
+          4.12,
+          12.692
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=23",
+        "volts": 12
+      },
+      {
+        "id": "EPS2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          72.58,
+          4.12,
+          12.692
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=23",
+        "volts": 12
+      },
+      {
+        "id": "ATX24",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          300.624,
+          86.81,
+          6.632
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "pitch": 4.2,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=23"
+      },
+      {
+        "id": "CPU_FAN",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          213.16,
+          6.44,
+          9.88364
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=24",
+        "seat": [
+          213.16,
+          6.44,
+          2.441
+        ],
+        "usage": "cpu",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      },
+      {
+        "id": "CPU_OPT",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          200.81,
+          6.44,
+          9.88364
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=25",
+        "seat": [
+          200.81,
+          6.44,
+          2.441
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "acceptsFan": true
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          39.244,
+          5.817,
+          9.88364
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download.gigabyte.com/FileList/Manual/mb_manual_z890-aorus-xtreme-ai-top_104_sc.pdf?v=4330353d7dafe6f8399603f00683b8ca#page=24",
+        "seat": [
+          39.244,
+          5.817,
+          2.441
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24
+      }
+    ]
   }
 }

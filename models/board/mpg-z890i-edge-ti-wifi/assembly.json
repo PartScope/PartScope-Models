@@ -699,6 +699,172 @@
           ]
         ]
       }
+    ],
+    "headers": [
+      {
+        "id": "CPU_PWR1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          119.11,
+          5.86,
+          12.893
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=44",
+        "volts": 12
+      },
+      {
+        "id": "ATX_PWR1",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          164.05,
+          38.06,
+          12.893
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=44"
+      },
+      {
+        "id": "CPU_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          57.89,
+          4.18,
+          9.71564
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=49",
+        "seat": [
+          57.89,
+          4.18,
+          2.273
+        ],
+        "usage": "cpu",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "defaultSpeed": "自动识别"
+      },
+      {
+        "id": "PUMP_SYS1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          45.37,
+          4.18,
+          9.71564
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=49",
+        "seat": [
+          45.37,
+          4.18,
+          2.273
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 3,
+        "watts": 36,
+        "defaultSpeed": "PWM",
+        "acceptsFan": true
+      },
+      {
+        "id": "SYS_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          54.51,
+          151.36,
+          25.33564
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=49",
+        "seat": [
+          54.51,
+          151.36,
+          17.893
+        ],
+        "usage": "chassis",
+        "volts": 12,
+        "amps": 1,
+        "watts": 12,
+        "defaultSpeed": "自动识别"
+      },
+      {
+        "id": "JUSB1",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          67.92,
+          151.36,
+          17.968
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MPGZ890IEDGETIWIFI_English.pdf#page=47"
+      }
     ]
   }
 }

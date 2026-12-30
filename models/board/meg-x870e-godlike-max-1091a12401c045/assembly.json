@@ -1122,6 +1122,196 @@
         ],
         "survey": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-MAX/Specification Open end, measured from the leading contact edge. Remove COVER5, M2_PAD5 for edges wider than x4. Fixed: M2_CLIP5."
       }
+    ],
+    "headers": [
+      {
+        "id": "CPU_PWR1",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          193.801,
+          7.59,
+          12.505
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=52",
+        "volts": 12
+      },
+      {
+        "id": "CPU_PWR2",
+        "type": "eps",
+        "pins": 8,
+        "at": [
+          213.185,
+          7.59,
+          12.505
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "pitch": 4.2,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=52",
+        "volts": 12
+      },
+      {
+        "id": "ATX_PWR1",
+        "type": "atx",
+        "pins": 24,
+        "at": [
+          277.253,
+          69.81,
+          5.249
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=52"
+      },
+      {
+        "id": "CPU_FAN1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          276.99664,
+          26.271,
+          2.708
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=58",
+        "seat": [
+          269.554,
+          26.271,
+          2.708
+        ],
+        "usage": "cpu",
+        "volts": 12,
+        "amps": 2,
+        "watts": 24,
+        "defaultSpeed": "自动识别"
+      },
+      {
+        "id": "PUMP_SYS1",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          276.99664,
+          37.382,
+          2.709
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=58",
+        "seat": [
+          269.554,
+          37.382,
+          2.709
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 3,
+        "watts": 36,
+        "defaultSpeed": "PWM",
+        "acceptsFan": true
+      },
+      {
+        "id": "PUMP_SYS2",
+        "type": "pwm",
+        "pins": 4,
+        "at": [
+          276.99664,
+          162.506,
+          2.713
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=58",
+        "seat": [
+          269.554,
+          162.506,
+          2.713
+        ],
+        "usage": "pump",
+        "volts": 12,
+        "amps": 3,
+        "watts": 36,
+        "defaultSpeed": "PWM",
+        "acceptsFan": true
+      },
+      {
+        "id": "JUSB1",
+        "type": "usb2",
+        "pins": 9,
+        "at": [
+          270.989,
+          281.99,
+          2.567
+        ],
+        "out": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 2.54,
+        "source": "https://download-2.msi.com/archive/mnu_exe/mb/MEGX870EGODLIKEMAX_English.pdf#page=57"
+      }
     ]
   }
 }
