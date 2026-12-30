@@ -389,152 +389,10 @@
     "fan-shaft"
   ],
   "coolerSurvey": {
-    "board": "mpg-z890i-edge-ti-wifi@1.1.8",
-    "chassis": "fractal-torrent-nano@1.1.0",
-    "runs": {
-      "0": {
-        "offset": [
-          87.87,
-          -71.89,
-          6.8014
-        ],
-        "bracketRemoved": false,
-        "board": [],
-        "extension": [],
-        "extensionGap": 24.2429,
-        "extensionWitness": {
-          "gap": 24.2429,
-          "host": "XPANDER",
-          "part": "front-fin",
-          "span": [
-            [
-              163.58,
-              -130.3039,
-              50.075
-            ],
-            [
-              142.861,
-              -130.3039,
-              62.6624
-            ]
-          ]
-        },
-        "dimms": {
-          "model": "kvr56u46bs8-16@1.1.3",
-          "slots": {
-            "DIMMA1": {
-              "gap": 7.2932,
-              "host": "label-type",
-              "part": "intel-bars",
-              "span": [
-                [
-                  139.528,
-                  -32.34,
-                  12.4974
-                ],
-                [
-                  132.2348,
-                  -32.34,
-                  12.4974
-                ]
-              ]
-            },
-            "DIMMB1": {
-              "gap": 16.4932,
-              "host": "label-type",
-              "part": "intel-bars",
-              "span": [
-                [
-                  148.728,
-                  -32.34,
-                  12.4974
-                ],
-                [
-                  132.2348,
-                  -32.34,
-                  12.4974
-                ]
-              ]
-            }
-          }
-        },
-        "chassis": [],
-        "rear": {}
-      },
-      "2": {
-        "offset": [
-          87.87,
-          -71.89,
-          6.8014
-        ],
-        "bracketRemoved": false,
-        "board": [],
-        "extension": [],
-        "extensionGap": 24.2429,
-        "extensionWitness": {
-          "gap": 24.2429,
-          "host": "XPANDER",
-          "part": "rear-fin",
-          "span": [
-            [
-              163.58,
-              -119.0454,
-              50.075
-            ],
-            [
-              142.861,
-              -119.0454,
-              62.6624
-            ]
-          ]
-        },
-        "dimms": {
-          "model": "kvr56u46bs8-16@1.1.3",
-          "slots": {
-            "DIMMA1": {
-              "gap": 7.2932,
-              "host": "label-type",
-              "part": "intel-bars",
-              "span": [
-                [
-                  139.528,
-                  -32.34,
-                  12.4974
-                ],
-                [
-                  132.2348,
-                  -32.34,
-                  12.4974
-                ]
-              ]
-            },
-            "DIMMB1": {
-              "gap": 16.4932,
-              "host": "label-type",
-              "part": "intel-bars",
-              "span": [
-                [
-                  148.728,
-                  -32.34,
-                  12.4974
-                ],
-                [
-                  132.2348,
-                  -32.34,
-                  12.4974
-                ]
-              ]
-            }
-          }
-        },
-        "chassis": [],
-        "rear": {}
-      }
-    },
     "variants": [
       {
-        "board": "mpg-z890i-edge-ti-wifi@1.1.8",
-        "chassis": "lian-li-b4-matx@1.0.2",
+        "board": "mpg-z890i-edge-ti-wifi@1.1.9",
+        "chassis": "lian-li-b4-matx@1.0.3",
         "caseProfile": "desk",
         "runs": {
           "0": {
@@ -747,7 +605,7 @@
       },
       {
         "board": "rog-crosshair-x670e-gene@1.1.6",
-        "chassis": "antec-flux-pro-noctua-edition@1.1.5",
+        "chassis": "antec-flux-pro-noctua-edition@1.1.6",
         "runs": {
           "0": {
             "offset": [
@@ -1117,7 +975,149 @@
           }
         }
       }
-    ]
+    ],
+    "board": "mpg-z890i-edge-ti-wifi@1.1.9",
+    "chassis": "fractal-torrent-nano@1.1.1",
+    "runs": {
+      "0": {
+        "offset": [
+          87.87,
+          -71.89,
+          6.8014
+        ],
+        "bracketRemoved": false,
+        "board": [],
+        "extension": [],
+        "extensionGap": 24.2429,
+        "extensionWitness": {
+          "gap": 24.2429,
+          "host": "XPANDER",
+          "part": "front-fin",
+          "span": [
+            [
+              163.58,
+              -130.3039,
+              50.075
+            ],
+            [
+              142.861,
+              -130.3039,
+              62.6624
+            ]
+          ]
+        },
+        "dimms": {
+          "model": "kvr56u46bs8-16@1.1.3",
+          "slots": {
+            "DIMMA1": {
+              "gap": 7.2932,
+              "host": "label-type",
+              "part": "intel-bars",
+              "span": [
+                [
+                  139.528,
+                  -32.34,
+                  12.4974
+                ],
+                [
+                  132.2348,
+                  -32.34,
+                  12.4974
+                ]
+              ]
+            },
+            "DIMMB1": {
+              "gap": 16.4932,
+              "host": "label-type",
+              "part": "intel-bars",
+              "span": [
+                [
+                  148.728,
+                  -32.34,
+                  12.4974
+                ],
+                [
+                  132.2348,
+                  -32.34,
+                  12.4974
+                ]
+              ]
+            }
+          }
+        },
+        "chassis": [],
+        "rear": {}
+      },
+      "2": {
+        "offset": [
+          87.87,
+          -71.89,
+          6.8014
+        ],
+        "bracketRemoved": false,
+        "board": [],
+        "extension": [],
+        "extensionGap": 24.2429,
+        "extensionWitness": {
+          "gap": 24.2429,
+          "host": "XPANDER",
+          "part": "rear-fin",
+          "span": [
+            [
+              163.58,
+              -119.0454,
+              50.075
+            ],
+            [
+              142.861,
+              -119.0454,
+              62.6624
+            ]
+          ]
+        },
+        "dimms": {
+          "model": "kvr56u46bs8-16@1.1.3",
+          "slots": {
+            "DIMMA1": {
+              "gap": 7.2932,
+              "host": "label-type",
+              "part": "intel-bars",
+              "span": [
+                [
+                  139.528,
+                  -32.34,
+                  12.4974
+                ],
+                [
+                  132.2348,
+                  -32.34,
+                  12.4974
+                ]
+              ]
+            },
+            "DIMMB1": {
+              "gap": 16.4932,
+              "host": "label-type",
+              "part": "intel-bars",
+              "span": [
+                [
+                  148.728,
+                  -32.34,
+                  12.4974
+                ],
+                [
+                  132.2348,
+                  -32.34,
+                  12.4974
+                ]
+              ]
+            }
+          }
+        },
+        "chassis": [],
+        "rear": {}
+      }
+    }
   },
   "assembly": {
     "id": "thermalright-pa120-mini-black",

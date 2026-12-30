@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "core-ultra-7-270k-plus",
+  "version": "1.0.0",
+  "name": "Intel Core Ultra 7 270K Plus",
+  "brand": "Intel",
+  "category": "cpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "0d45d855d3f4cb21d8b06426191d0d1c85c22977fa965aec4fcb59fc1fb9f198",
+    "cover.webp": "1f1d7db22d57ed512a8a16ea8a5864141ae7bf2348897e67137cf09afb124b41",
+    "credits.json": "e2ee53254f306b1fbd1f9c582cd255c88596c94af26d508381b8698f15ba460e",
+    "fit.glb.br": "c959a865e965331a7f1786fefd18b0981c2ee0ebac39fc1f0624012b8428e508",
+    "lens-section-source.webp": "3af937b067b662d78936928012d13b6fc91e88bcc80012d26b44c70d81e404ef",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "f7e97094ea1956aa00d236b128d8a90d76bda3666c4313a504b96f3db9d822a2",
+    "product.glb.br": "fd39cc317aeb2723bb95812838bbc5d0c1e9ceadc9122b17143ed314789e731c",
+    "product.json": "ed9af66955b09f633d3d541dbdb994f3ce107588148b119485903b04c340c890",
+    "sources.json": "43def30a9cd2144459e2d44184e70144e5e846f4fc9a3047ef0460d1407334c3",
+    "viewer.json": "82dcb1c2d77e5f3f95fbbeffca5a1004decb9254a15eb3798595754139ef909b"
+  }
+}

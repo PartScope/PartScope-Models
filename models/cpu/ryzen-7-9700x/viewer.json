@@ -1,0 +1,4184 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "substrate"
+      },
+      {
+        "id": "fiducials"
+      },
+      {
+        "id": "lands"
+      },
+      {
+        "id": "north-l"
+      },
+      {
+        "id": "south-l"
+      },
+      {
+        "id": "flank-l"
+      },
+      {
+        "id": "north-r"
+      },
+      {
+        "id": "south-r"
+      },
+      {
+        "id": "flank-r"
+      },
+      {
+        "id": "gasket"
+      },
+      {
+        "id": "ihs"
+      },
+      {
+        "id": "joint-io"
+      },
+      {
+        "id": "iod"
+      },
+      {
+        "id": "tim-io"
+      },
+      {
+        "id": "joint-cpu"
+      },
+      {
+        "id": "ccd"
+      },
+      {
+        "id": "tim-cpu"
+      }
+    ],
+    "shots": {
+      "substrate": {
+        "main": {
+          "view": "detail",
+          "target": "substrate",
+          "frame": [
+            "substrate"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu",
+            "ccd",
+            "iod",
+            "joint-cpu",
+            "joint-io",
+            "north-l",
+            "south-l",
+            "flank-l",
+            "north-r",
+            "south-r",
+            "flank-r"
+          ],
+          "lit": []
+        }
+      },
+      "fiducials": {
+        "main": {
+          "view": "detail",
+          "target": "fiducials",
+          "frame": [
+            "fiducials"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "lands": {
+        "main": {
+          "view": "detail",
+          "target": "lands",
+          "frame": [
+            "lands"
+          ],
+          "direction": [
+            0.16,
+            -0.24,
+            -1
+          ],
+          "fit": 1.43,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "north-l": {
+        "main": {
+          "view": "detail",
+          "target": "north-l",
+          "frame": [
+            "north-l"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "south-l": {
+        "main": {
+          "view": "detail",
+          "target": "south-l",
+          "frame": [
+            "south-l"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "flank-l": {
+        "main": {
+          "view": "detail",
+          "target": "flank-l",
+          "frame": [
+            "flank-l"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "north-r": {
+        "main": {
+          "view": "detail",
+          "target": "north-r",
+          "frame": [
+            "north-r"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "south-r": {
+        "main": {
+          "view": "detail",
+          "target": "south-r",
+          "frame": [
+            "south-r"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "flank-r": {
+        "main": {
+          "view": "detail",
+          "target": "flank-r",
+          "frame": [
+            "flank-r"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "gasket": {
+        "main": {
+          "view": "detail",
+          "target": "gasket",
+          "frame": [
+            "gasket"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "tim-io",
+            "tim-cpu",
+            "ccd",
+            "iod",
+            "joint-cpu",
+            "joint-io",
+            "north-l",
+            "south-l",
+            "flank-l",
+            "north-r",
+            "south-r",
+            "flank-r"
+          ],
+          "lit": []
+        }
+      },
+      "ihs": {
+        "main": {
+          "view": "detail",
+          "target": "ihs",
+          "frame": [
+            "ihs"
+          ],
+          "direction": [
+            -0.35,
+            0.15,
+            1.2
+          ],
+          "fit": 1.26,
+          "hidden": [],
+          "lit": []
+        }
+      },
+      "joint-io": {
+        "main": {
+          "view": "detail",
+          "target": "joint-io",
+          "frame": [
+            "joint-io"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu",
+            "iod"
+          ],
+          "lit": []
+        }
+      },
+      "iod": {
+        "main": {
+          "view": "detail",
+          "target": "iod",
+          "frame": [
+            "iod"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "tim-io": {
+        "main": {
+          "view": "detail",
+          "target": "tim-io",
+          "frame": [
+            "tim-io"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "joint-cpu": {
+        "main": {
+          "view": "detail",
+          "target": "joint-cpu",
+          "frame": [
+            "joint-cpu"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu",
+            "ccd"
+          ],
+          "lit": []
+        }
+      },
+      "ccd": {
+        "main": {
+          "view": "detail",
+          "target": "ccd",
+          "frame": [
+            "ccd"
+          ],
+          "direction": [
+            0.13,
+            -0.73,
+            0.77
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io",
+            "tim-cpu"
+          ],
+          "lit": []
+        }
+      },
+      "tim-cpu": {
+        "main": {
+          "view": "detail",
+          "target": "tim-cpu",
+          "frame": [
+            "tim-cpu"
+          ],
+          "direction": [
+            0.193,
+            -0.385,
+            1
+          ],
+          "fit": 1.43,
+          "hidden": [
+            "ihs",
+            "gasket",
+            "tim-io"
+          ],
+          "lit": []
+        }
+      }
+    },
+    "pick": {
+      "substrate": "substrate",
+      "fiducials": "fiducials",
+      "lands": "lands",
+      "north-l": "north-l",
+      "south-l": "south-l",
+      "flank-l": "flank-l",
+      "north-r": "north-r",
+      "south-r": "south-r",
+      "flank-r": "flank-r",
+      "gasket": "gasket",
+      "ihs": "ihs",
+      "joint-io": "joint-io",
+      "iod": "iod",
+      "tim-io": "tim-io",
+      "joint-cpu": "joint-cpu",
+      "ccd": "ccd",
+      "tim-cpu": "tim-cpu"
+    },
+    "markers": [
+      {
+        "part": "ihs",
+        "owner": "ihs",
+        "origin": [
+          6.55,
+          20,
+          2.876
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "ccd",
+        "owner": "ccd",
+        "origin": [
+          24.62,
+          28.92,
+          -0.7939999999999999
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.6,
+          -0.64,
+          1.03
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 0
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.069,
+          -0.145,
+          1.15
+        ],
+        "hidden": [
+          "ihs",
+          "gasket",
+          "tim-io",
+          "tim-cpu"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.25,
+          -1,
+          0.508
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "substrate",
+      "part": "substrate",
+      "label": "AM5 有机载板",
+      "name": "AM5 有机载板",
+      "subtitle": "AM5 有机载板",
+      "title": "AM5 有机载板",
+      "description": "40 × 40 mm AM5 载板。偏心半圆缺口在上下两边，正面左上是金三角。双面阻焊与切边层次分别建模，层压结构为估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "fiducials",
+      "part": "fiducials",
+      "label": "载板字样与定位标记",
+      "name": "载板字样与定位标记",
+      "subtitle": "载板字样与定位标记",
+      "title": "载板字样与定位标记",
+      "description": "定位角在正面左上，翻看背面时在右上。左缘 33050 Y 见同款正面照。去盖后可见的微点和覆铜分界借同代样本，仅反映表面形态。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mark"
+    },
+    {
+      "id": "lands",
+      "part": "lands",
+      "label": "AM5 · 1,718 枚镀金触盘",
+      "name": "AM5 · 1,718 枚镀金触盘",
+      "subtitle": "AM5 · 1,718 枚镀金触盘",
+      "title": "AM5 · 1,718 枚镀金触盘",
+      "description": "两区各 859 枚，行内中心距 0.94 mm，相邻行交错半个节距。焊盘与阻焊开窗分开，中央空带保留。这里只展示几何分布，不标信号名。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "land"
+    },
+    {
+      "id": "north-l",
+      "part": "north-l",
+      "label": "左上排 · 正面去耦岛",
+      "name": "左上排 · 正面去耦岛",
+      "subtitle": "左上排 · 正面去耦岛",
+      "title": "左上排 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 16 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "south-l",
+      "part": "south-l",
+      "label": "左下排 · 正面去耦岛",
+      "name": "左下排 · 正面去耦岛",
+      "subtitle": "左下排 · 正面去耦岛",
+      "title": "左下排 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "flank-l",
+      "part": "flank-l",
+      "label": "左侧翼 · 正面去耦岛",
+      "name": "左侧翼 · 正面去耦岛",
+      "subtitle": "左侧翼 · 正面去耦岛",
+      "title": "左侧翼 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "north-r",
+      "part": "north-r",
+      "label": "右上排 · 正面去耦岛",
+      "name": "右上排 · 正面去耦岛",
+      "subtitle": "右上排 · 正面去耦岛",
+      "title": "右上排 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "south-r",
+      "part": "south-r",
+      "label": "右下排 · 正面去耦岛",
+      "name": "右下排 · 正面去耦岛",
+      "subtitle": "右下排 · 正面去耦岛",
+      "title": "右下排 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "flank-r",
+      "part": "flank-r",
+      "label": "右侧翼 · 正面去耦岛",
+      "name": "右侧翼 · 正面去耦岛",
+      "subtitle": "右侧翼 · 正面去耦岛",
+      "title": "右侧翼 · 正面去耦岛",
+      "description": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "gasket",
+      "part": "gasket",
+      "label": "八处粘接胶",
+      "name": "八处粘接胶",
+      "subtitle": "八处粘接胶",
+      "title": "八处粘接胶",
+      "description": "四角及四边中段共八处胶层，按 AM5 去盖样本的支脚和胶迹推定。每处胶层厚约 0.115 mm。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "adhesive"
+    },
+    {
+      "id": "ihs",
+      "part": "ihs",
+      "label": "一体式镀镍铜散热盖",
+      "name": "一体式镀镍铜散热盖",
+      "subtitle": "一体式镀镍铜散热盖",
+      "title": "一体式镀镍铜散热盖",
+      "description": "Ryzen 7 9700X · 100-000001404。按同款实拍重新排印。八个开窗避开元件，左右肩部承接压舌。工作顶面距触点面 5.764 mm。底腔、支脚高度按侧照和装配关系推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "ihs"
+    },
+    {
+      "id": "joint-io",
+      "part": "joint-io",
+      "label": "I/O · 倒装接合与底填",
+      "name": "I/O · 倒装接合与底填",
+      "subtitle": "I/O · 倒装接合与底填",
+      "title": "I/O · 倒装接合与底填",
+      "description": "I/O 芯粒通过倒装凸点接入有机载板。外围底填支撑焊点，外缘一圈 C4 凸点仅为结构示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "iod",
+      "part": "iod",
+      "label": "I/O 芯粒 · 6 nm",
+      "name": "I/O 芯粒 · 6 nm",
+      "subtitle": "I/O 芯粒 · 6 nm",
+      "title": "I/O 芯粒 · 6 nm",
+      "description": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "tim-io",
+      "part": "tim-io",
+      "label": "I/O · 钎焊热界面",
+      "name": "I/O · 钎焊热界面",
+      "subtitle": "I/O · 钎焊热界面",
+      "title": "I/O · 钎焊热界面",
+      "description": "I/O 芯粒的抛光面与热盖底腔之间为局部钎焊。厚度和圆角为示意，开盖时一并移开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "tim"
+    },
+    {
+      "id": "joint-cpu",
+      "part": "joint-cpu",
+      "label": "计算组 · 倒装接合与底填",
+      "name": "计算组 · 倒装接合与底填",
+      "subtitle": "计算组 · 倒装接合与底填",
+      "title": "计算组 · 倒装接合与底填",
+      "description": "平面计算芯粒的有源面经 C4 焊点直接接到载板，外围树脂底填沿晶片边缘包覆。焊点数与厚度为示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "interconnect"
+    },
+    {
+      "id": "ccd",
+      "part": "ccd",
+      "label": "Zen 5 计算芯粒 · 8 核 16 线程",
+      "name": "Zen 5 计算芯粒 · 8 核 16 线程",
+      "subtitle": "Zen 5 计算芯粒 · 8 核 16 线程",
+      "title": "Zen 5 计算芯粒 · 8 核 16 线程",
+      "description": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "die"
+    },
+    {
+      "id": "tim-cpu",
+      "part": "tim-cpu",
+      "label": "计算组 · 钎焊热界面",
+      "name": "计算组 · 钎焊热界面",
+      "subtitle": "计算组 · 钎焊热界面",
+      "title": "计算组 · 钎焊热界面",
+      "description": "计算芯粒背面通过局部钎焊传热至热盖。焊料限于芯片轮廓，开盖时随热盖一起移开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "tim"
+    }
+  ],
+  "study": {
+    "microscopy": [
+      {
+        "id": "ryzen-7-9700x-ccd",
+        "family": "granite-ccd",
+        "area": "ccd",
+        "name": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "subtitle": "Ryzen 5 9600X · 同代显微对照",
+        "die": "4 nm CCD",
+        "relationship": "comparison",
+        "description": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "ccd",
+          "detail": "FritzchensFritz · CC0。Ryzen 5 9600X 样本，区域为近似边界。"
+        },
+        "orientation": "保留显微原图，互连阵列朝下。Nemez 封装示意的接口朝上，两者按上下翻转对应。标注基于裸片正面，不把显微区域投在抛光背硅上。",
+        "layers": [
+          {
+            "id": "micro5",
+            "kind": "die",
+            "name": "5× 显微照片",
+            "source": "ccd",
+            "crop": [
+              0,
+              0,
+              3840,
+              3296
+            ],
+            "caption": "FritzchensFritz · 同代 CCD，9600X 样片，CC0。下方突出的一排是互连与测试区。",
+            "regions": [
+              {
+                "id": "ext-shared",
+                "label": "32 MB 原生 L3",
+                "description": "两列核心共享 32 MB 三级缓存。Ryzen 7 9700X 的 L3 和 CPU 核心位于同一块 CCD。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "中央密集的重复阵列与 Granite Ridge 的平面注释对应。容量为每颗 CCD 的原生容量。",
+                "points": [
+                  [
+                    0.36,
+                    0.021
+                  ],
+                  [
+                    0.639,
+                    0.021
+                  ],
+                  [
+                    0.639,
+                    0.815
+                  ],
+                  [
+                    0.36,
+                    0.815
+                  ]
+                ],
+                "correspondence": "pol-shared"
+              },
+              {
+                "id": "ext-cpu-west1",
+                "label": "左列第一行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.024
+                  ],
+                  [
+                    0.271,
+                    0.024
+                  ],
+                  [
+                    0.271,
+                    0.07727
+                  ],
+                  [
+                    0.221,
+                    0.07727
+                  ],
+                  [
+                    0.221,
+                    0.16489
+                  ],
+                  [
+                    0.271,
+                    0.16489
+                  ],
+                  [
+                    0.271,
+                    0.217
+                  ],
+                  [
+                    0.016,
+                    0.217
+                  ]
+                ],
+                "correspondence": "pol-cpu-west1"
+              },
+              {
+                "id": "ext-cache-west1-0",
+                "label": "左列第一行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.02554
+                  ],
+                  [
+                    0.351,
+                    0.02554
+                  ],
+                  [
+                    0.351,
+                    0.07322
+                  ],
+                  [
+                    0.277,
+                    0.07322
+                  ]
+                ],
+                "correspondence": "pol-cache-west1-0"
+              },
+              {
+                "id": "ext-cache-west1-1",
+                "label": "左列第一行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.12726
+                  ],
+                  [
+                    0.351,
+                    0.12726
+                  ],
+                  [
+                    0.351,
+                    0.1755
+                  ],
+                  [
+                    0.277,
+                    0.1755
+                  ]
+                ],
+                "correspondence": "pol-cache-west1-1"
+              },
+              {
+                "id": "ext-cpu-west2",
+                "label": "左列第二行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.222
+                  ],
+                  [
+                    0.271,
+                    0.222
+                  ],
+                  [
+                    0.271,
+                    0.27582
+                  ],
+                  [
+                    0.221,
+                    0.27582
+                  ],
+                  [
+                    0.221,
+                    0.36435
+                  ],
+                  [
+                    0.271,
+                    0.36435
+                  ],
+                  [
+                    0.271,
+                    0.417
+                  ],
+                  [
+                    0.016,
+                    0.417
+                  ]
+                ],
+                "correspondence": "pol-cpu-west2"
+              },
+              {
+                "id": "ext-cache-west2-0",
+                "label": "左列第二行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.22356
+                  ],
+                  [
+                    0.351,
+                    0.22356
+                  ],
+                  [
+                    0.351,
+                    0.27172
+                  ],
+                  [
+                    0.277,
+                    0.27172
+                  ]
+                ],
+                "correspondence": "pol-cache-west2-0"
+              },
+              {
+                "id": "ext-cache-west2-1",
+                "label": "左列第二行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.32632
+                  ],
+                  [
+                    0.351,
+                    0.32632
+                  ],
+                  [
+                    0.351,
+                    0.37507
+                  ],
+                  [
+                    0.277,
+                    0.37507
+                  ]
+                ],
+                "correspondence": "pol-cache-west2-1"
+              },
+              {
+                "id": "ext-cpu-west3",
+                "label": "左列第三行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.422
+                  ],
+                  [
+                    0.271,
+                    0.422
+                  ],
+                  [
+                    0.271,
+                    0.47582
+                  ],
+                  [
+                    0.221,
+                    0.47582
+                  ],
+                  [
+                    0.221,
+                    0.56435
+                  ],
+                  [
+                    0.271,
+                    0.56435
+                  ],
+                  [
+                    0.271,
+                    0.617
+                  ],
+                  [
+                    0.016,
+                    0.617
+                  ]
+                ],
+                "correspondence": "pol-cpu-west3"
+              },
+              {
+                "id": "ext-cache-west3-0",
+                "label": "左列第三行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.42356
+                  ],
+                  [
+                    0.351,
+                    0.42356
+                  ],
+                  [
+                    0.351,
+                    0.47173
+                  ],
+                  [
+                    0.277,
+                    0.47173
+                  ]
+                ],
+                "correspondence": "pol-cache-west3-0"
+              },
+              {
+                "id": "ext-cache-west3-1",
+                "label": "左列第三行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.52633
+                  ],
+                  [
+                    0.351,
+                    0.52633
+                  ],
+                  [
+                    0.351,
+                    0.57508
+                  ],
+                  [
+                    0.277,
+                    0.57508
+                  ]
+                ],
+                "correspondence": "pol-cache-west3-1"
+              },
+              {
+                "id": "ext-cpu-west4",
+                "label": "左列第四行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.622
+                  ],
+                  [
+                    0.271,
+                    0.622
+                  ],
+                  [
+                    0.271,
+                    0.67527
+                  ],
+                  [
+                    0.221,
+                    0.67527
+                  ],
+                  [
+                    0.221,
+                    0.76289
+                  ],
+                  [
+                    0.271,
+                    0.76289
+                  ],
+                  [
+                    0.271,
+                    0.815
+                  ],
+                  [
+                    0.016,
+                    0.815
+                  ]
+                ],
+                "correspondence": "pol-cpu-west4"
+              },
+              {
+                "id": "ext-cache-west4-0",
+                "label": "左列第四行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.62354
+                  ],
+                  [
+                    0.351,
+                    0.62354
+                  ],
+                  [
+                    0.351,
+                    0.67122
+                  ],
+                  [
+                    0.277,
+                    0.67122
+                  ]
+                ],
+                "correspondence": "pol-cache-west4-0"
+              },
+              {
+                "id": "ext-cache-west4-1",
+                "label": "左列第四行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.72525
+                  ],
+                  [
+                    0.351,
+                    0.72525
+                  ],
+                  [
+                    0.351,
+                    0.7735
+                  ],
+                  [
+                    0.277,
+                    0.7735
+                  ]
+                ],
+                "correspondence": "pol-cache-west4-1"
+              },
+              {
+                "id": "ext-cpu-east1",
+                "label": "右列第一行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.024
+                  ],
+                  [
+                    0.729,
+                    0.024
+                  ],
+                  [
+                    0.729,
+                    0.07727
+                  ],
+                  [
+                    0.779,
+                    0.07727
+                  ],
+                  [
+                    0.779,
+                    0.16489
+                  ],
+                  [
+                    0.729,
+                    0.16489
+                  ],
+                  [
+                    0.729,
+                    0.217
+                  ],
+                  [
+                    0.984,
+                    0.217
+                  ]
+                ],
+                "correspondence": "pol-cpu-east1"
+              },
+              {
+                "id": "ext-cache-east1-0",
+                "label": "右列第一行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.02554
+                  ],
+                  [
+                    0.649,
+                    0.02554
+                  ],
+                  [
+                    0.649,
+                    0.07322
+                  ],
+                  [
+                    0.723,
+                    0.07322
+                  ]
+                ],
+                "correspondence": "pol-cache-east1-0"
+              },
+              {
+                "id": "ext-cache-east1-1",
+                "label": "右列第一行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.12726
+                  ],
+                  [
+                    0.649,
+                    0.12726
+                  ],
+                  [
+                    0.649,
+                    0.1755
+                  ],
+                  [
+                    0.723,
+                    0.1755
+                  ]
+                ],
+                "correspondence": "pol-cache-east1-1"
+              },
+              {
+                "id": "ext-cpu-east2",
+                "label": "右列第二行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.222
+                  ],
+                  [
+                    0.729,
+                    0.222
+                  ],
+                  [
+                    0.729,
+                    0.27582
+                  ],
+                  [
+                    0.779,
+                    0.27582
+                  ],
+                  [
+                    0.779,
+                    0.36435
+                  ],
+                  [
+                    0.729,
+                    0.36435
+                  ],
+                  [
+                    0.729,
+                    0.417
+                  ],
+                  [
+                    0.984,
+                    0.417
+                  ]
+                ],
+                "correspondence": "pol-cpu-east2"
+              },
+              {
+                "id": "ext-cache-east2-0",
+                "label": "右列第二行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.22356
+                  ],
+                  [
+                    0.649,
+                    0.22356
+                  ],
+                  [
+                    0.649,
+                    0.27172
+                  ],
+                  [
+                    0.723,
+                    0.27172
+                  ]
+                ],
+                "correspondence": "pol-cache-east2-0"
+              },
+              {
+                "id": "ext-cache-east2-1",
+                "label": "右列第二行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.32632
+                  ],
+                  [
+                    0.649,
+                    0.32632
+                  ],
+                  [
+                    0.649,
+                    0.37507
+                  ],
+                  [
+                    0.723,
+                    0.37507
+                  ]
+                ],
+                "correspondence": "pol-cache-east2-1"
+              },
+              {
+                "id": "ext-cpu-east3",
+                "label": "右列第三行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.422
+                  ],
+                  [
+                    0.729,
+                    0.422
+                  ],
+                  [
+                    0.729,
+                    0.47582
+                  ],
+                  [
+                    0.779,
+                    0.47582
+                  ],
+                  [
+                    0.779,
+                    0.56435
+                  ],
+                  [
+                    0.729,
+                    0.56435
+                  ],
+                  [
+                    0.729,
+                    0.617
+                  ],
+                  [
+                    0.984,
+                    0.617
+                  ]
+                ],
+                "correspondence": "pol-cpu-east3"
+              },
+              {
+                "id": "ext-cache-east3-0",
+                "label": "右列第三行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.42356
+                  ],
+                  [
+                    0.649,
+                    0.42356
+                  ],
+                  [
+                    0.649,
+                    0.47173
+                  ],
+                  [
+                    0.723,
+                    0.47173
+                  ]
+                ],
+                "correspondence": "pol-cache-east3-0"
+              },
+              {
+                "id": "ext-cache-east3-1",
+                "label": "右列第三行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.52633
+                  ],
+                  [
+                    0.649,
+                    0.52633
+                  ],
+                  [
+                    0.649,
+                    0.57508
+                  ],
+                  [
+                    0.723,
+                    0.57508
+                  ]
+                ],
+                "correspondence": "pol-cache-east3-1"
+              },
+              {
+                "id": "ext-cpu-east4",
+                "label": "右列第四行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.622
+                  ],
+                  [
+                    0.729,
+                    0.622
+                  ],
+                  [
+                    0.729,
+                    0.67527
+                  ],
+                  [
+                    0.779,
+                    0.67527
+                  ],
+                  [
+                    0.779,
+                    0.76289
+                  ],
+                  [
+                    0.729,
+                    0.76289
+                  ],
+                  [
+                    0.729,
+                    0.815
+                  ],
+                  [
+                    0.984,
+                    0.815
+                  ]
+                ],
+                "correspondence": "pol-cpu-east4"
+              },
+              {
+                "id": "ext-cache-east4-0",
+                "label": "右列第四行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.62354
+                  ],
+                  [
+                    0.649,
+                    0.62354
+                  ],
+                  [
+                    0.649,
+                    0.67122
+                  ],
+                  [
+                    0.723,
+                    0.67122
+                  ]
+                ],
+                "correspondence": "pol-cache-east4-0"
+              },
+              {
+                "id": "ext-cache-east4-1",
+                "label": "右列第四行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.72525
+                  ],
+                  [
+                    0.649,
+                    0.72525
+                  ],
+                  [
+                    0.649,
+                    0.7735
+                  ],
+                  [
+                    0.723,
+                    0.7735
+                  ]
+                ],
+                "correspondence": "pol-cache-east4-1"
+              },
+              {
+                "id": "ext-smu",
+                "label": "电源管理与片上互连",
+                "description": "这条区域连接计算阵列和外围接口，涉及功耗、时钟以及片上通信管理。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "依照同代 CCD 的功能注释定位，未划分更细的管理单元边界。",
+                "points": [
+                  [
+                    0.02,
+                    0.824
+                  ],
+                  [
+                    0.981,
+                    0.824
+                  ],
+                  [
+                    0.981,
+                    0.87
+                  ],
+                  [
+                    0.02,
+                    0.87
+                  ]
+                ],
+                "correspondence": "pol-smu"
+              },
+              {
+                "id": "ext-ifop",
+                "label": "封装内互连 PHY",
+                "description": "接口负责在计算芯粒与 I/O 芯粒间传送数据。连接需要经过封装，在此图中只能观察芯片侧的接口阵列。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "物理接口沿原始显微照片下边排列，与封装俯视图的方向不同。",
+                "points": [
+                  [
+                    0.342,
+                    0.879
+                  ],
+                  [
+                    0.98,
+                    0.879
+                  ],
+                  [
+                    0.98,
+                    0.975
+                  ],
+                  [
+                    0.342,
+                    0.975
+                  ]
+                ],
+                "correspondence": "pol-ifop"
+              },
+              {
+                "id": "ext-debug",
+                "label": "测试与调试区域",
+                "description": "与右侧互连阵列相比，这一区域呈不同的规则重复图案，主要用于测试与调试。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "按同代裸片标注的范围近似划分，没有推断具体测试路径。",
+                "points": [
+                  [
+                    0.02,
+                    0.879
+                  ],
+                  [
+                    0.331,
+                    0.879
+                  ],
+                  [
+                    0.331,
+                    0.975
+                  ],
+                  [
+                    0.02,
+                    0.975
+                  ]
+                ],
+                "correspondence": "pol-debug"
+              }
+            ]
+          },
+          {
+            "id": "micro20",
+            "kind": "die",
+            "name": "20× 偏振照片",
+            "source": "poly",
+            "crop": [
+              0,
+              0,
+              3840,
+              3294
+            ],
+            "caption": "FritzchensFritz · 同代 9600X 的偏振显微拼图，CC0。两种显微图均采用 3840 像素宽的公开版本。",
+            "regions": [
+              {
+                "id": "pol-shared",
+                "label": "32 MB 原生 L3",
+                "description": "两列核心共享 32 MB 三级缓存。Ryzen 7 9700X 的 L3 和 CPU 核心位于同一块 CCD。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "中央密集的重复阵列与 Granite Ridge 的平面注释对应。容量为每颗 CCD 的原生容量。",
+                "points": [
+                  [
+                    0.36,
+                    0.021
+                  ],
+                  [
+                    0.639,
+                    0.021
+                  ],
+                  [
+                    0.639,
+                    0.815
+                  ],
+                  [
+                    0.36,
+                    0.815
+                  ]
+                ],
+                "correspondence": "ext-shared"
+              },
+              {
+                "id": "pol-cpu-west1",
+                "label": "左列第一行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.024
+                  ],
+                  [
+                    0.271,
+                    0.024
+                  ],
+                  [
+                    0.271,
+                    0.07727
+                  ],
+                  [
+                    0.221,
+                    0.07727
+                  ],
+                  [
+                    0.221,
+                    0.16489
+                  ],
+                  [
+                    0.271,
+                    0.16489
+                  ],
+                  [
+                    0.271,
+                    0.217
+                  ],
+                  [
+                    0.016,
+                    0.217
+                  ]
+                ],
+                "correspondence": "ext-cpu-west1"
+              },
+              {
+                "id": "pol-cache-west1-0",
+                "label": "左列第一行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.02554
+                  ],
+                  [
+                    0.351,
+                    0.02554
+                  ],
+                  [
+                    0.351,
+                    0.07322
+                  ],
+                  [
+                    0.277,
+                    0.07322
+                  ]
+                ],
+                "correspondence": "ext-cache-west1-0"
+              },
+              {
+                "id": "pol-cache-west1-1",
+                "label": "左列第一行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.12726
+                  ],
+                  [
+                    0.351,
+                    0.12726
+                  ],
+                  [
+                    0.351,
+                    0.1755
+                  ],
+                  [
+                    0.277,
+                    0.1755
+                  ]
+                ],
+                "correspondence": "ext-cache-west1-1"
+              },
+              {
+                "id": "pol-cpu-west2",
+                "label": "左列第二行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.222
+                  ],
+                  [
+                    0.271,
+                    0.222
+                  ],
+                  [
+                    0.271,
+                    0.27582
+                  ],
+                  [
+                    0.221,
+                    0.27582
+                  ],
+                  [
+                    0.221,
+                    0.36435
+                  ],
+                  [
+                    0.271,
+                    0.36435
+                  ],
+                  [
+                    0.271,
+                    0.417
+                  ],
+                  [
+                    0.016,
+                    0.417
+                  ]
+                ],
+                "correspondence": "ext-cpu-west2"
+              },
+              {
+                "id": "pol-cache-west2-0",
+                "label": "左列第二行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.22356
+                  ],
+                  [
+                    0.351,
+                    0.22356
+                  ],
+                  [
+                    0.351,
+                    0.27172
+                  ],
+                  [
+                    0.277,
+                    0.27172
+                  ]
+                ],
+                "correspondence": "ext-cache-west2-0"
+              },
+              {
+                "id": "pol-cache-west2-1",
+                "label": "左列第二行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.32632
+                  ],
+                  [
+                    0.351,
+                    0.32632
+                  ],
+                  [
+                    0.351,
+                    0.37507
+                  ],
+                  [
+                    0.277,
+                    0.37507
+                  ]
+                ],
+                "correspondence": "ext-cache-west2-1"
+              },
+              {
+                "id": "pol-cpu-west3",
+                "label": "左列第三行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.422
+                  ],
+                  [
+                    0.271,
+                    0.422
+                  ],
+                  [
+                    0.271,
+                    0.47582
+                  ],
+                  [
+                    0.221,
+                    0.47582
+                  ],
+                  [
+                    0.221,
+                    0.56435
+                  ],
+                  [
+                    0.271,
+                    0.56435
+                  ],
+                  [
+                    0.271,
+                    0.617
+                  ],
+                  [
+                    0.016,
+                    0.617
+                  ]
+                ],
+                "correspondence": "ext-cpu-west3"
+              },
+              {
+                "id": "pol-cache-west3-0",
+                "label": "左列第三行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.42356
+                  ],
+                  [
+                    0.351,
+                    0.42356
+                  ],
+                  [
+                    0.351,
+                    0.47173
+                  ],
+                  [
+                    0.277,
+                    0.47173
+                  ]
+                ],
+                "correspondence": "ext-cache-west3-0"
+              },
+              {
+                "id": "pol-cache-west3-1",
+                "label": "左列第三行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.52633
+                  ],
+                  [
+                    0.351,
+                    0.52633
+                  ],
+                  [
+                    0.351,
+                    0.57508
+                  ],
+                  [
+                    0.277,
+                    0.57508
+                  ]
+                ],
+                "correspondence": "ext-cache-west3-1"
+              },
+              {
+                "id": "pol-cpu-west4",
+                "label": "左列第四行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.016,
+                    0.622
+                  ],
+                  [
+                    0.271,
+                    0.622
+                  ],
+                  [
+                    0.271,
+                    0.67527
+                  ],
+                  [
+                    0.221,
+                    0.67527
+                  ],
+                  [
+                    0.221,
+                    0.76289
+                  ],
+                  [
+                    0.271,
+                    0.76289
+                  ],
+                  [
+                    0.271,
+                    0.815
+                  ],
+                  [
+                    0.016,
+                    0.815
+                  ]
+                ],
+                "correspondence": "ext-cpu-west4"
+              },
+              {
+                "id": "pol-cache-west4-0",
+                "label": "左列第四行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.62354
+                  ],
+                  [
+                    0.351,
+                    0.62354
+                  ],
+                  [
+                    0.351,
+                    0.67122
+                  ],
+                  [
+                    0.277,
+                    0.67122
+                  ]
+                ],
+                "correspondence": "ext-cache-west4-0"
+              },
+              {
+                "id": "pol-cache-west4-1",
+                "label": "左列第四行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.277,
+                    0.72525
+                  ],
+                  [
+                    0.351,
+                    0.72525
+                  ],
+                  [
+                    0.351,
+                    0.7735
+                  ],
+                  [
+                    0.277,
+                    0.7735
+                  ]
+                ],
+                "correspondence": "ext-cache-west4-1"
+              },
+              {
+                "id": "pol-cpu-east1",
+                "label": "右列第一行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.024
+                  ],
+                  [
+                    0.729,
+                    0.024
+                  ],
+                  [
+                    0.729,
+                    0.07727
+                  ],
+                  [
+                    0.779,
+                    0.07727
+                  ],
+                  [
+                    0.779,
+                    0.16489
+                  ],
+                  [
+                    0.729,
+                    0.16489
+                  ],
+                  [
+                    0.729,
+                    0.217
+                  ],
+                  [
+                    0.984,
+                    0.217
+                  ]
+                ],
+                "correspondence": "ext-cpu-east1"
+              },
+              {
+                "id": "pol-cache-east1-0",
+                "label": "右列第一行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.02554
+                  ],
+                  [
+                    0.649,
+                    0.02554
+                  ],
+                  [
+                    0.649,
+                    0.07322
+                  ],
+                  [
+                    0.723,
+                    0.07322
+                  ]
+                ],
+                "correspondence": "ext-cache-east1-0"
+              },
+              {
+                "id": "pol-cache-east1-1",
+                "label": "右列第一行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.12726
+                  ],
+                  [
+                    0.649,
+                    0.12726
+                  ],
+                  [
+                    0.649,
+                    0.1755
+                  ],
+                  [
+                    0.723,
+                    0.1755
+                  ]
+                ],
+                "correspondence": "ext-cache-east1-1"
+              },
+              {
+                "id": "pol-cpu-east2",
+                "label": "右列第二行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.222
+                  ],
+                  [
+                    0.729,
+                    0.222
+                  ],
+                  [
+                    0.729,
+                    0.27582
+                  ],
+                  [
+                    0.779,
+                    0.27582
+                  ],
+                  [
+                    0.779,
+                    0.36435
+                  ],
+                  [
+                    0.729,
+                    0.36435
+                  ],
+                  [
+                    0.729,
+                    0.417
+                  ],
+                  [
+                    0.984,
+                    0.417
+                  ]
+                ],
+                "correspondence": "ext-cpu-east2"
+              },
+              {
+                "id": "pol-cache-east2-0",
+                "label": "右列第二行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.22356
+                  ],
+                  [
+                    0.649,
+                    0.22356
+                  ],
+                  [
+                    0.649,
+                    0.27172
+                  ],
+                  [
+                    0.723,
+                    0.27172
+                  ]
+                ],
+                "correspondence": "ext-cache-east2-0"
+              },
+              {
+                "id": "pol-cache-east2-1",
+                "label": "右列第二行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.32632
+                  ],
+                  [
+                    0.649,
+                    0.32632
+                  ],
+                  [
+                    0.649,
+                    0.37507
+                  ],
+                  [
+                    0.723,
+                    0.37507
+                  ]
+                ],
+                "correspondence": "ext-cache-east2-1"
+              },
+              {
+                "id": "pol-cpu-east3",
+                "label": "右列第三行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.422
+                  ],
+                  [
+                    0.729,
+                    0.422
+                  ],
+                  [
+                    0.729,
+                    0.47582
+                  ],
+                  [
+                    0.779,
+                    0.47582
+                  ],
+                  [
+                    0.779,
+                    0.56435
+                  ],
+                  [
+                    0.729,
+                    0.56435
+                  ],
+                  [
+                    0.729,
+                    0.617
+                  ],
+                  [
+                    0.984,
+                    0.617
+                  ]
+                ],
+                "correspondence": "ext-cpu-east3"
+              },
+              {
+                "id": "pol-cache-east3-0",
+                "label": "右列第三行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.42356
+                  ],
+                  [
+                    0.649,
+                    0.42356
+                  ],
+                  [
+                    0.649,
+                    0.47173
+                  ],
+                  [
+                    0.723,
+                    0.47173
+                  ]
+                ],
+                "correspondence": "ext-cache-east3-0"
+              },
+              {
+                "id": "pol-cache-east3-1",
+                "label": "右列第三行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.52633
+                  ],
+                  [
+                    0.649,
+                    0.52633
+                  ],
+                  [
+                    0.649,
+                    0.57508
+                  ],
+                  [
+                    0.723,
+                    0.57508
+                  ]
+                ],
+                "correspondence": "ext-cache-east3-1"
+              },
+              {
+                "id": "pol-cpu-east4",
+                "label": "右列第四行 · Zen 5 核心",
+                "description": "这一块是八个物理核心中的一个。核心执行整数和向量指令，通过相邻的私有 L2 与中央 L3 交换数据。",
+                "grade": "observed",
+                "source": "annotation",
+                "detail": "照片可辨四排重复单元。标签按画面位置命名，不推断操作系统中的核心编号或该六核样片的实际启用情况。",
+                "points": [
+                  [
+                    0.984,
+                    0.622
+                  ],
+                  [
+                    0.729,
+                    0.622
+                  ],
+                  [
+                    0.729,
+                    0.67527
+                  ],
+                  [
+                    0.779,
+                    0.67527
+                  ],
+                  [
+                    0.779,
+                    0.76289
+                  ],
+                  [
+                    0.729,
+                    0.76289
+                  ],
+                  [
+                    0.729,
+                    0.815
+                  ],
+                  [
+                    0.984,
+                    0.815
+                  ]
+                ],
+                "correspondence": "ext-cpu-east4"
+              },
+              {
+                "id": "pol-cache-east4-0",
+                "label": "右列第四行 · L2 上区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.62354
+                  ],
+                  [
+                    0.649,
+                    0.62354
+                  ],
+                  [
+                    0.649,
+                    0.67122
+                  ],
+                  [
+                    0.723,
+                    0.67122
+                  ]
+                ],
+                "correspondence": "ext-cache-east4-0"
+              },
+              {
+                "id": "pol-cache-east4-1",
+                "label": "右列第四行 · L2 下区",
+                "description": "靠近中央 L3 的两组阵列共同组成这颗核心的 1 MB 私有二级缓存。当一级缓存未能命中时，核心会先在这里查找数据。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez 对 Zen 5 核心的双阵列注释。按重复单元位置标出二级缓存的大致边界，未解析每个存储单元。",
+                "points": [
+                  [
+                    0.723,
+                    0.72525
+                  ],
+                  [
+                    0.649,
+                    0.72525
+                  ],
+                  [
+                    0.649,
+                    0.7735
+                  ],
+                  [
+                    0.723,
+                    0.7735
+                  ]
+                ],
+                "correspondence": "ext-cache-east4-1"
+              },
+              {
+                "id": "pol-smu",
+                "label": "电源管理与片上互连",
+                "description": "这条区域连接计算阵列和外围接口，涉及功耗、时钟以及片上通信管理。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "依照同代 CCD 的功能注释定位，未划分更细的管理单元边界。",
+                "points": [
+                  [
+                    0.02,
+                    0.824
+                  ],
+                  [
+                    0.981,
+                    0.824
+                  ],
+                  [
+                    0.981,
+                    0.87
+                  ],
+                  [
+                    0.02,
+                    0.87
+                  ]
+                ],
+                "correspondence": "ext-smu"
+              },
+              {
+                "id": "pol-ifop",
+                "label": "封装内互连 PHY",
+                "description": "接口负责在计算芯粒与 I/O 芯粒间传送数据。连接需要经过封装，在此图中只能观察芯片侧的接口阵列。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "物理接口沿原始显微照片下边排列，与封装俯视图的方向不同。",
+                "points": [
+                  [
+                    0.342,
+                    0.879
+                  ],
+                  [
+                    0.98,
+                    0.879
+                  ],
+                  [
+                    0.98,
+                    0.975
+                  ],
+                  [
+                    0.342,
+                    0.975
+                  ]
+                ],
+                "correspondence": "ext-ifop"
+              },
+              {
+                "id": "pol-debug",
+                "label": "测试与调试区域",
+                "description": "与右侧互连阵列相比，这一区域呈不同的规则重复图案，主要用于测试与调试。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "按同代裸片标注的范围近似划分，没有推断具体测试路径。",
+                "points": [
+                  [
+                    0.02,
+                    0.879
+                  ],
+                  [
+                    0.331,
+                    0.879
+                  ],
+                  [
+                    0.331,
+                    0.975
+                  ],
+                  [
+                    0.02,
+                    0.975
+                  ]
+                ],
+                "correspondence": "ext-debug"
+              }
+            ]
+          },
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Ryzen 7 9700X · 100-000001404。按同款实拍重新排印。八个开窗避开元件，左右肩部承接压舌。工作顶面距触点面 5.764 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim-cpu",
+                "label": "计算片焊层",
+                "description": "计算芯粒背面通过局部钎焊传热至热盖。焊料限于芯片轮廓，开盖时随热盖一起移开。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.46136,
+                    0.33393
+                  ],
+                  [
+                    0.46136,
+                    0.4
+                  ],
+                  [
+                    0.08068,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "id": "tim-io",
+                "label": "I/O 片焊层",
+                "description": "I/O 芯粒的抛光面与热盖底腔之间为局部钎焊。厚度和圆角为示意，开盖时一并移开。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.4
+                  ],
+                  [
+                    0.475,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "id": "ccd",
+                "label": "Zen 5  ·  8 核",
+                "description": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41786
+                  ],
+                  [
+                    0.46136,
+                    0.41786
+                  ],
+                  [
+                    0.46136,
+                    0.56161
+                  ],
+                  [
+                    0.08068,
+                    0.56161
+                  ]
+                ]
+              },
+              {
+                "id": "iod",
+                "label": "I/O  ·  6 nm",
+                "description": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.41786
+                  ],
+                  [
+                    0.91932,
+                    0.41786
+                  ],
+                  [
+                    0.91932,
+                    0.56161
+                  ],
+                  [
+                    0.475,
+                    0.56161
+                  ]
+                ]
+              },
+              {
+                "id": "joint-cpu",
+                "label": "C4 凸点与底填",
+                "description": "平面计算芯粒的有源面经 C4 焊点直接接到载板，外围树脂底填沿晶片边缘包覆。焊点数与厚度为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.57768
+                  ],
+                  [
+                    0.46136,
+                    0.57768
+                  ],
+                  [
+                    0.46136,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "joint-io",
+                "label": "C4 凸点与底填",
+                "description": "I/O 芯粒通过倒装凸点接入有机载板。外围底填支撑焊点，外缘一圈 C4 凸点仅为结构示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.57768
+                  ],
+                  [
+                    0.91932,
+                    0.57768
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.475,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "40 × 40 mm AM5 载板。偏心半圆缺口在上下两边，正面左上是金三角。双面阻焊与切边层次分别建模，层压结构为估计。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,718 枚触盘",
+                "description": "两区各 859 枚，行内中心距 0.94 mm，相邻行交错半个节距。焊盘与阻焊开窗分开，中央空带保留。这里只展示几何分布，不标信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ryzen-7-9700x-iod",
+        "family": "granite-io",
+        "area": "iod",
+        "name": "I/O 芯粒 · 6 nm",
+        "subtitle": "Ryzen 5 9600X · 同代显微对照",
+        "die": "6 nm IOD",
+        "relationship": "comparison",
+        "description": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。 显微图只标物理区块，不代表特定样片的启用位置。",
+        "proof": {
+          "source": "iod",
+          "detail": "FritzchensFritz · CC0。Ryzen 5 9600X 样本，区域为近似边界。"
+        },
+        "orientation": "沿用显微原图方向。右边是两条 DDR5 PHY，上方是两组封装互连，PCIe 位于左下。Nemez 注释图在纵向上与原片相反。",
+        "layers": [
+          {
+            "id": "io-poly",
+            "kind": "die",
+            "name": "I/O 显微照片",
+            "source": "iod",
+            "crop": [
+              0,
+              0,
+              3840,
+              2961
+            ],
+            "caption": "FritzchensFritz · 同代 9600X 的 6 nm I/O 芯粒，CC0。",
+            "regions": [
+              {
+                "id": "ddr",
+                "label": "双通道 DDR5 PHY",
+                "description": "右侧的两条长阵列负责在芯片与内存之间收发高速信号。两路 DDR5 合计提供 128 位数据通路。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "以右侧上下两块平行列阵对齐。功能由同代 IOD 资料支持，电气引脚与物理坐标不在此图中定义。",
+                "points": [
+                  [
+                    0.821,
+                    0.83
+                  ],
+                  [
+                    0.991,
+                    0.83
+                  ],
+                  [
+                    0.991,
+                    0.013
+                  ],
+                  [
+                    0.821,
+                    0.013
+                  ]
+                ]
+              },
+              {
+                "id": "memory",
+                "label": "内存控制器",
+                "description": "控制器把读写请求排队，管理访问时序，并把传输任务交给右侧 PHY。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "靠近 DDR5 物理层的逻辑区域按同代注释圈定。",
+                "points": [
+                  [
+                    0.658,
+                    0.473
+                  ],
+                  [
+                    0.816,
+                    0.473
+                  ],
+                  [
+                    0.816,
+                    0.234
+                  ],
+                  [
+                    0.675,
+                    0.234
+                  ],
+                  [
+                    0.675,
+                    0.38
+                  ],
+                  [
+                    0.658,
+                    0.38
+                  ]
+                ]
+              },
+              {
+                "id": "if-left",
+                "label": "左侧封装互连接口",
+                "description": "图中可见两处互连阵列。本型号装一颗计算芯粒，未推断具体启用的端口。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "原图上沿左半阵列。无法仅据照片确定具体对应哪一颗 CCD。",
+                "points": [
+                  [
+                    0.285,
+                    0.119
+                  ],
+                  [
+                    0.54,
+                    0.119
+                  ],
+                  [
+                    0.54,
+                    0.019
+                  ],
+                  [
+                    0.285,
+                    0.019
+                  ]
+                ]
+              },
+              {
+                "id": "if-right",
+                "label": "右侧封装互连接口",
+                "description": "图中可见两处互连阵列。本型号装一颗计算芯粒，未推断具体启用的端口。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "原图上沿右半阵列。不映射逻辑设备编号。",
+                "points": [
+                  [
+                    0.571,
+                    0.119
+                  ],
+                  [
+                    0.813,
+                    0.119
+                  ],
+                  [
+                    0.813,
+                    0.019
+                  ],
+                  [
+                    0.571,
+                    0.019
+                  ]
+                ]
+              },
+              {
+                "id": "pciex16",
+                "label": "PCIe 5.0 ×16 物理层",
+                "description": "用于外部高速扩展连接。主板能否拆分通道，还与其布线和固件有关。",
+                "grade": "documented",
+                "source": "annotation",
+                "detail": "按原图左下的大宽度收发器阵列及 Nemez 标注对应。",
+                "points": [
+                  [
+                    0.196,
+                    0.988
+                  ],
+                  [
+                    0.495,
+                    0.988
+                  ],
+                  [
+                    0.495,
+                    0.82
+                  ],
+                  [
+                    0.196,
+                    0.82
+                  ]
+                ]
+              },
+              {
+                "id": "pciex4",
+                "label": "PCIe 5.0 ×4 接口组",
+                "description": "多组较窄的物理接口与 ×16 接口共同组成处理器的 28 条原生 PCIe 通道，其中 24 条可供平台使用。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "三组 ×4 的归类参照 Granite Ridge IOD 注释，未对应到某块主板的插槽。",
+                "points": [
+                  [
+                    0.014,
+                    0.987
+                  ],
+                  [
+                    0.183,
+                    0.987
+                  ],
+                  [
+                    0.183,
+                    0.819
+                  ],
+                  [
+                    0.092,
+                    0.819
+                  ],
+                  [
+                    0.092,
+                    0.683
+                  ],
+                  [
+                    0.014,
+                    0.683
+                  ]
+                ]
+              },
+              {
+                "id": "display",
+                "label": "显示引擎",
+                "description": "把帧缓冲中的图像组成输出画面，承担显示时序和扫描输出。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "与右侧 DDR PHY、相邻内存控制逻辑的位置关系取自同代芯粒注释。",
+                "points": [
+                  [
+                    0.598,
+                    0.74
+                  ],
+                  [
+                    0.815,
+                    0.74
+                  ],
+                  [
+                    0.815,
+                    0.478
+                  ],
+                  [
+                    0.657,
+                    0.478
+                  ],
+                  [
+                    0.657,
+                    0.538
+                  ],
+                  [
+                    0.598,
+                    0.538
+                  ]
+                ]
+              },
+              {
+                "id": "media",
+                "label": "媒体引擎",
+                "description": "专用硬件处理视频编解码工作，可减少 CPU 核心参与媒体处理的负担。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "左侧紧邻图形计算单元的区域。未在此处标注具体编解码器的边界。",
+                "points": [
+                  [
+                    0.062,
+                    0.38
+                  ],
+                  [
+                    0.278,
+                    0.38
+                  ],
+                  [
+                    0.278,
+                    0.086
+                  ],
+                  [
+                    0.117,
+                    0.086
+                  ],
+                  [
+                    0.117,
+                    0.114
+                  ],
+                  [
+                    0.062,
+                    0.114
+                  ]
+                ]
+              },
+              {
+                "id": "radeon",
+                "label": "Radeon 图形计算阵列",
+                "description": "内置 Radeon 图形含两个计算单元。这一区域能见重复计算和局部存储结构。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "参考 Nemez GPU 区域注释及 AMD 官方图形规格，边界为近似范围。",
+                "points": [
+                  [
+                    0.285,
+                    0.422
+                  ],
+                  [
+                    0.401,
+                    0.422
+                  ],
+                  [
+                    0.401,
+                    0.122
+                  ],
+                  [
+                    0.285,
+                    0.122
+                  ]
+                ]
+              },
+              {
+                "id": "gpu-control",
+                "label": "图形命令与调度",
+                "description": "管理图形和计算工作队列，并向相邻执行阵列分派任务。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "根据图形阵列、接口及命令控制块的相对位置归纳。",
+                "points": [
+                  [
+                    0.41,
+                    0.408
+                  ],
+                  [
+                    0.472,
+                    0.408
+                  ],
+                  [
+                    0.472,
+                    0.346
+                  ],
+                  [
+                    0.518,
+                    0.346
+                  ],
+                  [
+                    0.518,
+                    0.293
+                  ],
+                  [
+                    0.658,
+                    0.293
+                  ],
+                  [
+                    0.658,
+                    0.142
+                  ],
+                  [
+                    0.41,
+                    0.142
+                  ]
+                ]
+              },
+              {
+                "id": "gpu-l2",
+                "label": "图形 L2 缓存",
+                "description": "由图形计算单元共享的局部缓存，服务图形数据访问。它与处理器的 32 MB L3 分开统计。",
+                "grade": "approximate",
+                "source": "annotation",
+                "detail": "按 Nemez 的 IOD 分区资料近似标记。",
+                "points": [
+                  [
+                    0.52,
+                    0.391
+                  ],
+                  [
+                    0.597,
+                    0.391
+                  ],
+                  [
+                    0.597,
+                    0.31
+                  ],
+                  [
+                    0.52,
+                    0.31
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "section",
+            "kind": "architecture",
+            "name": "封装剖面示意",
+            "source": "section-source",
+            "crop": [
+              0,
+              0,
+              1760,
+              1120
+            ],
+            "caption": "自绘层序图。层厚与面积不按比例。",
+            "regions": [
+              {
+                "id": "ihs",
+                "label": "镀镍铜盖",
+                "description": "Ryzen 7 9700X · 100-000001404。按同款实拍重新排印。八个开窗避开元件，左右肩部承接压舌。工作顶面距触点面 5.764 mm。底腔、支脚高度按侧照和装配关系推定。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.22143
+                  ],
+                  [
+                    0.94773,
+                    0.31786
+                  ],
+                  [
+                    0.05227,
+                    0.31786
+                  ]
+                ]
+              },
+              {
+                "id": "tim-cpu",
+                "label": "计算片焊层",
+                "description": "计算芯粒背面通过局部钎焊传热至热盖。焊料限于芯片轮廓，开盖时随热盖一起移开。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.33393
+                  ],
+                  [
+                    0.46136,
+                    0.33393
+                  ],
+                  [
+                    0.46136,
+                    0.4
+                  ],
+                  [
+                    0.08068,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "id": "tim-io",
+                "label": "I/O 片焊层",
+                "description": "I/O 芯粒的抛光面与热盖底腔之间为局部钎焊。厚度和圆角为示意，开盖时一并移开。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.33393
+                  ],
+                  [
+                    0.91932,
+                    0.4
+                  ],
+                  [
+                    0.475,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "id": "ccd",
+                "label": "Zen 5  ·  8 核",
+                "description": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.41786
+                  ],
+                  [
+                    0.46136,
+                    0.41786
+                  ],
+                  [
+                    0.46136,
+                    0.56161
+                  ],
+                  [
+                    0.08068,
+                    0.56161
+                  ]
+                ]
+              },
+              {
+                "id": "iod",
+                "label": "I/O  ·  6 nm",
+                "description": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.41786
+                  ],
+                  [
+                    0.91932,
+                    0.41786
+                  ],
+                  [
+                    0.91932,
+                    0.56161
+                  ],
+                  [
+                    0.475,
+                    0.56161
+                  ]
+                ]
+              },
+              {
+                "id": "joint-cpu",
+                "label": "C4 凸点与底填",
+                "description": "平面计算芯粒的有源面经 C4 焊点直接接到载板，外围树脂底填沿晶片边缘包覆。焊点数与厚度为示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.57768
+                  ],
+                  [
+                    0.46136,
+                    0.57768
+                  ],
+                  [
+                    0.46136,
+                    0.65804
+                  ],
+                  [
+                    0.08068,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "joint-io",
+                "label": "C4 凸点与底填",
+                "description": "I/O 芯粒通过倒装凸点接入有机载板。外围底填支撑焊点，外缘一圈 C4 凸点仅为结构示意。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.475,
+                    0.57768
+                  ],
+                  [
+                    0.91932,
+                    0.57768
+                  ],
+                  [
+                    0.91932,
+                    0.65804
+                  ],
+                  [
+                    0.475,
+                    0.65804
+                  ]
+                ]
+              },
+              {
+                "id": "substrate",
+                "label": "有机载板",
+                "description": "40 × 40 mm AM5 载板。偏心半圆缺口在上下两边，正面左上是金三角。双面阻焊与切边层次分别建模，层压结构为估计。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.05227,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.67411
+                  ],
+                  [
+                    0.94773,
+                    0.76786
+                  ],
+                  [
+                    0.05227,
+                    0.76786
+                  ]
+                ]
+              },
+              {
+                "id": "lands",
+                "label": "1,718 枚触盘",
+                "description": "两区各 859 枚，行内中心距 0.94 mm，相邻行交错半个节距。焊盘与阻焊开窗分开，中央空带保留。这里只展示几何分布，不标信号名。",
+                "grade": "approximate",
+                "source": "section-source",
+                "detail": "层级示意，选择相应分件可以查看封装位置。",
+                "points": [
+                  [
+                    0.08068,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.78482
+                  ],
+                  [
+                    0.91932,
+                    0.85536
+                  ],
+                  [
+                    0.08068,
+                    0.85536
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "ccd",
+        "url": "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly@5xExt.jpg",
+        "title": "FritzchensFritz · Ryzen 5 9600X · Granite Ridge CCD · 5× · CC0",
+        "width": 3840,
+        "height": 3296,
+        "image": "pkg:/lens-ccd.webp"
+      },
+      {
+        "id": "poly",
+        "url": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_9600X_DSCx16_CCD_poly@20xPol_FullHQ.jpg",
+        "title": "FritzchensFritz · Ryzen 5 9600X · Granite Ridge CCD · 20× 偏振 · CC0",
+        "width": 3840,
+        "height": 3294,
+        "image": "pkg:/lens-poly.webp"
+      },
+      {
+        "id": "iod",
+        "url": "https://commons.wikimedia.org/wiki/File:AMD@4nmCCD(6nmIOD)@Zen5@Granite_Ridge@Ryzen_5_9600X@100-000001405_BY_2429SUY_9AEQ579S40073_DSCx17_IOD_poly@5xExt.jpg",
+        "title": "FritzchensFritz · Ryzen 5 9600X · Granite Ridge I/O die · 5× · CC0",
+        "width": 3840,
+        "height": 2961,
+        "image": "pkg:/lens-iod.webp"
+      },
+      {
+        "id": "annotation",
+        "url": "https://www.nemez.net/die/",
+        "title": "Nemez · Granite Ridge 芯粒和功能分区对照",
+        "width": 8681,
+        "height": 8678
+      },
+      {
+        "id": "specs",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+        "title": "AMD Ryzen 7 9700X · 厂商规格",
+        "width": 1,
+        "height": 1
+      },
+      {
+        "id": "section-source",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+        "title": "PartScope 自绘 · Ryzen 7 9700X 封装剖面示意",
+        "width": 1760,
+        "height": 1120,
+        "image": "pkg:/lens-section-source.webp"
+      }
+    ]
+  },
+  "data": {
+    "id": "ryzen-7-9700x",
+    "hash": "v-d22e09792f8847",
+    "assetId": "v-d22e09792f8847",
+    "dimensions": {
+      "width": 40,
+      "height": 40,
+      "depth": 5.776
+    },
+    "triangles": 425997,
+    "components": [
+      {
+        "id": "substrate",
+        "name": "AM5 有机载板",
+        "label": "AM5 有机载板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "40 × 40 mm AM5 载板。偏心半圆缺口在上下两边，正面左上是金三角。双面阻焊与切边层次分别建模，层压结构为估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          -2.274
+        ],
+        "size": [
+          40,
+          40,
+          1.16
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "fiducials",
+        "name": "载板字样与定位标记",
+        "label": "载板字样与定位标记",
+        "kind": "mark",
+        "grade": "observed",
+        "detail": "定位角在正面左上，翻看背面时在右上。左缘 33050 Y 见同款正面照。去盖后可见的微点和覆铜分界借同代样本，仅反映表面形态。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          19.98275,
+          19.8902,
+          -2.274
+        ],
+        "size": [
+          39.2385,
+          39.0844,
+          1.204
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "lands",
+        "name": "AM5 · 1,718 枚镀金触盘",
+        "label": "AM5 · 1,718 枚镀金触盘",
+        "kind": "land",
+        "grade": "observed",
+        "detail": "两区各 859 枚，行内中心距 0.94 mm，相邻行交错半个节距。焊盘与阻焊开窗分开，中央空带保留。这里只展示几何分布，不标信号名。",
+        "explode": [
+          0,
+          0,
+          -3.55
+        ],
+        "side": "back",
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          -2.871
+        ],
+        "size": [
+          37.294,
+          35.894,
+          0.034
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "north-l",
+        "name": "左上排 · 正面去耦岛",
+        "label": "左上排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 16 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          13.15,
+          7.7,
+          -1.39583
+        ],
+        "size": [
+          10.66,
+          4.16,
+          0.59605
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "south-l",
+        "name": "左下排 · 正面去耦岛",
+        "label": "左下排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          13.2,
+          36,
+          -1.39585
+        ],
+        "size": [
+          8.15,
+          3.92,
+          0.59601
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "flank-l",
+        "name": "左侧翼 · 正面去耦岛",
+        "label": "左侧翼 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          6.53,
+          20.86716,
+          -1.39584
+        ],
+        "size": [
+          10.88,
+          23.01432,
+          0.59603
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "north-r",
+        "name": "右上排 · 正面去耦岛",
+        "label": "右上排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          26.85,
+          7.7,
+          -1.39583
+        ],
+        "size": [
+          10.66,
+          4.16,
+          0.59605
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "south-r",
+        "name": "右下排 · 正面去耦岛",
+        "label": "右下排 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          26.8,
+          36,
+          -1.39584
+        ],
+        "size": [
+          8.15,
+          3.92,
+          0.59603
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "flank-r",
+        "name": "右侧翼 · 正面去耦岛",
+        "label": "右侧翼 · 正面去耦岛",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+        "explode": [
+          0,
+          0,
+          1.55
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          33.47,
+          20.86716,
+          -1.39584
+        ],
+        "size": [
+          10.88,
+          23.01432,
+          0.59603
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "gasket",
+        "name": "八处粘接胶",
+        "label": "八处粘接胶",
+        "kind": "adhesive",
+        "grade": "inferred",
+        "detail": "四角及四边中段共八处胶层，按 AM5 去盖样本的支脚和胶迹推定。每处胶层厚约 0.115 mm。",
+        "explode": [
+          0,
+          0,
+          21.33
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          20,
+          20,
+          -1.6365
+        ],
+        "size": [
+          36.746,
+          36.746,
+          0.115
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "ihs",
+        "name": "一体式镀镍铜散热盖",
+        "label": "一体式镀镍铜散热盖",
+        "kind": "ihs",
+        "grade": "observed",
+        "detail": "Ryzen 7 9700X · 100-000001404。按同款实拍重新排印。八个开窗避开元件，左右肩部承接压舌。工作顶面距触点面 5.764 mm。底腔、支脚高度按侧照和装配关系推定。",
+        "explode": [
+          0,
+          0,
+          25.89
+        ],
+        "side": "front",
+        "level": "observed",
+        "center": [
+          20,
+          20,
+          0.6545
+        ],
+        "size": [
+          37.28,
+          37.28,
+          4.467
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "joint-io",
+        "name": "I/O · 倒装接合与底填",
+        "label": "I/O · 倒装接合与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "I/O 芯粒通过倒装凸点接入有机载板。外围底填支撑焊点，外缘一圈 C4 凸点仅为结构示意。",
+        "explode": [
+          0,
+          0,
+          3.48
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          19.951,
+          16.583,
+          -1.4625
+        ],
+        "size": [
+          13.559,
+          10.713,
+          0.463
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "iod",
+        "name": "I/O 芯粒 · 6 nm",
+        "label": "I/O 芯粒 · 6 nm",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。",
+        "explode": [
+          0,
+          0,
+          9.18
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          19.951,
+          16.583,
+          -1.194
+        ],
+        "size": [
+          12.569,
+          9.723,
+          0.8
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "tim-io",
+        "name": "I/O · 钎焊热界面",
+        "label": "I/O · 钎焊热界面",
+        "kind": "tim",
+        "grade": "inferred",
+        "detail": "I/O 芯粒的抛光面与热盖底腔之间为局部钎焊。厚度和圆角为示意，开盖时一并移开。",
+        "explode": [
+          0,
+          0,
+          15.45
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          19.951,
+          16.583,
+          -0.7105
+        ],
+        "size": [
+          12.469,
+          9.623,
+          0.167
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "joint-cpu",
+        "name": "计算组 · 倒装接合与底填",
+        "label": "计算组 · 倒装接合与底填",
+        "kind": "interconnect",
+        "grade": "inferred",
+        "detail": "平面计算芯粒的有源面经 C4 焊点直接接到载板，外围树脂底填沿晶片边缘包覆。焊点数与厚度为示意。",
+        "explode": [
+          0,
+          0,
+          3.48
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          24.62,
+          28.92,
+          -1.4625
+        ],
+        "size": [
+          10.0462,
+          8.83756,
+          0.463
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "ccd",
+        "name": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "label": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "kind": "die",
+        "grade": "verified",
+        "detail": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。",
+        "explode": [
+          0,
+          0,
+          11.27
+        ],
+        "side": "front",
+        "level": "verified",
+        "center": [
+          24.62,
+          28.92,
+          -1.194
+        ],
+        "size": [
+          9.067,
+          7.86,
+          0.8
+        ],
+        "hotspot": true
+      },
+      {
+        "id": "tim-cpu",
+        "name": "计算组 · 钎焊热界面",
+        "label": "计算组 · 钎焊热界面",
+        "kind": "tim",
+        "grade": "inferred",
+        "detail": "计算芯粒背面通过局部钎焊传热至热盖。焊料限于芯片轮廓，开盖时随热盖一起移开。",
+        "explode": [
+          0,
+          0,
+          16.59
+        ],
+        "side": "front",
+        "level": "inferred",
+        "center": [
+          24.62,
+          28.92,
+          -0.7105
+        ],
+        "size": [
+          8.967,
+          7.76,
+          0.167
+        ],
+        "hotspot": true
+      }
+    ],
+    "skill": {
+      "category": "cpu",
+      "scopeNote": "AMD Ryzen 7 9700X · 100-000001404。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。开窗中的空焊位及贴片组与正面照对应。热盖下的阻容和胶脚位置参考同代单 CCD 封装。背照来自两款同组评测。 裸片、胶层、底填及焊料的厚度按层序估算。个体批次、产地、序列号和矩阵未绘制。",
+      "hide": [
+        "ihs",
+        "gasket",
+        "tim-io",
+        "tim-cpu"
+      ],
+      "port": [
+        0.008,
+        -1,
+        0.16
+      ],
+      "focus": [
+        "ccd"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "ryzen-7-9700x",
+    "sku": "Ryzen 7 9700X",
+    "category": "cpu",
+    "rev": "1.0.0",
+    "hash": "v-d22e09792f8847",
+    "areas": [
+      {
+        "id": "substrate",
+        "part": "substrate",
+        "label": "AM5 有机载板",
+        "name": "AM5 有机载板",
+        "subtitle": "AM5 有机载板",
+        "title": "AM5 有机载板",
+        "description": "40 × 40 mm AM5 载板。偏心半圆缺口在上下两边，正面左上是金三角。双面阻焊与切边层次分别建模，层压结构为估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "fiducials",
+        "part": "fiducials",
+        "label": "载板字样与定位标记",
+        "name": "载板字样与定位标记",
+        "subtitle": "载板字样与定位标记",
+        "title": "载板字样与定位标记",
+        "description": "定位角在正面左上，翻看背面时在右上。左缘 33050 Y 见同款正面照。去盖后可见的微点和覆铜分界借同代样本，仅反映表面形态。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mark"
+      },
+      {
+        "id": "lands",
+        "part": "lands",
+        "label": "AM5 · 1,718 枚镀金触盘",
+        "name": "AM5 · 1,718 枚镀金触盘",
+        "subtitle": "AM5 · 1,718 枚镀金触盘",
+        "title": "AM5 · 1,718 枚镀金触盘",
+        "description": "两区各 859 枚，行内中心距 0.94 mm，相邻行交错半个节距。焊盘与阻焊开窗分开，中央空带保留。这里只展示几何分布，不标信号名。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "land"
+      },
+      {
+        "id": "north-l",
+        "part": "north-l",
+        "label": "左上排 · 正面去耦岛",
+        "name": "左上排 · 正面去耦岛",
+        "subtitle": "左上排 · 正面去耦岛",
+        "title": "左上排 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 16 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "south-l",
+        "part": "south-l",
+        "label": "左下排 · 正面去耦岛",
+        "name": "左下排 · 正面去耦岛",
+        "subtitle": "左下排 · 正面去耦岛",
+        "title": "左下排 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "flank-l",
+        "part": "flank-l",
+        "label": "左侧翼 · 正面去耦岛",
+        "name": "左侧翼 · 正面去耦岛",
+        "subtitle": "左侧翼 · 正面去耦岛",
+        "title": "左侧翼 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "north-r",
+        "part": "north-r",
+        "label": "右上排 · 正面去耦岛",
+        "name": "右上排 · 正面去耦岛",
+        "subtitle": "右上排 · 正面去耦岛",
+        "title": "右上排 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。此区被热盖遮挡。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "south-r",
+        "part": "south-r",
+        "label": "右下排 · 正面去耦岛",
+        "name": "右下排 · 正面去耦岛",
+        "subtitle": "右下排 · 正面去耦岛",
+        "title": "右下排 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 10 枚 0402 外形贴片件。开窗内分成横向四枚、纵向六枚两组。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "flank-r",
+        "part": "flank-r",
+        "label": "右侧翼 · 正面去耦岛",
+        "name": "右侧翼 · 正面去耦岛",
+        "subtitle": "右侧翼 · 正面去耦岛",
+        "title": "右侧翼 · 正面去耦岛",
+        "description": "同代 AM5 单 CCD 板型的本区布置 53 枚 0402 外形贴片件。上方四行空焊位以及下方两列和外侧两枚贴片可从开窗核对。未见处按同封装推定，元件料值未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "gasket",
+        "part": "gasket",
+        "label": "八处粘接胶",
+        "name": "八处粘接胶",
+        "subtitle": "八处粘接胶",
+        "title": "八处粘接胶",
+        "description": "四角及四边中段共八处胶层，按 AM5 去盖样本的支脚和胶迹推定。每处胶层厚约 0.115 mm。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "adhesive"
+      },
+      {
+        "id": "ihs",
+        "part": "ihs",
+        "label": "一体式镀镍铜散热盖",
+        "name": "一体式镀镍铜散热盖",
+        "subtitle": "一体式镀镍铜散热盖",
+        "title": "一体式镀镍铜散热盖",
+        "description": "Ryzen 7 9700X · 100-000001404。按同款实拍重新排印。八个开窗避开元件，左右肩部承接压舌。工作顶面距触点面 5.764 mm。底腔、支脚高度按侧照和装配关系推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "ihs"
+      },
+      {
+        "id": "joint-io",
+        "part": "joint-io",
+        "label": "I/O · 倒装接合与底填",
+        "name": "I/O · 倒装接合与底填",
+        "subtitle": "I/O · 倒装接合与底填",
+        "title": "I/O · 倒装接合与底填",
+        "description": "I/O 芯粒通过倒装凸点接入有机载板。外围底填支撑焊点，外缘一圈 C4 凸点仅为结构示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "iod",
+        "part": "iod",
+        "label": "I/O 芯粒 · 6 nm",
+        "name": "I/O 芯粒 · 6 nm",
+        "subtitle": "I/O 芯粒 · 6 nm",
+        "title": "I/O 芯粒 · 6 nm",
+        "description": "6 nm I/O 芯粒与计算片并排，内含双通道 DDR5 控制器、PCIe、显示与两组 Radeon 计算单元。相对位置参照同代单 CCD 去盖样本。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "tim-io",
+        "part": "tim-io",
+        "label": "I/O · 钎焊热界面",
+        "name": "I/O · 钎焊热界面",
+        "subtitle": "I/O · 钎焊热界面",
+        "title": "I/O · 钎焊热界面",
+        "description": "I/O 芯粒的抛光面与热盖底腔之间为局部钎焊。厚度和圆角为示意，开盖时一并移开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "tim"
+      },
+      {
+        "id": "joint-cpu",
+        "part": "joint-cpu",
+        "label": "计算组 · 倒装接合与底填",
+        "name": "计算组 · 倒装接合与底填",
+        "subtitle": "计算组 · 倒装接合与底填",
+        "title": "计算组 · 倒装接合与底填",
+        "description": "平面计算芯粒的有源面经 C4 焊点直接接到载板，外围树脂底填沿晶片边缘包覆。焊点数与厚度为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "interconnect"
+      },
+      {
+        "id": "ccd",
+        "part": "ccd",
+        "label": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "name": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "subtitle": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "title": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "description": "一颗 4 nm Zen 5 CCD。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。每核 1 MB 二级缓存。八个核心全部启用。抛光背硅通过钎焊界面连接热盖。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "die"
+      },
+      {
+        "id": "tim-cpu",
+        "part": "tim-cpu",
+        "label": "计算组 · 钎焊热界面",
+        "name": "计算组 · 钎焊热界面",
+        "subtitle": "计算组 · 钎焊热界面",
+        "title": "计算组 · 钎焊热界面",
+        "description": "计算芯粒背面通过局部钎焊传热至热盖。焊料限于芯片轮廓，开盖时随热盖一起移开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "tim"
+      }
+    ],
+    "scope": "AMD Ryzen 7 9700X · 100-000001404。单颗平面 CCD，启用 8 核 16 线程，共享 32 MB L3。开窗中的空焊位及贴片组与正面照对应。热盖下的阻容和胶脚位置参考同代单 CCD 封装。背照来自两款同组评测。 裸片、胶层、底填及焊料的厚度按层序估算。个体批次、产地、序列号和矩阵未绘制。",
+    "width": 40,
+    "height": 40,
+    "depth": 5.776,
+    "missing": [],
+    "dies": [
+      {
+        "id": "ryzen-7-9700x-ccd",
+        "area": "ccd",
+        "name": "Zen 5 计算芯粒 · 8 核 16 线程",
+        "die": "4 nm CCD",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      },
+      {
+        "id": "ryzen-7-9700x-iod",
+        "area": "iod",
+        "name": "I/O 芯粒 · 6 nm",
+        "die": "6 nm IOD",
+        "relationship": "comparison",
+        "kind": "die",
+        "architecture": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "partscope/model@1",
+  "id": "ncase-p1",
+  "version": "1.0.0",
+  "name": "P1",
+  "brand": "NCASE",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "a83371f02a85779ff0c7fda3ef54c42e5ff8a93ca6f69fdb77596d7f1c5afe4b",
+    "cover.webp": "763ca65881716979118202a292b5d557895857f65b56ec33165ce4bd1066927c",
+    "credits.json": "e67c97acd057c4e47941886e654f3454c8f841b6d44f3fa11bb7cfc878622519",
+    "fit.glb.br": "500907fd1ee980d3fad53b769b5d47454a4382ec07204dd2098552a3a6d12257",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "e62d55644cf5f06d6676409c0890a939d9c1f33fc8124a2ef96487cbe7224aac",
+    "product.glb.br": "500907fd1ee980d3fad53b769b5d47454a4382ec07204dd2098552a3a6d12257",
+    "product.json": "40fad3ddab1bb5c84fa47edab3c11576e05599c924b8ddd55884b9480199d7b4",
+    "sources.json": "6c44342fce5f19268d2c81e2034a7ace02659b92cbca75e383ad0c9c2702819a",
+    "viewer.json": "582f270ae16066c181936f0df99f11c8451dd2c8fb5a5a967dbd5b81f1a4f6ee"
+  }
+}

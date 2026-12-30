@@ -12298,7 +12298,7 @@
   "sideChecks": {},
   "trayChecks": {
     "a4/mpg-z890i-edge-ti-wifi": {
-      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.8",
+      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.9",
       "near": [
         {
           "frame": "spine-a4",
@@ -12318,7 +12318,7 @@
       ]
     },
     "vertical/mpg-z890i-edge-ti-wifi": {
-      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.8",
+      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.9",
       "near": [
         {
           "frame": "spine-vertical",
@@ -12338,7 +12338,7 @@
       ]
     },
     "vertical-long/mpg-z890i-edge-ti-wifi": {
-      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.8",
+      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.9",
       "near": [
         {
           "frame": "spine-vertical",
@@ -12413,6 +12413,131 @@
             -58.1,
             -103.63,
             -20.36
+          ]
+        }
+      ]
+    },
+    "direct/asrock-b850i-lightning-wifi": {
+      "source": "partscope:asrock-b850i-lightning-wifi@1.0.1",
+      "near": [
+        {
+          "frame": "panel-short",
+          "part": "M2_B",
+          "gap": 1.09,
+          "trayPoint": [
+            -52.535,
+            -105.61,
+            -76.36
+          ],
+          "partPoint": [
+            -52.535,
+            -105.61,
+            -75.27
+          ]
+        }
+      ]
+    },
+    "a4/asrock-b850i-lightning-wifi": {
+      "source": "partscope:asrock-b850i-lightning-wifi@1.0.1",
+      "near": [
+        {
+          "frame": "spine-a4",
+          "part": "M2_B",
+          "gap": 1.09,
+          "trayPoint": [
+            -52.535,
+            -105.61,
+            -17.904
+          ],
+          "partPoint": [
+            -52.535,
+            -105.61,
+            -16.814
+          ]
+        },
+        {
+          "frame": "spine-a4",
+          "part": "M2_HOLD_2",
+          "gap": 1.581,
+          "trayPoint": [
+            31.062,
+            -97.192,
+            -17.904
+          ],
+          "partPoint": [
+            31.062,
+            -97.192,
+            -16.323
+          ]
+        }
+      ]
+    },
+    "vertical/asrock-b850i-lightning-wifi": {
+      "source": "partscope:asrock-b850i-lightning-wifi@1.0.1",
+      "near": [
+        {
+          "frame": "spine-vertical",
+          "part": "M2_B",
+          "gap": 1.09,
+          "trayPoint": [
+            -46.055,
+            -4.0786,
+            -19.754
+          ],
+          "partPoint": [
+            -46.055,
+            -4.0786,
+            -18.664
+          ]
+        },
+        {
+          "frame": "spine-vertical",
+          "part": "M2_HOLD_2",
+          "gap": 1.581,
+          "trayPoint": [
+            30.668,
+            -1.2958,
+            -19.754
+          ],
+          "partPoint": [
+            30.668,
+            -1.2958,
+            -18.173
+          ]
+        }
+      ]
+    },
+    "vertical-long/asrock-b850i-lightning-wifi": {
+      "source": "partscope:asrock-b850i-lightning-wifi@1.0.1",
+      "near": [
+        {
+          "frame": "spine-vertical",
+          "part": "M2_B",
+          "gap": 1.09,
+          "trayPoint": [
+            -46.055,
+            -4.0786,
+            -19.754
+          ],
+          "partPoint": [
+            -46.055,
+            -4.0786,
+            -18.664
+          ]
+        },
+        {
+          "frame": "spine-vertical",
+          "part": "M2_HOLD_2",
+          "gap": 1.581,
+          "trayPoint": [
+            30.668,
+            -1.2958,
+            -19.754
+          ],
+          "partPoint": [
+            30.668,
+            -1.2958,
+            -18.173
           ]
         }
       ]

@@ -3728,7 +3728,7 @@
   "sideChecks": {},
   "trayChecks": {
     "mpg-z890i-edge-ti-wifi": {
-      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.8",
+      "source": "partscope:mpg-z890i-edge-ti-wifi@1.1.9",
       "near": [
         {
           "frame": "mb-tray",
@@ -3743,6 +3743,26 @@
             -32.5255,
             -91.145,
             -0.797
+          ]
+        }
+      ]
+    },
+    "asrock-b850i-lightning-wifi": {
+      "source": "partscope:asrock-b850i-lightning-wifi@1.0.1",
+      "near": [
+        {
+          "frame": "mb-tray",
+          "part": "M2_B",
+          "gap": 0.99,
+          "trayPoint": [
+            -100.6455,
+            -97.245,
+            -2
+          ],
+          "partPoint": [
+            -100.6455,
+            -97.245,
+            -1.01
           ]
         }
       ]

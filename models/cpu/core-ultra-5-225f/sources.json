@@ -55,9 +55,23 @@
       "ComputerBase · 225F 的 B0 与 A0 母片差异",
       "https://www.computerbase.de/artikel/prozessoren/intel-core-ultra-5-225f-235-test.92075/",
       ""
-    ]
+    ],
+    "https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/ordering.html"
   ],
-  "notes": "盒装 225F，SRQD2 / B0，铭文与矩阵标记仅对应 ExtremeComp 所示 L434G632 样本。另有 SRVF9 / A0 盒装版本。两组同型号照片用于定位、计盘和去耦分组。工作盘 1,851 枚，外缘另有 105 枚圆盘。B0 样本启用 6P + 4E，没有核显输出。未获 225F 同版开盖和去层实拍，按同代 B0 大片的 285K 对照布置，封装内厚度、热盖底腔、互连与图形位置为估计，屏蔽坐标未知。 修正顶盖四处承力耳的圆角过渡。细化镀镍表面与载板缺口的高光，保留顶盖尺寸和装配位置。",
+  "notes": "盒装 225F，SRQD2 / B0，字版仅保留通用信息。另有 SRVF9 / A0 盒装版本。两组同型号照片用于定位、计盘和去耦分组。工作盘 1,851 枚，外缘另有 105 枚圆盘。B0 样本启用 6P + 4E，没有核显输出。未获 225F 同版开盖和去层实拍，按同代 B0 大片的 285K 对照布置，封装内厚度、热盖底腔、互连与图形位置为估计，屏蔽坐标未知。 修正顶盖四处承力耳的圆角过渡。细化镀镍表面与载板缺口的高光，保留顶盖尺寸和装配位置。 盒装 225F 的 SRQD2 对应 B0 步进。字版仅保留型号、规格代码、e4、双框标与定位角，省去单件及批次信息。",
   "revision": "Core Ultra 5 225F",
-  "adapter": "workbench"
+  "adapter": "workbench",
+  "inspections": [
+    {
+      "from": "0adfef4941e2482261821cb9d2f86855c4701020ad7ece7330b68c9c50f4a476",
+      "to": "96c6b0e268992140f33be2cbb191899f5e3e84e56d6bfa00869a45eacabec56a",
+      "before": 597210,
+      "after": 597206,
+      "note": "盒装 225F 的 SRQD2 对应 B0 步进。字版仅保留型号、规格代码、e4、双框标与定位角，省去单件及批次信息。",
+      "links": [
+        "https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/specifications.html",
+        "https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/ordering.html"
+      ]
+    }
+  ]
 }

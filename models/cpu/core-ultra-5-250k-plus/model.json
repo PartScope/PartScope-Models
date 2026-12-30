@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "core-ultra-5-250k-plus",
+  "version": "1.0.0",
+  "name": "Intel Core Ultra 5 250K Plus",
+  "brand": "Intel",
+  "category": "cpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "bd8a5b6b2c49272341e69f26bb7a61e677a0e8d67d756e4d6d655fce62a8ef00",
+    "cover.webp": "9936892d3cc5f5ba02bba6dee4aa11873b5c844f28de8787f87e92c431c91814",
+    "credits.json": "7d60dbbf77f7aa66f4d8ac61dea3673f2c1bbecaf98212d267383dd46c1a6f67",
+    "fit.glb.br": "30a76eed880b86c1c0cf0d18b9f95170350262f6ca3171adb9ef7b1c5c0672bf",
+    "lens-section-source.webp": "f70a5b8abd24d88463f3b41db6a8b1ef154410fdf73d2727ac513c15c6d093dc",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "cbc2e86415bba62c22fd3847c86d9c7eb5061aeb17dfa7408a2cef288e08abe6",
+    "product.glb.br": "1473d0842d2fc9d157363af57504e63b97a824444672ab559879b4c6b8bc1208",
+    "product.json": "dbe60f894218e804b192a5d967b5558e7a57a306404c708e95906565937773c2",
+    "sources.json": "4137f1ee995082a0467ef18a3cd8576fb508553ed42a8d97d008d05a9638aa2d",
+    "viewer.json": "742a3aca3c9ea979707f7f3fd9b87e2cd07fb646c716e7c629741ff7293ee9bf"
+  }
+}

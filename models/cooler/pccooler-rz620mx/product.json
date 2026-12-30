@@ -421,116 +421,10 @@
     "fan-shaft"
   ],
   "coolerSurvey": {
-    "board": "z890m-force-duo-x-wifi7@1.1.5",
-    "chassis": "antec-flux-pro-noctua-edition@1.1.5",
-    "runs": {
-      "0": {
-        "offset": [
-          120.6,
-          -82.79,
-          6.8404
-        ],
-        "bracketRemoved": false,
-        "board": [],
-        "extension": [],
-        "dimms": {
-          "model": "kvr56u46bs8-16@1.1.3",
-          "slots": {
-            "DDR5_A": {
-              "gap": 16.7451,
-              "host": "spd",
-              "part": "in-stack",
-              "span": [
-                [
-                  183.748,
-                  -79.19,
-                  31.34
-                ],
-                [
-                  167.5857,
-                  -79.19,
-                  35.7194
-                ]
-              ]
-            },
-            "DDR5_B": {
-              "gap": 5.9824,
-              "host": "pcb",
-              "part": "in-stack",
-              "span": [
-                [
-                  172.9882,
-                  -107.99,
-                  33.15
-                ],
-                [
-                  167.5857,
-                  -107.99,
-                  35.7194
-                ]
-              ]
-            }
-          }
-        },
-        "chassis": [],
-        "rear": {}
-      },
-      "2": {
-        "offset": [
-          120.6,
-          -82.79,
-          6.8404
-        ],
-        "bracketRemoved": false,
-        "board": [],
-        "extension": [],
-        "dimms": {
-          "model": "kvr56u46bs8-16@1.1.3",
-          "slots": {
-            "DDR5_A": {
-              "gap": 16.8014,
-              "host": "power-filter",
-              "part": "out-stack",
-              "span": [
-                [
-                  183.56,
-                  -87.198,
-                  30.576
-                ],
-                [
-                  167.5857,
-                  -86.39,
-                  35.7194
-                ]
-              ]
-            },
-            "DDR5_B": {
-              "gap": 5.9824,
-              "host": "pcb",
-              "part": "out-stack",
-              "span": [
-                [
-                  172.9882,
-                  -57.59,
-                  33.15
-                ],
-                [
-                  167.5857,
-                  -57.59,
-                  35.7194
-                ]
-              ]
-            }
-          }
-        },
-        "chassis": [],
-        "rear": {}
-      }
-    },
     "variants": [
       {
         "board": "rog-crosshair-x670e-gene@1.1.6",
-        "chassis": "antec-flux-pro-noctua-edition@1.1.5",
+        "chassis": "antec-flux-pro-noctua-edition@1.1.6",
         "runs": {
           "0": {
             "offset": [
@@ -1093,8 +987,8 @@
         }
       },
       {
-        "board": "mpg-z890i-edge-ti-wifi@1.1.8",
-        "chassis": "fractal-torrent-nano@1.1.0",
+        "board": "mpg-z890i-edge-ti-wifi@1.1.9",
+        "chassis": "fractal-torrent-nano@1.1.1",
         "runs": {
           "0": {
             "offset": [
@@ -1469,7 +1363,113 @@
           }
         }
       }
-    ]
+    ],
+    "board": "z890m-force-duo-x-wifi7@1.1.6",
+    "chassis": "antec-flux-pro-noctua-edition@1.1.6",
+    "runs": {
+      "0": {
+        "offset": [
+          120.6,
+          -82.79,
+          6.8404
+        ],
+        "bracketRemoved": false,
+        "board": [],
+        "extension": [],
+        "dimms": {
+          "model": "kvr56u46bs8-16@1.1.3",
+          "slots": {
+            "DDR5_A": {
+              "gap": 16.7451,
+              "host": "spd",
+              "part": "in-stack",
+              "span": [
+                [
+                  183.748,
+                  -79.19,
+                  31.34
+                ],
+                [
+                  167.5857,
+                  -79.19,
+                  35.7194
+                ]
+              ]
+            },
+            "DDR5_B": {
+              "gap": 5.9824,
+              "host": "pcb",
+              "part": "in-stack",
+              "span": [
+                [
+                  172.9882,
+                  -107.99,
+                  33.15
+                ],
+                [
+                  167.5857,
+                  -107.99,
+                  35.7194
+                ]
+              ]
+            }
+          }
+        },
+        "chassis": [],
+        "rear": {}
+      },
+      "2": {
+        "offset": [
+          120.6,
+          -82.79,
+          6.8404
+        ],
+        "bracketRemoved": false,
+        "board": [],
+        "extension": [],
+        "dimms": {
+          "model": "kvr56u46bs8-16@1.1.3",
+          "slots": {
+            "DDR5_A": {
+              "gap": 16.8014,
+              "host": "power-filter",
+              "part": "out-stack",
+              "span": [
+                [
+                  183.56,
+                  -87.198,
+                  30.576
+                ],
+                [
+                  167.5857,
+                  -86.39,
+                  35.7194
+                ]
+              ]
+            },
+            "DDR5_B": {
+              "gap": 5.9824,
+              "host": "pcb",
+              "part": "out-stack",
+              "span": [
+                [
+                  172.9882,
+                  -57.59,
+                  33.15
+                ],
+                [
+                  167.5857,
+                  -57.59,
+                  35.7194
+                ]
+              ]
+            }
+          }
+        },
+        "chassis": [],
+        "rear": {}
+      }
+    }
   },
   "assembly": {
     "id": "pccooler-rz620mx",

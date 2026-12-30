@@ -1,0 +1,36 @@
+{
+  "schema": "partscope/model@1",
+  "id": "ryzen-5-9600x",
+  "version": "1.0.0",
+  "name": "AMD Ryzen 5 9600X",
+  "brand": "AMD",
+  "category": "cpu",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "2053dc3616739f0848a8dca7f76d04d5b7f556a52d4a82640dc176878915b202",
+    "cover.webp": "a604c71c54d562a1da22b5f3bc542ff41625cd66b2ab3c3ba0476759b3d61577",
+    "credits.json": "326dc3c574ac7843b0ab0c66a46b308c82cb22985aed1fa7d9570cc4ee223afe",
+    "fit.glb.br": "e6d3570c96d73c5df7cfc336bec2b69f174d3347058fa7a83ae78483e7e20563",
+    "lens-ccd.webp": "b0d05734356ae4924de97e58ea952b01a816c3225daf761ac9ff2da3f0e16134",
+    "lens-iod.webp": "6901298aa3e8c527282bfc8f9b0d73d62a15e45597bc682b5e999748c5331912",
+    "lens-poly.webp": "7b0afc4acf3a930ed25e14160bf121232a2292844597f8795d91639024c66e08",
+    "lens-section-source.webp": "d29ff2831d5a6aadd877b723870dc44c511a75e68c2437129cdf0d3c75865649",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "a1d9ad22022fc108619369cf969b5929bbd4aeef345f940610a838bc5f1ca5a9",
+    "product.glb.br": "202da4afaec6bd365e391d88f455de0b76eee9f36db9cc6886aaa3e33b1dc007",
+    "product.json": "3a55f9ff761cfad13197d8dbf976d04394a7b60bab920e4e7a8399529b4e4b10",
+    "sources.json": "5c56866074215c0fa56c0dce6cf7e23e66c505b56de0d3c6d0cef66a17513af9",
+    "viewer.json": "f145343eccdf3dbaa231acba71f91238b0537e19a0ab4a03b0e3da3fee3d58d6"
+  }
+}
