@@ -1,0 +1,3323 @@
+{
+  "name": "For Fun 03 · Sentinel Cypher",
+  "info": {
+    "modelLimits": {
+      "gpu": {
+        "ids": [
+          "asus-dual-rtx-4070-o12g-white"
+        ],
+        "label": "ASUS Dual GeForce RTX 4070 White OC · DUAL-RTX4070-O12G-WHITE"
+      }
+    },
+    "frontIO": [
+      {
+        "at": [
+          -124,
+          107,
+          45.5
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "source": "https://builds.gg/akmod/sentinel-cypher-37447",
+        "fixed": [
+          [
+            -142,
+            105,
+            73.4
+          ],
+          [
+            -142,
+            105,
+            63.5
+          ],
+          [
+            -139,
+            106,
+            57.5
+          ],
+          [
+            -129,
+            107,
+            51.5
+          ],
+          [
+            -124,
+            107,
+            45.5
+          ]
+        ],
+        "hide": [
+          "toggle-wire"
+        ],
+        "radius": 1.2,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "sfx-lip",
+          "owner": "ceiling",
+          "label": "模组端沿口",
+          "role": "slack",
+          "guideOnly": true,
+          "at": [
+            66,
+            3,
+            20.5
+          ],
+          "size": [
+            47,
+            111,
+            23
+          ]
+        },
+        {
+          "id": "upper-rail",
+          "owner": "bridge",
+          "label": "托盘顶部余线区",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            28,
+            11,
+            -50.5
+          ],
+          "size": [
+            20,
+            96,
+            63
+          ]
+        },
+        {
+          "id": "rear-corridor",
+          "owner": "bridge",
+          "label": "主板后仓纵向通路",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -49,
+            41,
+            -129.5
+          ],
+          "size": [
+            138,
+            63,
+            29
+          ]
+        },
+        {
+          "id": "eps-edge",
+          "owner": "spine",
+          "label": "板顶外侧回弯",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -106,
+            90,
+            -79.5
+          ],
+          "size": [
+            66,
+            24,
+            58
+          ]
+        },
+        {
+          "id": "gpu-channel",
+          "owner": "gpu-ledge",
+          "label": "显卡上侧避风扇区",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -11,
+            -84,
+            24.5
+          ],
+          "size": [
+            102,
+            17,
+            24
+          ]
+        },
+        {
+          "id": "panel-chase",
+          "owner": "console-pcb",
+          "label": "控制板后缘",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -122,
+            101,
+            37.5
+          ],
+          "size": [
+            48,
+            29,
+            41
+          ]
+        },
+        {
+          "id": "fan-corner",
+          "owner": "radial",
+          "label": "200 mm 扇框内角",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -10,
+            107,
+            -14.5
+          ],
+          "size": [
+            98,
+            13,
+            70
+          ]
+        },
+        {
+          "id": "ac-floor",
+          "owner": "inlet",
+          "label": "电源尾线与底部槽口",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -195,
+            -60,
+            -205.5
+          ],
+          "size": [
+            22,
+            28,
+            55
+          ]
+        },
+        {
+          "id": "ac-rise",
+          "owner": "bridge",
+          "label": "后槽靠电源侧的线道",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -66,
+            -17,
+            -157.5
+          ],
+          "size": [
+            192,
+            93,
+            28
+          ]
+        },
+        {
+          "id": "ac-tip",
+          "owner": "psu-rack",
+          "label": "交流弯头预留",
+          "role": "slack",
+          "guideOnly": true,
+          "at": [
+            66,
+            0,
+            -126.5
+          ],
+          "size": [
+            58,
+            117,
+            50
+          ]
+        },
+        {
+          "id": "cpu-edge",
+          "owner": "spine",
+          "label": "冷头外围与板顶",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -66,
+            48,
+            -35.5
+          ],
+          "size": [
+            110,
+            21,
+            48
+          ]
+        },
+        {
+          "id": "atx-gate",
+          "owner": "spine",
+          "label": "承板上方 73 × 17.5 mm 通孔",
+          "role": "window",
+          "at": [
+            28.7,
+            11,
+            -110.76
+          ],
+          "size": [
+            19,
+            77,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              28.7,
+              11,
+              -110.76
+            ],
+            "size": [
+              17.1,
+              57,
+              2.32
+            ]
+          }
+        },
+        {
+          "id": "eps-gate",
+          "owner": "spine",
+          "label": "板顶外侧回绕开口",
+          "role": "window",
+          "at": [
+            -126,
+            110.5,
+            -110.76
+          ],
+          "size": [
+            43,
+            14,
+            20
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -126,
+              110.5,
+              -110.76
+            ],
+            "size": [
+              41,
+              12,
+              2.32
+            ]
+          },
+          "open": true
+        }
+      ],
+      "patterns": [
+        {
+          "id": "atx-path",
+          "label": "24 针 · 横梁下缘",
+          "family": "atx",
+          "via": [
+            "sfx-lip",
+            "upper-rail"
+          ],
+          "steps": [
+            "沿 SFX 模组面向下转弯，在内存上方留插拔位置。",
+            "明线到 24 针，避免穿过泵和显示器铰链。遮挡段按净空推断。"
+          ],
+          "evidence": [
+            "atx-end"
+          ]
+        },
+        {
+          "id": "eps-path",
+          "label": "8 针 · 板背回绕",
+          "family": "eps",
+          "via": [
+            "sfx-lip",
+            "atx-gate",
+            "rear-corridor",
+            "eps-gate",
+            "eps-edge"
+          ],
+          "steps": [
+            "先过承板上口，在板背独立下行，靠近 CPU 电源插座对应的外侧开口再回板顶。",
+            "按使用的主板检验 CPU 插头方向。不得越过侧风扇叶轮。背段为推定。"
+          ],
+          "evidence": [
+            "eps-end"
+          ]
+        },
+        {
+          "id": "pwm-path",
+          "label": "风扇调速 · 走框边",
+          "family": "pwm",
+          "via": [
+            "fan-corner",
+            "eps-edge"
+          ],
+          "steps": [
+            "转动可选扇框使线根靠近目标插座。沿扇框内缘引出，绕开 200 mm 进风面。",
+            "CPU 风扇接到 CPU_FAN。侧扇以可用的机箱风扇针座为准，照片缺完整走向。"
+          ],
+          "evidence": [
+            "fans",
+            "cpu-fan"
+          ]
+        },
+        {
+          "id": "panel-path",
+          "label": "AK 电源键 · 两针信号",
+          "family": "panel",
+          "via": [
+            "panel-chase",
+            "eps-edge"
+          ],
+          "steps": [
+            "从开关背面引出，沿底部转接仓和主板外沿到面板排针。",
+            "依据实际板上针位定位，保持显示器左侧撑杆完整行程。线长和转折点推定。"
+          ],
+          "evidence": [
+            "psw"
+          ]
+        },
+        {
+          "id": "gpu-path",
+          "label": "右侧显卡 · PCIe 供电",
+          "family": "gpu",
+          "via": [
+            "sfx-lip",
+            "gpu-channel"
+          ],
+          "steps": [
+            "按照显卡电源口从铭牌梁右端下行，留出风扇开口。",
+            "使用机内显卡专用供电线，具体模组端及位置为推定。"
+          ],
+          "evidence": [
+            "v850"
+          ]
+        },
+        {
+          "id": "ac-path",
+          "label": "C14 到内部 SFX",
+          "family": "ac",
+          "via": [
+            "ac-floor",
+            "ac-rise",
+            "ac-tip"
+          ],
+          "steps": [
+            "机尾进线口位于底座，延长线沿后仓上行，绕开后扇。",
+            "锁好托架前接入弯头，盖合后再连接外部电源。机内行程为推定。"
+          ],
+          "evidence": [
+            "mains"
+          ]
+        },
+        {
+          "id": "argb-path",
+          "label": "EK 泵 · 三针同步",
+          "family": "argb",
+          "via": [
+            "cpu-edge"
+          ],
+          "steps": [
+            "若采用原展机 EK 泵冷头，沿泵外缘回主板对应三针 D-RGB 口。",
+            "壳体没有已证实的独立同步口。隐藏线路按冷头说明推断。"
+          ],
+          "evidence": [
+            "pump-argb"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "atx-end",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "partial",
+          "note": "第 2-15 页上图为 24 针束插入方向。掀盖照可见 DIMM 侧上方短束，转入上方电源后的路径推定。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 45
+        },
+        {
+          "id": "eps-end",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "第 2-15 页下图为 CPU 8 针插头，结合第 21 页板顶插座。主板背后走向是推定。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 45
+        },
+        {
+          "id": "fans",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "partial",
+          "note": "第 2-5 页示意风扇线至 CPU_FAN、CHA_FAN，泵线至 AIO_PUMP。机箱 200 mm 扇从外沿回接的方法推定。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 35
+        },
+        {
+          "id": "cpu-fan",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "partial",
+          "note": "第 2-3 页处理器散热器引线向板端的方向，未覆盖机箱的外圈。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 33
+        },
+        {
+          "id": "psw",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "第 2-17 页下图示 PWR_BTN 两针方向。控制板与开关连线从机箱左侧绕行，依据结构推定。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 47
+        },
+        {
+          "id": "v850",
+          "url": "https://coolermaster.egnyte.com/dl/P356gRQZFE",
+          "build": "V SFX Gold",
+          "author": "Cooler Master",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "V SFX Gold 手册第 1 页列出显卡供电与 PCIe 接头，展机显卡为单 8 针。板后及模组端走向未见。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 1
+        },
+        {
+          "id": "mains",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+          "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "ac",
+          "visible": "partial",
+          "note": "第 2-27 页要求装回机壳后连接机背电源入口，展台机尾图可见 C14。下仓至 SFX 的内部延长推定。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 57
+        },
+        {
+          "id": "pump-argb",
+          "url": "https://www.ekwb.com/shop/EK-IM/EK-IM-3831109897539.pdf",
+          "build": "EK-Quantum Velocity² DDC 4.2 PWM D-RGB · 1700",
+          "author": "EKWB",
+          "scope": "exact",
+          "family": "argb",
+          "visible": "partial",
+          "note": "D-RGB 三针至主板 5 V 排针的连接示例。只对应原展机 EK 冷头，未观察到外壳同步灯。",
+          "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+          "kind": "manual",
+          "page": 11
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "plinth",
+        "label": "双层底盘与线槽",
+        "min": [
+          -234,
+          -168,
+          -270.5
+        ],
+        "max": [
+          -224,
+          158,
+          277.5
+        ]
+      },
+      {
+        "owner": "controls",
+        "label": "操作台 · 铝壳与开孔",
+        "min": [
+          -169,
+          -167,
+          58.5
+        ],
+        "max": [
+          -115,
+          157,
+          92.5
+        ]
+      },
+      {
+        "owner": "left-shell",
+        "label": "左侧 · 折线护壳与锁边",
+        "min": [
+          -150,
+          153,
+          -181.5
+        ],
+        "max": [
+          110,
+          157,
+          54.5
+        ]
+      },
+      {
+        "owner": "right-shell",
+        "label": "右侧 · 折线护壳与锁边",
+        "min": [
+          -150,
+          -167,
+          -181.5
+        ],
+        "max": [
+          110,
+          -163,
+          54.5
+        ]
+      },
+      {
+        "owner": "rear-vent",
+        "label": "橘色百叶窗与双小扇座",
+        "min": [
+          5,
+          -102,
+          -211.5
+        ],
+        "max": [
+          73,
+          45,
+          -197.1
+        ]
+      },
+      {
+        "owner": "cover",
+        "label": "弧肩 · 机顶与锁片",
+        "min": [
+          128,
+          -161,
+          -92.5
+        ],
+        "max": [
+          133,
+          151,
+          52.5
+        ]
+      },
+      {
+        "owner": "skeleton",
+        "label": "主承架 · 四立柱与折边",
+        "min": [
+          -171,
+          -161,
+          -205.66
+        ],
+        "max": [
+          53.4,
+          -151,
+          -192.9
+        ]
+      },
+      {
+        "owner": "skeleton",
+        "label": "主承架 · 四立柱与折边",
+        "min": [
+          -171,
+          -161,
+          40.34
+        ],
+        "max": [
+          117,
+          -151,
+          53.1
+        ]
+      },
+      {
+        "owner": "skeleton",
+        "label": "主承架 · 四立柱与折边",
+        "min": [
+          -171,
+          133,
+          -204.06
+        ],
+        "max": [
+          53.4,
+          143,
+          -194.5
+        ]
+      },
+      {
+        "owner": "skeleton",
+        "label": "主承架 · 四立柱与折边",
+        "min": [
+          -171,
+          141,
+          40.34
+        ],
+        "max": [
+          117,
+          151,
+          53.1
+        ]
+      },
+      {
+        "owner": "skeleton",
+        "label": "主承架 · 四立柱与折边",
+        "min": [
+          -163,
+          -145.5,
+          -179.5
+        ],
+        "max": [
+          -151,
+          135.5,
+          -171.5
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          -174,
+          -107.5,
+          -111.92
+        ],
+        "max": [
+          -138,
+          103.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          -138,
+          -89,
+          -111.92
+        ],
+        "max": [
+          -116.5,
+          103.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          -116.5,
+          -89,
+          -111.92
+        ],
+        "max": [
+          -27.5,
+          -50.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          -116.5,
+          58.5,
+          -111.92
+        ],
+        "max": [
+          -27.5,
+          103.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          -27.5,
+          -89,
+          -111.92
+        ],
+        "max": [
+          19.95,
+          103.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          19.95,
+          -107.5,
+          -111.92
+        ],
+        "max": [
+          38.8,
+          -25.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          19.95,
+          47.5,
+          -111.92
+        ],
+        "max": [
+          38.8,
+          103.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "Mini-ITX · 承板与背线口",
+        "min": [
+          37.45,
+          -25.5,
+          -111.92
+        ],
+        "max": [
+          38.8,
+          47.5,
+          -109.6
+        ]
+      },
+      {
+        "owner": "io-tray",
+        "label": "下仓 · I/O 窗与转接层",
+        "min": [
+          -167,
+          -154,
+          -113.35
+        ],
+        "max": [
+          -162.12,
+          86,
+          -107.12
+        ]
+      },
+      {
+        "owner": "io-tray",
+        "label": "下仓 · I/O 窗与转接层",
+        "min": [
+          -167,
+          -91,
+          -56.3
+        ],
+        "max": [
+          -162.12,
+          86,
+          41.15
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -170.5,
+          -111.4,
+          -151.4
+        ],
+        "max": [
+          42.5,
+          -108.6,
+          -137.4
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -158.12,
+          -112.15,
+          -135.3
+        ],
+        "max": [
+          -151.88,
+          -107.85,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -83.12,
+          -112.15,
+          -135.3
+        ],
+        "max": [
+          -76.88,
+          -107.85,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -8.12,
+          -112.15,
+          -135.3
+        ],
+        "max": [
+          -1.88,
+          -107.85,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          30.88,
+          -112.15,
+          -135.3
+        ],
+        "max": [
+          37.12,
+          -107.85,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -170.5,
+          92.6,
+          -151.4
+        ],
+        "max": [
+          42.5,
+          95.4,
+          -137.4
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -158.12,
+          91.85,
+          -135.3
+        ],
+        "max": [
+          -151.88,
+          96.15,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -83.12,
+          91.85,
+          -135.3
+        ],
+        "max": [
+          -76.88,
+          96.15,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          -8.12,
+          91.85,
+          -135.3
+        ],
+        "max": [
+          -1.88,
+          96.15,
+          -114.3
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "机内过梁与理线背架",
+        "min": [
+          30.88,
+          91.85,
+          -135.3
+        ],
+        "max": [
+          37.12,
+          96.15,
+          -114.3
+        ]
+      },
+      {
+        "owner": "psu-rack",
+        "label": "上置 SFX · 安装托与交流窗",
+        "min": [
+          36.75,
+          -69,
+          -99.35
+        ],
+        "max": [
+          110.75,
+          71,
+          -96.55
+        ]
+      },
+      {
+        "owner": "psu-rack",
+        "label": "上置 SFX · 安装托与交流窗",
+        "min": [
+          39.13,
+          -67,
+          -99.5
+        ],
+        "max": [
+          41.93,
+          69,
+          7.52
+        ]
+      },
+      {
+        "owner": "psu-rack",
+        "label": "上置 SFX · 安装托与交流窗",
+        "min": [
+          40,
+          -65.4,
+          -99.5
+        ],
+        "max": [
+          107,
+          -62,
+          5.5
+        ]
+      },
+      {
+        "owner": "psu-rack",
+        "label": "上置 SFX · 安装托与交流窗",
+        "min": [
+          40,
+          64,
+          -99.5
+        ],
+        "max": [
+          107,
+          67.4,
+          5.5
+        ]
+      },
+      {
+        "owner": "ceiling",
+        "label": "屏后 · KLEVV 横梁与模组收线口",
+        "min": [
+          47,
+          -76.6,
+          -3
+        ],
+        "max": [
+          103,
+          -73.4,
+          40
+        ]
+      },
+      {
+        "owner": "ceiling",
+        "label": "屏后 · KLEVV 横梁与模组收线口",
+        "min": [
+          47,
+          79.4,
+          -3
+        ],
+        "max": [
+          103,
+          82.6,
+          40
+        ]
+      },
+      {
+        "owner": "ceiling",
+        "label": "屏后 · KLEVV 横梁与模组收线口",
+        "min": [
+          46,
+          -79,
+          38.5
+        ],
+        "max": [
+          104,
+          85,
+          44.5
+        ]
+      },
+      {
+        "owner": "cover-inner",
+        "label": "显示器背罩与铰链动片",
+        "min": [
+          -127,
+          -59.7,
+          -15
+        ],
+        "max": [
+          -15,
+          51.6,
+          61.5
+        ]
+      },
+      {
+        "owner": "cover-inner",
+        "label": "显示器背罩与铰链动片",
+        "min": [
+          -105,
+          -129,
+          52.5
+        ],
+        "max": [
+          100,
+          124,
+          62.5
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "抬起屏罩",
+        "steps": [
+          "断开供电并托住把手，抬起显示器至撑杆支撑位置。确认线束沿轴侧留有活动长度。",
+          "取下机顶模块座与侧架，先检查固定柱和底部插头余量。完整拆装顺序按掀盖实拍推定。"
+        ],
+        "url": "https://www.yankodesign.com/2024/07/26/this-fallout-inspired-pc-case-mod-looks-rugged-conceals-high-end-computing-power-inside/"
+      },
+      {
+        "label": "装入板卡与电源",
+        "steps": [
+          "将主板入口向下，对准四柱。先从背侧穿 CPU 供电线，再沿板顶折回实际插座。",
+          "沿上方 SFX 托架装入电源。接好 24 针和交流延长。显卡接入 ×16，复核风扇中心与右侧双孔。"
+        ],
+        "url": "https://builds.gg/akmod/sentinel-cypher-37447"
+      },
+      {
+        "label": "试合与复核",
+        "steps": [
+          "在侧架夹紧前核对 200 mm 进风扇出线角，检查供电束不越过进风栏。",
+          "检查轴侧余线、冷头、内存和显卡插头，再缓慢合上前盖。展示实机背面的液冷回路缺少完整照片，不能据此直接改装。"
+        ],
+        "url": "https://www.hardware.com.br/noticias/pc-gamer-sentinel-cypher/"
+      }
+    ],
+    "version": 1,
+    "layout": "direct",
+    "revision": "Sentinel Cypher · COMPUTEX 2024",
+    "sideInnerZ": {
+      "positive": 66.75,
+      "negative": -270.5
+    },
+    "size": [
+      480,
+      455,
+      575
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 105,
+    "maxGpu": 267.01,
+    "gpuH": 133.94,
+    "gpuD": 51.13,
+    "gpuSupport": [
+      "ASUS Dual GeForce RTX 4070 White OC"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 100,
+    "power": [
+      "SFX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [
+      200,
+      60
+    ],
+    "fanPos": "左侧 200 mm，机尾 60 mm。照片只确认扇型，后置数量和风向按开口估算。",
+    "desc": "AK Mod × KLEVV 2024 展机复原。显示器掀起维护，板部朝前。三视图标定，尺寸及隐藏安装面为估计值。",
+    "manual": "https://builds.gg/akmod/sentinel-cypher-37447",
+    "mounts": {
+      "board": {
+        "at": [
+          -156,
+          69,
+          -102
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "holes": [
+          [
+            -122.98,
+            62.65,
+            -103.6
+          ],
+          [
+            9.1,
+            62.65,
+            -103.6
+          ],
+          [
+            -145.84,
+            -94.83,
+            -103.6
+          ],
+          [
+            9.1,
+            -94.83,
+            -103.6
+          ]
+        ],
+        "io": {
+          "min": [
+            -167,
+            -89.5,
+            -107.12
+          ],
+          "max": [
+            -162.12,
+            79.1,
+            -56.3
+          ]
+        },
+        "owner": "spine",
+        "trayZ": -109.6,
+        "trayWindows": [
+          {
+            "id": "upper-pass",
+            "min": [
+              19.95,
+              -25.5
+            ],
+            "max": [
+              37.45,
+              47.5
+            ]
+          },
+          {
+            "id": "back-pass",
+            "min": [
+              -116.5,
+              -50.5
+            ],
+            "max": [
+              -27.5,
+              58.5
+            ]
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -159,
+          -91.6,
+          -92
+        ],
+        "slots": 3,
+        "owner": "gpu-ledge"
+      },
+      "psu": {
+        "at": [
+          73.75,
+          1,
+          -96.5
+        ],
+        "into": [
+          0,
+          0,
+          1
+        ],
+        "owner": "psu-rack",
+        "across": [
+          0,
+          1,
+          0
+        ],
+        "inspect": [
+          "psu-rack",
+          "ceiling",
+          "spine",
+          "bridge"
+        ],
+        "positions": [
+          {
+            "id": "upper-sfx",
+            "label": "上置 SFX · 铭牌梁后方",
+            "note": "展台清单标 V SFX Gold 850，背部安装方向按图推定。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "factors": [
+              "SFX"
+            ],
+            "depth": [
+              100,
+              100
+            ],
+            "url": "https://www.yankodesign.com/2024/07/26/this-fallout-inspired-pc-case-mod-looks-rugged-conceals-high-end-computing-power-inside/"
+          }
+        ],
+        "ac": {
+          "at": [
+            -212,
+            -64.6,
+            -238.3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "radius": 2.46,
+          "plug": "ac-plug",
+          "plugAt": [
+            65,
+            33,
+            -124.5
+          ],
+          "plugAxis": [
+            0,
+            0,
+            1
+          ],
+          "exit": [
+            65,
+            60.1,
+            -147.3
+          ],
+          "exitAxis": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "fans": [
+        {
+          "at": [
+            -49,
+            150,
+            -76.5
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "radial",
+          "id": "left-200",
+          "label": "左侧 200 mm · 内侧",
+          "size": 200,
+          "pitch": 154,
+          "slotHole": {
+            "width": 4.9,
+            "length": 4.9,
+            "gauge": 4.68
+          },
+          "group": "side",
+          "note": "以 NF-A20 PWM 1.0.0 带垫 32 mm 复核，另两组孔型未注册。",
+          "maxThickness": 32,
+          "flow": "intake"
+        },
+        {
+          "at": [
+            39,
+            -59,
+            -197.1
+          ],
+          "into": [
+            0,
+            0,
+            1
+          ],
+          "owner": "rear-vent",
+          "id": "rear-60-1",
+          "label": "尾窗 60 mm · 1",
+          "size": 60,
+          "pitch": 50,
+          "slotHole": {
+            "width": 4.72,
+            "length": 4.72,
+            "gauge": 4.44
+          },
+          "group": "rear",
+          "note": "清单列有 NF-A6x25 PWM，孔位及双位数量依长圆窗推定，未验证同型号库模。",
+          "maxThickness": 26,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            39,
+            3,
+            -197.1
+          ],
+          "into": [
+            0,
+            0,
+            1
+          ],
+          "owner": "rear-vent",
+          "id": "rear-60-2",
+          "label": "尾窗 60 mm · 2",
+          "size": 60,
+          "pitch": 50,
+          "slotHole": {
+            "width": 4.72,
+            "length": 4.72,
+            "gauge": 4.44
+          },
+          "group": "rear",
+          "note": "清单列有 NF-A6x25 PWM，孔位及双位数量依长圆窗推定，未验证同型号库模。",
+          "maxThickness": 26,
+          "flow": "exhaust"
+        }
+      ],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "crt",
+        "screen",
+        "hood",
+        "handrails",
+        "cover-inner",
+        "strut-base",
+        "strut-tip",
+        "display-tail"
+      ],
+      "frame": [
+        "skid-right",
+        "skid-left",
+        "apron",
+        "red-plate",
+        "inlet",
+        "key-bed",
+        "key-switch",
+        "keys",
+        "key-wheel",
+        "controls",
+        "ak-key",
+        "toggles",
+        "console-pcb",
+        "toggle-wire",
+        "front-badge",
+        "latch",
+        "crt",
+        "screen",
+        "hood",
+        "handrails",
+        "cover-inner",
+        "pivot",
+        "strut-base",
+        "strut-tip",
+        "display-tail",
+        "display-feed",
+        "left-shell",
+        "left-tile",
+        "radial",
+        "left-locks",
+        "left-fin",
+        "right-shell",
+        "right-tile",
+        "fan-bezel",
+        "right-locks",
+        "right-fin",
+        "cage",
+        "grille",
+        "rear-shell",
+        "rear-vent",
+        "rear-bay",
+        "rear-bridge",
+        "rear-support",
+        "duct",
+        "collar",
+        "left-loop",
+        "thermals",
+        "signal",
+        "cover",
+        "top-label",
+        "showbase",
+        "dimms",
+        "antenna",
+        "ceiling",
+        "ac-plug",
+        "ac-lead"
+      ],
+      "sideBracket": [
+        "left-shell",
+        "left-tile",
+        "radial",
+        "left-locks",
+        "left-fin",
+        "cage",
+        "grille"
+      ],
+      "rearBracket": [
+        "rear-vent"
+      ],
+      "top": [
+        "pivot",
+        "display-feed",
+        "cover",
+        "top-label",
+        "showbase",
+        "dimms",
+        "antenna"
+      ],
+      "front": [
+        "controls",
+        "ak-key",
+        "toggles",
+        "console-pcb",
+        "toggle-wire",
+        "front-badge",
+        "latch",
+        "crt",
+        "screen",
+        "hood",
+        "handrails",
+        "cover-inner",
+        "display-tail"
+      ],
+      "bottom": [
+        "plinth",
+        "skid-right",
+        "skid-left",
+        "apron",
+        "red-plate",
+        "inlet",
+        "key-bed",
+        "key-switch",
+        "keys",
+        "key-wheel"
+      ],
+      "power": [
+        "inlet",
+        "psu-rack",
+        "ceiling",
+        "ac-plug",
+        "ac-lead"
+      ],
+      "back": [
+        "right-shell",
+        "right-tile",
+        "fan-bezel",
+        "right-locks",
+        "right-fin",
+        "rear-shell",
+        "rear-vent",
+        "rear-bay",
+        "rear-bridge",
+        "rear-support",
+        "duct",
+        "collar",
+        "left-loop",
+        "thermals",
+        "signal"
+      ],
+      "looseCable": [
+        "toggle-wire",
+        "ac-plug",
+        "ac-lead"
+      ],
+      "accessories": []
+    },
+    "notes": [
+      "机箱外廓 575 × 480 × 455 mm，按照片拟合，约 ±15 mm。展机鼠标独立。顶部内存与 SSD 为展示样品，内仓使用各自硬件。",
+      "展机清单为 Z790-I、i7-12700KF、ASUS Dual RTX 4070、V SFX Gold 850 和 EK 泵冷头。示例采用 B850I、SF1000 与 X47 验算几何，与展台配置不同。",
+      "右侧双孔只对照原展卡，未得到同版显卡库模。裸箱可见开孔，未将机内泵、冷排与板卡作为固定件。",
+      "B850I 与 SF1000 示例按自由线长验算。CPU 电源最长芯线连同两端接头约 492 mm，随附的 400 mm 线不足。侧扇含延长线 500 mm 仅接近所需约 499 mm，装机需预留绕线和插拔余量。",
+      "合页、背线托、板托、交流延长及转接仓按有限角度推定，模组线序不可作为通电指南。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "terminal",
+      "options": [
+        {
+          "id": "terminal",
+          "label": "终端 · 屏幕闭合",
+          "url": "https://builds.gg/akmod/sentinel-cypher-37447",
+          "rotation": [
+            -90,
+            0,
+            -90
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "terminal",
+            "routing": {
+              "windows": {
+                "EPS · EPS": "atx-gate"
+              }
+            },
+            "chassis": "xikii-ff03",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "cpu",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
+            "psu": "corsair-sf1000",
+            "psuMount": "upper-sfx",
+            "cooler": "axp90-x47-full",
+            "omitCard": true,
+            "fan": "noctua-nf-a20-pwm",
+            "fanSlot": "left-200",
+            "fans": [
+              {
+                "id": "noctua-nf-a20-pwm",
+                "slot": "left-200",
+                "quarter": 0,
+                "bare": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "service",
+          "label": "维护 · 掀起显示器",
+          "note": "同一台展机的开启近似姿态，绕实物横轴约 92°。",
+          "url": "https://www.yankodesign.com/2024/07/26/this-fallout-inspired-pc-case-mod-looks-rugged-conceals-high-end-computing-power-inside/",
+          "rotation": [
+            -90,
+            0,
+            -90
+          ],
+          "hide": [],
+          "moves": [
+            {
+              "ids": [
+                "crt",
+                "screen",
+                "hood",
+                "handrails",
+                "cover-inner",
+                "display-tail"
+              ],
+              "translation": [
+                195.11643975,
+                77.57824436,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                92
+              ]
+            },
+            {
+              "ids": [
+                "strut-base"
+              ],
+              "translation": [
+                31.51221975,
+                5.96055919,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -18.45610526
+              ]
+            },
+            {
+              "ids": [
+                "strut-tip"
+              ],
+              "translation": [
+                64.50021303,
+                80.44661418,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -18.45610526
+              ]
+            }
+          ],
+          "example": {
+            "caseProfile": "service",
+            "routing": {
+              "windows": {
+                "EPS · EPS": "atx-gate"
+              }
+            },
+            "chassis": "xikii-ff03",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "cpu",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "dimmSlot": "DIMMB1",
+            "drive": "s990-2tb-bare",
+            "psu": "corsair-sf1000",
+            "psuMount": "upper-sfx",
+            "cooler": "axp90-x47-full",
+            "omitCard": true,
+            "fan": "noctua-nf-a20-pwm",
+            "fanSlot": "left-200",
+            "fans": [
+              {
+                "id": "noctua-nf-a20-pwm",
+                "slot": "left-200",
+                "quarter": 0,
+                "bare": false
+              }
+            ]
+          },
+          "spec": {
+            "modelLimits": {
+              "gpu": {
+                "ids": [
+                  "asus-dual-rtx-4070-o12g-white"
+                ],
+                "label": "ASUS Dual GeForce RTX 4070 White OC · DUAL-RTX4070-O12G-WHITE"
+              }
+            },
+            "frontIO": [
+              {
+                "at": [
+                  -124,
+                  107,
+                  45.5
+                ],
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "source": "https://builds.gg/akmod/sentinel-cypher-37447",
+                "fixed": [
+                  [
+                    -142,
+                    105,
+                    73.4
+                  ],
+                  [
+                    -142,
+                    105,
+                    63.5
+                  ],
+                  [
+                    -139,
+                    106,
+                    57.5
+                  ],
+                  [
+                    -129,
+                    107,
+                    51.5
+                  ],
+                  [
+                    -124,
+                    107,
+                    45.5
+                  ]
+                ],
+                "hide": [
+                  "toggle-wire"
+                ],
+                "radius": 1.2,
+                "type": "panel",
+                "pins": 2
+              }
+            ],
+            "routing": {
+              "version": 1,
+              "separateWires": true,
+              "zones": [
+                {
+                  "id": "sfx-lip",
+                  "owner": "ceiling",
+                  "label": "模组端沿口",
+                  "role": "slack",
+                  "guideOnly": true,
+                  "at": [
+                    66,
+                    3,
+                    20.5
+                  ],
+                  "size": [
+                    47,
+                    111,
+                    23
+                  ]
+                },
+                {
+                  "id": "upper-rail",
+                  "owner": "bridge",
+                  "label": "托盘顶部余线区",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    28,
+                    11,
+                    -50.5
+                  ],
+                  "size": [
+                    20,
+                    96,
+                    63
+                  ]
+                },
+                {
+                  "id": "rear-corridor",
+                  "owner": "bridge",
+                  "label": "主板后仓纵向通路",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -49,
+                    41,
+                    -129.5
+                  ],
+                  "size": [
+                    138,
+                    63,
+                    29
+                  ]
+                },
+                {
+                  "id": "eps-edge",
+                  "owner": "spine",
+                  "label": "板顶外侧回弯",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -106,
+                    90,
+                    -79.5
+                  ],
+                  "size": [
+                    66,
+                    24,
+                    58
+                  ]
+                },
+                {
+                  "id": "gpu-channel",
+                  "owner": "gpu-ledge",
+                  "label": "显卡上侧避风扇区",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -11,
+                    -84,
+                    24.5
+                  ],
+                  "size": [
+                    102,
+                    17,
+                    24
+                  ]
+                },
+                {
+                  "id": "panel-chase",
+                  "owner": "console-pcb",
+                  "label": "控制板后缘",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -122,
+                    101,
+                    37.5
+                  ],
+                  "size": [
+                    48,
+                    29,
+                    41
+                  ]
+                },
+                {
+                  "id": "fan-corner",
+                  "owner": "radial",
+                  "label": "200 mm 扇框内角",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -10,
+                    107,
+                    -14.5
+                  ],
+                  "size": [
+                    98,
+                    13,
+                    70
+                  ]
+                },
+                {
+                  "id": "ac-floor",
+                  "owner": "inlet",
+                  "label": "电源尾线与底部槽口",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -195,
+                    -60,
+                    -205.5
+                  ],
+                  "size": [
+                    22,
+                    28,
+                    55
+                  ]
+                },
+                {
+                  "id": "ac-rise",
+                  "owner": "bridge",
+                  "label": "后槽靠电源侧的线道",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -66,
+                    -17,
+                    -157.5
+                  ],
+                  "size": [
+                    192,
+                    93,
+                    28
+                  ]
+                },
+                {
+                  "id": "ac-tip",
+                  "owner": "psu-rack",
+                  "label": "交流弯头预留",
+                  "role": "slack",
+                  "guideOnly": true,
+                  "at": [
+                    66,
+                    0,
+                    -126.5
+                  ],
+                  "size": [
+                    58,
+                    117,
+                    50
+                  ]
+                },
+                {
+                  "id": "cpu-edge",
+                  "owner": "spine",
+                  "label": "冷头外围与板顶",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -66,
+                    48,
+                    -35.5
+                  ],
+                  "size": [
+                    110,
+                    21,
+                    48
+                  ]
+                },
+                {
+                  "id": "atx-gate",
+                  "owner": "spine",
+                  "label": "承板上方 73 × 17.5 mm 通孔",
+                  "role": "window",
+                  "at": [
+                    28.7,
+                    11,
+                    -110.76
+                  ],
+                  "size": [
+                    19,
+                    77,
+                    14
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      28.7,
+                      11,
+                      -110.76
+                    ],
+                    "size": [
+                      17.1,
+                      57,
+                      2.32
+                    ]
+                  }
+                },
+                {
+                  "id": "eps-gate",
+                  "owner": "spine",
+                  "label": "板顶外侧回绕开口",
+                  "role": "window",
+                  "at": [
+                    -126,
+                    110.5,
+                    -110.76
+                  ],
+                  "size": [
+                    43,
+                    14,
+                    20
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -126,
+                      110.5,
+                      -110.76
+                    ],
+                    "size": [
+                      41,
+                      12,
+                      2.32
+                    ]
+                  },
+                  "open": true
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "atx-path",
+                  "label": "24 针 · 横梁下缘",
+                  "family": "atx",
+                  "via": [
+                    "sfx-lip",
+                    "upper-rail"
+                  ],
+                  "steps": [
+                    "沿 SFX 模组面向下转弯，在内存上方留插拔位置。",
+                    "明线到 24 针，避免穿过泵和显示器铰链。遮挡段按净空推断。"
+                  ],
+                  "evidence": [
+                    "atx-end"
+                  ]
+                },
+                {
+                  "id": "eps-path",
+                  "label": "8 针 · 板背回绕",
+                  "family": "eps",
+                  "via": [
+                    "sfx-lip",
+                    "atx-gate",
+                    "rear-corridor",
+                    "eps-gate",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "先过承板上口，在板背独立下行，靠近 CPU 电源插座对应的外侧开口再回板顶。",
+                    "按使用的主板检验 CPU 插头方向。不得越过侧风扇叶轮。背段为推定。"
+                  ],
+                  "evidence": [
+                    "eps-end"
+                  ]
+                },
+                {
+                  "id": "pwm-path",
+                  "label": "风扇调速 · 走框边",
+                  "family": "pwm",
+                  "via": [
+                    "fan-corner",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "转动可选扇框使线根靠近目标插座。沿扇框内缘引出，绕开 200 mm 进风面。",
+                    "CPU 风扇接到 CPU_FAN。侧扇以可用的机箱风扇针座为准，照片缺完整走向。"
+                  ],
+                  "evidence": [
+                    "fans",
+                    "cpu-fan"
+                  ]
+                },
+                {
+                  "id": "panel-path",
+                  "label": "AK 电源键 · 两针信号",
+                  "family": "panel",
+                  "via": [
+                    "panel-chase",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "从开关背面引出，沿底部转接仓和主板外沿到面板排针。",
+                    "依据实际板上针位定位，保持显示器左侧撑杆完整行程。线长和转折点推定。"
+                  ],
+                  "evidence": [
+                    "psw"
+                  ]
+                },
+                {
+                  "id": "gpu-path",
+                  "label": "右侧显卡 · PCIe 供电",
+                  "family": "gpu",
+                  "via": [
+                    "sfx-lip",
+                    "gpu-channel"
+                  ],
+                  "steps": [
+                    "按照显卡电源口从铭牌梁右端下行，留出风扇开口。",
+                    "使用机内显卡专用供电线，具体模组端及位置为推定。"
+                  ],
+                  "evidence": [
+                    "v850"
+                  ]
+                },
+                {
+                  "id": "ac-path",
+                  "label": "C14 到内部 SFX",
+                  "family": "ac",
+                  "via": [
+                    "ac-floor",
+                    "ac-rise",
+                    "ac-tip"
+                  ],
+                  "steps": [
+                    "机尾进线口位于底座，延长线沿后仓上行，绕开后扇。",
+                    "锁好托架前接入弯头，盖合后再连接外部电源。机内行程为推定。"
+                  ],
+                  "evidence": [
+                    "mains"
+                  ]
+                },
+                {
+                  "id": "argb-path",
+                  "label": "EK 泵 · 三针同步",
+                  "family": "argb",
+                  "via": [
+                    "cpu-edge"
+                  ],
+                  "steps": [
+                    "若采用原展机 EK 泵冷头，沿泵外缘回主板对应三针 D-RGB 口。",
+                    "壳体没有已证实的独立同步口。隐藏线路按冷头说明推断。"
+                  ],
+                  "evidence": [
+                    "pump-argb"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "atx-end",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "atx",
+                  "visible": "partial",
+                  "note": "第 2-15 页上图为 24 针束插入方向。掀盖照可见 DIMM 侧上方短束，转入上方电源后的路径推定。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 45
+                },
+                {
+                  "id": "eps-end",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "第 2-15 页下图为 CPU 8 针插头，结合第 21 页板顶插座。主板背后走向是推定。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 45
+                },
+                {
+                  "id": "fans",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "pwm",
+                  "visible": "partial",
+                  "note": "第 2-5 页示意风扇线至 CPU_FAN、CHA_FAN，泵线至 AIO_PUMP。机箱 200 mm 扇从外沿回接的方法推定。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 35
+                },
+                {
+                  "id": "cpu-fan",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "pwm",
+                  "visible": "partial",
+                  "note": "第 2-3 页处理器散热器引线向板端的方向，未覆盖机箱的外圈。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 33
+                },
+                {
+                  "id": "psw",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "panel",
+                  "visible": "partial",
+                  "note": "第 2-17 页下图示 PWR_BTN 两针方向。控制板与开关连线从机箱左侧绕行，依据结构推定。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 47
+                },
+                {
+                  "id": "v850",
+                  "url": "https://coolermaster.egnyte.com/dl/P356gRQZFE",
+                  "build": "V SFX Gold",
+                  "author": "Cooler Master",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "V SFX Gold 手册第 1 页列出显卡供电与 PCIe 接头，展机显卡为单 8 针。板后及模组端走向未见。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 1
+                },
+                {
+                  "id": "mains",
+                  "url": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-I_GAMING_WIFI/E21241_ROG_STRIX_Z790-I_GAMING_WIFI_UM_V2_WEB.pdf",
+                  "build": "ROG STRIX Z790-I GAMING WIFI · E21241",
+                  "author": "ASUS",
+                  "scope": "exact",
+                  "family": "ac",
+                  "visible": "partial",
+                  "note": "第 2-27 页要求装回机壳后连接机背电源入口，展台机尾图可见 C14。下仓至 SFX 的内部延长推定。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 57
+                },
+                {
+                  "id": "pump-argb",
+                  "url": "https://www.ekwb.com/shop/EK-IM/EK-IM-3831109897539.pdf",
+                  "build": "EK-Quantum Velocity² DDC 4.2 PWM D-RGB · 1700",
+                  "author": "EKWB",
+                  "scope": "exact",
+                  "family": "argb",
+                  "visible": "partial",
+                  "note": "D-RGB 三针至主板 5 V 排针的连接示例。只对应原展机 EK 冷头，未观察到外壳同步灯。",
+                  "layout": "屏后竖直 Mini-ITX · 展机原配端点",
+                  "kind": "manual",
+                  "page": 11
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "plinth",
+                "label": "双层底盘与线槽",
+                "min": [
+                  -234,
+                  -168,
+                  -270.5
+                ],
+                "max": [
+                  -224,
+                  158,
+                  277.5
+                ]
+              },
+              {
+                "owner": "controls",
+                "label": "操作台 · 铝壳与开孔",
+                "min": [
+                  -169,
+                  -167,
+                  58.5
+                ],
+                "max": [
+                  -115,
+                  157,
+                  92.5
+                ]
+              },
+              {
+                "owner": "left-shell",
+                "label": "左侧 · 折线护壳与锁边",
+                "min": [
+                  -150,
+                  153,
+                  -181.5
+                ],
+                "max": [
+                  110,
+                  157,
+                  54.5
+                ]
+              },
+              {
+                "owner": "right-shell",
+                "label": "右侧 · 折线护壳与锁边",
+                "min": [
+                  -150,
+                  -167,
+                  -181.5
+                ],
+                "max": [
+                  110,
+                  -163,
+                  54.5
+                ]
+              },
+              {
+                "owner": "rear-vent",
+                "label": "橘色百叶窗与双小扇座",
+                "min": [
+                  5,
+                  -102,
+                  -211.5
+                ],
+                "max": [
+                  73,
+                  45,
+                  -197.1
+                ]
+              },
+              {
+                "owner": "cover",
+                "label": "弧肩 · 机顶与锁片",
+                "min": [
+                  128,
+                  -161,
+                  -92.5
+                ],
+                "max": [
+                  133,
+                  151,
+                  52.5
+                ]
+              },
+              {
+                "owner": "skeleton",
+                "label": "主承架 · 四立柱与折边",
+                "min": [
+                  -171,
+                  -161,
+                  -205.66
+                ],
+                "max": [
+                  53.4,
+                  -151,
+                  -192.9
+                ]
+              },
+              {
+                "owner": "skeleton",
+                "label": "主承架 · 四立柱与折边",
+                "min": [
+                  -171,
+                  -161,
+                  40.34
+                ],
+                "max": [
+                  117,
+                  -151,
+                  53.1
+                ]
+              },
+              {
+                "owner": "skeleton",
+                "label": "主承架 · 四立柱与折边",
+                "min": [
+                  -171,
+                  133,
+                  -204.06
+                ],
+                "max": [
+                  53.4,
+                  143,
+                  -194.5
+                ]
+              },
+              {
+                "owner": "skeleton",
+                "label": "主承架 · 四立柱与折边",
+                "min": [
+                  -171,
+                  141,
+                  40.34
+                ],
+                "max": [
+                  117,
+                  151,
+                  53.1
+                ]
+              },
+              {
+                "owner": "skeleton",
+                "label": "主承架 · 四立柱与折边",
+                "min": [
+                  -163,
+                  -145.5,
+                  -179.5
+                ],
+                "max": [
+                  -151,
+                  135.5,
+                  -171.5
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  -174,
+                  -107.5,
+                  -111.92
+                ],
+                "max": [
+                  -138,
+                  103.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  -138,
+                  -89,
+                  -111.92
+                ],
+                "max": [
+                  -116.5,
+                  103.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  -116.5,
+                  -89,
+                  -111.92
+                ],
+                "max": [
+                  -27.5,
+                  -50.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  -116.5,
+                  58.5,
+                  -111.92
+                ],
+                "max": [
+                  -27.5,
+                  103.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  -27.5,
+                  -89,
+                  -111.92
+                ],
+                "max": [
+                  19.95,
+                  103.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  19.95,
+                  -107.5,
+                  -111.92
+                ],
+                "max": [
+                  38.8,
+                  -25.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  19.95,
+                  47.5,
+                  -111.92
+                ],
+                "max": [
+                  38.8,
+                  103.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "Mini-ITX · 承板与背线口",
+                "min": [
+                  37.45,
+                  -25.5,
+                  -111.92
+                ],
+                "max": [
+                  38.8,
+                  47.5,
+                  -109.6
+                ]
+              },
+              {
+                "owner": "io-tray",
+                "label": "下仓 · I/O 窗与转接层",
+                "min": [
+                  -167,
+                  -154,
+                  -113.35
+                ],
+                "max": [
+                  -162.12,
+                  86,
+                  -107.12
+                ]
+              },
+              {
+                "owner": "io-tray",
+                "label": "下仓 · I/O 窗与转接层",
+                "min": [
+                  -167,
+                  -91,
+                  -56.3
+                ],
+                "max": [
+                  -162.12,
+                  86,
+                  41.15
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -170.5,
+                  -111.4,
+                  -151.4
+                ],
+                "max": [
+                  42.5,
+                  -108.6,
+                  -137.4
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -158.12,
+                  -112.15,
+                  -135.3
+                ],
+                "max": [
+                  -151.88,
+                  -107.85,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -83.12,
+                  -112.15,
+                  -135.3
+                ],
+                "max": [
+                  -76.88,
+                  -107.85,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -8.12,
+                  -112.15,
+                  -135.3
+                ],
+                "max": [
+                  -1.88,
+                  -107.85,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  30.88,
+                  -112.15,
+                  -135.3
+                ],
+                "max": [
+                  37.12,
+                  -107.85,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -170.5,
+                  92.6,
+                  -151.4
+                ],
+                "max": [
+                  42.5,
+                  95.4,
+                  -137.4
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -158.12,
+                  91.85,
+                  -135.3
+                ],
+                "max": [
+                  -151.88,
+                  96.15,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -83.12,
+                  91.85,
+                  -135.3
+                ],
+                "max": [
+                  -76.88,
+                  96.15,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  -8.12,
+                  91.85,
+                  -135.3
+                ],
+                "max": [
+                  -1.88,
+                  96.15,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "bridge",
+                "label": "机内过梁与理线背架",
+                "min": [
+                  30.88,
+                  91.85,
+                  -135.3
+                ],
+                "max": [
+                  37.12,
+                  96.15,
+                  -114.3
+                ]
+              },
+              {
+                "owner": "psu-rack",
+                "label": "上置 SFX · 安装托与交流窗",
+                "min": [
+                  36.75,
+                  -69,
+                  -99.35
+                ],
+                "max": [
+                  110.75,
+                  71,
+                  -96.55
+                ]
+              },
+              {
+                "owner": "psu-rack",
+                "label": "上置 SFX · 安装托与交流窗",
+                "min": [
+                  39.13,
+                  -67,
+                  -99.5
+                ],
+                "max": [
+                  41.93,
+                  69,
+                  7.52
+                ]
+              },
+              {
+                "owner": "psu-rack",
+                "label": "上置 SFX · 安装托与交流窗",
+                "min": [
+                  40,
+                  -65.4,
+                  -99.5
+                ],
+                "max": [
+                  107,
+                  -62,
+                  5.5
+                ]
+              },
+              {
+                "owner": "psu-rack",
+                "label": "上置 SFX · 安装托与交流窗",
+                "min": [
+                  40,
+                  64,
+                  -99.5
+                ],
+                "max": [
+                  107,
+                  67.4,
+                  5.5
+                ]
+              },
+              {
+                "owner": "ceiling",
+                "label": "屏后 · KLEVV 横梁与模组收线口",
+                "min": [
+                  47,
+                  -76.6,
+                  -3
+                ],
+                "max": [
+                  103,
+                  -73.4,
+                  40
+                ]
+              },
+              {
+                "owner": "ceiling",
+                "label": "屏后 · KLEVV 横梁与模组收线口",
+                "min": [
+                  47,
+                  79.4,
+                  -3
+                ],
+                "max": [
+                  103,
+                  82.6,
+                  40
+                ]
+              },
+              {
+                "owner": "ceiling",
+                "label": "屏后 · KLEVV 横梁与模组收线口",
+                "min": [
+                  46,
+                  -79,
+                  38.5
+                ],
+                "max": [
+                  104,
+                  85,
+                  44.5
+                ]
+              },
+              {
+                "owner": "cover-inner",
+                "label": "显示器背罩与铰链动片",
+                "min": [
+                  -127,
+                  -59.7,
+                  -15
+                ],
+                "max": [
+                  -15,
+                  51.6,
+                  61.5
+                ]
+              },
+              {
+                "owner": "cover-inner",
+                "label": "显示器背罩与铰链动片",
+                "min": [
+                  -105,
+                  -129,
+                  52.5
+                ],
+                "max": [
+                  100,
+                  124,
+                  62.5
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "抬起屏罩",
+                "steps": [
+                  "断开供电并托住把手，抬起显示器至撑杆支撑位置。确认线束沿轴侧留有活动长度。",
+                  "取下机顶模块座与侧架，先检查固定柱和底部插头余量。完整拆装顺序按掀盖实拍推定。"
+                ],
+                "url": "https://www.yankodesign.com/2024/07/26/this-fallout-inspired-pc-case-mod-looks-rugged-conceals-high-end-computing-power-inside/"
+              },
+              {
+                "label": "装入板卡与电源",
+                "steps": [
+                  "将主板入口向下，对准四柱。先从背侧穿 CPU 供电线，再沿板顶折回实际插座。",
+                  "沿上方 SFX 托架装入电源。接好 24 针和交流延长。显卡接入 ×16，复核风扇中心与右侧双孔。"
+                ],
+                "url": "https://builds.gg/akmod/sentinel-cypher-37447"
+              },
+              {
+                "label": "试合与复核",
+                "steps": [
+                  "在侧架夹紧前核对 200 mm 进风扇出线角，检查供电束不越过进风栏。",
+                  "检查轴侧余线、冷头、内存和显卡插头，再缓慢合上前盖。展示实机背面的液冷回路缺少完整照片，不能据此直接改装。"
+                ],
+                "url": "https://www.hardware.com.br/noticias/pc-gamer-sentinel-cypher/"
+              }
+            ],
+            "version": 1,
+            "layout": "direct",
+            "revision": "Sentinel Cypher · 掀盖",
+            "sideInnerZ": {
+              "positive": 66.75,
+              "negative": -270.5
+            },
+            "size": [
+              480,
+              455,
+              575
+            ],
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 170,
+            "maxH": 170,
+            "maxAir": 105,
+            "maxGpu": 267.01,
+            "gpuH": 133.94,
+            "gpuD": 51.13,
+            "gpuSupport": [
+              "ASUS Dual GeForce RTX 4070 White OC"
+            ],
+            "psuLengthBasis": "reference",
+            "maxPsu": 100,
+            "power": [
+              "SFX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [
+              200,
+              60
+            ],
+            "fanPos": "左侧 200 mm，机尾 60 mm。照片只确认扇型，后置数量和风向按开口估算。",
+            "desc": "AK Mod × KLEVV 2024 展机复原。显示器掀起维护，板部朝前。三视图标定，尺寸及隐藏安装面为估计值。",
+            "manual": "https://builds.gg/akmod/sentinel-cypher-37447",
+            "mounts": {
+              "board": {
+                "at": [
+                  -156,
+                  69,
+                  -102
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -122.98,
+                    62.65,
+                    -103.6
+                  ],
+                  [
+                    9.1,
+                    62.65,
+                    -103.6
+                  ],
+                  [
+                    -145.84,
+                    -94.83,
+                    -103.6
+                  ],
+                  [
+                    9.1,
+                    -94.83,
+                    -103.6
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -167,
+                    -89.5,
+                    -107.12
+                  ],
+                  "max": [
+                    -162.12,
+                    79.1,
+                    -56.3
+                  ]
+                },
+                "owner": "spine",
+                "trayZ": -109.6,
+                "trayWindows": [
+                  {
+                    "id": "upper-pass",
+                    "min": [
+                      19.95,
+                      -25.5
+                    ],
+                    "max": [
+                      37.45,
+                      47.5
+                    ]
+                  },
+                  {
+                    "id": "back-pass",
+                    "min": [
+                      -116.5,
+                      -50.5
+                    ],
+                    "max": [
+                      -27.5,
+                      58.5
+                    ]
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -159,
+                  -91.6,
+                  -92
+                ],
+                "slots": 3,
+                "owner": "gpu-ledge"
+              },
+              "psu": {
+                "at": [
+                  73.75,
+                  1,
+                  -96.5
+                ],
+                "into": [
+                  0,
+                  0,
+                  1
+                ],
+                "owner": "psu-rack",
+                "across": [
+                  0,
+                  1,
+                  0
+                ],
+                "inspect": [
+                  "psu-rack",
+                  "ceiling",
+                  "spine",
+                  "bridge"
+                ],
+                "positions": [
+                  {
+                    "id": "upper-sfx",
+                    "label": "上置 SFX · 铭牌梁后方",
+                    "note": "展台清单标 V SFX Gold 850，背部安装方向按图推定。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "factors": [
+                      "SFX"
+                    ],
+                    "depth": [
+                      100,
+                      100
+                    ],
+                    "url": "https://www.yankodesign.com/2024/07/26/this-fallout-inspired-pc-case-mod-looks-rugged-conceals-high-end-computing-power-inside/"
+                  }
+                ],
+                "ac": {
+                  "at": [
+                    -212,
+                    -64.6,
+                    -238.3
+                  ],
+                  "axis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "radius": 2.46,
+                  "plug": "ac-plug",
+                  "plugAt": [
+                    65,
+                    33,
+                    -124.5
+                  ],
+                  "plugAxis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "exit": [
+                    65,
+                    60.1,
+                    -147.3
+                  ],
+                  "exitAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              },
+              "fans": [
+                {
+                  "at": [
+                    -49,
+                    150,
+                    -76.5
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "radial",
+                  "id": "left-200",
+                  "label": "左侧 200 mm · 内侧",
+                  "size": 200,
+                  "pitch": 154,
+                  "slotHole": {
+                    "width": 4.9,
+                    "length": 4.9,
+                    "gauge": 4.68
+                  },
+                  "group": "side",
+                  "note": "以 NF-A20 PWM 1.0.0 带垫 32 mm 复核，另两组孔型未注册。",
+                  "maxThickness": 32,
+                  "flow": "intake"
+                },
+                {
+                  "at": [
+                    39,
+                    -59,
+                    -197.1
+                  ],
+                  "into": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "owner": "rear-vent",
+                  "id": "rear-60-1",
+                  "label": "尾窗 60 mm · 1",
+                  "size": 60,
+                  "pitch": 50,
+                  "slotHole": {
+                    "width": 4.72,
+                    "length": 4.72,
+                    "gauge": 4.44
+                  },
+                  "group": "rear",
+                  "note": "清单列有 NF-A6x25 PWM，孔位及双位数量依长圆窗推定，未验证同型号库模。",
+                  "maxThickness": 26,
+                  "flow": "exhaust"
+                },
+                {
+                  "at": [
+                    39,
+                    3,
+                    -197.1
+                  ],
+                  "into": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "owner": "rear-vent",
+                  "id": "rear-60-2",
+                  "label": "尾窗 60 mm · 2",
+                  "size": 60,
+                  "pitch": 50,
+                  "slotHole": {
+                    "width": 4.72,
+                    "length": 4.72,
+                    "gauge": 4.44
+                  },
+                  "group": "rear",
+                  "note": "清单列有 NF-A6x25 PWM，孔位及双位数量依长圆窗推定，未验证同型号库模。",
+                  "maxThickness": 26,
+                  "flow": "exhaust"
+                }
+              ],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "crt",
+                "screen",
+                "hood",
+                "handrails",
+                "cover-inner",
+                "strut-base",
+                "strut-tip",
+                "display-tail"
+              ],
+              "frame": [
+                "skid-right",
+                "skid-left",
+                "apron",
+                "red-plate",
+                "inlet",
+                "key-bed",
+                "key-switch",
+                "keys",
+                "key-wheel",
+                "controls",
+                "ak-key",
+                "toggles",
+                "console-pcb",
+                "toggle-wire",
+                "front-badge",
+                "latch",
+                "crt",
+                "screen",
+                "hood",
+                "handrails",
+                "cover-inner",
+                "pivot",
+                "strut-base",
+                "strut-tip",
+                "display-tail",
+                "display-feed",
+                "left-shell",
+                "left-tile",
+                "radial",
+                "left-locks",
+                "left-fin",
+                "right-shell",
+                "right-tile",
+                "fan-bezel",
+                "right-locks",
+                "right-fin",
+                "cage",
+                "grille",
+                "rear-shell",
+                "rear-vent",
+                "rear-bay",
+                "rear-bridge",
+                "rear-support",
+                "duct",
+                "collar",
+                "left-loop",
+                "thermals",
+                "signal",
+                "cover",
+                "top-label",
+                "showbase",
+                "dimms",
+                "antenna",
+                "ceiling",
+                "ac-plug",
+                "ac-lead"
+              ],
+              "sideBracket": [
+                "left-shell",
+                "left-tile",
+                "radial",
+                "left-locks",
+                "left-fin",
+                "cage",
+                "grille"
+              ],
+              "rearBracket": [
+                "rear-vent"
+              ],
+              "top": [
+                "pivot",
+                "display-feed",
+                "cover",
+                "top-label",
+                "showbase",
+                "dimms",
+                "antenna"
+              ],
+              "front": [
+                "controls",
+                "ak-key",
+                "toggles",
+                "console-pcb",
+                "toggle-wire",
+                "front-badge",
+                "latch",
+                "crt",
+                "screen",
+                "hood",
+                "handrails",
+                "cover-inner",
+                "display-tail"
+              ],
+              "bottom": [
+                "plinth",
+                "skid-right",
+                "skid-left",
+                "apron",
+                "red-plate",
+                "inlet",
+                "key-bed",
+                "key-switch",
+                "keys",
+                "key-wheel"
+              ],
+              "power": [
+                "inlet",
+                "psu-rack",
+                "ceiling",
+                "ac-plug",
+                "ac-lead"
+              ],
+              "back": [
+                "right-shell",
+                "right-tile",
+                "fan-bezel",
+                "right-locks",
+                "right-fin",
+                "rear-shell",
+                "rear-vent",
+                "rear-bay",
+                "rear-bridge",
+                "rear-support",
+                "duct",
+                "collar",
+                "left-loop",
+                "thermals",
+                "signal"
+              ],
+              "looseCable": [
+                "toggle-wire",
+                "ac-plug",
+                "ac-lead"
+              ],
+              "accessories": []
+            },
+            "notes": [
+              "机箱外廓 575 × 480 × 455 mm，按照片拟合，约 ±15 mm。展机鼠标独立。顶部内存与 SSD 为展示样品，内仓使用各自硬件。",
+              "展机清单为 Z790-I、i7-12700KF、ASUS Dual RTX 4070、V SFX Gold 850 和 EK 泵冷头。示例采用 B850I、SF1000 与 X47 验算几何，与展台配置不同。",
+              "右侧双孔只对照原展卡，未得到同版显卡库模。裸箱可见开孔，未将机内泵、冷排与板卡作为固定件。",
+              "B850I 与 SF1000 示例按自由线长验算。CPU 电源最长芯线连同两端接头约 492 mm，随附的 400 mm 线不足。侧扇含延长线 500 mm 仅接近所需约 499 mm，装机需预留绕线和插拔余量。",
+              "合页、背线托、板托、交流延长及转接仓按有限角度推定，模组线序不可作为通电指南。"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "example": {
+    "routing": {
+      "windows": {
+        "EPS · EPS": "atx-gate"
+      }
+    },
+    "chassis": "xikii-ff03",
+    "caseProfile": "terminal",
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "cpu",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "dimmSlot": "DIMMB1",
+    "drive": "s990-2tb-bare",
+    "psu": "corsair-sf1000",
+    "psuMount": "upper-sfx",
+    "cooler": "axp90-x47-full",
+    "omitCard": true,
+    "fan": "noctua-nf-a20-pwm",
+    "fanSlot": "left-200",
+    "fans": [
+      {
+        "id": "noctua-nf-a20-pwm",
+        "slot": "left-200",
+        "quarter": 0,
+        "bare": false
+      }
+    ]
+  }
+}

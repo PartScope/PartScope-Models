@@ -1,0 +1,7925 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "tray"
+      },
+      {
+        "id": "side-a"
+      },
+      {
+        "id": "side-b"
+      },
+      {
+        "id": "ac-panel"
+      },
+      {
+        "id": "dc-panel"
+      },
+      {
+        "id": "panel-screws"
+      },
+      {
+        "id": "fan-plate"
+      },
+      {
+        "id": "fan-screws"
+      },
+      {
+        "id": "fan-guard"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "brace"
+      },
+      {
+        "id": "impeller"
+      },
+      {
+        "id": "rotor-ring"
+      },
+      {
+        "id": "bearing"
+      },
+      {
+        "id": "stator"
+      },
+      {
+        "id": "fan-pcb"
+      },
+      {
+        "id": "aura-led"
+      },
+      {
+        "id": "fan-label"
+      },
+      {
+        "id": "fan-lead"
+      },
+      {
+        "id": "c14"
+      },
+      {
+        "id": "ac-switch"
+      },
+      {
+        "id": "ac-window"
+      },
+      {
+        "id": "mod-board"
+      },
+      {
+        "id": "mod-joints"
+      },
+      {
+        "id": "gpu-16"
+      },
+      {
+        "id": "mb-18"
+      },
+      {
+        "id": "mb-10"
+      },
+      {
+        "id": "sata-1"
+      },
+      {
+        "id": "cpu-1"
+      },
+      {
+        "id": "cpu-2"
+      },
+      {
+        "id": "cpu-3"
+      },
+      {
+        "id": "sata-2"
+      },
+      {
+        "id": "sata-3"
+      },
+      {
+        "id": "aura-sync"
+      },
+      {
+        "id": "rating"
+      },
+      {
+        "id": "main-pcb"
+      },
+      {
+        "id": "standoffs"
+      },
+      {
+        "id": "board-screws"
+      },
+      {
+        "id": "pin-wells"
+      },
+      {
+        "id": "main-copper"
+      },
+      {
+        "id": "passives"
+      },
+      {
+        "id": "filter-smd"
+      },
+      {
+        "id": "sr-pad"
+      },
+      {
+        "id": "sr-1"
+      },
+      {
+        "id": "sr-2"
+      },
+      {
+        "id": "sr-3"
+      },
+      {
+        "id": "sr-4"
+      },
+      {
+        "id": "sr-5"
+      },
+      {
+        "id": "sr-6"
+      },
+      {
+        "id": "sr-7"
+      },
+      {
+        "id": "sr-8"
+      },
+      {
+        "id": "driver"
+      },
+      {
+        "id": "resonant"
+      },
+      {
+        "id": "standby"
+      },
+      {
+        "id": "pfc-control"
+      },
+      {
+        "id": "dc-aux-ic"
+      },
+      {
+        "id": "buck-board"
+      },
+      {
+        "id": "buck-core"
+      },
+      {
+        "id": "buck-switch"
+      },
+      {
+        "id": "buck-logic"
+      },
+      {
+        "id": "buck-pins"
+      },
+      {
+        "id": "mod-filters"
+      },
+      {
+        "id": "mod-posts"
+      },
+      {
+        "id": "input-board"
+      },
+      {
+        "id": "earth"
+      },
+      {
+        "id": "emi"
+      },
+      {
+        "id": "inrush"
+      },
+      {
+        "id": "bridge"
+      },
+      {
+        "id": "apfc"
+      },
+      {
+        "id": "boost-coil"
+      },
+      {
+        "id": "bulk"
+      },
+      {
+        "id": "llc-switch"
+      },
+      {
+        "id": "sink-body"
+      },
+      {
+        "id": "thermal-fix"
+      },
+      {
+        "id": "resonance"
+      },
+      {
+        "id": "main-xfmr"
+      },
+      {
+        "id": "aux-xfmr"
+      },
+      {
+        "id": "secondary-filter"
+      }
+    ],
+    "shots": {
+      "tray": {
+        "main": {
+          "view": "detail",
+          "target": "tray",
+          "frame": [
+            "tray"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "side-a": {
+        "main": {
+          "view": "detail",
+          "target": "side-a",
+          "frame": [
+            "side-a"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "side-b": {
+        "main": {
+          "view": "detail",
+          "target": "side-b",
+          "frame": [
+            "side-b"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "ac-panel": {
+        "main": {
+          "view": "detail",
+          "target": "ac-panel",
+          "frame": [
+            "ac-panel"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "dc-panel": {
+        "main": {
+          "view": "detail",
+          "target": "dc-panel",
+          "frame": [
+            "dc-panel"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "panel-screws": {
+        "main": {
+          "view": "detail",
+          "target": "panel-screws",
+          "frame": [
+            "panel-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fan-plate": {
+        "main": {
+          "view": "detail",
+          "target": "fan-plate",
+          "frame": [
+            "fan-plate"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fan-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-screws",
+          "frame": [
+            "fan-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fan-guard": {
+        "main": {
+          "view": "detail",
+          "target": "fan-guard",
+          "frame": [
+            "fan-guard"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "brace": {
+        "main": {
+          "view": "detail",
+          "target": "brace",
+          "frame": [
+            "brace"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "impeller": {
+        "main": {
+          "view": "detail",
+          "target": "impeller",
+          "frame": [
+            "impeller"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "rotor-ring": {
+        "main": {
+          "view": "detail",
+          "target": "rotor-ring",
+          "frame": [
+            "rotor-ring"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "bearing": {
+        "main": {
+          "view": "detail",
+          "target": "bearing",
+          "frame": [
+            "bearing"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "stator": {
+        "main": {
+          "view": "detail",
+          "target": "stator",
+          "frame": [
+            "stator"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "fan-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "fan-pcb",
+          "frame": [
+            "fan-pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "aura-led": {
+        "main": {
+          "view": "detail",
+          "target": "aura-led",
+          "frame": [
+            "aura-led"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "fan-label": {
+        "main": {
+          "view": "detail",
+          "target": "fan-label",
+          "frame": [
+            "fan-label"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "fan-lead": {
+        "main": {
+          "view": "detail",
+          "target": "fan-lead",
+          "frame": [
+            "fan-lead"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "c14": {
+        "main": {
+          "view": "detail",
+          "target": "c14",
+          "frame": [
+            "c14"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "ac-switch": {
+        "main": {
+          "view": "detail",
+          "target": "ac-switch",
+          "frame": [
+            "ac-switch"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "ac-window": {
+        "main": {
+          "view": "detail",
+          "target": "ac-window",
+          "frame": [
+            "ac-window"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mod-board": {
+        "main": {
+          "view": "detail",
+          "target": "mod-board",
+          "frame": [
+            "mod-board"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mod-joints": {
+        "main": {
+          "view": "detail",
+          "target": "mod-joints",
+          "frame": [
+            "mod-joints"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "gpu-16": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-16",
+          "frame": [
+            "gpu-16"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mb-18": {
+        "main": {
+          "view": "detail",
+          "target": "mb-18",
+          "frame": [
+            "mb-18"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mb-10": {
+        "main": {
+          "view": "detail",
+          "target": "mb-10",
+          "frame": [
+            "mb-10"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sata-1": {
+        "main": {
+          "view": "detail",
+          "target": "sata-1",
+          "frame": [
+            "sata-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "cpu-1": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-1",
+          "frame": [
+            "cpu-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "cpu-2": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-2",
+          "frame": [
+            "cpu-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "cpu-3": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-3",
+          "frame": [
+            "cpu-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sata-2": {
+        "main": {
+          "view": "detail",
+          "target": "sata-2",
+          "frame": [
+            "sata-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sata-3": {
+        "main": {
+          "view": "detail",
+          "target": "sata-3",
+          "frame": [
+            "sata-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "aura-sync": {
+        "main": {
+          "view": "detail",
+          "target": "aura-sync",
+          "frame": [
+            "aura-sync"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "rating": {
+        "main": {
+          "view": "detail",
+          "target": "rating",
+          "frame": [
+            "rating"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "main-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "main-pcb",
+          "frame": [
+            "main-pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "standoffs": {
+        "main": {
+          "view": "detail",
+          "target": "standoffs",
+          "frame": [
+            "standoffs"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad"
+          ]
+        }
+      },
+      "board-screws": {
+        "main": {
+          "view": "detail",
+          "target": "board-screws",
+          "frame": [
+            "board-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "pin-wells": {
+        "main": {
+          "view": "detail",
+          "target": "pin-wells",
+          "frame": [
+            "pin-wells"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "main-copper": {
+        "main": {
+          "view": "detail",
+          "target": "main-copper",
+          "frame": [
+            "main-copper"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "passives": {
+        "main": {
+          "view": "detail",
+          "target": "passives",
+          "frame": [
+            "passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "filter-smd": {
+        "main": {
+          "view": "detail",
+          "target": "filter-smd",
+          "frame": [
+            "filter-smd"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-pad": {
+        "main": {
+          "view": "detail",
+          "target": "sr-pad",
+          "frame": [
+            "sr-pad"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-1": {
+        "main": {
+          "view": "detail",
+          "target": "sr-1",
+          "frame": [
+            "sr-1"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-2": {
+        "main": {
+          "view": "detail",
+          "target": "sr-2",
+          "frame": [
+            "sr-2"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-3": {
+        "main": {
+          "view": "detail",
+          "target": "sr-3",
+          "frame": [
+            "sr-3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-4": {
+        "main": {
+          "view": "detail",
+          "target": "sr-4",
+          "frame": [
+            "sr-4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-5": {
+        "main": {
+          "view": "detail",
+          "target": "sr-5",
+          "frame": [
+            "sr-5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-6": {
+        "main": {
+          "view": "detail",
+          "target": "sr-6",
+          "frame": [
+            "sr-6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-7": {
+        "main": {
+          "view": "detail",
+          "target": "sr-7",
+          "frame": [
+            "sr-7"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sr-8": {
+        "main": {
+          "view": "detail",
+          "target": "sr-8",
+          "frame": [
+            "sr-8"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "driver": {
+        "main": {
+          "view": "detail",
+          "target": "driver",
+          "frame": [
+            "driver"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "resonant": {
+        "main": {
+          "view": "detail",
+          "target": "resonant",
+          "frame": [
+            "resonant"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "standby": {
+        "main": {
+          "view": "detail",
+          "target": "standby",
+          "frame": [
+            "standby"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "pfc-control": {
+        "main": {
+          "view": "detail",
+          "target": "pfc-control",
+          "frame": [
+            "pfc-control"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "dc-aux-ic": {
+        "main": {
+          "view": "detail",
+          "target": "dc-aux-ic",
+          "frame": [
+            "dc-aux-ic"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            -1
+          ],
+          "yaw": 170,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "buck-board": {
+        "main": {
+          "view": "detail",
+          "target": "buck-board",
+          "frame": [
+            "buck-board"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "buck-core": {
+        "main": {
+          "view": "detail",
+          "target": "buck-core",
+          "frame": [
+            "buck-core"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "buck-switch": {
+        "main": {
+          "view": "detail",
+          "target": "buck-switch",
+          "frame": [
+            "buck-switch"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "buck-logic": {
+        "main": {
+          "view": "detail",
+          "target": "buck-logic",
+          "frame": [
+            "buck-logic"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "buck-pins": {
+        "main": {
+          "view": "detail",
+          "target": "buck-pins",
+          "frame": [
+            "buck-pins"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mod-filters": {
+        "main": {
+          "view": "detail",
+          "target": "mod-filters",
+          "frame": [
+            "mod-filters"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "mod-posts": {
+        "main": {
+          "view": "detail",
+          "target": "mod-posts",
+          "frame": [
+            "mod-posts"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "input-board": {
+        "main": {
+          "view": "detail",
+          "target": "input-board",
+          "frame": [
+            "input-board"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "earth": {
+        "main": {
+          "view": "detail",
+          "target": "earth",
+          "frame": [
+            "earth"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "emi": {
+        "main": {
+          "view": "detail",
+          "target": "emi",
+          "frame": [
+            "emi"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "inrush": {
+        "main": {
+          "view": "detail",
+          "target": "inrush",
+          "frame": [
+            "inrush"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "bridge": {
+        "main": {
+          "view": "detail",
+          "target": "bridge",
+          "frame": [
+            "bridge"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "apfc": {
+        "main": {
+          "view": "detail",
+          "target": "apfc",
+          "frame": [
+            "apfc"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "boost-coil": {
+        "main": {
+          "view": "detail",
+          "target": "boost-coil",
+          "frame": [
+            "boost-coil"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "bulk": {
+        "main": {
+          "view": "detail",
+          "target": "bulk",
+          "frame": [
+            "bulk"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "llc-switch": {
+        "main": {
+          "view": "detail",
+          "target": "llc-switch",
+          "frame": [
+            "llc-switch"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "sink-body": {
+        "main": {
+          "view": "detail",
+          "target": "sink-body",
+          "frame": [
+            "sink-body"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "thermal-fix": {
+        "main": {
+          "view": "detail",
+          "target": "thermal-fix",
+          "frame": [
+            "thermal-fix"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "resonance": {
+        "main": {
+          "view": "detail",
+          "target": "resonance",
+          "frame": [
+            "resonance"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "main-xfmr": {
+        "main": {
+          "view": "detail",
+          "target": "main-xfmr",
+          "frame": [
+            "main-xfmr"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "aux-xfmr": {
+        "main": {
+          "view": "detail",
+          "target": "aux-xfmr",
+          "frame": [
+            "aux-xfmr"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      },
+      "secondary-filter": {
+        "main": {
+          "view": "detail",
+          "target": "secondary-filter",
+          "frame": [
+            "secondary-filter"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "tray",
+            "side-a",
+            "side-b",
+            "dc-panel",
+            "fan-plate",
+            "fan-guard",
+            "fan-screws",
+            "panel-screws",
+            "fan-frame",
+            "brace",
+            "impeller",
+            "rotor-ring",
+            "bearing",
+            "stator",
+            "fan-pcb",
+            "fan-label",
+            "fan-lead",
+            "aura-led",
+            "rating",
+            "sr-pad",
+            "standoffs"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "tray": "tray",
+      "side-a": "side-a",
+      "side-b": "side-b",
+      "ac-panel": "ac-panel",
+      "dc-panel": "dc-panel",
+      "panel-screws": "panel-screws",
+      "fan-plate": "fan-plate",
+      "fan-screws": "fan-screws",
+      "fan-guard": "fan-guard",
+      "fan-frame": "fan-frame",
+      "brace": "brace",
+      "impeller": "impeller",
+      "rotor-ring": "rotor-ring",
+      "bearing": "bearing",
+      "stator": "stator",
+      "fan-pcb": "fan-pcb",
+      "aura-led": "aura-led",
+      "fan-label": "fan-label",
+      "fan-lead": "fan-lead",
+      "c14": "c14",
+      "ac-switch": "ac-switch",
+      "ac-window": "ac-window",
+      "mod-board": "mod-board",
+      "mod-joints": "mod-joints",
+      "gpu-16": "gpu-16",
+      "mb-18": "mb-18",
+      "mb-10": "mb-10",
+      "sata-1": "sata-1",
+      "cpu-1": "cpu-1",
+      "cpu-2": "cpu-2",
+      "cpu-3": "cpu-3",
+      "sata-2": "sata-2",
+      "sata-3": "sata-3",
+      "aura-sync": "aura-sync",
+      "rating": "rating",
+      "main-pcb": "main-pcb",
+      "standoffs": "standoffs",
+      "board-screws": "board-screws",
+      "pin-wells": "pin-wells",
+      "main-copper": "main-copper",
+      "passives": "passives",
+      "filter-smd": "filter-smd",
+      "sr-pad": "sr-pad",
+      "sr-1": "sr-1",
+      "sr-2": "sr-2",
+      "sr-3": "sr-3",
+      "sr-4": "sr-4",
+      "sr-5": "sr-5",
+      "sr-6": "sr-6",
+      "sr-7": "sr-7",
+      "sr-8": "sr-8",
+      "driver": "driver",
+      "resonant": "resonant",
+      "standby": "standby",
+      "pfc-control": "pfc-control",
+      "dc-aux-ic": "dc-aux-ic",
+      "buck-board": "buck-board",
+      "buck-core": "buck-core",
+      "buck-switch": "buck-switch",
+      "buck-logic": "buck-logic",
+      "buck-pins": "buck-pins",
+      "mod-filters": "mod-filters",
+      "mod-posts": "mod-posts",
+      "input-board": "input-board",
+      "earth": "earth",
+      "emi": "emi",
+      "inrush": "inrush",
+      "bridge": "bridge",
+      "apfc": "apfc",
+      "boost-coil": "boost-coil",
+      "bulk": "bulk",
+      "llc-switch": "llc-switch",
+      "sink-body": "sink-body",
+      "thermal-fix": "thermal-fix",
+      "resonance": "resonance",
+      "main-xfmr": "main-xfmr",
+      "aux-xfmr": "aux-xfmr",
+      "secondary-filter": "secondary-filter"
+    },
+    "markers": [
+      {
+        "part": "tray",
+        "owner": "tray",
+        "origin": [
+          61,
+          62.5,
+          -31.75
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "side-a",
+        "owner": "side-a",
+        "origin": [
+          61,
+          0.718,
+          28.62
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "side-b",
+        "owner": "side-b",
+        "origin": [
+          61,
+          124.282,
+          28.62
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "dc-panel",
+        "owner": "dc-panel",
+        "origin": [
+          -1.068,
+          62.5,
+          28.590000000000003
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "gpu-16",
+        "owner": "gpu-16",
+        "origin": [
+          6.67,
+          24.9,
+          4.35
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "mb-18",
+        "owner": "mb-18",
+        "origin": [
+          6.665,
+          56.05,
+          5.215
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "cpu-1",
+        "owner": "cpu-1",
+        "origin": [
+          6.665,
+          24.9,
+          -11.634999999999998
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "rating",
+        "owner": "rating",
+        "origin": [
+          61,
+          62.5,
+          -31.744
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.96,
+          0.91,
+          0.69
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "hidden": [
+          "tray",
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "rating",
+          "sr-pad",
+          "standoffs"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          1,
+          0.83,
+          0.79
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "tray",
+      "part": "tray",
+      "label": "折边底壳与内侧翻边",
+      "name": "折边底壳与内侧翻边",
+      "subtitle": "折边底壳与内侧翻边",
+      "title": "折边底壳与内侧翻边",
+      "description": "底面延伸至两侧的低翻边。厚度、止口与内部安装面按外观和早期实拆拟合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "chassis"
+    },
+    {
+      "id": "side-a",
+      "part": "side-a",
+      "label": "镜面装饰板",
+      "name": "镜面装饰板",
+      "subtitle": "镜面装饰板",
+      "title": "镜面装饰板",
+      "description": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "side-b",
+      "part": "side-b",
+      "label": "深灰侧板",
+      "name": "深灰侧板",
+      "subtitle": "深灰侧板",
+      "title": "深灰侧板",
+      "description": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "ac-panel",
+      "part": "ac-panel",
+      "label": "交流端冲孔尾板",
+      "name": "交流端冲孔尾板",
+      "subtitle": "交流端冲孔尾板",
+      "title": "交流端冲孔尾板",
+      "description": "六安装孔，蜂巢排气窗与发光标牌。中面和外缘按华硕交流端正视图配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "dc-panel",
+      "part": "dc-panel",
+      "label": "模组接口侧冲压板",
+      "name": "模组接口侧冲压板",
+      "subtitle": "模组接口侧冲压板",
+      "title": "模组接口侧冲压板",
+      "description": "按原图上排共窗与下排分组开窗。锁扣上方保留插拔让位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "chassis"
+    },
+    {
+      "id": "panel-screws",
+      "part": "panel-screws",
+      "label": "交流与模组端沉头固定件",
+      "name": "交流与模组端沉头固定件",
+      "subtitle": "交流与模组端沉头固定件",
+      "title": "交流与模组端沉头固定件",
+      "description": "按各端正视图设四个十字槽，沉孔角度与牙长按安装空间推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-plate",
+      "part": "fan-plate",
+      "label": "进风面钢质盖框",
+      "name": "进风面钢质盖框",
+      "subtitle": "进风面钢质盖框",
+      "title": "进风面钢质盖框",
+      "description": "去掉斜向栅面后仍保留的圆开口钢盖。原价屋拆解 24 对应风扇紧固件、隐藏孔与孔缘。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "fan-screws",
+      "part": "fan-screws",
+      "label": "风扇固定十字槽螺钉",
+      "name": "风扇固定十字槽螺钉",
+      "subtitle": "风扇固定十字槽螺钉",
+      "title": "风扇固定十字槽螺钉",
+      "description": "四孔非对称。卸下外栅的照片中仍可见。替换罩复用这些孔时需核对螺钉长度。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-guard",
+      "part": "fan-guard",
+      "label": "斜向银黑装饰栅",
+      "name": "斜向银黑装饰栅",
+      "subtitle": "斜向银黑装饰栅",
+      "title": "斜向银黑装饰栅",
+      "description": "可独立移除。银面条、黑色底条与两角盖构成一片防护件。照片未给出条厚与连接方式，按轮廓拟合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "guard"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "120 mm 透明轴流风扇框",
+      "name": "120 mm 透明轴流风扇框",
+      "subtitle": "120 mm 透明轴流风扇框",
+      "title": "120 mm 透明轴流风扇框",
+      "description": "华硕注明 120 mm 双滚珠轴流风扇。框体参照原价屋和 Overclockers.ua 的同型号旧版拆解，Champion CF1225U12D 薄扇实报 120 × 120 × 15 mm，批次一致性及尺寸细节未确认。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "brace",
+      "part": "brace",
+      "label": "四臂轴座与线槽",
+      "name": "四臂轴座与线槽",
+      "subtitle": "四臂轴座与线槽",
+      "title": "四臂轴座与线槽",
+      "description": "从出风面观察为四臂，三窄一宽。线槽朝模组板。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "impeller",
+      "part": "impeller",
+      "label": "九叶透明叶轮与外缘导流环",
+      "name": "九叶透明叶轮与外缘导流环",
+      "subtitle": "九叶透明叶轮与外缘导流环",
+      "title": "九叶透明叶轮与外缘导流环",
+      "description": "按原价屋 24、27 两面极坐标展开数出九片。叶根、叶中、叶尖反求后掠，弯度、厚度和转向按进风侧翼型推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "rotor-ring",
+      "part": "rotor-ring",
+      "label": "转子钢杯、磁环与主轴",
+      "name": "转子钢杯、磁环与主轴",
+      "subtitle": "转子钢杯、磁环与主轴",
+      "title": "转子钢杯、磁环与主轴",
+      "description": "按外转子风扇一般机械结构推定。原拆解未展示剖切。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "bearing",
+      "part": "bearing",
+      "label": "双滚珠轴承组",
+      "name": "双滚珠轴承组",
+      "subtitle": "双滚珠轴承组",
+      "title": "双滚珠轴承组",
+      "description": "双滚珠结构按华硕规格，滚珠数量、间距与内外圈截面按微型轴承推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "stator",
+      "part": "stator",
+      "label": "定子铁芯与绕组",
+      "name": "定子铁芯与绕组",
+      "subtitle": "定子铁芯与绕组",
+      "title": "定子铁芯与绕组",
+      "description": "透明叶轮内可见定子所在区域。定子极数及匝数未拆证，仅表示结构关系。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "fan-pcb",
+      "part": "fan-pcb",
+      "label": "马达控制环板",
+      "name": "马达控制环板",
+      "subtitle": "马达控制环板",
+      "title": "马达控制环板",
+      "description": "八枚灯珠的数量有官方依据。驱动板位置和内部线路均为结构推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "aura-led",
+      "part": "aura-led",
+      "label": "八点可寻址灯环",
+      "name": "八点可寻址灯环",
+      "subtitle": "八点可寻址灯环",
+      "title": "八点可寻址灯环",
+      "description": "按华硕产品介绍的八枚可寻址 LED 建模。发光范围和色温为演示。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lighting"
+    },
+    {
+      "id": "fan-label",
+      "part": "fan-label",
+      "label": "Champion 风机背标",
+      "name": "Champion 风机背标",
+      "subtitle": "Champion 风机背标",
+      "title": "Champion 风机背标",
+      "description": "早期同型号样机为 CF1225U12D，直流 12 V、0.58 A，现售批次的实际供货未核实。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "fan-lead",
+      "part": "fan-lead",
+      "label": "风扇导线及灯线槽",
+      "name": "风扇导线及灯线槽",
+      "subtitle": "风扇导线及灯线槽",
+      "title": "风扇导线及灯线槽",
+      "description": "对照背面照片还原红黄蓝黑线束和三芯灯线的共同去向。接线顺序与电气定义未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "c14",
+      "part": "c14",
+      "label": "IEC C14 · 交流输入",
+      "name": "IEC C14 · 交流输入",
+      "subtitle": "IEC C14 · 交流输入",
+      "title": "IEC C14 · 交流输入",
+      "description": "三片入口。面向交流端且风扇在上时保护地朝下。采用公共库卡扣式插座，法兰和背面焊片尺寸按相近规格推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "ac-switch",
+      "part": "ac-switch",
+      "label": "交流摇臂开关",
+      "name": "交流摇臂开关",
+      "subtitle": "交流摇臂开关",
+      "title": "交流摇臂开关",
+      "description": "正视时左侧为 O，右侧为 I。开关及边框按交流端照片拟合，内部机械轮廓仅供观察。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "switch"
+    },
+    {
+      "id": "ac-window",
+      "part": "ac-window",
+      "label": "ROG 点阵透光窗",
+      "name": "ROG 点阵透光窗",
+      "subtitle": "ROG 点阵透光窗",
+      "title": "ROG 点阵透光窗",
+      "description": "交流端上缘独立透光窗。标志位置按华硕相片，发光结构由拆解图定位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "lighting"
+    },
+    {
+      "id": "mod-board",
+      "part": "mod-board",
+      "label": "直立模组子板",
+      "name": "直立模组子板",
+      "subtitle": "直立模组子板",
+      "title": "直立模组子板",
+      "description": "按同型号早期拆解照片的孔阵、板边和锁扣定位。板厚、阻焊和交流版次间差异属推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "mod-joints",
+      "part": "mod-joints",
+      "label": "模组座焊盘与焊尾",
+      "name": "模组座焊盘与焊尾",
+      "subtitle": "模组座焊盘与焊尾",
+      "title": "模组座焊盘与焊尾",
+      "description": "按公件公针位置反推孔阵并单独建立焊点。无覆铜和引脚定义。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "gpu-16",
+      "part": "gpu-16",
+      "label": "12V-2x6 · 12 + 4",
+      "name": "12V-2x6 · 12 + 4",
+      "subtitle": "12V-2x6 · 12 + 4",
+      "title": "12V-2x6 · 12 + 4",
+      "description": "独立 12+4 针，四枚信号触点在下。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "mb-18",
+      "part": "mb-18",
+      "label": "主板 ATX · 18 针",
+      "name": "主板 ATX · 18 针",
+      "subtitle": "主板 ATX · 18 针",
+      "title": "主板 ATX · 18 针",
+      "description": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "mb-10",
+      "part": "mb-10",
+      "label": "主板 ATX · 10 针",
+      "name": "主板 ATX · 10 针",
+      "subtitle": "主板 ATX · 10 针",
+      "title": "主板 ATX · 10 针",
+      "description": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "sata-1",
+      "part": "sata-1",
+      "label": "Peripheral / SATA / Molex · 6 针 · 1",
+      "name": "Peripheral / SATA / Molex · 6 针 · 1",
+      "subtitle": "Peripheral / SATA / Molex · 6 针 · 1",
+      "title": "Peripheral / SATA / Molex · 6 针 · 1",
+      "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-1",
+      "part": "cpu-1",
+      "label": "CPU / PCI-E · 8 针 · 1",
+      "name": "CPU / PCI-E · 8 针 · 1",
+      "subtitle": "CPU / PCI-E · 8 针 · 1",
+      "title": "CPU / PCI-E · 8 针 · 1",
+      "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-2",
+      "part": "cpu-2",
+      "label": "CPU / PCI-E · 8 针 · 2",
+      "name": "CPU / PCI-E · 8 针 · 2",
+      "subtitle": "CPU / PCI-E · 8 针 · 2",
+      "title": "CPU / PCI-E · 8 针 · 2",
+      "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "cpu-3",
+      "part": "cpu-3",
+      "label": "CPU / PCI-E · 8 针 · 3",
+      "name": "CPU / PCI-E · 8 针 · 3",
+      "subtitle": "CPU / PCI-E · 8 针 · 3",
+      "title": "CPU / PCI-E · 8 针 · 3",
+      "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "sata-2",
+      "part": "sata-2",
+      "label": "Peripheral / SATA / Molex · 6 针 · 2",
+      "name": "Peripheral / SATA / Molex · 6 针 · 2",
+      "subtitle": "Peripheral / SATA / Molex · 6 针 · 2",
+      "title": "Peripheral / SATA / Molex · 6 针 · 2",
+      "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "sata-3",
+      "part": "sata-3",
+      "label": "Peripheral / SATA / Molex · 6 针 · 3",
+      "name": "Peripheral / SATA / Molex · 6 针 · 3",
+      "subtitle": "Peripheral / SATA / Molex · 6 针 · 3",
+      "title": "Peripheral / SATA / Molex · 6 针 · 3",
+      "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "aura-sync",
+      "part": "aura-sync",
+      "label": "Addressable Aura RGB · 2 针",
+      "name": "Addressable Aura RGB · 2 针",
+      "subtitle": "Addressable Aura RGB · 2 针",
+      "title": "Addressable Aura RGB · 2 针",
+      "description": "单列双色灯控插位，上切角、下方孔。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "rating",
+      "part": "rating",
+      "label": "额定输出铭牌",
+      "name": "额定输出铭牌",
+      "subtitle": "额定输出铭牌",
+      "title": "额定输出铭牌",
+      "description": "按实拍样机排版，额定电流及合并功率按现售官网核对。省略样机条码、区域贴、序列号与难辨认证细字。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "main-pcb",
+      "part": "main-pcb",
+      "label": "主电路板",
+      "name": "主电路板",
+      "subtitle": "主电路板",
+      "title": "主电路板",
+      "description": "主板背面按原价屋 34 号照片配准。板边、螺钉位及功率焊区可辨，绝缘间距及通孔内壁按图估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "standoffs",
+      "part": "standoffs",
+      "label": "底部隔离片与四支点",
+      "name": "底部隔离片与四支点",
+      "subtitle": "底部隔离片与四支点",
+      "title": "底部隔离片与四支点",
+      "description": "主板孔位对应早期实物。柱高、绝缘片及护套厚度由机身高度反推。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "board-screws",
+      "part": "board-screws",
+      "label": "主板固定件",
+      "name": "主板固定件",
+      "subtitle": "主板固定件",
+      "title": "主板固定件",
+      "description": "沉孔、垫圈直径和螺钉长度按同型号主板安装关系拟合。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "pin-wells",
+      "part": "pin-wells",
+      "label": "元件焊尾孔环",
+      "name": "元件焊尾孔环",
+      "subtitle": "元件焊尾孔环",
+      "title": "元件焊尾孔环",
+      "description": "绕组、开关器件、电容与竖板插针的插孔按引脚轮廓反推。焊盘直径取近似值。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "solder"
+    },
+    {
+      "id": "main-copper",
+      "part": "main-copper",
+      "label": "底面大电流焊区与端点",
+      "name": "底面大电流焊区与端点",
+      "subtitle": "底面大电流焊区与端点",
+      "title": "底面大电流焊区与端点",
+      "description": "按原价屋 34 的外露焊锡区、过孔和焊脚分布定位。铜箔及互连只表示局部可见形状，未复原电气网络。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "solder"
+    },
+    {
+      "id": "passives",
+      "part": "passives",
+      "label": "主板贴片阻容与封装焊盘",
+      "name": "主板贴片阻容与封装焊盘",
+      "subtitle": "主板贴片阻容与封装焊盘",
+      "title": "主板贴片阻容与封装焊盘",
+      "description": "贴片位置与密度按原价屋 26、34 至 39 号图重绘，局部位置和数量推定。无器件标称值。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "passive"
+    },
+    {
+      "id": "filter-smd",
+      "part": "filter-smd",
+      "label": "一次侧附近小信号器件",
+      "name": "一次侧附近小信号器件",
+      "subtitle": "一次侧附近小信号器件",
+      "title": "一次侧附近小信号器件",
+      "description": "按输入滤波和低压电路之间的实拍密度估计，未标明电路连通。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "passive"
+    },
+    {
+      "id": "sr-pad",
+      "part": "sr-pad",
+      "label": "同步整流散热垫",
+      "name": "同步整流散热垫",
+      "subtitle": "同步整流散热垫",
+      "title": "同步整流散热垫",
+      "description": "背面功率管通过厚导热垫接触底板。形状按八枚封装和壳底距拟合。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "thermal"
+    },
+    {
+      "id": "sr-1",
+      "part": "sr-1",
+      "label": "同步整流管 1",
+      "name": "同步整流管 1",
+      "subtitle": "同步整流管 1",
+      "title": "同步整流管 1",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-2",
+      "part": "sr-2",
+      "label": "同步整流管 2",
+      "name": "同步整流管 2",
+      "subtitle": "同步整流管 2",
+      "title": "同步整流管 2",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-3",
+      "part": "sr-3",
+      "label": "同步整流管 3",
+      "name": "同步整流管 3",
+      "subtitle": "同步整流管 3",
+      "title": "同步整流管 3",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-4",
+      "part": "sr-4",
+      "label": "同步整流管 4",
+      "name": "同步整流管 4",
+      "subtitle": "同步整流管 4",
+      "title": "同步整流管 4",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-5",
+      "part": "sr-5",
+      "label": "同步整流管 5",
+      "name": "同步整流管 5",
+      "subtitle": "同步整流管 5",
+      "title": "同步整流管 5",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-6",
+      "part": "sr-6",
+      "label": "同步整流管 6",
+      "name": "同步整流管 6",
+      "subtitle": "同步整流管 6",
+      "title": "同步整流管 6",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-7",
+      "part": "sr-7",
+      "label": "同步整流管 7",
+      "name": "同步整流管 7",
+      "subtitle": "同步整流管 7",
+      "title": "同步整流管 7",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sr-8",
+      "part": "sr-8",
+      "label": "同步整流管 8",
+      "name": "同步整流管 8",
+      "subtitle": "同步整流管 8",
+      "title": "同步整流管 8",
+      "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "mosfet"
+    },
+    {
+      "id": "driver",
+      "part": "driver",
+      "label": "隔离驱动封装",
+      "name": "隔离驱动封装",
+      "subtitle": "隔离驱动封装",
+      "title": "隔离驱动封装",
+      "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "resonant",
+      "part": "resonant",
+      "label": "LLC 控制封装",
+      "name": "LLC 控制封装",
+      "subtitle": "LLC 控制封装",
+      "title": "LLC 控制封装",
+      "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "standby",
+      "part": "standby",
+      "label": "待机转换封装",
+      "name": "待机转换封装",
+      "subtitle": "待机转换封装",
+      "title": "待机转换封装",
+      "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "pfc-control",
+      "part": "pfc-control",
+      "label": "功率因数校正控制封装",
+      "name": "功率因数校正控制封装",
+      "subtitle": "功率因数校正控制封装",
+      "title": "功率因数校正控制封装",
+      "description": "旧版两次拆解对应控制器末尾字母不同，此处只表示可辨认的控制功能。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "dc-aux-ic",
+      "part": "dc-aux-ic",
+      "label": "监测与待机整流封装",
+      "name": "监测与待机整流封装",
+      "subtitle": "监测与待机整流封装",
+      "title": "监测与待机整流封装",
+      "description": "低压监测和待机整流对应样机背面两处。各批次型号及散热焊盘未确认。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "controller"
+    },
+    {
+      "id": "buck-board",
+      "part": "buck-board",
+      "label": "小电压转换子板",
+      "name": "小电压转换子板",
+      "subtitle": "小电压转换子板",
+      "title": "小电压转换子板",
+      "description": "与主板和模组板垂直。早期实拆显示两只黑芯绕线电感、控制封装和风机连接器。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "buck-core",
+      "part": "buck-core",
+      "label": "双降压磁件及滤波电容",
+      "name": "双降压磁件及滤波电容",
+      "subtitle": "双降压磁件及滤波电容",
+      "title": "双降压磁件及滤波电容",
+      "description": "原价屋 40。两只卧置黑芯线圈，漆包线为可见绕组的示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "buck-switch",
+      "part": "buck-switch",
+      "label": "低压开关元件及驱动",
+      "name": "低压开关元件及驱动",
+      "subtitle": "低压开关元件及驱动",
+      "title": "低压开关元件及驱动",
+      "description": "原价屋 41 和 Overclockers.ua 样机显示背面一列开关管及独立控制封装，料号未移入现售版。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "buck-logic",
+      "part": "buck-logic",
+      "label": "风扇与降压控制区",
+      "name": "风扇与降压控制区",
+      "subtitle": "风扇与降压控制区",
+      "title": "风扇与降压控制区",
+      "description": "对应原价屋 41。风扇调速、降压控制及旁路阻容位置按同版图片估读，封装引脚不表示连接。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "controller"
+    },
+    {
+      "id": "buck-pins",
+      "part": "buck-pins",
+      "label": "子板插针、滤波焊点与边缘孔",
+      "name": "子板插针、滤波焊点与边缘孔",
+      "subtitle": "子板插针、滤波焊点与边缘孔",
+      "title": "子板插针、滤波焊点与边缘孔",
+      "description": "各板几何关系按拆解样机。插针数量、通孔与焊点形式由同机曝光区估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "solder"
+    },
+    {
+      "id": "mod-filters",
+      "part": "mod-filters",
+      "label": "模组子板固态滤波电容",
+      "name": "模组子板固态滤波电容",
+      "subtitle": "模组子板固态滤波电容",
+      "title": "模组子板固态滤波电容",
+      "description": "原价屋 42 可数出十二只固态罐，包括插座之间的一排六只。仅按公开的电容规格示例，未将铭文套到其余位置。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "mod-posts",
+      "part": "mod-posts",
+      "label": "模组端固定柱、低矮插头与阻容",
+      "name": "模组端固定柱、低矮插头与阻容",
+      "subtitle": "模组端固定柱、低矮插头与阻容",
+      "title": "模组端固定柱、低矮插头与阻容",
+      "description": "对照同型号拆解确定两只六角柱及侧边低压插头。其余小件仅表示机械布局。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "input-board",
+      "part": "input-board",
+      "label": "交流输入滤波板",
+      "name": "交流输入滤波板",
+      "subtitle": "交流输入滤波板",
+      "title": "交流输入滤波板",
+      "description": "IEC C14 后侧的窄竖板与穿孔焊片，按原价屋 28、29 和 Overclockers.ua 拆解定位。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "earth",
+      "part": "earth",
+      "label": "机壳接地与绝缘护套",
+      "name": "机壳接地与绝缘护套",
+      "subtitle": "机壳接地与绝缘护套",
+      "title": "机壳接地与绝缘护套",
+      "description": "金属机壳与接地片的关系按实物位置估计，压接、线径与走向未测得。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "emi",
+      "part": "emi",
+      "label": "输入电磁干扰滤波",
+      "name": "输入电磁干扰滤波",
+      "subtitle": "输入电磁干扰滤波",
+      "title": "输入电磁干扰滤波",
+      "description": "原价屋记录两对 Y 电容、两只 X 电容与三只共模扼流圈。靠近输入子板的遮挡件按同机剖视推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "inrush",
+      "part": "inrush",
+      "label": "浪涌限制与旁路继电器",
+      "name": "浪涌限制与旁路继电器",
+      "subtitle": "浪涌限制与旁路继电器",
+      "title": "浪涌限制与旁路继电器",
+      "description": "原价屋 31 可读 HF32FA-G 和邻近热敏电阻，保险件与夹持方向估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "relay"
+    },
+    {
+      "id": "bridge",
+      "part": "bridge",
+      "label": "双整流桥与绝缘片",
+      "name": "双整流桥与绝缘片",
+      "subtitle": "双整流桥与绝缘片",
+      "title": "双整流桥与绝缘片",
+      "description": "两枚整流桥由同一散热组件夹持。型号仅在早期资料中出现，现售版未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rectifier"
+    },
+    {
+      "id": "apfc",
+      "part": "apfc",
+      "label": "有源功率因数校正级",
+      "name": "有源功率因数校正级",
+      "subtitle": "有源功率因数校正级",
+      "title": "有源功率因数校正级",
+      "description": "按早期拆解的两管和一只升压二极管位置拟合，接触面隔垫及紧固件分层。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "boost-coil",
+      "part": "boost-coil",
+      "label": "PFC 环形电感",
+      "name": "PFC 环形电感",
+      "subtitle": "PFC 环形电感",
+      "title": "PFC 环形电感",
+      "description": "原价屋 26、31 和 46。主电容一侧直立环形电感，铜线节距按可见外圈估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "bulk",
+      "part": "bulk",
+      "label": "主储能电容组",
+      "name": "主储能电容组",
+      "subtitle": "主储能电容组",
+      "title": "主储能电容组",
+      "description": "早期两份拆解均为 Rubycon 420 V、510 µF 和 330 µF，105 °C。此处还原两只不同直径的套管，并未核实现售批次。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "llc-switch",
+      "part": "llc-switch",
+      "label": "谐振半桥功率管",
+      "name": "谐振半桥功率管",
+      "subtitle": "谐振半桥功率管",
+      "title": "谐振半桥功率管",
+      "description": "原价屋样机的两枚开关管位于主散热器侧面，批次、封装细节与锁紧位置估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mosfet"
+    },
+    {
+      "id": "sink-body",
+      "part": "sink-body",
+      "label": "一体式黑色主散热器",
+      "name": "一体式黑色主散热器",
+      "subtitle": "一体式黑色主散热器",
+      "title": "一体式黑色主散热器",
+      "description": "斜切散热齿和铣亮顶面按原价屋 26、33 配准。隐藏夹持背板的厚度按装配空间反推。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "thermal-fix",
+      "part": "thermal-fix",
+      "label": "隔离垫、压片与锁紧螺钉",
+      "name": "隔离垫、压片与锁紧螺钉",
+      "subtitle": "隔离垫、压片与锁紧螺钉",
+      "title": "隔离垫、压片与锁紧螺钉",
+      "description": "共同散热器上的多枚功率封装以金属背板贴合绝缘垫。厚度、孔距及预紧结构为示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "thermal"
+    },
+    {
+      "id": "resonance",
+      "part": "resonance",
+      "label": "谐振磁件与隔离护片",
+      "name": "谐振磁件与隔离护片",
+      "subtitle": "谐振磁件与隔离护片",
+      "title": "谐振磁件与隔离护片",
+      "description": "主散热器下缘可见黑色磁芯、薄膜及绕组。阻隔片轮廓和被遮挡端按实物布局推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "main-xfmr",
+      "part": "main-xfmr",
+      "label": "主变压器",
+      "name": "主变压器",
+      "subtitle": "主变压器",
+      "title": "主变压器",
+      "description": "按原价屋 26 的方芯、胶带、绝缘板和可见标识建模。绕线方向与磁芯截面仅为示意，省略批号码。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "aux-xfmr",
+      "part": "aux-xfmr",
+      "label": "待机电源磁件",
+      "name": "待机电源磁件",
+      "subtitle": "待机电源磁件",
+      "title": "待机电源磁件",
+      "description": "主变旁可见的小型磁件及胶带，归入待机支路。视线受挡，位置及引出端按示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "secondary-filter",
+      "part": "secondary-filter",
+      "label": "二次侧滤波电容组",
+      "name": "二次侧滤波电容组",
+      "subtitle": "二次侧滤波电容组",
+      "title": "二次侧滤波电容组",
+      "description": "主变下缘三只 1500 µF 与一只 2200 µF 聚合物电容的数量按 Overclockers.ua 样机，电压 16 V。其余电容未加料号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    }
+  ],
+  "data": {
+    "id": "loki",
+    "hash": "v-a3056e4ecbf542",
+    "assetId": "v-a3056e4ecbf542",
+    "dimensions": {
+      "width": 125,
+      "height": 125,
+      "depth": 63.5
+    },
+    "triangles": 527614,
+    "components": [
+      {
+        "id": "tray",
+        "name": "折边底壳与内侧翻边",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "底面延伸至两侧的低翻边。厚度、止口与内部安装面按外观和早期实拆拟合。",
+        "explode": [
+          0,
+          0,
+          -36
+        ],
+        "side": "back",
+        "label": "折边底壳与内侧翻边",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          -26.9525
+        ],
+        "size": [
+          125,
+          125,
+          9.595
+        ]
+      },
+      {
+        "id": "side-a",
+        "name": "镜面装饰板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+        "explode": [
+          0,
+          35,
+          28
+        ],
+        "side": "front",
+        "label": "镜面装饰板",
+        "level": "observed",
+        "center": [
+          61,
+          0.718,
+          2.695
+        ],
+        "size": [
+          123.19,
+          1.424,
+          51.85
+        ]
+      },
+      {
+        "id": "side-b",
+        "name": "深灰侧板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+        "explode": [
+          0,
+          -35,
+          28
+        ],
+        "side": "front",
+        "label": "深灰侧板",
+        "level": "observed",
+        "center": [
+          61,
+          124.282,
+          2.695
+        ],
+        "size": [
+          123.19,
+          1.424,
+          51.85
+        ]
+      },
+      {
+        "id": "ac-panel",
+        "name": "交流端冲孔尾板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "六安装孔，蜂巢排气窗与发光标牌。中面和外缘按华硕交流端正视图配准。",
+        "explode": [
+          43,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "交流端冲孔尾板",
+        "level": "observed",
+        "center": [
+          122.2,
+          62.5,
+          -1.08
+        ],
+        "size": [
+          2.6,
+          124.86,
+          59.34
+        ]
+      },
+      {
+        "id": "dc-panel",
+        "name": "模组接口侧冲压板",
+        "kind": "chassis",
+        "grade": "observed",
+        "detail": "按原图上排共窗与下排分组开窗。锁扣上方保留插拔让位。",
+        "explode": [
+          -56,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组接口侧冲压板",
+        "level": "observed",
+        "center": [
+          -1.068,
+          62.5,
+          -1.08
+        ],
+        "size": [
+          0.816,
+          124.86,
+          59.34
+        ]
+      },
+      {
+        "id": "panel-screws",
+        "name": "交流与模组端沉头固定件",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "按各端正视图设四个十字槽，沉孔角度与牙长按安装空间推定。",
+        "explode": [
+          0,
+          0,
+          39
+        ],
+        "side": "front",
+        "label": "交流与模组端沉头固定件",
+        "level": "observed",
+        "center": [
+          61.0225,
+          60.6,
+          14.95
+        ],
+        "size": [
+          124.92301,
+          113.068,
+          18.968
+        ]
+      },
+      {
+        "id": "fan-plate",
+        "name": "进风面钢质盖框",
+        "kind": "cover",
+        "grade": "observed",
+        "detail": "去掉斜向栅面后仍保留的圆开口钢盖。原价屋拆解 24 对应风扇紧固件、隐藏孔与孔缘。",
+        "explode": [
+          0,
+          0,
+          47
+        ],
+        "side": "front",
+        "label": "进风面钢质盖框",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          29.025
+        ],
+        "size": [
+          124.98,
+          124.97,
+          0.85
+        ]
+      },
+      {
+        "id": "fan-screws",
+        "name": "风扇固定十字槽螺钉",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "四孔非对称。卸下外栅的照片中仍可见。替换罩复用这些孔时需核对螺钉长度。",
+        "explode": [
+          0,
+          0,
+          52
+        ],
+        "side": "front",
+        "label": "风扇固定十字槽螺钉",
+        "level": "observed",
+        "center": [
+          64,
+          62.5,
+          27.8875
+        ],
+        "size": [
+          96.468,
+          102.468,
+          3.085
+        ]
+      },
+      {
+        "id": "fan-guard",
+        "name": "斜向银黑装饰栅",
+        "kind": "guard",
+        "grade": "observed",
+        "detail": "可独立移除。银面条、黑色底条与两角盖构成一片防护件。照片未给出条厚与连接方式，按轮廓拟合。",
+        "explode": [
+          0,
+          0,
+          73
+        ],
+        "side": "front",
+        "label": "斜向银黑装饰栅",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          30.1325
+        ],
+        "size": [
+          124.96,
+          124.96,
+          3.235
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "name": "120 mm 透明轴流风扇框",
+        "kind": "fan",
+        "grade": "observed",
+        "detail": "华硕注明 120 mm 双滚珠轴流风扇。框体参照原价屋和 Overclockers.ua 的同型号旧版拆解，Champion CF1225U12D 薄扇实报 120 × 120 × 15 mm，批次一致性及尺寸细节未确认。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "120 mm 透明轴流风扇框",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          21.1
+        ],
+        "size": [
+          119.8,
+          119.8,
+          15
+        ]
+      },
+      {
+        "id": "brace",
+        "name": "四臂轴座与线槽",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "从出风面观察为四臂，三窄一宽。线槽朝模组板。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "四臂轴座与线槽",
+        "level": "observed",
+        "center": [
+          61,
+          61.99088,
+          14.805
+        ],
+        "size": [
+          85.23465,
+          86.25288,
+          2.39
+        ]
+      },
+      {
+        "id": "impeller",
+        "name": "九叶透明叶轮与外缘导流环",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "按原价屋 24、27 两面极坐标展开数出九片。叶根、叶中、叶尖反求后掠，弯度、厚度和转向按进风侧翼型推定。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "label": "九叶透明叶轮与外缘导流环",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          21.6605
+        ],
+        "size": [
+          110.3,
+          110.3,
+          10.101
+        ]
+      },
+      {
+        "id": "rotor-ring",
+        "name": "转子钢杯、磁环与主轴",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按外转子风扇一般机械结构推定。原拆解未展示剖切。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "label": "转子钢杯、磁环与主轴",
+        "level": "inferred",
+        "center": [
+          61,
+          62.5,
+          20.84
+        ],
+        "size": [
+          29.18,
+          29.18,
+          9.42
+        ]
+      },
+      {
+        "id": "bearing",
+        "name": "双滚珠轴承组",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "双滚珠结构按华硕规格，滚珠数量、间距与内外圈截面按微型轴承推定。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "双滚珠轴承组",
+        "level": "inferred",
+        "center": [
+          61,
+          62.5,
+          20.63
+        ],
+        "size": [
+          9.56,
+          9.56,
+          8.59
+        ]
+      },
+      {
+        "id": "stator",
+        "name": "定子铁芯与绕组",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "透明叶轮内可见定子所在区域。定子极数及匝数未拆证，仅表示结构关系。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "定子铁芯与绕组",
+        "level": "inferred",
+        "center": [
+          61,
+          62.5,
+          21.41
+        ],
+        "size": [
+          22.93,
+          22.93,
+          6.64
+        ]
+      },
+      {
+        "id": "fan-pcb",
+        "name": "马达控制环板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "八枚灯珠的数量有官方依据。驱动板位置和内部线路均为结构推定。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "马达控制环板",
+        "level": "inferred",
+        "center": [
+          61,
+          62.5,
+          16.45
+        ],
+        "size": [
+          27.68,
+          27.68,
+          0.89
+        ]
+      },
+      {
+        "id": "aura-led",
+        "name": "八点可寻址灯环",
+        "kind": "lighting",
+        "grade": "observed",
+        "detail": "按华硕产品介绍的八枚可寻址 LED 建模。发光范围和色温为演示。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "八点可寻址灯环",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          17.284
+        ],
+        "size": [
+          24.01,
+          24.01,
+          0.798
+        ]
+      },
+      {
+        "id": "fan-label",
+        "name": "Champion 风机背标",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "早期同型号样机为 CF1225U12D，直流 12 V、0.58 A，现售批次的实际供货未核实。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "Champion 风机背标",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          13.52975
+        ],
+        "size": [
+          36.44586,
+          36.44586,
+          0.1335
+        ]
+      },
+      {
+        "id": "fan-lead",
+        "name": "风扇导线及灯线槽",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "对照背面照片还原红黄蓝黑线束和三芯灯线的共同去向。接线顺序与电气定义未实测。",
+        "explode": [
+          0,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "风扇导线及灯线槽",
+        "level": "inferred",
+        "center": [
+          46.93164,
+          31.10918,
+          9.46657
+        ],
+        "size": [
+          59.75673,
+          45.40836,
+          8.47314
+        ]
+      },
+      {
+        "id": "c14",
+        "name": "IEC C14 · 交流输入",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "三片入口。面向交流端且风扇在上时保护地朝下。采用公共库卡扣式插座，法兰和背面焊片尺寸按相近规格推定。",
+        "explode": [
+          54,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "IEC C14 · 交流输入",
+        "level": "observed",
+        "center": [
+          113,
+          26.45,
+          0.86
+        ],
+        "size": [
+          27,
+          31.4,
+          24.4
+        ]
+      },
+      {
+        "id": "ac-switch",
+        "name": "交流摇臂开关",
+        "kind": "switch",
+        "grade": "observed",
+        "detail": "正视时左侧为 O，右侧为 I。开关及边框按交流端照片拟合，内部机械轮廓仅供观察。",
+        "explode": [
+          54,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "交流摇臂开关",
+        "level": "observed",
+        "center": [
+          116.6736,
+          22.2,
+          -19.1
+        ],
+        "size": [
+          18.82719,
+          20.6,
+          14.6
+        ]
+      },
+      {
+        "id": "ac-window",
+        "name": "ROG 点阵透光窗",
+        "kind": "lighting",
+        "grade": "observed",
+        "detail": "交流端上缘独立透光窗。标志位置按华硕相片，发光结构由拆解图定位。",
+        "explode": [
+          54,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "ROG 点阵透光窗",
+        "level": "observed",
+        "center": [
+          122.3775,
+          73.02,
+          21.76
+        ],
+        "size": [
+          2.635,
+          56.7,
+          12.08
+        ]
+      },
+      {
+        "id": "mod-board",
+        "name": "直立模组子板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "按同型号早期拆解照片的孔阵、板边和锁扣定位。板厚、阻焊和交流版次间差异属推定。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "直立模组子板",
+        "level": "observed",
+        "center": [
+          12.14,
+          62.5,
+          -7.33
+        ],
+        "size": [
+          1.6,
+          116.47,
+          35.96
+        ]
+      },
+      {
+        "id": "mod-joints",
+        "name": "模组座焊盘与焊尾",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "按公件公针位置反推孔阵并单独建立焊点。无覆铜和引脚定义。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组座焊盘与焊尾",
+        "level": "inferred",
+        "center": [
+          13.61125,
+          64.55965,
+          -9.595
+        ],
+        "size": [
+          1.3275,
+          95.9707,
+          23.13108
+        ]
+      },
+      {
+        "id": "gpu-16",
+        "name": "12V-2x6 · 12 + 4",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "独立 12+4 针，四枚信号触点在下。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "12V-2x6 · 12 + 4",
+        "level": "observed",
+        "center": [
+          6.67,
+          24.9,
+          -1.275
+        ],
+        "size": [
+          16.34,
+          18.85,
+          11.25
+        ]
+      },
+      {
+        "id": "mb-18",
+        "name": "主板 ATX · 18 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主板 ATX · 18 针",
+        "level": "observed",
+        "center": [
+          6.665,
+          56.05,
+          -0.3775
+        ],
+        "size": [
+          16.33,
+          39,
+          11.185
+        ]
+      },
+      {
+        "id": "mb-10",
+        "name": "主板 ATX · 10 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主板 ATX · 10 针",
+        "level": "observed",
+        "center": [
+          6.665,
+          87.95,
+          -0.3775
+        ],
+        "size": [
+          16.33,
+          22.2,
+          11.185
+        ]
+      },
+      {
+        "id": "sata-1",
+        "name": "Peripheral / SATA / Molex · 6 针 · 1",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Peripheral / SATA / Molex · 6 针 · 1",
+        "level": "observed",
+        "center": [
+          6.665,
+          107.05,
+          -0.3775
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-1",
+        "name": "CPU / PCI-E · 8 针 · 1",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCI-E · 8 针 · 1",
+        "level": "observed",
+        "center": [
+          6.665,
+          24.9,
+          -17.2275
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-2",
+        "name": "CPU / PCI-E · 8 针 · 2",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCI-E · 8 针 · 2",
+        "level": "observed",
+        "center": [
+          6.665,
+          46.4,
+          -17.2275
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "cpu-3",
+        "name": "CPU / PCI-E · 8 针 · 3",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "CPU / PCI-E · 8 针 · 3",
+        "level": "observed",
+        "center": [
+          6.665,
+          64.85,
+          -17.2275
+        ],
+        "size": [
+          16.33,
+          18,
+          11.185
+        ]
+      },
+      {
+        "id": "sata-2",
+        "name": "Peripheral / SATA / Molex · 6 针 · 2",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Peripheral / SATA / Molex · 6 针 · 2",
+        "level": "observed",
+        "center": [
+          6.665,
+          83.5,
+          -17.2275
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "sata-3",
+        "name": "Peripheral / SATA / Molex · 6 针 · 3",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Peripheral / SATA / Molex · 6 针 · 3",
+        "level": "observed",
+        "center": [
+          6.665,
+          98.5,
+          -17.2275
+        ],
+        "size": [
+          16.33,
+          13.8,
+          11.185
+        ]
+      },
+      {
+        "id": "aura-sync",
+        "name": "Addressable Aura RGB · 2 针",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "单列双色灯控插位，上切角、下方孔。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Addressable Aura RGB · 2 针",
+        "level": "observed",
+        "center": [
+          6.6625,
+          111.5,
+          -17.34
+        ],
+        "size": [
+          16.325,
+          5.52,
+          10.94
+        ]
+      },
+      {
+        "id": "rating",
+        "name": "额定输出铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按实拍样机排版，额定电流及合并功率按现售官网核对。省略样机条码、区域贴、序列号与难辨认证细字。",
+        "explode": [
+          0,
+          0,
+          -43
+        ],
+        "side": "back",
+        "label": "额定输出铭牌",
+        "level": "observed",
+        "center": [
+          61,
+          62.5,
+          -31.632
+        ],
+        "size": [
+          123.8,
+          123.8,
+          0.224
+        ]
+      },
+      {
+        "id": "main-pcb",
+        "name": "主电路板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "主板背面按原价屋 34 号照片配准。板边、螺钉位及功率焊区可辨，绝缘间距及通孔内壁按图估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "主电路板",
+        "level": "inferred",
+        "center": [
+          62.315,
+          62.68,
+          -26.125
+        ],
+        "size": [
+          111.83,
+          113.84,
+          1.76
+        ]
+      },
+      {
+        "id": "standoffs",
+        "name": "底部隔离片与四支点",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "主板孔位对应早期实物。柱高、绝缘片及护套厚度由机身高度反推。",
+        "explode": [
+          0,
+          0,
+          -23
+        ],
+        "side": "front",
+        "label": "底部隔离片与四支点",
+        "level": "inferred",
+        "center": [
+          62.315,
+          62.68,
+          -28.95
+        ],
+        "size": [
+          111.83,
+          113.84,
+          3.92
+        ]
+      },
+      {
+        "id": "board-screws",
+        "name": "主板固定件",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "沉孔、垫圈直径和螺钉长度按同型号主板安装关系拟合。",
+        "explode": [
+          0,
+          0,
+          8
+        ],
+        "side": "front",
+        "label": "主板固定件",
+        "level": "inferred",
+        "center": [
+          63.8,
+          62.54,
+          -25.975
+        ],
+        "size": [
+          99.24649,
+          110.1065,
+          3.37
+        ]
+      },
+      {
+        "id": "pin-wells",
+        "name": "元件焊尾孔环",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "绕组、开关器件、电容与竖板插针的插孔按引脚轮廓反推。焊盘直径取近似值。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "元件焊尾孔环",
+        "level": "inferred",
+        "center": [
+          58.77454,
+          58.66388,
+          -26.968
+        ],
+        "size": [
+          83.32092,
+          100.20776,
+          0.076
+        ]
+      },
+      {
+        "id": "main-copper",
+        "name": "底面大电流焊区与端点",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "按原价屋 34 的外露焊锡区、过孔和焊脚分布定位。铜箔及互连只表示局部可见形状，未复原电气网络。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "底面大电流焊区与端点",
+        "level": "inferred",
+        "center": [
+          64.24444,
+          62.63484,
+          -27.395
+        ],
+        "size": [
+          106.15978,
+          111.8812,
+          0.93
+        ]
+      },
+      {
+        "id": "passives",
+        "name": "主板贴片阻容与封装焊盘",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "贴片位置与密度按原价屋 26、34 至 39 号图重绘，局部位置和数量推定。无器件标称值。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "主板贴片阻容与封装焊盘",
+        "level": "inferred",
+        "center": [
+          63.12,
+          62.475,
+          -27.3705
+        ],
+        "size": [
+          98.21,
+          104.16,
+          0.881
+        ]
+      },
+      {
+        "id": "filter-smd",
+        "name": "一次侧附近小信号器件",
+        "kind": "passive",
+        "grade": "inferred",
+        "detail": "按输入滤波和低压电路之间的实拍密度估计，未标明电路连通。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "一次侧附近小信号器件",
+        "level": "inferred",
+        "center": [
+          69.65,
+          32.89,
+          -24.8795
+        ],
+        "size": [
+          10.81,
+          27.03,
+          0.881
+        ]
+      },
+      {
+        "id": "sr-pad",
+        "name": "同步整流散热垫",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "背面功率管通过厚导热垫接触底板。形状按八枚封装和壳底距拟合。",
+        "explode": [
+          0,
+          0,
+          -20
+        ],
+        "side": "back",
+        "label": "同步整流散热垫",
+        "level": "inferred",
+        "center": [
+          44.05,
+          38.46,
+          -29.435
+        ],
+        "size": [
+          43.65,
+          6.55,
+          2.95
+        ]
+      },
+      {
+        "id": "sr-1",
+        "name": "同步整流管 1",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 1",
+        "level": "inferred",
+        "center": [
+          63.18,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-2",
+        "name": "同步整流管 2",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 2",
+        "level": "inferred",
+        "center": [
+          57.71,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-3",
+        "name": "同步整流管 3",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 3",
+        "level": "inferred",
+        "center": [
+          52.24,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-4",
+        "name": "同步整流管 4",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 4",
+        "level": "inferred",
+        "center": [
+          46.77,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-5",
+        "name": "同步整流管 5",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 5",
+        "level": "inferred",
+        "center": [
+          41.3,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-6",
+        "name": "同步整流管 6",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 6",
+        "level": "inferred",
+        "center": [
+          35.83,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-7",
+        "name": "同步整流管 7",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 7",
+        "level": "inferred",
+        "center": [
+          30.36,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "sr-8",
+        "name": "同步整流管 8",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "同步整流管 8",
+        "level": "inferred",
+        "center": [
+          24.89,
+          38.53,
+          -27.452
+        ],
+        "size": [
+          5.02,
+          6.15,
+          1.044
+        ]
+      },
+      {
+        "id": "driver",
+        "name": "隔离驱动封装",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "隔离驱动封装",
+        "level": "inferred",
+        "center": [
+          46.92,
+          52.96,
+          -28.1735
+        ],
+        "size": [
+          10.29,
+          10.378,
+          2.487
+        ]
+      },
+      {
+        "id": "resonant",
+        "name": "LLC 控制封装",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "LLC 控制封装",
+        "level": "inferred",
+        "center": [
+          75.41,
+          38.83,
+          -27.812
+        ],
+        "size": [
+          6,
+          9.9,
+          1.764
+        ]
+      },
+      {
+        "id": "standby",
+        "name": "待机转换封装",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "待机转换封装",
+        "level": "inferred",
+        "center": [
+          38.82,
+          93.12,
+          -27.812
+        ],
+        "size": [
+          5.99,
+          9.97,
+          1.764
+        ]
+      },
+      {
+        "id": "pfc-control",
+        "name": "功率因数校正控制封装",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "旧版两次拆解对应控制器末尾字母不同，此处只表示可辨认的控制功能。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "功率因数校正控制封装",
+        "level": "inferred",
+        "center": [
+          85.14,
+          68.17,
+          -27.805
+        ],
+        "size": [
+          6,
+          4.9,
+          1.75
+        ]
+      },
+      {
+        "id": "dc-aux-ic",
+        "name": "监测与待机整流封装",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "低压监测和待机整流对应样机背面两处。各批次型号及散热焊盘未确认。",
+        "explode": [
+          0,
+          0,
+          -12
+        ],
+        "side": "back",
+        "label": "监测与待机整流封装",
+        "level": "inferred",
+        "center": [
+          20.1775,
+          71.415,
+          -27.805
+        ],
+        "size": [
+          26.235,
+          43.57,
+          1.75
+        ]
+      },
+      {
+        "id": "buck-board",
+        "name": "小电压转换子板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "与主板和模组板垂直。早期实拆显示两只黑芯绕线电感、控制封装和风机连接器。",
+        "explode": [
+          0,
+          32,
+          9
+        ],
+        "side": "front",
+        "label": "小电压转换子板",
+        "level": "inferred",
+        "center": [
+          46.4,
+          7.6,
+          -7.39125
+        ],
+        "size": [
+          63.7,
+          1.58,
+          35.8575
+        ]
+      },
+      {
+        "id": "buck-core",
+        "name": "双降压磁件及滤波电容",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "原价屋 40。两只卧置黑芯线圈，漆包线为可见绕组的示意。",
+        "explode": [
+          0,
+          32,
+          9
+        ],
+        "side": "front",
+        "label": "双降压磁件及滤波电容",
+        "level": "inferred",
+        "center": [
+          45.32,
+          13.87115,
+          -6.35056
+        ],
+        "size": [
+          58.72,
+          11.3823,
+          27.33361
+        ]
+      },
+      {
+        "id": "buck-switch",
+        "name": "低压开关元件及驱动",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "原价屋 41 和 Overclockers.ua 样机显示背面一列开关管及独立控制封装，料号未移入现售版。",
+        "explode": [
+          0,
+          32,
+          9
+        ],
+        "side": "front",
+        "label": "低压开关元件及驱动",
+        "level": "inferred",
+        "center": [
+          32.985,
+          6.295,
+          -5.93
+        ],
+        "size": [
+          23.47,
+          1.03,
+          6.15
+        ]
+      },
+      {
+        "id": "buck-logic",
+        "name": "风扇与降压控制区",
+        "kind": "controller",
+        "grade": "inferred",
+        "detail": "对应原价屋 41。风扇调速、降压控制及旁路阻容位置按同版图片估读，封装引脚不表示连接。",
+        "explode": [
+          0,
+          32,
+          9
+        ],
+        "side": "front",
+        "label": "风扇与降压控制区",
+        "level": "inferred",
+        "center": [
+          47.915,
+          9.17,
+          -6.025
+        ],
+        "size": [
+          60.08,
+          8.22,
+          31.2
+        ]
+      },
+      {
+        "id": "buck-pins",
+        "name": "子板插针、滤波焊点与边缘孔",
+        "kind": "solder",
+        "grade": "inferred",
+        "detail": "各板几何关系按拆解样机。插针数量、通孔与焊点形式由同机曝光区估计。",
+        "explode": [
+          0,
+          32,
+          9
+        ],
+        "side": "front",
+        "label": "子板插针、滤波焊点与边缘孔",
+        "level": "inferred",
+        "center": [
+          45.21,
+          7.98,
+          -25.09465
+        ],
+        "size": [
+          52.58025,
+          3.18,
+          4.89071
+        ]
+      },
+      {
+        "id": "mod-filters",
+        "name": "模组子板固态滤波电容",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "原价屋 42 可数出十二只固态罐，包括插座之间的一排六只。仅按公开的电容规格示例，未将铭文套到其余位置。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组子板固态滤波电容",
+        "level": "inferred",
+        "center": [
+          7.2325,
+          65.025,
+          -4.99
+        ],
+        "size": [
+          8.215,
+          111.50999,
+          30.44
+        ]
+      },
+      {
+        "id": "mod-posts",
+        "name": "模组端固定柱、低矮插头与阻容",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "对照同型号拆解确定两只六角柱及侧边低压插头。其余小件仅表示机械布局。",
+        "explode": [
+          -25,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组端固定柱、低矮插头与阻容",
+        "level": "inferred",
+        "center": [
+          6.055,
+          61.0375,
+          -4.90895
+        ],
+        "size": [
+          13.31,
+          113.465,
+          31.8621
+        ]
+      },
+      {
+        "id": "input-board",
+        "name": "交流输入滤波板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "IEC C14 后侧的窄竖板与穿孔焊片，按原价屋 28、29 和 Overclockers.ua 拆解定位。",
+        "explode": [
+          54,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "交流输入滤波板",
+        "level": "inferred",
+        "center": [
+          104.705,
+          24.72,
+          -6.4
+        ],
+        "size": [
+          5.15,
+          32.25,
+          33.92
+        ]
+      },
+      {
+        "id": "earth",
+        "name": "机壳接地与绝缘护套",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "金属机壳与接地片的关系按实物位置估计，压接、线径与走向未测得。",
+        "explode": [
+          54,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "机壳接地与绝缘护套",
+        "level": "inferred",
+        "center": [
+          109.8962,
+          14.89606,
+          3.94436
+        ],
+        "size": [
+          25.27759,
+          24.08203,
+          12.18245
+        ]
+      },
+      {
+        "id": "emi",
+        "name": "输入电磁干扰滤波",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "原价屋记录两对 Y 电容、两只 X 电容与三只共模扼流圈。靠近输入子板的遮挡件按同机剖视推定。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "输入电磁干扰滤波",
+        "level": "inferred",
+        "center": [
+          94.54679,
+          52.30256,
+          -6.89499
+        ],
+        "size": [
+          35.2514,
+          99.84487,
+          36.91351
+        ]
+      },
+      {
+        "id": "inrush",
+        "name": "浪涌限制与旁路继电器",
+        "kind": "relay",
+        "grade": "inferred",
+        "detail": "原价屋 31 可读 HF32FA-G 和邻近热敏电阻，保险件与夹持方向估计。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "浪涌限制与旁路继电器",
+        "level": "inferred",
+        "center": [
+          108.43698,
+          86.6675,
+          -18.185
+        ],
+        "size": [
+          15.00603,
+          41.315,
+          13.99
+        ]
+      },
+      {
+        "id": "bridge",
+        "name": "双整流桥与绝缘片",
+        "kind": "rectifier",
+        "grade": "inferred",
+        "detail": "两枚整流桥由同一散热组件夹持。型号仅在早期资料中出现，现售版未确认。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "双整流桥与绝缘片",
+        "level": "inferred",
+        "center": [
+          82.395,
+          79.445,
+          -14.6425
+        ],
+        "size": [
+          40.41,
+          4.4,
+          25.885
+        ]
+      },
+      {
+        "id": "apfc",
+        "name": "有源功率因数校正级",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "按早期拆解的两管和一只升压二极管位置拟合，接触面隔垫及紧固件分层。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "有源功率因数校正级",
+        "level": "inferred",
+        "center": [
+          45.1,
+          79.51,
+          -15.16
+        ],
+        "size": [
+          32.1,
+          4.27,
+          24.85
+        ]
+      },
+      {
+        "id": "boost-coil",
+        "name": "PFC 环形电感",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "原价屋 26、31 和 46。主电容一侧直立环形电感，铜线节距按可见外圈估计。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "PFC 环形电感",
+        "level": "inferred",
+        "center": [
+          90.65,
+          102.38726,
+          -6.81772
+        ],
+        "size": [
+          14.55,
+          28.55752,
+          37.09455
+        ]
+      },
+      {
+        "id": "bulk",
+        "name": "主储能电容组",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "早期两份拆解均为 Rubycon 420 V、510 µF 和 330 µF，105 °C。此处还原两只不同直径的套管，并未核实现售批次。",
+        "explode": [
+          0,
+          -22,
+          27
+        ],
+        "side": "front",
+        "label": "主储能电容组",
+        "level": "inferred",
+        "center": [
+          54.90467,
+          102.98,
+          -7.875
+        ],
+        "size": [
+          52.95449,
+          28.08,
+          38.06
+        ]
+      },
+      {
+        "id": "llc-switch",
+        "name": "谐振半桥功率管",
+        "kind": "mosfet",
+        "grade": "inferred",
+        "detail": "原价屋样机的两枚开关管位于主散热器侧面，批次、封装细节与锁紧位置估计。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "谐振半桥功率管",
+        "level": "inferred",
+        "center": [
+          34.615,
+          86.625,
+          -15.055
+        ],
+        "size": [
+          21.01,
+          4.34,
+          25.06
+        ]
+      },
+      {
+        "id": "sink-body",
+        "name": "一体式黑色主散热器",
+        "kind": "heatsink",
+        "grade": "inferred",
+        "detail": "斜切散热齿和铣亮顶面按原价屋 26、33 配准。隐藏夹持背板的厚度按装配空间反推。",
+        "explode": [
+          0,
+          -13,
+          46
+        ],
+        "side": "front",
+        "label": "一体式黑色主散热器",
+        "level": "inferred",
+        "center": [
+          66.53,
+          74.15,
+          -5.1795
+        ],
+        "size": [
+          89.55999,
+          21.32,
+          36.061
+        ]
+      },
+      {
+        "id": "thermal-fix",
+        "name": "隔离垫、压片与锁紧螺钉",
+        "kind": "thermal",
+        "grade": "inferred",
+        "detail": "共同散热器上的多枚功率封装以金属背板贴合绝缘垫。厚度、孔距及预紧结构为示意。",
+        "explode": [
+          0,
+          -17,
+          32
+        ],
+        "side": "front",
+        "label": "隔离垫、压片与锁紧螺钉",
+        "level": "inferred",
+        "center": [
+          63.355,
+          83.02,
+          -9.58
+        ],
+        "size": [
+          78.83999,
+          14.57,
+          16.2
+        ]
+      },
+      {
+        "id": "resonance",
+        "name": "谐振磁件与隔离护片",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "主散热器下缘可见黑色磁芯、薄膜及绕组。阻隔片轮廓和被遮挡端按实物布局推定。",
+        "explode": [
+          0,
+          -17,
+          8
+        ],
+        "side": "front",
+        "label": "谐振磁件与隔离护片",
+        "level": "inferred",
+        "center": [
+          66.3225,
+          57.71,
+          -5.8975
+        ],
+        "size": [
+          20.245,
+          17.98,
+          22.765
+        ]
+      },
+      {
+        "id": "main-xfmr",
+        "name": "主变压器",
+        "kind": "transformer",
+        "grade": "inferred",
+        "detail": "按原价屋 26 的方芯、胶带、绝缘板和可见标识建模。绕线方向与磁芯截面仅为示意，省略批号码。",
+        "explode": [
+          0,
+          17,
+          8
+        ],
+        "side": "front",
+        "label": "主变压器",
+        "level": "inferred",
+        "center": [
+          39.59,
+          45.84,
+          -12.585
+        ],
+        "size": [
+          29.31,
+          26.62,
+          29.34
+        ]
+      },
+      {
+        "id": "aux-xfmr",
+        "name": "待机电源磁件",
+        "kind": "transformer",
+        "grade": "inferred",
+        "detail": "主变旁可见的小型磁件及胶带，归入待机支路。视线受挡，位置及引出端按示意。",
+        "explode": [
+          0,
+          17,
+          8
+        ],
+        "side": "front",
+        "label": "待机电源磁件",
+        "level": "inferred",
+        "center": [
+          68.21,
+          67.87,
+          -15.87
+        ],
+        "size": [
+          14.47,
+          15.42,
+          22.77
+        ]
+      },
+      {
+        "id": "secondary-filter",
+        "name": "二次侧滤波电容组",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "主变下缘三只 1500 µF 与一只 2200 µF 聚合物电容的数量按 Overclockers.ua 样机，电压 16 V。其余电容未加料号。",
+        "explode": [
+          0,
+          17,
+          8
+        ],
+        "side": "front",
+        "label": "二次侧滤波电容组",
+        "level": "inferred",
+        "center": [
+          39.715,
+          68.09,
+          -14.87
+        ],
+        "size": [
+          48.15,
+          88.36,
+          24.07
+        ]
+      }
+    ],
+    "skill": {
+      "category": "psu",
+      "scopeNote": "华硕 ROG Loki SFX-L 1000W 黑色版。外观按官网 ATX 3.1、12V-2x6 版。内部以早期 ATX 3.0 同型号拆解为结构参考，现售元件批次未核实。接口仅表示机械形状，未提供电气定义。",
+      "hide": [
+        "tray",
+        "side-a",
+        "side-b",
+        "dc-panel",
+        "fan-plate",
+        "fan-guard",
+        "fan-screws",
+        "panel-screws",
+        "fan-frame",
+        "brace",
+        "impeller",
+        "rotor-ring",
+        "bearing",
+        "stator",
+        "fan-pcb",
+        "fan-label",
+        "fan-lead",
+        "aura-led",
+        "rating",
+        "sr-pad",
+        "standoffs"
+      ],
+      "port": [
+        -1,
+        0,
+        0
+      ],
+      "focus": [
+        "gpu-16",
+        "mb-18",
+        "cpu-1"
+      ],
+      "emitting": true,
+      "lighting": {
+        "zones": [
+          {
+            "id": "fan"
+          },
+          {
+            "id": "badge"
+          }
+        ],
+        "location": "进风面与尾部点阵标牌",
+        "shape": "八点灯环和点阵窗",
+        "basis": "window",
+        "notes": "按模型发光区域模拟。分区数量和顺序不代表已经测得的灯珠或硬件地址。",
+        "sources": []
+      },
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "impeller",
+      "rotor-ring"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "rotor-ring"
+        ],
+        "center": [
+          -1.5,
+          0,
+          21.68
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1
+      }
+    ]
+  },
+  "power": {
+    "nodes": [
+      {
+        "id": "ac",
+        "label": "交流输入",
+        "parts": [
+          "c14",
+          "ac-switch",
+          "earth"
+        ],
+        "description": "华硕规格为 100–240 V 交流输入。正视交流端、风扇在上时，IEC C14 的接地片位于下方，摇臂开关紧挨插座。",
+        "hide": [],
+        "direction": [
+          1,
+          0.005,
+          0.008
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "observed",
+        "side": "front"
+      },
+      {
+        "id": "filter",
+        "label": "干扰抑制与浪涌限制",
+        "parts": [
+          "input-board",
+          "emi",
+          "inrush"
+        ],
+        "description": "原价屋的早期样机有两级滤波、三只共模电感、两对 Y 电容、两只 X 电容，以及热敏电阻和旁路继电器。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "ac-panel",
+          "ac-window",
+          "sink-body",
+          "c14",
+          "ac-switch",
+          "earth",
+          "boost-coil",
+          "bulk"
+        ],
+        "direction": [
+          0.85,
+          0.19,
+          0.83
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "rectify",
+        "label": "双桥整流",
+        "parts": [
+          "bridge"
+        ],
+        "description": "两只整流桥装在同一散热器上，把交流整流为脉动直流。两个早期拆解均观察到双桥，现售版的桥堆料号未确认。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "ac-panel",
+          "ac-window",
+          "sink-body",
+          "thermal-fix",
+          "bulk",
+          "emi",
+          "resonance",
+          "aux-xfmr"
+        ],
+        "direction": [
+          0.11,
+          1,
+          0.46
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "pfc",
+        "label": "有源功率因数校正",
+        "parts": [
+          "apfc",
+          "boost-coil",
+          "pfc-control"
+        ],
+        "description": "华硕确认采用有源 PFC。早期样机的大型环形电感紧邻高压电容，开关器件贴合主散热器。两篇拆解对控制器后缀的记录不同。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "ac-panel",
+          "ac-window",
+          "sink-body",
+          "thermal-fix",
+          "bulk",
+          "aux-xfmr"
+        ],
+        "direction": [
+          0.28,
+          0.32,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "bulk",
+        "label": "高压储能",
+        "parts": [
+          "bulk"
+        ],
+        "description": "两份早期拆解均报告两只 Rubycon 420 V、105 °C 电容，容量分别为 510 和 330 µF。现售版的品牌和容量未经拆机确认。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led"
+        ],
+        "direction": [
+          0.04,
+          -0.61,
+          1
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "llc",
+        "label": "半桥与谐振级",
+        "parts": [
+          "llc-switch",
+          "resonance",
+          "resonant",
+          "driver"
+        ],
+        "description": "原价屋样机采用半桥 LLC。功率开关和谐振磁件构成高频转换级，控制器及隔离驱动位于主板背面。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "ac-panel",
+          "ac-window",
+          "sink-body",
+          "bulk",
+          "thermal-fix",
+          "boost-coil",
+          "aux-xfmr"
+        ],
+        "direction": [
+          0.08,
+          -0.63,
+          1
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "isolate",
+        "label": "主变压器",
+        "parts": [
+          "main-xfmr"
+        ],
+        "description": "主变压器承担隔离及高频能量传递。磁芯轮廓、上下绝缘板及胶带按原价屋样机照片定位，绕组仅作结构示意。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led"
+        ],
+        "direction": [
+          0.03,
+          -0.18,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "sync",
+        "label": "12 V 同步整流",
+        "parts": [
+          "sr-1",
+          "sr-2",
+          "sr-3",
+          "sr-4",
+          "sr-5",
+          "sr-6",
+          "sr-7",
+          "sr-8"
+        ],
+        "description": "主板背面的八枚开关管用于同步整流。两次拆解记录了不同供应商，现售版只显示封装，印字作为独立样片提供。",
+        "hide": [
+          "tray",
+          "rating",
+          "standoffs",
+          "sr-pad"
+        ],
+        "direction": [
+          0,
+          0.01,
+          -1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "grade": "inferred",
+        "side": "back"
+      },
+      {
+        "id": "bus",
+        "label": "12 V 输出滤波",
+        "parts": [
+          "secondary-filter",
+          "main-copper"
+        ],
+        "description": "早期拆解可见主变附近的滤波电容和背面焊锡加强区。华硕标注 +12 V 最大电流为 83.3 A。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led"
+        ],
+        "direction": [
+          0.09,
+          0.19,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "low",
+        "label": "小电压降压",
+        "parts": [
+          "buck-board",
+          "buck-core",
+          "buck-logic",
+          "buck-switch",
+          "buck-pins"
+        ],
+        "description": "竖板上的两只电感和开关器件构成 +3.3 V 与 +5 V 两路降压。两路单项均为 20 A，合计 110 W。",
+        "hide": [
+          "side-a",
+          "side-b",
+          "dc-panel",
+          "fan-plate",
+          "fan-guard",
+          "fan-screws",
+          "panel-screws",
+          "fan-frame",
+          "brace",
+          "impeller",
+          "rotor-ring",
+          "bearing",
+          "stator",
+          "fan-pcb",
+          "fan-label",
+          "fan-lead",
+          "aura-led",
+          "ac-panel",
+          "ac-window",
+          "main-xfmr",
+          "secondary-filter",
+          "resonance"
+        ],
+        "direction": [
+          -0.04,
+          -0.94,
+          0.84
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "inferred",
+        "side": "front"
+      },
+      {
+        "id": "outputs",
+        "label": "模组输出",
+        "parts": [
+          "gpu-16",
+          "mb-18",
+          "mb-10",
+          "sata-1",
+          "cpu-1",
+          "cpu-2",
+          "cpu-3",
+          "sata-2",
+          "sata-3",
+          "mod-board",
+          "mod-filters"
+        ],
+        "description": "华硕现售版有一个 12V-2x6、主板 18+10、三个 CPU / PCI-E 共用座和三个外设座。右端单列两针为灯控。孔位仅作机械比对。",
+        "hide": [],
+        "direction": [
+          -1,
+          0,
+          0.001
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "observed",
+        "side": "front"
+      },
+      {
+        "id": "sb",
+        "label": "待机供电",
+        "parts": [
+          "standby",
+          "aux-xfmr"
+        ],
+        "description": "主输出尚未启动时，待机转换器提供 +5 VSB。华硕规格为 2.5 A、12.5 W。控制器位于主板背面，小磁件的位置按照片估计。",
+        "hide": [
+          "tray",
+          "rating",
+          "standoffs",
+          "sr-pad"
+        ],
+        "direction": [
+          -0.18,
+          0,
+          -1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "grade": "inferred",
+        "side": "back"
+      },
+      {
+        "id": "control",
+        "label": "监测与风扇控制",
+        "parts": [
+          "dc-aux-ic",
+          "buck-logic",
+          "resonant"
+        ],
+        "description": "监测、调速和谐振控制按功能关联。华硕列出过功率、过压、欠压、短路、过流及过温保护，内部检测方式与触发阈值未披露。",
+        "hide": [
+          "tray",
+          "rating",
+          "standoffs",
+          "sr-pad",
+          "side-a",
+          "side-b"
+        ],
+        "direction": [
+          0.17,
+          0.35,
+          -1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ],
+        "grade": "inferred",
+        "side": "back"
+      },
+      {
+        "id": "fan",
+        "label": "散热与灯控",
+        "parts": [
+          "fan-frame",
+          "impeller",
+          "aura-led",
+          "ac-window",
+          "aura-sync",
+          "fan-lead"
+        ],
+        "description": "120 mm 轴流风扇采用双滚珠轴承和八枚可寻址灯珠。薄型扇框及九叶轮廓以早期实拆为参照。演示转向依据叶型推定。",
+        "hide": [
+          "fan-guard",
+          "fan-screws",
+          "fan-plate"
+        ],
+        "direction": [
+          0.32,
+          0.35,
+          1
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "grade": "observed",
+        "side": "front"
+      }
+    ],
+    "links": [
+      {
+        "from": "ac",
+        "to": "filter",
+        "label": "交流输入"
+      },
+      {
+        "from": "filter",
+        "to": "rectify",
+        "label": "降噪后交流"
+      },
+      {
+        "from": "rectify",
+        "to": "pfc",
+        "label": "整流后直流"
+      },
+      {
+        "from": "pfc",
+        "to": "bulk",
+        "label": "高压直流"
+      },
+      {
+        "from": "bulk",
+        "to": "llc",
+        "label": "主功率"
+      },
+      {
+        "from": "llc",
+        "to": "isolate",
+        "label": "高频变换"
+      },
+      {
+        "from": "isolate",
+        "to": "sync",
+        "label": "隔离次级"
+      },
+      {
+        "from": "sync",
+        "to": "bus",
+        "label": "同步整流"
+      },
+      {
+        "from": "bus",
+        "to": "low",
+        "label": "12 V 降压输入"
+      },
+      {
+        "from": "bus",
+        "to": "outputs",
+        "label": "12 V"
+      },
+      {
+        "from": "low",
+        "to": "outputs",
+        "label": "3.3 V 与 5 V"
+      },
+      {
+        "from": "filter",
+        "to": "sb",
+        "label": "待机支路示意"
+      },
+      {
+        "from": "sb",
+        "to": "outputs",
+        "label": "5 VSB"
+      },
+      {
+        "from": "sb",
+        "to": "control",
+        "label": "辅助供电"
+      },
+      {
+        "from": "bus",
+        "to": "fan",
+        "label": "风机供电"
+      },
+      {
+        "from": "control",
+        "to": "fan",
+        "label": "调速",
+        "kind": "control"
+      },
+      {
+        "from": "control",
+        "to": "llc",
+        "label": "调节",
+        "kind": "control"
+      }
+    ],
+    "note": "功能图按华硕现售规格、原价屋和 Overclockers.ua 早期样机拆解整理。内部支路、控制关系与部分安装位置为推定，未测绘电气网络、针序或供电兼容性。"
+  },
+  "assembly": {
+    "id": "loki",
+    "sku": "ROG-LOKI-1000P-SFX-L-GAMING",
+    "category": "psu",
+    "rev": "1.0.0",
+    "hash": "v-a3056e4ecbf542",
+    "areas": [
+      {
+        "id": "tray",
+        "part": "tray",
+        "label": "折边底壳与内侧翻边",
+        "name": "折边底壳与内侧翻边",
+        "subtitle": "折边底壳与内侧翻边",
+        "title": "折边底壳与内侧翻边",
+        "description": "底面延伸至两侧的低翻边。厚度、止口与内部安装面按外观和早期实拆拟合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "chassis"
+      },
+      {
+        "id": "side-a",
+        "part": "side-a",
+        "label": "镜面装饰板",
+        "name": "镜面装饰板",
+        "subtitle": "镜面装饰板",
+        "title": "镜面装饰板",
+        "description": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "side-b",
+        "part": "side-b",
+        "label": "深灰侧板",
+        "name": "深灰侧板",
+        "subtitle": "深灰侧板",
+        "title": "深灰侧板",
+        "description": "两侧外观与字标方向不同。亮面位于交流入口同侧，侧面轮廓和斜缝按华硕正视图。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "ac-panel",
+        "part": "ac-panel",
+        "label": "交流端冲孔尾板",
+        "name": "交流端冲孔尾板",
+        "subtitle": "交流端冲孔尾板",
+        "title": "交流端冲孔尾板",
+        "description": "六安装孔，蜂巢排气窗与发光标牌。中面和外缘按华硕交流端正视图配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "dc-panel",
+        "part": "dc-panel",
+        "label": "模组接口侧冲压板",
+        "name": "模组接口侧冲压板",
+        "subtitle": "模组接口侧冲压板",
+        "title": "模组接口侧冲压板",
+        "description": "按原图上排共窗与下排分组开窗。锁扣上方保留插拔让位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "chassis"
+      },
+      {
+        "id": "panel-screws",
+        "part": "panel-screws",
+        "label": "交流与模组端沉头固定件",
+        "name": "交流与模组端沉头固定件",
+        "subtitle": "交流与模组端沉头固定件",
+        "title": "交流与模组端沉头固定件",
+        "description": "按各端正视图设四个十字槽，沉孔角度与牙长按安装空间推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-plate",
+        "part": "fan-plate",
+        "label": "进风面钢质盖框",
+        "name": "进风面钢质盖框",
+        "subtitle": "进风面钢质盖框",
+        "title": "进风面钢质盖框",
+        "description": "去掉斜向栅面后仍保留的圆开口钢盖。原价屋拆解 24 对应风扇紧固件、隐藏孔与孔缘。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "fan-screws",
+        "part": "fan-screws",
+        "label": "风扇固定十字槽螺钉",
+        "name": "风扇固定十字槽螺钉",
+        "subtitle": "风扇固定十字槽螺钉",
+        "title": "风扇固定十字槽螺钉",
+        "description": "四孔非对称。卸下外栅的照片中仍可见。替换罩复用这些孔时需核对螺钉长度。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-guard",
+        "part": "fan-guard",
+        "label": "斜向银黑装饰栅",
+        "name": "斜向银黑装饰栅",
+        "subtitle": "斜向银黑装饰栅",
+        "title": "斜向银黑装饰栅",
+        "description": "可独立移除。银面条、黑色底条与两角盖构成一片防护件。照片未给出条厚与连接方式，按轮廓拟合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "guard"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "120 mm 透明轴流风扇框",
+        "name": "120 mm 透明轴流风扇框",
+        "subtitle": "120 mm 透明轴流风扇框",
+        "title": "120 mm 透明轴流风扇框",
+        "description": "华硕注明 120 mm 双滚珠轴流风扇。框体参照原价屋和 Overclockers.ua 的同型号旧版拆解，Champion CF1225U12D 薄扇实报 120 × 120 × 15 mm，批次一致性及尺寸细节未确认。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "brace",
+        "part": "brace",
+        "label": "四臂轴座与线槽",
+        "name": "四臂轴座与线槽",
+        "subtitle": "四臂轴座与线槽",
+        "title": "四臂轴座与线槽",
+        "description": "从出风面观察为四臂，三窄一宽。线槽朝模组板。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "impeller",
+        "part": "impeller",
+        "label": "九叶透明叶轮与外缘导流环",
+        "name": "九叶透明叶轮与外缘导流环",
+        "subtitle": "九叶透明叶轮与外缘导流环",
+        "title": "九叶透明叶轮与外缘导流环",
+        "description": "按原价屋 24、27 两面极坐标展开数出九片。叶根、叶中、叶尖反求后掠，弯度、厚度和转向按进风侧翼型推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "rotor-ring",
+        "part": "rotor-ring",
+        "label": "转子钢杯、磁环与主轴",
+        "name": "转子钢杯、磁环与主轴",
+        "subtitle": "转子钢杯、磁环与主轴",
+        "title": "转子钢杯、磁环与主轴",
+        "description": "按外转子风扇一般机械结构推定。原拆解未展示剖切。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "bearing",
+        "part": "bearing",
+        "label": "双滚珠轴承组",
+        "name": "双滚珠轴承组",
+        "subtitle": "双滚珠轴承组",
+        "title": "双滚珠轴承组",
+        "description": "双滚珠结构按华硕规格，滚珠数量、间距与内外圈截面按微型轴承推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "stator",
+        "part": "stator",
+        "label": "定子铁芯与绕组",
+        "name": "定子铁芯与绕组",
+        "subtitle": "定子铁芯与绕组",
+        "title": "定子铁芯与绕组",
+        "description": "透明叶轮内可见定子所在区域。定子极数及匝数未拆证，仅表示结构关系。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "fan-pcb",
+        "part": "fan-pcb",
+        "label": "马达控制环板",
+        "name": "马达控制环板",
+        "subtitle": "马达控制环板",
+        "title": "马达控制环板",
+        "description": "八枚灯珠的数量有官方依据。驱动板位置和内部线路均为结构推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "aura-led",
+        "part": "aura-led",
+        "label": "八点可寻址灯环",
+        "name": "八点可寻址灯环",
+        "subtitle": "八点可寻址灯环",
+        "title": "八点可寻址灯环",
+        "description": "按华硕产品介绍的八枚可寻址 LED 建模。发光范围和色温为演示。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lighting"
+      },
+      {
+        "id": "fan-label",
+        "part": "fan-label",
+        "label": "Champion 风机背标",
+        "name": "Champion 风机背标",
+        "subtitle": "Champion 风机背标",
+        "title": "Champion 风机背标",
+        "description": "早期同型号样机为 CF1225U12D，直流 12 V、0.58 A，现售批次的实际供货未核实。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "fan-lead",
+        "part": "fan-lead",
+        "label": "风扇导线及灯线槽",
+        "name": "风扇导线及灯线槽",
+        "subtitle": "风扇导线及灯线槽",
+        "title": "风扇导线及灯线槽",
+        "description": "对照背面照片还原红黄蓝黑线束和三芯灯线的共同去向。接线顺序与电气定义未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "c14",
+        "part": "c14",
+        "label": "IEC C14 · 交流输入",
+        "name": "IEC C14 · 交流输入",
+        "subtitle": "IEC C14 · 交流输入",
+        "title": "IEC C14 · 交流输入",
+        "description": "三片入口。面向交流端且风扇在上时保护地朝下。采用公共库卡扣式插座，法兰和背面焊片尺寸按相近规格推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "ac-switch",
+        "part": "ac-switch",
+        "label": "交流摇臂开关",
+        "name": "交流摇臂开关",
+        "subtitle": "交流摇臂开关",
+        "title": "交流摇臂开关",
+        "description": "正视时左侧为 O，右侧为 I。开关及边框按交流端照片拟合，内部机械轮廓仅供观察。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "switch"
+      },
+      {
+        "id": "ac-window",
+        "part": "ac-window",
+        "label": "ROG 点阵透光窗",
+        "name": "ROG 点阵透光窗",
+        "subtitle": "ROG 点阵透光窗",
+        "title": "ROG 点阵透光窗",
+        "description": "交流端上缘独立透光窗。标志位置按华硕相片，发光结构由拆解图定位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "lighting"
+      },
+      {
+        "id": "mod-board",
+        "part": "mod-board",
+        "label": "直立模组子板",
+        "name": "直立模组子板",
+        "subtitle": "直立模组子板",
+        "title": "直立模组子板",
+        "description": "按同型号早期拆解照片的孔阵、板边和锁扣定位。板厚、阻焊和交流版次间差异属推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "mod-joints",
+        "part": "mod-joints",
+        "label": "模组座焊盘与焊尾",
+        "name": "模组座焊盘与焊尾",
+        "subtitle": "模组座焊盘与焊尾",
+        "title": "模组座焊盘与焊尾",
+        "description": "按公件公针位置反推孔阵并单独建立焊点。无覆铜和引脚定义。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "gpu-16",
+        "part": "gpu-16",
+        "label": "12V-2x6 · 12 + 4",
+        "name": "12V-2x6 · 12 + 4",
+        "subtitle": "12V-2x6 · 12 + 4",
+        "title": "12V-2x6 · 12 + 4",
+        "description": "独立 12+4 针，四枚信号触点在下。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "mb-18",
+        "part": "mb-18",
+        "label": "主板 ATX · 18 针",
+        "name": "主板 ATX · 18 针",
+        "subtitle": "主板 ATX · 18 针",
+        "title": "主板 ATX · 18 针",
+        "description": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "mb-10",
+        "part": "mb-10",
+        "label": "主板 ATX · 10 针",
+        "name": "主板 ATX · 10 针",
+        "subtitle": "主板 ATX · 10 针",
+        "title": "主板 ATX · 10 针",
+        "description": "两只不同宽度的插座共同对应主板电源线。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "sata-1",
+        "part": "sata-1",
+        "label": "Peripheral / SATA / Molex · 6 针 · 1",
+        "name": "Peripheral / SATA / Molex · 6 针 · 1",
+        "subtitle": "Peripheral / SATA / Molex · 6 针 · 1",
+        "title": "Peripheral / SATA / Molex · 6 针 · 1",
+        "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-1",
+        "part": "cpu-1",
+        "label": "CPU / PCI-E · 8 针 · 1",
+        "name": "CPU / PCI-E · 8 针 · 1",
+        "subtitle": "CPU / PCI-E · 8 针 · 1",
+        "title": "CPU / PCI-E · 8 针 · 1",
+        "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-2",
+        "part": "cpu-2",
+        "label": "CPU / PCI-E · 8 针 · 2",
+        "name": "CPU / PCI-E · 8 针 · 2",
+        "subtitle": "CPU / PCI-E · 8 针 · 2",
+        "title": "CPU / PCI-E · 8 针 · 2",
+        "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "cpu-3",
+        "part": "cpu-3",
+        "label": "CPU / PCI-E · 8 针 · 3",
+        "name": "CPU / PCI-E · 8 针 · 3",
+        "subtitle": "CPU / PCI-E · 8 针 · 3",
+        "title": "CPU / PCI-E · 8 针 · 3",
+        "description": "CPU 和 PCI-E 共用外形。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "sata-2",
+        "part": "sata-2",
+        "label": "Peripheral / SATA / Molex · 6 针 · 2",
+        "name": "Peripheral / SATA / Molex · 6 针 · 2",
+        "subtitle": "Peripheral / SATA / Molex · 6 针 · 2",
+        "title": "Peripheral / SATA / Molex · 6 针 · 2",
+        "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "sata-3",
+        "part": "sata-3",
+        "label": "Peripheral / SATA / Molex · 6 针 · 3",
+        "name": "Peripheral / SATA / Molex · 6 针 · 3",
+        "subtitle": "Peripheral / SATA / Molex · 6 针 · 3",
+        "title": "Peripheral / SATA / Molex · 6 针 · 3",
+        "description": "外设供电座。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "aura-sync",
+        "part": "aura-sync",
+        "label": "Addressable Aura RGB · 2 针",
+        "name": "Addressable Aura RGB · 2 针",
+        "subtitle": "Addressable Aura RGB · 2 针",
+        "title": "Addressable Aura RGB · 2 针",
+        "description": "单列双色灯控插位，上切角、下方孔。面向模组端，卡扣朝上。内部深度与不可见端子按同间距结构推定，仅表达机械外形。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "rating",
+        "part": "rating",
+        "label": "额定输出铭牌",
+        "name": "额定输出铭牌",
+        "subtitle": "额定输出铭牌",
+        "title": "额定输出铭牌",
+        "description": "按实拍样机排版，额定电流及合并功率按现售官网核对。省略样机条码、区域贴、序列号与难辨认证细字。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "main-pcb",
+        "part": "main-pcb",
+        "label": "主电路板",
+        "name": "主电路板",
+        "subtitle": "主电路板",
+        "title": "主电路板",
+        "description": "主板背面按原价屋 34 号照片配准。板边、螺钉位及功率焊区可辨，绝缘间距及通孔内壁按图估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "standoffs",
+        "part": "standoffs",
+        "label": "底部隔离片与四支点",
+        "name": "底部隔离片与四支点",
+        "subtitle": "底部隔离片与四支点",
+        "title": "底部隔离片与四支点",
+        "description": "主板孔位对应早期实物。柱高、绝缘片及护套厚度由机身高度反推。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "board-screws",
+        "part": "board-screws",
+        "label": "主板固定件",
+        "name": "主板固定件",
+        "subtitle": "主板固定件",
+        "title": "主板固定件",
+        "description": "沉孔、垫圈直径和螺钉长度按同型号主板安装关系拟合。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "pin-wells",
+        "part": "pin-wells",
+        "label": "元件焊尾孔环",
+        "name": "元件焊尾孔环",
+        "subtitle": "元件焊尾孔环",
+        "title": "元件焊尾孔环",
+        "description": "绕组、开关器件、电容与竖板插针的插孔按引脚轮廓反推。焊盘直径取近似值。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "main-copper",
+        "part": "main-copper",
+        "label": "底面大电流焊区与端点",
+        "name": "底面大电流焊区与端点",
+        "subtitle": "底面大电流焊区与端点",
+        "title": "底面大电流焊区与端点",
+        "description": "按原价屋 34 的外露焊锡区、过孔和焊脚分布定位。铜箔及互连只表示局部可见形状，未复原电气网络。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "passives",
+        "part": "passives",
+        "label": "主板贴片阻容与封装焊盘",
+        "name": "主板贴片阻容与封装焊盘",
+        "subtitle": "主板贴片阻容与封装焊盘",
+        "title": "主板贴片阻容与封装焊盘",
+        "description": "贴片位置与密度按原价屋 26、34 至 39 号图重绘，局部位置和数量推定。无器件标称值。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "passive"
+      },
+      {
+        "id": "filter-smd",
+        "part": "filter-smd",
+        "label": "一次侧附近小信号器件",
+        "name": "一次侧附近小信号器件",
+        "subtitle": "一次侧附近小信号器件",
+        "title": "一次侧附近小信号器件",
+        "description": "按输入滤波和低压电路之间的实拍密度估计，未标明电路连通。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "passive"
+      },
+      {
+        "id": "sr-pad",
+        "part": "sr-pad",
+        "label": "同步整流散热垫",
+        "name": "同步整流散热垫",
+        "subtitle": "同步整流散热垫",
+        "title": "同步整流散热垫",
+        "description": "背面功率管通过厚导热垫接触底板。形状按八枚封装和壳底距拟合。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "thermal"
+      },
+      {
+        "id": "sr-1",
+        "part": "sr-1",
+        "label": "同步整流管 1",
+        "name": "同步整流管 1",
+        "subtitle": "同步整流管 1",
+        "title": "同步整流管 1",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-2",
+        "part": "sr-2",
+        "label": "同步整流管 2",
+        "name": "同步整流管 2",
+        "subtitle": "同步整流管 2",
+        "title": "同步整流管 2",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-3",
+        "part": "sr-3",
+        "label": "同步整流管 3",
+        "name": "同步整流管 3",
+        "subtitle": "同步整流管 3",
+        "title": "同步整流管 3",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-4",
+        "part": "sr-4",
+        "label": "同步整流管 4",
+        "name": "同步整流管 4",
+        "subtitle": "同步整流管 4",
+        "title": "同步整流管 4",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-5",
+        "part": "sr-5",
+        "label": "同步整流管 5",
+        "name": "同步整流管 5",
+        "subtitle": "同步整流管 5",
+        "title": "同步整流管 5",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-6",
+        "part": "sr-6",
+        "label": "同步整流管 6",
+        "name": "同步整流管 6",
+        "subtitle": "同步整流管 6",
+        "title": "同步整流管 6",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-7",
+        "part": "sr-7",
+        "label": "同步整流管 7",
+        "name": "同步整流管 7",
+        "subtitle": "同步整流管 7",
+        "title": "同步整流管 7",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sr-8",
+        "part": "sr-8",
+        "label": "同步整流管 8",
+        "name": "同步整流管 8",
+        "subtitle": "同步整流管 8",
+        "title": "同步整流管 8",
+        "description": "早期拆解均为八枚背面同步整流管，实拍间的供应商与型号有差异。此处按功率封装估计，未标现售料号。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "mosfet"
+      },
+      {
+        "id": "driver",
+        "part": "driver",
+        "label": "隔离驱动封装",
+        "name": "隔离驱动封装",
+        "subtitle": "隔离驱动封装",
+        "title": "隔离驱动封装",
+        "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "resonant",
+        "part": "resonant",
+        "label": "LLC 控制封装",
+        "name": "LLC 控制封装",
+        "subtitle": "LLC 控制封装",
+        "title": "LLC 控制封装",
+        "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "standby",
+        "part": "standby",
+        "label": "待机转换封装",
+        "name": "待机转换封装",
+        "subtitle": "待机转换封装",
+        "title": "待机转换封装",
+        "description": "实拍来源为原价屋同型号早期样机，现售版具体芯片及批号未核准。保留封装轮廓及独立样片。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "pfc-control",
+        "part": "pfc-control",
+        "label": "功率因数校正控制封装",
+        "name": "功率因数校正控制封装",
+        "subtitle": "功率因数校正控制封装",
+        "title": "功率因数校正控制封装",
+        "description": "旧版两次拆解对应控制器末尾字母不同，此处只表示可辨认的控制功能。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "dc-aux-ic",
+        "part": "dc-aux-ic",
+        "label": "监测与待机整流封装",
+        "name": "监测与待机整流封装",
+        "subtitle": "监测与待机整流封装",
+        "title": "监测与待机整流封装",
+        "description": "低压监测和待机整流对应样机背面两处。各批次型号及散热焊盘未确认。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "controller"
+      },
+      {
+        "id": "buck-board",
+        "part": "buck-board",
+        "label": "小电压转换子板",
+        "name": "小电压转换子板",
+        "subtitle": "小电压转换子板",
+        "title": "小电压转换子板",
+        "description": "与主板和模组板垂直。早期实拆显示两只黑芯绕线电感、控制封装和风机连接器。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "buck-core",
+        "part": "buck-core",
+        "label": "双降压磁件及滤波电容",
+        "name": "双降压磁件及滤波电容",
+        "subtitle": "双降压磁件及滤波电容",
+        "title": "双降压磁件及滤波电容",
+        "description": "原价屋 40。两只卧置黑芯线圈，漆包线为可见绕组的示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "buck-switch",
+        "part": "buck-switch",
+        "label": "低压开关元件及驱动",
+        "name": "低压开关元件及驱动",
+        "subtitle": "低压开关元件及驱动",
+        "title": "低压开关元件及驱动",
+        "description": "原价屋 41 和 Overclockers.ua 样机显示背面一列开关管及独立控制封装，料号未移入现售版。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "buck-logic",
+        "part": "buck-logic",
+        "label": "风扇与降压控制区",
+        "name": "风扇与降压控制区",
+        "subtitle": "风扇与降压控制区",
+        "title": "风扇与降压控制区",
+        "description": "对应原价屋 41。风扇调速、降压控制及旁路阻容位置按同版图片估读，封装引脚不表示连接。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "controller"
+      },
+      {
+        "id": "buck-pins",
+        "part": "buck-pins",
+        "label": "子板插针、滤波焊点与边缘孔",
+        "name": "子板插针、滤波焊点与边缘孔",
+        "subtitle": "子板插针、滤波焊点与边缘孔",
+        "title": "子板插针、滤波焊点与边缘孔",
+        "description": "各板几何关系按拆解样机。插针数量、通孔与焊点形式由同机曝光区估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "mod-filters",
+        "part": "mod-filters",
+        "label": "模组子板固态滤波电容",
+        "name": "模组子板固态滤波电容",
+        "subtitle": "模组子板固态滤波电容",
+        "title": "模组子板固态滤波电容",
+        "description": "原价屋 42 可数出十二只固态罐，包括插座之间的一排六只。仅按公开的电容规格示例，未将铭文套到其余位置。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "mod-posts",
+        "part": "mod-posts",
+        "label": "模组端固定柱、低矮插头与阻容",
+        "name": "模组端固定柱、低矮插头与阻容",
+        "subtitle": "模组端固定柱、低矮插头与阻容",
+        "title": "模组端固定柱、低矮插头与阻容",
+        "description": "对照同型号拆解确定两只六角柱及侧边低压插头。其余小件仅表示机械布局。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "input-board",
+        "part": "input-board",
+        "label": "交流输入滤波板",
+        "name": "交流输入滤波板",
+        "subtitle": "交流输入滤波板",
+        "title": "交流输入滤波板",
+        "description": "IEC C14 后侧的窄竖板与穿孔焊片，按原价屋 28、29 和 Overclockers.ua 拆解定位。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "earth",
+        "part": "earth",
+        "label": "机壳接地与绝缘护套",
+        "name": "机壳接地与绝缘护套",
+        "subtitle": "机壳接地与绝缘护套",
+        "title": "机壳接地与绝缘护套",
+        "description": "金属机壳与接地片的关系按实物位置估计，压接、线径与走向未测得。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "emi",
+        "part": "emi",
+        "label": "输入电磁干扰滤波",
+        "name": "输入电磁干扰滤波",
+        "subtitle": "输入电磁干扰滤波",
+        "title": "输入电磁干扰滤波",
+        "description": "原价屋记录两对 Y 电容、两只 X 电容与三只共模扼流圈。靠近输入子板的遮挡件按同机剖视推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "inrush",
+        "part": "inrush",
+        "label": "浪涌限制与旁路继电器",
+        "name": "浪涌限制与旁路继电器",
+        "subtitle": "浪涌限制与旁路继电器",
+        "title": "浪涌限制与旁路继电器",
+        "description": "原价屋 31 可读 HF32FA-G 和邻近热敏电阻，保险件与夹持方向估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "relay"
+      },
+      {
+        "id": "bridge",
+        "part": "bridge",
+        "label": "双整流桥与绝缘片",
+        "name": "双整流桥与绝缘片",
+        "subtitle": "双整流桥与绝缘片",
+        "title": "双整流桥与绝缘片",
+        "description": "两枚整流桥由同一散热组件夹持。型号仅在早期资料中出现，现售版未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rectifier"
+      },
+      {
+        "id": "apfc",
+        "part": "apfc",
+        "label": "有源功率因数校正级",
+        "name": "有源功率因数校正级",
+        "subtitle": "有源功率因数校正级",
+        "title": "有源功率因数校正级",
+        "description": "按早期拆解的两管和一只升压二极管位置拟合，接触面隔垫及紧固件分层。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "boost-coil",
+        "part": "boost-coil",
+        "label": "PFC 环形电感",
+        "name": "PFC 环形电感",
+        "subtitle": "PFC 环形电感",
+        "title": "PFC 环形电感",
+        "description": "原价屋 26、31 和 46。主电容一侧直立环形电感，铜线节距按可见外圈估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "bulk",
+        "part": "bulk",
+        "label": "主储能电容组",
+        "name": "主储能电容组",
+        "subtitle": "主储能电容组",
+        "title": "主储能电容组",
+        "description": "早期两份拆解均为 Rubycon 420 V、510 µF 和 330 µF，105 °C。此处还原两只不同直径的套管，并未核实现售批次。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "llc-switch",
+        "part": "llc-switch",
+        "label": "谐振半桥功率管",
+        "name": "谐振半桥功率管",
+        "subtitle": "谐振半桥功率管",
+        "title": "谐振半桥功率管",
+        "description": "原价屋样机的两枚开关管位于主散热器侧面，批次、封装细节与锁紧位置估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mosfet"
+      },
+      {
+        "id": "sink-body",
+        "part": "sink-body",
+        "label": "一体式黑色主散热器",
+        "name": "一体式黑色主散热器",
+        "subtitle": "一体式黑色主散热器",
+        "title": "一体式黑色主散热器",
+        "description": "斜切散热齿和铣亮顶面按原价屋 26、33 配准。隐藏夹持背板的厚度按装配空间反推。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "thermal-fix",
+        "part": "thermal-fix",
+        "label": "隔离垫、压片与锁紧螺钉",
+        "name": "隔离垫、压片与锁紧螺钉",
+        "subtitle": "隔离垫、压片与锁紧螺钉",
+        "title": "隔离垫、压片与锁紧螺钉",
+        "description": "共同散热器上的多枚功率封装以金属背板贴合绝缘垫。厚度、孔距及预紧结构为示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "thermal"
+      },
+      {
+        "id": "resonance",
+        "part": "resonance",
+        "label": "谐振磁件与隔离护片",
+        "name": "谐振磁件与隔离护片",
+        "subtitle": "谐振磁件与隔离护片",
+        "title": "谐振磁件与隔离护片",
+        "description": "主散热器下缘可见黑色磁芯、薄膜及绕组。阻隔片轮廓和被遮挡端按实物布局推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "main-xfmr",
+        "part": "main-xfmr",
+        "label": "主变压器",
+        "name": "主变压器",
+        "subtitle": "主变压器",
+        "title": "主变压器",
+        "description": "按原价屋 26 的方芯、胶带、绝缘板和可见标识建模。绕线方向与磁芯截面仅为示意，省略批号码。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "aux-xfmr",
+        "part": "aux-xfmr",
+        "label": "待机电源磁件",
+        "name": "待机电源磁件",
+        "subtitle": "待机电源磁件",
+        "title": "待机电源磁件",
+        "description": "主变旁可见的小型磁件及胶带，归入待机支路。视线受挡，位置及引出端按示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "secondary-filter",
+        "part": "secondary-filter",
+        "label": "二次侧滤波电容组",
+        "name": "二次侧滤波电容组",
+        "subtitle": "二次侧滤波电容组",
+        "title": "二次侧滤波电容组",
+        "description": "主变下缘三只 1500 µF 与一只 2200 µF 聚合物电容的数量按 Overclockers.ua 样机，电压 16 V。其余电容未加料号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      }
+    ],
+    "scope": "华硕 ROG Loki SFX-L 1000W 黑色版。外观按官网 ATX 3.1、12V-2x6 版。内部以早期 ATX 3.0 同型号拆解为结构参考，现售元件批次未核实。接口仅表示机械形状，未提供电气定义。",
+    "width": 125,
+    "height": 125,
+    "depth": 63.5,
+    "missing": [],
+    "dies": []
+  }
+}

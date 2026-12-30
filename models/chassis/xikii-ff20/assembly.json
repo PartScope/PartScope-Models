@@ -1,0 +1,1929 @@
+{
+  "name": "FF20 Hyperion Mini",
+  "info": {
+    "modelLimits": {
+      "board": {
+        "ids": [
+          "rog-strix-x870-i-gaming-wifi"
+        ],
+        "label": "ROG STRIX X870-I GAMING WIFI"
+      },
+      "gpu": {
+        "ids": [
+          "rog-astral-rtx-5080-ff20-pcb",
+          "rog-astral-rtx-5090-ff20-pcb"
+        ],
+        "label": "ROG ASTRAL RTX 5080 / 5090 · FF20 专用拆散热器裸板"
+      },
+      "psu": {
+        "ids": [
+          "loki",
+          "rog-loki-1200p-sfx-l-gaming"
+        ],
+        "label": "ROG Loki SFX-L · 1000 W / 1200 W"
+      },
+      "cooler": {
+        "ids": [
+          "xikii-ff20-block"
+        ],
+        "label": "XiKii FF20 专用一体式水冷头"
+      }
+    },
+    "frontIO": [
+      {
+        "at": [
+          80.99998,
+          -99,
+          13.5
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "source": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=1065",
+        "fixed": [
+          [
+            120.32998,
+            -120,
+            13.5
+          ],
+          [
+            114.99998,
+            -120,
+            13.5
+          ],
+          [
+            103.99998,
+            -120,
+            13.5
+          ],
+          [
+            91.99998,
+            -120,
+            13.5
+          ],
+          [
+            84.09998,
+            -117.7,
+            13.5
+          ],
+          [
+            80.99998,
+            -110,
+            13.5
+          ],
+          [
+            80.99998,
+            -99,
+            13.5
+          ]
+        ],
+        "hide": [
+          "lead-typeE",
+          "lead-typeE-tail",
+          "lead-typeE-plug",
+          "type-e-elbow"
+        ],
+        "radius": 2.08,
+        "type": "typeE"
+      },
+      {
+        "at": [
+          74.99998,
+          -99,
+          24.3
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "source": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=1045",
+        "fixed": [
+          [
+            120.32998,
+            -120,
+            24.3
+          ],
+          [
+            114.99998,
+            -120,
+            24.3
+          ],
+          [
+            103.99998,
+            -120,
+            24.3
+          ],
+          [
+            85.99998,
+            -120,
+            24.3
+          ],
+          [
+            78.09998,
+            -117.7,
+            24.3
+          ],
+          [
+            74.99998,
+            -110,
+            24.3
+          ],
+          [
+            74.99998,
+            -99,
+            24.3
+          ]
+        ],
+        "hide": [
+          "lead-panel",
+          "lead-panel-tail",
+          "lead-panel-plug"
+        ],
+        "radius": 1.17,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "pass-upper-loom",
+          "owner": "tray",
+          "label": "上部穿线窗",
+          "role": "window",
+          "at": [
+            56,
+            99,
+            -0.1499999999999997
+          ],
+          "size": [
+            51,
+            18,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              56,
+              99,
+              -0.1499999999999997
+            ],
+            "size": [
+              47.2,
+              14.2,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "pass-lower-loom",
+          "owner": "tray",
+          "label": "下方穿线窗",
+          "role": "window",
+          "at": [
+            57,
+            -45,
+            -0.1499999999999997
+          ],
+          "size": [
+            54,
+            17,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              57,
+              -45,
+              -0.1499999999999997
+            ],
+            "size": [
+              50.2,
+              13.2,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "forward",
+          "owner": "loom-hangers",
+          "label": "机鼻下线仓",
+          "role": "channel",
+          "at": [
+            58,
+            -81,
+            13
+          ],
+          "size": [
+            59,
+            41,
+            69
+          ]
+        },
+        {
+          "id": "eps-pocket",
+          "owner": "tray",
+          "label": "CPU 上方板缘",
+          "role": "channel",
+          "at": [
+            14,
+            115.8,
+            22
+          ],
+          "size": [
+            52,
+            7.25,
+            30
+          ]
+        },
+        {
+          "id": "eps-return",
+          "owner": "tray",
+          "label": "沿主板上缘回送 EPS",
+          "role": "channel",
+          "at": [
+            -66,
+            116.26,
+            54.9
+          ],
+          "size": [
+            135,
+            6.28,
+            10
+          ]
+        },
+        {
+          "id": "eps-near",
+          "owner": "tray",
+          "label": "后 I/O 旁 EPS 入口",
+          "role": "channel",
+          "at": [
+            -142,
+            113.61,
+            39
+          ],
+          "size": [
+            20,
+            10.9,
+            24
+          ]
+        },
+        {
+          "id": "atx-wrap",
+          "owner": "tray",
+          "label": "内存外侧短弯",
+          "role": "channel",
+          "at": [
+            36,
+            58,
+            32
+          ],
+          "size": [
+            25,
+            52,
+            31
+          ]
+        },
+        {
+          "id": "card-branch",
+          "owner": "gpu-well",
+          "label": "裸卡尾部支线",
+          "role": "channel",
+          "at": [
+            41,
+            -84,
+            -20
+          ],
+          "size": [
+            39,
+            37,
+            21
+          ]
+        },
+        {
+          "id": "panel-branch",
+          "owner": "loom-hangers",
+          "label": "前板双线分流",
+          "role": "channel",
+          "at": [
+            54,
+            -19,
+            21
+          ],
+          "size": [
+            33,
+            53,
+            25
+          ]
+        },
+        {
+          "id": "pwm-corner",
+          "owner": "roof-ribs",
+          "label": "相邻扇框共同出线处",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -19,
+            119.2,
+            55
+          ],
+          "size": [
+            20,
+            14,
+            15
+          ]
+        },
+        {
+          "id": "water-back",
+          "owner": "water-ports",
+          "label": "机尾水冷快插",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -163,
+            11.7,
+            -35
+          ],
+          "size": [
+            14,
+            54,
+            25
+          ]
+        },
+        {
+          "id": "water-bridge",
+          "owner": "bridge",
+          "label": "顶部透明跨桥",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -66.5,
+            116.4,
+            0
+          ],
+          "size": [
+            67,
+            5,
+            97
+          ]
+        },
+        {
+          "id": "iec",
+          "owner": "loki-seat",
+          "label": "电源交流口",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -159,
+            -95,
+            36
+          ],
+          "size": [
+            10,
+            26,
+            33
+          ]
+        }
+      ],
+      "passages": [],
+      "patterns": [
+        {
+          "id": "atx-side",
+          "label": "24 针沿内存外侧回弯",
+          "family": "atx",
+          "via": [
+            "forward",
+            "atx-wrap"
+          ],
+          "steps": [
+            "按线材标记接好 Loki 电源端，沿机鼻空位送至板端。",
+            "由内存外缘回弯到 24 针，接头附近留出装拆距离。"
+          ],
+          "evidence": [
+            "mb-turn",
+            "loom"
+          ]
+        },
+        {
+          "id": "eps-edge",
+          "label": "CPU 上缘预穿",
+          "family": "eps",
+          "via": [
+            "forward",
+            "pass-upper-loom",
+            "eps-pocket",
+            "eps-return",
+            "eps-near"
+          ],
+          "steps": [
+            "先绕至板托背面，再从靠近 CPU 上部的过线窗回到板面，藏在上缘。",
+            "沿上跨桥外缘回送到后 I/O 一角，不跨冷头和叶轮。过窗点及弯曲余量按照片推定。"
+          ],
+          "evidence": [
+            "eps-loop",
+            "proto-psu",
+            "x870i-layout"
+          ]
+        },
+        {
+          "id": "card-short",
+          "label": "裸卡供电",
+          "family": "gpu",
+          "via": [
+            "forward",
+            "card-branch"
+          ],
+          "steps": [
+            "先接显卡专用支线，沿冷板下缘进入卡尾接头。",
+            "检查插头完全到位，再核对直线余量。不可用通用模组线替换。"
+          ],
+          "evidence": [
+            "card-turn",
+            "loom"
+          ]
+        },
+        {
+          "id": "panel-io",
+          "label": "开关与重启",
+          "family": "panel",
+          "via": [
+            "panel-branch"
+          ],
+          "steps": [
+            "将下部小板引线接到 FPS 子卡前面板接头，避开 24 针。",
+            "两针路线只对应开机，另行核对重启端针序。"
+          ],
+          "evidence": [
+            "fps",
+            "switch",
+            "x870i-layout"
+          ]
+        },
+        {
+          "id": "usb-c",
+          "label": "前置双口共用 Type-E",
+          "family": "type-e",
+          "via": [
+            "panel-branch"
+          ],
+          "steps": [
+            "先装随附的直角转向头，再沿右侧板边插上 USB-C 线。"
+          ],
+          "evidence": [
+            "type-e",
+            "x870i-layout"
+          ]
+        },
+        {
+          "id": "pwm-pair",
+          "label": "两扇近角出线",
+          "family": "pwm",
+          "via": [
+            "pwm-corner"
+          ],
+          "steps": [
+            "顶扇均朝机内送风。将两处出线口转到相邻的角，顺着框边回接 CPU_FAN 和另一可用风扇针座。"
+          ],
+          "evidence": [
+            "slim-center",
+            "slim-pwm",
+            "slim-mount"
+          ]
+        },
+        {
+          "id": "water-shared",
+          "label": "共用冷头与外接循环",
+          "family": "hose",
+          "via": [
+            "water-back",
+            "water-bridge"
+          ],
+          "steps": [
+            "机内 CPU 和显卡共用连接桥。接外部循环设备时，先确认快插方向和密封状态。"
+          ],
+          "evidence": [
+            "water-flow",
+            "upper",
+            "external"
+          ]
+        },
+        {
+          "id": "gpu-water",
+          "label": "全覆式冷头回路",
+          "family": "gpu-hose",
+          "via": [
+            "water-bridge",
+            "water-back"
+          ],
+          "steps": [
+            "显卡冷头回流至机尾同一对快插，无独立的显卡软管路由。"
+          ],
+          "evidence": [
+            "gpu-block",
+            "proto-back"
+          ]
+        },
+        {
+          "id": "rear-iec",
+          "label": "机尾电源口直出",
+          "family": "ac",
+          "via": [
+            "iec"
+          ],
+          "steps": [
+            "机尾直接插接，电源开关和插座都要留出操作距离。"
+          ],
+          "evidence": [
+            "power-fit"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "mb-turn",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "direct",
+          "note": "24 针呈弧形从内存外侧回弯，靠近主板右上角插入。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1088,
+          "end": 1102
+        },
+        {
+          "id": "loom",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "电源模组面朝机鼻。全部定制线沿板缘回绕，前端有足够空间收纳。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1080,
+          "end": 1099
+        },
+        {
+          "id": "eps-loop",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "EPS 到主板上沿靠近后 I/O 的插座。上缘部分可见，穿窗和固定点被遮挡。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1083,
+          "end": 1101
+        },
+        {
+          "id": "proto-psu",
+          "url": "https://www.bilibili.com/video/BV1mQ596MEnS/",
+          "build": "白色前期展示机",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "白色样机的线束沿主板右上方绕至前部，外露位置与黑色成机相近。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 47,
+          "end": 52
+        },
+        {
+          "id": "x870i-layout",
+          "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ROG_STRIX_X870-I_GAMING_WIFI/C24082_ROG_STRIX_X870-I_GAMING_WIFI_EM_WEB.pdf#page=18",
+          "build": "ROG STRIX X870-I GAMING WIFI · C24082",
+          "author": "ASUS",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "EPS、24 针、CPU_FAN、CHA_FAN、Type-C、FPS 子板及前机箱接头在 170 mm 方板上的平面位置。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "kind": "manual",
+          "page": 18
+        },
+        {
+          "id": "card-turn",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "裸卡支路从电源端分出，往显卡面走。接头在冷头后方，隐藏段需估计。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1082,
+          "end": 1104
+        },
+        {
+          "id": "fps",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "前面板针座接在主板的子卡。插接前注意子卡方向。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 990,
+          "end": 1018
+        },
+        {
+          "id": "switch",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "两条前部引线从下端绕向内存外侧，开关细线接近子板。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1033,
+          "end": 1054
+        },
+        {
+          "id": "type-e",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "type-e",
+          "visible": "direct",
+          "note": "展示随箱的 90° 转接件，主板前置 USB-C 线从侧方插接。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1056,
+          "end": 1078
+        },
+        {
+          "id": "slim-center",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "direct",
+          "note": "转动两个风扇，使出口靠在一起，线从中部位置收回。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1256,
+          "end": 1284
+        },
+        {
+          "id": "slim-pwm",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "partial",
+          "note": "确认 CPU_FAN 和另一扇位的可用接头。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1221,
+          "end": 1247
+        },
+        {
+          "id": "slim-mount",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "direct",
+          "note": "顶盖两处薄扇进气位。风扇装入后线材从边缘引出。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1190,
+          "end": 1219
+        },
+        {
+          "id": "water-flow",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "机尾上下两个水口，厂长讲解跨接和先到 CPU 的进水方向。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 535,
+          "end": 559
+        },
+        {
+          "id": "upper",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "上部透明连接桥覆盖前后两个冷头。确认 O 形圈就位。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1288,
+          "end": 1310
+        },
+        {
+          "id": "external",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "取下尾部塞盖，机侧水口接外置循环设备。机身内部没有两根长软管。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 1435,
+          "end": 1463
+        },
+        {
+          "id": "gpu-block",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu-hose",
+          "visible": "direct",
+          "note": "显卡面有整片透明冷头，机尾接口在共同水室的一端。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 720,
+          "end": 736
+        },
+        {
+          "id": "proto-back",
+          "url": "https://www.bilibili.com/video/BV1mQ596MEnS/",
+          "build": "白色前期展示机",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "gpu-hose",
+          "visible": "partial",
+          "note": "机尾成对水口在显卡挡板一侧。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 9,
+          "end": 13
+        },
+        {
+          "id": "power-fit",
+          "url": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+          "build": "黑色量产版 · 安装与拆机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "ac",
+          "visible": "direct",
+          "note": "下舱电源的交流插座和翘板开关正对机尾。",
+          "layout": "FF20 · 主板与裸卡背靠背，电源下置",
+          "start": 948,
+          "end": 989
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          -153.64,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          -106.6,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          -106.6,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          -26.4,
+          -10.5,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          -106.6,
+          92.5,
+          -1.6999999999999997
+        ],
+        "max": [
+          -26.4,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          -26.4,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          30.9,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          30.9,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          31.4,
+          -52.5,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          30.9,
+          -37.5,
+          -1.6999999999999997
+        ],
+        "max": [
+          31.4,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          31.4,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          80.6,
+          -52.5,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          31.4,
+          -37.5,
+          -1.6999999999999997
+        ],
+        "max": [
+          80.6,
+          91,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          31.4,
+          107,
+          -1.6999999999999997
+        ],
+        "max": [
+          80.6,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          80.6,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          83.1,
+          -52.5,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          80.6,
+          -37.5,
+          -1.6999999999999997
+        ],
+        "max": [
+          83.1,
+          113.56,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托板",
+        "min": [
+          83.1,
+          -59.21,
+          -1.6999999999999997
+        ],
+        "max": [
+          116.3,
+          108.55,
+          1.4000000000000004
+        ]
+      },
+      {
+        "owner": "glass-cpu",
+        "label": "主板侧玻璃",
+        "min": [
+          -153.85,
+          -132.1,
+          62.82
+        ],
+        "max": [
+          109.4,
+          132.1,
+          65.9
+        ]
+      },
+      {
+        "owner": "glass-gpu",
+        "label": "显卡侧玻璃",
+        "min": [
+          -153.85,
+          -132.1,
+          -65.9
+        ],
+        "max": [
+          109.4,
+          132.1,
+          -62.82
+        ]
+      },
+      {
+        "owner": "loom-hangers",
+        "label": "束线支架",
+        "min": [
+          25.27,
+          -35.82,
+          1.4
+        ],
+        "max": [
+          115.27,
+          -27.240000000000002,
+          6.73
+        ]
+      },
+      {
+        "owner": "loom-hangers",
+        "label": "束线支架",
+        "min": [
+          25.27,
+          80.08999999999999,
+          1.4
+        ],
+        "max": [
+          115.27,
+          88.67,
+          6.73
+        ]
+      },
+      {
+        "owner": "front-jamb",
+        "label": "机鼻框",
+        "min": [
+          110.91,
+          -145,
+          -66
+        ],
+        "max": [
+          116.36,
+          145,
+          66
+        ]
+      },
+      {
+        "owner": "floor-ribs",
+        "label": "底部隔筋",
+        "min": [
+          -153.45,
+          -145,
+          -61.5
+        ],
+        "max": [
+          110.25,
+          -135.13,
+          61.5
+        ]
+      },
+      {
+        "owner": "roof-ribs",
+        "label": "上盖内侧",
+        "min": [
+          -153.45,
+          135.06,
+          -61.5
+        ],
+        "max": [
+          110.25,
+          145,
+          61.5
+        ]
+      },
+      {
+        "owner": "peg-ribbon",
+        "label": "PCIe 排线背段",
+        "min": [
+          -105.3,
+          -62,
+          -6.76
+        ],
+        "max": [
+          -29.2,
+          92,
+          -5.2
+        ]
+      },
+      {
+        "owner": "peg-ribbon",
+        "label": "PCIe 下缘折返",
+        "min": [
+          -105.3,
+          -62.6,
+          -5.19
+        ],
+        "max": [
+          -29.2,
+          -59.9,
+          26
+        ]
+      },
+      {
+        "owner": "gpu-well",
+        "label": "显卡侧冷板",
+        "min": [
+          -154,
+          -57.5,
+          -52.85
+        ],
+        "max": [
+          108.31,
+          87.35,
+          -25.67
+        ]
+      },
+      {
+        "owner": "gpu-tile",
+        "label": "金色纪念牌",
+        "min": [
+          -94.7,
+          -31.1,
+          -59.13
+        ],
+        "max": [
+          -19.3,
+          61,
+          -56.1
+        ]
+      },
+      {
+        "owner": "cpu-well",
+        "label": "CPU 冷头",
+        "min": [
+          -106.01,
+          -12.91,
+          23.65
+        ],
+        "max": [
+          -26.99,
+          94.91,
+          56.46
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "跨接水桥",
+        "min": [
+          -101.11,
+          113.85,
+          -50.43
+        ],
+        "max": [
+          -31.89,
+          119.86,
+          50.43
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "跨接水桥两端",
+        "min": [
+          -101.11,
+          94.91,
+          36.89
+        ],
+        "max": [
+          -31.89,
+          113.85,
+          50.43
+        ]
+      },
+      {
+        "owner": "bridge",
+        "label": "跨接水桥两端",
+        "min": [
+          -101.11,
+          87.35,
+          -50.43
+        ],
+        "max": [
+          -31.89,
+          113.85,
+          -28.58
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "拆外甲和玻璃",
+        "steps": [
+          "沿侧槽抽出两块玻璃，拆卸后撑、纵梁和前甲。",
+          "取下顶盖。解开水桥前先按厂方说明处理机外水路。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=471"
+      },
+      {
+        "label": "冷板和专用裸卡",
+        "steps": [
+          "核对夜神裸板与对应冷板版本，按厂方教程处理导热垫和冷板紧固。",
+          "先接 PCIe 延长线，再将主板和 CPU 冷板移入安装位。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=800"
+      },
+      {
+        "label": "电源与板端",
+        "steps": [
+          "将 Loki 置于下仓，机尾露出交流入口及开关。使用对应电源的定制线。",
+          "预穿 EPS，经前仓沿板上缘回接，24 针贴内存外缘收束。Type-E 装转向头，确认 FPS 子卡和按键接线。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=980"
+      },
+      {
+        "label": "风扇和上桥",
+        "steps": [
+          "将两只薄扇装成进气，出口靠拢，沿框边接线。",
+          "确认密封件对位再合拢水桥，按厂长给出的前短后长顺序锁上顶盖。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=1256"
+      },
+      {
+        "label": "外置水路",
+        "steps": [
+          "对正前甲与按键，玻璃凹槽朝内。检查机尾接口，取下水路封堵。",
+          "按外接设备说明完成循环和密封检查，机内不能单独承担散热。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=1435"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "FF20 · Hyperion Mini · ROG 20 周年",
+    "sideInnerZ": {
+      "positive": 62.82,
+      "negative": -62.82
+    },
+    "size": [
+      360,
+      344,
+      135
+    ],
+    "center": [
+      -0.00002,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 53.82,
+    "maxGpu": 257,
+    "gpuH": 143,
+    "gpuD": 22,
+    "gpuSupport": [],
+    "psuLengthBasis": "reference",
+    "maxPsu": 125,
+    "power": [
+      "SFX-L"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [
+      120
+    ],
+    "fanPos": "顶置两个 120 × 15 mm 薄扇位，推荐朝下送风。机壳内没有独立冷排位。",
+    "desc": "一体式 CPU 与 GPU 冷板连接到机外水路。限定 X870-I、去原装散热器的夜神 5080 / 5090 裸板和 Loki。各硬件限域均为定位量规，不开放通用风冷或整卡。",
+    "manual": "https://www.bilibili.com/video/BV1mgYx6TELq/",
+    "mounts": {
+      "board": {
+        "at": [
+          -154.00002,
+          113,
+          9
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "postTemplate": "post-1",
+        "holes": [
+          [
+            -120.98002,
+            106.65,
+            7.4
+          ],
+          [
+            11.09998,
+            106.65,
+            7.4
+          ],
+          [
+            -143.84002,
+            -50.83,
+            7.4
+          ],
+          [
+            11.09998,
+            -50.83,
+            7.4
+          ]
+        ],
+        "io": {
+          "min": [
+            -160.00002,
+            -51,
+            6
+          ],
+          "max": [
+            -154.00002,
+            110,
+            52
+          ]
+        },
+        "owner": "tray",
+        "trayZ": 1.4,
+        "trayWindows": [
+          {
+            "id": "socket-rear",
+            "min": [
+              -105.80002,
+              -9.7
+            ],
+            "max": [
+              -27.20002,
+              91.7
+            ]
+          },
+          {
+            "id": "upper-loom",
+            "min": [
+              32.19998,
+              91.8
+            ],
+            "max": [
+              79.79998,
+              106.2
+            ]
+          },
+          {
+            "id": "lower-loom",
+            "min": [
+              31.69998,
+              -51.7
+            ],
+            "max": [
+              82.29998,
+              -38.3
+            ]
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -154.00002,
+          87,
+          -15
+        ],
+        "slots": 2,
+        "owner": "display-plate",
+        "covers": [
+          [],
+          []
+        ],
+        "riser": {
+          "owner": "peg-seat",
+          "at": [
+            -66.89002,
+            87,
+            -15
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 5,
+          "lanes": 16,
+          "host": {
+            "owner": "peg-host",
+            "at": [
+              -66.89002,
+              -49.26,
+              13.173
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "astral",
+              "label": "夜神裸卡 · PCIe 5.0 ×16",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 257,
+              "gpuD": 22,
+              "firstSlot": 0,
+              "show": [],
+              "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=1025"
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          -154.00002,
+          -96.75,
+          0
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "owner": "loki-seat",
+        "across": [
+          0,
+          0,
+          -1
+        ],
+        "fasteners": {
+          "length": 6,
+          "sheet": 3.67,
+          "diameter": 3.486,
+          "thread": "#6-32",
+          "points": [
+            [
+              -56.5,
+              -25.5
+            ],
+            [
+              56.5,
+              25.5
+            ],
+            [
+              56.5,
+              -25.5
+            ],
+            [
+              -56.5,
+              25.5
+            ]
+          ]
+        },
+        "inspect": [
+          "loki-seat",
+          "loki-bed",
+          "rear-ring",
+          "rear-wall",
+          "loki-screws",
+          "floor-ribs"
+        ],
+        "positions": [
+          {
+            "id": "loki-under",
+            "label": "下舱 · 风扇朝上",
+            "note": "机尾直出交流面。1000 W 依商品表，1200 W 依厂长演示。只用匹配电源版本的专用模组线。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "viewAxis": [
+              -0.4163348510361042,
+              0.3147897654175422,
+              0.8529787191959208
+            ],
+            "factors": [
+              "SFX-L"
+            ],
+            "depth": [
+              125,
+              125
+            ],
+            "url": "https://www.bilibili.com/video/BV1mgYx6TELq/?t=980"
+          }
+        ]
+      },
+      "fans": [
+        {
+          "at": [
+            -87.00002,
+            135,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-ribs",
+          "id": "roof-1",
+          "label": "顶部 120 × 15 · 后",
+          "size": 120,
+          "pitch": 105,
+          "slotHole": {
+            "width": 4.46,
+            "length": 4.46,
+            "gauge": 4.31
+          },
+          "group": "roof",
+          "note": "仅 15 mm 薄扇，含垫不得超厚。厂方建议两扇朝下送风，互相靠近一端出线。",
+          "maxThickness": 15,
+          "flow": "intake"
+        },
+        {
+          "at": [
+            48.99998,
+            135,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof-ribs",
+          "id": "roof-2",
+          "label": "顶部 120 × 15 · 前",
+          "size": 120,
+          "pitch": 105,
+          "slotHole": {
+            "width": 4.46,
+            "length": 4.46,
+            "gauge": 4.31
+          },
+          "group": "roof",
+          "note": "仅 15 mm 薄扇，含垫不得超厚。厂方建议两扇朝下送风，互相靠近一端出线。",
+          "maxThickness": 15,
+          "flow": "intake"
+        }
+      ],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "glass-cpu",
+        "glass-cpu-tab"
+      ],
+      "frame": [
+        "foot-gpu",
+        "foot-gpu-pads",
+        "foot-cpu",
+        "foot-cpu-pads",
+        "foot-bridge",
+        "lift-gpu",
+        "lift-cpu",
+        "lift-bridge",
+        "crossbar",
+        "wing-gpu",
+        "wing-board",
+        "crest",
+        "rog-front",
+        "chin",
+        "rear-ring",
+        "rear-wordmark",
+        "rear-locks",
+        "loki-screws",
+        "serial-black",
+        "serial-silver",
+        "front-studs",
+        "front-spine",
+        "floor",
+        "floor-ribs",
+        "floor-screws",
+        "roof",
+        "roof-ribs",
+        "roof-screws",
+        "glass-gpu",
+        "glass-gpu-tab",
+        "glass-cpu",
+        "glass-cpu-tab",
+        "controls",
+        "io-hub",
+        "io-twins",
+        "start",
+        "restart",
+        "lead-typeE",
+        "lead-typeE-tail",
+        "lead-typeE-plug",
+        "type-e-elbow",
+        "lead-panel",
+        "lead-panel-tail",
+        "lead-panel-plug",
+        "prototype-flat",
+        "prototype-grilles",
+        "prototype-base"
+      ],
+      "sideBracket": [],
+      "rearBracket": [
+        "display-plate"
+      ],
+      "top": [
+        "lift-gpu",
+        "lift-cpu",
+        "lift-bridge",
+        "roof",
+        "roof-ribs",
+        "roof-screws"
+      ],
+      "front": [
+        "crossbar",
+        "wing-gpu",
+        "wing-board",
+        "crest",
+        "rog-front",
+        "chin",
+        "front-studs",
+        "front-spine",
+        "controls",
+        "io-hub",
+        "io-twins",
+        "start",
+        "restart",
+        "prototype-flat",
+        "prototype-grilles",
+        "prototype-base"
+      ],
+      "bottom": [
+        "foot-gpu",
+        "foot-gpu-pads",
+        "foot-cpu",
+        "foot-cpu-pads",
+        "foot-bridge",
+        "floor",
+        "floor-ribs",
+        "floor-screws"
+      ],
+      "power": [
+        "loki-seat",
+        "loki-screws",
+        "loki-bed"
+      ],
+      "back": [
+        "glass-gpu",
+        "glass-gpu-tab"
+      ],
+      "looseCable": [
+        "lead-typeE",
+        "lead-typeE-tail",
+        "lead-typeE-plug",
+        "type-e-elbow",
+        "lead-panel",
+        "lead-panel-tail",
+        "lead-panel-plug"
+      ],
+      "accessories": []
+    },
+    "notes": [
+      "黑、银为量产外观。两个白色展示原型的内部沿用量产版，外廓按换件估算。",
+      "量产版长高宽约 360 × 344 × 135 mm，来自实拍和已知部件的透视估计，不含外部水管和换热装置。",
+      "限用 FF20 专用冷头与确认的裸板版本。冷头随箱建模，不要再叠加散热器。显卡和散热限域为估计，未校准接触压力、导热垫厚度与液路。",
+      "仅在实物相符时使用。量规只验证空间，不能代替装机库缺失的正式主板、显卡或电气验证。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "cold",
+      "options": [
+        {
+          "id": "cold",
+          "label": "一体冷板 · 双侧分仓",
+          "url": "https://m.xikii.com/supply-depot/36",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "cold",
+            "chassis": "xikii-ff20",
+            "psuMount": "loki-under",
+            "omitCard": true,
+            "fan": "nf-a12x15-pwm-chromax-black",
+            "fanSlot": "roof-1",
+            "bareFan": true,
+            "fans": [
+              {
+                "id": "nf-a12x15-pwm-chromax-black",
+                "slot": "roof-1",
+                "quarter": 1,
+                "bare": true
+              },
+              {
+                "id": "nf-a12x15-pwm-chromax-black",
+                "slot": "roof-2",
+                "quarter": 3,
+                "bare": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "editions": {
+      "version": 1,
+      "default": "bk",
+      "options": [
+        {
+          "id": "bk",
+          "label": "黑色 BK · 20 周年",
+          "sku": "HYPERION MINI BK",
+          "url": "https://m.xikii.com/supply-depot/36",
+          "front": "hyperion",
+          "finish": "black",
+          "base": "rails",
+          "hide": [
+            "serial-silver",
+            "prototype-flat",
+            "prototype-grilles",
+            "prototype-base"
+          ],
+          "dimensions": [
+            360,
+            344,
+            135
+          ],
+          "note": "黑色外梁与金色纪念章。官方黑色商品页标注限量 500 套。"
+        },
+        {
+          "id": "sr",
+          "label": "银色 SR · 20 周年",
+          "sku": "HYPERION MINI SR",
+          "url": "https://m.xikii.com/supply-depot/37",
+          "front": "hyperion",
+          "finish": "silver",
+          "base": "rails",
+          "hide": [
+            "serial-black",
+            "prototype-flat",
+            "prototype-grilles",
+            "prototype-base"
+          ],
+          "dimensions": [
+            360,
+            344,
+            135
+          ],
+          "note": "银色外梁与金色纪念章。保留专用 SR 字样，不展示样机序号。"
+        },
+        {
+          "id": "demo-mod",
+          "label": "早期白色原型 · X 前甲",
+          "sku": "展示原型 · 01:00",
+          "url": "https://www.bilibili.com/video/BV1mQ596MEnS/?t=60",
+          "front": "hyperion",
+          "finish": "demo-white",
+          "base": "rails",
+          "hide": [
+            "serial-black",
+            "serial-silver",
+            "anniv-cpu",
+            "anniv-gpu",
+            "bridge-caps",
+            "prototype-flat",
+            "prototype-grilles",
+            "prototype-base"
+          ],
+          "dimensions": [
+            360,
+            344,
+            135
+          ],
+          "note": "早期白色展示原型复原。内部沿用黑银量产版，外廓按共用骨架和影像估计，未核得独立销售型号。"
+        },
+        {
+          "id": "demo-flat",
+          "label": "早期白色原型 · 平板",
+          "sku": "展示原型 · 00:31",
+          "url": "https://www.bilibili.com/video/BV1mQ596MEnS/?t=31",
+          "front": "flat",
+          "finish": "demo-white",
+          "base": "plain",
+          "hide": [
+            "serial-black",
+            "serial-silver",
+            "anniv-cpu",
+            "anniv-gpu",
+            "bridge-caps",
+            "foot-gpu",
+            "foot-gpu-pads",
+            "foot-cpu",
+            "foot-cpu-pads",
+            "foot-bridge",
+            "lift-gpu",
+            "lift-cpu",
+            "lift-bridge",
+            "crossbar",
+            "wing-gpu",
+            "wing-board",
+            "crest",
+            "rog-front",
+            "chin",
+            "front-spine"
+          ],
+          "dimensions": [
+            298.02,
+            290,
+            132
+          ],
+          "note": "早期白色展示原型复原。内部沿用黑银量产版，外廓按共用骨架和影像估计，未核得独立销售型号。此处按拆掉外轨后换平板的包络显示。与厂长口述的另一简化设想约 14 L 分开记录。"
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "xikii-ff20",
+    "caseProfile": "cold",
+    "psuMount": "loki-under",
+    "omitCard": true,
+    "fan": "nf-a12x15-pwm-chromax-black",
+    "fanSlot": "roof-1",
+    "bareFan": true,
+    "fans": [
+      {
+        "id": "nf-a12x15-pwm-chromax-black",
+        "slot": "roof-1",
+        "quarter": 1,
+        "bare": true
+      },
+      {
+        "id": "nf-a12x15-pwm-chromax-black",
+        "slot": "roof-2",
+        "quarter": 3,
+        "bare": true
+      }
+    ]
+  },
+  "finishes": {
+    "version": 1,
+    "default": "black",
+    "options": [
+      {
+        "id": "black",
+        "label": "曜黑 BK",
+        "swatch": "#38383b",
+        "materials": {}
+      },
+      {
+        "id": "silver",
+        "label": "银色 SR",
+        "swatch": "#c5c6cb",
+        "materials": {
+          "ff20-anode": {
+            "color": "#bfc1c6",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-face": {
+            "color": "#ccced1",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-mesh": {
+            "color": "#afb1b7",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-satin": {
+            "color": "#dbdadd",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-steel": {
+            "color": "#929397",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-button": {
+            "color": "#b6b7bb",
+            "metalness": 0.74,
+            "roughness": 0.39
+          }
+        }
+      },
+      {
+        "id": "demo-white",
+        "label": "早期白色展示样机",
+        "swatch": "#efefef",
+        "materials": {
+          "ff20-anode": {
+            "color": "#ececec",
+            "metalness": 0.34,
+            "roughness": 0.421
+          },
+          "ff20-face": {
+            "color": "#f2f2f2",
+            "metalness": 0.31,
+            "roughness": 0.4
+          },
+          "ff20-mesh": {
+            "color": "#c9cccf",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-satin": {
+            "color": "#dddfe2",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-steel": {
+            "color": "#bcbdc5",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-button": {
+            "color": "#c7cbcd",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-gilt": {
+            "color": "#e1e3e6",
+            "metalness": 0.42,
+            "roughness": 0.37
+          },
+          "ff20-logo": {
+            "color": "#babfc7",
+            "metalness": 0.74,
+            "roughness": 0.39
+          },
+          "ff20-jacket": {
+            "color": "#e2e1e2",
+            "metalness": 0.03,
+            "roughness": 0.57
+          }
+        }
+      }
+    ]
+  }
+}
