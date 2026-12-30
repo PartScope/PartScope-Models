@@ -1,0 +1,1840 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "pcb"
+      },
+      {
+        "id": "contacts"
+      },
+      {
+        "id": "mount"
+      },
+      {
+        "id": "test"
+      },
+      {
+        "id": "routing"
+      },
+      {
+        "id": "board-ink"
+      },
+      {
+        "id": "banks"
+      },
+      {
+        "id": "nand-passives"
+      },
+      {
+        "id": "power-passives"
+      },
+      {
+        "id": "link-passives"
+      },
+      {
+        "id": "test-pads"
+      },
+      {
+        "id": "controller"
+      },
+      {
+        "id": "pmic"
+      },
+      {
+        "id": "crystal"
+      },
+      {
+        "id": "nand1"
+      },
+      {
+        "id": "label"
+      },
+      {
+        "id": "compliance"
+      }
+    ],
+    "shots": {
+      "pcb": {
+        "main": {
+          "view": "detail",
+          "target": "pcb",
+          "frame": [
+            "pcb"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "contacts": {
+        "main": {
+          "view": "detail",
+          "target": "contacts",
+          "frame": [
+            "contacts"
+          ],
+          "direction": [
+            0.84,
+            -0.18,
+            1
+          ],
+          "fit": 1.12,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "mount": {
+        "main": {
+          "view": "detail",
+          "target": "mount",
+          "frame": [
+            "mount"
+          ],
+          "direction": [
+            -0.35,
+            0.16,
+            1
+          ],
+          "fit": 1.53,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "test": {
+        "main": {
+          "view": "detail",
+          "target": "test",
+          "frame": [
+            "test"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "routing": {
+        "main": {
+          "view": "detail",
+          "target": "routing",
+          "frame": [
+            "routing"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "board-ink": {
+        "main": {
+          "view": "detail",
+          "target": "board-ink",
+          "frame": [
+            "board-ink"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "banks": {
+        "main": {
+          "view": "detail",
+          "target": "banks",
+          "frame": [
+            "banks"
+          ],
+          "direction": [
+            0,
+            -0.24,
+            1
+          ],
+          "fit": 1.17,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "nand-passives": {
+        "main": {
+          "view": "detail",
+          "target": "nand-passives",
+          "frame": [
+            "nand-passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "power-passives": {
+        "main": {
+          "view": "detail",
+          "target": "power-passives",
+          "frame": [
+            "power-passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "link-passives": {
+        "main": {
+          "view": "detail",
+          "target": "link-passives",
+          "frame": [
+            "link-passives"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "test-pads": {
+        "main": {
+          "view": "detail",
+          "target": "test-pads",
+          "frame": [
+            "test-pads"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "controller": {
+        "main": {
+          "view": "detail",
+          "target": "controller",
+          "frame": [
+            "controller"
+          ],
+          "direction": [
+            0.05,
+            -0.14,
+            1
+          ],
+          "fit": 1.22,
+          "lit": [],
+          "hidden": [
+            "label"
+          ],
+          "up": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "pmic": {
+        "main": {
+          "view": "detail",
+          "target": "pmic",
+          "frame": [
+            "pmic"
+          ],
+          "direction": [
+            -0.18,
+            -0.3,
+            1
+          ],
+          "fit": 1.61,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "crystal": {
+        "main": {
+          "view": "detail",
+          "target": "crystal",
+          "frame": [
+            "crystal"
+          ],
+          "direction": [
+            0.02,
+            -0.23,
+            1
+          ],
+          "fit": 2.15,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      },
+      "nand1": {
+        "main": {
+          "view": "detail",
+          "target": "nand1",
+          "frame": [
+            "nand1"
+          ],
+          "direction": [
+            0.02,
+            0.11,
+            1
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "label"
+          ],
+          "up": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "label": {
+        "main": {
+          "view": "detail",
+          "target": "label",
+          "frame": [
+            "label"
+          ],
+          "direction": [
+            0.01,
+            -0.017,
+            1
+          ],
+          "fit": 1.1,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "compliance": {
+        "main": {
+          "view": "detail",
+          "target": "compliance",
+          "frame": [
+            "compliance"
+          ],
+          "direction": [
+            0.01,
+            -0.05,
+            -1
+          ],
+          "fit": 1.14,
+          "lit": [],
+          "hidden": [
+            "label"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "pcb": "pcb",
+      "contacts": "contacts",
+      "mount": "mount",
+      "test": "test",
+      "routing": "routing",
+      "board-ink": "board-ink",
+      "banks": "banks",
+      "nand-passives": "nand-passives",
+      "power-passives": "power-passives",
+      "link-passives": "link-passives",
+      "test-pads": "test-pads",
+      "controller": "controller",
+      "pmic": "pmic",
+      "crystal": "crystal",
+      "nand1": "nand1",
+      "label": "label",
+      "compliance": "compliance"
+    },
+    "markers": [
+      {
+        "part": "controller",
+        "owner": "controller",
+        "origin": [
+          70.98,
+          9.15,
+          0.9435
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "pmic",
+        "owner": "pmic",
+        "origin": [
+          62.08,
+          9,
+          0.6425
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "label",
+        "owner": "label",
+        "origin": [
+          40.04,
+          11.126,
+          1.034495
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.218,
+          -0.745,
+          1.37
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 180
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "hidden": [
+          "label"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.27,
+          -1,
+          0.72
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "pcb",
+      "part": "pcb",
+      "label": "M.2 2280 · 黑色单面电路板",
+      "name": "M.2 2280 · 黑色单面电路板",
+      "subtitle": "M.2 2280 · 黑色单面电路板",
+      "title": "M.2 2280 · 黑色单面电路板",
+      "description": "黑色阻焊覆盖 0.8 mm 名义厚度的 FR-4，右侧两段插舌与 M 键直达板边。对角工艺孔和尾部两列贯孔按正背投影配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "contacts",
+      "part": "contacts",
+      "label": "M 键双面镀金触点",
+      "name": "M 键双面镀金触点",
+      "subtitle": "M 键双面镀金触点",
+      "title": "M 键双面镀金触点",
+      "description": "双面 34 + 33 指，0.50 mm 节距。短长触点各自沿原库件前缘对齐，共用镀层。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "mount",
+      "part": "mount",
+      "label": "尾端固定半孔与双面接地环",
+      "name": "尾端固定半孔与双面接地环",
+      "subtitle": "尾端固定半孔与双面接地环",
+      "title": "尾端固定半孔与双面接地环",
+      "description": "镀金半环围绕板端螺柱开口，正背面均留有接触面。开口按同款正投影估算。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "test",
+      "part": "test",
+      "label": "测试孔与裸铜测试点",
+      "name": "测试孔与裸铜测试点",
+      "subtitle": "测试孔与裸铜测试点",
+      "title": "测试孔与裸铜测试点",
+      "description": "两列五行尾部镀孔、两片狭长铜箔，对角工艺孔周围另有圆形探针点。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pads"
+    },
+    {
+      "id": "routing",
+      "part": "routing",
+      "label": "走线与微孔",
+      "name": "走线与微孔",
+      "subtitle": "走线与微孔",
+      "title": "走线与微孔",
+      "description": "板端弯折、背面扇出、微孔和中央细密格纹按可见局部推定。仅示表面形貌，未导入电气网络。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "circuit"
+    },
+    {
+      "id": "board-ink",
+      "part": "board-ink",
+      "label": "PCB 背面厂标与板面数字",
+      "name": "PCB 背面厂标与板面数字",
+      "subtitle": "PCB 背面厂标与板面数字",
+      "title": "PCB 背面厂标与板面数字",
+      "description": "正面 54、85 见 2 TB 同批样品，背面 Samsung SSD 按联想 LTS 同系列参考。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "printing"
+    },
+    {
+      "id": "banks",
+      "part": "banks",
+      "label": "NAND 焊盘与焊球",
+      "name": "NAND 焊盘与焊球",
+      "subtitle": "NAND 焊盘与焊球",
+      "title": "NAND 焊盘与焊球",
+      "description": "尾端露出外围焊点。按同系列 1 TB 拆解，16 列 × 22 行，中央两列各避空 18 位。布局按图拟合，内侧已装封装下的锡球高度和焊点状态为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pads"
+    },
+    {
+      "id": "nand-passives",
+      "part": "nand-passives",
+      "label": "存储阵列旁路与端接",
+      "name": "存储阵列旁路与端接",
+      "subtitle": "存储阵列旁路与端接",
+      "title": "存储阵列旁路与端接",
+      "description": "颗粒肩部与相邻边的微型阻容依照片点列重排。封装等级和电气用途为外观估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "power-passives",
+      "part": "power-passives",
+      "label": "电源转换与去耦",
+      "name": "电源转换与去耦",
+      "subtitle": "电源转换与去耦",
+      "title": "电源转换与去耦",
+      "description": "按电源 IC 周围实物分布设置铁氧体片式电感、陶瓷电容和并联空焊位。器件数值不可由外形反推。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "link-passives",
+      "part": "link-passives",
+      "label": "主控外围阻容",
+      "name": "主控外围阻容",
+      "subtitle": "主控外围阻容",
+      "title": "主控外围阻容",
+      "description": "依主控上下两排及晶振旁的细小端头位置排布，区分深色电阻、陶瓷电容与未装元件的锡面。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "resistor"
+    },
+    {
+      "id": "test-pads",
+      "part": "test-pads",
+      "label": "主控下缘预留铜焊盘",
+      "name": "主控下缘预留铜焊盘",
+      "subtitle": "主控下缘预留铜焊盘",
+      "title": "主控下缘预留铜焊盘",
+      "description": "四片带铜色开窗的大焊盘、外围细小锡点及 T 形焊盘按拆标近照还原。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pads"
+    },
+    {
+      "id": "controller",
+      "part": "controller",
+      "label": "Samsung · Piccolo 主控",
+      "name": "Samsung · Piccolo 主控",
+      "subtitle": "Samsung · Piccolo 主控",
+      "title": "Samsung · Piccolo 主控",
+      "description": "同批两块铭牌右侧均露出银色镀层与三星厂标。依本系列 1 TB 拆标推断为 Piccolo S4LY022。批次仅供样片对比。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "controller"
+    },
+    {
+      "id": "pmic",
+      "part": "pmic",
+      "label": "电源管理 IC",
+      "name": "电源管理 IC",
+      "subtitle": "电源管理 IC",
+      "title": "电源管理 IC",
+      "description": "主控左侧供电簇的中心。位置取自同系列 1 TB 拆解，封装码未辨，不套用 990 EVO Plus 物料号。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pmic"
+    },
+    {
+      "id": "crystal",
+      "part": "crystal",
+      "label": "金属盖时钟器件",
+      "name": "金属盖时钟器件",
+      "subtitle": "金属盖时钟器件",
+      "title": "金属盖时钟器件",
+      "description": "金手指长段旁边的小型金属盖陶瓷器件。具有四个焊端，与供电器件分开，振荡频率未确认。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "crystal"
+    },
+    {
+      "id": "nand1",
+      "part": "nand1",
+      "label": "Samsung V-NAND · 内侧",
+      "name": "Samsung V-NAND · 内侧",
+      "subtitle": "Samsung V-NAND · 内侧",
+      "title": "Samsung V-NAND · 内侧",
+      "description": "2 TB 样品仅有这一处已装 NAND，另外一组焊点距锁孔更近。上缘露出 43、Y8、K0。封装完整料号与叠层数未读出。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "nand"
+    },
+    {
+      "id": "label",
+      "part": "label",
+      "label": "PM9C1b SED 白色覆膜标",
+      "name": "PM9C1b SED 白色覆膜标",
+      "subtitle": "PM9C1b SED 白色覆膜标",
+      "title": "PM9C1b SED 白色覆膜标",
+      "description": "韩国生产的 MZ-VL82T0E，额定 3.3 V、1.6 A。干净圆角、边缘微弯和中部跨距按样品正面估算。型号编码重新生成，SN、EUI64 私有尾码及 PSID 省略。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "compliance",
+      "part": "compliance",
+      "label": "背面合规丝印",
+      "name": "背面合规丝印",
+      "subtitle": "背面合规丝印",
+      "title": "背面合规丝印",
+      "description": "反面构图按 PM9C1b LTS 拆解可见的图形范围推定。SKU 专属标贴、遮挡编号和未确认认证号不转绘。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "printing"
+    }
+  ],
+  "study": {
+    "microscopy": [
+      {
+        "id": "lens-controller",
+        "family": "controller",
+        "area": "controller",
+        "name": "Piccolo 主控",
+        "subtitle": "同系列参照 · 功能示意",
+        "die": "Piccolo 主控 · 对照",
+        "relationship": "comparison",
+        "description": "按同系列 Piccolo 拆解和常见无独立 DRAM 的 NVMe 控制器绘制。颜色区分工作环节，布局及数量为示意。",
+        "proof": {
+          "source": "controller-map",
+          "detail": "按同系列 Piccolo 拆解和常见无独立 DRAM 的 NVMe 控制器绘制。颜色区分工作环节，布局及数量为示意。"
+        },
+        "orientation": "功能图按原理组织。板级图按铭牌阅读方向放置，左侧为固定孔，右侧为金手指。",
+        "layers": [
+          {
+            "id": "controller-map",
+            "kind": "architecture",
+            "name": "主控工作路径",
+            "source": "controller-map",
+            "crop": [
+              0,
+              0,
+              1800,
+              1050
+            ],
+            "caption": "按同系列 Piccolo 拆解和常见无独立 DRAM 的 NVMe 控制器绘制。颜色区分工作环节，布局及数量为示意。",
+            "regions": [
+              {
+                "id": "host",
+                "label": "主机接口",
+                "description": "M.2 金手指通过 PCIe 与主机相连。NVMe 命令描述读写方向、逻辑地址和长度。",
+                "grade": "approximate",
+                "source": "controller-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.03777777777777778,
+                    0.43047619047619046
+                  ],
+                  [
+                    0.24055555555555555,
+                    0.43047619047619046
+                  ],
+                  [
+                    0.24055555555555555,
+                    0.6276190476190476
+                  ],
+                  [
+                    0.03777777777777778,
+                    0.6276190476190476
+                  ]
+                ]
+              },
+              {
+                "id": "ftl",
+                "label": "调度与地址转换",
+                "description": "固件安排请求顺序，并将主机看到的逻辑块定位到可用的物理页。",
+                "grade": "approximate",
+                "source": "controller-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.3005555555555556,
+                    0.23523809523809525
+                  ],
+                  [
+                    0.6316666666666667,
+                    0.23523809523809525
+                  ],
+                  [
+                    0.6316666666666667,
+                    0.44761904761904764
+                  ],
+                  [
+                    0.3005555555555556,
+                    0.44761904761904764
+                  ]
+                ]
+              },
+              {
+                "id": "buffer",
+                "label": "缓冲与纠错",
+                "description": "控制器组织数据并按页进行纠错。板上未见独立 DRAM，图中缓冲区不代表有外置缓存芯片。",
+                "grade": "approximate",
+                "source": "controller-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.3005555555555556,
+                    0.6171428571428571
+                  ],
+                  [
+                    0.6316666666666667,
+                    0.6171428571428571
+                  ],
+                  [
+                    0.6316666666666667,
+                    0.8295238095238096
+                  ],
+                  [
+                    0.3005555555555556,
+                    0.8295238095238096
+                  ]
+                ]
+              },
+              {
+                "id": "io",
+                "label": "闪存接口",
+                "description": "由控制器将命令和数据传给闪存封装。封装个数不能直接说明内部通道数。",
+                "grade": "approximate",
+                "source": "controller-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.6916666666666667,
+                    0.43047619047619046
+                  ],
+                  [
+                    0.9633333333333334,
+                    0.43047619047619046
+                  ],
+                  [
+                    0.9633333333333334,
+                    0.6276190476190476
+                  ],
+                  [
+                    0.6916666666666667,
+                    0.6276190476190476
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens-nand1",
+        "family": "nand1",
+        "area": "nand1",
+        "name": "V-NAND 闪存",
+        "subtitle": "单元剖面与厂商双颗示意",
+        "die": "V-NAND 闪存 · 对照",
+        "relationship": "comparison",
+        "description": "参照三星第八代 V-NAND 技术说明绘制。只画少数层说明读写原理，未测定这颗封装的裸片层数和堆叠数量。",
+        "proof": {
+          "source": "nand-map",
+          "detail": "参照三星第八代 V-NAND 技术说明绘制。只画少数层说明读写原理，未测定这颗封装的裸片层数和堆叠数量。"
+        },
+        "orientation": "功能图按原理组织。板级图按铭牌阅读方向放置，左侧为固定孔，右侧为金手指。",
+        "layers": [
+          {
+            "id": "nand-map",
+            "kind": "architecture",
+            "name": "垂直闪存剖面",
+            "source": "nand-map",
+            "crop": [
+              0,
+              0,
+              1800,
+              1050
+            ],
+            "caption": "参照三星第八代 V-NAND 技术说明绘制。只画少数层说明读写原理，未测定这颗封装的裸片层数和堆叠数量。",
+            "regions": [
+              {
+                "id": "bit",
+                "label": "位线",
+                "description": "读取时，感测电路通过位线观察选中存储串的电流。",
+                "grade": "approximate",
+                "source": "nand-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.058333333333333334,
+                    0.2714285714285714
+                  ],
+                  [
+                    0.5516666666666666,
+                    0.2714285714285714
+                  ],
+                  [
+                    0.5516666666666666,
+                    0.31238095238095237
+                  ],
+                  [
+                    0.058333333333333334,
+                    0.31238095238095237
+                  ]
+                ]
+              },
+              {
+                "id": "channel",
+                "label": "垂直通道",
+                "description": "竖直通道贯穿堆叠结构，不同高度的存储单元沿同一通道串联。",
+                "grade": "approximate",
+                "source": "nand-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.1111111111111111,
+                    0.319047619047619
+                  ],
+                  [
+                    0.15833333333333333,
+                    0.319047619047619
+                  ],
+                  [
+                    0.15833333333333333,
+                    0.7219047619047619
+                  ],
+                  [
+                    0.1111111111111111,
+                    0.7219047619047619
+                  ]
+                ]
+              },
+              {
+                "id": "gate",
+                "label": "字线与存储层",
+                "description": "选中的字线施加电压，通道周围的存储层通过保留电荷改变单元阈值。",
+                "grade": "approximate",
+                "source": "nand-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.18055555555555555,
+                    0.5076190476190476
+                  ],
+                  [
+                    0.5488888888888889,
+                    0.5076190476190476
+                  ],
+                  [
+                    0.5488888888888889,
+                    0.5485714285714286
+                  ],
+                  [
+                    0.18055555555555555,
+                    0.5485714285714286
+                  ]
+                ]
+              },
+              {
+                "id": "common",
+                "label": "公共源线",
+                "description": "源线位于示意剖面的下端，与位线一起构成读取时的电流路径。",
+                "grade": "approximate",
+                "source": "nand-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.058333333333333334,
+                    0.7333333333333333
+                  ],
+                  [
+                    0.5516666666666666,
+                    0.7333333333333333
+                  ],
+                  [
+                    0.5516666666666666,
+                    0.7923809523809524
+                  ],
+                  [
+                    0.058333333333333334,
+                    0.7923809523809524
+                  ]
+                ]
+              },
+              {
+                "id": "tlc",
+                "label": "TLC 阈值状态",
+                "description": "三位二进制数据有八种取值。图示只按数值列举，实际编码顺序可能不同。",
+                "grade": "approximate",
+                "source": "nand-map",
+                "detail": "参照公开技术说明绘制的功能区，不表示该型号的裸片尺寸或物理坐标。",
+                "points": [
+                  [
+                    0.6211111111111111,
+                    0.25142857142857145
+                  ],
+                  [
+                    0.9555555555555556,
+                    0.25142857142857145
+                  ],
+                  [
+                    0.9555555555555556,
+                    0.6390476190476191
+                  ],
+                  [
+                    0.6211111111111111,
+                    0.6390476190476191
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "id": "maker-map",
+            "kind": "architecture",
+            "name": "厂商示意 · 容量未注明",
+            "source": "maker-map",
+            "crop": [
+              0,
+              0,
+              1800,
+              1050
+            ],
+            "caption": "两颗 V-NAND 来自三星 PM9C1b 系列示意，未注明容量。两块 2 TB 实物均为单颗，尾端留空。此图无法作为双颗 2 TB 的订货依据。",
+            "regions": [
+              {
+                "id": "outer",
+                "label": "靠近固定孔的封装",
+                "description": "三星系列图在外侧焊位展示第二颗闪存。两张 2 TB 同批次实物均可见此处空焊行列。",
+                "grade": "approximate",
+                "source": "maker-map",
+                "detail": "位置参照三星 PM9C1b 系列示意图，按共用板型重绘。渲染图不表示已确认的在售配置。",
+                "points": [
+                  [
+                    0.114265,
+                    0.3522758095238095
+                  ],
+                  [
+                    0.26406500000000005,
+                    0.3522758095238095
+                  ],
+                  [
+                    0.26406500000000005,
+                    0.6824472380952381
+                  ],
+                  [
+                    0.114265,
+                    0.6824472380952381
+                  ]
+                ]
+              },
+              {
+                "id": "inner",
+                "label": "内侧闪存封装",
+                "description": "系列图和韩国 SED 2 TB 实物在此处均有封装。无法根据系列图推算单颗容量。",
+                "grade": "approximate",
+                "source": "maker-map",
+                "detail": "位置参照三星 PM9C1b 系列示意图，按共用板型重绘。渲染图不表示已确认的在售配置。",
+                "points": [
+                  [
+                    0.280864,
+                    0.3522758095238095
+                  ],
+                  [
+                    0.430664,
+                    0.3522758095238095
+                  ],
+                  [
+                    0.430664,
+                    0.6824472380952381
+                  ],
+                  [
+                    0.280864,
+                    0.6824472380952381
+                  ]
+                ]
+              },
+              {
+                "id": "pmic",
+                "label": "电源管理",
+                "description": "此处据同系列拆解定位。示意图给出的细节不足以确认具体型号。",
+                "grade": "approximate",
+                "source": "maker-map",
+                "detail": "位置参照三星 PM9C1b 系列示意图，按共用板型重绘。渲染图不表示已确认的在售配置。",
+                "points": [
+                  [
+                    0.7037279999999999,
+                    0.44912609523809527
+                  ],
+                  [
+                    0.7508079999999999,
+                    0.44912609523809527
+                  ],
+                  [
+                    0.7508079999999999,
+                    0.5224975238095237
+                  ],
+                  [
+                    0.7037279999999999,
+                    0.5224975238095237
+                  ]
+                ]
+              },
+              {
+                "id": "controller",
+                "label": "主控",
+                "description": "靠近金手指的主控负责主机和闪存之间的请求处理。盖板标识沿用示意表达。",
+                "grade": "approximate",
+                "source": "maker-map",
+                "detail": "位置参照三星 PM9C1b 系列示意图，按共用板型重绘。渲染图不表示已确认的在售配置。",
+                "points": [
+                  [
+                    0.7786280000000001,
+                    0.3940975238095238
+                  ],
+                  [
+                    0.866368,
+                    0.3940975238095238
+                  ],
+                  [
+                    0.866368,
+                    0.5830289523809523
+                  ],
+                  [
+                    0.7786280000000001,
+                    0.5830289523809523
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "controller-map",
+        "url": "https://post.smzdm.com/p/apqw55rx/",
+        "title": "PM9C1b LTS 同系列拆解 · 主控路径自绘",
+        "width": 1800,
+        "height": 1050,
+        "image": "pkg:/lens-controller-map.webp"
+      },
+      {
+        "id": "nand-map",
+        "url": "https://news.samsung.com/us/samsung-8th-gen-vertical-nand-industry-highest-bit-density-mass-production/",
+        "title": "三星第八代 V-NAND · 存储单元剖面自绘",
+        "width": 1800,
+        "height": 1050,
+        "image": "pkg:/lens-nand-map.webp"
+      },
+      {
+        "id": "maker-map",
+        "url": "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/products/ssd/pm9c1b-v3.png",
+        "title": "三星 PM9C1b 未注明容量的系列图 · 共享母板重绘",
+        "width": 1800,
+        "height": 1050,
+        "image": "pkg:/lens-maker-map.webp"
+      }
+    ]
+  },
+  "data": {
+    "id": "samsung-pm9c1b",
+    "hash": "v-fb4071190d4e40",
+    "assetId": "v-fb4071190d4e40",
+    "dimensions": {
+      "width": 80,
+      "height": 22,
+      "depth": 2.1
+    },
+    "triangles": 184982,
+    "components": [
+      {
+        "id": "pcb",
+        "label": "M.2 2280 · 黑色单面电路板",
+        "name": "M.2 2280 · 黑色单面电路板",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "黑色阻焊覆盖 0.8 mm 名义厚度的 FR-4，右侧两段插舌与 M 键直达板边。对角工艺孔和尾部两列贯孔按正背投影配准。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          40,
+          11,
+          -0.6175
+        ],
+        "size": [
+          80,
+          22,
+          0.8
+        ]
+      },
+      {
+        "id": "contacts",
+        "label": "M 键双面镀金触点",
+        "name": "M 键双面镀金触点",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "双面 34 + 33 指，0.50 mm 节距。短长触点各自沿原库件前缘对齐，共用镀层。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "verified",
+        "center": [
+          78.665,
+          11,
+          -0.6175
+        ],
+        "size": [
+          2.23,
+          18.85,
+          0.8
+        ]
+      },
+      {
+        "id": "mount",
+        "label": "尾端固定半孔与双面接地环",
+        "name": "尾端固定半孔与双面接地环",
+        "kind": "mount",
+        "grade": "observed",
+        "detail": "镀金半环围绕板端螺柱开口，正背面均留有接触面。开口按同款正投影估算。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          1.5275,
+          11,
+          -0.6175
+        ],
+        "size": [
+          3.055,
+          6.11,
+          0.834
+        ]
+      },
+      {
+        "id": "test",
+        "label": "测试孔与裸铜测试点",
+        "name": "测试孔与裸铜测试点",
+        "kind": "pads",
+        "grade": "observed",
+        "detail": "两列五行尾部镀孔、两片狭长铜箔，对角工艺孔周围另有圆形探针点。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          38.299,
+          11.131,
+          -0.617
+        ],
+        "size": [
+          76.236,
+          21.156,
+          0.835
+        ]
+      },
+      {
+        "id": "routing",
+        "label": "走线与微孔",
+        "name": "走线与微孔",
+        "kind": "circuit",
+        "grade": "inferred",
+        "detail": "板端弯折、背面扇出、微孔和中央细密格纹按可见局部推定。仅示表面形貌，未导入电气网络。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          42.0945,
+          10.60905,
+          -0.6175
+        ],
+        "size": [
+          70.471,
+          18.3901,
+          0.812
+        ]
+      },
+      {
+        "id": "board-ink",
+        "label": "PCB 背面厂标与板面数字",
+        "name": "PCB 背面厂标与板面数字",
+        "kind": "printing",
+        "grade": "inferred",
+        "detail": "正面 54、85 见 2 TB 同批样品，背面 Samsung SSD 按联想 LTS 同系列参考。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          38.1925,
+          9.5175,
+          -0.618
+        ],
+        "size": [
+          73.155,
+          12.245,
+          0.823
+        ]
+      },
+      {
+        "id": "banks",
+        "label": "NAND 焊盘与焊球",
+        "name": "NAND 焊盘与焊球",
+        "kind": "pads",
+        "grade": "inferred",
+        "detail": "尾端露出外围焊点。按同系列 1 TB 拆解，16 列 × 22 行，中央两列各避空 18 位。布局按图拟合，内侧已装封装下的锡球高度和焊点状态为推定。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          18.51928,
+          10.96,
+          -0.115
+        ],
+        "size": [
+          27.64855,
+          17.28504,
+          0.28667
+        ]
+      },
+      {
+        "id": "nand-passives",
+        "label": "存储阵列旁路与端接",
+        "name": "存储阵列旁路与端接",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "颗粒肩部与相邻边的微型阻容依照片点列重排。封装等级和电气用途为外观估计。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          19.60485,
+          11,
+          0.054
+        ],
+        "size": [
+          28.6513,
+          19.6416,
+          0.543
+        ]
+      },
+      {
+        "id": "power-passives",
+        "label": "电源转换与去耦",
+        "name": "电源转换与去耦",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "按电源 IC 周围实物分布设置铁氧体片式电感、陶瓷电容和并联空焊位。器件数值不可由外形反推。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          67.13112,
+          11.36142,
+          0.204
+        ],
+        "size": [
+          17.13809,
+          18.1172,
+          0.843
+        ]
+      },
+      {
+        "id": "link-passives",
+        "label": "主控外围阻容",
+        "name": "主控外围阻容",
+        "kind": "resistor",
+        "grade": "inferred",
+        "detail": "依主控上下两排及晶振旁的细小端头位置排布，区分深色电阻、陶瓷电容与未装元件的锡面。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          67.06951,
+          10.76339,
+          -0.046
+        ],
+        "size": [
+          17.73078,
+          19.59227,
+          0.343
+        ]
+      },
+      {
+        "id": "test-pads",
+        "label": "主控下缘预留铜焊盘",
+        "name": "主控下缘预留铜焊盘",
+        "kind": "pads",
+        "grade": "inferred",
+        "detail": "四片带铜色开窗的大焊盘、外围细小锡点及 T 形焊盘按拆标近照还原。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          68.8604,
+          18.61702,
+          -0.1285
+        ],
+        "size": [
+          7.11319,
+          4.89625,
+          0.178
+        ]
+      },
+      {
+        "id": "controller",
+        "label": "Samsung · Piccolo 主控",
+        "name": "Samsung · Piccolo 主控",
+        "kind": "controller",
+        "grade": "observed",
+        "detail": "同批两块铭牌右侧均露出银色镀层与三星厂标。依本系列 1 TB 拆标推断为 Piccolo S4LY022。批次仅供样片对比。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          70.98,
+          9.15,
+          0.3654
+        ],
+        "size": [
+          8.22,
+          10.33,
+          1.1562
+        ]
+      },
+      {
+        "id": "pmic",
+        "label": "电源管理 IC",
+        "name": "电源管理 IC",
+        "kind": "pmic",
+        "grade": "inferred",
+        "detail": "主控左侧供电簇的中心。位置取自同系列 1 TB 拆解，封装码未辨，不套用 990 EVO Plus 物料号。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          62.08,
+          9,
+          0.2149
+        ],
+        "size": [
+          4.42,
+          4,
+          0.8552
+        ]
+      },
+      {
+        "id": "crystal",
+        "label": "金属盖时钟器件",
+        "name": "金属盖时钟器件",
+        "kind": "crystal",
+        "grade": "inferred",
+        "detail": "金手指长段旁边的小型金属盖陶瓷器件。具有四个焊端，与供电器件分开，振荡频率未确认。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          72.75,
+          2.32,
+          0.072
+        ],
+        "size": [
+          1.765,
+          1.239,
+          0.579
+        ]
+      },
+      {
+        "id": "nand1",
+        "label": "Samsung V-NAND · 内侧",
+        "name": "Samsung V-NAND · 内侧",
+        "kind": "nand",
+        "grade": "observed",
+        "detail": "2 TB 样品仅有这一处已装 NAND，另外一组焊点距锁孔更近。上缘露出 43、Y8、K0。封装完整料号与叠层数未读出。",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "observed",
+        "center": [
+          26.16,
+          10.96,
+          0.489
+        ],
+        "size": [
+          14.04,
+          18.04,
+          0.909
+        ]
+      },
+      {
+        "id": "label",
+        "label": "PM9C1b SED 白色覆膜标",
+        "kind": "label",
+        "grade": "observed",
+        "side": "front",
+        "explode": [
+          0,
+          0,
+          15.6
+        ],
+        "detail": "韩国生产的 MZ-VL82T0E，额定 3.3 V、1.6 A。干净圆角、边缘微弯和中部跨距按样品正面估算。型号编码重新生成，SN、EUI64 私有尾码及 PSID 省略。",
+        "level": "observed",
+        "center": [
+          40.04,
+          11.126,
+          0.9325
+        ],
+        "size": [
+          65.47999,
+          15.72079,
+          0.20399
+        ]
+      },
+      {
+        "id": "compliance",
+        "label": "背面合规丝印",
+        "kind": "printing",
+        "grade": "inferred",
+        "detail": "反面构图按 PM9C1b LTS 拆解可见的图形范围推定。SKU 专属标贴、遮挡编号和未确认认证号不转绘。",
+        "side": "back",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "level": "inferred",
+        "center": [
+          28.12,
+          10.97,
+          -1.0315
+        ],
+        "size": [
+          40.4,
+          13.74,
+          0
+        ]
+      }
+    ],
+    "skill": {
+      "category": "ssd",
+      "scopeNote": "取自两块韩国制造、2025 年 3 月的 PM9C1b SED 2 TB。两块均在同一侧露出银色主控盖和一颗闪存，靠近锁孔的另一组焊盘留空。官网双颗示意未注明容量，独立列在显微对照。被遮结构参照 PM9C1b 1 TB 拆解和姊妹产品 990 EVO Plus 的板型。主控批次、NAND 完整字码、PMIC 型号、背面印刷、布线及厚度未获本版实测。设备追溯码省略，重排条码仅含公开型号。",
+      "hide": [
+        "label"
+      ],
+      "port": [
+        0.97,
+        -0.43,
+        0.76
+      ],
+      "focus": [
+        "controller",
+        "pmic"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "samsung-pm9c1b",
+    "sku": "MZVL82T0HBL1-00B07",
+    "category": "ssd",
+    "rev": "1.0.0",
+    "hash": "v-fb4071190d4e40",
+    "areas": [
+      {
+        "id": "pcb",
+        "part": "pcb",
+        "label": "M.2 2280 · 黑色单面电路板",
+        "name": "M.2 2280 · 黑色单面电路板",
+        "subtitle": "M.2 2280 · 黑色单面电路板",
+        "title": "M.2 2280 · 黑色单面电路板",
+        "description": "黑色阻焊覆盖 0.8 mm 名义厚度的 FR-4，右侧两段插舌与 M 键直达板边。对角工艺孔和尾部两列贯孔按正背投影配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "contacts",
+        "part": "contacts",
+        "label": "M 键双面镀金触点",
+        "name": "M 键双面镀金触点",
+        "subtitle": "M 键双面镀金触点",
+        "title": "M 键双面镀金触点",
+        "description": "双面 34 + 33 指，0.50 mm 节距。短长触点各自沿原库件前缘对齐，共用镀层。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "mount",
+        "part": "mount",
+        "label": "尾端固定半孔与双面接地环",
+        "name": "尾端固定半孔与双面接地环",
+        "subtitle": "尾端固定半孔与双面接地环",
+        "title": "尾端固定半孔与双面接地环",
+        "description": "镀金半环围绕板端螺柱开口，正背面均留有接触面。开口按同款正投影估算。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "test",
+        "part": "test",
+        "label": "测试孔与裸铜测试点",
+        "name": "测试孔与裸铜测试点",
+        "subtitle": "测试孔与裸铜测试点",
+        "title": "测试孔与裸铜测试点",
+        "description": "两列五行尾部镀孔、两片狭长铜箔，对角工艺孔周围另有圆形探针点。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pads"
+      },
+      {
+        "id": "routing",
+        "part": "routing",
+        "label": "走线与微孔",
+        "name": "走线与微孔",
+        "subtitle": "走线与微孔",
+        "title": "走线与微孔",
+        "description": "板端弯折、背面扇出、微孔和中央细密格纹按可见局部推定。仅示表面形貌，未导入电气网络。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "circuit"
+      },
+      {
+        "id": "board-ink",
+        "part": "board-ink",
+        "label": "PCB 背面厂标与板面数字",
+        "name": "PCB 背面厂标与板面数字",
+        "subtitle": "PCB 背面厂标与板面数字",
+        "title": "PCB 背面厂标与板面数字",
+        "description": "正面 54、85 见 2 TB 同批样品，背面 Samsung SSD 按联想 LTS 同系列参考。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "printing"
+      },
+      {
+        "id": "banks",
+        "part": "banks",
+        "label": "NAND 焊盘与焊球",
+        "name": "NAND 焊盘与焊球",
+        "subtitle": "NAND 焊盘与焊球",
+        "title": "NAND 焊盘与焊球",
+        "description": "尾端露出外围焊点。按同系列 1 TB 拆解，16 列 × 22 行，中央两列各避空 18 位。布局按图拟合，内侧已装封装下的锡球高度和焊点状态为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pads"
+      },
+      {
+        "id": "nand-passives",
+        "part": "nand-passives",
+        "label": "存储阵列旁路与端接",
+        "name": "存储阵列旁路与端接",
+        "subtitle": "存储阵列旁路与端接",
+        "title": "存储阵列旁路与端接",
+        "description": "颗粒肩部与相邻边的微型阻容依照片点列重排。封装等级和电气用途为外观估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "power-passives",
+        "part": "power-passives",
+        "label": "电源转换与去耦",
+        "name": "电源转换与去耦",
+        "subtitle": "电源转换与去耦",
+        "title": "电源转换与去耦",
+        "description": "按电源 IC 周围实物分布设置铁氧体片式电感、陶瓷电容和并联空焊位。器件数值不可由外形反推。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "link-passives",
+        "part": "link-passives",
+        "label": "主控外围阻容",
+        "name": "主控外围阻容",
+        "subtitle": "主控外围阻容",
+        "title": "主控外围阻容",
+        "description": "依主控上下两排及晶振旁的细小端头位置排布，区分深色电阻、陶瓷电容与未装元件的锡面。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "resistor"
+      },
+      {
+        "id": "test-pads",
+        "part": "test-pads",
+        "label": "主控下缘预留铜焊盘",
+        "name": "主控下缘预留铜焊盘",
+        "subtitle": "主控下缘预留铜焊盘",
+        "title": "主控下缘预留铜焊盘",
+        "description": "四片带铜色开窗的大焊盘、外围细小锡点及 T 形焊盘按拆标近照还原。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pads"
+      },
+      {
+        "id": "controller",
+        "part": "controller",
+        "label": "Samsung · Piccolo 主控",
+        "name": "Samsung · Piccolo 主控",
+        "subtitle": "Samsung · Piccolo 主控",
+        "title": "Samsung · Piccolo 主控",
+        "description": "同批两块铭牌右侧均露出银色镀层与三星厂标。依本系列 1 TB 拆标推断为 Piccolo S4LY022。批次仅供样片对比。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "controller"
+      },
+      {
+        "id": "pmic",
+        "part": "pmic",
+        "label": "电源管理 IC",
+        "name": "电源管理 IC",
+        "subtitle": "电源管理 IC",
+        "title": "电源管理 IC",
+        "description": "主控左侧供电簇的中心。位置取自同系列 1 TB 拆解，封装码未辨，不套用 990 EVO Plus 物料号。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pmic"
+      },
+      {
+        "id": "crystal",
+        "part": "crystal",
+        "label": "金属盖时钟器件",
+        "name": "金属盖时钟器件",
+        "subtitle": "金属盖时钟器件",
+        "title": "金属盖时钟器件",
+        "description": "金手指长段旁边的小型金属盖陶瓷器件。具有四个焊端，与供电器件分开，振荡频率未确认。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "crystal"
+      },
+      {
+        "id": "nand1",
+        "part": "nand1",
+        "label": "Samsung V-NAND · 内侧",
+        "name": "Samsung V-NAND · 内侧",
+        "subtitle": "Samsung V-NAND · 内侧",
+        "title": "Samsung V-NAND · 内侧",
+        "description": "2 TB 样品仅有这一处已装 NAND，另外一组焊点距锁孔更近。上缘露出 43、Y8、K0。封装完整料号与叠层数未读出。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "nand"
+      },
+      {
+        "id": "label",
+        "part": "label",
+        "label": "PM9C1b SED 白色覆膜标",
+        "name": "PM9C1b SED 白色覆膜标",
+        "subtitle": "PM9C1b SED 白色覆膜标",
+        "title": "PM9C1b SED 白色覆膜标",
+        "description": "韩国生产的 MZ-VL82T0E，额定 3.3 V、1.6 A。干净圆角、边缘微弯和中部跨距按样品正面估算。型号编码重新生成，SN、EUI64 私有尾码及 PSID 省略。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "compliance",
+        "part": "compliance",
+        "label": "背面合规丝印",
+        "name": "背面合规丝印",
+        "subtitle": "背面合规丝印",
+        "title": "背面合规丝印",
+        "description": "反面构图按 PM9C1b LTS 拆解可见的图形范围推定。SKU 专属标贴、遮挡编号和未确认认证号不转绘。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "printing"
+      }
+    ],
+    "scope": "取自两块韩国制造、2025 年 3 月的 PM9C1b SED 2 TB。两块均在同一侧露出银色主控盖和一颗闪存，靠近锁孔的另一组焊盘留空。官网双颗示意未注明容量，独立列在显微对照。被遮结构参照 PM9C1b 1 TB 拆解和姊妹产品 990 EVO Plus 的板型。主控批次、NAND 完整字码、PMIC 型号、背面印刷、布线及厚度未获本版实测。设备追溯码省略，重排条码仅含公开型号。",
+    "width": 80,
+    "height": 22,
+    "depth": 2.1,
+    "missing": [],
+    "dies": [
+      {
+        "id": "lens-controller",
+        "area": "controller",
+        "name": "Piccolo 主控",
+        "die": "Piccolo 主控 · 对照",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      },
+      {
+        "id": "lens-nand1",
+        "area": "nand1",
+        "name": "V-NAND 闪存",
+        "die": "V-NAND 闪存 · 对照",
+        "relationship": "comparison",
+        "kind": "architecture",
+        "architecture": true
+      }
+    ]
+  }
+}
