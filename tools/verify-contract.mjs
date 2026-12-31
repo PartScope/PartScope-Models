@@ -5,7 +5,7 @@ import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { discover, root, unpack, readSource, digest } from './source.mjs'
+import { discover, root, unpack, digest } from './source.mjs'
 import { publishModel } from './catalog.mjs'
 const checkout = resolve(process.env.PARTSCOPE_APP || join(root, '../PartScope'))
 const { inspect } = await import(pathToFileURL(join(checkout, 'packages/store/src/inspect.ts')))
@@ -16,10 +16,10 @@ try {
     const { doc } = item,
       dir = join(work, doc.id)
     try {
-      unpack(item, dir)
+      const source = unpack(item, dir)
       const record = await inspect(dir)
       assert.deepEqual(record.privateExtras, {})
-      const { product } = publishModel(readSource(item), (body, ext) => './objects/' + digest(body) + ext, 1)
+      const { product } = publishModel(source, (body, ext) => './objects/' + digest(body) + ext, 1)
       const squash = (data) =>
         JSON.parse(
           JSON.stringify(data, (_k, v) =>

@@ -67,7 +67,13 @@ if (command === 'pack') {
     const dir = join(root, 'packages')
     mkdirSync(dir, { recursive: true })
     const hashes = []
-    for (const item of selected) hashes.push(await bundle(item, dir))
+    // Limit expanded model buffers to two in CI. Local and release runs stay serial by default.
+    const concurrency = process.env.PARTSCOPE_BUNDLE_JOBS === '2' ? 2 : 1
+    for (let start = 0; start < selected.length; start += concurrency) {
+      const batch = selected.slice(start, start + concurrency)
+      // Preserve discovery order in SHA256SUMS, regardless of which ZIP finishes first.
+      hashes.push(...await Promise.all(batch.map((item) => bundle(item, dir))))
+    }
     put(join(dir, id ? id + '.sha256' : 'SHA256SUMS'), hashes.join('\n') + '\n')
   } else throw Error('Expected list, verify, build, pack, unpack, or bundle')
 }

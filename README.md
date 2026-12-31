@@ -8,7 +8,7 @@
 
 An open library of PC components for [PartScope](https://github.com/PartScope/PartScope). Each model pairs its geometry with the dimensions, mounting information, evidence and credits available for that revision.
 
-[![CI](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml)　[Browse by category](https://partscope-models.madtom.us/?lang=en)　·　[Request a part or a build](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml)　·　[Report a model issue](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml)
+[![CI](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg?event=pull_request)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml)　[Browse by category](https://partscope-models.madtom.us/?lang=en)　·　[Request a part or a build](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml)　·　[Report a model issue](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml)
 
 ## Inspect a part
 
