@@ -350,10 +350,12 @@ export function put(path, bytes) {
   writeFileSync(path, bytes)
 }
 export function unpack(item, target) {
-  const { manifest, files } = readSource(item)
+  const source = readSource(item)
+  const { manifest, files } = source
   requireThat(!existsSync(target), 'Output already exists: ' + target)
   for (const [file, record] of files) put(join(target, file), record.raw)
   put(join(target, 'manifest.json'), serialize(manifest))
+  return source
 }
 
 export function pack(from, to = models) {

@@ -8,7 +8,7 @@
 
 这里保存 [PartScope](https://github.com/PartScope/PartScope) 的公开硬件模型。每款模型都把几何与该版本已有的尺寸、安装信息、资料来源和署名放在一起。
 
-[![持续集成](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml)　[按品类浏览](https://partscope-models.madtom.us/?lang=zh-CN)　·　[提交单件或整机需求](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml)　·　[反馈模型问题](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml)
+[![持续集成](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml/badge.svg?event=pull_request)](https://github.com/PartScope/PartScope-Models/actions/workflows/ci.yml)　[按品类浏览](https://partscope-models.madtom.us/?lang=zh-CN)　·　[提交单件或整机需求](https://github.com/PartScope/PartScope-Models/issues/new?template=request.yml)　·　[反馈模型问题](https://github.com/PartScope/PartScope-Models/issues/new?template=model-fix.yml)
 
 ## 拆开看一件硬件
 
