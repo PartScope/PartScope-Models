@@ -1,0 +1,3627 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "cover"
+      },
+      {
+        "id": "floor"
+      },
+      {
+        "id": "rear"
+      },
+      {
+        "id": "case-screws"
+      },
+      {
+        "id": "step"
+      },
+      {
+        "id": "tray"
+      },
+      {
+        "id": "c14"
+      },
+      {
+        "id": "fan-screws"
+      },
+      {
+        "id": "module"
+      },
+      {
+        "id": "post"
+      },
+      {
+        "id": "bus"
+      },
+      {
+        "id": "con3"
+      },
+      {
+        "id": "con4"
+      },
+      {
+        "id": "con5"
+      },
+      {
+        "id": "con6"
+      },
+      {
+        "id": "fan-frame"
+      },
+      {
+        "id": "stator"
+      },
+      {
+        "id": "rotor"
+      },
+      {
+        "id": "fan-lead"
+      },
+      {
+        "id": "rating"
+      },
+      {
+        "id": "channel"
+      },
+      {
+        "id": "qc"
+      },
+      {
+        "id": "board"
+      },
+      {
+        "id": "board-post"
+      },
+      {
+        "id": "earth"
+      },
+      {
+        "id": "emi"
+      },
+      {
+        "id": "bridge"
+      },
+      {
+        "id": "pfc"
+      },
+      {
+        "id": "primary"
+      },
+      {
+        "id": "sink"
+      },
+      {
+        "id": "bulk"
+      },
+      {
+        "id": "xfmr"
+      },
+      {
+        "id": "standby"
+      },
+      {
+        "id": "rectify"
+      },
+      {
+        "id": "out"
+      },
+      {
+        "id": "buck"
+      },
+      {
+        "id": "control"
+      },
+      {
+        "id": "smd"
+      }
+    ],
+    "shots": {
+      "cover": {
+        "main": {
+          "view": "detail",
+          "target": "cover",
+          "frame": [
+            "cover"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "floor": {
+        "main": {
+          "view": "detail",
+          "target": "floor",
+          "frame": [
+            "floor"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "rear": {
+        "main": {
+          "view": "detail",
+          "target": "rear",
+          "frame": [
+            "rear"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "case-screws": {
+        "main": {
+          "view": "detail",
+          "target": "case-screws",
+          "frame": [
+            "case-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "qc"
+          ]
+        }
+      },
+      "step": {
+        "main": {
+          "view": "detail",
+          "target": "step",
+          "frame": [
+            "step"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "tray": {
+        "main": {
+          "view": "detail",
+          "target": "tray",
+          "frame": [
+            "tray"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "c14": {
+        "main": {
+          "view": "detail",
+          "target": "c14",
+          "frame": [
+            "c14"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "fan-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-screws",
+          "frame": [
+            "fan-screws"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "module": {
+        "main": {
+          "view": "detail",
+          "target": "module",
+          "frame": [
+            "module"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "post": {
+        "main": {
+          "view": "detail",
+          "target": "post",
+          "frame": [
+            "post"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "bus": {
+        "main": {
+          "view": "detail",
+          "target": "bus",
+          "frame": [
+            "bus"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "con3": {
+        "main": {
+          "view": "detail",
+          "target": "con3",
+          "frame": [
+            "con3"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "con4": {
+        "main": {
+          "view": "detail",
+          "target": "con4",
+          "frame": [
+            "con4"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "con5": {
+        "main": {
+          "view": "detail",
+          "target": "con5",
+          "frame": [
+            "con5"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "con6": {
+        "main": {
+          "view": "detail",
+          "target": "con6",
+          "frame": [
+            "con6"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "fan-frame": {
+        "main": {
+          "view": "detail",
+          "target": "fan-frame",
+          "frame": [
+            "fan-frame"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "stator": {
+        "main": {
+          "view": "detail",
+          "target": "stator",
+          "frame": [
+            "stator"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "rotor": {
+        "main": {
+          "view": "detail",
+          "target": "rotor",
+          "frame": [
+            "rotor"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "fan-lead": {
+        "main": {
+          "view": "detail",
+          "target": "fan-lead",
+          "frame": [
+            "fan-lead"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "rating": {
+        "main": {
+          "view": "detail",
+          "target": "rating",
+          "frame": [
+            "rating"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "channel": {
+        "main": {
+          "view": "detail",
+          "target": "channel",
+          "frame": [
+            "channel"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "qc": {
+        "main": {
+          "view": "detail",
+          "target": "qc",
+          "frame": [
+            "qc"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "board": {
+        "main": {
+          "view": "detail",
+          "target": "board",
+          "frame": [
+            "board"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "board-post": {
+        "main": {
+          "view": "detail",
+          "target": "board-post",
+          "frame": [
+            "board-post"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "earth": {
+        "main": {
+          "view": "detail",
+          "target": "earth",
+          "frame": [
+            "earth"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "emi": {
+        "main": {
+          "view": "detail",
+          "target": "emi",
+          "frame": [
+            "emi"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "bridge": {
+        "main": {
+          "view": "detail",
+          "target": "bridge",
+          "frame": [
+            "bridge"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "pfc": {
+        "main": {
+          "view": "detail",
+          "target": "pfc",
+          "frame": [
+            "pfc"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "primary": {
+        "main": {
+          "view": "detail",
+          "target": "primary",
+          "frame": [
+            "primary"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "sink": {
+        "main": {
+          "view": "detail",
+          "target": "sink",
+          "frame": [
+            "sink"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "bulk": {
+        "main": {
+          "view": "detail",
+          "target": "bulk",
+          "frame": [
+            "bulk"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "xfmr": {
+        "main": {
+          "view": "detail",
+          "target": "xfmr",
+          "frame": [
+            "xfmr"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "standby": {
+        "main": {
+          "view": "detail",
+          "target": "standby",
+          "frame": [
+            "standby"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "rectify": {
+        "main": {
+          "view": "detail",
+          "target": "rectify",
+          "frame": [
+            "rectify"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "out": {
+        "main": {
+          "view": "detail",
+          "target": "out",
+          "frame": [
+            "out"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "buck": {
+        "main": {
+          "view": "detail",
+          "target": "buck",
+          "frame": [
+            "buck"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "control": {
+        "main": {
+          "view": "detail",
+          "target": "control",
+          "frame": [
+            "control"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      },
+      "smd": {
+        "main": {
+          "view": "detail",
+          "target": "smd",
+          "frame": [
+            "smd"
+          ],
+          "direction": [
+            0.13,
+            -0.22,
+            1
+          ],
+          "yaw": 0,
+          "fit": 1.42,
+          "lit": [],
+          "hidden": [
+            "cover",
+            "channel",
+            "rating",
+            "case-screws",
+            "qc"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "cover": "cover",
+      "floor": "floor",
+      "rear": "rear",
+      "case-screws": "case-screws",
+      "step": "step",
+      "tray": "tray",
+      "c14": "c14",
+      "fan-screws": "fan-screws",
+      "module": "module",
+      "post": "post",
+      "bus": "bus",
+      "con3": "con3",
+      "con4": "con4",
+      "con5": "con5",
+      "con6": "con6",
+      "fan-frame": "fan-frame",
+      "stator": "stator",
+      "rotor": "rotor",
+      "fan-lead": "fan-lead",
+      "rating": "rating",
+      "channel": "channel",
+      "qc": "qc",
+      "board": "board",
+      "board-post": "board-post",
+      "earth": "earth",
+      "emi": "emi",
+      "bridge": "bridge",
+      "pfc": "pfc",
+      "primary": "primary",
+      "sink": "sink",
+      "bulk": "bulk",
+      "xfmr": "xfmr",
+      "standby": "standby",
+      "rectify": "rectify",
+      "out": "out",
+      "buck": "buck",
+      "control": "control",
+      "smd": "smd"
+    },
+    "markers": [
+      {
+        "part": "cover",
+        "owner": "cover",
+        "origin": [
+          92.6925,
+          40.75,
+          20.25
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "module",
+        "owner": "module",
+        "origin": [
+          12.2,
+          40.75,
+          -14.484
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "con3",
+        "owner": "con3",
+        "origin": [
+          14.94,
+          72.05,
+          -1.7800000000000011
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "con4",
+        "owner": "con4",
+        "origin": [
+          14.94,
+          61.35,
+          -1.7800000000000011
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "con5",
+        "owner": "con5",
+        "origin": [
+          14.7075,
+          40.45,
+          -1.700000000000001
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "con6",
+        "owner": "con6",
+        "origin": [
+          15.225,
+          12.65,
+          -1.6999999999999993
+        ],
+        "rear": false,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "rating",
+        "owner": "rating",
+        "origin": [
+          116.37,
+          60.21,
+          20.354999999999997
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "channel",
+        "owner": "channel",
+        "origin": [
+          120.61,
+          33.78,
+          20.354999999999997
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.62,
+          1,
+          1.17
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ],
+        "hidden": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          1,
+          -1,
+          0.85
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "cover",
+      "part": "cover",
+      "label": "铭牌面上壳",
+      "name": "铭牌面上壳",
+      "subtitle": "铭牌面上壳",
+      "title": "铭牌面上壳",
+      "description": "UENORTH 正视图见 3 列、每列 14 个长圆进气孔，交流端避开风扇的框顶。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "floor",
+      "part": "floor",
+      "label": "底托与折边",
+      "name": "底托与折边",
+      "subtitle": "底托与折边",
+      "title": "底托与折边",
+      "description": "两侧低位接缝和折边据斜视，底面未见全图，以连续承载板复原。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "rear",
+      "part": "rear",
+      "label": "交流面与冲孔防护网",
+      "name": "交流面与冲孔防护网",
+      "subtitle": "交流面与冲孔防护网",
+      "title": "交流面与冲孔防护网",
+      "description": "后视见非对称固定孔、八辐冲孔与七个中心圆孔。无独立电源开关。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "case-screws",
+      "part": "case-screws",
+      "label": "上壳压合螺钉",
+      "name": "上壳压合螺钉",
+      "subtitle": "上壳压合螺钉",
+      "title": "上壳压合螺钉",
+      "description": "按可见接缝推定埋头紧固，未核实牙规。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "step",
+      "part": "step",
+      "label": "模组端百叶隔板",
+      "name": "模组端百叶隔板",
+      "subtitle": "模组端百叶隔板",
+      "title": "模组端百叶隔板",
+      "description": "从侧面可见竖向进气窗，板下连接区避让。内侧开口推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "tray",
+      "part": "tray",
+      "label": "模组托盘与端部耳片",
+      "name": "模组托盘与端部耳片",
+      "subtitle": "模组托盘与端部耳片",
+      "title": "模组托盘与端部耳片",
+      "description": "外侧有两处带孔折耳，延伸至名义长度 165 mm。围板高度和折弯半径为估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "shell"
+    },
+    {
+      "id": "c14",
+      "part": "c14",
+      "label": "IEC C14 交流入口",
+      "name": "IEC C14 交流入口",
+      "subtitle": "IEC C14 交流入口",
+      "title": "IEC C14 交流入口",
+      "description": "铭牌向上看交流面，接地片在左。复用无耳卡扣座。外露法兰高度 3 mm 取标准件参考值。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-screws",
+      "part": "fan-screws",
+      "label": "原扇固定螺钉",
+      "name": "原扇固定螺钉",
+      "subtitle": "原扇固定螺钉",
+      "title": "原扇固定螺钉",
+      "description": "防护网左侧两枚十字螺钉；另外一排开孔供安装。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "module",
+      "part": "module",
+      "label": "下沉式模组 PCB",
+      "name": "下沉式模组 PCB",
+      "subtitle": "下沉式模组 PCB",
+      "title": "下沉式模组 PCB",
+      "description": "四个板端接口面向 +Z，CON3–CON6。与壳体共长轴，接口未从长度方向伸出。焊点与内伸长度推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "post",
+      "part": "post",
+      "label": "模组板支承与紧固",
+      "name": "模组板支承与紧固",
+      "subtitle": "模组板支承与紧固",
+      "title": "模组板支承与紧固",
+      "description": "两枚亮色十字螺钉和板底柱。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "bus",
+      "part": "bus",
+      "label": "镀锡跨接片",
+      "name": "镀锡跨接片",
+      "subtitle": "镀锡跨接片",
+      "title": "镀锡跨接片",
+      "description": "CON5 和 CON6 之间可见银色扁条，背侧连接与用途未证。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "contact"
+    },
+    {
+      "id": "con3",
+      "part": "con3",
+      "label": "CON3 · 外设 A",
+      "name": "CON3 · 外设 A",
+      "subtitle": "CON3 · 外设 A",
+      "title": "CON3 · 外设 A",
+      "description": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "con4",
+      "part": "con4",
+      "label": "CON4 · 外设 B",
+      "name": "CON4 · 外设 B",
+      "subtitle": "CON4 · 外设 B",
+      "title": "CON4 · 外设 B",
+      "description": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "con5",
+      "part": "con5",
+      "label": "CON5 · 主板供电",
+      "name": "CON5 · 主板供电",
+      "subtitle": "CON5 · 主板供电",
+      "title": "CON5 · 主板供电",
+      "description": "七列双排，约 4.2 mm 节距。按照片倒角与锁扣方向重建。配合主板 20+4 线，不代表电气定义。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "con6",
+      "part": "con6",
+      "label": "CON6 · CPU 与显卡共用线组",
+      "name": "CON6 · CPU 与显卡共用线组",
+      "subtitle": "CON6 · CPU 与显卡共用线组",
+      "title": "CON6 · CPU 与显卡共用线组",
+      "description": "可见六列双排主孔与四小孔。UENORTH 线束页注明 CPU 和显卡共用一个电源端口。借 12+4 板座机械外形，不能据此认定显卡端 16 针或兼容性。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "fan-frame",
+      "part": "fan-frame",
+      "label": "Hong Hua · 40 mm 风扇框",
+      "name": "Hong Hua · 40 mm 风扇框",
+      "subtitle": "Hong Hua · 40 mm 风扇框",
+      "title": "Hong Hua · 40 mm 风扇框",
+      "description": "销售页注明滚珠风扇，扇框外缘和引线可见。按 40 mm 级别、约 20 mm 厚适配；型号与厚度未公开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "stator",
+      "part": "stator",
+      "label": "电机定子与后支撑",
+      "name": "电机定子与后支撑",
+      "subtitle": "电机定子与后支撑",
+      "title": "电机定子与后支撑",
+      "description": "七孔护网背后可见固定贴纸和定子。支撑数量及轴承构造为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "rotor",
+      "part": "rotor",
+      "label": "叶轮与转子",
+      "name": "叶轮与转子",
+      "subtitle": "叶轮与转子",
+      "title": "叶轮与转子",
+      "description": "按排气侧固定支架及侧窗推定轴流扇叶型与转向，实物叶数未核实。慢转仅示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fan"
+    },
+    {
+      "id": "fan-lead",
+      "part": "fan-lead",
+      "label": "风扇引线",
+      "name": "风扇引线",
+      "subtitle": "风扇引线",
+      "title": "风扇引线",
+      "description": "顶盖开口处能见红黑线，穿框路径和主板落点推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "wire"
+    },
+    {
+      "id": "rating",
+      "part": "rating",
+      "label": "额定值铭牌",
+      "name": "额定值铭牌",
+      "subtitle": "额定值铭牌",
+      "title": "额定值铭牌",
+      "description": "按 UENORTH 原机重排。输入 100–240 V，+12 V 37 A，3.3 V 与 5 V 合计上限 80 W。序列码留空。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "channel",
+      "part": "channel",
+      "label": "渠道标签",
+      "name": "渠道标签",
+      "subtitle": "渠道标签",
+      "title": "渠道标签",
+      "description": "北方优易渠道版识别标。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "qc",
+      "part": "qc",
+      "label": "侧壁质检标记",
+      "name": "侧壁质检标记",
+      "subtitle": "侧壁质检标记",
+      "title": "侧壁质检标记",
+      "description": "侧面可见质检表及圆章，按图重排可读表头，留空批次识别位置。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "label"
+    },
+    {
+      "id": "board",
+      "part": "board",
+      "label": "转换主板",
+      "name": "转换主板",
+      "subtitle": "转换主板",
+      "title": "转换主板",
+      "description": "按机身、风扇和下沉板的空间限制构造主 PCB。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "board-post",
+      "part": "board-post",
+      "label": "绝缘片与板托",
+      "name": "绝缘片与板托",
+      "subtitle": "绝缘片与板托",
+      "title": "绝缘片与板托",
+      "description": "按机内安全间隙示意板底绝缘与支承。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "earth",
+      "part": "earth",
+      "label": "保护接地与绝缘线",
+      "name": "保护接地与绝缘线",
+      "subtitle": "保护接地与绝缘线",
+      "title": "保护接地与绝缘线",
+      "description": "按三片交流口与金属壳关系展示，非逐针接线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "wire"
+    },
+    {
+      "id": "emi",
+      "part": "emi",
+      "label": "输入滤波与保护",
+      "name": "输入滤波与保护",
+      "subtitle": "输入滤波与保护",
+      "title": "输入滤波与保护",
+      "description": "据铭牌宽电压输入，示意共模磁件、保护与抑制器件。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "bridge",
+      "part": "bridge",
+      "label": "桥式整流器",
+      "name": "桥式整流器",
+      "subtitle": "桥式整流器",
+      "title": "桥式整流器",
+      "description": "以交流输入及直流母线间的功能为据，桥堆封装、引脚不代表供货型号。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "pfc",
+      "part": "pfc",
+      "label": "功率因数校正磁件",
+      "name": "功率因数校正磁件",
+      "subtitle": "功率因数校正磁件",
+      "title": "功率因数校正磁件",
+      "description": "铭牌 W/PFC。图示为校正级的位置推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "inductor"
+    },
+    {
+      "id": "primary",
+      "part": "primary",
+      "label": "一次侧功率器件",
+      "name": "一次侧功率器件",
+      "subtitle": "一次侧功率器件",
+      "title": "一次侧功率器件",
+      "description": "按功率校正和隔离变换的需要示意功率级，开关结构未披露。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "sink",
+      "part": "sink",
+      "label": "铝制导热件",
+      "name": "铝制导热件",
+      "subtitle": "铝制导热件",
+      "title": "铝制导热件",
+      "description": "示意功率器件与散热片的依附关系。侧面鳍片间距推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "heatsink"
+    },
+    {
+      "id": "bulk",
+      "part": "bulk",
+      "label": "母线储能电容",
+      "name": "母线储能电容",
+      "subtitle": "母线储能电容",
+      "title": "母线储能电容",
+      "description": "按校正级与主变换级之间的储能需求设置，容量与耐压值未知。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "xfmr",
+      "part": "xfmr",
+      "label": "隔离主变压器",
+      "name": "隔离主变压器",
+      "subtitle": "隔离主变压器",
+      "title": "隔离主变压器",
+      "description": "隔离电源功能示意，磁芯形状、绕组层数和匝数未核。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "standby",
+      "part": "standby",
+      "label": "待机隔离变换",
+      "name": "待机隔离变换",
+      "subtitle": "待机隔离变换",
+      "title": "待机隔离变换",
+      "description": "铭牌列 +5 Vsb 2.5 A。位置及变换结构推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "transformer"
+    },
+    {
+      "id": "rectify",
+      "part": "rectify",
+      "label": "低压整流与滤波",
+      "name": "低压整流与滤波",
+      "subtitle": "低压整流与滤波",
+      "title": "低压整流与滤波",
+      "description": "网孔下有磁件与电解电容。整流方式及数量未核实。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "power"
+    },
+    {
+      "id": "out",
+      "part": "out",
+      "label": "输出滤波电容组",
+      "name": "输出滤波电容组",
+      "subtitle": "输出滤波电容组",
+      "title": "输出滤波电容组",
+      "description": "透过铭牌侧长圆孔可见带标记的铝电容端面，规格与系列不明。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "capacitor"
+    },
+    {
+      "id": "buck",
+      "part": "buck",
+      "label": "低压稳压子板",
+      "name": "低压稳压子板",
+      "subtitle": "低压稳压子板",
+      "title": "低压稳压子板",
+      "description": "按铭牌三路输出推断低压稳压功能，独立子板和拓扑均为示意。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "control",
+      "part": "control",
+      "label": "反馈与风扇控制",
+      "name": "反馈与风扇控制",
+      "subtitle": "反馈与风扇控制",
+      "title": "反馈与风扇控制",
+      "description": "以稳压反馈和红黑两线风扇示意控制电路，不确认检测阈值与调速曲线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "chip"
+    },
+    {
+      "id": "smd",
+      "part": "smd",
+      "label": "小信号无源器件与焊点",
+      "name": "小信号无源器件与焊点",
+      "subtitle": "小信号无源器件与焊点",
+      "title": "小信号无源器件与焊点",
+      "description": "按功能区域布置示意，小件数量不代表物料表。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "smd"
+    }
+  ],
+  "data": {
+    "id": "enhance-enp-8345l",
+    "hash": "v-553bf20db5354a",
+    "assetId": "v-553bf20db5354a",
+    "dimensions": {
+      "width": 165,
+      "height": 81.5,
+      "depth": 40.5
+    },
+    "triangles": 203638,
+    "components": [
+      {
+        "id": "cover",
+        "name": "铭牌面上壳",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "UENORTH 正视图见 3 列、每列 14 个长圆进气孔，交流端避开风扇的框顶。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "铭牌面上壳",
+        "level": "observed",
+        "center": [
+          92.6925,
+          40.75,
+          3.4025
+        ],
+        "size": [
+          143.37499,
+          81.5,
+          33.695
+        ]
+      },
+      {
+        "id": "floor",
+        "name": "底托与折边",
+        "kind": "shell",
+        "grade": "inferred",
+        "detail": "两侧低位接缝和折边据斜视，底面未见全图，以连续承载板复原。",
+        "explode": [
+          0,
+          0,
+          -32
+        ],
+        "side": "front",
+        "label": "底托与折边",
+        "level": "inferred",
+        "center": [
+          92.6625,
+          40.75,
+          -15.2825
+        ],
+        "size": [
+          143.315,
+          81.5,
+          9.935
+        ]
+      },
+      {
+        "id": "rear",
+        "name": "交流面与冲孔防护网",
+        "kind": "grille",
+        "grade": "observed",
+        "detail": "后视见非对称固定孔、八辐冲孔与七个中心圆孔。无独立电源开关。",
+        "explode": [
+          46,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "交流面与冲孔防护网",
+        "level": "observed",
+        "center": [
+          164.16125,
+          40.75,
+          0
+        ],
+        "size": [
+          1.8325,
+          81.374,
+          40.384
+        ]
+      },
+      {
+        "id": "case-screws",
+        "name": "上壳压合螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "按可见接缝推定埋头紧固，未核实牙规。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "上壳压合螺钉",
+        "level": "inferred",
+        "center": [
+          56.2,
+          40.75,
+          -11.18
+        ],
+        "size": [
+          2.93963,
+          81.46,
+          2.93963
+        ]
+      },
+      {
+        "id": "step",
+        "name": "模组端百叶隔板",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "从侧面可见竖向进气窗，板下连接区避让。内侧开口推定。",
+        "explode": [
+          -24,
+          0,
+          22
+        ],
+        "side": "front",
+        "label": "模组端百叶隔板",
+        "level": "observed",
+        "center": [
+          21.275,
+          40.75,
+          4.6
+        ],
+        "size": [
+          0.55,
+          80.196,
+          30.036
+        ]
+      },
+      {
+        "id": "tray",
+        "name": "模组托盘与端部耳片",
+        "kind": "shell",
+        "grade": "observed",
+        "detail": "外侧有两处带孔折耳，延伸至名义长度 165 mm。围板高度和折弯半径为估计。",
+        "explode": [
+          0,
+          0,
+          -32
+        ],
+        "side": "front",
+        "label": "模组托盘与端部耳片",
+        "level": "observed",
+        "center": [
+          10.6725,
+          40.75,
+          -14.0015
+        ],
+        "size": [
+          21.345,
+          81.5,
+          12.497
+        ]
+      },
+      {
+        "id": "c14",
+        "name": "IEC C14 交流入口",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "铭牌向上看交流面，接地片在左。复用无耳卡扣座。外露法兰高度 3 mm 取标准件参考值。",
+        "explode": [
+          80,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "IEC C14 交流入口",
+        "level": "observed",
+        "center": [
+          154.5,
+          66.85,
+          -2.6
+        ],
+        "size": [
+          27,
+          24.4,
+          31.4
+        ]
+      },
+      {
+        "id": "fan-screws",
+        "name": "原扇固定螺钉",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "防护网左侧两枚十字螺钉；另外一排开孔供安装。",
+        "explode": [
+          59,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "原扇固定螺钉",
+        "level": "observed",
+        "center": [
+          164.27,
+          37.75,
+          -0.295
+        ],
+        "size": [
+          3.34,
+          5.421,
+          37.471
+        ]
+      },
+      {
+        "id": "module",
+        "name": "下沉式模组 PCB",
+        "kind": "pcb",
+        "grade": "observed",
+        "detail": "四个板端接口面向 +Z，CON3–CON6。与壳体共长轴，接口未从长度方向伸出。焊点与内伸长度推定。",
+        "explode": [
+          -33,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "下沉式模组 PCB",
+        "level": "observed",
+        "center": [
+          12.2,
+          40.75,
+          -15.4995
+        ],
+        "size": [
+          21.162,
+          78.562,
+          2.031
+        ]
+      },
+      {
+        "id": "post",
+        "name": "模组板支承与紧固",
+        "kind": "fastener",
+        "grade": "observed",
+        "detail": "两枚亮色十字螺钉和板底柱。",
+        "explode": [
+          -33,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "模组板支承与紧固",
+        "level": "observed",
+        "center": [
+          7.8,
+          40.75,
+          -16.035
+        ],
+        "size": [
+          6.94013,
+          74.54012,
+          7.23
+        ]
+      },
+      {
+        "id": "bus",
+        "name": "镀锡跨接片",
+        "kind": "contact",
+        "grade": "observed",
+        "detail": "CON5 和 CON6 之间可见银色扁条，背侧连接与用途未证。",
+        "explode": [
+          -33,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "镀锡跨接片",
+        "level": "observed",
+        "center": [
+          13.545,
+          23.75,
+          -13.685
+        ],
+        "size": [
+          19.71,
+          2.62,
+          1.62
+        ]
+      },
+      {
+        "id": "con3",
+        "name": "CON3 · 外设 A",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+        "explode": [
+          -33,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "CON3 · 外设 A",
+        "level": "observed",
+        "center": [
+          14.94,
+          72.05,
+          -9.739
+        ],
+        "size": [
+          10.7305,
+          10.074,
+          15.918
+        ]
+      },
+      {
+        "id": "con4",
+        "name": "CON4 · 外设 B",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+        "explode": [
+          -33,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "CON4 · 外设 B",
+        "level": "observed",
+        "center": [
+          14.94,
+          61.35,
+          -9.739
+        ],
+        "size": [
+          10.7305,
+          10.074,
+          15.918
+        ]
+      },
+      {
+        "id": "con5",
+        "name": "CON5 · 主板供电",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "七列双排，约 4.2 mm 节距。按照片倒角与锁扣方向重建。配合主板 20+4 线，不代表电气定义。",
+        "explode": [
+          -33,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "CON5 · 主板供电",
+        "level": "observed",
+        "center": [
+          14.7075,
+          40.45,
+          -9.865
+        ],
+        "size": [
+          11.185,
+          30.6,
+          16.33
+        ]
+      },
+      {
+        "id": "con6",
+        "name": "CON6 · CPU 与显卡共用线组",
+        "kind": "connector",
+        "grade": "observed",
+        "detail": "可见六列双排主孔与四小孔。UENORTH 线束页注明 CPU 和显卡共用一个电源端口。借 12+4 板座机械外形，不能据此认定显卡端 16 针或兼容性。",
+        "explode": [
+          -33,
+          0,
+          24
+        ],
+        "side": "front",
+        "label": "CON6 · CPU 与显卡共用线组",
+        "level": "observed",
+        "center": [
+          15.225,
+          12.65,
+          -9.87
+        ],
+        "size": [
+          11.25,
+          18.85,
+          16.34
+        ]
+      },
+      {
+        "id": "fan-frame",
+        "name": "Hong Hua · 40 mm 风扇框",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "销售页注明滚珠风扇，扇框外缘和引线可见。按 40 mm 级别、约 20 mm 厚适配；型号与厚度未公开。",
+        "explode": [
+          21,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "Hong Hua · 40 mm 风扇框",
+        "level": "inferred",
+        "center": [
+          154.3,
+          21.75,
+          0.25
+        ],
+        "size": [
+          19.73,
+          39.614,
+          39.664
+        ]
+      },
+      {
+        "id": "stator",
+        "name": "电机定子与后支撑",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "七孔护网背后可见固定贴纸和定子。支撑数量及轴承构造为推定。",
+        "explode": [
+          26,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "电机定子与后支撑",
+        "level": "inferred",
+        "center": [
+          157.11,
+          21.75,
+          0.54698
+        ],
+        "size": [
+          14.02,
+          31.45714,
+          32.0511
+        ]
+      },
+      {
+        "id": "rotor",
+        "name": "叶轮与转子",
+        "kind": "fan",
+        "grade": "inferred",
+        "detail": "按排气侧固定支架及侧窗推定轴流扇叶型与转向，实物叶数未核实。慢转仅示意。",
+        "explode": [
+          8,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "叶轮与转子",
+        "level": "inferred",
+        "center": [
+          152.6475,
+          21.75,
+          0.11239
+        ],
+        "size": [
+          14.235,
+          36.57993,
+          36.30478
+        ]
+      },
+      {
+        "id": "fan-lead",
+        "name": "风扇引线",
+        "kind": "wire",
+        "grade": "observed",
+        "detail": "顶盖开口处能见红黑线，穿框路径和主板落点推定。",
+        "explode": [
+          21,
+          0,
+          0
+        ],
+        "side": "front",
+        "label": "风扇引线",
+        "level": "observed",
+        "center": [
+          151.11499,
+          33.6771,
+          3.72654
+        ],
+        "size": [
+          24.31073,
+          11.88663,
+          31.54627
+        ]
+      },
+      {
+        "id": "rating",
+        "name": "额定值铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按 UENORTH 原机重排。输入 100–240 V，+12 V 37 A，3.3 V 与 5 V 合计上限 80 W。序列码留空。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "额定值铭牌",
+        "level": "observed",
+        "center": [
+          116.37,
+          60.21,
+          20.3025
+        ],
+        "size": [
+          85.44999,
+          37.65,
+          0.105
+        ]
+      },
+      {
+        "id": "channel",
+        "name": "渠道标签",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "北方优易渠道版识别标。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "渠道标签",
+        "level": "observed",
+        "center": [
+          120.61,
+          33.78,
+          20.3025
+        ],
+        "size": [
+          45.08,
+          14.71,
+          0.105
+        ]
+      },
+      {
+        "id": "qc",
+        "name": "侧壁质检标记",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "侧面可见质检表及圆章，按图重排可读表头，留空批次识别位置。",
+        "explode": [
+          0,
+          0,
+          63
+        ],
+        "side": "front",
+        "label": "侧壁质检标记",
+        "level": "observed",
+        "center": [
+          143.05,
+          -0.033,
+          1.6375
+        ],
+        "size": [
+          36.2,
+          0.066,
+          20.005
+        ]
+      },
+      {
+        "id": "board",
+        "name": "转换主板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "按机身、风扇和下沉板的空间限制构造主 PCB。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "side": "front",
+        "label": "转换主板",
+        "level": "inferred",
+        "center": [
+          82.5,
+          40.75,
+          -15.11
+        ],
+        "size": [
+          119.29,
+          77.59,
+          3.26
+        ]
+      },
+      {
+        "id": "board-post",
+        "name": "绝缘片与板托",
+        "kind": "fastener",
+        "grade": "inferred",
+        "detail": "按机内安全间隙示意板底绝缘与支承。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          0,
+          -19
+        ],
+        "side": "front",
+        "label": "绝缘片与板托",
+        "level": "inferred",
+        "center": [
+          82.5,
+          40.75,
+          -17.85
+        ],
+        "size": [
+          120.45,
+          78.75,
+          3.6
+        ]
+      },
+      {
+        "id": "earth",
+        "name": "保护接地与绝缘线",
+        "kind": "wire",
+        "grade": "inferred",
+        "detail": "按三片交流口与金属壳关系展示，非逐针接线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          18,
+          0,
+          3
+        ],
+        "side": "front",
+        "label": "保护接地与绝缘线",
+        "level": "inferred",
+        "center": [
+          138.83521,
+          64.70323,
+          -3.08157
+        ],
+        "size": [
+          6.78475,
+          31.68332,
+          20.4095
+        ]
+      },
+      {
+        "id": "emi",
+        "name": "输入滤波与保护",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "据铭牌宽电压输入，示意共模磁件、保护与抑制器件。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          3,
+          -9,
+          8
+        ],
+        "side": "front",
+        "label": "输入滤波与保护",
+        "level": "inferred",
+        "center": [
+          126.2,
+          55.51862,
+          -7.42
+        ],
+        "size": [
+          28.8688,
+          38.73724,
+          19.96
+        ]
+      },
+      {
+        "id": "bridge",
+        "name": "桥式整流器",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "以交流输入及直流母线间的功能为据，桥堆封装、引脚不代表供货型号。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          9,
+          0,
+          11
+        ],
+        "side": "front",
+        "label": "桥式整流器",
+        "level": "inferred",
+        "center": [
+          128.1,
+          30.88,
+          -4.9325
+        ],
+        "size": [
+          20.34,
+          4.33,
+          24.935
+        ]
+      },
+      {
+        "id": "pfc",
+        "name": "功率因数校正磁件",
+        "kind": "inductor",
+        "grade": "inferred",
+        "detail": "铭牌 W/PFC。图示为校正级的位置推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          -11,
+          14
+        ],
+        "side": "front",
+        "label": "功率因数校正磁件",
+        "level": "inferred",
+        "center": [
+          102.75167,
+          62.37122,
+          -9.29644
+        ],
+        "size": [
+          28.37651,
+          27.80418,
+          16.20713
+        ]
+      },
+      {
+        "id": "primary",
+        "name": "一次侧功率器件",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "按功率校正和隔离变换的需要示意功率级，开关结构未披露。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          2,
+          7
+        ],
+        "side": "front",
+        "label": "一次侧功率器件",
+        "level": "inferred",
+        "center": [
+          108.99,
+          13.1925,
+          -3.8325
+        ],
+        "size": [
+          40.46,
+          5.505,
+          27.135
+        ]
+      },
+      {
+        "id": "sink",
+        "name": "铝制导热件",
+        "kind": "heatsink",
+        "grade": "inferred",
+        "detail": "示意功率器件与散热片的依附关系。侧面鳍片间距推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          13,
+          22
+        ],
+        "side": "front",
+        "label": "铝制导热件",
+        "level": "inferred",
+        "center": [
+          82.85,
+          22.4,
+          -2.38
+        ],
+        "size": [
+          112.7,
+          36.79,
+          28.56
+        ]
+      },
+      {
+        "id": "bulk",
+        "name": "母线储能电容",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "按校正级与主变换级之间的储能需求设置，容量与耐压值未知。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          0,
+          20
+        ],
+        "side": "front",
+        "label": "母线储能电容",
+        "level": "inferred",
+        "center": [
+          95.85,
+          32.63322,
+          -0.48125
+        ],
+        "size": [
+          25.58,
+          25.46644,
+          33.8375
+        ]
+      },
+      {
+        "id": "xfmr",
+        "name": "隔离主变压器",
+        "kind": "transformer",
+        "grade": "inferred",
+        "detail": "隔离电源功能示意，磁芯形状、绕组层数和匝数未核。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          -5,
+          -6,
+          12
+        ],
+        "side": "front",
+        "label": "隔离主变压器",
+        "level": "inferred",
+        "center": [
+          72.78,
+          60.99,
+          -2.0175
+        ],
+        "size": [
+          24.3,
+          23.11184,
+          30.765
+        ]
+      },
+      {
+        "id": "standby",
+        "name": "待机隔离变换",
+        "kind": "transformer",
+        "grade": "inferred",
+        "detail": "铭牌列 +5 Vsb 2.5 A。位置及变换结构推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          -3,
+          8,
+          9
+        ],
+        "side": "front",
+        "label": "待机隔离变换",
+        "level": "inferred",
+        "center": [
+          72.3,
+          16.63,
+          -5.9186
+        ],
+        "size": [
+          17.496,
+          16.63707,
+          22.9628
+        ]
+      },
+      {
+        "id": "rectify",
+        "name": "低压整流与滤波",
+        "kind": "power",
+        "grade": "inferred",
+        "detail": "网孔下有磁件与电解电容。整流方式及数量未核实。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          -4,
+          -4,
+          11
+        ],
+        "side": "front",
+        "label": "低压整流与滤波",
+        "level": "inferred",
+        "center": [
+          42.28645,
+          50.86171,
+          -3.8325
+        ],
+        "size": [
+          31.58695,
+          22.64343,
+          27.135
+        ]
+      },
+      {
+        "id": "out",
+        "name": "输出滤波电容组",
+        "kind": "capacitor",
+        "grade": "inferred",
+        "detail": "透过铭牌侧长圆孔可见带标记的铝电容端面，规格与系列不明。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          -9,
+          0,
+          9
+        ],
+        "side": "front",
+        "label": "输出滤波电容组",
+        "level": "inferred",
+        "center": [
+          43.35,
+          37.78387,
+          -5.23125
+        ],
+        "size": [
+          30.36,
+          69.73935,
+          24.3375
+        ]
+      },
+      {
+        "id": "buck",
+        "name": "低压稳压子板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "按铭牌三路输出推断低压稳压功能，独立子板和拓扑均为示意。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          -13,
+          0,
+          18
+        ],
+        "side": "front",
+        "label": "低压稳压子板",
+        "level": "inferred",
+        "center": [
+          27.46448,
+          22.03,
+          -3.2875
+        ],
+        "size": [
+          6.37104,
+          28.1,
+          28.225
+        ]
+      },
+      {
+        "id": "control",
+        "name": "反馈与风扇控制",
+        "kind": "chip",
+        "grade": "inferred",
+        "detail": "以稳压反馈和红黑两线风扇示意控制电路，不确认检测阈值与调速曲线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          2,
+          7,
+          8
+        ],
+        "side": "front",
+        "label": "反馈与风扇控制",
+        "level": "inferred",
+        "center": [
+          104.035,
+          36.6775,
+          -13.11
+        ],
+        "size": [
+          74.55,
+          18.605,
+          2.67
+        ]
+      },
+      {
+        "id": "smd",
+        "name": "小信号无源器件与焊点",
+        "kind": "smd",
+        "grade": "inferred",
+        "detail": "按功能区域布置示意，小件数量不代表物料表。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "explode": [
+          0,
+          0,
+          -6
+        ],
+        "side": "front",
+        "label": "小信号无源器件与焊点",
+        "level": "inferred",
+        "center": [
+          86.25,
+          42.3,
+          -14.0575
+        ],
+        "size": [
+          110.2992,
+          67.93,
+          0.885
+        ]
+      }
+    ],
+    "skill": {
+      "category": "psu",
+      "scopeNote": "黑色全模组版，UENORTH 四座线束。钢壳 165 × 81.5 × 40.5 mm，模组板下沉，沿铭牌面法向出线。C14 法兰另占约 3 mm。安装孔与台阶取自照片，底面、内构、插头长度、风扇叶型及旋向为推定，功率图只说明功能，不能据此接线。原配显卡端仅一路 PCIe 6+2。",
+      "hide": [
+        "cover",
+        "channel",
+        "rating",
+        "case-screws",
+        "qc"
+      ],
+      "port": [
+        1,
+        0,
+        0
+      ],
+      "focus": [
+        "module",
+        "con3",
+        "con4",
+        "con5",
+        "con6"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "rotor"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "rotor"
+        ],
+        "center": [
+          71.8,
+          19,
+          0.25
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "sign": 1
+      }
+    ]
+  },
+  "power": {
+    "nodes": [
+      {
+        "id": "ac",
+        "label": "交流输入",
+        "parts": [
+          "c14",
+          "rear"
+        ],
+        "description": "IEC C14 入口与排气口位于同一端。黑色版铭牌标示输入 100–240 V AC、7–3.5 A。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "emi",
+        "label": "输入滤波",
+        "parts": [
+          "emi",
+          "earth"
+        ],
+        "description": "输入端抑制干扰并连接保护地。未确认保护组件规格。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "bridge",
+        "label": "整流",
+        "parts": [
+          "bridge"
+        ],
+        "description": "将交流输入转换为脉动直流。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "pfc",
+        "label": "功率因数校正",
+        "parts": [
+          "pfc",
+          "primary"
+        ],
+        "description": "铭牌有 W/PFC 字样，具体控制方式及器件未知。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "bulk",
+        "label": "高压储能",
+        "parts": [
+          "bulk"
+        ],
+        "description": "支撑直流母线电压，未核实电容量、厂牌及耐压。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "switch",
+        "label": "主功率开关",
+        "parts": [
+          "primary",
+          "sink"
+        ],
+        "description": "功率半导体将母线能量送入主变压器。开关结构和工作频率未公开。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "xfmr",
+        "label": "隔离变压器",
+        "parts": [
+          "xfmr"
+        ],
+        "description": "在一次侧和二次侧之间进行隔离传能与电压转换。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "rectify",
+        "label": "二次侧整流",
+        "parts": [
+          "rectify"
+        ],
+        "description": "将高频侧输出整流，具体的整流方式未经同版拆解验证。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "main",
+        "label": "主路输出滤波",
+        "parts": [
+          "out"
+        ],
+        "description": "铭牌 +12 V 为 37 A。通风孔可见电容和铜绕组，位置按网孔和可用空间估计。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "buck",
+        "label": "低压稳压",
+        "parts": [
+          "buck"
+        ],
+        "description": "提供 +3.3 V 与 +5 V 两路输出，均为 15 A，两路合计不超过 80 W。电路是否独立降压未核实。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "sb",
+        "label": "待机输出",
+        "parts": [
+          "standby"
+        ],
+        "description": "额定 +5 Vsb 为 2.5 A，待机功能与主输出分开表示。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "control",
+        "label": "控制与反馈",
+        "parts": [
+          "control"
+        ],
+        "description": "表示输出稳压与控制的功能关联，未指定控制芯片或检测阈值。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc"
+        ],
+        "direction": [
+          0.2,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "fan",
+        "label": "排气风扇",
+        "parts": [
+          "fan-frame",
+          "rotor",
+          "stator",
+          "fan-lead"
+        ],
+        "description": "销售资料列 Hong Hua 滚珠风扇，实际电机型号、叶数和温控曲线未知。 图中位置和器件为功能推定。",
+        "grade": "inferred",
+        "side": "front",
+        "hide": [
+          "cover",
+          "channel",
+          "rating",
+          "case-screws",
+          "qc",
+          "rear",
+          "fan-screws",
+          "c14"
+        ],
+        "direction": [
+          -0.8,
+          -0.15,
+          1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "outputs",
+        "label": "四座模组输出",
+        "parts": [
+          "con3",
+          "con4",
+          "con5",
+          "con6",
+          "module"
+        ],
+        "description": "四只插座朝铭牌方向插拔。UENORTH 提供一组 CPU 4+4 和一组 PCIe 6+2，共用一个电源端插座。CON6 的外形不能证明配套原生 16 针显卡线。",
+        "grade": "observed",
+        "side": "front",
+        "hide": [],
+        "direction": [
+          -0.38,
+          0.07,
+          1
+        ],
+        "up": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "ac",
+        "to": "emi",
+        "label": "输入"
+      },
+      {
+        "from": "emi",
+        "to": "bridge",
+        "label": "滤波"
+      },
+      {
+        "from": "bridge",
+        "to": "pfc",
+        "label": "整流后"
+      },
+      {
+        "from": "pfc",
+        "to": "bulk",
+        "label": "校正"
+      },
+      {
+        "from": "bulk",
+        "to": "switch",
+        "label": "直流母线"
+      },
+      {
+        "from": "switch",
+        "to": "xfmr",
+        "label": "高频变换"
+      },
+      {
+        "from": "xfmr",
+        "to": "rectify",
+        "label": "隔离次级"
+      },
+      {
+        "from": "rectify",
+        "to": "main",
+        "label": "滤波"
+      },
+      {
+        "from": "main",
+        "to": "outputs",
+        "label": "+12 V"
+      },
+      {
+        "from": "main",
+        "to": "buck",
+        "label": "低压支路"
+      },
+      {
+        "from": "buck",
+        "to": "outputs",
+        "label": "+3.3 V / +5 V"
+      },
+      {
+        "from": "bridge",
+        "to": "sb",
+        "label": "待机支路"
+      },
+      {
+        "from": "sb",
+        "to": "outputs",
+        "label": "+5 Vsb"
+      },
+      {
+        "from": "main",
+        "to": "fan",
+        "label": "风扇供电"
+      },
+      {
+        "from": "main",
+        "to": "control",
+        "label": "反馈",
+        "kind": "control"
+      },
+      {
+        "from": "control",
+        "to": "switch",
+        "label": "稳压控制",
+        "kind": "control"
+      },
+      {
+        "from": "control",
+        "to": "fan",
+        "label": "转速控制示意",
+        "kind": "control"
+      }
+    ],
+    "note": "黑色 ENP-8345L，额定 450 W。原机铭牌、外观与 UENORTH 线束资料可核。内部缺同版拆机，功能链只表示能量与控制的关系，不能据此辨认具体拓扑、实测线路或针脚。"
+  },
+  "assembly": {
+    "id": "enhance-enp-8345l",
+    "sku": "ENP-8345L",
+    "category": "psu",
+    "rev": "1.0.0",
+    "hash": "v-553bf20db5354a",
+    "areas": [
+      {
+        "id": "cover",
+        "part": "cover",
+        "label": "铭牌面上壳",
+        "name": "铭牌面上壳",
+        "subtitle": "铭牌面上壳",
+        "title": "铭牌面上壳",
+        "description": "UENORTH 正视图见 3 列、每列 14 个长圆进气孔，交流端避开风扇的框顶。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "floor",
+        "part": "floor",
+        "label": "底托与折边",
+        "name": "底托与折边",
+        "subtitle": "底托与折边",
+        "title": "底托与折边",
+        "description": "两侧低位接缝和折边据斜视，底面未见全图，以连续承载板复原。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "rear",
+        "part": "rear",
+        "label": "交流面与冲孔防护网",
+        "name": "交流面与冲孔防护网",
+        "subtitle": "交流面与冲孔防护网",
+        "title": "交流面与冲孔防护网",
+        "description": "后视见非对称固定孔、八辐冲孔与七个中心圆孔。无独立电源开关。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "case-screws",
+        "part": "case-screws",
+        "label": "上壳压合螺钉",
+        "name": "上壳压合螺钉",
+        "subtitle": "上壳压合螺钉",
+        "title": "上壳压合螺钉",
+        "description": "按可见接缝推定埋头紧固，未核实牙规。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "step",
+        "part": "step",
+        "label": "模组端百叶隔板",
+        "name": "模组端百叶隔板",
+        "subtitle": "模组端百叶隔板",
+        "title": "模组端百叶隔板",
+        "description": "从侧面可见竖向进气窗，板下连接区避让。内侧开口推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "tray",
+        "part": "tray",
+        "label": "模组托盘与端部耳片",
+        "name": "模组托盘与端部耳片",
+        "subtitle": "模组托盘与端部耳片",
+        "title": "模组托盘与端部耳片",
+        "description": "外侧有两处带孔折耳，延伸至名义长度 165 mm。围板高度和折弯半径为估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "shell"
+      },
+      {
+        "id": "c14",
+        "part": "c14",
+        "label": "IEC C14 交流入口",
+        "name": "IEC C14 交流入口",
+        "subtitle": "IEC C14 交流入口",
+        "title": "IEC C14 交流入口",
+        "description": "铭牌向上看交流面，接地片在左。复用无耳卡扣座。外露法兰高度 3 mm 取标准件参考值。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-screws",
+        "part": "fan-screws",
+        "label": "原扇固定螺钉",
+        "name": "原扇固定螺钉",
+        "subtitle": "原扇固定螺钉",
+        "title": "原扇固定螺钉",
+        "description": "防护网左侧两枚十字螺钉；另外一排开孔供安装。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "module",
+        "part": "module",
+        "label": "下沉式模组 PCB",
+        "name": "下沉式模组 PCB",
+        "subtitle": "下沉式模组 PCB",
+        "title": "下沉式模组 PCB",
+        "description": "四个板端接口面向 +Z，CON3–CON6。与壳体共长轴，接口未从长度方向伸出。焊点与内伸长度推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "post",
+        "part": "post",
+        "label": "模组板支承与紧固",
+        "name": "模组板支承与紧固",
+        "subtitle": "模组板支承与紧固",
+        "title": "模组板支承与紧固",
+        "description": "两枚亮色十字螺钉和板底柱。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "bus",
+        "part": "bus",
+        "label": "镀锡跨接片",
+        "name": "镀锡跨接片",
+        "subtitle": "镀锡跨接片",
+        "title": "镀锡跨接片",
+        "description": "CON5 和 CON6 之间可见银色扁条，背侧连接与用途未证。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "contact"
+      },
+      {
+        "id": "con3",
+        "part": "con3",
+        "label": "CON3 · 外设 A",
+        "name": "CON3 · 外设 A",
+        "subtitle": "CON3 · 外设 A",
+        "title": "CON3 · 外设 A",
+        "description": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "con4",
+        "part": "con4",
+        "label": "CON4 · 外设 B",
+        "name": "CON4 · 外设 B",
+        "subtitle": "CON4 · 外设 B",
+        "title": "CON4 · 外设 B",
+        "description": "两列双排。外设线组的具体座序、键位及用途需用实际线束核对。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "con5",
+        "part": "con5",
+        "label": "CON5 · 主板供电",
+        "name": "CON5 · 主板供电",
+        "subtitle": "CON5 · 主板供电",
+        "title": "CON5 · 主板供电",
+        "description": "七列双排，约 4.2 mm 节距。按照片倒角与锁扣方向重建。配合主板 20+4 线，不代表电气定义。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "con6",
+        "part": "con6",
+        "label": "CON6 · CPU 与显卡共用线组",
+        "name": "CON6 · CPU 与显卡共用线组",
+        "subtitle": "CON6 · CPU 与显卡共用线组",
+        "title": "CON6 · CPU 与显卡共用线组",
+        "description": "可见六列双排主孔与四小孔。UENORTH 线束页注明 CPU 和显卡共用一个电源端口。借 12+4 板座机械外形，不能据此认定显卡端 16 针或兼容性。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "fan-frame",
+        "part": "fan-frame",
+        "label": "Hong Hua · 40 mm 风扇框",
+        "name": "Hong Hua · 40 mm 风扇框",
+        "subtitle": "Hong Hua · 40 mm 风扇框",
+        "title": "Hong Hua · 40 mm 风扇框",
+        "description": "销售页注明滚珠风扇，扇框外缘和引线可见。按 40 mm 级别、约 20 mm 厚适配；型号与厚度未公开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "stator",
+        "part": "stator",
+        "label": "电机定子与后支撑",
+        "name": "电机定子与后支撑",
+        "subtitle": "电机定子与后支撑",
+        "title": "电机定子与后支撑",
+        "description": "七孔护网背后可见固定贴纸和定子。支撑数量及轴承构造为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "rotor",
+        "part": "rotor",
+        "label": "叶轮与转子",
+        "name": "叶轮与转子",
+        "subtitle": "叶轮与转子",
+        "title": "叶轮与转子",
+        "description": "按排气侧固定支架及侧窗推定轴流扇叶型与转向，实物叶数未核实。慢转仅示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fan"
+      },
+      {
+        "id": "fan-lead",
+        "part": "fan-lead",
+        "label": "风扇引线",
+        "name": "风扇引线",
+        "subtitle": "风扇引线",
+        "title": "风扇引线",
+        "description": "顶盖开口处能见红黑线，穿框路径和主板落点推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "wire"
+      },
+      {
+        "id": "rating",
+        "part": "rating",
+        "label": "额定值铭牌",
+        "name": "额定值铭牌",
+        "subtitle": "额定值铭牌",
+        "title": "额定值铭牌",
+        "description": "按 UENORTH 原机重排。输入 100–240 V，+12 V 37 A，3.3 V 与 5 V 合计上限 80 W。序列码留空。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "channel",
+        "part": "channel",
+        "label": "渠道标签",
+        "name": "渠道标签",
+        "subtitle": "渠道标签",
+        "title": "渠道标签",
+        "description": "北方优易渠道版识别标。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "qc",
+        "part": "qc",
+        "label": "侧壁质检标记",
+        "name": "侧壁质检标记",
+        "subtitle": "侧壁质检标记",
+        "title": "侧壁质检标记",
+        "description": "侧面可见质检表及圆章，按图重排可读表头，留空批次识别位置。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "label"
+      },
+      {
+        "id": "board",
+        "part": "board",
+        "label": "转换主板",
+        "name": "转换主板",
+        "subtitle": "转换主板",
+        "title": "转换主板",
+        "description": "按机身、风扇和下沉板的空间限制构造主 PCB。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "board-post",
+        "part": "board-post",
+        "label": "绝缘片与板托",
+        "name": "绝缘片与板托",
+        "subtitle": "绝缘片与板托",
+        "title": "绝缘片与板托",
+        "description": "按机内安全间隙示意板底绝缘与支承。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "earth",
+        "part": "earth",
+        "label": "保护接地与绝缘线",
+        "name": "保护接地与绝缘线",
+        "subtitle": "保护接地与绝缘线",
+        "title": "保护接地与绝缘线",
+        "description": "按三片交流口与金属壳关系展示，非逐针接线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "wire"
+      },
+      {
+        "id": "emi",
+        "part": "emi",
+        "label": "输入滤波与保护",
+        "name": "输入滤波与保护",
+        "subtitle": "输入滤波与保护",
+        "title": "输入滤波与保护",
+        "description": "据铭牌宽电压输入，示意共模磁件、保护与抑制器件。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "bridge",
+        "part": "bridge",
+        "label": "桥式整流器",
+        "name": "桥式整流器",
+        "subtitle": "桥式整流器",
+        "title": "桥式整流器",
+        "description": "以交流输入及直流母线间的功能为据，桥堆封装、引脚不代表供货型号。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "pfc",
+        "part": "pfc",
+        "label": "功率因数校正磁件",
+        "name": "功率因数校正磁件",
+        "subtitle": "功率因数校正磁件",
+        "title": "功率因数校正磁件",
+        "description": "铭牌 W/PFC。图示为校正级的位置推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "inductor"
+      },
+      {
+        "id": "primary",
+        "part": "primary",
+        "label": "一次侧功率器件",
+        "name": "一次侧功率器件",
+        "subtitle": "一次侧功率器件",
+        "title": "一次侧功率器件",
+        "description": "按功率校正和隔离变换的需要示意功率级，开关结构未披露。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "sink",
+        "part": "sink",
+        "label": "铝制导热件",
+        "name": "铝制导热件",
+        "subtitle": "铝制导热件",
+        "title": "铝制导热件",
+        "description": "示意功率器件与散热片的依附关系。侧面鳍片间距推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "heatsink"
+      },
+      {
+        "id": "bulk",
+        "part": "bulk",
+        "label": "母线储能电容",
+        "name": "母线储能电容",
+        "subtitle": "母线储能电容",
+        "title": "母线储能电容",
+        "description": "按校正级与主变换级之间的储能需求设置，容量与耐压值未知。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "xfmr",
+        "part": "xfmr",
+        "label": "隔离主变压器",
+        "name": "隔离主变压器",
+        "subtitle": "隔离主变压器",
+        "title": "隔离主变压器",
+        "description": "隔离电源功能示意，磁芯形状、绕组层数和匝数未核。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "standby",
+        "part": "standby",
+        "label": "待机隔离变换",
+        "name": "待机隔离变换",
+        "subtitle": "待机隔离变换",
+        "title": "待机隔离变换",
+        "description": "铭牌列 +5 Vsb 2.5 A。位置及变换结构推定。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "transformer"
+      },
+      {
+        "id": "rectify",
+        "part": "rectify",
+        "label": "低压整流与滤波",
+        "name": "低压整流与滤波",
+        "subtitle": "低压整流与滤波",
+        "title": "低压整流与滤波",
+        "description": "网孔下有磁件与电解电容。整流方式及数量未核实。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "power"
+      },
+      {
+        "id": "out",
+        "part": "out",
+        "label": "输出滤波电容组",
+        "name": "输出滤波电容组",
+        "subtitle": "输出滤波电容组",
+        "title": "输出滤波电容组",
+        "description": "透过铭牌侧长圆孔可见带标记的铝电容端面，规格与系列不明。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "capacitor"
+      },
+      {
+        "id": "buck",
+        "part": "buck",
+        "label": "低压稳压子板",
+        "name": "低压稳压子板",
+        "subtitle": "低压稳压子板",
+        "title": "低压稳压子板",
+        "description": "按铭牌三路输出推断低压稳压功能，独立子板和拓扑均为示意。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "control",
+        "part": "control",
+        "label": "反馈与风扇控制",
+        "name": "反馈与风扇控制",
+        "subtitle": "反馈与风扇控制",
+        "title": "反馈与风扇控制",
+        "description": "以稳压反馈和红黑两线风扇示意控制电路，不确认检测阈值与调速曲线。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "chip"
+      },
+      {
+        "id": "smd",
+        "part": "smd",
+        "label": "小信号无源器件与焊点",
+        "name": "小信号无源器件与焊点",
+        "subtitle": "小信号无源器件与焊点",
+        "title": "小信号无源器件与焊点",
+        "description": "按功能区域布置示意，小件数量不代表物料表。 未取得此版完整拆机图，器件数量、外形及坐标为功能示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "smd"
+      }
+    ],
+    "scope": "黑色全模组版，UENORTH 四座线束。钢壳 165 × 81.5 × 40.5 mm，模组板下沉，沿铭牌面法向出线。C14 法兰另占约 3 mm。安装孔与台阶取自照片，底面、内构、插头长度、风扇叶型及旋向为推定，功率图只说明功能，不能据此接线。原配显卡端仅一路 PCIe 6+2。",
+    "width": 165,
+    "height": 81.5,
+    "depth": 40.5,
+    "missing": [],
+    "dies": []
+  }
+}

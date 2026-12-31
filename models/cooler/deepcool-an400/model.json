@@ -1,0 +1,32 @@
+{
+  "schema": "partscope/model@1",
+  "id": "deepcool-an400",
+  "version": "1.0.0",
+  "name": "AN400",
+  "brand": "DeepCool",
+  "category": "cooler",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "fcd41f46d2f0196d4c122ddc664bd77f1e52e486caa72be2ddfc2de9eb87547e",
+    "cover.webp": "b6e1c8f98704c5cd317076fe2d27c68087ef1dd1499a2385636c872e76e97c94",
+    "credits.json": "8c7161ccc2202c3075787462da3ed4e1a6b3094051e84a244d74e51a2e917e74",
+    "fit.glb.br": "9b17b41c5237fc58602d7f3c409947fefab39aa43ed607b9e1b6aeacddc05099",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "27039e8519a2946a3c6b0918acda3bbb3da300febb2f1f520d883e1b049bc8b6",
+    "product.glb.br": "9b17b41c5237fc58602d7f3c409947fefab39aa43ed607b9e1b6aeacddc05099",
+    "product.json": "7f0cdb1beaac2608a5fe896a0092f9ff6367141d3667349be0f38dee02557779",
+    "sources.json": "deb61ef59d53552d594743b94c3201ddd011f148e4095a6d520d3092d688e2b9",
+    "viewer.json": "f804549c3e75119a5c3cd3588f378bf7627e9b32104cc20fd3651f136148835d"
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "name": "AN400",
+  "info": {
+    "size": [
+      92,
+      92,
+      52.5
+    ],
+    "sockets": [
+      "AM5",
+      "AM4",
+      "LGA1851",
+      "LGA1700",
+      "LGA1200",
+      "LGA1151",
+      "LGA1150",
+      "LGA1155"
+    ],
+    "contact": [
+      -7.9205,
+      0,
+      -17.8145
+    ],
+    "offset": [
+      0,
+      0,
+      26.25
+    ],
+    "fanCenter": [
+      0,
+      0,
+      45
+    ],
+    "fanParts": [
+      "fan-frame",
+      "fan-pads",
+      "fan-struts",
+      "fan-blades",
+      "fan-hub",
+      "fan-window",
+      "fan-drum",
+      "fan-magnet",
+      "fan-shaft",
+      "fan-bearing",
+      "fan-stator",
+      "fan-winds",
+      "fan-pcb",
+      "fan-drive",
+      "fan-fittings",
+      "fan-led",
+      "fan-root",
+      "fan-wire",
+      "fan-plug"
+    ],
+    "clipParts": [
+      "top-screws"
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "fan-blades",
+          "fan-hub",
+          "fan-window",
+          "fan-drum",
+          "fan-magnet",
+          "fan-shaft"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          -7.9205,
+          0,
+          27.1855
+        ],
+        "sign": -1,
+        "rpm": 2950
+      }
+    ],
+    "fitHidden": [
+      "fan-wire",
+      "fan-plug"
+    ],
+    "mountKits": [
+      {
+        "sockets": [
+          "AM5",
+          "AM4"
+        ],
+        "ids": [
+          "amd-bars",
+          "amd-bolts",
+          "amd-nuts"
+        ],
+        "retainClips": false,
+        "zones": [
+          "amd-bars"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1851",
+          "LGA1700"
+        ],
+        "ids": [
+          "modern-bars",
+          "modern-bolts",
+          "modern-nuts",
+          "modern-back"
+        ],
+        "retainClips": false,
+        "zones": [
+          "modern-bars"
+        ]
+      },
+      {
+        "sockets": [
+          "LGA1200",
+          "LGA1151",
+          "LGA1150",
+          "LGA1155"
+        ],
+        "ids": [
+          "legacy-bars",
+          "legacy-bolts",
+          "legacy-nuts",
+          "legacy-back"
+        ],
+        "retainClips": false,
+        "zones": [
+          "legacy-bars"
+        ]
+      }
+    ],
+    "fixedParts": [
+      "amd-bars",
+      "amd-bolts",
+      "amd-nuts",
+      "modern-bars",
+      "modern-bolts",
+      "modern-nuts",
+      "modern-back",
+      "legacy-bars",
+      "legacy-bolts",
+      "legacy-nuts",
+      "legacy-back"
+    ],
+    "mountTurns": [
+      0,
+      2
+    ],
+    "orientationUrl": "https://www.deepcool.com/download/pdf/AN400.pdf",
+    "spec": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AN400-Top-Flow-Low-Profile-Cooler-1700-AM5/2023/16838.shtml",
+    "manual": "https://www.deepcool.com/download/pdf/AN400.pdf",
+    "stockFan": {
+      "size": 92,
+      "pitch": 82.5,
+      "thickness": 15,
+      "padDepth": 0
+    },
+    "zones": [
+      {
+        "id": "end-near",
+        "label": "前端护片",
+        "role": "fins",
+        "min": [
+          41.33,
+          -45.61,
+          3.77
+        ],
+        "max": [
+          42.86,
+          45.61,
+          36.35
+        ]
+      },
+      {
+        "id": "stack-near",
+        "label": "前弯管区鳍片",
+        "role": "fins",
+        "min": [
+          23.13,
+          -45.61,
+          8.24
+        ],
+        "max": [
+          41.4105,
+          45.61,
+          36.35
+        ]
+      },
+      {
+        "id": "stack-main",
+        "label": "中央鳍片",
+        "role": "fins",
+        "min": [
+          -24.47,
+          -45.61,
+          8.24
+        ],
+        "max": [
+          23.2105,
+          45.61,
+          36.35
+        ]
+      },
+      {
+        "id": "stack-far",
+        "label": "后弯管区鳍片",
+        "role": "fins",
+        "min": [
+          -42.67,
+          -45.61,
+          8.24
+        ],
+        "max": [
+          -24.3895,
+          45.61,
+          36.35
+        ]
+      },
+      {
+        "id": "end-far",
+        "label": "后端护片",
+        "role": "fins",
+        "min": [
+          -42.86,
+          -45.59,
+          3.77
+        ],
+        "max": [
+          -42.54,
+          45.59,
+          36.35
+        ]
+      },
+      {
+        "id": "base",
+        "label": "微凸镀镍铜底",
+        "min": [
+          -18.85,
+          -19.1,
+          0
+        ],
+        "max": [
+          18.85,
+          19.1,
+          2.1
+        ]
+      },
+      {
+        "id": "grooves",
+        "label": "钎焊管槽与扣具翼座",
+        "min": [
+          -18.82,
+          -30.15,
+          2.1
+        ],
+        "max": [
+          18.82,
+          30.15,
+          5.1
+        ]
+      },
+      {
+        "id": "tabs",
+        "label": "四角风扇承托耳与螺纹座",
+        "role": "fins",
+        "min": [
+          -44.43,
+          -45.45,
+          33.36
+        ],
+        "max": [
+          44.43,
+          45.45,
+          37.5
+        ]
+      },
+      {
+        "id": "amd-bars",
+        "label": "AM5 与 AM4 双扣条",
+        "min": [
+          -30.29,
+          -48.94,
+          3.1
+        ],
+        "max": [
+          30.29,
+          48.94,
+          6.19
+        ]
+      },
+      {
+        "id": "modern-bars",
+        "label": "LGA1851 与 LGA1700 双扣条",
+        "min": [
+          -42.29,
+          -42.52,
+          3.1
+        ],
+        "max": [
+          42.29,
+          42.52,
+          6.19
+        ]
+      },
+      {
+        "id": "legacy-bars",
+        "label": "LGA1200 与 LGA115x 双扣条",
+        "min": [
+          -40.79,
+          -41.02,
+          3.1
+        ],
+        "max": [
+          40.79,
+          41.02,
+          6.19
+        ]
+      },
+      {
+        "id": "top-fan",
+        "label": "FT9215",
+        "role": "fan",
+        "min": [
+          -46,
+          -46,
+          37.5
+        ],
+        "max": [
+          46,
+          46,
+          52.5
+        ]
+      },
+      {
+        "id": "top-screw-0",
+        "label": "角螺钉 1",
+        "role": "clip",
+        "min": [
+          -43.99,
+          -43.99,
+          33.73
+        ],
+        "max": [
+          -38.51,
+          -38.51,
+          52.26
+        ]
+      },
+      {
+        "id": "top-screw-1",
+        "label": "角螺钉 2",
+        "role": "clip",
+        "min": [
+          -43.99,
+          38.51,
+          33.73
+        ],
+        "max": [
+          -38.51,
+          43.99,
+          52.26
+        ]
+      },
+      {
+        "id": "top-screw-2",
+        "label": "角螺钉 3",
+        "role": "clip",
+        "min": [
+          38.51,
+          -43.99,
+          33.73
+        ],
+        "max": [
+          43.99,
+          -38.51,
+          52.26
+        ]
+      },
+      {
+        "id": "top-screw-3",
+        "label": "角螺钉 4",
+        "role": "clip",
+        "min": [
+          38.51,
+          38.51,
+          33.73
+        ],
+        "max": [
+          43.99,
+          43.99,
+          52.26
+        ]
+      },
+      {
+        "id": "loop-a-0",
+        "label": "Ø6 镀镍热管 · 后外圈",
+        "role": "pipe",
+        "min": [
+          -45.86809,
+          6.84402,
+          2.03051
+        ],
+        "max": [
+          44.55,
+          20.43651,
+          8.30632
+        ]
+      },
+      {
+        "id": "loop-a-1",
+        "label": "Ø6 镀镍热管 · 后外圈",
+        "role": "pipe",
+        "min": [
+          -45.94309,
+          8.76219,
+          7.90206
+        ],
+        "max": [
+          39.7,
+          26.14841,
+          12.12035
+        ]
+      },
+      {
+        "id": "loop-a-2",
+        "label": "Ø6 镀镍热管 · 后外圈",
+        "role": "pipe",
+        "min": [
+          -45.94309,
+          15.29564,
+          11.81392
+        ],
+        "max": [
+          -39.22624,
+          34.23476,
+          17.20581
+        ]
+      },
+      {
+        "id": "loop-a-3",
+        "label": "Ø6 镀镍热管 · 后外圈",
+        "role": "pipe",
+        "min": [
+          -45.94278,
+          22.91151,
+          16.79092
+        ],
+        "max": [
+          46.07,
+          37.489,
+          22.20886
+        ]
+      },
+      {
+        "id": "loop-a-4",
+        "label": "Ø6 镀镍热管 · 后外圈",
+        "role": "pipe",
+        "min": [
+          -42.97639,
+          30.50859,
+          21.79752
+        ],
+        "max": [
+          46.07,
+          37.2035,
+          23.88447
+        ]
+      },
+      {
+        "id": "loop-b-0",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -45.42696,
+          -7.61295,
+          2.03051
+        ],
+        "max": [
+          44.55,
+          -0.226,
+          8.30901
+        ]
+      },
+      {
+        "id": "loop-b-1",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -45.95865,
+          -8.8242,
+          7.89618
+        ],
+        "max": [
+          39.7,
+          -1.15853,
+          12.20777
+        ]
+      },
+      {
+        "id": "loop-b-2",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -45.95865,
+          -10.63083,
+          11.8085
+        ],
+        "max": [
+          -39.96135,
+          -2.55848,
+          17.19695
+        ]
+      },
+      {
+        "id": "loop-b-3",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -45.95865,
+          -12.57912,
+          16.82045
+        ],
+        "max": [
+          -39.41127,
+          -4.49344,
+          22.18258
+        ]
+      },
+      {
+        "id": "loop-b-4",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -45.82461,
+          -14.00038,
+          21.79068
+        ],
+        "max": [
+          46.07,
+          -6.17027,
+          26.19934
+        ]
+      },
+      {
+        "id": "loop-b-5",
+        "label": "Ø6 镀镍热管 · 后内圈",
+        "role": "pipe",
+        "min": [
+          -44.1184,
+          -14.12089,
+          25.79418
+        ],
+        "max": [
+          46.07,
+          -7.65472,
+          29.68447
+        ]
+      },
+      {
+        "id": "loop-c-0",
+        "label": "Ø6 镀镍热管 · 前外圈",
+        "role": "pipe",
+        "min": [
+          -44.55,
+          -20.43651,
+          2.03051
+        ],
+        "max": [
+          45.86809,
+          -6.826,
+          8.30632
+        ]
+      },
+      {
+        "id": "loop-c-1",
+        "label": "Ø6 镀镍热管 · 前外圈",
+        "role": "pipe",
+        "min": [
+          -39.7,
+          -26.14841,
+          7.90206
+        ],
+        "max": [
+          45.94309,
+          -8.81687,
+          12.12035
+        ]
+      },
+      {
+        "id": "loop-c-2",
+        "label": "Ø6 镀镍热管 · 前外圈",
+        "role": "pipe",
+        "min": [
+          39.22624,
+          -34.23476,
+          11.81392
+        ],
+        "max": [
+          45.94309,
+          -15.29564,
+          17.20581
+        ]
+      },
+      {
+        "id": "loop-c-3",
+        "label": "Ø6 镀镍热管 · 前外圈",
+        "role": "pipe",
+        "min": [
+          -46.07,
+          -37.47089,
+          16.79092
+        ],
+        "max": [
+          45.94278,
+          -22.91151,
+          22.20886
+        ]
+      },
+      {
+        "id": "loop-c-4",
+        "label": "Ø6 镀镍热管 · 前外圈",
+        "role": "pipe",
+        "min": [
+          -46.07,
+          -37.15189,
+          21.79752
+        ],
+        "max": [
+          42.97639,
+          -30.50859,
+          23.88447
+        ]
+      },
+      {
+        "id": "loop-d-0",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          -44.55,
+          0.24402,
+          2.03051
+        ],
+        "max": [
+          45.42696,
+          7.61295,
+          8.30901
+        ]
+      },
+      {
+        "id": "loop-d-1",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          -39.7,
+          1.15853,
+          7.89618
+        ],
+        "max": [
+          45.95865,
+          8.8242,
+          12.20777
+        ]
+      },
+      {
+        "id": "loop-d-2",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          39.96135,
+          2.55848,
+          11.8085
+        ],
+        "max": [
+          45.95865,
+          10.63083,
+          17.19695
+        ]
+      },
+      {
+        "id": "loop-d-3",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          39.41127,
+          4.49344,
+          16.82045
+        ],
+        "max": [
+          45.95865,
+          12.57912,
+          22.18258
+        ]
+      },
+      {
+        "id": "loop-d-4",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          -46.07,
+          6.17027,
+          21.79068
+        ],
+        "max": [
+          45.82461,
+          14.06678,
+          26.19934
+        ]
+      },
+      {
+        "id": "loop-d-5",
+        "label": "Ø6 镀镍热管 · 前内圈",
+        "role": "pipe",
+        "min": [
+          -46.07,
+          7.65472,
+          25.79418
+        ],
+        "max": [
+          44.1184,
+          14.139,
+          29.68447
+        ]
+      }
+    ],
+    "fanLeads": [
+      {
+        "id": "top",
+        "registeredFanSite": "top",
+        "label": "FT9215",
+        "owner": "fan-wire",
+        "fixed": "fan-root",
+        "connector": "fan-plug",
+        "hideWhenRouted": [
+          "fan-wire",
+          "fan-plug"
+        ],
+        "origin": [
+          46.6,
+          12.65,
+          39.48
+        ],
+        "exit": [
+          46.6,
+          12.65,
+          39.48
+        ],
+        "glbOrigin": [
+          38.6795,
+          12.65,
+          21.6655
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "exitAxis": [
+          1,
+          0,
+          0
+        ],
+        "exitGrade": "inferred",
+        "radius": 1.19,
+        "strandRadius": 0.367,
+        "bendGrade": "inferred",
+        "pins": 4,
+        "pitch": 2.54,
+        "volts": 12,
+        "amps": 0.45,
+        "ratedAmps": 0.45,
+        "watts": 5.4,
+        "ampBasis": "rated",
+        "control": "PWM",
+        "blades": 7,
+        "flow": [
+          0,
+          0,
+          -1
+        ],
+        "rgb": false,
+        "daisyChain": false,
+        "source": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AN400-Top-Flow-Low-Profile-Cooler-1700-AM5/2023/16838.shtml",
+        "plug": {
+          "kind": "female",
+          "pitch": 2.54,
+          "pins": 4,
+          "size": [
+            10.8,
+            5.822,
+            12.7
+          ],
+          "opening": [
+            0,
+            0.36,
+            -6.35
+          ],
+          "wire": [
+            0,
+            0,
+            1
+          ],
+          "guide": [
+            0,
+            1,
+            0
+          ],
+          "pin1": [
+            3.81,
+            0.36,
+            -6.35
+          ],
+          "parkedCenter": [
+            59,
+            -38.5,
+            39.48
+          ]
+        },
+        "note": "线根据投影中的侧框孔估计。无厂商原线长度，陈列姿态仅展示连接关系。"
+      }
+    ],
+    "note": "银色 52.5 mm 含扇，0° 和 180° 依据对称扣条推演。MQ5 标称限高 48 mm，原装扇超限 4.5 mm。须复核背面螺母和侧盖。",
+    "fanSites": [
+      {
+        "id": "top",
+        "label": "FT9215 上置薄扇",
+        "at": [
+          0,
+          0,
+          37.5
+        ],
+        "into": [
+          0,
+          0,
+          1
+        ],
+        "flow": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "size": 92,
+        "pitch": 82.5,
+        "stockThickness": 15,
+        "maxThickness": 15,
+        "mount": "screw",
+        "rollTurns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "center": [
+          0,
+          0,
+          45
+        ],
+        "fanParts": [
+          "fan-frame",
+          "fan-pads",
+          "fan-struts",
+          "fan-blades",
+          "fan-hub",
+          "fan-window",
+          "fan-drum",
+          "fan-magnet",
+          "fan-shaft",
+          "fan-bearing",
+          "fan-stator",
+          "fan-winds",
+          "fan-pcb",
+          "fan-drive",
+          "fan-fittings",
+          "fan-led",
+          "fan-root",
+          "fan-wire",
+          "fan-plug"
+        ],
+        "clipParts": [
+          "top-screws"
+        ],
+        "screws": [
+          "top-screws"
+        ],
+        "holes": [
+          [
+            -41.25,
+            -41.25,
+            37.5
+          ],
+          [
+            -41.25,
+            41.25,
+            37.5
+          ],
+          [
+            41.25,
+            -41.25,
+            37.5
+          ],
+          [
+            41.25,
+            41.25,
+            37.5
+          ]
+        ],
+        "fanZones": [
+          "top-fan"
+        ],
+        "clipZones": [
+          "top-screw-0",
+          "top-screw-1",
+          "top-screw-2",
+          "top-screw-3"
+        ],
+        "note": "按对称方阵允许四向绕轴试摆。换装 92 × 15 mm 同孔距风扇前核对沉孔、螺长和侧盖。",
+        "source": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AN400-Top-Flow-Low-Profile-Cooler-1700-AM5/2023/16838.shtml",
+        "replaceable": true
+      }
+    ]
+  },
+  "example": {
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "ryzen-5-9600x",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "chassis": "lian-li-a4-h2o-x5",
+    "gpu": "asus-rtx-5060-lp",
+    "psu": "corsair-sf1000",
+    "cooler": "deepcool-an400",
+    "coolerTurn": 0,
+    "omitCard": true
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": "NF-A4x10 PWM",
+  "info": {
+    "diameter": 40,
+    "frameWidth": 40,
+    "thickness": 12,
+    "nominal": 10,
+    "padDepth": 1,
+    "pitch": 32,
+    "center": [
+      1.56,
+      -3.2185,
+      -0.36513
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "mountPatterns": [
+      {
+        "pitch": [
+          32,
+          32
+        ],
+        "holes": [
+          [
+            17.56,
+            12.7815,
+            -0.36513
+          ],
+          [
+            -14.44,
+            12.7815,
+            -0.36513
+          ],
+          [
+            -14.44,
+            -19.2185,
+            -0.36513
+          ],
+          [
+            17.56,
+            -19.2185,
+            -0.36513
+          ]
+        ]
+      }
+    ],
+    "mountNote": "孔距 32 × 32 mm，贯孔 Ø4.30 mm。标称 4010。硬框限厚 11 mm，前后垫片合计突出 1 mm，保留软垫厚 12 mm。安装面与轴心坐标为 GLB 世界毫米。原厂规格书第 2 页。",
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle"
+        ],
+        "center": [
+          1.56,
+          -3.2185,
+          -0.36513
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 5000,
+        "sign": 1
+      }
+    ],
+    "padIds": [
+      "pad-front-1",
+      "pad-back-1",
+      "pad-front-2",
+      "pad-back-2",
+      "pad-front-3",
+      "pad-back-3",
+      "pad-front-4",
+      "pad-back-4"
+    ],
+    "fitHidden": [
+      "na-av3",
+      "fan-screws",
+      "na-rc8",
+      "na-yc1",
+      "na-ec1",
+      "omnijoin",
+      "lead",
+      "pwm"
+    ],
+    "exit": [
+      -8.52,
+      -23.2185,
+      -4.69513
+    ],
+    "exitAxis": [
+      0,
+      -1,
+      0
+    ],
+    "exitGrade": "observed",
+    "wireLength": 200,
+    "extensionLength": 300,
+    "wireLengthNote": "从进风面看，线束位于左下侧，沿负 Y 引出。XY 图测约 (-10,-20) mm，Z 按背面槽深估计。200 mm 线接 NA-EC1 后 500 mm。弯曲约束及护套外径为估计。",
+    "source": "https://www.noctua.at/en/products/nf-a4x10-pwm/specifications",
+    "ratingSource": "https://cdn.noctua.at/media/f2c59a95/46ba381e-4818-4c0c-8562-af0b600eebd9/Noctua%20NF-A4x10%20PWM%20Specification.pdf#page=4",
+    "amps": 0.04,
+    "ampBasis": "maximum",
+    "pins": 4,
+    "volts": 12,
+    "radius": 1.58,
+    "fromStraight": 5,
+    "toStraight": 7,
+    "minBendRadius": 9,
+    "bendGrade": "inferred",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  }
+}

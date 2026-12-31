@@ -1,0 +1,7694 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "nose"
+      },
+      {
+        "id": "roof"
+      },
+      {
+        "id": "sole"
+      },
+      {
+        "id": "foot"
+      },
+      {
+        "id": "sole-fix"
+      },
+      {
+        "id": "rim-mb"
+      },
+      {
+        "id": "magnet-mb"
+      },
+      {
+        "id": "rim-fix-mb"
+      },
+      {
+        "id": "alloy-mb"
+      },
+      {
+        "id": "inox-mb"
+      },
+      {
+        "id": "rim-vga"
+      },
+      {
+        "id": "magnet-vga"
+      },
+      {
+        "id": "rim-fix-vga"
+      },
+      {
+        "id": "alloy-vga"
+      },
+      {
+        "id": "inox-vga"
+      },
+      {
+        "id": "rear-wall"
+      },
+      {
+        "id": "gpu-seat"
+      },
+      {
+        "id": "gpu-clamp"
+      },
+      {
+        "id": "rear-pin"
+      },
+      {
+        "id": "ac-inlet"
+      },
+      {
+        "id": "tray"
+      },
+      {
+        "id": "post-1"
+      },
+      {
+        "id": "post-2"
+      },
+      {
+        "id": "post-3"
+      },
+      {
+        "id": "post-4"
+      },
+      {
+        "id": "riser-bar"
+      },
+      {
+        "id": "psu-seat"
+      },
+      {
+        "id": "psu-shield"
+      },
+      {
+        "id": "drive-cage"
+      },
+      {
+        "id": "riser-seat"
+      },
+      {
+        "id": "riser-end"
+      },
+      {
+        "id": "riser-host"
+      },
+      {
+        "id": "riser-base"
+      },
+      {
+        "id": "riser-lock"
+      },
+      {
+        "id": "riser-flex"
+      },
+      {
+        "id": "ac-boot"
+      },
+      {
+        "id": "ac-line"
+      },
+      {
+        "id": "ac-plug"
+      },
+      {
+        "id": "key"
+      },
+      {
+        "id": "key-pcb"
+      },
+      {
+        "id": "key-lead"
+      },
+      {
+        "id": "typec"
+      },
+      {
+        "id": "typee"
+      }
+    ],
+    "shots": {
+      "nose": {
+        "main": {
+          "view": "detail",
+          "target": "nose",
+          "frame": [
+            "nose"
+          ],
+          "direction": [
+            1,
+            0.21,
+            0.27
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "roof": {
+        "main": {
+          "view": "detail",
+          "target": "roof",
+          "frame": [
+            "roof"
+          ],
+          "direction": [
+            0.2,
+            1,
+            0.19
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "sole": {
+        "main": {
+          "view": "detail",
+          "target": "sole",
+          "frame": [
+            "sole"
+          ],
+          "direction": [
+            0.13,
+            -1,
+            -0.18
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "foot": {
+        "main": {
+          "view": "detail",
+          "target": "foot",
+          "frame": [
+            "foot"
+          ],
+          "direction": [
+            0.13,
+            -1,
+            -0.18
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "sole-fix": {
+        "main": {
+          "view": "detail",
+          "target": "sole-fix",
+          "frame": [
+            "sole-fix"
+          ],
+          "direction": [
+            0.13,
+            -1,
+            -0.18
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "rim-mb": {
+        "main": {
+          "view": "detail",
+          "target": "rim-mb",
+          "frame": [
+            "rim-mb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "magnet-mb": {
+        "main": {
+          "view": "detail",
+          "target": "magnet-mb",
+          "frame": [
+            "magnet-mb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "rim-fix-mb": {
+        "main": {
+          "view": "detail",
+          "target": "rim-fix-mb",
+          "frame": [
+            "rim-fix-mb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "alloy-mb": {
+        "main": {
+          "view": "detail",
+          "target": "alloy-mb",
+          "frame": [
+            "alloy-mb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "inox-mb": {
+        "main": {
+          "view": "detail",
+          "target": "inox-mb",
+          "frame": [
+            "inox-mb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-vga",
+            "drive-cage",
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        }
+      },
+      "rim-vga": {
+        "main": {
+          "view": "detail",
+          "target": "rim-vga",
+          "frame": [
+            "rim-vga"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "magnet-vga": {
+        "main": {
+          "view": "detail",
+          "target": "magnet-vga",
+          "frame": [
+            "magnet-vga"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "rim-fix-vga": {
+        "main": {
+          "view": "detail",
+          "target": "rim-fix-vga",
+          "frame": [
+            "rim-fix-vga"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "alloy-vga": {
+        "main": {
+          "view": "detail",
+          "target": "alloy-vga",
+          "frame": [
+            "alloy-vga"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "inox-vga": {
+        "main": {
+          "view": "detail",
+          "target": "inox-vga",
+          "frame": [
+            "inox-vga"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "drive-cage",
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        }
+      },
+      "rear-wall": {
+        "main": {
+          "view": "detail",
+          "target": "rear-wall",
+          "frame": [
+            "rear-wall"
+          ],
+          "direction": [
+            -1,
+            0.14,
+            -0.29
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "gpu-seat": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-seat",
+          "frame": [
+            "gpu-seat"
+          ],
+          "direction": [
+            -1,
+            0.14,
+            -0.29
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "gpu-clamp": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-clamp",
+          "frame": [
+            "gpu-clamp"
+          ],
+          "direction": [
+            -1,
+            0.14,
+            -0.29
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "rear-pin": {
+        "main": {
+          "view": "detail",
+          "target": "rear-pin",
+          "frame": [
+            "rear-pin"
+          ],
+          "direction": [
+            -1,
+            0.14,
+            -0.29
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ]
+        }
+      },
+      "ac-inlet": {
+        "main": {
+          "view": "detail",
+          "target": "ac-inlet",
+          "frame": [
+            "ac-inlet"
+          ],
+          "direction": [
+            -1,
+            0.14,
+            -0.29
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "tray": {
+        "main": {
+          "view": "detail",
+          "target": "tray",
+          "frame": [
+            "tray"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage",
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        }
+      },
+      "post-1": {
+        "main": {
+          "view": "detail",
+          "target": "post-1",
+          "frame": [
+            "post-1"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "post-2": {
+        "main": {
+          "view": "detail",
+          "target": "post-2",
+          "frame": [
+            "post-2"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "post-3": {
+        "main": {
+          "view": "detail",
+          "target": "post-3",
+          "frame": [
+            "post-3"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "post-4": {
+        "main": {
+          "view": "detail",
+          "target": "post-4",
+          "frame": [
+            "post-4"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-bar": {
+        "main": {
+          "view": "detail",
+          "target": "riser-bar",
+          "frame": [
+            "riser-bar"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "psu-seat": {
+        "main": {
+          "view": "detail",
+          "target": "psu-seat",
+          "frame": [
+            "psu-seat"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "psu-shield": {
+        "main": {
+          "view": "detail",
+          "target": "psu-shield",
+          "frame": [
+            "psu-shield"
+          ],
+          "direction": [
+            -0.5,
+            0.45,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "drive-cage": {
+        "main": {
+          "view": "detail",
+          "target": "drive-cage",
+          "frame": [
+            "drive-cage"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-seat": {
+        "main": {
+          "view": "detail",
+          "target": "riser-seat",
+          "frame": [
+            "riser-seat"
+          ],
+          "direction": [
+            0.13,
+            -1,
+            -0.51
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-end": {
+        "main": {
+          "view": "detail",
+          "target": "riser-end",
+          "frame": [
+            "riser-end"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-host": {
+        "main": {
+          "view": "detail",
+          "target": "riser-host",
+          "frame": [
+            "riser-host"
+          ],
+          "direction": [
+            0,
+            -0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-base": {
+        "main": {
+          "view": "detail",
+          "target": "riser-base",
+          "frame": [
+            "riser-base"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-lock": {
+        "main": {
+          "view": "detail",
+          "target": "riser-lock",
+          "frame": [
+            "riser-lock"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "riser-flex": {
+        "main": {
+          "view": "detail",
+          "target": "riser-flex",
+          "frame": [
+            "riser-flex"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            -1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "ac-boot": {
+        "main": {
+          "view": "detail",
+          "target": "ac-boot",
+          "frame": [
+            "ac-boot"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "ac-line": {
+        "main": {
+          "view": "detail",
+          "target": "ac-line",
+          "frame": [
+            "ac-line"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "ac-plug": {
+        "main": {
+          "view": "detail",
+          "target": "ac-plug",
+          "frame": [
+            "ac-plug"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "key": {
+        "main": {
+          "view": "detail",
+          "target": "key",
+          "frame": [
+            "key"
+          ],
+          "direction": [
+            1,
+            0.21,
+            0.27
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage",
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        }
+      },
+      "key-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "key-pcb",
+          "frame": [
+            "key-pcb"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-lead",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "key-lead": {
+        "main": {
+          "view": "detail",
+          "target": "key-lead",
+          "frame": [
+            "key-lead"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "typec",
+            "typee"
+          ]
+        }
+      },
+      "typec": {
+        "main": {
+          "view": "detail",
+          "target": "typec",
+          "frame": [
+            "typec"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage",
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        }
+      },
+      "typee": {
+        "main": {
+          "view": "detail",
+          "target": "typee",
+          "frame": [
+            "typee"
+          ],
+          "direction": [
+            0.2,
+            0.22,
+            1
+          ],
+          "fit": 1.28,
+          "lit": [],
+          "hidden": [
+            "nose",
+            "roof",
+            "sole",
+            "foot",
+            "sole-fix",
+            "rim-mb",
+            "magnet-mb",
+            "rim-fix-mb",
+            "alloy-mb",
+            "inox-mb",
+            "rim-vga",
+            "magnet-vga",
+            "rim-fix-vga",
+            "alloy-vga",
+            "inox-vga",
+            "rear-wall",
+            "gpu-seat",
+            "gpu-clamp",
+            "rear-pin",
+            "ac-inlet",
+            "tray",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "riser-bar",
+            "psu-seat",
+            "psu-shield",
+            "drive-cage",
+            "riser-seat",
+            "riser-end",
+            "riser-host",
+            "riser-base",
+            "riser-lock",
+            "riser-flex",
+            "ac-boot",
+            "ac-line",
+            "ac-plug",
+            "key",
+            "key-pcb",
+            "key-lead",
+            "typec"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "nose": "nose",
+      "roof": "roof",
+      "sole": "sole",
+      "foot": "foot",
+      "sole-fix": "sole-fix",
+      "rim-mb": "rim-mb",
+      "magnet-mb": "magnet-mb",
+      "rim-fix-mb": "rim-fix-mb",
+      "alloy-mb": "alloy-mb",
+      "inox-mb": "inox-mb",
+      "rim-vga": "rim-vga",
+      "magnet-vga": "magnet-vga",
+      "rim-fix-vga": "rim-fix-vga",
+      "alloy-vga": "alloy-vga",
+      "inox-vga": "inox-vga",
+      "rear-wall": "rear-wall",
+      "gpu-seat": "gpu-seat",
+      "gpu-clamp": "gpu-clamp",
+      "rear-pin": "rear-pin",
+      "ac-inlet": "ac-inlet",
+      "tray": "tray",
+      "post-1": "post-1",
+      "post-2": "post-2",
+      "post-3": "post-3",
+      "post-4": "post-4",
+      "riser-bar": "riser-bar",
+      "psu-seat": "psu-seat",
+      "psu-shield": "psu-shield",
+      "drive-cage": "drive-cage",
+      "riser-seat": "riser-seat",
+      "riser-end": "riser-end",
+      "riser-host": "riser-host",
+      "riser-base": "riser-base",
+      "riser-lock": "riser-lock",
+      "riser-flex": "riser-flex",
+      "ac-boot": "ac-boot",
+      "ac-line": "ac-line",
+      "ac-plug": "ac-plug",
+      "key": "key",
+      "key-pcb": "key-pcb",
+      "key-lead": "key-lead",
+      "typec": "typec",
+      "typee": "typee"
+    },
+    "markers": [
+      {
+        "part": "alloy-mb",
+        "owner": "alloy-mb",
+        "origin": [
+          121.809,
+          106.5,
+          58.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "inox-mb",
+        "owner": "inox-mb",
+        "origin": [
+          121.809,
+          106.5,
+          58.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "alloy-vga",
+        "owner": "alloy-vga",
+        "origin": [
+          121.809,
+          106.5,
+          -58.5
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "inox-vga",
+        "owner": "inox-vga",
+        "origin": [
+          121.809,
+          106.5,
+          -58.5
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "riser-seat",
+        "owner": "riser-seat",
+        "origin": [
+          97.444,
+          42.7445,
+          -22.433999999999997
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "riser-end",
+        "owner": "riser-end",
+        "origin": [
+          97.444,
+          35.05,
+          -22.455
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "riser-lock",
+        "owner": "riser-lock",
+        "origin": [
+          149.9165,
+          40.82562,
+          -23.064999999999998
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.69,
+          0.41,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.32,
+          0.28,
+          1
+        ],
+        "hidden": [
+          "alloy-mb",
+          "inox-mb",
+          "alloy-vga",
+          "inox-vga"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.52,
+          0.54,
+          1
+        ],
+        "amount": 1
+      },
+      "frame": {
+        "view": "frame",
+        "direction": [
+          -0.36,
+          0.33,
+          1
+        ],
+        "hidden": [
+          "alloy-mb",
+          "inox-mb",
+          "alloy-vga",
+          "inox-vga",
+          "ac-line",
+          "ac-plug",
+          "key-lead",
+          "typee",
+          "drive-cage",
+          "rim-mb",
+          "magnet-mb",
+          "rim-fix-mb",
+          "rim-vga",
+          "magnet-vga",
+          "rim-fix-vga",
+          "psu-shield",
+          "riser-flex"
+        ]
+      },
+      "rear": {
+        "view": "rear",
+        "direction": [
+          -1,
+          0.08,
+          0.09
+        ]
+      }
+    },
+    "chassis": true
+  },
+  "detail": [
+    {
+      "id": "nose",
+      "part": "nose",
+      "label": "一体铝壳 · 前壁和四角",
+      "name": "一体铝壳 · 前壁和四角",
+      "subtitle": "一体铝壳 · 前壁和四角",
+      "title": "一体铝壳 · 前壁和四角",
+      "description": "8 mm 铝坯加工，一体外壳按检视区域分组，四角无拼接部件。短轴由 117 mm 正面标定，外圆弧与顶底铝面相切。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "enclosure"
+    },
+    {
+      "id": "roof",
+      "part": "roof",
+      "label": "一体铝壳 · 顶部 684 个通孔",
+      "name": "一体铝壳 · 顶部 684 个通孔",
+      "subtitle": "一体铝壳 · 顶部 684 个通孔",
+      "title": "一体铝壳 · 顶部 684 个通孔",
+      "description": "顶面 38 列、18 行直列圆孔，按官方透视图计数。通风区域背铣减薄。孔列也是选装顶扇的安装基准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "enclosure"
+    },
+    {
+      "id": "sole",
+      "part": "sole",
+      "label": "一体铝壳 · 非对称底部沉槽",
+      "name": "一体铝壳 · 非对称底部沉槽",
+      "subtitle": "一体铝壳 · 非对称底部沉槽",
+      "title": "一体铝壳 · 非对称底部沉槽",
+      "description": "底面槽在交流弯头处内收。槽上方有一层长圆孔薄壁，脚垫与沉头固定孔在沉槽以外。槽数及内铣深度为照片推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "enclosure"
+    },
+    {
+      "id": "foot",
+      "part": "foot",
+      "label": "四角条形防滑垫",
+      "name": "四角条形防滑垫",
+      "subtitle": "四角条形防滑垫",
+      "title": "四角条形防滑垫",
+      "description": "四条窄黑胶垫靠近铝壳外缘，不压住底孔。离地约 1.5 mm，按侧面图推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "foot"
+    },
+    {
+      "id": "sole-fix",
+      "part": "sole-fix",
+      "label": "底托沉头锁钉",
+      "name": "底托沉头锁钉",
+      "subtitle": "底托沉头锁钉",
+      "title": "底托沉头锁钉",
+      "description": "由供电端附近两颗底钉固定底部支架。螺纹和夹持深度估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "rim-mb",
+      "part": "rim-mb",
+      "label": "主板侧 · 磁吸内框",
+      "name": "主板侧 · 磁吸内框",
+      "subtitle": "主板侧 · 磁吸内框",
+      "title": "主板侧 · 磁吸内框",
+      "description": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。机头上缘为 Type-C 模组留口。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "magnet-mb",
+      "part": "magnet-mb",
+      "label": "主板侧 · 四角吸附柱",
+      "name": "主板侧 · 四角吸附柱",
+      "subtitle": "主板侧 · 四角吸附柱",
+      "title": "主板侧 · 四角吸附柱",
+      "description": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "rim-fix-mb",
+      "part": "rim-fix-mb",
+      "label": "主板侧 · 框架沉头钉",
+      "name": "主板侧 · 框架沉头钉",
+      "subtitle": "主板侧 · 框架沉头钉",
+      "title": "主板侧 · 框架沉头钉",
+      "description": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "alloy-mb",
+      "part": "alloy-mb",
+      "label": "主板侧 · 铝合金孔板",
+      "name": "主板侧 · 铝合金孔板",
+      "subtitle": "主板侧 · 铝合金孔板",
+      "title": "主板侧 · 铝合金孔板",
+      "description": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。上缘单独开有 Type-C 插入口。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "inox-mb",
+      "part": "inox-mb",
+      "label": "主板侧 · 不锈钢细网",
+      "name": "主板侧 · 不锈钢细网",
+      "subtitle": "主板侧 · 不锈钢细网",
+      "title": "主板侧 · 不锈钢细网",
+      "description": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "rim-vga",
+      "part": "rim-vga",
+      "label": "显卡侧 · 磁吸内框",
+      "name": "显卡侧 · 磁吸内框",
+      "subtitle": "显卡侧 · 磁吸内框",
+      "title": "显卡侧 · 磁吸内框",
+      "description": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。未复制另一面的前置接口。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "magnet-vga",
+      "part": "magnet-vga",
+      "label": "显卡侧 · 四角吸附柱",
+      "name": "显卡侧 · 四角吸附柱",
+      "subtitle": "显卡侧 · 四角吸附柱",
+      "title": "显卡侧 · 四角吸附柱",
+      "description": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "rim-fix-vga",
+      "part": "rim-fix-vga",
+      "label": "显卡侧 · 框架沉头钉",
+      "name": "显卡侧 · 框架沉头钉",
+      "subtitle": "显卡侧 · 框架沉头钉",
+      "title": "显卡侧 · 框架沉头钉",
+      "description": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "alloy-vga",
+      "part": "alloy-vga",
+      "label": "显卡侧 · 铝合金孔板",
+      "name": "显卡侧 · 铝合金孔板",
+      "subtitle": "显卡侧 · 铝合金孔板",
+      "title": "显卡侧 · 铝合金孔板",
+      "description": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "inox-vga",
+      "part": "inox-vga",
+      "label": "显卡侧 · 不锈钢细网",
+      "name": "显卡侧 · 不锈钢细网",
+      "subtitle": "显卡侧 · 不锈钢细网",
+      "title": "显卡侧 · 不锈钢细网",
+      "description": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "rear-wall",
+      "part": "rear-wall",
+      "label": "机尾铣窗与阶梯槽",
+      "name": "机尾铣窗与阶梯槽",
+      "subtitle": "机尾铣窗与阶梯槽",
+      "title": "机尾铣窗与阶梯槽",
+      "description": "背面保留主板 I/O 大口袋、下置 C14 沉窗和显卡双槽安装区。两侧围墙和前壳为一体加工，分区便于观察。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "enclosure"
+    },
+    {
+      "id": "gpu-seat",
+      "part": "gpu-seat",
+      "label": "双槽挡板承台",
+      "name": "双槽挡板承台",
+      "subtitle": "双槽挡板承台",
+      "title": "双槽挡板承台",
+      "description": "后面两条狭窗之间留有纵筋。舌片在框架内面上行，两颗折耳孔与下压条对位。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "gpu-clamp",
+      "part": "gpu-clamp",
+      "label": "双耳压条与止口",
+      "name": "双耳压条与止口",
+      "subtitle": "双耳压条与止口",
+      "title": "双耳压条与止口",
+      "description": "下缘托住标准槽距的两只折耳。压条外伸及藏钉方式按后斜视推测。装卡前从下缘卸下。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "rear-pin",
+      "part": "rear-pin",
+      "label": "机尾上部定位螺钉",
+      "name": "机尾上部定位螺钉",
+      "subtitle": "机尾上部定位螺钉",
+      "title": "机尾上部定位螺钉",
+      "description": "实物图可见槽头沉孔，按 M3 等径估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "ac-inlet",
+      "part": "ac-inlet",
+      "label": "交流延长线 · C14 入口",
+      "name": "交流延长线 · C14 入口",
+      "subtitle": "交流延长线 · C14 入口",
+      "title": "交流延长线 · C14 入口",
+      "description": "机尾下方卡扣式入口，三片端子位于真实开口内。插入轴平行机身长度。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "tray",
+      "part": "tray",
+      "label": "开放式 Mini-ITX 中架",
+      "name": "开放式 Mini-ITX 中架",
+      "subtitle": "开放式 Mini-ITX 中架",
+      "title": "开放式 Mini-ITX 中架",
+      "description": "中架只在板边承重。中部避开背板、折返线及背面存储。形状、翻边和固定耳按拆开实装推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "post-1",
+      "part": "post-1",
+      "label": "Mini-ITX 支柱 1",
+      "name": "Mini-ITX 支柱 1",
+      "subtitle": "Mini-ITX 支柱 1",
+      "title": "Mini-ITX 支柱 1",
+      "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "post-2",
+      "part": "post-2",
+      "label": "Mini-ITX 支柱 2",
+      "name": "Mini-ITX 支柱 2",
+      "subtitle": "Mini-ITX 支柱 2",
+      "title": "Mini-ITX 支柱 2",
+      "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "post-3",
+      "part": "post-3",
+      "label": "Mini-ITX 支柱 3",
+      "name": "Mini-ITX 支柱 3",
+      "subtitle": "Mini-ITX 支柱 3",
+      "title": "Mini-ITX 支柱 3",
+      "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "post-4",
+      "part": "post-4",
+      "label": "Mini-ITX 支柱 4",
+      "name": "Mini-ITX 支柱 4",
+      "subtitle": "Mini-ITX 支柱 4",
+      "title": "Mini-ITX 支柱 4",
+      "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "riser-bar",
+      "part": "riser-bar",
+      "label": "转接座横梁与端座",
+      "name": "转接座横梁与端座",
+      "subtitle": "转接座横梁与端座",
+      "title": "转接座横梁与端座",
+      "description": "将反向转接卡两端固定在中架，主带在梁后折返。支耳间距为同类连接板参考。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "psu-seat",
+      "part": "psu-seat",
+      "label": "Flex ATX 下承架",
+      "name": "Flex ATX 下承架",
+      "subtitle": "Flex ATX 下承架",
+      "title": "Flex ATX 下承架",
+      "description": "交流面朝底，风扇区和 C14 插口独立开口。支承压边与四个安装位置参照 Flex 结构估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "psu-shield",
+      "part": "psu-shield",
+      "label": "前仓折弯隔热罩",
+      "name": "前仓折弯隔热罩",
+      "subtitle": "前仓折弯隔热罩",
+      "title": "前仓折弯隔热罩",
+      "description": "上翻的三面薄罩隔开显卡排风与竖置电源。按原厂分解图重建，罩厚 0.8 mm 为估计。移除后仍须复核电源外壁和卡尾。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "drive-cage",
+      "part": "drive-cage",
+      "label": "双层 2.5 英寸盘架",
+      "name": "双层 2.5 英寸盘架",
+      "subtitle": "双层 2.5 英寸盘架",
+      "title": "双层 2.5 英寸盘架",
+      "description": "机头主板侧可选叠放两块 9 mm 或一块 15 mm 盘。盘架位于前仓靠外一侧，孔位和厚度按外形推定，连接线要避开顶部开关。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "riser-seat",
+      "part": "riser-seat",
+      "label": "显卡端反向 PCIe 4.0 ×16",
+      "name": "显卡端反向 PCIe 4.0 ×16",
+      "subtitle": "显卡端反向 PCIe 4.0 ×16",
+      "title": "显卡端反向 PCIe 4.0 ×16",
+      "description": "164 触点母座朝下，金手指朝顶面。短段在机尾侧，接收双槽显卡。可选 5.0 线未作为本体安装。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-end",
+      "part": "riser-end",
+      "label": "转接板、定位孔和焊尾",
+      "name": "转接板、定位孔和焊尾",
+      "subtitle": "转接板、定位孔和焊尾",
+      "title": "转接板、定位孔和焊尾",
+      "description": "端孔锁入中架。接线面与包胶厚度由长座及外形推算，内部网络不作电气依据。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pcb"
+    },
+    {
+      "id": "riser-host",
+      "part": "riser-host",
+      "label": "主板端 PCIe 4.0 ×16 金手指",
+      "name": "主板端 PCIe 4.0 ×16 金手指",
+      "subtitle": "主板端 PCIe 4.0 ×16 金手指",
+      "title": "主板端 PCIe 4.0 ×16 金手指",
+      "description": "1.57 mm 卡边，双面 82+82 触点。与主板 PEG 前缘对准，朝向板面。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-base",
+      "part": "riser-base",
+      "label": "主板端引出板",
+      "name": "主板端引出板",
+      "subtitle": "主板端引出板",
+      "title": "主板端引出板",
+      "description": "主板下沿横板、金属化穿孔和双面焊点。侧边让出触点键口，压条后引出分束扁线。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "riser-lock",
+      "part": "riser-lock",
+      "label": "转接座卡舌和转轴",
+      "name": "转接座卡舌和转轴",
+      "subtitle": "转接座卡舌和转轴",
+      "title": "转接座卡舌和转轴",
+      "description": "长槽端部有弹性压舌，按同族反向排线的卡扣外形估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "fastener"
+    },
+    {
+      "id": "riser-flex",
+      "part": "riser-flex",
+      "label": "195 mm 双反向延长线",
+      "name": "195 mm 双反向延长线",
+      "subtitle": "195 mm 双反向延长线",
+      "title": "195 mm 双反向延长线",
+      "description": "由主板下边回折至显卡顶部。六组扁带的外皮、分组及回弯按装机参考估计，195 mm 为厂称长度，未取得具体线长测量起点。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "ac-boot",
+      "part": "ac-boot",
+      "label": "入口绝缘尾罩与应力保护",
+      "name": "入口绝缘尾罩与应力保护",
+      "subtitle": "入口绝缘尾罩与应力保护",
+      "title": "入口绝缘尾罩与应力保护",
+      "description": "三片焊尾至线根有独立保护套。入口内的端子焊接与外皮尺寸按线根推断。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "ac-line",
+      "part": "ac-line",
+      "label": "底部交流延长线",
+      "name": "底部交流延长线",
+      "subtitle": "底部交流延长线",
+      "title": "底部交流延长线",
+      "description": "由机尾沿底部转至机首。此为空箱陈列，装电源后按两端接口和开口重新求解。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "ac-plug",
+      "part": "ac-plug",
+      "label": "C13 直角母插",
+      "name": "C13 直角母插",
+      "subtitle": "C13 直角母插",
+      "title": "C13 直角母插",
+      "description": "线尾向机尾，插头向上，地极在显卡面。弯头空间随电源 C14 方向变化，空箱以候选电源作停放参考。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "socket"
+    },
+    {
+      "id": "key",
+      "part": "key",
+      "label": "前置开机键和环形透光件",
+      "name": "前置开机键和环形透光件",
+      "subtitle": "前置开机键和环形透光件",
+      "title": "前置开机键和环形透光件",
+      "description": "圆角长键位于前脸左上。白色窄透光圈包围同色铝钮，垂直机头插入。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "button"
+    },
+    {
+      "id": "key-pcb",
+      "part": "key-pcb",
+      "label": "按键小板、灯与微动开关",
+      "name": "按键小板、灯与微动开关",
+      "subtitle": "按键小板、灯与微动开关",
+      "title": "按键小板、灯与微动开关",
+      "description": "微动开关和导光珠用前壁沉腔容纳。位置按前键轮廓估算，未确认电路。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "key-lead",
+      "part": "key-lead",
+      "label": "开关双芯与两针线端",
+      "name": "开关双芯与两针线端",
+      "subtitle": "开关双芯与两针线端",
+      "title": "开关双芯与两针线端",
+      "description": "沿机头铝壁及电源侧缘收线，空箱挂放位置为示意。装入主板后按 F_PANEL 引脚求解。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "typec",
+      "part": "typec",
+      "label": "主板侧 USB-C · 10 Gbps",
+      "name": "主板侧 USB-C · 10 Gbps",
+      "subtitle": "主板侧 USB-C · 10 Gbps",
+      "title": "主板侧 USB-C · 10 Gbps",
+      "description": "插座沿 +Z 露出，舌板双面各 12 个触点。插入轴穿过侧网和磁框，拆网后端口保留。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "typee",
+      "part": "typee",
+      "label": "Type-E 内接线与 Key-A 插头",
+      "name": "Type-E 内接线与 Key-A 插头",
+      "subtitle": "Type-E 内接线与 Key-A 插头",
+      "title": "Type-E 内接线与 Key-A 插头",
+      "description": "由侧口背面引出，避开风扇转子和锁孔。Type-E 端规格及空箱弧度按接口推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    }
+  ],
+  "data": {
+    "id": "cooj-mq5",
+    "hash": "v-015522e14f5645",
+    "assetId": "v-015522e14f5645",
+    "dimensions": {
+      "width": 239.33,
+      "height": 214.5,
+      "depth": 117
+    },
+    "triangles": 5211476,
+    "components": [
+      {
+        "id": "nose",
+        "name": "一体铝壳 · 前壁和四角",
+        "kind": "enclosure",
+        "explode": [
+          55,
+          0,
+          0
+        ],
+        "detail": "8 mm 铝坯加工，一体外壳按检视区域分组，四角无拼接部件。短轴由 117 mm 正面标定，外圆弧与顶底铝面相切。",
+        "grade": "observed",
+        "side": "front",
+        "label": "一体铝壳 · 前壁和四角",
+        "level": "observed",
+        "center": [
+          121.809,
+          106.5,
+          0
+        ],
+        "size": [
+          235,
+          213,
+          117
+        ]
+      },
+      {
+        "id": "roof",
+        "name": "一体铝壳 · 顶部 684 个通孔",
+        "kind": "enclosure",
+        "explode": [
+          0,
+          58,
+          0
+        ],
+        "detail": "顶面 38 列、18 行直列圆孔，按官方透视图计数。通风区域背铣减薄。孔列也是选装顶扇的安装基准。",
+        "grade": "observed",
+        "side": "front",
+        "label": "一体铝壳 · 顶部 684 个通孔",
+        "level": "observed",
+        "center": [
+          121.809,
+          4.01,
+          0
+        ],
+        "size": [
+          212,
+          8.02,
+          117
+        ]
+      },
+      {
+        "id": "sole",
+        "name": "一体铝壳 · 非对称底部沉槽",
+        "kind": "enclosure",
+        "explode": [
+          0,
+          -45,
+          0
+        ],
+        "detail": "底面槽在交流弯头处内收。槽上方有一层长圆孔薄壁，脚垫与沉头固定孔在沉槽以外。槽数及内铣深度为照片推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "一体铝壳 · 非对称底部沉槽",
+        "level": "observed",
+        "center": [
+          121.809,
+          209,
+          0
+        ],
+        "size": [
+          212,
+          8,
+          117
+        ]
+      },
+      {
+        "id": "foot",
+        "name": "四角条形防滑垫",
+        "kind": "foot",
+        "explode": [
+          0,
+          -55,
+          0
+        ],
+        "detail": "四条窄黑胶垫靠近铝壳外缘，不压住底孔。离地约 1.5 mm，按侧面图推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "四角条形防滑垫",
+        "level": "observed",
+        "center": [
+          121.809,
+          213.75,
+          0
+        ],
+        "size": [
+          193.72,
+          1.5,
+          102.64
+        ]
+      },
+      {
+        "id": "sole-fix",
+        "name": "底托沉头锁钉",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -60,
+          0
+        ],
+        "detail": "由供电端附近两颗底钉固定底部支架。螺纹和夹持深度估计。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "底托沉头锁钉",
+        "level": "inferred",
+        "center": [
+          200.284,
+          210.42,
+          -21.7
+        ],
+        "size": [
+          27.55,
+          5,
+          5.6
+        ]
+      },
+      {
+        "id": "rim-mb",
+        "name": "主板侧 · 磁吸内框",
+        "kind": "frame",
+        "explode": [
+          0,
+          0,
+          34
+        ],
+        "detail": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。机头上缘为 Type-C 模组留口。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板侧 · 磁吸内框",
+        "level": "observed",
+        "center": [
+          121.859,
+          106.5,
+          53.7345
+        ],
+        "size": [
+          218.90001,
+          197,
+          5.271
+        ]
+      },
+      {
+        "id": "magnet-mb",
+        "name": "主板侧 · 四角吸附柱",
+        "kind": "fastener",
+        "explode": [
+          0,
+          1,
+          49
+        ],
+        "detail": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "主板侧 · 四角吸附柱",
+        "level": "inferred",
+        "center": [
+          121.559,
+          106.5,
+          54.9985
+        ],
+        "size": [
+          211.026,
+          195.72,
+          2.801
+        ]
+      },
+      {
+        "id": "rim-fix-mb",
+        "name": "主板侧 · 框架沉头钉",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          61
+        ],
+        "detail": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "主板侧 · 框架沉头钉",
+        "level": "inferred",
+        "center": [
+          133.809,
+          106.5,
+          53.815
+        ],
+        "size": [
+          189.6,
+          192.9,
+          5
+        ]
+      },
+      {
+        "id": "alloy-mb",
+        "name": "主板侧 · 铝合金孔板",
+        "kind": "panel",
+        "explode": [
+          0,
+          0,
+          104
+        ],
+        "detail": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。上缘单独开有 Type-C 插入口。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板侧 · 铝合金孔板",
+        "level": "observed",
+        "center": [
+          121.809,
+          106.5,
+          57.453
+        ],
+        "size": [
+          218.82001,
+          196.84,
+          2.094
+        ]
+      },
+      {
+        "id": "inox-mb",
+        "name": "主板侧 · 不锈钢细网",
+        "kind": "panel",
+        "explode": [
+          0,
+          0,
+          104
+        ],
+        "detail": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "主板侧 · 不锈钢细网",
+        "level": "inferred",
+        "center": [
+          121.809,
+          106.5,
+          57.453
+        ],
+        "size": [
+          218.82001,
+          196.84,
+          2.094
+        ]
+      },
+      {
+        "id": "rim-vga",
+        "name": "显卡侧 · 磁吸内框",
+        "kind": "frame",
+        "explode": [
+          0,
+          0,
+          -34
+        ],
+        "detail": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。未复制另一面的前置接口。",
+        "grade": "observed",
+        "side": "back",
+        "label": "显卡侧 · 磁吸内框",
+        "level": "observed",
+        "center": [
+          121.859,
+          106.5,
+          -53.7345
+        ],
+        "size": [
+          218.90001,
+          197,
+          5.271
+        ]
+      },
+      {
+        "id": "magnet-vga",
+        "name": "显卡侧 · 四角吸附柱",
+        "kind": "fastener",
+        "explode": [
+          0,
+          1,
+          -49
+        ],
+        "detail": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "显卡侧 · 四角吸附柱",
+        "level": "inferred",
+        "center": [
+          121.559,
+          106.5,
+          -54.9985
+        ],
+        "size": [
+          211.026,
+          195.72,
+          2.801
+        ]
+      },
+      {
+        "id": "rim-fix-vga",
+        "name": "显卡侧 · 框架沉头钉",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          -61
+        ],
+        "detail": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "显卡侧 · 框架沉头钉",
+        "level": "inferred",
+        "center": [
+          133.809,
+          106.5,
+          -53.815
+        ],
+        "size": [
+          189.6,
+          192.9,
+          5
+        ]
+      },
+      {
+        "id": "alloy-vga",
+        "name": "显卡侧 · 铝合金孔板",
+        "kind": "panel",
+        "explode": [
+          0,
+          0,
+          -104
+        ],
+        "detail": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。",
+        "grade": "observed",
+        "side": "back",
+        "label": "显卡侧 · 铝合金孔板",
+        "level": "observed",
+        "center": [
+          121.809,
+          106.5,
+          -57.453
+        ],
+        "size": [
+          218.82001,
+          196.84,
+          2.094
+        ]
+      },
+      {
+        "id": "inox-vga",
+        "name": "显卡侧 · 不锈钢细网",
+        "kind": "panel",
+        "explode": [
+          0,
+          0,
+          -104
+        ],
+        "detail": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "显卡侧 · 不锈钢细网",
+        "level": "inferred",
+        "center": [
+          121.809,
+          106.5,
+          -57.453
+        ],
+        "size": [
+          218.82001,
+          196.84,
+          2.094
+        ]
+      },
+      {
+        "id": "rear-wall",
+        "name": "机尾铣窗与阶梯槽",
+        "kind": "enclosure",
+        "explode": [
+          -51,
+          0,
+          0
+        ],
+        "detail": "背面保留主板 I/O 大口袋、下置 C14 沉窗和显卡双槽安装区。两侧围墙和前壳为一体加工，分区便于观察。",
+        "grade": "observed",
+        "side": "front",
+        "label": "机尾铣窗与阶梯槽",
+        "level": "observed",
+        "center": [
+          8.309,
+          106.5,
+          0
+        ],
+        "size": [
+          8,
+          190,
+          117
+        ]
+      },
+      {
+        "id": "gpu-seat",
+        "name": "双槽挡板承台",
+        "kind": "frame",
+        "explode": [
+          -51,
+          0,
+          -8
+        ],
+        "detail": "后面两条狭窗之间留有纵筋。舌片在框架内面上行，两颗折耳孔与下压条对位。",
+        "grade": "observed",
+        "side": "back",
+        "label": "双槽挡板承台",
+        "level": "observed",
+        "center": [
+          4.199,
+          94.6595,
+          -31.8
+        ],
+        "size": [
+          8.32,
+          109.069,
+          45.89
+        ]
+      },
+      {
+        "id": "gpu-clamp",
+        "name": "双耳压条与止口",
+        "kind": "bracket",
+        "explode": [
+          -72,
+          0,
+          -11
+        ],
+        "detail": "下缘托住标准槽距的两只折耳。压条外伸及藏钉方式按后斜视推测。装卡前从下缘卸下。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "双耳压条与止口",
+        "level": "inferred",
+        "center": [
+          3.6045,
+          152.7125,
+          -31.8
+        ],
+        "size": [
+          7.209,
+          7.535,
+          44.84
+        ]
+      },
+      {
+        "id": "rear-pin",
+        "name": "机尾上部定位螺钉",
+        "kind": "fastener",
+        "explode": [
+          -54,
+          2,
+          0
+        ],
+        "detail": "实物图可见槽头沉孔，按 M3 等径估计。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "机尾上部定位螺钉",
+        "level": "inferred",
+        "center": [
+          6.2915,
+          30.1,
+          -31.8
+        ],
+        "size": [
+          3.779,
+          5.6,
+          5.6
+        ]
+      },
+      {
+        "id": "ac-inlet",
+        "name": "交流延长线 · C14 入口",
+        "kind": "connector",
+        "explode": [
+          -74,
+          0,
+          0
+        ],
+        "detail": "机尾下方卡扣式入口，三片端子位于真实开口内。插入轴平行机身长度。",
+        "grade": "observed",
+        "side": "front",
+        "label": "交流延长线 · C14 入口",
+        "level": "observed",
+        "center": [
+          17.849,
+          184.5,
+          -32
+        ],
+        "size": [
+          27,
+          24.4,
+          31.4
+        ]
+      },
+      {
+        "id": "tray",
+        "name": "开放式 Mini-ITX 中架",
+        "kind": "frame",
+        "explode": [
+          0,
+          0,
+          7
+        ],
+        "detail": "中架只在板边承重。中部避开背板、折返线及背面存储。形状、翻边和固定耳按拆开实装推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "开放式 Mini-ITX 中架",
+        "level": "inferred",
+        "center": [
+          106.349,
+          103.7525,
+          -5.347
+        ],
+        "size": [
+          187.92,
+          202.49499,
+          8.114
+        ]
+      },
+      {
+        "id": "post-1",
+        "name": "Mini-ITX 支柱 1",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          23
+        ],
+        "detail": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "Mini-ITX 支柱 1",
+        "level": "inferred",
+        "center": [
+          47.329,
+          30.95,
+          -6.399
+        ],
+        "size": [
+          6.27863,
+          5.8,
+          8.39
+        ]
+      },
+      {
+        "id": "post-2",
+        "name": "Mini-ITX 支柱 2",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          23
+        ],
+        "detail": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "Mini-ITX 支柱 2",
+        "level": "inferred",
+        "center": [
+          179.409,
+          30.95,
+          -6.399
+        ],
+        "size": [
+          6.27863,
+          5.8,
+          8.39
+        ]
+      },
+      {
+        "id": "post-3",
+        "name": "Mini-ITX 支柱 3",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          23
+        ],
+        "detail": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "Mini-ITX 支柱 3",
+        "level": "inferred",
+        "center": [
+          24.469,
+          188.43,
+          -6.399
+        ],
+        "size": [
+          6.27863,
+          5.8,
+          8.39
+        ]
+      },
+      {
+        "id": "post-4",
+        "name": "Mini-ITX 支柱 4",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          23
+        ],
+        "detail": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "Mini-ITX 支柱 4",
+        "level": "inferred",
+        "center": [
+          179.409,
+          188.43,
+          -6.399
+        ],
+        "size": [
+          6.27863,
+          5.8,
+          8.39
+        ]
+      },
+      {
+        "id": "riser-bar",
+        "name": "转接座横梁与端座",
+        "kind": "frame",
+        "explode": [
+          0,
+          11,
+          -28
+        ],
+        "detail": "将反向转接卡两端固定在中架，主带在梁后折返。支耳间距为同类连接板参考。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "转接座横梁与端座",
+        "level": "inferred",
+        "center": [
+          97.444,
+          35.05,
+          -13.5395
+        ],
+        "size": [
+          118.62,
+          12.92001,
+          8.261
+        ]
+      },
+      {
+        "id": "psu-seat",
+        "name": "Flex ATX 下承架",
+        "kind": "bracket",
+        "explode": [
+          27,
+          -29,
+          -5
+        ],
+        "detail": "交流面朝底，风扇区和 C14 插口独立开口。支承压边与四个安装位置参照 Flex 结构估计。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "Flex ATX 下承架",
+        "level": "inferred",
+        "center": [
+          210.454,
+          196.4985,
+          0
+        ],
+        "size": [
+          41.65,
+          16.997,
+          82.07
+        ]
+      },
+      {
+        "id": "psu-shield",
+        "name": "前仓折弯隔热罩",
+        "kind": "panel",
+        "explode": [
+          28,
+          0,
+          -66
+        ],
+        "detail": "上翻的三面薄罩隔开显卡排风与竖置电源。按原厂分解图重建，罩厚 0.8 mm 为估计。移除后仍须复核电源外壁和卡尾。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "前仓折弯隔热罩",
+        "level": "inferred",
+        "center": [
+          209.559,
+          116,
+          -0.13
+        ],
+        "size": [
+          40.5,
+          143.99999,
+          83.74
+        ]
+      },
+      {
+        "id": "drive-cage",
+        "name": "双层 2.5 英寸盘架",
+        "kind": "bracket",
+        "explode": [
+          38,
+          0,
+          62
+        ],
+        "detail": "机头主板侧可选叠放两块 9 mm 或一块 15 mm 盘。盘架位于前仓靠外一侧，孔位和厚度按外形推定，连接线要避开顶部开关。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "双层 2.5 英寸盘架",
+        "level": "inferred",
+        "center": [
+          189.809,
+          130.5,
+          46.12
+        ],
+        "size": [
+          71.92999,
+          98.94,
+          19.95
+        ]
+      },
+      {
+        "id": "riser-seat",
+        "name": "显卡端反向 PCIe 4.0 ×16",
+        "kind": "connector",
+        "explode": [
+          0,
+          10,
+          -46
+        ],
+        "detail": "164 触点母座朝下，金手指朝顶面。短段在机尾侧，接收双槽显卡。可选 5.0 线未作为本体安装。",
+        "grade": "observed",
+        "side": "back",
+        "label": "显卡端反向 PCIe 4.0 ×16",
+        "level": "observed",
+        "center": [
+          97.444,
+          42.7445,
+          -18.2
+        ],
+        "size": [
+          89,
+          11.095,
+          8.468
+        ]
+      },
+      {
+        "id": "riser-end",
+        "name": "转接板、定位孔和焊尾",
+        "kind": "pcb",
+        "explode": [
+          0,
+          14,
+          -42
+        ],
+        "detail": "端孔锁入中架。接线面与包胶厚度由长座及外形推算，内部网络不作电气依据。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "转接板、定位孔和焊尾",
+        "level": "inferred",
+        "center": [
+          97.444,
+          35.05,
+          -18.2
+        ],
+        "size": [
+          117.8,
+          7.18,
+          8.51
+        ]
+      },
+      {
+        "id": "riser-host",
+        "name": "主板端 PCIe 4.0 ×16 金手指",
+        "kind": "connector",
+        "explode": [
+          0,
+          -23,
+          34
+        ],
+        "detail": "1.57 mm 卡边，双面 82+82 触点。与主板 PEG 前缘对准，朝向板面。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板端 PCIe 4.0 ×16 金手指",
+        "level": "observed",
+        "center": [
+          101.409,
+          186.86,
+          7.471
+        ],
+        "size": [
+          84.3,
+          1.57,
+          7
+        ]
+      },
+      {
+        "id": "riser-base",
+        "name": "主板端引出板",
+        "kind": "pcb",
+        "explode": [
+          0,
+          -23,
+          34
+        ],
+        "detail": "主板下沿横板、金属化穿孔和双面焊点。侧边让出触点键口，压条后引出分束扁线。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "主板端引出板",
+        "level": "inferred",
+        "center": [
+          101.409,
+          186.86,
+          16.131
+        ],
+        "size": [
+          102.34,
+          5.435,
+          10.32
+        ]
+      },
+      {
+        "id": "riser-lock",
+        "name": "转接座卡舌和转轴",
+        "kind": "fastener",
+        "explode": [
+          0,
+          12,
+          -45
+        ],
+        "detail": "长槽端部有弹性压舌，按同族反向排线的卡扣外形估计。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "转接座卡舌和转轴",
+        "level": "inferred",
+        "center": [
+          149.9165,
+          40.82562,
+          -18.2
+        ],
+        "size": [
+          16.055,
+          7.11124,
+          9.73
+        ]
+      },
+      {
+        "id": "riser-flex",
+        "name": "195 mm 双反向延长线",
+        "kind": "cable",
+        "explode": [
+          0,
+          -12,
+          -18
+        ],
+        "detail": "由主板下边回折至显卡顶部。六组扁带的外皮、分组及回弯按装机参考估计，195 mm 为厂称长度，未取得具体线长测量起点。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "195 mm 双反向延长线",
+        "level": "inferred",
+        "center": [
+          99.4265,
+          117.16928,
+          0.62149
+        ],
+        "size": [
+          85.248,
+          164.92683,
+          31.62427
+        ]
+      },
+      {
+        "id": "ac-boot",
+        "name": "入口绝缘尾罩与应力保护",
+        "kind": "connector",
+        "explode": [
+          -37,
+          0,
+          -23
+        ],
+        "detail": "三片焊尾至线根有独立保护套。入口内的端子焊接与外皮尺寸按线根推断。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "入口绝缘尾罩与应力保护",
+        "level": "inferred",
+        "center": [
+          32.5885,
+          184.5,
+          -32
+        ],
+        "size": [
+          14.73901,
+          18.42999,
+          24
+        ]
+      },
+      {
+        "id": "ac-line",
+        "name": "底部交流延长线",
+        "kind": "cable",
+        "explode": [
+          0,
+          -35,
+          -24
+        ],
+        "detail": "由机尾沿底部转至机首。此为空箱陈列，装电源后按两端接口和开口重新求解。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "底部交流延长线",
+        "level": "inferred",
+        "center": [
+          113.00308,
+          191.40247,
+          -29.45477
+        ],
+        "size": [
+          146.61191,
+          19.03632,
+          12.05
+        ]
+      },
+      {
+        "id": "ac-plug",
+        "name": "C13 直角母插",
+        "kind": "socket",
+        "explode": [
+          27,
+          -25,
+          -25
+        ],
+        "detail": "线尾向机尾，插头向上，地极在显卡面。弯头空间随电源 C14 方向变化，空箱以候选电源作停放参考。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "C13 直角母插",
+        "level": "inferred",
+        "center": [
+          206.534,
+          190.415,
+          -26.1
+        ],
+        "size": [
+          40.45,
+          27.53,
+          18.5
+        ]
+      },
+      {
+        "id": "key",
+        "name": "前置开机键和环形透光件",
+        "kind": "button",
+        "explode": [
+          74,
+          0,
+          0
+        ],
+        "detail": "圆角长键位于前脸左上。白色窄透光圈包围同色铝钮，垂直机头插入。",
+        "grade": "observed",
+        "side": "front",
+        "label": "前置开机键和环形透光件",
+        "level": "observed",
+        "center": [
+          237.7285,
+          42.5,
+          38.5
+        ],
+        "size": [
+          3.203,
+          21.43,
+          10.62
+        ]
+      },
+      {
+        "id": "key-pcb",
+        "name": "按键小板、灯与微动开关",
+        "kind": "pcb",
+        "explode": [
+          32,
+          0,
+          19
+        ],
+        "detail": "微动开关和导光珠用前壁沉腔容纳。位置按前键轮廓估算，未确认电路。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "按键小板、灯与微动开关",
+        "level": "inferred",
+        "center": [
+          233.46925,
+          42.5,
+          38.5
+        ],
+        "size": [
+          5.4405,
+          23.37,
+          11.18
+        ]
+      },
+      {
+        "id": "key-lead",
+        "name": "开关双芯与两针线端",
+        "kind": "cable",
+        "explode": [
+          48,
+          0,
+          28
+        ],
+        "detail": "沿机头铝壁及电源侧缘收线，空箱挂放位置为示意。装入主板后按 F_PANEL 引脚求解。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "开关双芯与两针线端",
+        "level": "inferred",
+        "center": [
+          190.81995,
+          50.39511,
+          45.0864
+        ],
+        "size": [
+          80.0219,
+          19.28977,
+          6.4272
+        ]
+      },
+      {
+        "id": "typec",
+        "name": "主板侧 USB-C · 10 Gbps",
+        "kind": "connector",
+        "explode": [
+          14,
+          0,
+          70
+        ],
+        "detail": "插座沿 +Z 露出，舌板双面各 12 个触点。插入轴穿过侧网和磁框，拆网后端口保留。",
+        "grade": "observed",
+        "side": "front",
+        "label": "主板侧 USB-C · 10 Gbps",
+        "level": "observed",
+        "center": [
+          213.809,
+          12.5,
+          52.1145
+        ],
+        "size": [
+          18.10001,
+          7.547,
+          12.121
+        ]
+      },
+      {
+        "id": "typee",
+        "name": "Type-E 内接线与 Key-A 插头",
+        "kind": "cable",
+        "explode": [
+          0,
+          19,
+          47
+        ],
+        "detail": "由侧口背面引出，避开风扇转子和锁孔。Type-E 端规格及空箱弧度按接口推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "Type-E 内接线与 Key-A 插头",
+        "level": "inferred",
+        "center": [
+          193.29113,
+          43.33492,
+          34.42336
+        ],
+        "size": [
+          45.96426,
+          66.33017,
+          23.3541
+        ]
+      }
+    ],
+    "skill": {
+      "category": "chassis",
+      "scopeNote": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+      "hide": [
+        "alloy-mb",
+        "inox-mb",
+        "alloy-vga",
+        "inox-vga",
+        "ac-line",
+        "ac-plug",
+        "key-lead",
+        "typee"
+      ],
+      "defaultHidden": [
+        "inox-mb",
+        "inox-vga",
+        "drive-cage"
+      ],
+      "port": [
+        -1,
+        -0.155,
+        -0.348
+      ],
+      "focus": [
+        "riser-seat",
+        "riser-end",
+        "riser-lock"
+      ],
+      "emitting": true,
+      "lighting": {
+        "zones": [
+          {
+            "id": "device"
+          }
+        ],
+        "basis": "window",
+        "notes": "按模型发光区域模拟。分区数量和顺序不代表已经测得的灯珠或硬件地址。",
+        "sources": []
+      },
+      "explodeSpace": "world"
+    },
+    "inserts": {
+      "label": "磁吸侧板",
+      "default": "alloy",
+      "options": [
+        {
+          "id": "alloy",
+          "label": "铝合金圆孔板",
+          "ids": [
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        },
+        {
+          "id": "inox",
+          "label": "不锈钢细网",
+          "ids": [
+            "inox-mb",
+            "inox-vga"
+          ]
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "id": "cooj-mq5",
+    "sku": "Sparrow-MQ5",
+    "category": "chassis",
+    "rev": "1.0.0",
+    "hash": "v-015522e14f5645",
+    "areas": [
+      {
+        "id": "nose",
+        "part": "nose",
+        "label": "一体铝壳 · 前壁和四角",
+        "name": "一体铝壳 · 前壁和四角",
+        "subtitle": "一体铝壳 · 前壁和四角",
+        "title": "一体铝壳 · 前壁和四角",
+        "description": "8 mm 铝坯加工，一体外壳按检视区域分组，四角无拼接部件。短轴由 117 mm 正面标定，外圆弧与顶底铝面相切。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "enclosure"
+      },
+      {
+        "id": "roof",
+        "part": "roof",
+        "label": "一体铝壳 · 顶部 684 个通孔",
+        "name": "一体铝壳 · 顶部 684 个通孔",
+        "subtitle": "一体铝壳 · 顶部 684 个通孔",
+        "title": "一体铝壳 · 顶部 684 个通孔",
+        "description": "顶面 38 列、18 行直列圆孔，按官方透视图计数。通风区域背铣减薄。孔列也是选装顶扇的安装基准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "enclosure"
+      },
+      {
+        "id": "sole",
+        "part": "sole",
+        "label": "一体铝壳 · 非对称底部沉槽",
+        "name": "一体铝壳 · 非对称底部沉槽",
+        "subtitle": "一体铝壳 · 非对称底部沉槽",
+        "title": "一体铝壳 · 非对称底部沉槽",
+        "description": "底面槽在交流弯头处内收。槽上方有一层长圆孔薄壁，脚垫与沉头固定孔在沉槽以外。槽数及内铣深度为照片推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "enclosure"
+      },
+      {
+        "id": "foot",
+        "part": "foot",
+        "label": "四角条形防滑垫",
+        "name": "四角条形防滑垫",
+        "subtitle": "四角条形防滑垫",
+        "title": "四角条形防滑垫",
+        "description": "四条窄黑胶垫靠近铝壳外缘，不压住底孔。离地约 1.5 mm，按侧面图推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "foot"
+      },
+      {
+        "id": "sole-fix",
+        "part": "sole-fix",
+        "label": "底托沉头锁钉",
+        "name": "底托沉头锁钉",
+        "subtitle": "底托沉头锁钉",
+        "title": "底托沉头锁钉",
+        "description": "由供电端附近两颗底钉固定底部支架。螺纹和夹持深度估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "rim-mb",
+        "part": "rim-mb",
+        "label": "主板侧 · 磁吸内框",
+        "name": "主板侧 · 磁吸内框",
+        "subtitle": "主板侧 · 磁吸内框",
+        "title": "主板侧 · 磁吸内框",
+        "description": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。机头上缘为 Type-C 模组留口。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "magnet-mb",
+        "part": "magnet-mb",
+        "label": "主板侧 · 四角吸附柱",
+        "name": "主板侧 · 四角吸附柱",
+        "subtitle": "主板侧 · 四角吸附柱",
+        "title": "主板侧 · 四角吸附柱",
+        "description": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "rim-fix-mb",
+        "part": "rim-fix-mb",
+        "label": "主板侧 · 框架沉头钉",
+        "name": "主板侧 · 框架沉头钉",
+        "subtitle": "主板侧 · 框架沉头钉",
+        "title": "主板侧 · 框架沉头钉",
+        "description": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "alloy-mb",
+        "part": "alloy-mb",
+        "label": "主板侧 · 铝合金孔板",
+        "name": "主板侧 · 铝合金孔板",
+        "subtitle": "主板侧 · 铝合金孔板",
+        "title": "主板侧 · 铝合金孔板",
+        "description": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。上缘单独开有 Type-C 插入口。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "inox-mb",
+        "part": "inox-mb",
+        "label": "主板侧 · 不锈钢细网",
+        "name": "主板侧 · 不锈钢细网",
+        "subtitle": "主板侧 · 不锈钢细网",
+        "title": "主板侧 · 不锈钢细网",
+        "description": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "rim-vga",
+        "part": "rim-vga",
+        "label": "显卡侧 · 磁吸内框",
+        "name": "显卡侧 · 磁吸内框",
+        "subtitle": "显卡侧 · 磁吸内框",
+        "title": "显卡侧 · 磁吸内框",
+        "description": "内框卡入壳体侧阶。上、下横条的磁柱与端面吻合，侧板可先掀起再脱开。未复制另一面的前置接口。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "magnet-vga",
+        "part": "magnet-vga",
+        "label": "显卡侧 · 四角吸附柱",
+        "name": "显卡侧 · 四角吸附柱",
+        "subtitle": "显卡侧 · 四角吸附柱",
+        "title": "显卡侧 · 四角吸附柱",
+        "description": "四枚亮面圆磁柱藏在内框座，背面有止脱肩。柱径与铁片深度为外观推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "rim-fix-vga",
+        "part": "rim-fix-vga",
+        "label": "显卡侧 · 框架沉头钉",
+        "name": "显卡侧 · 框架沉头钉",
+        "subtitle": "显卡侧 · 框架沉头钉",
+        "title": "显卡侧 · 框架沉头钉",
+        "description": "十字槽沉头低于侧板接合面。固定点对照开侧板图，隐藏凸台位置推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "alloy-vga",
+        "part": "alloy-vga",
+        "label": "显卡侧 · 铝合金孔板",
+        "name": "显卡侧 · 铝合金孔板",
+        "subtitle": "显卡侧 · 铝合金孔板",
+        "title": "显卡侧 · 铝合金孔板",
+        "description": "默认铝侧板，69 行交错圆孔，每行 39 或 40 孔。两侧分别开合。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "inox-vga",
+        "part": "inox-vga",
+        "label": "显卡侧 · 不锈钢细网",
+        "name": "显卡侧 · 不锈钢细网",
+        "subtitle": "显卡侧 · 不锈钢细网",
+        "title": "显卡侧 · 不锈钢细网",
+        "description": "可选钢网。按同一页面左右对照图推定孔径、交错节距与背框，内侧贴合厚度按磁吸座估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "rear-wall",
+        "part": "rear-wall",
+        "label": "机尾铣窗与阶梯槽",
+        "name": "机尾铣窗与阶梯槽",
+        "subtitle": "机尾铣窗与阶梯槽",
+        "title": "机尾铣窗与阶梯槽",
+        "description": "背面保留主板 I/O 大口袋、下置 C14 沉窗和显卡双槽安装区。两侧围墙和前壳为一体加工，分区便于观察。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "enclosure"
+      },
+      {
+        "id": "gpu-seat",
+        "part": "gpu-seat",
+        "label": "双槽挡板承台",
+        "name": "双槽挡板承台",
+        "subtitle": "双槽挡板承台",
+        "title": "双槽挡板承台",
+        "description": "后面两条狭窗之间留有纵筋。舌片在框架内面上行，两颗折耳孔与下压条对位。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "gpu-clamp",
+        "part": "gpu-clamp",
+        "label": "双耳压条与止口",
+        "name": "双耳压条与止口",
+        "subtitle": "双耳压条与止口",
+        "title": "双耳压条与止口",
+        "description": "下缘托住标准槽距的两只折耳。压条外伸及藏钉方式按后斜视推测。装卡前从下缘卸下。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "rear-pin",
+        "part": "rear-pin",
+        "label": "机尾上部定位螺钉",
+        "name": "机尾上部定位螺钉",
+        "subtitle": "机尾上部定位螺钉",
+        "title": "机尾上部定位螺钉",
+        "description": "实物图可见槽头沉孔，按 M3 等径估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "ac-inlet",
+        "part": "ac-inlet",
+        "label": "交流延长线 · C14 入口",
+        "name": "交流延长线 · C14 入口",
+        "subtitle": "交流延长线 · C14 入口",
+        "title": "交流延长线 · C14 入口",
+        "description": "机尾下方卡扣式入口，三片端子位于真实开口内。插入轴平行机身长度。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "tray",
+        "part": "tray",
+        "label": "开放式 Mini-ITX 中架",
+        "name": "开放式 Mini-ITX 中架",
+        "subtitle": "开放式 Mini-ITX 中架",
+        "title": "开放式 Mini-ITX 中架",
+        "description": "中架只在板边承重。中部避开背板、折返线及背面存储。形状、翻边和固定耳按拆开实装推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "post-1",
+        "part": "post-1",
+        "label": "Mini-ITX 支柱 1",
+        "name": "Mini-ITX 支柱 1",
+        "subtitle": "Mini-ITX 支柱 1",
+        "title": "Mini-ITX 支柱 1",
+        "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "post-2",
+        "part": "post-2",
+        "label": "Mini-ITX 支柱 2",
+        "name": "Mini-ITX 支柱 2",
+        "subtitle": "Mini-ITX 支柱 2",
+        "title": "Mini-ITX 支柱 2",
+        "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "post-3",
+        "part": "post-3",
+        "label": "Mini-ITX 支柱 3",
+        "name": "Mini-ITX 支柱 3",
+        "subtitle": "Mini-ITX 支柱 3",
+        "title": "Mini-ITX 支柱 3",
+        "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "post-4",
+        "part": "post-4",
+        "label": "Mini-ITX 支柱 4",
+        "name": "Mini-ITX 支柱 4",
+        "subtitle": "Mini-ITX 支柱 4",
+        "title": "Mini-ITX 支柱 4",
+        "description": "六角柱承托面在 PCB 背侧，按 6 mm 估计。四孔与板边分别定位，不以散热罩为原点。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "riser-bar",
+        "part": "riser-bar",
+        "label": "转接座横梁与端座",
+        "name": "转接座横梁与端座",
+        "subtitle": "转接座横梁与端座",
+        "title": "转接座横梁与端座",
+        "description": "将反向转接卡两端固定在中架，主带在梁后折返。支耳间距为同类连接板参考。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "psu-seat",
+        "part": "psu-seat",
+        "label": "Flex ATX 下承架",
+        "name": "Flex ATX 下承架",
+        "subtitle": "Flex ATX 下承架",
+        "title": "Flex ATX 下承架",
+        "description": "交流面朝底，风扇区和 C14 插口独立开口。支承压边与四个安装位置参照 Flex 结构估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "psu-shield",
+        "part": "psu-shield",
+        "label": "前仓折弯隔热罩",
+        "name": "前仓折弯隔热罩",
+        "subtitle": "前仓折弯隔热罩",
+        "title": "前仓折弯隔热罩",
+        "description": "上翻的三面薄罩隔开显卡排风与竖置电源。按原厂分解图重建，罩厚 0.8 mm 为估计。移除后仍须复核电源外壁和卡尾。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "drive-cage",
+        "part": "drive-cage",
+        "label": "双层 2.5 英寸盘架",
+        "name": "双层 2.5 英寸盘架",
+        "subtitle": "双层 2.5 英寸盘架",
+        "title": "双层 2.5 英寸盘架",
+        "description": "机头主板侧可选叠放两块 9 mm 或一块 15 mm 盘。盘架位于前仓靠外一侧，孔位和厚度按外形推定，连接线要避开顶部开关。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "riser-seat",
+        "part": "riser-seat",
+        "label": "显卡端反向 PCIe 4.0 ×16",
+        "name": "显卡端反向 PCIe 4.0 ×16",
+        "subtitle": "显卡端反向 PCIe 4.0 ×16",
+        "title": "显卡端反向 PCIe 4.0 ×16",
+        "description": "164 触点母座朝下，金手指朝顶面。短段在机尾侧，接收双槽显卡。可选 5.0 线未作为本体安装。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-end",
+        "part": "riser-end",
+        "label": "转接板、定位孔和焊尾",
+        "name": "转接板、定位孔和焊尾",
+        "subtitle": "转接板、定位孔和焊尾",
+        "title": "转接板、定位孔和焊尾",
+        "description": "端孔锁入中架。接线面与包胶厚度由长座及外形推算，内部网络不作电气依据。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pcb"
+      },
+      {
+        "id": "riser-host",
+        "part": "riser-host",
+        "label": "主板端 PCIe 4.0 ×16 金手指",
+        "name": "主板端 PCIe 4.0 ×16 金手指",
+        "subtitle": "主板端 PCIe 4.0 ×16 金手指",
+        "title": "主板端 PCIe 4.0 ×16 金手指",
+        "description": "1.57 mm 卡边，双面 82+82 触点。与主板 PEG 前缘对准，朝向板面。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-base",
+        "part": "riser-base",
+        "label": "主板端引出板",
+        "name": "主板端引出板",
+        "subtitle": "主板端引出板",
+        "title": "主板端引出板",
+        "description": "主板下沿横板、金属化穿孔和双面焊点。侧边让出触点键口，压条后引出分束扁线。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "riser-lock",
+        "part": "riser-lock",
+        "label": "转接座卡舌和转轴",
+        "name": "转接座卡舌和转轴",
+        "subtitle": "转接座卡舌和转轴",
+        "title": "转接座卡舌和转轴",
+        "description": "长槽端部有弹性压舌，按同族反向排线的卡扣外形估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "fastener"
+      },
+      {
+        "id": "riser-flex",
+        "part": "riser-flex",
+        "label": "195 mm 双反向延长线",
+        "name": "195 mm 双反向延长线",
+        "subtitle": "195 mm 双反向延长线",
+        "title": "195 mm 双反向延长线",
+        "description": "由主板下边回折至显卡顶部。六组扁带的外皮、分组及回弯按装机参考估计，195 mm 为厂称长度，未取得具体线长测量起点。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "ac-boot",
+        "part": "ac-boot",
+        "label": "入口绝缘尾罩与应力保护",
+        "name": "入口绝缘尾罩与应力保护",
+        "subtitle": "入口绝缘尾罩与应力保护",
+        "title": "入口绝缘尾罩与应力保护",
+        "description": "三片焊尾至线根有独立保护套。入口内的端子焊接与外皮尺寸按线根推断。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "ac-line",
+        "part": "ac-line",
+        "label": "底部交流延长线",
+        "name": "底部交流延长线",
+        "subtitle": "底部交流延长线",
+        "title": "底部交流延长线",
+        "description": "由机尾沿底部转至机首。此为空箱陈列，装电源后按两端接口和开口重新求解。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "ac-plug",
+        "part": "ac-plug",
+        "label": "C13 直角母插",
+        "name": "C13 直角母插",
+        "subtitle": "C13 直角母插",
+        "title": "C13 直角母插",
+        "description": "线尾向机尾，插头向上，地极在显卡面。弯头空间随电源 C14 方向变化，空箱以候选电源作停放参考。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "socket"
+      },
+      {
+        "id": "key",
+        "part": "key",
+        "label": "前置开机键和环形透光件",
+        "name": "前置开机键和环形透光件",
+        "subtitle": "前置开机键和环形透光件",
+        "title": "前置开机键和环形透光件",
+        "description": "圆角长键位于前脸左上。白色窄透光圈包围同色铝钮，垂直机头插入。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "button"
+      },
+      {
+        "id": "key-pcb",
+        "part": "key-pcb",
+        "label": "按键小板、灯与微动开关",
+        "name": "按键小板、灯与微动开关",
+        "subtitle": "按键小板、灯与微动开关",
+        "title": "按键小板、灯与微动开关",
+        "description": "微动开关和导光珠用前壁沉腔容纳。位置按前键轮廓估算，未确认电路。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "key-lead",
+        "part": "key-lead",
+        "label": "开关双芯与两针线端",
+        "name": "开关双芯与两针线端",
+        "subtitle": "开关双芯与两针线端",
+        "title": "开关双芯与两针线端",
+        "description": "沿机头铝壁及电源侧缘收线，空箱挂放位置为示意。装入主板后按 F_PANEL 引脚求解。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "typec",
+        "part": "typec",
+        "label": "主板侧 USB-C · 10 Gbps",
+        "name": "主板侧 USB-C · 10 Gbps",
+        "subtitle": "主板侧 USB-C · 10 Gbps",
+        "title": "主板侧 USB-C · 10 Gbps",
+        "description": "插座沿 +Z 露出，舌板双面各 12 个触点。插入轴穿过侧网和磁框，拆网后端口保留。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "typee",
+        "part": "typee",
+        "label": "Type-E 内接线与 Key-A 插头",
+        "name": "Type-E 内接线与 Key-A 插头",
+        "subtitle": "Type-E 内接线与 Key-A 插头",
+        "title": "Type-E 内接线与 Key-A 插头",
+        "description": "由侧口背面引出，避开风扇转子和锁孔。Type-E 端规格及空箱弧度按接口推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      }
+    ],
+    "scope": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+    "width": 239.33,
+    "height": 214.5,
+    "depth": 117,
+    "missing": [],
+    "dies": [],
+    "inserts": {
+      "label": "磁吸侧板",
+      "default": "alloy",
+      "options": [
+        {
+          "id": "alloy",
+          "label": "铝合金圆孔板",
+          "ids": [
+            "alloy-mb",
+            "alloy-vga"
+          ]
+        },
+        {
+          "id": "inox",
+          "label": "不锈钢细网",
+          "ids": [
+            "inox-mb",
+            "inox-vga"
+          ]
+        }
+      ]
+    }
+  },
+  "chassis": {
+    "frontIO": [
+      {
+        "at": [
+          111.134,
+          64.75,
+          42.51
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "hide": [
+          "key-lead"
+        ],
+        "radius": 1.33,
+        "type": "panel",
+        "pins": 2
+      },
+      {
+        "at": [
+          94.144,
+          94.75,
+          46.1
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "hide": [
+          "typee"
+        ],
+        "radius": 2.259,
+        "type": "typeE"
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "ac-sill",
+          "owner": "sole",
+          "label": "交流口与机首弯头之间",
+          "role": "channel",
+          "at": [
+            -10.856,
+            -87.25,
+            -31
+          ],
+          "size": [
+            130,
+            16,
+            23
+          ]
+        },
+        {
+          "id": "gpu-sill",
+          "owner": "sole",
+          "label": "显卡下沿的插头空间",
+          "role": "channel",
+          "at": [
+            -7.856,
+            -67.25,
+            -30
+          ],
+          "size": [
+            143,
+            24,
+            35
+          ]
+        },
+        {
+          "id": "upper-loom",
+          "owner": "roof",
+          "label": "主板上缘与顶扇外缘",
+          "role": "channel",
+          "at": [
+            -19.856,
+            87.75,
+            43
+          ],
+          "size": [
+            153,
+            10,
+            17
+          ]
+        },
+        {
+          "id": "pin-loop",
+          "owner": "psu-seat",
+          "label": "模组口向主板面回弯区",
+          "role": "slack",
+          "at": [
+            70.144,
+            74.75,
+            30
+          ],
+          "size": [
+            37,
+            20,
+            41
+          ]
+        },
+        {
+          "id": "atx-side",
+          "owner": "psu-shield",
+          "label": "主板边缘到电源罩之间",
+          "role": "channel",
+          "at": [
+            66.144,
+            25.75,
+            24
+          ],
+          "size": [
+            6,
+            85,
+            36
+          ]
+        },
+        {
+          "id": "ac-nose",
+          "owner": "ac-inlet",
+          "label": "后窗线尾过渡",
+          "role": "slack",
+          "at": [
+            -74.856,
+            -81.25,
+            -31
+          ],
+          "size": [
+            20,
+            22,
+            20
+          ]
+        },
+        {
+          "id": "gpu-bridge",
+          "owner": "psu-shield",
+          "label": "显卡侧隔热罩外缘",
+          "role": "channel",
+          "at": [
+            73.144,
+            -3.25,
+            -48
+          ],
+          "size": [
+            19,
+            134,
+            9
+          ]
+        },
+        {
+          "id": "return",
+          "owner": "roof",
+          "label": "电源端的上方空隙",
+          "role": "slack",
+          "at": [
+            77.144,
+            89.75,
+            -10
+          ],
+          "size": [
+            29,
+            13,
+            42
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "roof-gap",
+          "owner": "tray",
+          "label": "前端折耳与后柱之间的顶部开放边",
+          "role": "window",
+          "at": [
+            -5.856,
+            90.75,
+            -8.804
+          ],
+          "size": [
+            116,
+            10,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -5.856,
+              90.75,
+              -8.804
+            ],
+            "size": [
+              116,
+              10,
+              1.2
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "flank",
+          "owner": "psu-shield",
+          "label": "机头右侧主板边缘开放缝",
+          "role": "window",
+          "at": [
+            66.444,
+            8.75,
+            8
+          ],
+          "size": [
+            5.7,
+            106,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              66.444,
+              8.75,
+              8
+            ],
+            "size": [
+              5.7,
+              106,
+              4
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "foot-gap",
+          "owner": "tray",
+          "label": "板底折返线前端的开放边",
+          "role": "window",
+          "at": [
+            46.344,
+            -93.7,
+            -8.804
+          ],
+          "size": [
+            21.3,
+            6.14,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              46.344,
+              -93.7,
+              -8.804
+            ],
+            "size": [
+              21.3,
+              6.14,
+              1.2
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "plate-cut",
+          "owner": "tray",
+          "label": "中架背板大窗",
+          "role": "window",
+          "at": [
+            -18.856,
+            0.75,
+            -8.804
+          ],
+          "size": [
+            118,
+            117,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -18.856,
+              0.75,
+              -8.804
+            ],
+            "size": [
+              118,
+              117,
+              1.2
+            ]
+          }
+        },
+        {
+          "id": "shield-lip",
+          "owner": "psu-shield",
+          "label": "电源折边与显卡侧网间隙",
+          "role": "window",
+          "at": [
+            85.144,
+            65.75,
+            -47.9
+          ],
+          "size": [
+            21,
+            22,
+            9.3
+          ],
+          "axis": 1,
+          "gate": {
+            "at": [
+              85.144,
+              65.75,
+              -47.9
+            ],
+            "size": [
+              21,
+              3,
+              9.3
+            ]
+          },
+          "open": true
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ac-bottom",
+          "label": "沿卡下侧接交流弯头",
+          "family": "ac",
+          "via": [
+            "ac-nose",
+            "ac-sill"
+          ],
+          "steps": [
+            "先放机尾延长线，从显卡下沿穿向机首，给尾套留直段。",
+            "按早期实装方向先将弯头插入电源，再把电源放在底托上。复核地极朝向，避开风扇和显卡线。"
+          ],
+          "evidence": [
+            "a-ac",
+            "a-sill"
+          ]
+        },
+        {
+          "id": "atx-right",
+          "label": "机首折回主板右缘",
+          "family": "atx",
+          "via": [
+            "pin-loop",
+            "atx-side"
+          ],
+          "steps": [
+            "先接主板端，沿内存侧绕回电源上方，靠模组接口收住余线。",
+            "同系列只看见短回弯。板边太窄时改从散热器外缘绕行，复核内存和侧板。"
+          ],
+          "evidence": [
+            "a-bend",
+            "b-front",
+            "b-end"
+          ]
+        },
+        {
+          "id": "upper-eps",
+          "label": "沿主板上方回到 CPU 辅助供电",
+          "family": "eps",
+          "via": [
+            "pin-loop",
+            "upper-loom"
+          ],
+          "steps": [
+            "顶扇未装时，先接入板端 EPS，顺上缘回引至电源。",
+            "原片仅看到共用主干，具体支线推定。扇框挡住时先调整出线侧，避免越过风扇。"
+          ],
+          "evidence": [
+            "a-ready",
+            "b-front"
+          ]
+        },
+        {
+          "id": "gpu-bottom",
+          "label": "绕隔热罩开放边至卡下方",
+          "family": "gpu",
+          "via": [
+            "gpu-bridge",
+            "gpu-sill"
+          ],
+          "steps": [
+            "插卡前先把电源端导线引到显卡面，绕过隔热罩外缘。",
+            "从卡底预留上插距离，接头直出段不能在底部被压扁。该早期实装只证明短卡的局部走法。"
+          ],
+          "evidence": [
+            "b-card",
+            "b-in"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "a-ac",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "显卡侧，未落位电源的下端接好弯头，线尾朝机尾。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 171,
+          "end": 172
+        },
+        {
+          "id": "a-sill",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "电源落座后交流线在显卡下方从机首沿底面转向机尾，未见线芯内部。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "id": "a-bend",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板面在内存边收线，上方短弧和电源上端局部可见。没有依据确定所有插座。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 231,
+          "end": 232
+        },
+        {
+          "id": "b-front",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板侧，内存上方和机首有一组回折线，未展示电源端针位。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 227,
+          "end": 228
+        },
+        {
+          "id": "b-end",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板面正视，内存右上由电源上沿向下回弯，较细的一根沿侧边斜下。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 253,
+          "end": 254
+        },
+        {
+          "id": "a-ready",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板侧近景，电源上方一组线束向内存旁绕回，细支路靠近顶框。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 246,
+          "end": 247
+        },
+        {
+          "id": "b-card",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "白色独显未压到底，手握下沿供电接头，蓝色转接线可见。电源段在罩内。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 188,
+          "end": 189
+        },
+        {
+          "id": "b-in",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "显卡就位后接头朝下，卡下可见短段和蓝色排线。此处是 3060，不能证明 5070 能装。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 201,
+          "end": 202
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "psu-shield",
+        "label": "显卡侧隔热壁",
+        "min": [
+          69.644,
+          -80.75,
+          -42
+        ],
+        "max": [
+          70.444,
+          63.25,
+          40.9
+        ]
+      },
+      {
+        "owner": "psu-shield",
+        "label": "显卡侧折边",
+        "min": [
+          70.444,
+          -80.75,
+          -42
+        ],
+        "max": [
+          110.144,
+          63.25,
+          -41.2
+        ]
+      },
+      {
+        "owner": "psu-shield",
+        "label": "主板侧折边",
+        "min": [
+          70.444,
+          -80.75,
+          40.94
+        ],
+        "max": [
+          110.144,
+          63.25,
+          41.74
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "机头内壁",
+        "min": [
+          111.644,
+          -94.25,
+          -58.5
+        ],
+        "max": [
+          119.644,
+          95.75,
+          58.5
+        ]
+      },
+      {
+        "owner": "roof",
+        "label": "顶面",
+        "min": [
+          -103.856,
+          104.75,
+          -58.5
+        ],
+        "max": [
+          108.144,
+          107.25,
+          58.5
+        ]
+      },
+      {
+        "owner": "sole",
+        "label": "机底支承面",
+        "min": [
+          -103.856,
+          -105.75,
+          -58.5
+        ],
+        "max": [
+          108.144,
+          -97.75,
+          58.5
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架风扇侧",
+        "min": [
+          69.944,
+          -82.18,
+          -10.12
+        ],
+        "max": [
+          111.614,
+          -80.75,
+          41
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架交流口边缘",
+        "min": [
+          69.964,
+          -82.18,
+          -41
+        ],
+        "max": [
+          77.694,
+          -80.75,
+          -10.12
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架前壁连边",
+        "min": [
+          109.794,
+          -82.18,
+          -41
+        ],
+        "max": [
+          111.614,
+          -80.75,
+          -10.12
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架机尾竖边",
+        "min": [
+          -107.256,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          -91.056,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架机头竖边",
+        "min": [
+          51.144,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          66.064,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架上缘",
+        "min": [
+          -91.056,
+          68.55,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架下缘",
+        "min": [
+          -91.056,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          -84.95,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架下横梁",
+        "min": [
+          -91.056,
+          -75.55,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          -73.05,
+          -8.204
+        ]
+      },
+      {
+        "owner": "riser-seat",
+        "label": "显卡侧插槽",
+        "min": [
+          -66.856,
+          58.75,
+          -22.5
+        ],
+        "max": [
+          22.394,
+          70.25,
+          -13.97
+        ]
+      },
+      {
+        "owner": "riser-base",
+        "label": "板侧引出板和保护胶",
+        "min": [
+          -69.556,
+          -82.35,
+          10.97
+        ],
+        "max": [
+          32.894,
+          -76.88,
+          21.39
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 1",
+        "min": [
+          -63.456,
+          -85.97,
+          15.58
+        ],
+        "max": [
+          23.144,
+          -81.83,
+          16.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 2",
+        "min": [
+          -63.456,
+          -88.97,
+          13.58
+        ],
+        "max": [
+          23.144,
+          -85.13,
+          16.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 3",
+        "min": [
+          -63.456,
+          -91.07,
+          9.58
+        ],
+        "max": [
+          23.144,
+          -88.13,
+          14.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 4",
+        "min": [
+          -63.456,
+          -92.27,
+          4.58
+        ],
+        "max": [
+          23.144,
+          -90.23,
+          10.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 5",
+        "min": [
+          -63.456,
+          -92.27,
+          -4.52
+        ],
+        "max": [
+          23.144,
+          -91.43,
+          5.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 6",
+        "min": [
+          -63.456,
+          -92.27,
+          -9.37
+        ],
+        "max": [
+          23.144,
+          -90.23,
+          -3.68
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 7",
+        "min": [
+          -63.456,
+          -91.07,
+          -11.72
+        ],
+        "max": [
+          23.144,
+          -86.83,
+          -8.53
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 8",
+        "min": [
+          -63.456,
+          -87.67,
+          -12.07
+        ],
+        "max": [
+          23.144,
+          -80.83,
+          -10.88
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 9",
+        "min": [
+          -63.456,
+          -81.67,
+          -12.12
+        ],
+        "max": [
+          23.144,
+          -65.83,
+          -11.23
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 10",
+        "min": [
+          -63.456,
+          -66.67,
+          -12.28
+        ],
+        "max": [
+          23.144,
+          -41.83,
+          -11.28
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 11",
+        "min": [
+          -63.456,
+          -42.67,
+          -12.39
+        ],
+        "max": [
+          23.144,
+          -13.83,
+          -11.44
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 12",
+        "min": [
+          -63.456,
+          -14.67,
+          -12.39
+        ],
+        "max": [
+          23.144,
+          14.17,
+          -11.41
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 13",
+        "min": [
+          -63.456,
+          13.33,
+          -12.25
+        ],
+        "max": [
+          23.144,
+          40.17,
+          -11.27
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 14",
+        "min": [
+          -63.456,
+          39.33,
+          -12.11
+        ],
+        "max": [
+          23.144,
+          60.17,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 15",
+        "min": [
+          -63.456,
+          59.33,
+          -12.02
+        ],
+        "max": [
+          23.144,
+          67.17,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 16",
+        "min": [
+          -63.456,
+          66.33,
+          -12.72
+        ],
+        "max": [
+          23.144,
+          71.99,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 17",
+        "min": [
+          -63.456,
+          71.15,
+          -15.54
+        ],
+        "max": [
+          23.144,
+          72.67,
+          -11.88
+        ]
+      },
+      {
+        "owner": "alloy-vga",
+        "label": "通风网内表面",
+        "min": [
+          -107.266,
+          -97.67,
+          -58.5
+        ],
+        "max": [
+          111.554,
+          99.17,
+          -56.5
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -97.65,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          -86.85,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          88.35,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          99.15,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -86.85,
+          -56.37
+        ],
+        "max": [
+          -96.406,
+          88.35,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          100.694,
+          -86.85,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          88.35,
+          -54.31
+        ]
+      },
+      {
+        "owner": "alloy-mb",
+        "label": "通风网内表面",
+        "min": [
+          -107.266,
+          -97.67,
+          56.5
+        ],
+        "max": [
+          111.554,
+          99.17,
+          58.5
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -97.65,
+          54.31
+        ],
+        "max": [
+          111.544,
+          -86.85,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          88.35,
+          54.31
+        ],
+        "max": [
+          111.544,
+          99.15,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -86.85,
+          54.31
+        ],
+        "max": [
+          -96.406,
+          88.35,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          100.694,
+          -86.85,
+          54.31
+        ],
+        "max": [
+          111.544,
+          88.35,
+          56.37
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "卸下两面侧网",
+        "steps": [
+          "从边角掀起侧板，保留磁吸框。先检查主板、散热器与上扇的余量。",
+          "将双反排线接到主板，在下缘留好回弯再固定主板和卡端。"
+        ],
+        "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "ref": "磁吸侧板和硬件预览"
+      },
+      {
+        "label": "固定电源与卡端",
+        "steps": [
+          "将交流线沿底部接至电源，端口朝下，检查风扇前方的开口。再接主板供电、开机线和 USB-C。",
+          "先将显卡供电穿到卡下沿。将卡向上推入转接座，确认后挡板折耳受力，再锁压条。",
+          "确认插头、扇叶、隔热罩和侧网之间没有夹线。换钢网前要先拿下铝板。"
+        ],
+        "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "ref": "隔热罩和风扇位置图"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "Sparrow-MQ5 · USB-C · 铝网",
+    "sideInnerZ": {
+      "positive": 56.5,
+      "negative": -56.5
+    },
+    "size": [
+      235,
+      213,
+      117
+    ],
+    "center": [
+      2.144,
+      0.75,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 48,
+    "maxGpu": 178,
+    "gpuH": 125,
+    "gpuD": 43,
+    "gpuSupport": [],
+    "psuLengthBasis": "reference",
+    "maxPsu": 165,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [
+      80,
+      92
+    ],
+    "fanPos": "顶面 9015 一把或 8010 两把。按 82.5 mm 和 71.5 mm 孔距登记，厚度包含防振垫。",
+    "desc": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+    "manual": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+    "mounts": {
+      "board": {
+        "at": [
+          -105.356,
+          82.65,
+          -0.15
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "holes": [
+          [
+            -72.336,
+            76.3,
+            -2.204
+          ],
+          [
+            59.744,
+            76.3,
+            -2.204
+          ],
+          [
+            -95.196,
+            -81.18,
+            -2.204
+          ],
+          [
+            59.744,
+            -81.18,
+            -2.204
+          ]
+        ],
+        "io": {
+          "min": [
+            -115.356,
+            -77.25,
+            -5.2
+          ],
+          "max": [
+            -107.356,
+            88.55,
+            45.1
+          ]
+        },
+        "owner": "tray",
+        "trayZ": -8.204
+      },
+      "gpu": {
+        "at": [
+          -108.356,
+          65.95,
+          -14.25
+        ],
+        "slots": 2,
+        "owner": "gpu-seat",
+        "riser": {
+          "owner": "riser-seat",
+          "at": [
+            -22.221,
+            65.95,
+            -18.2
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 4,
+          "lanes": 16,
+          "host": {
+            "owner": "riser-host",
+            "at": [
+              -18.256,
+              -79.61,
+              3.971
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "standard",
+              "label": "上置反向卡座 · 双槽",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 178,
+              "gpuD": 43,
+              "firstSlot": 0,
+              "show": []
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          91.144,
+          -80.75,
+          0
+        ],
+        "into": [
+          0,
+          1,
+          0
+        ],
+        "owner": "psu-seat",
+        "gpuBay": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "wall": 111.644,
+          "divider": "psu-shield",
+          "tolerance": 2
+        },
+        "across": [
+          0,
+          0,
+          -1
+        ],
+        "fasteners": {
+          "length": 5,
+          "sheet": 1.43,
+          "diameter": 3,
+          "points": [
+            [
+              -36.4,
+              -15.7
+            ],
+            [
+              -25.5,
+              -16.5
+            ],
+            [
+              35,
+              -15.7
+            ],
+            [
+              35,
+              16.4
+            ]
+          ]
+        },
+        "positions": [
+          {
+            "id": "upright",
+            "label": "机首竖装",
+            "note": "朝底交流面。165 mm 为参考深度，模组端仍须核线束和顶扇。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              120,
+              165
+            ],
+            "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case"
+          }
+        ],
+        "ac": {
+          "at": [
+            -79.856,
+            -77.25,
+            -32
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "radius": 2.645,
+          "plug": "ac-plug",
+          "plugAt": [
+            93.744,
+            -83.75,
+            -26.1
+          ],
+          "plugAxis": [
+            0,
+            1,
+            0
+          ],
+          "exit": [
+            66.644,
+            -91,
+            -26.1
+          ],
+          "exitAxis": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "fans": [
+        {
+          "at": [
+            -25.356,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "single",
+          "label": "中央薄扇 · 92 mm",
+          "size": 92,
+          "pitch": 82.5,
+          "group": "roof",
+          "maxThickness": 15,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -52.856,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "pair-rear",
+          "label": "机尾薄扇 · 80 mm",
+          "size": 80,
+          "pitch": 71.5,
+          "group": "roof",
+          "maxThickness": 10,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            29.644,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "pair-front",
+          "label": "机首薄扇 · 80 mm",
+          "size": 80,
+          "pitch": 71.5,
+          "group": "roof",
+          "maxThickness": 10,
+          "flow": "exhaust"
+        }
+      ],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "alloy-mb",
+        "inox-mb",
+        "alloy-vga",
+        "inox-vga"
+      ],
+      "frame": [
+        "alloy-mb",
+        "inox-mb",
+        "alloy-vga",
+        "inox-vga",
+        "ac-line",
+        "ac-plug",
+        "key-lead",
+        "typee",
+        "drive-cage",
+        "rim-mb",
+        "magnet-mb",
+        "rim-fix-mb",
+        "rim-vga",
+        "magnet-vga",
+        "rim-fix-vga",
+        "psu-shield",
+        "riser-flex"
+      ],
+      "sideBracket": [
+        "rim-mb",
+        "magnet-mb",
+        "rim-fix-mb",
+        "rim-vga",
+        "magnet-vga",
+        "rim-fix-vga"
+      ],
+      "rearBracket": [
+        "gpu-seat",
+        "gpu-clamp"
+      ],
+      "top": [
+        "roof"
+      ],
+      "front": [
+        "nose",
+        "key",
+        "key-pcb",
+        "key-lead",
+        "typec",
+        "typee"
+      ],
+      "bottom": [
+        "sole",
+        "foot",
+        "sole-fix"
+      ],
+      "power": [
+        "ac-inlet",
+        "psu-seat",
+        "psu-shield",
+        "ac-boot",
+        "ac-line",
+        "ac-plug"
+      ],
+      "back": [
+        "rear-wall",
+        "rear-pin",
+        "ac-inlet"
+      ],
+      "looseCable": [
+        "ac-line",
+        "ac-plug",
+        "key-lead",
+        "typee"
+      ],
+      "accessories": [
+        "drive-cage"
+      ]
+    },
+    "notes": [
+      "仅指有前置 Type-C 的 5.6 L 修订。机身不含脚垫与突出压条。",
+      "显卡按去掉挡片的 178 × 125 × 43 mm 判断，带挡片的 188 × 140 mm 不是卡身限值。",
+      "显卡反向安装，排线和供电插头另占空间。实际卡尾与交流端、隔热板均需核对。",
+      "Flex ATX 标称版型，165 mm 为试装参考。壳内肩、隔热板与紧固位置按图估计，余量小于 2 mm 不能确认实物可装。",
+      "未见原生冷排、40 mm 风扇和独立背仓。盘架为选配结构，须检查内存、线束和显卡。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "alloy",
+      "options": [
+        {
+          "id": "alloy",
+          "label": "铝合金圆孔板",
+          "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ],
+          "example": {
+            "caseProfile": "alloy",
+            "chassis": "cooj-mq5",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "cooler": "deepcool-an400",
+            "gpu": "igame-rtx-5070-mini",
+            "psu": "enhance-enp-8345l",
+            "fan": "id-cooling-no-9215",
+            "fanSlot": "single",
+            "fans": [
+              {
+                "slot": "single",
+                "id": "id-cooling-no-9215",
+                "quarter": 0
+              }
+            ],
+            "riserMount": "standard",
+            "omitCard": true
+          }
+        },
+        {
+          "id": "inox",
+          "label": "不锈钢细网",
+          "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "alloy-mb",
+            "alloy-vga",
+            "drive-cage"
+          ],
+          "example": {
+            "caseProfile": "inox",
+            "chassis": "cooj-mq5",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "cooler": "deepcool-an400",
+            "gpu": "igame-rtx-5070-mini",
+            "psu": "enhance-enp-8345l",
+            "fan": "id-cooling-no-9215",
+            "fanSlot": "single",
+            "fans": [
+              {
+                "slot": "single",
+                "id": "id-cooling-no-9215",
+                "quarter": 0
+              }
+            ],
+            "riserMount": "standard",
+            "omitCard": true
+          },
+          "spec": {
+            "frontIO": [
+              {
+                "at": [
+                  111.134,
+                  64.75,
+                  42.51
+                ],
+                "axis": [
+                  -1,
+                  0,
+                  0
+                ],
+                "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "hide": [
+                  "key-lead"
+                ],
+                "radius": 1.33,
+                "type": "panel",
+                "pins": 2
+              },
+              {
+                "at": [
+                  94.144,
+                  94.75,
+                  46.1
+                ],
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "hide": [
+                  "typee"
+                ],
+                "radius": 2.259,
+                "type": "typeE"
+              }
+            ],
+            "routing": {
+              "version": 1,
+              "separateWires": true,
+              "zones": [
+                {
+                  "id": "ac-sill",
+                  "owner": "sole",
+                  "label": "交流口与机首弯头之间",
+                  "role": "channel",
+                  "at": [
+                    -10.856,
+                    -87.25,
+                    -31
+                  ],
+                  "size": [
+                    130,
+                    16,
+                    23
+                  ]
+                },
+                {
+                  "id": "gpu-sill",
+                  "owner": "sole",
+                  "label": "显卡下沿的插头空间",
+                  "role": "channel",
+                  "at": [
+                    -7.856,
+                    -67.25,
+                    -30
+                  ],
+                  "size": [
+                    143,
+                    24,
+                    35
+                  ]
+                },
+                {
+                  "id": "upper-loom",
+                  "owner": "roof",
+                  "label": "主板上缘与顶扇外缘",
+                  "role": "channel",
+                  "at": [
+                    -19.856,
+                    87.75,
+                    43
+                  ],
+                  "size": [
+                    153,
+                    10,
+                    17
+                  ]
+                },
+                {
+                  "id": "pin-loop",
+                  "owner": "psu-seat",
+                  "label": "模组口向主板面回弯区",
+                  "role": "slack",
+                  "at": [
+                    70.144,
+                    74.75,
+                    30
+                  ],
+                  "size": [
+                    37,
+                    20,
+                    41
+                  ]
+                },
+                {
+                  "id": "atx-side",
+                  "owner": "psu-shield",
+                  "label": "主板边缘到电源罩之间",
+                  "role": "channel",
+                  "at": [
+                    66.144,
+                    25.75,
+                    24
+                  ],
+                  "size": [
+                    6,
+                    85,
+                    36
+                  ]
+                },
+                {
+                  "id": "ac-nose",
+                  "owner": "ac-inlet",
+                  "label": "后窗线尾过渡",
+                  "role": "slack",
+                  "at": [
+                    -74.856,
+                    -81.25,
+                    -31
+                  ],
+                  "size": [
+                    20,
+                    22,
+                    20
+                  ]
+                },
+                {
+                  "id": "gpu-bridge",
+                  "owner": "psu-shield",
+                  "label": "显卡侧隔热罩外缘",
+                  "role": "channel",
+                  "at": [
+                    73.144,
+                    -3.25,
+                    -48
+                  ],
+                  "size": [
+                    19,
+                    134,
+                    9
+                  ]
+                },
+                {
+                  "id": "return",
+                  "owner": "roof",
+                  "label": "电源端的上方空隙",
+                  "role": "slack",
+                  "at": [
+                    77.144,
+                    89.75,
+                    -10
+                  ],
+                  "size": [
+                    29,
+                    13,
+                    42
+                  ]
+                }
+              ],
+              "passages": [
+                {
+                  "id": "roof-gap",
+                  "owner": "tray",
+                  "label": "前端折耳与后柱之间的顶部开放边",
+                  "role": "window",
+                  "at": [
+                    -5.856,
+                    90.75,
+                    -8.804
+                  ],
+                  "size": [
+                    116,
+                    10,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -5.856,
+                      90.75,
+                      -8.804
+                    ],
+                    "size": [
+                      116,
+                      10,
+                      1.2
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "flank",
+                  "owner": "psu-shield",
+                  "label": "机头右侧主板边缘开放缝",
+                  "role": "window",
+                  "at": [
+                    66.444,
+                    8.75,
+                    8
+                  ],
+                  "size": [
+                    5.7,
+                    106,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      66.444,
+                      8.75,
+                      8
+                    ],
+                    "size": [
+                      5.7,
+                      106,
+                      4
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "foot-gap",
+                  "owner": "tray",
+                  "label": "板底折返线前端的开放边",
+                  "role": "window",
+                  "at": [
+                    46.344,
+                    -93.7,
+                    -8.804
+                  ],
+                  "size": [
+                    21.3,
+                    6.14,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      46.344,
+                      -93.7,
+                      -8.804
+                    ],
+                    "size": [
+                      21.3,
+                      6.14,
+                      1.2
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "plate-cut",
+                  "owner": "tray",
+                  "label": "中架背板大窗",
+                  "role": "window",
+                  "at": [
+                    -18.856,
+                    0.75,
+                    -8.804
+                  ],
+                  "size": [
+                    118,
+                    117,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -18.856,
+                      0.75,
+                      -8.804
+                    ],
+                    "size": [
+                      118,
+                      117,
+                      1.2
+                    ]
+                  }
+                },
+                {
+                  "id": "shield-lip",
+                  "owner": "psu-shield",
+                  "label": "电源折边与显卡侧网间隙",
+                  "role": "window",
+                  "at": [
+                    85.144,
+                    65.75,
+                    -47.9
+                  ],
+                  "size": [
+                    21,
+                    22,
+                    9.3
+                  ],
+                  "axis": 1,
+                  "gate": {
+                    "at": [
+                      85.144,
+                      65.75,
+                      -47.9
+                    ],
+                    "size": [
+                      21,
+                      3,
+                      9.3
+                    ]
+                  },
+                  "open": true
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "ac-bottom",
+                  "label": "沿卡下侧接交流弯头",
+                  "family": "ac",
+                  "via": [
+                    "ac-nose",
+                    "ac-sill"
+                  ],
+                  "steps": [
+                    "先放机尾延长线，从显卡下沿穿向机首，给尾套留直段。",
+                    "按早期实装方向先将弯头插入电源，再把电源放在底托上。复核地极朝向，避开风扇和显卡线。"
+                  ],
+                  "evidence": [
+                    "a-ac",
+                    "a-sill"
+                  ]
+                },
+                {
+                  "id": "atx-right",
+                  "label": "机首折回主板右缘",
+                  "family": "atx",
+                  "via": [
+                    "pin-loop",
+                    "atx-side"
+                  ],
+                  "steps": [
+                    "先接主板端，沿内存侧绕回电源上方，靠模组接口收住余线。",
+                    "同系列只看见短回弯。板边太窄时改从散热器外缘绕行，复核内存和侧板。"
+                  ],
+                  "evidence": [
+                    "a-bend",
+                    "b-front",
+                    "b-end"
+                  ]
+                },
+                {
+                  "id": "upper-eps",
+                  "label": "沿主板上方回到 CPU 辅助供电",
+                  "family": "eps",
+                  "via": [
+                    "pin-loop",
+                    "upper-loom"
+                  ],
+                  "steps": [
+                    "顶扇未装时，先接入板端 EPS，顺上缘回引至电源。",
+                    "原片仅看到共用主干，具体支线推定。扇框挡住时先调整出线侧，避免越过风扇。"
+                  ],
+                  "evidence": [
+                    "a-ready",
+                    "b-front"
+                  ]
+                },
+                {
+                  "id": "gpu-bottom",
+                  "label": "绕隔热罩开放边至卡下方",
+                  "family": "gpu",
+                  "via": [
+                    "gpu-bridge",
+                    "gpu-sill"
+                  ],
+                  "steps": [
+                    "插卡前先把电源端导线引到显卡面，绕过隔热罩外缘。",
+                    "从卡底预留上插距离，接头直出段不能在底部被压扁。该早期实装只证明短卡的局部走法。"
+                  ],
+                  "evidence": [
+                    "b-card",
+                    "b-in"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "a-ac",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "显卡侧，未落位电源的下端接好弯头，线尾朝机尾。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 171,
+                  "end": 172
+                },
+                {
+                  "id": "a-sill",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "电源落座后交流线在显卡下方从机首沿底面转向机尾，未见线芯内部。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 186,
+                  "end": 187
+                },
+                {
+                  "id": "a-bend",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板面在内存边收线，上方短弧和电源上端局部可见。没有依据确定所有插座。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 231,
+                  "end": 232
+                },
+                {
+                  "id": "b-front",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板侧，内存上方和机首有一组回折线，未展示电源端针位。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 227,
+                  "end": 228
+                },
+                {
+                  "id": "b-end",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板面正视，内存右上由电源上沿向下回弯，较细的一根沿侧边斜下。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 253,
+                  "end": 254
+                },
+                {
+                  "id": "a-ready",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板侧近景，电源上方一组线束向内存旁绕回，细支路靠近顶框。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 246,
+                  "end": 247
+                },
+                {
+                  "id": "b-card",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "白色独显未压到底，手握下沿供电接头，蓝色转接线可见。电源段在罩内。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 188,
+                  "end": 189
+                },
+                {
+                  "id": "b-in",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "显卡就位后接头朝下，卡下可见短段和蓝色排线。此处是 3060，不能证明 5070 能装。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 201,
+                  "end": 202
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "psu-shield",
+                "label": "显卡侧隔热壁",
+                "min": [
+                  69.644,
+                  -80.75,
+                  -42
+                ],
+                "max": [
+                  70.444,
+                  63.25,
+                  40.9
+                ]
+              },
+              {
+                "owner": "psu-shield",
+                "label": "显卡侧折边",
+                "min": [
+                  70.444,
+                  -80.75,
+                  -42
+                ],
+                "max": [
+                  110.144,
+                  63.25,
+                  -41.2
+                ]
+              },
+              {
+                "owner": "psu-shield",
+                "label": "主板侧折边",
+                "min": [
+                  70.444,
+                  -80.75,
+                  40.94
+                ],
+                "max": [
+                  110.144,
+                  63.25,
+                  41.74
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "机头内壁",
+                "min": [
+                  111.644,
+                  -94.25,
+                  -58.5
+                ],
+                "max": [
+                  119.644,
+                  95.75,
+                  58.5
+                ]
+              },
+              {
+                "owner": "roof",
+                "label": "顶面",
+                "min": [
+                  -103.856,
+                  104.75,
+                  -58.5
+                ],
+                "max": [
+                  108.144,
+                  107.25,
+                  58.5
+                ]
+              },
+              {
+                "owner": "sole",
+                "label": "机底支承面",
+                "min": [
+                  -103.856,
+                  -105.75,
+                  -58.5
+                ],
+                "max": [
+                  108.144,
+                  -97.75,
+                  58.5
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架风扇侧",
+                "min": [
+                  69.944,
+                  -82.18,
+                  -10.12
+                ],
+                "max": [
+                  111.614,
+                  -80.75,
+                  41
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架交流口边缘",
+                "min": [
+                  69.964,
+                  -82.18,
+                  -41
+                ],
+                "max": [
+                  77.694,
+                  -80.75,
+                  -10.12
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架前壁连边",
+                "min": [
+                  109.794,
+                  -82.18,
+                  -41
+                ],
+                "max": [
+                  111.614,
+                  -80.75,
+                  -10.12
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架机尾竖边",
+                "min": [
+                  -107.256,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  -91.056,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架机头竖边",
+                "min": [
+                  51.144,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  66.064,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架上缘",
+                "min": [
+                  -91.056,
+                  68.55,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架下缘",
+                "min": [
+                  -91.056,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  -84.95,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架下横梁",
+                "min": [
+                  -91.056,
+                  -75.55,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  -73.05,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "riser-seat",
+                "label": "显卡侧插槽",
+                "min": [
+                  -66.856,
+                  58.75,
+                  -22.5
+                ],
+                "max": [
+                  22.394,
+                  70.25,
+                  -13.97
+                ]
+              },
+              {
+                "owner": "riser-base",
+                "label": "板侧引出板和保护胶",
+                "min": [
+                  -69.556,
+                  -82.35,
+                  10.97
+                ],
+                "max": [
+                  32.894,
+                  -76.88,
+                  21.39
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 1",
+                "min": [
+                  -63.456,
+                  -85.97,
+                  15.58
+                ],
+                "max": [
+                  23.144,
+                  -81.83,
+                  16.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 2",
+                "min": [
+                  -63.456,
+                  -88.97,
+                  13.58
+                ],
+                "max": [
+                  23.144,
+                  -85.13,
+                  16.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 3",
+                "min": [
+                  -63.456,
+                  -91.07,
+                  9.58
+                ],
+                "max": [
+                  23.144,
+                  -88.13,
+                  14.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 4",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  4.58
+                ],
+                "max": [
+                  23.144,
+                  -90.23,
+                  10.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 5",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  -4.52
+                ],
+                "max": [
+                  23.144,
+                  -91.43,
+                  5.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 6",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  -9.37
+                ],
+                "max": [
+                  23.144,
+                  -90.23,
+                  -3.68
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 7",
+                "min": [
+                  -63.456,
+                  -91.07,
+                  -11.72
+                ],
+                "max": [
+                  23.144,
+                  -86.83,
+                  -8.53
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 8",
+                "min": [
+                  -63.456,
+                  -87.67,
+                  -12.07
+                ],
+                "max": [
+                  23.144,
+                  -80.83,
+                  -10.88
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 9",
+                "min": [
+                  -63.456,
+                  -81.67,
+                  -12.12
+                ],
+                "max": [
+                  23.144,
+                  -65.83,
+                  -11.23
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 10",
+                "min": [
+                  -63.456,
+                  -66.67,
+                  -12.28
+                ],
+                "max": [
+                  23.144,
+                  -41.83,
+                  -11.28
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 11",
+                "min": [
+                  -63.456,
+                  -42.67,
+                  -12.39
+                ],
+                "max": [
+                  23.144,
+                  -13.83,
+                  -11.44
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 12",
+                "min": [
+                  -63.456,
+                  -14.67,
+                  -12.39
+                ],
+                "max": [
+                  23.144,
+                  14.17,
+                  -11.41
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 13",
+                "min": [
+                  -63.456,
+                  13.33,
+                  -12.25
+                ],
+                "max": [
+                  23.144,
+                  40.17,
+                  -11.27
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 14",
+                "min": [
+                  -63.456,
+                  39.33,
+                  -12.11
+                ],
+                "max": [
+                  23.144,
+                  60.17,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 15",
+                "min": [
+                  -63.456,
+                  59.33,
+                  -12.02
+                ],
+                "max": [
+                  23.144,
+                  67.17,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 16",
+                "min": [
+                  -63.456,
+                  66.33,
+                  -12.72
+                ],
+                "max": [
+                  23.144,
+                  71.99,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 17",
+                "min": [
+                  -63.456,
+                  71.15,
+                  -15.54
+                ],
+                "max": [
+                  23.144,
+                  72.67,
+                  -11.88
+                ]
+              },
+              {
+                "owner": "inox-vga",
+                "label": "通风网内表面",
+                "min": [
+                  -107.266,
+                  -97.67,
+                  -58.5
+                ],
+                "max": [
+                  111.554,
+                  99.17,
+                  -57.66
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -97.65,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  -86.85,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  88.35,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  99.15,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -86.85,
+                  -56.37
+                ],
+                "max": [
+                  -96.406,
+                  88.35,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  100.694,
+                  -86.85,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  88.35,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "inox-mb",
+                "label": "通风网内表面",
+                "min": [
+                  -107.266,
+                  -97.67,
+                  57.66
+                ],
+                "max": [
+                  111.554,
+                  99.17,
+                  58.5
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -97.65,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  -86.85,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  88.35,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  99.15,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -86.85,
+                  54.31
+                ],
+                "max": [
+                  -96.406,
+                  88.35,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  100.694,
+                  -86.85,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  88.35,
+                  56.37
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "卸下两面侧网",
+                "steps": [
+                  "从边角掀起侧板，保留磁吸框。先检查主板、散热器与上扇的余量。",
+                  "将双反排线接到主板，在下缘留好回弯再固定主板和卡端。"
+                ],
+                "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "ref": "磁吸侧板和硬件预览"
+              },
+              {
+                "label": "固定电源与卡端",
+                "steps": [
+                  "将交流线沿底部接至电源，端口朝下，检查风扇前方的开口。再接主板供电、开机线和 USB-C。",
+                  "先将显卡供电穿到卡下沿。将卡向上推入转接座，确认后挡板折耳受力，再锁压条。",
+                  "确认插头、扇叶、隔热罩和侧网之间没有夹线。换钢网前要先拿下铝板。"
+                ],
+                "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "ref": "隔热罩和风扇位置图"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "Sparrow-MQ5 · USB-C · 钢网",
+            "sideInnerZ": {
+              "positive": 57.66,
+              "negative": -57.66
+            },
+            "size": [
+              235,
+              213,
+              117
+            ],
+            "center": [
+              2.144,
+              0.75,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 170,
+            "maxH": 170,
+            "maxAir": 48,
+            "maxGpu": 178,
+            "gpuH": 125,
+            "gpuD": 43,
+            "gpuSupport": [],
+            "psuLengthBasis": "reference",
+            "maxPsu": 165,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [
+              80,
+              92
+            ],
+            "fanPos": "顶面 9015 一把或 8010 两把。按 82.5 mm 和 71.5 mm 孔距登记，厚度包含防振垫。",
+            "desc": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+            "manual": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+            "mounts": {
+              "board": {
+                "at": [
+                  -105.356,
+                  82.65,
+                  -0.15
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -72.336,
+                    76.3,
+                    -2.204
+                  ],
+                  [
+                    59.744,
+                    76.3,
+                    -2.204
+                  ],
+                  [
+                    -95.196,
+                    -81.18,
+                    -2.204
+                  ],
+                  [
+                    59.744,
+                    -81.18,
+                    -2.204
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -115.356,
+                    -77.25,
+                    -5.2
+                  ],
+                  "max": [
+                    -107.356,
+                    88.55,
+                    45.1
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -8.204
+              },
+              "gpu": {
+                "at": [
+                  -108.356,
+                  65.95,
+                  -14.25
+                ],
+                "slots": 2,
+                "owner": "gpu-seat",
+                "riser": {
+                  "owner": "riser-seat",
+                  "at": [
+                    -22.221,
+                    65.95,
+                    -18.2
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 4,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "riser-host",
+                    "at": [
+                      -18.256,
+                      -79.61,
+                      3.971
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "hide": [],
+                      "id": "standard",
+                      "label": "上置反向卡座 · 双槽",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "maxGpu": 178,
+                      "gpuD": 43,
+                      "firstSlot": 0,
+                      "show": []
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  91.144,
+                  -80.75,
+                  0
+                ],
+                "into": [
+                  0,
+                  1,
+                  0
+                ],
+                "owner": "psu-seat",
+                "gpuBay": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "wall": 111.644,
+                  "divider": "psu-shield",
+                  "tolerance": 2
+                },
+                "across": [
+                  0,
+                  0,
+                  -1
+                ],
+                "fasteners": {
+                  "length": 5,
+                  "sheet": 1.43,
+                  "diameter": 3,
+                  "points": [
+                    [
+                      -36.4,
+                      -15.7
+                    ],
+                    [
+                      -25.5,
+                      -16.5
+                    ],
+                    [
+                      35,
+                      -15.7
+                    ],
+                    [
+                      35,
+                      16.4
+                    ]
+                  ]
+                },
+                "positions": [
+                  {
+                    "id": "upright",
+                    "label": "机首竖装",
+                    "note": "朝底交流面。165 mm 为参考深度，模组端仍须核线束和顶扇。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      120,
+                      165
+                    ],
+                    "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case"
+                  }
+                ],
+                "ac": {
+                  "at": [
+                    -79.856,
+                    -77.25,
+                    -32
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "radius": 2.645,
+                  "plug": "ac-plug",
+                  "plugAt": [
+                    93.744,
+                    -83.75,
+                    -26.1
+                  ],
+                  "plugAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "exit": [
+                    66.644,
+                    -91,
+                    -26.1
+                  ],
+                  "exitAxis": [
+                    -1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "fans": [
+                {
+                  "at": [
+                    -25.356,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "single",
+                  "label": "中央薄扇 · 92 mm",
+                  "size": 92,
+                  "pitch": 82.5,
+                  "group": "roof",
+                  "maxThickness": 15,
+                  "flow": "exhaust"
+                },
+                {
+                  "at": [
+                    -52.856,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "pair-rear",
+                  "label": "机尾薄扇 · 80 mm",
+                  "size": 80,
+                  "pitch": 71.5,
+                  "group": "roof",
+                  "maxThickness": 10,
+                  "flow": "exhaust"
+                },
+                {
+                  "at": [
+                    29.644,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "pair-front",
+                  "label": "机首薄扇 · 80 mm",
+                  "size": 80,
+                  "pitch": 71.5,
+                  "group": "roof",
+                  "maxThickness": 10,
+                  "flow": "exhaust"
+                }
+              ],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "alloy-mb",
+                "inox-mb",
+                "alloy-vga",
+                "inox-vga"
+              ],
+              "frame": [
+                "alloy-mb",
+                "inox-mb",
+                "alloy-vga",
+                "inox-vga",
+                "ac-line",
+                "ac-plug",
+                "key-lead",
+                "typee",
+                "drive-cage",
+                "rim-mb",
+                "magnet-mb",
+                "rim-fix-mb",
+                "rim-vga",
+                "magnet-vga",
+                "rim-fix-vga",
+                "psu-shield",
+                "riser-flex"
+              ],
+              "sideBracket": [
+                "rim-mb",
+                "magnet-mb",
+                "rim-fix-mb",
+                "rim-vga",
+                "magnet-vga",
+                "rim-fix-vga"
+              ],
+              "rearBracket": [
+                "gpu-seat",
+                "gpu-clamp"
+              ],
+              "top": [
+                "roof"
+              ],
+              "front": [
+                "nose",
+                "key",
+                "key-pcb",
+                "key-lead",
+                "typec",
+                "typee"
+              ],
+              "bottom": [
+                "sole",
+                "foot",
+                "sole-fix"
+              ],
+              "power": [
+                "ac-inlet",
+                "psu-seat",
+                "psu-shield",
+                "ac-boot",
+                "ac-line",
+                "ac-plug"
+              ],
+              "back": [
+                "rear-wall",
+                "rear-pin",
+                "ac-inlet"
+              ],
+              "looseCable": [
+                "ac-line",
+                "ac-plug",
+                "key-lead",
+                "typee"
+              ],
+              "accessories": [
+                "drive-cage"
+              ]
+            },
+            "notes": [
+              "仅指有前置 Type-C 的 5.6 L 修订。机身不含脚垫与突出压条。",
+              "显卡按去掉挡片的 178 × 125 × 43 mm 判断，带挡片的 188 × 140 mm 不是卡身限值。",
+              "显卡反向安装，排线和供电插头另占空间。实际卡尾与交流端、隔热板均需核对。",
+              "Flex ATX 标称版型，165 mm 为试装参考。壳内肩、隔热板与紧固位置按图估计，余量小于 2 mm 不能确认实物可装。",
+              "未见原生冷排、40 mm 风扇和独立背仓。盘架为选配结构，须检查内存、线束和显卡。"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
