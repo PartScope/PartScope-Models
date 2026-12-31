@@ -1,0 +1,5296 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "io-deck"
+      },
+      {
+        "id": "video-retainer"
+      },
+      {
+        "id": "psu-fix"
+      },
+      {
+        "id": "low-tower"
+      },
+      {
+        "id": "foot-rails"
+      },
+      {
+        "id": "feet"
+      },
+      {
+        "id": "base-medallion"
+      },
+      {
+        "id": "top-pocket"
+      },
+      {
+        "id": "top-bolts"
+      },
+      {
+        "id": "lid"
+      },
+      {
+        "id": "spine"
+      },
+      {
+        "id": "post-1"
+      },
+      {
+        "id": "post-2"
+      },
+      {
+        "id": "post-3"
+      },
+      {
+        "id": "post-4"
+      },
+      {
+        "id": "side-deck"
+      },
+      {
+        "id": "psu-carrier"
+      },
+      {
+        "id": "crown-tie"
+      },
+      {
+        "id": "gpu-slide"
+      },
+      {
+        "id": "gpu-lip"
+      },
+      {
+        "id": "left-runner"
+      },
+      {
+        "id": "right-runner"
+      },
+      {
+        "id": "front-duct"
+      },
+      {
+        "id": "rear-duct"
+      },
+      {
+        "id": "board-wide"
+      },
+      {
+        "id": "board-narrow"
+      },
+      {
+        "id": "back-keeper"
+      },
+      {
+        "id": "psu-fascia"
+      },
+      {
+        "id": "honey-face"
+      },
+      {
+        "id": "honey-core"
+      },
+      {
+        "id": "heat-spreader"
+      },
+      {
+        "id": "word-plaque"
+      },
+      {
+        "id": "io-inset"
+      },
+      {
+        "id": "power-key"
+      },
+      {
+        "id": "usb-c"
+      },
+      {
+        "id": "io-board"
+      },
+      {
+        "id": "riser-host"
+      },
+      {
+        "id": "riser-remote"
+      },
+      {
+        "id": "riser-rail"
+      },
+      {
+        "id": "adt-flex"
+      },
+      {
+        "id": "free-key"
+      },
+      {
+        "id": "plug-key"
+      },
+      {
+        "id": "free-tc"
+      },
+      {
+        "id": "plug-tc"
+      }
+    ],
+    "shots": {
+      "io-deck": {
+        "main": {
+          "view": "detail",
+          "target": "io-deck",
+          "frame": [
+            "io-deck"
+          ],
+          "direction": [
+            0.11,
+            -1,
+            0.1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion"
+          ]
+        }
+      },
+      "video-retainer": {
+        "main": {
+          "view": "detail",
+          "target": "video-retainer",
+          "frame": [
+            "video-retainer"
+          ],
+          "direction": [
+            0.11,
+            -1,
+            0.1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion"
+          ]
+        }
+      },
+      "psu-fix": {
+        "main": {
+          "view": "detail",
+          "target": "psu-fix",
+          "frame": [
+            "psu-fix"
+          ],
+          "direction": [
+            0.11,
+            -1,
+            0.1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion"
+          ]
+        }
+      },
+      "low-tower": {
+        "main": {
+          "view": "detail",
+          "target": "low-tower",
+          "frame": [
+            "low-tower"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "foot-rails": {
+        "main": {
+          "view": "detail",
+          "target": "foot-rails",
+          "frame": [
+            "foot-rails"
+          ],
+          "direction": [
+            0.38,
+            -1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "feet": {
+        "main": {
+          "view": "detail",
+          "target": "feet",
+          "frame": [
+            "feet"
+          ],
+          "direction": [
+            0.38,
+            -1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "base-medallion": {
+        "main": {
+          "view": "detail",
+          "target": "base-medallion",
+          "frame": [
+            "base-medallion"
+          ],
+          "direction": [
+            1,
+            0.107,
+            0.16
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "top-pocket": {
+        "main": {
+          "view": "detail",
+          "target": "top-pocket",
+          "frame": [
+            "top-pocket"
+          ],
+          "direction": [
+            -0.24,
+            1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "lid"
+          ]
+        }
+      },
+      "top-bolts": {
+        "main": {
+          "view": "detail",
+          "target": "top-bolts",
+          "frame": [
+            "top-bolts"
+          ],
+          "direction": [
+            -0.24,
+            1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "lid"
+          ]
+        }
+      },
+      "lid": {
+        "main": {
+          "view": "detail",
+          "target": "lid",
+          "frame": [
+            "lid"
+          ],
+          "direction": [
+            -0.24,
+            1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "spine": {
+        "main": {
+          "view": "detail",
+          "target": "spine",
+          "frame": [
+            "spine"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "post-1": {
+        "main": {
+          "view": "detail",
+          "target": "post-1",
+          "frame": [
+            "post-1"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "post-2": {
+        "main": {
+          "view": "detail",
+          "target": "post-2",
+          "frame": [
+            "post-2"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "post-3": {
+        "main": {
+          "view": "detail",
+          "target": "post-3",
+          "frame": [
+            "post-3"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "post-4": {
+        "main": {
+          "view": "detail",
+          "target": "post-4",
+          "frame": [
+            "post-4"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "side-deck": {
+        "main": {
+          "view": "detail",
+          "target": "side-deck",
+          "frame": [
+            "side-deck"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "psu-carrier": {
+        "main": {
+          "view": "detail",
+          "target": "psu-carrier",
+          "frame": [
+            "psu-carrier"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "crown-tie": {
+        "main": {
+          "view": "detail",
+          "target": "crown-tie",
+          "frame": [
+            "crown-tie"
+          ],
+          "direction": [
+            -0.24,
+            1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "lid"
+          ]
+        }
+      },
+      "gpu-slide": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-slide",
+          "frame": [
+            "gpu-slide"
+          ],
+          "direction": [
+            -0.24,
+            1,
+            0.36
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "lid"
+          ]
+        }
+      },
+      "gpu-lip": {
+        "main": {
+          "view": "detail",
+          "target": "gpu-lip",
+          "frame": [
+            "gpu-lip"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "left-runner": {
+        "main": {
+          "view": "detail",
+          "target": "left-runner",
+          "frame": [
+            "left-runner"
+          ],
+          "direction": [
+            -1,
+            0.09,
+            0.35
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "right-runner": {
+        "main": {
+          "view": "detail",
+          "target": "right-runner",
+          "frame": [
+            "right-runner"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "front-duct": {
+        "main": {
+          "view": "detail",
+          "target": "front-duct",
+          "frame": [
+            "front-duct"
+          ],
+          "direction": [
+            1,
+            0.107,
+            0.16
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "rear-duct": {
+        "main": {
+          "view": "detail",
+          "target": "rear-duct",
+          "frame": [
+            "rear-duct"
+          ],
+          "direction": [
+            -1,
+            0.09,
+            0.35
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "board-wide": {
+        "main": {
+          "view": "detail",
+          "target": "board-wide",
+          "frame": [
+            "board-wide"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-narrow",
+            "back-keeper"
+          ]
+        }
+      },
+      "board-narrow": {
+        "main": {
+          "view": "detail",
+          "target": "board-narrow",
+          "frame": [
+            "board-narrow"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "back-keeper"
+          ]
+        }
+      },
+      "back-keeper": {
+        "main": {
+          "view": "detail",
+          "target": "back-keeper",
+          "frame": [
+            "back-keeper"
+          ],
+          "direction": [
+            -0.37,
+            0.22,
+            -1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "board-wide",
+            "board-narrow"
+          ]
+        }
+      },
+      "psu-fascia": {
+        "main": {
+          "view": "detail",
+          "target": "psu-fascia",
+          "frame": [
+            "psu-fascia"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "honey-face": {
+        "main": {
+          "view": "detail",
+          "target": "honey-face",
+          "frame": [
+            "honey-face"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "honey-core": {
+        "main": {
+          "view": "detail",
+          "target": "honey-core",
+          "frame": [
+            "honey-core"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "heat-spreader": {
+        "main": {
+          "view": "detail",
+          "target": "heat-spreader",
+          "frame": [
+            "heat-spreader"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "word-plaque": {
+        "main": {
+          "view": "detail",
+          "target": "word-plaque",
+          "frame": [
+            "word-plaque"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc"
+          ]
+        }
+      },
+      "io-inset": {
+        "main": {
+          "view": "detail",
+          "target": "io-inset",
+          "frame": [
+            "io-inset"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "power-key": {
+        "main": {
+          "view": "detail",
+          "target": "power-key",
+          "frame": [
+            "power-key"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc"
+          ]
+        }
+      },
+      "usb-c": {
+        "main": {
+          "view": "detail",
+          "target": "usb-c",
+          "frame": [
+            "usb-c"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc"
+          ]
+        }
+      },
+      "io-board": {
+        "main": {
+          "view": "detail",
+          "target": "io-board",
+          "frame": [
+            "io-board"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "riser-host": {
+        "main": {
+          "view": "detail",
+          "target": "riser-host",
+          "frame": [
+            "riser-host"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "riser-remote": {
+        "main": {
+          "view": "detail",
+          "target": "riser-remote",
+          "frame": [
+            "riser-remote"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "riser-rail": {
+        "main": {
+          "view": "detail",
+          "target": "riser-rail",
+          "frame": [
+            "riser-rail"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "adt-flex": {
+        "main": {
+          "view": "detail",
+          "target": "adt-flex",
+          "frame": [
+            "adt-flex"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "gpu-slide",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "free-key",
+            "plug-key",
+            "free-tc",
+            "plug-tc",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "side-deck",
+            "gpu-lip"
+          ]
+        }
+      },
+      "free-key": {
+        "main": {
+          "view": "detail",
+          "target": "free-key",
+          "frame": [
+            "free-key"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "plug-key",
+            "free-tc",
+            "plug-tc"
+          ]
+        }
+      },
+      "plug-key": {
+        "main": {
+          "view": "detail",
+          "target": "plug-key",
+          "frame": [
+            "plug-key"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "free-tc",
+            "plug-tc"
+          ]
+        }
+      },
+      "free-tc": {
+        "main": {
+          "view": "detail",
+          "target": "free-tc",
+          "frame": [
+            "free-tc"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "plug-key",
+            "plug-tc"
+          ]
+        }
+      },
+      "plug-tc": {
+        "main": {
+          "view": "detail",
+          "target": "plug-tc",
+          "frame": [
+            "plug-tc"
+          ],
+          "direction": [
+            0.17,
+            0.165,
+            1
+          ],
+          "fit": 0.73,
+          "lit": [],
+          "hidden": [
+            "io-deck",
+            "video-retainer",
+            "psu-fix",
+            "low-tower",
+            "foot-rails",
+            "feet",
+            "base-medallion",
+            "top-pocket",
+            "top-bolts",
+            "lid",
+            "spine",
+            "post-1",
+            "post-2",
+            "post-3",
+            "post-4",
+            "side-deck",
+            "psu-carrier",
+            "crown-tie",
+            "gpu-slide",
+            "gpu-lip",
+            "left-runner",
+            "right-runner",
+            "front-duct",
+            "rear-duct",
+            "board-wide",
+            "board-narrow",
+            "back-keeper",
+            "psu-fascia",
+            "honey-face",
+            "honey-core",
+            "heat-spreader",
+            "word-plaque",
+            "io-inset",
+            "power-key",
+            "usb-c",
+            "io-board",
+            "riser-host",
+            "riser-remote",
+            "riser-rail",
+            "adt-flex",
+            "free-key",
+            "plug-key",
+            "free-tc"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "io-deck": "io-deck",
+      "video-retainer": "video-retainer",
+      "psu-fix": "psu-fix",
+      "low-tower": "low-tower",
+      "foot-rails": "foot-rails",
+      "feet": "feet",
+      "base-medallion": "base-medallion",
+      "top-pocket": "top-pocket",
+      "top-bolts": "top-bolts",
+      "lid": "lid",
+      "spine": "spine",
+      "post-1": "post-1",
+      "post-2": "post-2",
+      "post-3": "post-3",
+      "post-4": "post-4",
+      "side-deck": "side-deck",
+      "psu-carrier": "psu-carrier",
+      "crown-tie": "crown-tie",
+      "gpu-slide": "gpu-slide",
+      "gpu-lip": "gpu-lip",
+      "left-runner": "left-runner",
+      "right-runner": "right-runner",
+      "front-duct": "front-duct",
+      "rear-duct": "rear-duct",
+      "board-wide": "board-wide",
+      "board-narrow": "board-narrow",
+      "back-keeper": "back-keeper",
+      "psu-fascia": "psu-fascia",
+      "honey-face": "honey-face",
+      "honey-core": "honey-core",
+      "heat-spreader": "heat-spreader",
+      "word-plaque": "word-plaque",
+      "io-inset": "io-inset",
+      "power-key": "power-key",
+      "usb-c": "usb-c",
+      "io-board": "io-board",
+      "riser-host": "riser-host",
+      "riser-remote": "riser-remote",
+      "riser-rail": "riser-rail",
+      "adt-flex": "adt-flex",
+      "free-key": "free-key",
+      "plug-key": "plug-key",
+      "free-tc": "free-tc",
+      "plug-tc": "plug-tc"
+    },
+    "markers": [
+      {
+        "part": "top-pocket",
+        "owner": "top-pocket",
+        "origin": [
+          91.5,
+          6.825,
+          59
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "lid",
+        "owner": "lid",
+        "origin": [
+          91.5,
+          2.606,
+          53.88
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "gpu-slide",
+        "owner": "gpu-slide",
+        "origin": [
+          35.2,
+          116.55,
+          59
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.699,
+          0.411,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          -0.34,
+          0.24,
+          -1
+        ],
+        "hidden": [
+          "board-wide",
+          "board-narrow",
+          "back-keeper"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.59,
+          0.44,
+          1
+        ],
+        "amount": 1
+      },
+      "frame": {
+        "view": "frame",
+        "direction": [
+          0.37,
+          0.42,
+          1
+        ],
+        "hidden": [
+          "low-tower",
+          "foot-rails",
+          "feet",
+          "base-medallion",
+          "top-pocket",
+          "top-bolts",
+          "lid",
+          "gpu-slide",
+          "front-duct",
+          "rear-duct",
+          "board-wide",
+          "board-narrow",
+          "back-keeper",
+          "psu-fascia",
+          "honey-face",
+          "honey-core",
+          "heat-spreader",
+          "word-plaque",
+          "io-inset",
+          "power-key",
+          "usb-c",
+          "io-board",
+          "free-key",
+          "plug-key",
+          "free-tc",
+          "plug-tc"
+        ]
+      },
+      "rear": {
+        "view": "rear",
+        "direction": [
+          -0.21,
+          -1,
+          0.21
+        ]
+      }
+    },
+    "chassis": true
+  },
+  "detail": [
+    {
+      "id": "io-deck",
+      "part": "io-deck",
+      "label": "下端板 · 接口承力框",
+      "name": "下端板 · 接口承力框",
+      "subtitle": "下端板 · 接口承力框",
+      "title": "下端板 · 接口承力框",
+      "description": "主板 I/O、显卡三口固定区和电源交流入口均朝下。四角孔连接纵梁，另设底座连接孔。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "video-retainer",
+      "part": "video-retainer",
+      "label": "独立显示接口扣板",
+      "name": "独立显示接口扣板",
+      "subtitle": "独立显示接口扣板",
+      "title": "独立显示接口扣板",
+      "description": "需取下显卡原挡板，改用机箱的三颗锁钉。实装只确认同排两处 HDMI 和一处 DP 可达。保留另两处散热槽。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "psu-fix",
+      "part": "psu-fix",
+      "label": "Flex ATX 固定螺钉",
+      "name": "Flex ATX 固定螺钉",
+      "subtitle": "Flex ATX 固定螺钉",
+      "title": "Flex ATX 固定螺钉",
+      "description": "交流口与风扇出口之间留出检修面。螺孔按 ENP-8345L 外形量规和同版实装估算，牙型尚待复核。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "low-tower",
+      "part": "low-tower",
+      "label": "立式 CNC 底座",
+      "name": "立式 CNC 底座",
+      "subtitle": "立式 CNC 底座",
+      "title": "立式 CNC 底座",
+      "description": "立装专用的一体式镂空底座。两侧为横向穿线长窗，下沿在后侧留有桌面出线口。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "base"
+    },
+    {
+      "id": "foot-rails",
+      "part": "foot-rails",
+      "label": "底座锁条与脚垫承台",
+      "name": "底座锁条与脚垫承台",
+      "subtitle": "底座锁条与脚垫承台",
+      "title": "底座锁条与脚垫承台",
+      "description": "承台沿底座前后两边设置，四个安装通道分别朝下。后侧中段保持开放，允许外接线缆从底座下沿转出。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "feet",
+      "part": "feet",
+      "label": "四枚浅色防滑脚垫",
+      "name": "四枚浅色防滑脚垫",
+      "subtitle": "四枚浅色防滑脚垫",
+      "title": "四枚浅色防滑脚垫",
+      "description": "四枚浅色圆头胶脚与底座接触面分开，底部保留小字压纹。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "feet"
+    },
+    {
+      "id": "base-medallion",
+      "part": "base-medallion",
+      "label": "FF04 型号牌",
+      "name": "FF04 型号牌",
+      "subtitle": "FF04 型号牌",
+      "title": "FF04 型号牌",
+      "description": "前侧矩形凹槽内独立装入 FF04 徽牌，字形按立式实物正面复绘。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "badge"
+    },
+    {
+      "id": "top-pocket",
+      "part": "top-pocket",
+      "label": "顶部磁吸凹框",
+      "name": "顶部磁吸凹框",
+      "subtitle": "顶部磁吸凹框",
+      "title": "顶部磁吸凹框",
+      "description": "上端框压住四向滑盖。顶面为独立磁吸饰板，拆开可见横槽、定位条和沉头锁孔。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "cover"
+    },
+    {
+      "id": "top-bolts",
+      "part": "top-bolts",
+      "label": "顶盖锁钉",
+      "name": "顶盖锁钉",
+      "subtitle": "顶盖锁钉",
+      "title": "顶盖锁钉",
+      "description": "移去磁吸盖后可见两个向下的安装孔，锁钉与顶部横梁分开。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "lid",
+      "part": "lid",
+      "label": "顶部嵌板与细线",
+      "name": "顶部嵌板与细线",
+      "subtitle": "顶部嵌板与细线",
+      "title": "顶部嵌板与细线",
+      "description": "独立铝饰板落入凹框。按原厂立式图保留靠显卡侧的平行窄线。没有横版的外伸手框。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "spine",
+      "part": "spine",
+      "label": "中脊 · Mini-ITX 主板托",
+      "name": "中脊 · Mini-ITX 主板托",
+      "subtitle": "中脊 · Mini-ITX 主板托",
+      "title": "中脊 · Mini-ITX 主板托",
+      "description": "背靠背布局，主板元件朝向双片格栅。标准 ITX 四点定位。背面开窗按处理器背板、后置 SSD 与线束净空估算。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "tray"
+    },
+    {
+      "id": "post-1",
+      "part": "post-1",
+      "label": "ITX 六角支柱 1",
+      "name": "ITX 六角支柱 1",
+      "subtitle": "ITX 六角支柱 1",
+      "title": "ITX 六角支柱 1",
+      "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "post"
+    },
+    {
+      "id": "post-2",
+      "part": "post-2",
+      "label": "ITX 六角支柱 2",
+      "name": "ITX 六角支柱 2",
+      "subtitle": "ITX 六角支柱 2",
+      "title": "ITX 六角支柱 2",
+      "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "post"
+    },
+    {
+      "id": "post-3",
+      "part": "post-3",
+      "label": "ITX 六角支柱 3",
+      "name": "ITX 六角支柱 3",
+      "subtitle": "ITX 六角支柱 3",
+      "title": "ITX 六角支柱 3",
+      "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "post"
+    },
+    {
+      "id": "post-4",
+      "part": "post-4",
+      "label": "ITX 六角支柱 4",
+      "name": "ITX 六角支柱 4",
+      "subtitle": "ITX 六角支柱 4",
+      "title": "ITX 六角支柱 4",
+      "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "post"
+    },
+    {
+      "id": "side-deck",
+      "part": "side-deck",
+      "label": "竖向定位脊与后腔",
+      "name": "竖向定位脊与后腔",
+      "subtitle": "竖向定位脊与后腔",
+      "title": "竖向定位脊与后腔",
+      "description": "分隔电源与显卡。中部后退，给前置长槽留出进风和抽拉通道。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "psu-carrier",
+      "part": "psu-carrier",
+      "label": "Flex ATX 铝制支承边",
+      "name": "Flex ATX 铝制支承边",
+      "subtitle": "Flex ATX 铝制支承边",
+      "title": "Flex ATX 铝制支承边",
+      "description": "连接底部交流端板与内脊。进出线端均保持开放。供电侧止口依据立式实装的 1U 电源包络推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "crown-tie",
+      "part": "crown-tie",
+      "label": "机顶横向桥架",
+      "name": "机顶横向桥架",
+      "subtitle": "机顶横向桥架",
+      "title": "机顶横向桥架",
+      "description": "两端向下与中脊连接。三处索带长孔与开口上仓用于收拢余线，位置为图测推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "gpu-slide",
+      "part": "gpu-slide",
+      "label": "显卡侧 · 三孔抽拉板",
+      "name": "显卡侧 · 三孔抽拉板",
+      "subtitle": "显卡侧 · 三孔抽拉板",
+      "title": "显卡侧 · 三孔抽拉板",
+      "description": "从上方滑出。三处圆形通孔对准 ASUS RTX 4060 LP 风扇，风扇随显卡提供。两侧为定位窄边。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "gpu-lip",
+      "part": "gpu-lip",
+      "label": "显卡压边与凹槽",
+      "name": "显卡压边与凹槽",
+      "subtitle": "显卡压边与凹槽",
+      "title": "显卡压边与凹槽",
+      "description": "窄铝边与三孔板形成拉槽。下段接入接口固定横板。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "left-runner",
+      "part": "left-runner",
+      "label": "板侧外缘滑道",
+      "name": "板侧外缘滑道",
+      "subtitle": "板侧外缘滑道",
+      "title": "板侧外缘滑道",
+      "description": "盖板沿上下方向滑出，开盖后可见窄槽和主板侧压边。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "right-runner",
+      "part": "right-runner",
+      "label": "前侧外缘滑道",
+      "name": "前侧外缘滑道",
+      "subtitle": "前侧外缘滑道",
+      "title": "前侧外缘滑道",
+      "description": "一体圆弧转角分向两侧收口，外接单列散热孔板。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "front-duct",
+      "part": "front-duct",
+      "label": "前侧 · 单列条形风口",
+      "name": "前侧 · 单列条形风口",
+      "subtitle": "前侧 · 单列条形风口",
+      "title": "前侧 · 单列条形风口",
+      "description": "14 条圆角通槽对应 CPU 风道。槽组偏向主板进气侧，底座刻有 FF04。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "rear-duct",
+      "part": "rear-duct",
+      "label": "后侧 · 双列条形风口",
+      "name": "后侧 · 双列条形风口",
+      "subtitle": "后侧 · 双列条形风口",
+      "title": "后侧 · 双列条形风口",
+      "description": "主板侧 14 道，显卡侧 19 道。格栅下方为底座外部线束出口。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "board-wide",
+      "part": "board-wide",
+      "label": "主板侧 · 宽进风板",
+      "name": "主板侧 · 宽进风板",
+      "subtitle": "主板侧 · 宽进风板",
+      "title": "主板侧 · 宽进风板",
+      "description": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "board-narrow",
+      "part": "board-narrow",
+      "label": "主板侧 · 窄进风板",
+      "name": "主板侧 · 窄进风板",
+      "subtitle": "主板侧 · 窄进风板",
+      "title": "主板侧 · 窄进风板",
+      "description": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "back-keeper",
+      "part": "back-keeper",
+      "label": "主板格栅中压条",
+      "name": "主板格栅中压条",
+      "subtitle": "主板格栅中压条",
+      "title": "主板格栅中压条",
+      "description": "两片铝板通过窄压条定位，顶部端板闭合后限制轴向滑动。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rail"
+    },
+    {
+      "id": "psu-fascia",
+      "part": "psu-fascia",
+      "label": "电源侧 · 嵌入式前板",
+      "name": "电源侧 · 嵌入式前板",
+      "subtitle": "电源侧 · 嵌入式前板",
+      "title": "电源侧 · 嵌入式前板",
+      "description": "加工出按键浅槽、独立品牌铭牌、纵向长孔和蜂窝板台阶。纵向孔与显卡并排。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "honey-face",
+      "part": "honey-face",
+      "label": "外蜂窝 · CNC 倒角",
+      "name": "外蜂窝 · CNC 倒角",
+      "subtitle": "外蜂窝 · CNC 倒角",
+      "title": "外蜂窝 · CNC 倒角",
+      "description": "五列错位蜂窝，顶底截边。外板与内板的孔位对应，金属孔壁保留厚度和铣削倒角。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "honey-core",
+      "part": "honey-core",
+      "label": "内蜂窝 · 导热背板",
+      "name": "内蜂窝 · 导热背板",
+      "subtitle": "内蜂窝 · 导热背板",
+      "title": "内蜂窝 · 导热背板",
+      "description": "第二层蜂窝紧贴导热垫一侧。实际开孔与板厚按官方分解图和侧光实拍配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "grille"
+    },
+    {
+      "id": "heat-spreader",
+      "part": "heat-spreader",
+      "label": "电源侧导热垫",
+      "name": "电源侧导热垫",
+      "subtitle": "电源侧导热垫",
+      "title": "电源侧导热垫",
+      "description": "依据厂商 Custom Structure 蓝色导热垫。配合 40.5 mm 电源外壳，模拟连接电源与内蜂窝。厚度和压缩量为估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pad"
+    },
+    {
+      "id": "word-plaque",
+      "part": "word-plaque",
+      "label": "XiKii INDUSTRY 嵌牌",
+      "name": "XiKii INDUSTRY 嵌牌",
+      "subtitle": "XiKii INDUSTRY 嵌牌",
+      "title": "XiKii INDUSTRY 嵌牌",
+      "description": "独立长圆嵌牌，银色字标由下向上排列。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "badge"
+    },
+    {
+      "id": "io-inset",
+      "part": "io-inset",
+      "label": "开关与 Type-C 共用槽",
+      "name": "开关与 Type-C 共用槽",
+      "subtitle": "开关与 Type-C 共用槽",
+      "title": "开关与 Type-C 共用槽",
+      "description": "蜂窝上方窄槽内左侧为银色开关，右侧为 USB Type-C。面板下为独立控制板和开关触点。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "io"
+    },
+    {
+      "id": "power-key",
+      "part": "power-key",
+      "label": "银色电源键",
+      "name": "银色电源键",
+      "subtitle": "银色电源键",
+      "title": "银色电源键",
+      "description": "圆端金属按键从独立的内槽露出，背部设压杆和轻触开关。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "switch"
+    },
+    {
+      "id": "usb-c",
+      "part": "usb-c",
+      "label": "USB Type-C 母座",
+      "name": "USB Type-C 母座",
+      "subtitle": "USB Type-C 母座",
+      "title": "USB Type-C 母座",
+      "description": "选用 24 触点标准母座。插口朝显卡侧，前缘退入台阶。接口速率未见厂商明确标注。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "io-board",
+      "part": "io-board",
+      "label": "开关与接口控制板",
+      "name": "开关与接口控制板",
+      "subtitle": "开关与接口控制板",
+      "title": "开关与接口控制板",
+      "description": "板长、元件、接口背侧连接方式为结构推定。保留母座插拔开口与电源键行程。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "riser-host",
+      "part": "riser-host",
+      "label": "ADT · 主板端 ×16 触片",
+      "name": "ADT · 主板端 ×16 触片",
+      "subtitle": "ADT · 主板端 ×16 触片",
+      "title": "ADT · 主板端 ×16 触片",
+      "description": "定长 ADT PCIe 3.0 转接组件，主板端采用标准 CEM ×16 金手指。以 ITX 板靠边的 PCIEX16 插口为基准。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-remote",
+      "part": "riser-remote",
+      "label": "ADT · 半高卡端母座",
+      "name": "ADT · 半高卡端母座",
+      "subtitle": "ADT · 半高卡端母座",
+      "title": "ADT · 半高卡端母座",
+      "description": "PCIe ×16 母座的长端指向机顶，显卡从带有双列窄槽的一侧装入。插槽触片与舌板由标准件提供。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-rail",
+      "part": "riser-rail",
+      "label": "转接板定位导轨",
+      "name": "转接板定位导轨",
+      "subtitle": "转接板定位导轨",
+      "title": "转接板定位导轨",
+      "description": "转接板固定到中脊。成对沉孔、端部托片与螺钉随母座取下。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "adt-flex",
+      "part": "adt-flex",
+      "label": "绕背折返的 ADT 排线",
+      "name": "绕背折返的 ADT 排线",
+      "subtitle": "绕背折返的 ADT 排线",
+      "title": "绕背折返的 ADT 排线",
+      "description": "按装机画面构建贴近后缘的折返排线。三束线跨过板边后从显卡背面抵达母座。弧度、导体分组及实际线长为推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "free-key",
+      "part": "free-key",
+      "label": "开关预摆引线",
+      "name": "开关预摆引线",
+      "subtitle": "开关预摆引线",
+      "title": "开关预摆引线",
+      "description": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "plug-key",
+      "part": "plug-key",
+      "label": "开关 · 两针端头",
+      "name": "开关 · 两针端头",
+      "subtitle": "开关 · 两针端头",
+      "title": "开关 · 两针端头",
+      "description": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "free-tc",
+      "part": "free-tc",
+      "label": "Type-C预摆引线",
+      "name": "Type-C预摆引线",
+      "subtitle": "Type-C预摆引线",
+      "title": "Type-C预摆引线",
+      "description": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "plug-tc",
+      "part": "plug-tc",
+      "label": "Type-C · Key-A 端头",
+      "name": "Type-C · Key-A 端头",
+      "subtitle": "Type-C · Key-A 端头",
+      "title": "Type-C · Key-A 端头",
+      "description": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "connector"
+    }
+  ],
+  "data": {
+    "id": "xikii-ff04-lp-vertical",
+    "hash": "v-c5bf7a717cdd43",
+    "assetId": "v-c5bf7a717cdd43",
+    "dimensions": {
+      "width": 183,
+      "height": 276,
+      "depth": 118
+    },
+    "triangles": 298508,
+    "components": [
+      {
+        "id": "io-deck",
+        "name": "下端板 · 接口承力框",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          0,
+          -84,
+          0
+        ],
+        "detail": "主板 I/O、显卡三口固定区和电源交流入口均朝下。四角孔连接纵梁，另设底座连接孔。",
+        "side": "front",
+        "label": "下端板 · 接口承力框",
+        "level": "observed",
+        "center": [
+          91.5,
+          222.45,
+          0
+        ],
+        "size": [
+          183,
+          6,
+          118
+        ]
+      },
+      {
+        "id": "video-retainer",
+        "name": "独立显示接口扣板",
+        "kind": "bracket",
+        "grade": "observed",
+        "explode": [
+          -28,
+          -115,
+          29
+        ],
+        "detail": "需取下显卡原挡板，改用机箱的三颗锁钉。实装只确认同排两处 HDMI 和一处 DP 可达。保留另两处散热槽。",
+        "side": "front",
+        "label": "独立显示接口扣板",
+        "level": "observed",
+        "center": [
+          44.15,
+          220.5725,
+          28.55
+        ],
+        "size": [
+          65.58999,
+          2.245,
+          25.578
+        ]
+      },
+      {
+        "id": "psu-fix",
+        "name": "Flex ATX 固定螺钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "explode": [
+          49,
+          -113,
+          16
+        ],
+        "detail": "交流口与风扇出口之间留出检修面。螺孔按 ENP-8345L 外形量规和同版实装估算，牙型尚待复核。",
+        "side": "front",
+        "label": "Flex ATX 固定螺钉",
+        "level": "inferred",
+        "center": [
+          127.7,
+          224.49,
+          29.225
+        ],
+        "size": [
+          65.54,
+          4.72,
+          37.59
+        ]
+      },
+      {
+        "id": "low-tower",
+        "name": "立式 CNC 底座",
+        "kind": "base",
+        "grade": "observed",
+        "explode": [
+          0,
+          -153,
+          0
+        ],
+        "detail": "立装专用的一体式镂空底座。两侧为横向穿线长窗，下沿在后侧留有桌面出线口。",
+        "side": "front",
+        "label": "立式 CNC 底座",
+        "level": "observed",
+        "center": [
+          91.5,
+          250.08,
+          0
+        ],
+        "size": [
+          183,
+          49.04001,
+          118
+        ]
+      },
+      {
+        "id": "foot-rails",
+        "name": "底座锁条与脚垫承台",
+        "kind": "mount",
+        "grade": "inferred",
+        "explode": [
+          0,
+          -178,
+          0
+        ],
+        "detail": "承台沿底座前后两边设置，四个安装通道分别朝下。后侧中段保持开放，允许外接线缆从底座下沿转出。",
+        "side": "front",
+        "label": "底座锁条与脚垫承台",
+        "level": "inferred",
+        "center": [
+          91.5,
+          272.94,
+          0
+        ],
+        "size": [
+          168.47999,
+          3.16,
+          103.9
+        ]
+      },
+      {
+        "id": "feet",
+        "name": "四枚浅色防滑脚垫",
+        "kind": "feet",
+        "grade": "observed",
+        "explode": [
+          0,
+          -196,
+          0
+        ],
+        "detail": "四枚浅色圆头胶脚与底座接触面分开，底部保留小字压纹。",
+        "side": "front",
+        "label": "四枚浅色防滑脚垫",
+        "level": "observed",
+        "center": [
+          91.5,
+          275.2995,
+          0
+        ],
+        "size": [
+          169.69,
+          1.401,
+          98.53
+        ]
+      },
+      {
+        "id": "base-medallion",
+        "name": "FF04 型号牌",
+        "kind": "badge",
+        "grade": "observed",
+        "explode": [
+          108,
+          -152,
+          0
+        ],
+        "detail": "前侧矩形凹槽内独立装入 FF04 徽牌，字形按立式实物正面复绘。",
+        "side": "front",
+        "label": "FF04 型号牌",
+        "level": "observed",
+        "center": [
+          179.18875,
+          239,
+          -28.8
+        ],
+        "size": [
+          6.3575,
+          14.39999,
+          29.86
+        ]
+      },
+      {
+        "id": "top-pocket",
+        "name": "顶部磁吸凹框",
+        "kind": "cover",
+        "grade": "observed",
+        "explode": [
+          0,
+          91,
+          0
+        ],
+        "detail": "上端框压住四向滑盖。顶面为独立磁吸饰板，拆开可见横槽、定位条和沉头锁孔。",
+        "side": "front",
+        "label": "顶部磁吸凹框",
+        "level": "observed",
+        "center": [
+          91.5,
+          6.825,
+          0
+        ],
+        "size": [
+          183,
+          13.65,
+          118
+        ]
+      },
+      {
+        "id": "top-bolts",
+        "name": "顶盖锁钉",
+        "kind": "fastener",
+        "grade": "inferred",
+        "explode": [
+          0,
+          119,
+          0
+        ],
+        "detail": "移去磁吸盖后可见两个向下的安装孔，锁钉与顶部横梁分开。",
+        "side": "front",
+        "label": "顶盖锁钉",
+        "level": "inferred",
+        "center": [
+          77.35,
+          12.68,
+          -4
+        ],
+        "size": [
+          117.3,
+          8,
+          5.6
+        ]
+      },
+      {
+        "id": "lid",
+        "name": "顶部嵌板与细线",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          0,
+          148,
+          0
+        ],
+        "detail": "独立铝饰板落入凹框。按原厂立式图保留靠显卡侧的平行窄线。没有横版的外伸手框。",
+        "side": "front",
+        "label": "顶部嵌板与细线",
+        "level": "observed",
+        "center": [
+          91.5,
+          2.606,
+          0
+        ],
+        "size": [
+          172.71,
+          4.388,
+          107.76
+        ]
+      },
+      {
+        "id": "spine",
+        "name": "中脊 · Mini-ITX 主板托",
+        "kind": "tray",
+        "grade": "inferred",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "detail": "背靠背布局，主板元件朝向双片格栅。标准 ITX 四点定位。背面开窗按处理器背板、后置 SSD 与线束净空估算。",
+        "side": "front",
+        "label": "中脊 · Mini-ITX 主板托",
+        "level": "inferred",
+        "center": [
+          91.5,
+          123.24,
+          3.6925
+        ],
+        "size": [
+          176.247,
+          192.41999,
+          6.155
+        ]
+      },
+      {
+        "id": "post-1",
+        "name": "ITX 六角支柱 1",
+        "kind": "post",
+        "grade": "inferred",
+        "explode": [
+          0,
+          0,
+          -16
+        ],
+        "detail": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "side": "back",
+        "label": "ITX 六角支柱 1",
+        "level": "inferred",
+        "center": [
+          167.65,
+          181.64,
+          -1.72
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "post-2",
+        "name": "ITX 六角支柱 2",
+        "kind": "post",
+        "grade": "inferred",
+        "explode": [
+          0,
+          0,
+          -16
+        ],
+        "detail": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "side": "back",
+        "label": "ITX 六角支柱 2",
+        "level": "inferred",
+        "center": [
+          167.65,
+          49.56,
+          -1.72
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "post-3",
+        "name": "ITX 六角支柱 3",
+        "kind": "post",
+        "grade": "inferred",
+        "explode": [
+          0,
+          0,
+          -16
+        ],
+        "detail": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "side": "back",
+        "label": "ITX 六角支柱 3",
+        "level": "inferred",
+        "center": [
+          10.17,
+          204.5,
+          -1.72
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "post-4",
+        "name": "ITX 六角支柱 4",
+        "kind": "post",
+        "grade": "inferred",
+        "explode": [
+          0,
+          0,
+          -16
+        ],
+        "detail": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "side": "back",
+        "label": "ITX 六角支柱 4",
+        "level": "inferred",
+        "center": [
+          10.17,
+          49.56,
+          -1.72
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          6
+        ]
+      },
+      {
+        "id": "side-deck",
+        "name": "竖向定位脊与后腔",
+        "kind": "frame",
+        "grade": "inferred",
+        "explode": [
+          -16,
+          0,
+          24
+        ],
+        "detail": "分隔电源与显卡。中部后退，给前置长槽留出进风和抽拉通道。",
+        "side": "front",
+        "label": "竖向定位脊与后腔",
+        "level": "inferred",
+        "center": [
+          72.4,
+          116.56,
+          49.608
+        ],
+        "size": [
+          10.16,
+          205.67,
+          10.026
+        ]
+      },
+      {
+        "id": "psu-carrier",
+        "name": "Flex ATX 铝制支承边",
+        "kind": "bracket",
+        "grade": "inferred",
+        "explode": [
+          47,
+          19,
+          36
+        ],
+        "detail": "连接底部交流端板与内脊。进出线端均保持开放。供电侧止口依据立式实装的 1U 电源包络推定。",
+        "side": "front",
+        "label": "Flex ATX 铝制支承边",
+        "level": "inferred",
+        "center": [
+          132.42,
+          136.15,
+          27.165
+        ],
+        "size": [
+          85.81,
+          166.6,
+          47.69
+        ]
+      },
+      {
+        "id": "crown-tie",
+        "name": "机顶横向桥架",
+        "kind": "frame",
+        "grade": "inferred",
+        "explode": [
+          0,
+          43,
+          0
+        ],
+        "detail": "两端向下与中脊连接。三处索带长孔与开口上仓用于收拢余线，位置为图测推定。",
+        "side": "front",
+        "label": "机顶横向桥架",
+        "level": "inferred",
+        "center": [
+          90.9525,
+          116.554,
+          -3.325
+        ],
+        "size": [
+          177.155,
+          205.792,
+          103.69837
+        ]
+      },
+      {
+        "id": "gpu-slide",
+        "name": "显卡侧 · 三孔抽拉板",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          -34,
+          86,
+          55
+        ],
+        "detail": "从上方滑出。三处圆形通孔对准 ASUS RTX 4060 LP 风扇，风扇随显卡提供。两侧为定位窄边。",
+        "side": "front",
+        "label": "显卡侧 · 三孔抽拉板",
+        "level": "observed",
+        "center": [
+          35.2,
+          116.55,
+          57.335
+        ],
+        "size": [
+          56.655,
+          205.57998,
+          3.33
+        ]
+      },
+      {
+        "id": "gpu-lip",
+        "name": "显卡压边与凹槽",
+        "kind": "bracket",
+        "grade": "observed",
+        "explode": [
+          -13,
+          54,
+          20
+        ],
+        "detail": "窄铝边与三孔板形成拉槽。下段接入接口固定横板。",
+        "side": "front",
+        "label": "显卡压边与凹槽",
+        "level": "observed",
+        "center": [
+          65.61,
+          116.55,
+          53.755
+        ],
+        "size": [
+          4.16,
+          205.58,
+          10.29
+        ]
+      },
+      {
+        "id": "left-runner",
+        "name": "板侧外缘滑道",
+        "kind": "bracket",
+        "grade": "inferred",
+        "explode": [
+          -52,
+          15,
+          16
+        ],
+        "detail": "盖板沿上下方向滑出，开盖后可见窄槽和主板侧压边。",
+        "side": "front",
+        "label": "板侧外缘滑道",
+        "level": "inferred",
+        "center": [
+          8.655,
+          116.55,
+          0
+        ],
+        "size": [
+          17.31,
+          205.64,
+          118
+        ]
+      },
+      {
+        "id": "right-runner",
+        "name": "前侧外缘滑道",
+        "kind": "bracket",
+        "grade": "inferred",
+        "explode": [
+          52,
+          14,
+          16
+        ],
+        "detail": "一体圆弧转角分向两侧收口，外接单列散热孔板。",
+        "side": "front",
+        "label": "前侧外缘滑道",
+        "level": "inferred",
+        "center": [
+          174.35,
+          116.55,
+          0
+        ],
+        "size": [
+          17.3,
+          205.64,
+          118
+        ]
+      },
+      {
+        "id": "front-duct",
+        "name": "前侧 · 单列条形风口",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          85,
+          40,
+          0
+        ],
+        "detail": "14 条圆角通槽对应 CPU 风道。槽组偏向主板进气侧，底座刻有 FF04。",
+        "side": "front",
+        "label": "前侧 · 单列条形风口",
+        "level": "observed",
+        "center": [
+          181.1575,
+          116.55,
+          0
+        ],
+        "size": [
+          3.685,
+          205.57998,
+          105.64
+        ]
+      },
+      {
+        "id": "rear-duct",
+        "name": "后侧 · 双列条形风口",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          -84,
+          48,
+          0
+        ],
+        "detail": "主板侧 14 道，显卡侧 19 道。格栅下方为底座外部线束出口。",
+        "side": "front",
+        "label": "后侧 · 双列条形风口",
+        "level": "observed",
+        "center": [
+          1.3425,
+          116.55,
+          0
+        ],
+        "size": [
+          2.685,
+          205.57998,
+          105.65
+        ]
+      },
+      {
+        "id": "board-wide",
+        "name": "主板侧 · 宽进风板",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          32,
+          94,
+          -68
+        ],
+        "detail": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+        "side": "back",
+        "label": "主板侧 · 宽进风板",
+        "level": "observed",
+        "center": [
+          120.498,
+          116.55,
+          -57.31
+        ],
+        "size": [
+          90.284,
+          205.57998,
+          3.38
+        ]
+      },
+      {
+        "id": "board-narrow",
+        "name": "主板侧 · 窄进风板",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          -32,
+          94,
+          -68
+        ],
+        "detail": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+        "side": "back",
+        "label": "主板侧 · 窄进风板",
+        "level": "observed",
+        "center": [
+          43.982,
+          116.55,
+          -57.31
+        ],
+        "size": [
+          53.144,
+          205.57998,
+          3.38
+        ]
+      },
+      {
+        "id": "back-keeper",
+        "name": "主板格栅中压条",
+        "kind": "rail",
+        "grade": "observed",
+        "explode": [
+          0,
+          74,
+          -42
+        ],
+        "detail": "两片铝板通过窄压条定位，顶部端板闭合后限制轴向滑动。",
+        "side": "back",
+        "label": "主板格栅中压条",
+        "level": "observed",
+        "center": [
+          73.27,
+          116.55,
+          -56.935
+        ],
+        "size": [
+          5.17,
+          205.58,
+          3.8
+        ]
+      },
+      {
+        "id": "psu-fascia",
+        "name": "电源侧 · 嵌入式前板",
+        "kind": "panel",
+        "grade": "observed",
+        "explode": [
+          38,
+          34,
+          79
+        ],
+        "detail": "加工出按键浅槽、独立品牌铭牌、纵向长孔和蜂窝板台阶。纵向孔与显卡并排。",
+        "side": "front",
+        "label": "电源侧 · 嵌入式前板",
+        "level": "observed",
+        "center": [
+          122.12,
+          116.55,
+          56.44
+        ],
+        "size": [
+          90.83,
+          205.57998,
+          5.12
+        ]
+      },
+      {
+        "id": "honey-face",
+        "name": "外蜂窝 · CNC 倒角",
+        "kind": "grille",
+        "grade": "observed",
+        "explode": [
+          35,
+          23,
+          112
+        ],
+        "detail": "五列错位蜂窝，顶底截边。外板与内板的孔位对应，金属孔壁保留厚度和铣削倒角。",
+        "side": "front",
+        "label": "外蜂窝 · CNC 倒角",
+        "level": "observed",
+        "center": [
+          129.5,
+          117.15,
+          57.625
+        ],
+        "size": [
+          65.89999,
+          154.02001,
+          2.31
+        ]
+      },
+      {
+        "id": "honey-core",
+        "name": "内蜂窝 · 导热背板",
+        "kind": "grille",
+        "grade": "observed",
+        "explode": [
+          21,
+          15,
+          50
+        ],
+        "detail": "第二层蜂窝紧贴导热垫一侧。实际开孔与板厚按官方分解图和侧光实拍配准。",
+        "side": "front",
+        "label": "内蜂窝 · 导热背板",
+        "level": "observed",
+        "center": [
+          129.5,
+          117.15,
+          54.17
+        ],
+        "size": [
+          65.92999,
+          154.07,
+          4.6
+        ]
+      },
+      {
+        "id": "heat-spreader",
+        "name": "电源侧导热垫",
+        "kind": "pad",
+        "grade": "inferred",
+        "explode": [
+          19,
+          8,
+          30
+        ],
+        "detail": "依据厂商 Custom Structure 蓝色导热垫。配合 40.5 mm 电源外壳，模拟连接电源与内蜂窝。厚度和压缩量为估计。",
+        "side": "front",
+        "label": "电源侧导热垫",
+        "level": "inferred",
+        "center": [
+          129.74,
+          138.5,
+          50.93
+        ],
+        "size": [
+          57.5,
+          124,
+          1.86
+        ]
+      },
+      {
+        "id": "word-plaque",
+        "name": "XiKii INDUSTRY 嵌牌",
+        "kind": "badge",
+        "grade": "observed",
+        "explode": [
+          -11,
+          42,
+          99
+        ],
+        "detail": "独立长圆嵌牌，银色字标由下向上排列。",
+        "side": "front",
+        "label": "XiKii INDUSTRY 嵌牌",
+        "level": "observed",
+        "center": [
+          87.05,
+          65.65,
+          56.4035
+        ],
+        "size": [
+          9.8,
+          48.5,
+          4.287
+        ]
+      },
+      {
+        "id": "io-inset",
+        "name": "开关与 Type-C 共用槽",
+        "kind": "io",
+        "grade": "observed",
+        "explode": [
+          42,
+          47,
+          105
+        ],
+        "detail": "蜂窝上方窄槽内左侧为银色开关，右侧为 USB Type-C。面板下为独立控制板和开关触点。",
+        "side": "front",
+        "label": "开关与 Type-C 共用槽",
+        "level": "observed",
+        "center": [
+          129.5,
+          27.95,
+          56.77
+        ],
+        "size": [
+          65.91,
+          9.43999,
+          3.31
+        ]
+      },
+      {
+        "id": "power-key",
+        "name": "银色电源键",
+        "kind": "switch",
+        "grade": "observed",
+        "explode": [
+          29,
+          70,
+          129
+        ],
+        "detail": "圆端金属按键从独立的内槽露出，背部设压杆和轻触开关。",
+        "side": "front",
+        "label": "银色电源键",
+        "level": "observed",
+        "center": [
+          112.03,
+          27.95,
+          53.6325
+        ],
+        "size": [
+          13.02,
+          4.52,
+          10.315
+        ]
+      },
+      {
+        "id": "usb-c",
+        "name": "USB Type-C 母座",
+        "kind": "connector",
+        "grade": "observed",
+        "explode": [
+          42,
+          54,
+          126
+        ],
+        "detail": "选用 24 触点标准母座。插口朝显卡侧，前缘退入台阶。接口速率未见厂商明确标注。",
+        "side": "front",
+        "label": "USB Type-C 母座",
+        "level": "observed",
+        "center": [
+          146.97,
+          27.95,
+          53.203
+        ],
+        "size": [
+          8.94,
+          3.16,
+          10.21
+        ]
+      },
+      {
+        "id": "io-board",
+        "name": "开关与接口控制板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "explode": [
+          33,
+          67,
+          53
+        ],
+        "detail": "板长、元件、接口背侧连接方式为结构推定。保留母座插拔开口与电源键行程。",
+        "side": "front",
+        "label": "开关与接口控制板",
+        "level": "inferred",
+        "center": [
+          129.5,
+          27.95,
+          50.4575
+        ],
+        "size": [
+          62.7,
+          8.77,
+          8.555
+        ]
+      },
+      {
+        "id": "riser-host",
+        "name": "ADT · 主板端 ×16 触片",
+        "kind": "connector",
+        "grade": "inferred",
+        "explode": [
+          -22,
+          0,
+          -39
+        ],
+        "detail": "定长 ADT PCIe 3.0 转接组件，主板端采用标准 CEM ×16 金手指。以 ITX 板靠边的 PCIEX16 插口为基准。",
+        "side": "back",
+        "label": "ADT · 主板端 ×16 触片",
+        "level": "inferred",
+        "center": [
+          11.74,
+          127.55,
+          -19.1105
+        ],
+        "size": [
+          1.57,
+          88.39,
+          17.235
+        ]
+      },
+      {
+        "id": "riser-remote",
+        "name": "ADT · 半高卡端母座",
+        "kind": "connector",
+        "grade": "inferred",
+        "explode": [
+          -47,
+          0,
+          38
+        ],
+        "detail": "PCIe ×16 母座的长端指向机顶，显卡从带有双列窄槽的一侧装入。插槽触片与舌板由标准件提供。",
+        "side": "front",
+        "label": "ADT · 半高卡端母座",
+        "level": "inferred",
+        "center": [
+          74.2555,
+          130.4,
+          19.05
+        ],
+        "size": [
+          11.095,
+          89,
+          8.468
+        ]
+      },
+      {
+        "id": "riser-rail",
+        "name": "转接板定位导轨",
+        "kind": "bracket",
+        "grade": "inferred",
+        "explode": [
+          -32,
+          0,
+          32
+        ],
+        "detail": "转接板固定到中脊。成对沉孔、端部托片与螺钉随母座取下。",
+        "side": "front",
+        "label": "转接板定位导轨",
+        "level": "inferred",
+        "center": [
+          82.609,
+          130.4,
+          15.05
+        ],
+        "size": [
+          7.802,
+          104,
+          23.46
+        ]
+      },
+      {
+        "id": "adt-flex",
+        "name": "绕背折返的 ADT 排线",
+        "kind": "cable",
+        "grade": "inferred",
+        "explode": [
+          -57,
+          0,
+          -8
+        ],
+        "detail": "按装机画面构建贴近后缘的折返排线。三束线跨过板边后从显卡背面抵达母座。弧度、导体分组及实际线长为推定。",
+        "side": "back",
+        "label": "绕背折返的 ADT 排线",
+        "level": "inferred",
+        "center": [
+          42.0994,
+          127.55,
+          -7.924
+        ],
+        "size": [
+          79.56119,
+          78.30001,
+          40.658
+        ]
+      },
+      {
+        "id": "free-key",
+        "name": "开关预摆引线",
+        "kind": "cable",
+        "grade": "inferred",
+        "explode": [
+          30,
+          65,
+          51
+        ],
+        "detail": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+        "side": "front",
+        "label": "开关预摆引线",
+        "level": "inferred",
+        "center": [
+          103.81635,
+          32.36475,
+          15.45657
+        ],
+        "size": [
+          14.39092,
+          11.48177,
+          63.20368
+        ]
+      },
+      {
+        "id": "plug-key",
+        "name": "开关 · 两针端头",
+        "kind": "connector",
+        "grade": "inferred",
+        "explode": [
+          28,
+          83,
+          41
+        ],
+        "detail": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+        "side": "front",
+        "label": "开关 · 两针端头",
+        "level": "inferred",
+        "center": [
+          103.6,
+          37.6,
+          -23
+        ],
+        "size": [
+          5.08,
+          2.6,
+          14
+        ]
+      },
+      {
+        "id": "free-tc",
+        "name": "Type-C预摆引线",
+        "kind": "cable",
+        "grade": "inferred",
+        "explode": [
+          77,
+          65,
+          51
+        ],
+        "detail": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+        "side": "front",
+        "label": "Type-C预摆引线",
+        "level": "inferred",
+        "center": [
+          150.08055,
+          32.35891,
+          15.41854
+        ],
+        "size": [
+          10.8246,
+          14.75736,
+          63.52136
+        ]
+      },
+      {
+        "id": "plug-tc",
+        "name": "Type-C · Key-A 端头",
+        "kind": "connector",
+        "grade": "inferred",
+        "explode": [
+          85,
+          83,
+          41
+        ],
+        "detail": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+        "side": "front",
+        "label": "Type-C · Key-A 端头",
+        "level": "inferred",
+        "center": [
+          150.203,
+          37.6,
+          -27.55
+        ],
+        "size": [
+          13,
+          6.6,
+          23.1
+        ]
+      }
+    ],
+    "skill": {
+      "category": "chassis",
+      "scopeNote": "FF04 LP Vertical 黑色立式版。180° 翻看底面可见朝下的主板、显卡与电源窗口。仅收录厂图所列立式外壳。主板采用标准 Mini-ITX 孔位。导热垫厚度、卡槽折返半径、内轨与隐藏五金根据装机证据估算。显卡和电源需要核对指定型号、挡板及线束。",
+      "hide": [
+        "gpu-slide",
+        "psu-fascia",
+        "honey-face",
+        "honey-core",
+        "heat-spreader",
+        "word-plaque",
+        "io-inset",
+        "power-key",
+        "usb-c",
+        "io-board",
+        "free-key",
+        "plug-key",
+        "free-tc",
+        "plug-tc",
+        "top-pocket",
+        "top-bolts",
+        "lid",
+        "rear-duct"
+      ],
+      "port": [
+        -0.26,
+        -1,
+        0.25
+      ],
+      "focus": [
+        "honey-face",
+        "word-plaque",
+        "io-inset",
+        "power-key",
+        "usb-c"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "xikii-ff04-lp-vertical",
+    "sku": "FF04 LP Vertical",
+    "category": "chassis",
+    "rev": "1.0.0",
+    "hash": "v-c5bf7a717cdd43",
+    "areas": [
+      {
+        "id": "io-deck",
+        "part": "io-deck",
+        "label": "下端板 · 接口承力框",
+        "name": "下端板 · 接口承力框",
+        "subtitle": "下端板 · 接口承力框",
+        "title": "下端板 · 接口承力框",
+        "description": "主板 I/O、显卡三口固定区和电源交流入口均朝下。四角孔连接纵梁，另设底座连接孔。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "video-retainer",
+        "part": "video-retainer",
+        "label": "独立显示接口扣板",
+        "name": "独立显示接口扣板",
+        "subtitle": "独立显示接口扣板",
+        "title": "独立显示接口扣板",
+        "description": "需取下显卡原挡板，改用机箱的三颗锁钉。实装只确认同排两处 HDMI 和一处 DP 可达。保留另两处散热槽。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "psu-fix",
+        "part": "psu-fix",
+        "label": "Flex ATX 固定螺钉",
+        "name": "Flex ATX 固定螺钉",
+        "subtitle": "Flex ATX 固定螺钉",
+        "title": "Flex ATX 固定螺钉",
+        "description": "交流口与风扇出口之间留出检修面。螺孔按 ENP-8345L 外形量规和同版实装估算，牙型尚待复核。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "low-tower",
+        "part": "low-tower",
+        "label": "立式 CNC 底座",
+        "name": "立式 CNC 底座",
+        "subtitle": "立式 CNC 底座",
+        "title": "立式 CNC 底座",
+        "description": "立装专用的一体式镂空底座。两侧为横向穿线长窗，下沿在后侧留有桌面出线口。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "base"
+      },
+      {
+        "id": "foot-rails",
+        "part": "foot-rails",
+        "label": "底座锁条与脚垫承台",
+        "name": "底座锁条与脚垫承台",
+        "subtitle": "底座锁条与脚垫承台",
+        "title": "底座锁条与脚垫承台",
+        "description": "承台沿底座前后两边设置，四个安装通道分别朝下。后侧中段保持开放，允许外接线缆从底座下沿转出。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "feet",
+        "part": "feet",
+        "label": "四枚浅色防滑脚垫",
+        "name": "四枚浅色防滑脚垫",
+        "subtitle": "四枚浅色防滑脚垫",
+        "title": "四枚浅色防滑脚垫",
+        "description": "四枚浅色圆头胶脚与底座接触面分开，底部保留小字压纹。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "feet"
+      },
+      {
+        "id": "base-medallion",
+        "part": "base-medallion",
+        "label": "FF04 型号牌",
+        "name": "FF04 型号牌",
+        "subtitle": "FF04 型号牌",
+        "title": "FF04 型号牌",
+        "description": "前侧矩形凹槽内独立装入 FF04 徽牌，字形按立式实物正面复绘。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "badge"
+      },
+      {
+        "id": "top-pocket",
+        "part": "top-pocket",
+        "label": "顶部磁吸凹框",
+        "name": "顶部磁吸凹框",
+        "subtitle": "顶部磁吸凹框",
+        "title": "顶部磁吸凹框",
+        "description": "上端框压住四向滑盖。顶面为独立磁吸饰板，拆开可见横槽、定位条和沉头锁孔。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "cover"
+      },
+      {
+        "id": "top-bolts",
+        "part": "top-bolts",
+        "label": "顶盖锁钉",
+        "name": "顶盖锁钉",
+        "subtitle": "顶盖锁钉",
+        "title": "顶盖锁钉",
+        "description": "移去磁吸盖后可见两个向下的安装孔，锁钉与顶部横梁分开。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "lid",
+        "part": "lid",
+        "label": "顶部嵌板与细线",
+        "name": "顶部嵌板与细线",
+        "subtitle": "顶部嵌板与细线",
+        "title": "顶部嵌板与细线",
+        "description": "独立铝饰板落入凹框。按原厂立式图保留靠显卡侧的平行窄线。没有横版的外伸手框。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "spine",
+        "part": "spine",
+        "label": "中脊 · Mini-ITX 主板托",
+        "name": "中脊 · Mini-ITX 主板托",
+        "subtitle": "中脊 · Mini-ITX 主板托",
+        "title": "中脊 · Mini-ITX 主板托",
+        "description": "背靠背布局，主板元件朝向双片格栅。标准 ITX 四点定位。背面开窗按处理器背板、后置 SSD 与线束净空估算。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "tray"
+      },
+      {
+        "id": "post-1",
+        "part": "post-1",
+        "label": "ITX 六角支柱 1",
+        "name": "ITX 六角支柱 1",
+        "subtitle": "ITX 六角支柱 1",
+        "title": "ITX 六角支柱 1",
+        "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "post"
+      },
+      {
+        "id": "post-2",
+        "part": "post-2",
+        "label": "ITX 六角支柱 2",
+        "name": "ITX 六角支柱 2",
+        "subtitle": "ITX 六角支柱 2",
+        "title": "ITX 六角支柱 2",
+        "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "post"
+      },
+      {
+        "id": "post-3",
+        "part": "post-3",
+        "label": "ITX 六角支柱 3",
+        "name": "ITX 六角支柱 3",
+        "subtitle": "ITX 六角支柱 3",
+        "title": "ITX 六角支柱 3",
+        "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "post"
+      },
+      {
+        "id": "post-4",
+        "part": "post-4",
+        "label": "ITX 六角支柱 4",
+        "name": "ITX 六角支柱 4",
+        "subtitle": "ITX 六角支柱 4",
+        "title": "ITX 六角支柱 4",
+        "description": "标准件 M3 双母支柱，承托面距托盘 6 mm。按 Mini-ITX 孔距定位。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "post"
+      },
+      {
+        "id": "side-deck",
+        "part": "side-deck",
+        "label": "竖向定位脊与后腔",
+        "name": "竖向定位脊与后腔",
+        "subtitle": "竖向定位脊与后腔",
+        "title": "竖向定位脊与后腔",
+        "description": "分隔电源与显卡。中部后退，给前置长槽留出进风和抽拉通道。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "psu-carrier",
+        "part": "psu-carrier",
+        "label": "Flex ATX 铝制支承边",
+        "name": "Flex ATX 铝制支承边",
+        "subtitle": "Flex ATX 铝制支承边",
+        "title": "Flex ATX 铝制支承边",
+        "description": "连接底部交流端板与内脊。进出线端均保持开放。供电侧止口依据立式实装的 1U 电源包络推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "crown-tie",
+        "part": "crown-tie",
+        "label": "机顶横向桥架",
+        "name": "机顶横向桥架",
+        "subtitle": "机顶横向桥架",
+        "title": "机顶横向桥架",
+        "description": "两端向下与中脊连接。三处索带长孔与开口上仓用于收拢余线，位置为图测推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "gpu-slide",
+        "part": "gpu-slide",
+        "label": "显卡侧 · 三孔抽拉板",
+        "name": "显卡侧 · 三孔抽拉板",
+        "subtitle": "显卡侧 · 三孔抽拉板",
+        "title": "显卡侧 · 三孔抽拉板",
+        "description": "从上方滑出。三处圆形通孔对准 ASUS RTX 4060 LP 风扇，风扇随显卡提供。两侧为定位窄边。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "gpu-lip",
+        "part": "gpu-lip",
+        "label": "显卡压边与凹槽",
+        "name": "显卡压边与凹槽",
+        "subtitle": "显卡压边与凹槽",
+        "title": "显卡压边与凹槽",
+        "description": "窄铝边与三孔板形成拉槽。下段接入接口固定横板。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "left-runner",
+        "part": "left-runner",
+        "label": "板侧外缘滑道",
+        "name": "板侧外缘滑道",
+        "subtitle": "板侧外缘滑道",
+        "title": "板侧外缘滑道",
+        "description": "盖板沿上下方向滑出，开盖后可见窄槽和主板侧压边。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "right-runner",
+        "part": "right-runner",
+        "label": "前侧外缘滑道",
+        "name": "前侧外缘滑道",
+        "subtitle": "前侧外缘滑道",
+        "title": "前侧外缘滑道",
+        "description": "一体圆弧转角分向两侧收口，外接单列散热孔板。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "front-duct",
+        "part": "front-duct",
+        "label": "前侧 · 单列条形风口",
+        "name": "前侧 · 单列条形风口",
+        "subtitle": "前侧 · 单列条形风口",
+        "title": "前侧 · 单列条形风口",
+        "description": "14 条圆角通槽对应 CPU 风道。槽组偏向主板进气侧，底座刻有 FF04。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "rear-duct",
+        "part": "rear-duct",
+        "label": "后侧 · 双列条形风口",
+        "name": "后侧 · 双列条形风口",
+        "subtitle": "后侧 · 双列条形风口",
+        "title": "后侧 · 双列条形风口",
+        "description": "主板侧 14 道，显卡侧 19 道。格栅下方为底座外部线束出口。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "board-wide",
+        "part": "board-wide",
+        "label": "主板侧 · 宽进风板",
+        "name": "主板侧 · 宽进风板",
+        "subtitle": "主板侧 · 宽进风板",
+        "title": "主板侧 · 宽进风板",
+        "description": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "board-narrow",
+        "part": "board-narrow",
+        "label": "主板侧 · 窄进风板",
+        "name": "主板侧 · 窄进风板",
+        "subtitle": "主板侧 · 窄进风板",
+        "title": "主板侧 · 窄进风板",
+        "description": "独立抽拉铝板，14 道通槽与相邻面板同高。中间留出纵向滑轨。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "back-keeper",
+        "part": "back-keeper",
+        "label": "主板格栅中压条",
+        "name": "主板格栅中压条",
+        "subtitle": "主板格栅中压条",
+        "title": "主板格栅中压条",
+        "description": "两片铝板通过窄压条定位，顶部端板闭合后限制轴向滑动。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rail"
+      },
+      {
+        "id": "psu-fascia",
+        "part": "psu-fascia",
+        "label": "电源侧 · 嵌入式前板",
+        "name": "电源侧 · 嵌入式前板",
+        "subtitle": "电源侧 · 嵌入式前板",
+        "title": "电源侧 · 嵌入式前板",
+        "description": "加工出按键浅槽、独立品牌铭牌、纵向长孔和蜂窝板台阶。纵向孔与显卡并排。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "honey-face",
+        "part": "honey-face",
+        "label": "外蜂窝 · CNC 倒角",
+        "name": "外蜂窝 · CNC 倒角",
+        "subtitle": "外蜂窝 · CNC 倒角",
+        "title": "外蜂窝 · CNC 倒角",
+        "description": "五列错位蜂窝，顶底截边。外板与内板的孔位对应，金属孔壁保留厚度和铣削倒角。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "honey-core",
+        "part": "honey-core",
+        "label": "内蜂窝 · 导热背板",
+        "name": "内蜂窝 · 导热背板",
+        "subtitle": "内蜂窝 · 导热背板",
+        "title": "内蜂窝 · 导热背板",
+        "description": "第二层蜂窝紧贴导热垫一侧。实际开孔与板厚按官方分解图和侧光实拍配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "grille"
+      },
+      {
+        "id": "heat-spreader",
+        "part": "heat-spreader",
+        "label": "电源侧导热垫",
+        "name": "电源侧导热垫",
+        "subtitle": "电源侧导热垫",
+        "title": "电源侧导热垫",
+        "description": "依据厂商 Custom Structure 蓝色导热垫。配合 40.5 mm 电源外壳，模拟连接电源与内蜂窝。厚度和压缩量为估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pad"
+      },
+      {
+        "id": "word-plaque",
+        "part": "word-plaque",
+        "label": "XiKii INDUSTRY 嵌牌",
+        "name": "XiKii INDUSTRY 嵌牌",
+        "subtitle": "XiKii INDUSTRY 嵌牌",
+        "title": "XiKii INDUSTRY 嵌牌",
+        "description": "独立长圆嵌牌，银色字标由下向上排列。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "badge"
+      },
+      {
+        "id": "io-inset",
+        "part": "io-inset",
+        "label": "开关与 Type-C 共用槽",
+        "name": "开关与 Type-C 共用槽",
+        "subtitle": "开关与 Type-C 共用槽",
+        "title": "开关与 Type-C 共用槽",
+        "description": "蜂窝上方窄槽内左侧为银色开关，右侧为 USB Type-C。面板下为独立控制板和开关触点。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "io"
+      },
+      {
+        "id": "power-key",
+        "part": "power-key",
+        "label": "银色电源键",
+        "name": "银色电源键",
+        "subtitle": "银色电源键",
+        "title": "银色电源键",
+        "description": "圆端金属按键从独立的内槽露出，背部设压杆和轻触开关。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "switch"
+      },
+      {
+        "id": "usb-c",
+        "part": "usb-c",
+        "label": "USB Type-C 母座",
+        "name": "USB Type-C 母座",
+        "subtitle": "USB Type-C 母座",
+        "title": "USB Type-C 母座",
+        "description": "选用 24 触点标准母座。插口朝显卡侧，前缘退入台阶。接口速率未见厂商明确标注。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "io-board",
+        "part": "io-board",
+        "label": "开关与接口控制板",
+        "name": "开关与接口控制板",
+        "subtitle": "开关与接口控制板",
+        "title": "开关与接口控制板",
+        "description": "板长、元件、接口背侧连接方式为结构推定。保留母座插拔开口与电源键行程。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "riser-host",
+        "part": "riser-host",
+        "label": "ADT · 主板端 ×16 触片",
+        "name": "ADT · 主板端 ×16 触片",
+        "subtitle": "ADT · 主板端 ×16 触片",
+        "title": "ADT · 主板端 ×16 触片",
+        "description": "定长 ADT PCIe 3.0 转接组件，主板端采用标准 CEM ×16 金手指。以 ITX 板靠边的 PCIEX16 插口为基准。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-remote",
+        "part": "riser-remote",
+        "label": "ADT · 半高卡端母座",
+        "name": "ADT · 半高卡端母座",
+        "subtitle": "ADT · 半高卡端母座",
+        "title": "ADT · 半高卡端母座",
+        "description": "PCIe ×16 母座的长端指向机顶，显卡从带有双列窄槽的一侧装入。插槽触片与舌板由标准件提供。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-rail",
+        "part": "riser-rail",
+        "label": "转接板定位导轨",
+        "name": "转接板定位导轨",
+        "subtitle": "转接板定位导轨",
+        "title": "转接板定位导轨",
+        "description": "转接板固定到中脊。成对沉孔、端部托片与螺钉随母座取下。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "adt-flex",
+        "part": "adt-flex",
+        "label": "绕背折返的 ADT 排线",
+        "name": "绕背折返的 ADT 排线",
+        "subtitle": "绕背折返的 ADT 排线",
+        "title": "绕背折返的 ADT 排线",
+        "description": "按装机画面构建贴近后缘的折返排线。三束线跨过板边后从显卡背面抵达母座。弧度、导体分组及实际线长为推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "free-key",
+        "part": "free-key",
+        "label": "开关预摆引线",
+        "name": "开关预摆引线",
+        "subtitle": "开关预摆引线",
+        "title": "开关预摆引线",
+        "description": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "plug-key",
+        "part": "plug-key",
+        "label": "开关 · 两针端头",
+        "name": "开关 · 两针端头",
+        "subtitle": "开关 · 两针端头",
+        "title": "开关 · 两针端头",
+        "description": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "free-tc",
+        "part": "free-tc",
+        "label": "Type-C预摆引线",
+        "name": "Type-C预摆引线",
+        "subtitle": "Type-C预摆引线",
+        "title": "Type-C预摆引线",
+        "description": "空箱预摆线端。装入主板后停用此姿态，改按对应插座求解。可见段从接口背面绕向上方收线区。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "plug-tc",
+        "part": "plug-tc",
+        "label": "Type-C · Key-A 端头",
+        "name": "Type-C · Key-A 端头",
+        "subtitle": "Type-C · Key-A 端头",
+        "title": "Type-C · Key-A 端头",
+        "description": "空箱预摆的主板侧插头，按接口类型配置标准端子。接头尺寸为标准件近似。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "connector"
+      }
+    ],
+    "scope": "FF04 LP Vertical 黑色立式版。180° 翻看底面可见朝下的主板、显卡与电源窗口。仅收录厂图所列立式外壳。主板采用标准 Mini-ITX 孔位。导热垫厚度、卡槽折返半径、内轨与隐藏五金根据装机证据估算。显卡和电源需要核对指定型号、挡板及线束。",
+    "width": 183,
+    "height": 276,
+    "depth": 118,
+    "missing": [],
+    "dies": []
+  },
+  "chassis": {
+    "modelLimits": {
+      "gpu": {
+        "ids": [
+          "asus-rtx-4060-lp"
+        ],
+        "label": "ASUS RTX4060-8G-LP"
+      },
+      "psu": {
+        "ids": [
+          "enhance-enp-8345l"
+        ],
+        "label": "Enhance ENP-8345L · 立式实装"
+      },
+      "maxMemoryHeight": 43
+    },
+    "frontIO": [
+      {
+        "at": [
+          110.64,
+          18.2,
+          -47.049
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+        "hide": [
+          "plug-key",
+          "free-key"
+        ],
+        "radius": 1.08,
+        "type": "panel",
+        "pins": 2,
+        "length": 218
+      },
+      {
+        "at": [
+          110.05,
+          55.47,
+          -47.049
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+        "hide": [
+          "plug-tc",
+          "free-tc"
+        ],
+        "radius": 2.13,
+        "type": "typeE",
+        "length": 220
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "power-entry",
+          "owner": "spine",
+          "label": "电源尾部宽窗",
+          "role": "window",
+          "at": [
+            96.34,
+            19.9,
+            -2.3
+          ],
+          "size": [
+            20.1,
+            93.1,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              96.34,
+              19.9,
+              -2.3
+            ],
+            "size": [
+              16.6,
+              89.6,
+              2.04
+            ]
+          }
+        },
+        {
+          "id": "card-entry",
+          "owner": "spine",
+          "label": "显卡侧六针短线窗",
+          "role": "window",
+          "at": [
+            99.7,
+            -70.65,
+            -2.3
+          ],
+          "size": [
+            15.7,
+            22.6,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              99.7,
+              -70.65,
+              -2.3
+            ],
+            "size": [
+              12.2,
+              19.1,
+              2.04
+            ]
+          }
+        },
+        {
+          "id": "eps-edge",
+          "owner": "spine",
+          "label": "板顶侧背部短窗",
+          "role": "window",
+          "at": [
+            14.15,
+            68.55,
+            -2.3
+          ],
+          "size": [
+            89,
+            16.7,
+            19
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              14.15,
+              68.55,
+              -2.3
+            ],
+            "size": [
+              85.5,
+              13.2,
+              2.04
+            ]
+          }
+        },
+        {
+          "id": "tower-cap",
+          "owner": "crown-tie",
+          "label": "顶部余线区",
+          "role": "slack",
+          "at": [
+            112.5,
+            17.3,
+            -17.5
+          ],
+          "size": [
+            13.2,
+            114,
+            22
+          ]
+        },
+        {
+          "id": "ram-edge",
+          "owner": "spine",
+          "label": "内存外侧回弯",
+          "role": "channel",
+          "at": [
+            94.4,
+            32.4,
+            26.6
+          ],
+          "size": [
+            18.6,
+            64.7,
+            37.5
+          ]
+        },
+        {
+          "id": "edge-eps",
+          "owner": "spine",
+          "label": "主板上缘线梳通道",
+          "role": "channel",
+          "at": [
+            23.8,
+            76.8,
+            33.8
+          ],
+          "size": [
+            136.4,
+            12.3,
+            16.7
+          ]
+        },
+        {
+          "id": "board-io",
+          "owner": "spine",
+          "label": "板侧接口过渡",
+          "role": "channel",
+          "at": [
+            100.3,
+            -40.8,
+            27.5
+          ],
+          "size": [
+            12.6,
+            66.5,
+            39.5
+          ]
+        },
+        {
+          "id": "gpu-tail",
+          "owner": "crown-tie",
+          "label": "显卡六针尾端",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            116.06,
+            -44.7,
+            -25.8
+          ],
+          "size": [
+            12.07,
+            61.3,
+            18.2
+          ]
+        },
+        {
+          "id": "base-out",
+          "owner": "low-tower",
+          "label": "底座后缘引出口",
+          "role": "window",
+          "at": [
+            -130.4,
+            -88.2,
+            0
+          ],
+          "size": [
+            13.8,
+            6.5,
+            79.84
+          ],
+          "axis": 1,
+          "gate": {
+            "at": [
+              -130.4,
+              -88.2,
+              0
+            ],
+            "size": [
+              9.3,
+              6.5,
+              74.5
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "top-tie",
+          "owner": "crown-tie",
+          "label": "顶部桥架中扎带孔",
+          "role": "anchor",
+          "at": [
+            120.9,
+            0,
+            -2.3
+          ],
+          "size": [
+            6.55,
+            31.47,
+            7.19
+          ],
+          "style": "loop",
+          "tieSlot": {
+            "at": [
+              123.197,
+              0,
+              -2.3
+            ],
+            "size": [
+              2.29,
+              28.1,
+              3.46
+            ],
+            "axis": 0,
+            "maxWidth": 4.8,
+            "maxThickness": 1.05
+          },
+          "thickness": 2.29
+        }
+      ],
+      "patterns": [
+        {
+          "id": "lp-atx",
+          "label": "主板 24 针 · 从托板宽窗折回",
+          "family": "atx",
+          "via": [
+            "power-entry",
+            "ram-edge"
+          ],
+          "steps": [
+            "先将短线接到电源模组端，插头从上方宽窗进入板侧。",
+            "短弧回接内存外侧的 24 针。避免卡扣顶住格栅。"
+          ],
+          "evidence": [
+            "rog-cut",
+            "rog-atx",
+            "loom-atx"
+          ]
+        },
+        {
+          "id": "lp-eps",
+          "label": "处理器 8 针 · 沿板缘走线",
+          "family": "eps",
+          "via": [
+            "power-entry",
+            "edge-eps"
+          ],
+          "steps": [
+            "从电源侧进托板上端的宽窗，分出 8 针支路。",
+            "按插座方向沿主板上缘排线。在后置接口罩前弯回，先插电源再落格栅。线梳避开散热风扇。"
+          ],
+          "evidence": [
+            "rog-cut",
+            "rog-eps",
+            "loom-eps"
+          ]
+        },
+        {
+          "id": "lp-gpu",
+          "label": "半高卡 · 尾端六针",
+          "family": "gpu",
+          "via": [
+            "tower-cap",
+            "gpu-tail"
+          ],
+          "steps": [
+            "先核对短接头的尾部转弯余量，接入显卡尾端的 6 针。",
+            "沿顶部空隙理顺余线，避开三个圆孔和抽拉轨。顶盖不能压线。",
+            "同机芯另见从托盘宽窗经内存外侧回穿显卡侧小窗的走法，须先核对线头和弯折空间。"
+          ],
+          "evidence": [
+            "mk-gpu",
+            "mk-pack",
+            "loom-card",
+            "loom-turn"
+          ]
+        },
+        {
+          "id": "lp-type-e",
+          "label": "前置 USB-C · 板侧边缘",
+          "family": "type-e",
+          "via": [
+            "power-entry",
+            "board-io"
+          ],
+          "steps": [
+            "从面板背面引线，过上端宽窗。",
+            "沿主板侧缘走到 Type-E 插座，先对准缺口。线缆弯位为推估。"
+          ],
+          "evidence": [
+            "loom-usb",
+            "mk-pack"
+          ]
+        },
+        {
+          "id": "lp-panel",
+          "label": "电源键 · 贴板边入针座",
+          "family": "panel",
+          "via": [
+            "power-entry",
+            "board-io"
+          ],
+          "steps": [
+            "细线从顶部接口板绕至宽窗，和 USB 线分开固定。",
+            "按主板手册定位电源键双针，接好后把多余线收在顶端。"
+          ],
+          "evidence": [
+            "rog-key",
+            "mk-key"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "rog-cut",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 7660B 定制线",
+          "author": "不高兴的sai",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板未落位时能看到电源尾端的线束穿过托盘宽窗，母端朝主板外缘。使用的是另一电源批次。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 181,
+          "end": 188
+        },
+        {
+          "id": "rog-atx",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 7660B 定制线",
+          "author": "不高兴的sai",
+          "scope": "series",
+          "family": "atx",
+          "visible": "partial",
+          "note": "24 针主线束沿内存外侧短回弯接入，靠端仓的线梳约束弧形。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 194,
+          "end": 198
+        },
+        {
+          "id": "loom-atx",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 定制梳理线",
+          "author": "嘻哈之嘻嘻哈哈（转载）",
+          "scope": "series",
+          "family": "atx",
+          "visible": "partial",
+          "note": "主板 24 针从端部宽窗出线，在内存外边缘短弧折回。此机并非立式，线梳布局只作参考。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 230,
+          "end": 238
+        },
+        {
+          "id": "rog-eps",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 7660B 定制线",
+          "author": "不高兴的sai",
+          "scope": "series",
+          "family": "eps",
+          "visible": "partial",
+          "note": "CPU 电源接近板角的 8 针，从板边进入，背面和短线压接端被遮挡。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 190,
+          "end": 194
+        },
+        {
+          "id": "loom-eps",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 定制梳理线",
+          "author": "嘻哈之嘻嘻哈哈（转载）",
+          "scope": "series",
+          "family": "eps",
+          "visible": "partial",
+          "note": "8 针线束在 24 针旁转向，沿主板外缘绕到靠近后置 I/O 的插头。可见多处分线梳。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 235,
+          "end": 253
+        },
+        {
+          "id": "mk-gpu",
+          "url": "https://www.bilibili.com/video/BV1vr421M7FL/",
+          "build": "厂长样机 · FF04 LP",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "同款半高卡的电源插头从卡尾接入，接好后余线留在卡尾与端板之间。电源端受遮挡。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 310,
+          "end": 327
+        },
+        {
+          "id": "mk-pack",
+          "url": "https://www.bilibili.com/video/BV1vr421M7FL/",
+          "build": "厂长样机 · FF04 LP",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "卡尾和接口盖之间收拢余线。装盖前把线留在端仓内，未测捆扎位置。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 357,
+          "end": 370
+        },
+        {
+          "id": "loom-card",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 定制梳理线",
+          "author": "嘻哈之嘻嘻哈哈（转载）",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "同机芯小窗处露出短六针，先接卡尾再将显卡压入转接座。立式 8345L 的实际弯头须另核。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 255,
+          "end": 260
+        },
+        {
+          "id": "loom-turn",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 定制梳理线",
+          "author": "嘻哈之嘻嘻哈哈（转载）",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "横版定制线由托板大窗在上端横向折返，绕过内存后从显卡小窗引入。立式样机仅确认卡尾一段。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 295,
+          "end": 298
+        },
+        {
+          "id": "loom-usb",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 定制梳理线",
+          "author": "嘻哈之嘻嘻哈哈（转载）",
+          "scope": "series",
+          "family": "type-e",
+          "visible": "partial",
+          "note": "面板线在内存外侧进入主板边缘区域，可见接口和短段线身。端板内的转弯为推定。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 285,
+          "end": 294
+        },
+        {
+          "id": "rog-key",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 7660B 定制线",
+          "author": "不高兴的sai",
+          "scope": "series",
+          "family": "panel",
+          "visible": "partial",
+          "note": "细线从板边接入面板排针，固定点不清。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 198,
+          "end": 202
+        },
+        {
+          "id": "mk-key",
+          "url": "https://www.bilibili.com/video/BV1vr421M7FL/",
+          "build": "厂长样机 · FF04 LP",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "panel",
+          "visible": "partial",
+          "note": "面板背后引出细线，扣好开关插头再理顺靠端板的余线，针脚与机内后段不清楚。",
+          "layout": "FF04 LP 共用机芯 · 横式视频",
+          "start": 342,
+          "end": 354
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -81.45,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          -41.9,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -41.9,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          -32.7,
+          -83,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -41.9,
+          -59.8,
+          -3.32
+        ],
+        "max": [
+          -32.7,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -32.7,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          -31.1,
+          -83,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -32.7,
+          -59.8,
+          -3.32
+        ],
+        "max": [
+          -31.1,
+          -47.1,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -32.7,
+          43.9,
+          -3.32
+        ],
+        "max": [
+          -31.1,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -31.1,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          52.95,
+          -83,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -31.1,
+          -59.8,
+          -3.32
+        ],
+        "max": [
+          52.95,
+          -47.1,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -31.1,
+          43.9,
+          -3.32
+        ],
+        "max": [
+          52.95,
+          61,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          -31.1,
+          76.1,
+          -3.32
+        ],
+        "max": [
+          52.95,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          52.95,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          53.9,
+          -47.1,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          52.95,
+          43.9,
+          -3.32
+        ],
+        "max": [
+          53.9,
+          61,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          52.95,
+          76.1,
+          -3.32
+        ],
+        "max": [
+          53.9,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          53.9,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          59.4,
+          61,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          53.9,
+          76.1,
+          -3.32
+        ],
+        "max": [
+          59.4,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          59.4,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          88.04,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          88.04,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          93.6,
+          -24.9,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          88.04,
+          64.7,
+          -3.32
+        ],
+        "max": [
+          93.6,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          93.6,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          104.64,
+          -80.2,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          93.6,
+          -61.1,
+          -3.32
+        ],
+        "max": [
+          104.64,
+          -24.9,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          93.6,
+          64.7,
+          -3.32
+        ],
+        "max": [
+          104.64,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          104.64,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          105.8,
+          -80.2,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          104.64,
+          -61.1,
+          -3.32
+        ],
+        "max": [
+          105.8,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "托盘及穿线窗边缘",
+        "min": [
+          105.8,
+          -86.88,
+          -3.32
+        ],
+        "max": [
+          110.97,
+          86.88,
+          -1.28
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "前折边",
+        "min": [
+          -81.415,
+          86.8885,
+          -6.77
+        ],
+        "max": [
+          110.755,
+          88.1235,
+          -0.615
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "后折边",
+        "min": [
+          -81.415,
+          -88.1235,
+          -6.77
+        ],
+        "max": [
+          110.755,
+          -86.8885,
+          -0.615
+        ]
+      },
+      {
+        "owner": "top-pocket",
+        "label": "顶盖底壁",
+        "min": [
+          124.35,
+          -90,
+          -55.99
+        ],
+        "max": [
+          129.4,
+          90,
+          55.99
+        ]
+      },
+      {
+        "owner": "crown-tie",
+        "label": "顶端固定桥",
+        "min": [
+          122.052,
+          -85,
+          -10.99
+        ],
+        "max": [
+          124.342,
+          85,
+          6.39
+        ]
+      },
+      {
+        "owner": "crown-tie",
+        "label": "前部上支座",
+        "min": [
+          111.025,
+          82.595,
+          -8.955
+        ],
+        "max": [
+          121.975,
+          85.665,
+          4.355
+        ]
+      },
+      {
+        "owner": "crown-tie",
+        "label": "后部上支座",
+        "min": [
+          111.025,
+          -85.665,
+          -8.955
+        ],
+        "max": [
+          121.975,
+          -82.595,
+          4.355
+        ]
+      },
+      {
+        "owner": "side-deck",
+        "label": "显卡侧定位脊",
+        "min": [
+          -81.395,
+          -24.18,
+          -50.445
+        ],
+        "max": [
+          124.275,
+          -14.02,
+          -44.595
+        ]
+      },
+      {
+        "owner": "front-duct",
+        "label": "单列侧窗",
+        "min": [
+          -81.34,
+          88.25,
+          -52.82
+        ],
+        "max": [
+          124.24,
+          91.5,
+          52.82
+        ]
+      },
+      {
+        "owner": "rear-duct",
+        "label": "双列侧窗",
+        "min": [
+          -81.34,
+          -91.5,
+          -52.825
+        ],
+        "max": [
+          124.24,
+          -89.43,
+          52.825
+        ]
+      },
+      {
+        "owner": "io-board",
+        "label": "前置接口板",
+        "min": [
+          105.665,
+          6.65,
+          -48.098
+        ],
+        "max": [
+          114.435,
+          69.35,
+          -47.049
+        ]
+      },
+      {
+        "owner": "gpu-lip",
+        "label": "显卡盖板滑座",
+        "min": [
+          -81.34,
+          -27.97,
+          -56.07
+        ],
+        "max": [
+          124.24,
+          -23.81,
+          -48.61
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源托架",
+        "min": [
+          -81.45,
+          -1.9849999999999999,
+          -51.01
+        ],
+        "max": [
+          85.15,
+          0.02499999999999991,
+          -3.33
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源托架",
+        "min": [
+          -81.45,
+          81.815,
+          -51.01
+        ],
+        "max": [
+          85.15,
+          83.82499999999999,
+          -3.33
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源横撑",
+        "min": [
+          -74.95,
+          0.155,
+          -9.5
+        ],
+        "max": [
+          -68.05,
+          81.665,
+          -3.32
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源横撑",
+        "min": [
+          74.14999999999999,
+          0.155,
+          -9.5
+        ],
+        "max": [
+          81.05,
+          81.665,
+          -3.32
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "打开上仓",
+        "steps": [
+          "提起顶部磁吸饰板，取下顶盖锁钉。沿滑道抽出机身侧板。",
+          "把底座与下端板分开，先确认板卡与显卡朝下的接口。"
+        ],
+        "url": "https://www.bilibili.com/video/BV18Hx2evEAW/?t=138"
+      },
+      {
+        "label": "电源和主板",
+        "steps": [
+          "将电源交流端朝下装入窄仓，保持热垫与外壳接触。把短线引向上仓。",
+          "将板边 EPS 线引到 CPU 供电插座附近。主板落到四柱后接 24 针与开关、Type-C 引线。"
+        ],
+        "url": "https://www.bilibili.com/video/BV18Hx2evEAW/?t=181"
+      },
+      {
+        "label": "延长线与显卡",
+        "steps": [
+          "接妥主板端 PCIe 延长线，排线贴后缘折回。",
+          "拆去显卡原挡板，压入专用转接座后，从下方核对三颗固定螺丝和三个视频口。接好 6 针供电。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1vr421M7FL/?t=281"
+      },
+      {
+        "label": "收线与底座",
+        "steps": [
+          "把余线沿内脊上沿收好，避开风扇、滑盖与盖板压边。逐面插回侧盖。",
+          "先试插外部线缆，再锁立式底座。线束沿底部窗口合拢，从背面下沿离开。"
+        ],
+        "url": "https://m.xikii.com/uplink/post/82"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "FF04 LP Vertical · I/O 下置",
+    "sideInnerZ": {
+      "positive": 56.14,
+      "negative": -56.08
+    },
+    "size": [
+      276,
+      183,
+      118
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 40,
+    "maxGpu": 188,
+    "gpuH": 69,
+    "gpuD": 39,
+    "gpuSupport": [
+      "ASUS RTX4060-8G-LP",
+      "GeForce RTX 4060 LP BRK 8GB GDDR6"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 165,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "无独立风扇挂位。显卡自带三扇对准侧板三个圆孔。",
+    "desc": "专用立式底座，I/O 与交流端朝下。背靠背机芯，显卡移除原挡板后通过 ADT 延长线装入。底座线缆从后缘引出。",
+    "manual": "https://xikii.com/products/xikii-industry-mini",
+    "mounts": {
+      "board": {
+        "at": [
+          -76.66,
+          82.5,
+          6.32
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "postTemplate": "post-1",
+        "holes": [
+          [
+            -43.64,
+            76.15,
+            4.72
+          ],
+          [
+            88.44,
+            76.15,
+            4.72
+          ],
+          [
+            -66.5,
+            -81.33,
+            4.72
+          ],
+          [
+            88.44,
+            -81.33,
+            4.72
+          ]
+        ],
+        "io": {
+          "min": [
+            -87.45,
+            -75.65,
+            2.38
+          ],
+          "max": [
+            -81.45,
+            87.72,
+            50.18
+          ]
+        },
+        "owner": "spine",
+        "trayZ": -1.28,
+        "trayWindows": [
+          {
+            "id": "cpu-cut",
+            "min": [
+              -33.1,
+              -48.6
+            ],
+            "max": [
+              54.3,
+              45.4
+            ],
+            "backZ": -8.9
+          },
+          {
+            "id": "rear-ssd",
+            "min": [
+              -42.4,
+              -85
+            ],
+            "max": [
+              53.45,
+              -57.8
+            ],
+            "backZ": -10.92
+          },
+          {
+            "id": "eps-side",
+            "min": [
+              -31.6,
+              59.4
+            ],
+            "max": [
+              59.9,
+              77.7
+            ],
+            "backZ": -9.38
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -81.45,
+          -15.8,
+          -16.55
+        ],
+        "lowProfile": true,
+        "slots": 2,
+        "owner": "video-retainer",
+        "riser": {
+          "owner": "riser-remote",
+          "at": [
+            7.6,
+            -15.8,
+            -19.05
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 3,
+          "lanes": 16,
+          "host": {
+            "owner": "riser-host",
+            "at": [
+              10.45,
+              -79.76,
+              10.493
+            ]
+          },
+          "positions": [
+            {
+              "id": "lp-adt",
+              "label": "ADT PCIe 3.0 ×16 · 半高",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 188,
+              "gpuD": 39,
+              "firstSlot": 0,
+              "url": "https://xikii.com/products/xikii-industry-mini"
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          -81.45,
+          40.9,
+          -29.75
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "owner": "psu-carrier",
+        "across": [
+          0,
+          -1,
+          0
+        ],
+        "inspect": [
+          "psu-carrier",
+          "io-deck",
+          "heat-spreader"
+        ],
+        "positions": [
+          {
+            "id": "vertical-flex",
+            "label": "立式 1U · 交流口朝下",
+            "note": "以立版实装 ENP-8345L 为准。普通 1U 需另核侧壁、进风与交流口。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              165,
+              165
+            ],
+            "url": "https://m.xikii.com/uplink/post/82"
+          }
+        ]
+      },
+      "fans": []
+    },
+    "groups": {
+      "open": [
+        "board-wide",
+        "board-narrow",
+        "back-keeper"
+      ],
+      "frame": [
+        "low-tower",
+        "foot-rails",
+        "feet",
+        "base-medallion",
+        "top-pocket",
+        "top-bolts",
+        "lid",
+        "gpu-slide",
+        "front-duct",
+        "rear-duct",
+        "board-wide",
+        "board-narrow",
+        "back-keeper",
+        "psu-fascia",
+        "honey-face",
+        "honey-core",
+        "heat-spreader",
+        "word-plaque",
+        "io-inset",
+        "power-key",
+        "usb-c",
+        "io-board",
+        "free-key",
+        "plug-key",
+        "free-tc",
+        "plug-tc"
+      ],
+      "sideBracket": [],
+      "rearBracket": [
+        "io-deck",
+        "video-retainer",
+        "left-runner",
+        "rear-duct"
+      ],
+      "top": [
+        "top-pocket",
+        "top-bolts",
+        "lid"
+      ],
+      "front": [
+        "right-runner",
+        "front-duct"
+      ],
+      "bottom": [
+        "low-tower",
+        "foot-rails",
+        "feet",
+        "base-medallion"
+      ],
+      "power": [
+        "psu-fix",
+        "psu-carrier",
+        "psu-fascia",
+        "honey-face",
+        "honey-core",
+        "heat-spreader"
+      ],
+      "back": [
+        "gpu-slide",
+        "psu-fascia",
+        "honey-face",
+        "honey-core",
+        "heat-spreader",
+        "word-plaque",
+        "io-inset",
+        "power-key",
+        "usb-c",
+        "io-board",
+        "free-key",
+        "plug-key",
+        "free-tc",
+        "plug-tc"
+      ],
+      "looseCable": [
+        "free-key",
+        "plug-key",
+        "free-tc",
+        "plug-tc"
+      ],
+      "accessories": []
+    },
+    "notes": [
+      "机箱无独立风扇挂位。卡侧圆孔不支持安装额外风扇。",
+      "显卡拆去原挡板后用三颗螺钉固定。只对标称 ASUS 型号建立几何依据。",
+      "实装前请核实 6 针插头和主板边缘供电线长度。立式出线空间有限，长插头和粗护套应先试装。",
+      "底座开窗、隐藏紧固件、装机方向与线束按参考图及同机芯实装估算。",
+      "带竖装扩展板的 Mini-ITX 需另核侧板净空。实库 MPG Z890I EDGE TI WIFI 的 XPANDER 与主板侧格栅相交。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "upright",
+      "options": [
+        {
+          "id": "upright",
+          "label": "立式底座 · 接口朝下",
+          "url": "https://xikii.com/products/xikii-industry-mini",
+          "rotation": [
+            180,
+            0,
+            -90
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "upright",
+            "chassis": "xikii-ff04-lp-vertical",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "drive": "s990-2tb-bare"
+          }
+        }
+      ]
+    }
+  }
+}

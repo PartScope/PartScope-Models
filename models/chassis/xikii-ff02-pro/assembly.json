@@ -1,0 +1,3966 @@
+{
+  "name": "For Fun 02 PRO",
+  "info": {
+    "modelLimits": {
+      "board": {
+        "ids": [
+          "maxsun-diy-ape-h610-king"
+        ],
+        "label": "铭瑄 DIY-APE H610 KING · YTX 背插"
+      },
+      "gpu": {
+        "ids": [
+          "asus-dual-rtx-3060-ti-white"
+        ],
+        "label": "ASUS Dual RTX 3060 Ti 雪豹白 · 双 8 针"
+      },
+      "psu": {
+        "ids": [
+          "enhance-enp-7660b-custom"
+        ],
+        "label": "益衡 ENP-7660B 600 W · 改模组与专用线"
+      }
+    },
+    "frontIO": [
+      {
+        "at": [
+          1.09,
+          -70.89,
+          -27.09
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+        "hide": [
+          "plug-hdr",
+          "free-hdr"
+        ],
+        "radius": 2.32,
+        "type": "usb3",
+        "length": 203
+      },
+      {
+        "at": [
+          21.04,
+          -70.89,
+          -27.09
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+        "hide": [
+          "plug-low",
+          "free-low"
+        ],
+        "radius": 1.78,
+        "type": "usb2",
+        "length": 182
+      },
+      {
+        "at": [
+          42.47,
+          -70.89,
+          -27.09
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+        "hide": [
+          "plug-audio",
+          "free-audio"
+        ],
+        "radius": 1.59,
+        "type": "audio",
+        "length": 219
+      },
+      {
+        "at": [
+          64.12,
+          -70.89,
+          -27.09
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+        "hide": [
+          "plug-tc",
+          "free-tc"
+        ],
+        "radius": 2.04,
+        "type": "typeE",
+        "length": 136
+      },
+      {
+        "at": [
+          85.05,
+          -70.89,
+          -27.09
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+        "hide": [
+          "plug-key",
+          "free-key"
+        ],
+        "radius": 1.08,
+        "type": "panel",
+        "pins": 2,
+        "length": 97
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "supply-end",
+          "owner": "psu-carrier",
+          "label": "模组端上方回弯区",
+          "role": "slack",
+          "at": [
+            122.75,
+            82.82,
+            -5.33
+          ],
+          "size": [
+            36.2,
+            10.01,
+            64.24
+          ]
+        },
+        {
+          "id": "upper-line",
+          "owner": "top-guide",
+          "label": "背插板顶边通道",
+          "role": "channel",
+          "at": [
+            6.26,
+            79.35,
+            -28.1
+          ],
+          "size": [
+            191.86,
+            13.41,
+            24.2
+          ]
+        },
+        {
+          "id": "eps-plug",
+          "owner": "board-stop",
+          "label": "转接耳内侧的 CPU 8 针",
+          "role": "channel",
+          "at": [
+            -91.21,
+            82.25,
+            -23.44
+          ],
+          "size": [
+            18.36,
+            10.91,
+            21.86
+          ]
+        },
+        {
+          "id": "below-rail",
+          "owner": "board-stop",
+          "label": "远离扇叶的上缘出口",
+          "role": "window",
+          "at": [
+            -5.91,
+            83.18,
+            3.71
+          ],
+          "size": [
+            31.11,
+            9.64,
+            20.44
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -5.91,
+              89.93,
+              3.71
+            ],
+            "size": [
+              16.53,
+              3.57,
+              2.21
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "near-atx",
+          "owner": "psu-carrier",
+          "label": "24 针短回弯",
+          "role": "channel",
+          "at": [
+            96.31,
+            46.58,
+            -21.43
+          ],
+          "size": [
+            16.89,
+            52.34,
+            22.2
+          ]
+        },
+        {
+          "id": "power-drop",
+          "owner": "psu-carrier",
+          "label": "显卡尾端下行线槽",
+          "role": "channel",
+          "at": [
+            94.41,
+            10.08,
+            -37.12
+          ],
+          "size": [
+            17.19,
+            124.92,
+            11.32
+          ]
+        },
+        {
+          "id": "card-room",
+          "owner": "io-board",
+          "label": "端子板前的分支空隙",
+          "role": "channel",
+          "at": [
+            63.2,
+            -73.69,
+            -15.5
+          ],
+          "size": [
+            48.08,
+            24.61,
+            17.79
+          ],
+          "branch": true
+        },
+        {
+          "id": "face-pocket",
+          "owner": "io-board",
+          "label": "面板端子背面余量",
+          "role": "slack",
+          "at": [
+            40.91,
+            -69.95,
+            -21.1
+          ],
+          "size": [
+            103.53,
+            19.4,
+            10.11
+          ]
+        },
+        {
+          "id": "near-19",
+          "owner": "psu-carrier",
+          "label": "主板 19 针端",
+          "role": "channel",
+          "at": [
+            97.02,
+            1.78,
+            -19.45
+          ],
+          "size": [
+            13.27,
+            23.99,
+            19.24
+          ]
+        },
+        {
+          "id": "near-c",
+          "owner": "psu-carrier",
+          "label": "主板 Type-E 低位",
+          "role": "channel",
+          "at": [
+            91.35,
+            -17.96,
+            -17.9
+          ],
+          "size": [
+            15.62,
+            17.95,
+            18.37
+          ]
+        },
+        {
+          "id": "usb-low",
+          "owner": "psu-carrier",
+          "label": "USB 3 线背后",
+          "role": "channel",
+          "at": [
+            88.69,
+            -8.7,
+            -10.56
+          ],
+          "size": [
+            9.65,
+            18.42,
+            11.81
+          ]
+        },
+        {
+          "id": "board-corner",
+          "owner": "spine",
+          "label": "主板背面下角排针",
+          "role": "channel",
+          "at": [
+            93.23,
+            -59.78,
+            -12.97
+          ],
+          "size": [
+            15.8,
+            13.8,
+            21.2
+          ]
+        },
+        {
+          "id": "sound-lane",
+          "owner": "spine",
+          "label": "宽排线内侧音频通路",
+          "role": "channel",
+          "at": [
+            -52.31,
+            -65.44,
+            -0.39
+          ],
+          "size": [
+            83.23,
+            12.7,
+            4.12
+          ]
+        },
+        {
+          "id": "sound-seat",
+          "owner": "spine",
+          "label": "音频排针末端",
+          "role": "channel",
+          "at": [
+            -106.72,
+            -62.43,
+            -11.66
+          ],
+          "size": [
+            15.2,
+            16.35,
+            19.79
+          ]
+        },
+        {
+          "id": "ac-floor",
+          "owner": "base",
+          "label": "锁式入口下方至交流短线",
+          "role": "channel",
+          "at": [
+            -1.74,
+            -83.74,
+            -23.73
+          ],
+          "size": [
+            220.63,
+            9.55,
+            12.21
+          ]
+        },
+        {
+          "id": "bend-adt",
+          "owner": "spine",
+          "label": "机框下部排线折回",
+          "role": "window",
+          "at": [
+            -54.28,
+            -88.04,
+            3.48
+          ],
+          "size": [
+            89.68,
+            1.77,
+            22.32
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -54.28,
+              -88.11,
+              3.51
+            ],
+            "size": [
+              85.18,
+              1.61,
+              1.57
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "top-tie",
+          "owner": "top-guide",
+          "label": "上缘窄孔",
+          "role": "anchor",
+          "at": [
+            74.29,
+            86.74,
+            -27.74
+          ],
+          "size": [
+            25.45,
+            6.15,
+            6.48
+          ],
+          "style": "loop",
+          "tieSlot": {
+            "at": [
+              74.29,
+              88.702,
+              -27.74
+            ],
+            "size": [
+              22.76,
+              1.11,
+              3.02
+            ],
+            "axis": 1,
+            "maxWidth": 4.8,
+            "maxThickness": 0.83
+          },
+          "thickness": 1.11
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ff02-atx",
+          "label": "24 针 · 末接主线",
+          "family": "atx",
+          "via": [
+            "supply-end",
+            "near-atx"
+          ],
+          "steps": [
+            "待面板线完成后，再将主线沿电源内侧短弧引到主板背面的 24 针。",
+            "上沿收好线束，检查顶盖不会压住。"
+          ],
+          "evidence": [
+            "power",
+            "other-atx"
+          ]
+        },
+        {
+          "id": "ff02-eps",
+          "label": "CPU 8 针 · 顶边收线",
+          "family": "eps",
+          "via": [
+            "supply-end",
+            "upper-line",
+            "eps-plug"
+          ],
+          "steps": [
+            "主板落槽后，先把匹配的低矮 8 针装到背面的 CPU 供电座。",
+            "线沿板背上沿返回电源。锁显卡转接板前收进固定耳内侧。"
+          ],
+          "evidence": [
+            "cpu8",
+            "cpu-fix",
+            "other-eps"
+          ]
+        },
+        {
+          "id": "ff02-gpu",
+          "label": "双 8 针 · 先插再入座",
+          "family": "gpu",
+          "via": [
+            "supply-end",
+            "power-drop",
+            "card-room"
+          ],
+          "steps": [
+            "从电源尾端绕过显卡前端，沿板与机头之间下降。",
+            "主干接远口，支路接近口，再斜放卡身。避免把两只插头压到接口板。"
+          ],
+          "evidence": [
+            "pair",
+            "other-card"
+          ]
+        },
+        {
+          "id": "ff02-audio",
+          "label": "音频 · 排线内侧",
+          "family": "audio",
+          "via": [
+            "face-pocket",
+            "sound-lane",
+            "sound-seat"
+          ],
+          "steps": [
+            "先引到 ADT 宽排线和主板背面的间隙，沿下沿贴板走。",
+            "绕出排线后接到靠近后端的音频座。"
+          ],
+          "evidence": [
+            "sound"
+          ]
+        },
+        {
+          "id": "ff02-usb19",
+          "label": "USB 3.0 · 内接 19 针",
+          "family": "usb19",
+          "via": [
+            "face-pocket",
+            "near-19"
+          ],
+          "steps": [
+            "在机头内侧先处理粗线，蓝色端头接主板 19 针。",
+            "检查线弯是否侵入显卡尾端下行通道。"
+          ],
+          "evidence": [
+            "large"
+          ]
+        },
+        {
+          "id": "ff02-type-e",
+          "label": "Type-C · Key-A",
+          "family": "type-e",
+          "via": [
+            "face-pocket",
+            "near-c"
+          ],
+          "steps": [
+            "沿接口板后方进入靠近机头的 Type-E 插座。复核插头方向及尾部余量。"
+          ],
+          "evidence": [
+            "key-a"
+          ]
+        },
+        {
+          "id": "ff02-usb2",
+          "label": "USB 2.0 · 从粗线后面通过",
+          "family": "usb2",
+          "via": [
+            "face-pocket",
+            "usb-low"
+          ],
+          "steps": [
+            "将 USB 2.0 引线绕到 19 针线后，从板侧接入 9 位插座。"
+          ],
+          "evidence": [
+            "small"
+          ]
+        },
+        {
+          "id": "ff02-panel",
+          "label": "开关 · 背插排针",
+          "family": "panel",
+          "via": [
+            "face-pocket",
+            "board-corner"
+          ],
+          "steps": [
+            "核对主板标识和开机两针，灯线与开关线分别接好。线尾留在机头下方。"
+          ],
+          "evidence": [
+            "start"
+          ]
+        },
+        {
+          "id": "ff02-ac",
+          "label": "交流延长 · 底梁",
+          "family": "ac",
+          "via": [
+            "ac-floor"
+          ],
+          "steps": [
+            "交流端口留在后梁。机内延长线沿下部跨至机头，保持电源排气口畅通。"
+          ],
+          "evidence": [
+            "seat",
+            "ac-lock"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "power",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "partial",
+          "note": "面板线接完后接入主板 24 针。接头位于靠前框一列，宽束尾部弧线被手遮挡。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 437,
+          "end": 443
+        },
+        {
+          "id": "other-atx",
+          "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+          "build": "花猫 · 13490F、白色定制线和 7660B",
+          "author": "藿香正湆水",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "partial",
+          "note": "主板正对电源的侧缘有白色短弧线束，接线次序以原厂近景核对。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 84,
+          "end": 92
+        },
+        {
+          "id": "cpu8",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "CPU 8 针在主板背面顶边，沿上缘回到电源模组端。原厂案例使用特殊短线。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 361,
+          "end": 377
+        },
+        {
+          "id": "cpu-fix",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "direct",
+          "note": "顶盖合位后 8 针线收在转接固定螺钉内侧，再将转接板锁上。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 475,
+          "end": 488
+        },
+        {
+          "id": "other-eps",
+          "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+          "build": "花猫 · 13490F、白色定制线和 7660B",
+          "author": "藿香正湆水",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "白色细束跨过电源上缘到主板远端。视角未能辨认卡扣高度。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 84,
+          "end": 90
+        },
+        {
+          "id": "pair",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "先接显卡双 8 针。主干插较远一口，分支回近口，边装入边整理余线。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 518,
+          "end": 537
+        },
+        {
+          "id": "other-card",
+          "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+          "build": "花猫 · 13490F、白色定制线和 7660B",
+          "author": "藿香正湆水",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "白色双风扇显卡从侧面入座，电源尾线位于机头，入座后插头被卡身遮挡。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 96,
+          "end": 103
+        },
+        {
+          "id": "sound",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "audio",
+          "visible": "partial",
+          "note": "前置音频优先进入 ADT 排线内侧，绕过板下沿回接音频座。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 385,
+          "end": 394
+        },
+        {
+          "id": "large",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "usb19",
+          "visible": "direct",
+          "note": "先插蓝色 USB 3.0 插头，沿电源内侧弯回，给显卡和显卡线留空间。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 398,
+          "end": 416
+        },
+        {
+          "id": "key-a",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "type-e",
+          "visible": "partial",
+          "note": "USB 3.2 内接线继 19 针线之后接入，插头和部分弯线在主板背面可见。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 416,
+          "end": 424
+        },
+        {
+          "id": "small",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "usb2",
+          "visible": "direct",
+          "note": "USB 2.0 最后绕在 USB 3.0 线后，局部有彩色细芯露出。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 426,
+          "end": 436
+        },
+        {
+          "id": "start",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "direct",
+          "note": "画面标出开机、正负指示灯线和板端排针。仅参考外观，电气连接依主板手册。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 379,
+          "end": 385
+        },
+        {
+          "id": "seat",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "build": "官方 13490F 与 H610 KING 样机",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "ac",
+          "visible": "partial",
+          "note": "后部旋锁座、机箱下沿与电源下部之间的短延长线。在固定后端前完成连接。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 256,
+          "end": 275
+        },
+        {
+          "id": "ac-lock",
+          "url": "https://www.bilibili.com/video/BV1wV4y1Q7wr/",
+          "build": "最终交流入口展示件",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "ac",
+          "visible": "direct",
+          "note": "白色旋锁连接器取代了外拖电源尾线。外接线在后端接入。",
+          "layout": "FF02 PRO · 机头纵置电源",
+          "start": 1,
+          "end": 10
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "crown",
+        "label": "顶盖内面",
+        "min": [
+          -147,
+          91.96,
+          -42.61
+        ],
+        "max": [
+          147.21,
+          93.57,
+          43.42
+        ]
+      },
+      {
+        "owner": "crown",
+        "label": "CPU 线槽左侧",
+        "min": [
+          -147,
+          89.34,
+          -42.61
+        ],
+        "max": [
+          -19.37,
+          91.96,
+          43.42
+        ]
+      },
+      {
+        "owner": "crown",
+        "label": "CPU 线槽右侧",
+        "min": [
+          3.32,
+          89.34,
+          -42.61
+        ],
+        "max": [
+          147.21,
+          91.96,
+          43.42
+        ]
+      },
+      {
+        "owner": "crown",
+        "label": "CPU 线槽后端",
+        "min": [
+          -19.37,
+          89.34,
+          -42.61
+        ],
+        "max": [
+          3.32,
+          91.96,
+          -17.88
+        ]
+      },
+      {
+        "owner": "crown",
+        "label": "CPU 线槽前端",
+        "min": [
+          -19.37,
+          89.34,
+          41.24
+        ],
+        "max": [
+          3.32,
+          91.96,
+          43.42
+        ]
+      },
+      {
+        "owner": "base",
+        "label": "底梁及交流延长线下限",
+        "min": [
+          -147.8,
+          -92.11,
+          -41.61
+        ],
+        "max": [
+          105.12,
+          -89.21,
+          41.14
+        ]
+      },
+      {
+        "owner": "base",
+        "label": "端仓底部",
+        "min": [
+          105.16,
+          -92.11,
+          -41.61
+        ],
+        "max": [
+          147.73,
+          -89.21,
+          -0.55
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前端铣槽板",
+        "min": [
+          148.493,
+          -44.71,
+          -40.1
+        ],
+        "max": [
+          152.8,
+          79.66,
+          40.1
+        ]
+      },
+      {
+        "owner": "rear-beam",
+        "label": "两组接口中梁",
+        "min": [
+          -152.81,
+          -45.8,
+          -6.08
+        ],
+        "max": [
+          -148.84,
+          87.07,
+          2.62
+        ]
+      },
+      {
+        "owner": "lower-rear",
+        "label": "后端底梁",
+        "min": [
+          -152.63,
+          -88,
+          -43.83
+        ],
+        "max": [
+          -148.81,
+          -75.1,
+          43.84
+        ]
+      },
+      {
+        "owner": "top-guide",
+        "label": "顶端理线边缘",
+        "min": [
+          50.27,
+          88.19,
+          -34.26
+        ],
+        "max": [
+          137.68,
+          89.2,
+          -20.91
+        ]
+      },
+      {
+        "owner": "supply-cheek",
+        "label": "电源仓外壁",
+        "min": [
+          104.68,
+          -42.98,
+          43.22
+        ],
+        "max": [
+          148.81,
+          78.88,
+          47.63
+        ]
+      },
+      {
+        "owner": "gpu-cheek",
+        "label": "显卡窗上缘",
+        "min": [
+          -140.61,
+          60,
+          -47.82
+        ],
+        "max": [
+          80.79,
+          89.31,
+          -46.52
+        ]
+      },
+      {
+        "owner": "gpu-cheek",
+        "label": "显卡窗下缘",
+        "min": [
+          -140.61,
+          -57.81,
+          -47.82
+        ],
+        "max": [
+          80.79,
+          -45.03,
+          -46.52
+        ]
+      },
+      {
+        "owner": "gpu-cheek",
+        "label": "十一孔通风区内表面",
+        "min": [
+          83.87,
+          -47.12,
+          -47.82
+        ],
+        "max": [
+          103.14,
+          70.91,
+          -44.02
+        ]
+      },
+      {
+        "owner": "gpu-cheek",
+        "label": "电源侧加厚区",
+        "min": [
+          104.1,
+          -41.1,
+          -47.49
+        ],
+        "max": [
+          148.62,
+          74.71,
+          -43.79
+        ]
+      },
+      {
+        "owner": "io-board",
+        "label": "接口板背部",
+        "min": [
+          -9.32,
+          -81.44,
+          -28.46
+        ],
+        "max": [
+          95.26,
+          -61.63,
+          -27.09
+        ]
+      },
+      {
+        "owner": "control-bolts",
+        "label": "面板锁钉",
+        "min": [
+          -14.78,
+          -81.91,
+          -47.51
+        ],
+        "max": [
+          -10.28,
+          -62.71,
+          -39.62
+        ]
+      },
+      {
+        "owner": "controls",
+        "label": "下沿控制面板",
+        "min": [
+          -14.86,
+          -82.78,
+          -47.6
+        ],
+        "max": [
+          99.1,
+          -60.91,
+          -45.84
+        ]
+      },
+      {
+        "owner": "switch",
+        "label": "红键开关",
+        "min": [
+          84.51,
+          -78.12,
+          -45.06
+        ],
+        "max": [
+          90.17,
+          -72.22,
+          -34.94
+        ]
+      },
+      {
+        "owner": "lower-facet",
+        "label": "下沿阶梯边",
+        "min": [
+          -93.33,
+          -88.15,
+          41.98
+        ],
+        "max": [
+          -16.57,
+          -44.94,
+          47.3
+        ]
+      },
+      {
+        "owner": "lower-facet",
+        "label": "下沿电源过渡",
+        "min": [
+          7.44,
+          -89.8,
+          41.99
+        ],
+        "max": [
+          75.47,
+          -65.59,
+          47.41
+        ]
+      },
+      {
+        "owner": "upper-facet",
+        "label": "内存上端冠梁",
+        "min": [
+          28.04,
+          79.84,
+          44.48
+        ],
+        "max": [
+          147.65,
+          92.76,
+          47.57
+        ]
+      },
+      {
+        "owner": "upper-facet",
+        "label": "上方散热片斜切框",
+        "min": [
+          -81.1,
+          85.76,
+          44.48
+        ],
+        "max": [
+          -4.2,
+          92.34,
+          47.51
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          -136.62,
+          -87.22,
+          -0.71
+        ],
+        "max": [
+          -116.16,
+          -84.37,
+          1.79
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          -136.62,
+          -87.22,
+          3.66
+        ],
+        "max": [
+          -116.16,
+          -84.37,
+          6.14
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          1.7850000000000015,
+          -87.22,
+          -0.71
+        ],
+        "max": [
+          32.555,
+          -84.37,
+          1.79
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          1.7850000000000015,
+          -87.22,
+          3.66
+        ],
+        "max": [
+          32.555,
+          -84.37,
+          6.14
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          59.010000000000005,
+          -87.22,
+          -0.71
+        ],
+        "max": [
+          96.83,
+          -84.37,
+          1.79
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "主板下卡槽",
+        "min": [
+          59.010000000000005,
+          -87.22,
+          3.66
+        ],
+        "max": [
+          96.83,
+          -84.37,
+          6.14
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          -134.81,
+          85.41,
+          -0.71
+        ],
+        "max": [
+          -117.97,
+          88.03,
+          1.79
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          -134.81,
+          85.41,
+          3.66
+        ],
+        "max": [
+          -117.97,
+          88.03,
+          6.14
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          -74.815,
+          85.41,
+          -0.71
+        ],
+        "max": [
+          -32.265,
+          88.03,
+          1.79
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          -74.815,
+          85.41,
+          3.66
+        ],
+        "max": [
+          -32.265,
+          88.03,
+          6.14
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          7.245,
+          85.41,
+          -0.71
+        ],
+        "max": [
+          31.395,
+          88.03,
+          1.79
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          7.245,
+          85.41,
+          3.66
+        ],
+        "max": [
+          31.395,
+          88.03,
+          6.14
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          48.165000000000006,
+          85.41,
+          -0.71
+        ],
+        "max": [
+          96.015,
+          88.03,
+          1.79
+        ]
+      },
+      {
+        "owner": "board-stop",
+        "label": "主板上卡槽",
+        "min": [
+          48.165000000000006,
+          85.41,
+          3.66
+        ],
+        "max": [
+          96.015,
+          88.03,
+          6.14
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          -72.88,
+          -41.34
+        ],
+        "max": [
+          106.416,
+          -65.13,
+          -27.13
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          -72.88,
+          27.13
+        ],
+        "max": [
+          106.416,
+          -65.13,
+          41.34
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          67.61,
+          -41.34
+        ],
+        "max": [
+          106.416,
+          77.25,
+          -27.13
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          67.61,
+          27.13
+        ],
+        "max": [
+          106.416,
+          77.25,
+          41.34
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          -65.13,
+          -41.36
+        ],
+        "max": [
+          106.416,
+          67.61,
+          -36.22
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          105.364,
+          -65.13,
+          36.22
+        ],
+        "max": [
+          106.416,
+          67.61,
+          41.36
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          -72.88,
+          -41.34
+        ],
+        "max": [
+          148.31900000000002,
+          -65.13,
+          -27.13
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          -72.88,
+          27.13
+        ],
+        "max": [
+          148.31900000000002,
+          -65.13,
+          41.34
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          67.61,
+          -41.34
+        ],
+        "max": [
+          148.31900000000002,
+          77.25,
+          -27.13
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          67.61,
+          27.13
+        ],
+        "max": [
+          148.31900000000002,
+          77.25,
+          41.34
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          -65.13,
+          -41.36
+        ],
+        "max": [
+          148.31900000000002,
+          67.61,
+          -36.22
+        ]
+      },
+      {
+        "owner": "psu-carrier",
+        "label": "电源架止口",
+        "min": [
+          147.267,
+          -65.13,
+          36.22
+        ],
+        "max": [
+          148.31900000000002,
+          67.61,
+          41.36
+        ]
+      },
+      {
+        "owner": "riser-rail",
+        "label": "转接座端耳",
+        "min": [
+          -108.47,
+          73.81,
+          -17.51
+        ],
+        "max": [
+          -103.44999999999999,
+          88.41,
+          -11.42
+        ]
+      },
+      {
+        "owner": "riser-rail",
+        "label": "转接座端耳",
+        "min": [
+          -7.79,
+          73.81,
+          -17.51
+        ],
+        "max": [
+          -2.7700000000000005,
+          88.41,
+          -11.42
+        ]
+      },
+      {
+        "owner": "riser-rail",
+        "label": "转接板",
+        "min": [
+          -109.02,
+          72.21,
+          -18.26
+        ],
+        "max": [
+          0.44,
+          73.76,
+          -3.37
+        ]
+      },
+      {
+        "owner": "adt-flex",
+        "label": "转接排线 · 板后平段",
+        "min": [
+          -94.1,
+          -80.39,
+          -2.95
+        ],
+        "max": [
+          -14.3,
+          58.77,
+          -2.54
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "拆框与备件",
+        "steps": [
+          "按端面、顶盖和显卡面顺序拆下锁钉，保留原配主板挡片、显卡端板和旋锁延长组件。",
+          "先在板外核对低矮内存与下压散热器。将风扇引线收在靠背插风扇座的上角。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=191"
+      },
+      {
+        "label": "电源和宽排线",
+        "steps": [
+          "让益衡电源交流端朝底梁，模组连接留在上缘。确认三组线头避开壳体台阶。",
+          "交流短线贴底梁走，避开排气口。使用随套件匹配的 20 cm ADT，主板端接好后沿板下沿向背面折回。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=231"
+      },
+      {
+        "label": "背插板就位",
+        "steps": [
+          "换上专用后挡板，核对天线和音频圆孔。板下沿落槽，使用成套低矮线材接 CPU 8 针。",
+          "先接开关和指示灯，音频线引到转接线内侧。其余接口线沿内存端回接，最后压好 24 针。给显卡双 8 针留出线弯。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=339"
+      },
+      {
+        "label": "顶盖和显卡",
+        "steps": [
+          "主板上边嵌入顶盖对应的窄槽，再固定转接座。取下华硕原挡板，先接卡上两根 8 针。",
+          "轻斜卡身，先对输出口，再让金手指入座。核对四处端板锁钉和侧盖是否齐平。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=447"
+      },
+      {
+        "label": "复核与摆放",
+        "steps": [
+          "沿主板上下边检查线皮是否夹在槽口。若卡身顶住盖板，先取下显卡重新整理背部线束。",
+          "平放时保持底面排风畅通。竖放时机头向下，主板 I/O 与显卡线由上方离开。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=603"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "FF02 PRO · 独显版 · 旋锁电源口",
+    "sideInnerZ": {
+      "positive": 47.35,
+      "negative": -46.47
+    },
+    "size": [
+      306,
+      188,
+      96
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "formats": [
+      "YTX"
+    ],
+    "maxW": 245,
+    "maxH": 175,
+    "maxAir": 37,
+    "maxGpu": 230,
+    "gpuH": 120,
+    "gpuD": 42,
+    "gpuSupport": [
+      "ASUS DUAL-RTX3060TI-O8GD6X-WHITE",
+      "华硕 Dual RTX 3060 Ti 雪豹白"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 150,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "仅采用 CPU 散热器与显卡自带风扇，未设独立机箱风扇座。",
+    "desc": "银色独显机框。铭瑄 YTX 板从两侧卡槽定位。显卡绕背转接，输出端由四孔扣板定位，1U 电源纵置在机头。尺寸依据公开实拍估算。",
+    "manual": "https://www.bilibili.com/video/BV1xX4y167ET/",
+    "mounts": {
+      "board": {
+        "at": [
+          -141.39,
+          87.9,
+          3.52
+        ],
+        "holes": [
+          [
+            -108.37,
+            81.55,
+            1.92
+          ],
+          [
+            23.71,
+            81.55,
+            1.92
+          ],
+          [
+            96.1,
+            81.55,
+            1.92
+          ],
+          [
+            -131.23,
+            -75.93,
+            1.92
+          ],
+          [
+            23.71,
+            -75.93,
+            1.92
+          ],
+          [
+            96.1,
+            -75.93,
+            1.92
+          ]
+        ],
+        "io": {
+          "min": [
+            -153,
+            -66.3,
+            2.81
+          ],
+          "max": [
+            -145.12,
+            88.7,
+            43.49
+          ]
+        },
+        "owner": "spine",
+        "trayZ": 0.83,
+        "trayWindows": [
+          {
+            "id": "ytx-back",
+            "min": [
+              -143.1,
+              -83.77
+            ],
+            "max": [
+              104.93,
+              85.14
+            ],
+            "backZ": -43.12
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -146.53,
+          67.94,
+          -4.27
+        ],
+        "slots": 2,
+        "owner": "video-retainer",
+        "riser": {
+          "owner": "riser-remote",
+          "at": [
+            -54.28,
+            67.94,
+            -9.09
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 3,
+          "lanes": 16,
+          "host": {
+            "owner": "riser-host",
+            "at": [
+              -54.28,
+              -75.21,
+              7.718
+            ]
+          },
+          "positions": [
+            {
+              "id": "dual-adt",
+              "label": "ADT 20 cm · 华硕雪豹白",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 230,
+              "gpuD": 42,
+              "firstSlot": 0,
+              "url": "https://www.bilibili.com/video/BV1xX4y167ET/"
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          126.87,
+          -72.15,
+          0
+        ],
+        "into": [
+          0,
+          1,
+          0
+        ],
+        "owner": "psu-carrier",
+        "across": [
+          0,
+          0,
+          1
+        ],
+        "inspect": [
+          "psu-carrier",
+          "psu-bolts",
+          "ac-elbow",
+          "base"
+        ],
+        "positions": [
+          {
+            "id": "front-1u",
+            "label": "机头 1U · 模组朝上",
+            "note": "益衡 7660B 特制模组版，机身按 150 mm 参考。原配交流延长弯头朝底部。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              150,
+              150
+            ],
+            "url": "https://www.zfrontier.com/app/flow/WajpL7k8qVwM"
+          }
+        ],
+        "ac": {
+          "at": [
+            -128.09,
+            -60.26,
+            -22.77
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "radius": 3.01,
+          "plug": "ac-elbow",
+          "plugAt": [
+            129.02,
+            -72.15,
+            -25.35
+          ],
+          "plugAxis": [
+            0,
+            1,
+            0
+          ],
+          "exit": [
+            112.74,
+            -81.44,
+            -25.35
+          ],
+          "exitAxis": [
+            -1,
+            0,
+            0
+          ],
+          "length": 289,
+          "minBendRadius": 9.15
+        }
+      },
+      "fans": []
+    },
+    "groups": {
+      "open": [
+        "lower-facet",
+        "upper-facet",
+        "supply-cheek",
+        "io-return"
+      ],
+      "frame": [
+        "io-insert",
+        "video-retainer",
+        "video-locks",
+        "rear-fasteners",
+        "crown",
+        "base",
+        "feet",
+        "nose",
+        "nose-locks",
+        "board-stop",
+        "psu-bolts",
+        "top-guide",
+        "gpu-cheek",
+        "gpu-bolts",
+        "gpu-header",
+        "controls-rail",
+        "lower-facet",
+        "upper-facet",
+        "supply-cheek",
+        "io-return",
+        "controls",
+        "switch",
+        "type-c",
+        "usb-black",
+        "usb-blue",
+        "trs-pair",
+        "control-bolts",
+        "io-board",
+        "free-hdr",
+        "plug-hdr",
+        "free-low",
+        "plug-low",
+        "free-audio",
+        "plug-audio",
+        "free-tc",
+        "plug-tc",
+        "free-key",
+        "plug-key"
+      ],
+      "sideBracket": [],
+      "rearBracket": [
+        "rear-beam",
+        "io-insert",
+        "video-retainer",
+        "video-locks",
+        "lower-rear",
+        "rear-fasteners",
+        "locking-ac",
+        "io-return"
+      ],
+      "top": [
+        "crown",
+        "board-stop",
+        "top-guide",
+        "gpu-header",
+        "upper-facet",
+        "riser-rail"
+      ],
+      "front": [
+        "nose",
+        "nose-locks",
+        "nose-returns",
+        "supply-cheek"
+      ],
+      "bottom": [
+        "lower-rear",
+        "ac-cord",
+        "ac-elbow",
+        "base",
+        "feet",
+        "controls-rail"
+      ],
+      "power": [
+        "locking-ac",
+        "ac-cord",
+        "ac-elbow",
+        "psu-carrier",
+        "psu-bolts"
+      ],
+      "back": [
+        "gpu-cheek",
+        "gpu-bolts",
+        "controls-rail",
+        "controls",
+        "switch",
+        "type-c",
+        "usb-black",
+        "usb-blue",
+        "trs-pair",
+        "control-bolts",
+        "io-board",
+        "free-hdr",
+        "plug-hdr",
+        "free-low",
+        "plug-low",
+        "free-audio",
+        "plug-audio",
+        "free-tc",
+        "plug-tc",
+        "free-key",
+        "plug-key"
+      ],
+      "looseCable": [
+        "ac-cord",
+        "free-hdr",
+        "plug-hdr",
+        "free-low",
+        "plug-low",
+        "free-audio",
+        "plug-audio",
+        "free-tc",
+        "plug-tc",
+        "free-key",
+        "plug-key"
+      ],
+      "accessories": []
+    },
+    "notes": [
+      "试装限用原厂案例中的主板、专卡与 1U 改模组电源。实库缺少对应型号时保持空箱。",
+      "六孔用于对齐主板，实装用上盖和底梁嵌槽定位。原主板挡板与原显卡挡板均需取下。",
+      "转接长度 20 cm 来自原厂视频。接口代际未标注，试算以 PCIe 3.0 ×16 保守占位，不代表线材保证速率。",
+      "机箱外廓、37 mm 风冷参考限高、藏线深度及板卡孔位为图测估计。内存优先低矮型号。",
+      "两根 8 针先接再装卡。裸框展示的线头使用标准件，实装要求原配低矮线材。状态灯和电源开关共用面板走线区。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "desk",
+      "options": [
+        {
+          "id": "desk",
+          "label": "长边着桌 · 接口朝后",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "desk",
+            "chassis": "xikii-ff02-pro"
+          }
+        },
+        {
+          "id": "end",
+          "label": "机头着桌 · 接口朝上",
+          "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=671",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "worldRotation": [
+            0,
+            0,
+            -90
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "end",
+            "chassis": "xikii-ff02-pro"
+          },
+          "spec": {
+            "modelLimits": {
+              "board": {
+                "ids": [
+                  "maxsun-diy-ape-h610-king"
+                ],
+                "label": "铭瑄 DIY-APE H610 KING · YTX 背插"
+              },
+              "gpu": {
+                "ids": [
+                  "asus-dual-rtx-3060-ti-white"
+                ],
+                "label": "ASUS Dual RTX 3060 Ti 雪豹白 · 双 8 针"
+              },
+              "psu": {
+                "ids": [
+                  "enhance-enp-7660b-custom"
+                ],
+                "label": "益衡 ENP-7660B 600 W · 改模组与专用线"
+              }
+            },
+            "frontIO": [
+              {
+                "at": [
+                  1.09,
+                  -70.89,
+                  -27.09
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                "hide": [
+                  "plug-hdr",
+                  "free-hdr"
+                ],
+                "radius": 2.32,
+                "type": "usb3",
+                "length": 203
+              },
+              {
+                "at": [
+                  21.04,
+                  -70.89,
+                  -27.09
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                "hide": [
+                  "plug-low",
+                  "free-low"
+                ],
+                "radius": 1.78,
+                "type": "usb2",
+                "length": 182
+              },
+              {
+                "at": [
+                  42.47,
+                  -70.89,
+                  -27.09
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                "hide": [
+                  "plug-audio",
+                  "free-audio"
+                ],
+                "radius": 1.59,
+                "type": "audio",
+                "length": 219
+              },
+              {
+                "at": [
+                  64.12,
+                  -70.89,
+                  -27.09
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                "hide": [
+                  "plug-tc",
+                  "free-tc"
+                ],
+                "radius": 2.04,
+                "type": "typeE",
+                "length": 136
+              },
+              {
+                "at": [
+                  85.05,
+                  -70.89,
+                  -27.09
+                ],
+                "axis": [
+                  0,
+                  0,
+                  1
+                ],
+                "source": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                "hide": [
+                  "plug-key",
+                  "free-key"
+                ],
+                "radius": 1.08,
+                "type": "panel",
+                "pins": 2,
+                "length": 97
+              }
+            ],
+            "routing": {
+              "version": 1,
+              "separateWires": true,
+              "zones": [
+                {
+                  "id": "supply-end",
+                  "owner": "psu-carrier",
+                  "label": "模组端上方回弯区",
+                  "role": "slack",
+                  "at": [
+                    122.75,
+                    82.82,
+                    -5.33
+                  ],
+                  "size": [
+                    36.2,
+                    10.01,
+                    64.24
+                  ]
+                },
+                {
+                  "id": "upper-line",
+                  "owner": "top-guide",
+                  "label": "背插板顶边通道",
+                  "role": "channel",
+                  "at": [
+                    6.26,
+                    79.35,
+                    -28.1
+                  ],
+                  "size": [
+                    191.86,
+                    13.41,
+                    24.2
+                  ]
+                },
+                {
+                  "id": "eps-plug",
+                  "owner": "board-stop",
+                  "label": "转接耳内侧的 CPU 8 针",
+                  "role": "channel",
+                  "at": [
+                    -91.21,
+                    82.25,
+                    -23.44
+                  ],
+                  "size": [
+                    18.36,
+                    10.91,
+                    21.86
+                  ]
+                },
+                {
+                  "id": "below-rail",
+                  "owner": "board-stop",
+                  "label": "远离扇叶的上缘出口",
+                  "role": "window",
+                  "at": [
+                    -5.91,
+                    83.18,
+                    3.71
+                  ],
+                  "size": [
+                    31.11,
+                    9.64,
+                    20.44
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -5.91,
+                      89.93,
+                      3.71
+                    ],
+                    "size": [
+                      16.53,
+                      3.57,
+                      2.21
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "near-atx",
+                  "owner": "psu-carrier",
+                  "label": "24 针短回弯",
+                  "role": "channel",
+                  "at": [
+                    96.31,
+                    46.58,
+                    -21.43
+                  ],
+                  "size": [
+                    16.89,
+                    52.34,
+                    22.2
+                  ]
+                },
+                {
+                  "id": "power-drop",
+                  "owner": "psu-carrier",
+                  "label": "显卡尾端下行线槽",
+                  "role": "channel",
+                  "at": [
+                    94.41,
+                    10.08,
+                    -37.12
+                  ],
+                  "size": [
+                    17.19,
+                    124.92,
+                    11.32
+                  ]
+                },
+                {
+                  "id": "card-room",
+                  "owner": "io-board",
+                  "label": "端子板前的分支空隙",
+                  "role": "channel",
+                  "at": [
+                    63.2,
+                    -73.69,
+                    -15.5
+                  ],
+                  "size": [
+                    48.08,
+                    24.61,
+                    17.79
+                  ],
+                  "branch": true
+                },
+                {
+                  "id": "face-pocket",
+                  "owner": "io-board",
+                  "label": "面板端子背面余量",
+                  "role": "slack",
+                  "at": [
+                    40.91,
+                    -69.95,
+                    -21.1
+                  ],
+                  "size": [
+                    103.53,
+                    19.4,
+                    10.11
+                  ]
+                },
+                {
+                  "id": "near-19",
+                  "owner": "psu-carrier",
+                  "label": "主板 19 针端",
+                  "role": "channel",
+                  "at": [
+                    97.02,
+                    1.78,
+                    -19.45
+                  ],
+                  "size": [
+                    13.27,
+                    23.99,
+                    19.24
+                  ]
+                },
+                {
+                  "id": "near-c",
+                  "owner": "psu-carrier",
+                  "label": "主板 Type-E 低位",
+                  "role": "channel",
+                  "at": [
+                    91.35,
+                    -17.96,
+                    -17.9
+                  ],
+                  "size": [
+                    15.62,
+                    17.95,
+                    18.37
+                  ]
+                },
+                {
+                  "id": "usb-low",
+                  "owner": "psu-carrier",
+                  "label": "USB 3 线背后",
+                  "role": "channel",
+                  "at": [
+                    88.69,
+                    -8.7,
+                    -10.56
+                  ],
+                  "size": [
+                    9.65,
+                    18.42,
+                    11.81
+                  ]
+                },
+                {
+                  "id": "board-corner",
+                  "owner": "spine",
+                  "label": "主板背面下角排针",
+                  "role": "channel",
+                  "at": [
+                    93.23,
+                    -59.78,
+                    -12.97
+                  ],
+                  "size": [
+                    15.8,
+                    13.8,
+                    21.2
+                  ]
+                },
+                {
+                  "id": "sound-lane",
+                  "owner": "spine",
+                  "label": "宽排线内侧音频通路",
+                  "role": "channel",
+                  "at": [
+                    -52.31,
+                    -65.44,
+                    -0.39
+                  ],
+                  "size": [
+                    83.23,
+                    12.7,
+                    4.12
+                  ]
+                },
+                {
+                  "id": "sound-seat",
+                  "owner": "spine",
+                  "label": "音频排针末端",
+                  "role": "channel",
+                  "at": [
+                    -106.72,
+                    -62.43,
+                    -11.66
+                  ],
+                  "size": [
+                    15.2,
+                    16.35,
+                    19.79
+                  ]
+                },
+                {
+                  "id": "ac-floor",
+                  "owner": "base",
+                  "label": "锁式入口下方至交流短线",
+                  "role": "channel",
+                  "at": [
+                    -1.74,
+                    -83.74,
+                    -23.73
+                  ],
+                  "size": [
+                    220.63,
+                    9.55,
+                    12.21
+                  ]
+                },
+                {
+                  "id": "bend-adt",
+                  "owner": "spine",
+                  "label": "机框下部排线折回",
+                  "role": "window",
+                  "at": [
+                    -54.28,
+                    -88.04,
+                    3.48
+                  ],
+                  "size": [
+                    89.68,
+                    1.77,
+                    22.32
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -54.28,
+                      -88.11,
+                      3.51
+                    ],
+                    "size": [
+                      85.18,
+                      1.61,
+                      1.57
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "top-tie",
+                  "owner": "top-guide",
+                  "label": "上缘窄孔",
+                  "role": "anchor",
+                  "at": [
+                    74.29,
+                    86.74,
+                    -27.74
+                  ],
+                  "size": [
+                    25.45,
+                    6.15,
+                    6.48
+                  ],
+                  "style": "loop",
+                  "tieSlot": {
+                    "at": [
+                      74.29,
+                      88.702,
+                      -27.74
+                    ],
+                    "size": [
+                      22.76,
+                      1.11,
+                      3.02
+                    ],
+                    "axis": 1,
+                    "maxWidth": 4.8,
+                    "maxThickness": 0.83
+                  },
+                  "thickness": 1.11
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "ff02-atx",
+                  "label": "24 针 · 末接主线",
+                  "family": "atx",
+                  "via": [
+                    "supply-end",
+                    "near-atx"
+                  ],
+                  "steps": [
+                    "待面板线完成后，再将主线沿电源内侧短弧引到主板背面的 24 针。",
+                    "上沿收好线束，检查顶盖不会压住。"
+                  ],
+                  "evidence": [
+                    "power",
+                    "other-atx"
+                  ]
+                },
+                {
+                  "id": "ff02-eps",
+                  "label": "CPU 8 针 · 顶边收线",
+                  "family": "eps",
+                  "via": [
+                    "supply-end",
+                    "upper-line",
+                    "eps-plug"
+                  ],
+                  "steps": [
+                    "主板落槽后，先把匹配的低矮 8 针装到背面的 CPU 供电座。",
+                    "线沿板背上沿返回电源。锁显卡转接板前收进固定耳内侧。"
+                  ],
+                  "evidence": [
+                    "cpu8",
+                    "cpu-fix",
+                    "other-eps"
+                  ]
+                },
+                {
+                  "id": "ff02-gpu",
+                  "label": "双 8 针 · 先插再入座",
+                  "family": "gpu",
+                  "via": [
+                    "supply-end",
+                    "power-drop",
+                    "card-room"
+                  ],
+                  "steps": [
+                    "从电源尾端绕过显卡前端，沿板与机头之间下降。",
+                    "主干接远口，支路接近口，再斜放卡身。避免把两只插头压到接口板。"
+                  ],
+                  "evidence": [
+                    "pair",
+                    "other-card"
+                  ]
+                },
+                {
+                  "id": "ff02-audio",
+                  "label": "音频 · 排线内侧",
+                  "family": "audio",
+                  "via": [
+                    "face-pocket",
+                    "sound-lane",
+                    "sound-seat"
+                  ],
+                  "steps": [
+                    "先引到 ADT 宽排线和主板背面的间隙，沿下沿贴板走。",
+                    "绕出排线后接到靠近后端的音频座。"
+                  ],
+                  "evidence": [
+                    "sound"
+                  ]
+                },
+                {
+                  "id": "ff02-usb19",
+                  "label": "USB 3.0 · 内接 19 针",
+                  "family": "usb19",
+                  "via": [
+                    "face-pocket",
+                    "near-19"
+                  ],
+                  "steps": [
+                    "在机头内侧先处理粗线，蓝色端头接主板 19 针。",
+                    "检查线弯是否侵入显卡尾端下行通道。"
+                  ],
+                  "evidence": [
+                    "large"
+                  ]
+                },
+                {
+                  "id": "ff02-type-e",
+                  "label": "Type-C · Key-A",
+                  "family": "type-e",
+                  "via": [
+                    "face-pocket",
+                    "near-c"
+                  ],
+                  "steps": [
+                    "沿接口板后方进入靠近机头的 Type-E 插座。复核插头方向及尾部余量。"
+                  ],
+                  "evidence": [
+                    "key-a"
+                  ]
+                },
+                {
+                  "id": "ff02-usb2",
+                  "label": "USB 2.0 · 从粗线后面通过",
+                  "family": "usb2",
+                  "via": [
+                    "face-pocket",
+                    "usb-low"
+                  ],
+                  "steps": [
+                    "将 USB 2.0 引线绕到 19 针线后，从板侧接入 9 位插座。"
+                  ],
+                  "evidence": [
+                    "small"
+                  ]
+                },
+                {
+                  "id": "ff02-panel",
+                  "label": "开关 · 背插排针",
+                  "family": "panel",
+                  "via": [
+                    "face-pocket",
+                    "board-corner"
+                  ],
+                  "steps": [
+                    "核对主板标识和开机两针，灯线与开关线分别接好。线尾留在机头下方。"
+                  ],
+                  "evidence": [
+                    "start"
+                  ]
+                },
+                {
+                  "id": "ff02-ac",
+                  "label": "交流延长 · 底梁",
+                  "family": "ac",
+                  "via": [
+                    "ac-floor"
+                  ],
+                  "steps": [
+                    "交流端口留在后梁。机内延长线沿下部跨至机头，保持电源排气口畅通。"
+                  ],
+                  "evidence": [
+                    "seat",
+                    "ac-lock"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "power",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "atx",
+                  "visible": "partial",
+                  "note": "面板线接完后接入主板 24 针。接头位于靠前框一列，宽束尾部弧线被手遮挡。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 437,
+                  "end": 443
+                },
+                {
+                  "id": "other-atx",
+                  "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+                  "build": "花猫 · 13490F、白色定制线和 7660B",
+                  "author": "藿香正湆水",
+                  "scope": "exact",
+                  "family": "atx",
+                  "visible": "partial",
+                  "note": "主板正对电源的侧缘有白色短弧线束，接线次序以原厂近景核对。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 84,
+                  "end": 92
+                },
+                {
+                  "id": "cpu8",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "CPU 8 针在主板背面顶边，沿上缘回到电源模组端。原厂案例使用特殊短线。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 361,
+                  "end": 377
+                },
+                {
+                  "id": "cpu-fix",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "direct",
+                  "note": "顶盖合位后 8 针线收在转接固定螺钉内侧，再将转接板锁上。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 475,
+                  "end": 488
+                },
+                {
+                  "id": "other-eps",
+                  "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+                  "build": "花猫 · 13490F、白色定制线和 7660B",
+                  "author": "藿香正湆水",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "白色细束跨过电源上缘到主板远端。视角未能辨认卡扣高度。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 84,
+                  "end": 90
+                },
+                {
+                  "id": "pair",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "direct",
+                  "note": "先接显卡双 8 针。主干插较远一口，分支回近口，边装入边整理余线。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 518,
+                  "end": 537
+                },
+                {
+                  "id": "other-card",
+                  "url": "https://www.bilibili.com/video/BV1oh411K77C/",
+                  "build": "花猫 · 13490F、白色定制线和 7660B",
+                  "author": "藿香正湆水",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "白色双风扇显卡从侧面入座，电源尾线位于机头，入座后插头被卡身遮挡。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 96,
+                  "end": 103
+                },
+                {
+                  "id": "sound",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "audio",
+                  "visible": "partial",
+                  "note": "前置音频优先进入 ADT 排线内侧，绕过板下沿回接音频座。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 385,
+                  "end": 394
+                },
+                {
+                  "id": "large",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "usb19",
+                  "visible": "direct",
+                  "note": "先插蓝色 USB 3.0 插头，沿电源内侧弯回，给显卡和显卡线留空间。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 398,
+                  "end": 416
+                },
+                {
+                  "id": "key-a",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "type-e",
+                  "visible": "partial",
+                  "note": "USB 3.2 内接线继 19 针线之后接入，插头和部分弯线在主板背面可见。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 416,
+                  "end": 424
+                },
+                {
+                  "id": "small",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "usb2",
+                  "visible": "direct",
+                  "note": "USB 2.0 最后绕在 USB 3.0 线后，局部有彩色细芯露出。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 426,
+                  "end": 436
+                },
+                {
+                  "id": "start",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "panel",
+                  "visible": "direct",
+                  "note": "画面标出开机、正负指示灯线和板端排针。仅参考外观，电气连接依主板手册。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 379,
+                  "end": 385
+                },
+                {
+                  "id": "seat",
+                  "url": "https://www.bilibili.com/video/BV1xX4y167ET/",
+                  "build": "官方 13490F 与 H610 KING 样机",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "ac",
+                  "visible": "partial",
+                  "note": "后部旋锁座、机箱下沿与电源下部之间的短延长线。在固定后端前完成连接。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 256,
+                  "end": 275
+                },
+                {
+                  "id": "ac-lock",
+                  "url": "https://www.bilibili.com/video/BV1wV4y1Q7wr/",
+                  "build": "最终交流入口展示件",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "白色旋锁连接器取代了外拖电源尾线。外接线在后端接入。",
+                  "layout": "FF02 PRO · 机头纵置电源",
+                  "start": 1,
+                  "end": 10
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "crown",
+                "label": "顶盖内面",
+                "min": [
+                  -147,
+                  91.96,
+                  -42.61
+                ],
+                "max": [
+                  147.21,
+                  93.57,
+                  43.42
+                ]
+              },
+              {
+                "owner": "crown",
+                "label": "CPU 线槽左侧",
+                "min": [
+                  -147,
+                  89.34,
+                  -42.61
+                ],
+                "max": [
+                  -19.37,
+                  91.96,
+                  43.42
+                ]
+              },
+              {
+                "owner": "crown",
+                "label": "CPU 线槽右侧",
+                "min": [
+                  3.32,
+                  89.34,
+                  -42.61
+                ],
+                "max": [
+                  147.21,
+                  91.96,
+                  43.42
+                ]
+              },
+              {
+                "owner": "crown",
+                "label": "CPU 线槽后端",
+                "min": [
+                  -19.37,
+                  89.34,
+                  -42.61
+                ],
+                "max": [
+                  3.32,
+                  91.96,
+                  -17.88
+                ]
+              },
+              {
+                "owner": "crown",
+                "label": "CPU 线槽前端",
+                "min": [
+                  -19.37,
+                  89.34,
+                  41.24
+                ],
+                "max": [
+                  3.32,
+                  91.96,
+                  43.42
+                ]
+              },
+              {
+                "owner": "base",
+                "label": "底梁及交流延长线下限",
+                "min": [
+                  -147.8,
+                  -92.11,
+                  -41.61
+                ],
+                "max": [
+                  105.12,
+                  -89.21,
+                  41.14
+                ]
+              },
+              {
+                "owner": "base",
+                "label": "端仓底部",
+                "min": [
+                  105.16,
+                  -92.11,
+                  -41.61
+                ],
+                "max": [
+                  147.73,
+                  -89.21,
+                  -0.55
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前端铣槽板",
+                "min": [
+                  148.493,
+                  -44.71,
+                  -40.1
+                ],
+                "max": [
+                  152.8,
+                  79.66,
+                  40.1
+                ]
+              },
+              {
+                "owner": "rear-beam",
+                "label": "两组接口中梁",
+                "min": [
+                  -152.81,
+                  -45.8,
+                  -6.08
+                ],
+                "max": [
+                  -148.84,
+                  87.07,
+                  2.62
+                ]
+              },
+              {
+                "owner": "lower-rear",
+                "label": "后端底梁",
+                "min": [
+                  -152.63,
+                  -88,
+                  -43.83
+                ],
+                "max": [
+                  -148.81,
+                  -75.1,
+                  43.84
+                ]
+              },
+              {
+                "owner": "top-guide",
+                "label": "顶端理线边缘",
+                "min": [
+                  50.27,
+                  88.19,
+                  -34.26
+                ],
+                "max": [
+                  137.68,
+                  89.2,
+                  -20.91
+                ]
+              },
+              {
+                "owner": "supply-cheek",
+                "label": "电源仓外壁",
+                "min": [
+                  104.68,
+                  -42.98,
+                  43.22
+                ],
+                "max": [
+                  148.81,
+                  78.88,
+                  47.63
+                ]
+              },
+              {
+                "owner": "gpu-cheek",
+                "label": "显卡窗上缘",
+                "min": [
+                  -140.61,
+                  60,
+                  -47.82
+                ],
+                "max": [
+                  80.79,
+                  89.31,
+                  -46.52
+                ]
+              },
+              {
+                "owner": "gpu-cheek",
+                "label": "显卡窗下缘",
+                "min": [
+                  -140.61,
+                  -57.81,
+                  -47.82
+                ],
+                "max": [
+                  80.79,
+                  -45.03,
+                  -46.52
+                ]
+              },
+              {
+                "owner": "gpu-cheek",
+                "label": "十一孔通风区内表面",
+                "min": [
+                  83.87,
+                  -47.12,
+                  -47.82
+                ],
+                "max": [
+                  103.14,
+                  70.91,
+                  -44.02
+                ]
+              },
+              {
+                "owner": "gpu-cheek",
+                "label": "电源侧加厚区",
+                "min": [
+                  104.1,
+                  -41.1,
+                  -47.49
+                ],
+                "max": [
+                  148.62,
+                  74.71,
+                  -43.79
+                ]
+              },
+              {
+                "owner": "io-board",
+                "label": "接口板背部",
+                "min": [
+                  -9.32,
+                  -81.44,
+                  -28.46
+                ],
+                "max": [
+                  95.26,
+                  -61.63,
+                  -27.09
+                ]
+              },
+              {
+                "owner": "control-bolts",
+                "label": "面板锁钉",
+                "min": [
+                  -14.78,
+                  -81.91,
+                  -47.51
+                ],
+                "max": [
+                  -10.28,
+                  -62.71,
+                  -39.62
+                ]
+              },
+              {
+                "owner": "controls",
+                "label": "下沿控制面板",
+                "min": [
+                  -14.86,
+                  -82.78,
+                  -47.6
+                ],
+                "max": [
+                  99.1,
+                  -60.91,
+                  -45.84
+                ]
+              },
+              {
+                "owner": "switch",
+                "label": "红键开关",
+                "min": [
+                  84.51,
+                  -78.12,
+                  -45.06
+                ],
+                "max": [
+                  90.17,
+                  -72.22,
+                  -34.94
+                ]
+              },
+              {
+                "owner": "lower-facet",
+                "label": "下沿阶梯边",
+                "min": [
+                  -93.33,
+                  -88.15,
+                  41.98
+                ],
+                "max": [
+                  -16.57,
+                  -44.94,
+                  47.3
+                ]
+              },
+              {
+                "owner": "lower-facet",
+                "label": "下沿电源过渡",
+                "min": [
+                  7.44,
+                  -89.8,
+                  41.99
+                ],
+                "max": [
+                  75.47,
+                  -65.59,
+                  47.41
+                ]
+              },
+              {
+                "owner": "upper-facet",
+                "label": "内存上端冠梁",
+                "min": [
+                  28.04,
+                  79.84,
+                  44.48
+                ],
+                "max": [
+                  147.65,
+                  92.76,
+                  47.57
+                ]
+              },
+              {
+                "owner": "upper-facet",
+                "label": "上方散热片斜切框",
+                "min": [
+                  -81.1,
+                  85.76,
+                  44.48
+                ],
+                "max": [
+                  -4.2,
+                  92.34,
+                  47.51
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  -136.62,
+                  -87.22,
+                  -0.71
+                ],
+                "max": [
+                  -116.16,
+                  -84.37,
+                  1.79
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  -136.62,
+                  -87.22,
+                  3.66
+                ],
+                "max": [
+                  -116.16,
+                  -84.37,
+                  6.14
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  1.7850000000000015,
+                  -87.22,
+                  -0.71
+                ],
+                "max": [
+                  32.555,
+                  -84.37,
+                  1.79
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  1.7850000000000015,
+                  -87.22,
+                  3.66
+                ],
+                "max": [
+                  32.555,
+                  -84.37,
+                  6.14
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  59.010000000000005,
+                  -87.22,
+                  -0.71
+                ],
+                "max": [
+                  96.83,
+                  -84.37,
+                  1.79
+                ]
+              },
+              {
+                "owner": "spine",
+                "label": "主板下卡槽",
+                "min": [
+                  59.010000000000005,
+                  -87.22,
+                  3.66
+                ],
+                "max": [
+                  96.83,
+                  -84.37,
+                  6.14
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  -134.81,
+                  85.41,
+                  -0.71
+                ],
+                "max": [
+                  -117.97,
+                  88.03,
+                  1.79
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  -134.81,
+                  85.41,
+                  3.66
+                ],
+                "max": [
+                  -117.97,
+                  88.03,
+                  6.14
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  -74.815,
+                  85.41,
+                  -0.71
+                ],
+                "max": [
+                  -32.265,
+                  88.03,
+                  1.79
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  -74.815,
+                  85.41,
+                  3.66
+                ],
+                "max": [
+                  -32.265,
+                  88.03,
+                  6.14
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  7.245,
+                  85.41,
+                  -0.71
+                ],
+                "max": [
+                  31.395,
+                  88.03,
+                  1.79
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  7.245,
+                  85.41,
+                  3.66
+                ],
+                "max": [
+                  31.395,
+                  88.03,
+                  6.14
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  48.165000000000006,
+                  85.41,
+                  -0.71
+                ],
+                "max": [
+                  96.015,
+                  88.03,
+                  1.79
+                ]
+              },
+              {
+                "owner": "board-stop",
+                "label": "主板上卡槽",
+                "min": [
+                  48.165000000000006,
+                  85.41,
+                  3.66
+                ],
+                "max": [
+                  96.015,
+                  88.03,
+                  6.14
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  -72.88,
+                  -41.34
+                ],
+                "max": [
+                  106.416,
+                  -65.13,
+                  -27.13
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  -72.88,
+                  27.13
+                ],
+                "max": [
+                  106.416,
+                  -65.13,
+                  41.34
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  67.61,
+                  -41.34
+                ],
+                "max": [
+                  106.416,
+                  77.25,
+                  -27.13
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  67.61,
+                  27.13
+                ],
+                "max": [
+                  106.416,
+                  77.25,
+                  41.34
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  -65.13,
+                  -41.36
+                ],
+                "max": [
+                  106.416,
+                  67.61,
+                  -36.22
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  105.364,
+                  -65.13,
+                  36.22
+                ],
+                "max": [
+                  106.416,
+                  67.61,
+                  41.36
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  -72.88,
+                  -41.34
+                ],
+                "max": [
+                  148.31900000000002,
+                  -65.13,
+                  -27.13
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  -72.88,
+                  27.13
+                ],
+                "max": [
+                  148.31900000000002,
+                  -65.13,
+                  41.34
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  67.61,
+                  -41.34
+                ],
+                "max": [
+                  148.31900000000002,
+                  77.25,
+                  -27.13
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  67.61,
+                  27.13
+                ],
+                "max": [
+                  148.31900000000002,
+                  77.25,
+                  41.34
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  -65.13,
+                  -41.36
+                ],
+                "max": [
+                  148.31900000000002,
+                  67.61,
+                  -36.22
+                ]
+              },
+              {
+                "owner": "psu-carrier",
+                "label": "电源架止口",
+                "min": [
+                  147.267,
+                  -65.13,
+                  36.22
+                ],
+                "max": [
+                  148.31900000000002,
+                  67.61,
+                  41.36
+                ]
+              },
+              {
+                "owner": "riser-rail",
+                "label": "转接座端耳",
+                "min": [
+                  -108.47,
+                  73.81,
+                  -17.51
+                ],
+                "max": [
+                  -103.44999999999999,
+                  88.41,
+                  -11.42
+                ]
+              },
+              {
+                "owner": "riser-rail",
+                "label": "转接座端耳",
+                "min": [
+                  -7.79,
+                  73.81,
+                  -17.51
+                ],
+                "max": [
+                  -2.7700000000000005,
+                  88.41,
+                  -11.42
+                ]
+              },
+              {
+                "owner": "riser-rail",
+                "label": "转接板",
+                "min": [
+                  -109.02,
+                  72.21,
+                  -18.26
+                ],
+                "max": [
+                  0.44,
+                  73.76,
+                  -3.37
+                ]
+              },
+              {
+                "owner": "adt-flex",
+                "label": "转接排线 · 板后平段",
+                "min": [
+                  -94.1,
+                  -80.39,
+                  -2.95
+                ],
+                "max": [
+                  -14.3,
+                  58.77,
+                  -2.54
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "拆框与备件",
+                "steps": [
+                  "按端面、顶盖和显卡面顺序拆下锁钉，保留原配主板挡片、显卡端板和旋锁延长组件。",
+                  "先在板外核对低矮内存与下压散热器。将风扇引线收在靠背插风扇座的上角。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=191"
+              },
+              {
+                "label": "电源和宽排线",
+                "steps": [
+                  "让益衡电源交流端朝底梁，模组连接留在上缘。确认三组线头避开壳体台阶。",
+                  "交流短线贴底梁走，避开排气口。使用随套件匹配的 20 cm ADT，主板端接好后沿板下沿向背面折回。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=231"
+              },
+              {
+                "label": "背插板就位",
+                "steps": [
+                  "换上专用后挡板，核对天线和音频圆孔。板下沿落槽，使用成套低矮线材接 CPU 8 针。",
+                  "先接开关和指示灯，音频线引到转接线内侧。其余接口线沿内存端回接，最后压好 24 针。给显卡双 8 针留出线弯。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=339"
+              },
+              {
+                "label": "顶盖和显卡",
+                "steps": [
+                  "主板上边嵌入顶盖对应的窄槽，再固定转接座。取下华硕原挡板，先接卡上两根 8 针。",
+                  "轻斜卡身，先对输出口，再让金手指入座。核对四处端板锁钉和侧盖是否齐平。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=447"
+              },
+              {
+                "label": "复核与摆放",
+                "steps": [
+                  "沿主板上下边检查线皮是否夹在槽口。若卡身顶住盖板，先取下显卡重新整理背部线束。",
+                  "平放时保持底面排风畅通。竖放时机头向下，主板 I/O 与显卡线由上方离开。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1xX4y167ET/?t=603"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "FF02 PRO · 机头向下",
+            "sideInnerZ": {
+              "positive": 47.35,
+              "negative": -46.47
+            },
+            "size": [
+              306,
+              188,
+              96
+            ],
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "formats": [
+              "YTX"
+            ],
+            "maxW": 245,
+            "maxH": 175,
+            "maxAir": 37,
+            "maxGpu": 230,
+            "gpuH": 120,
+            "gpuD": 42,
+            "gpuSupport": [
+              "ASUS DUAL-RTX3060TI-O8GD6X-WHITE",
+              "华硕 Dual RTX 3060 Ti 雪豹白"
+            ],
+            "psuLengthBasis": "reference",
+            "maxPsu": 150,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [],
+            "fanPos": "仅采用 CPU 散热器与显卡自带风扇，未设独立机箱风扇座。",
+            "desc": "机头向下，I/O 朝上。主板和转接座位置不变，先核对上方插头与天线余量。",
+            "manual": "https://www.bilibili.com/video/BV1xX4y167ET/",
+            "mounts": {
+              "board": {
+                "at": [
+                  -141.39,
+                  87.9,
+                  3.52
+                ],
+                "holes": [
+                  [
+                    -108.37,
+                    81.55,
+                    1.92
+                  ],
+                  [
+                    23.71,
+                    81.55,
+                    1.92
+                  ],
+                  [
+                    96.1,
+                    81.55,
+                    1.92
+                  ],
+                  [
+                    -131.23,
+                    -75.93,
+                    1.92
+                  ],
+                  [
+                    23.71,
+                    -75.93,
+                    1.92
+                  ],
+                  [
+                    96.1,
+                    -75.93,
+                    1.92
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -153,
+                    -66.3,
+                    2.81
+                  ],
+                  "max": [
+                    -145.12,
+                    88.7,
+                    43.49
+                  ]
+                },
+                "owner": "spine",
+                "trayZ": 0.83,
+                "trayWindows": [
+                  {
+                    "id": "ytx-back",
+                    "min": [
+                      -143.1,
+                      -83.77
+                    ],
+                    "max": [
+                      104.93,
+                      85.14
+                    ],
+                    "backZ": -43.12
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -146.53,
+                  67.94,
+                  -4.27
+                ],
+                "slots": 2,
+                "owner": "video-retainer",
+                "riser": {
+                  "owner": "riser-remote",
+                  "at": [
+                    -54.28,
+                    67.94,
+                    -9.09
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 3,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "riser-host",
+                    "at": [
+                      -54.28,
+                      -75.21,
+                      7.718
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "id": "dual-adt",
+                      "label": "ADT 20 cm · 华硕雪豹白",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "maxGpu": 230,
+                      "gpuD": 42,
+                      "firstSlot": 0,
+                      "url": "https://www.bilibili.com/video/BV1xX4y167ET/"
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  126.87,
+                  -72.15,
+                  0
+                ],
+                "into": [
+                  0,
+                  1,
+                  0
+                ],
+                "owner": "psu-carrier",
+                "across": [
+                  0,
+                  0,
+                  1
+                ],
+                "inspect": [
+                  "psu-carrier",
+                  "psu-bolts",
+                  "ac-elbow",
+                  "base"
+                ],
+                "positions": [
+                  {
+                    "id": "front-1u",
+                    "label": "机头 1U · 模组朝上",
+                    "note": "益衡 7660B 特制模组版，机身按 150 mm 参考。原配交流延长弯头朝底部。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      150,
+                      150
+                    ],
+                    "url": "https://www.zfrontier.com/app/flow/WajpL7k8qVwM"
+                  }
+                ],
+                "ac": {
+                  "at": [
+                    -128.09,
+                    -60.26,
+                    -22.77
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "radius": 3.01,
+                  "plug": "ac-elbow",
+                  "plugAt": [
+                    129.02,
+                    -72.15,
+                    -25.35
+                  ],
+                  "plugAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "exit": [
+                    112.74,
+                    -81.44,
+                    -25.35
+                  ],
+                  "exitAxis": [
+                    -1,
+                    0,
+                    0
+                  ],
+                  "length": 289,
+                  "minBendRadius": 9.15
+                }
+              },
+              "fans": []
+            },
+            "groups": {
+              "open": [
+                "lower-facet",
+                "upper-facet",
+                "supply-cheek",
+                "io-return"
+              ],
+              "frame": [
+                "io-insert",
+                "video-retainer",
+                "video-locks",
+                "rear-fasteners",
+                "crown",
+                "base",
+                "feet",
+                "nose",
+                "nose-locks",
+                "board-stop",
+                "psu-bolts",
+                "top-guide",
+                "gpu-cheek",
+                "gpu-bolts",
+                "gpu-header",
+                "controls-rail",
+                "lower-facet",
+                "upper-facet",
+                "supply-cheek",
+                "io-return",
+                "controls",
+                "switch",
+                "type-c",
+                "usb-black",
+                "usb-blue",
+                "trs-pair",
+                "control-bolts",
+                "io-board",
+                "free-hdr",
+                "plug-hdr",
+                "free-low",
+                "plug-low",
+                "free-audio",
+                "plug-audio",
+                "free-tc",
+                "plug-tc",
+                "free-key",
+                "plug-key"
+              ],
+              "sideBracket": [],
+              "rearBracket": [
+                "rear-beam",
+                "io-insert",
+                "video-retainer",
+                "video-locks",
+                "lower-rear",
+                "rear-fasteners",
+                "locking-ac",
+                "io-return"
+              ],
+              "top": [
+                "crown",
+                "board-stop",
+                "top-guide",
+                "gpu-header",
+                "upper-facet",
+                "riser-rail"
+              ],
+              "front": [
+                "nose",
+                "nose-locks",
+                "nose-returns",
+                "supply-cheek"
+              ],
+              "bottom": [
+                "lower-rear",
+                "ac-cord",
+                "ac-elbow",
+                "base",
+                "feet",
+                "controls-rail"
+              ],
+              "power": [
+                "locking-ac",
+                "ac-cord",
+                "ac-elbow",
+                "psu-carrier",
+                "psu-bolts"
+              ],
+              "back": [
+                "gpu-cheek",
+                "gpu-bolts",
+                "controls-rail",
+                "controls",
+                "switch",
+                "type-c",
+                "usb-black",
+                "usb-blue",
+                "trs-pair",
+                "control-bolts",
+                "io-board",
+                "free-hdr",
+                "plug-hdr",
+                "free-low",
+                "plug-low",
+                "free-audio",
+                "plug-audio",
+                "free-tc",
+                "plug-tc",
+                "free-key",
+                "plug-key"
+              ],
+              "looseCable": [
+                "ac-cord",
+                "free-hdr",
+                "plug-hdr",
+                "free-low",
+                "plug-low",
+                "free-audio",
+                "plug-audio",
+                "free-tc",
+                "plug-tc",
+                "free-key",
+                "plug-key"
+              ],
+              "accessories": []
+            },
+            "notes": [
+              "试装限用原厂案例中的主板、专卡与 1U 改模组电源。实库缺少对应型号时保持空箱。",
+              "六孔用于对齐主板，实装用上盖和底梁嵌槽定位。原主板挡板与原显卡挡板均需取下。",
+              "转接长度 20 cm 来自原厂视频。接口代际未标注，试算以 PCIe 3.0 ×16 保守占位，不代表线材保证速率。",
+              "机箱外廓、37 mm 风冷参考限高、藏线深度及板卡孔位为图测估计。内存优先低矮型号。",
+              "两根 8 针先接再装卡。裸框展示的线头使用标准件，实装要求原配低矮线材。状态灯和电源开关共用面板走线区。"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "xikii-ff02-pro",
+    "caseProfile": "desk"
+  }
+}

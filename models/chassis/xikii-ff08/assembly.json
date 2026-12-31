@@ -1,0 +1,5188 @@
+{
+  "name": "FF08",
+  "info": {
+    "frontIO": [
+      {
+        "at": [
+          84.57,
+          -93.6,
+          -22
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "source": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=493",
+        "fixed": [
+          [
+            102.87,
+            -115.43,
+            -32.81
+          ],
+          [
+            102.87,
+            -116,
+            -30
+          ],
+          [
+            100.95,
+            -114,
+            -25
+          ],
+          [
+            99.95,
+            -107.52,
+            -22
+          ],
+          [
+            95.95,
+            -106.31,
+            -22
+          ],
+          [
+            84.55,
+            -106.9,
+            -22
+          ],
+          [
+            84.57,
+            -99.4,
+            -22
+          ],
+          [
+            84.57,
+            -93.6,
+            -22
+          ]
+        ],
+        "hide": [
+          "switch-wire",
+          "switch-plug"
+        ],
+        "radius": 1.1,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "storage": {
+      "version": 1,
+      "note": "后抽盘独立。半高卡布局才启用另两个盘位。",
+      "bays": [
+        {
+          "id": "drawer",
+          "label": "顶部 2.5 英寸后抽盘",
+          "formats": [
+            "2.5"
+          ],
+          "owner": "drawer",
+          "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+          "excludes": [],
+          "allow": [],
+          "maxHeight": 9.5,
+          "maxDepth": 100.5,
+          "maxWidth": 70.2,
+          "placements": {
+            "2.5": {
+              "fastener": {
+                "code": "M3x4",
+                "thread": "M3",
+                "length": 4,
+                "stack": 2.43,
+                "grade": "inferred"
+              },
+              "refDepth": 100.5,
+              "owner": "drawer",
+              "at": [
+                -52.79,
+                -106.3,
+                0
+              ],
+              "along": [
+                0,
+                0,
+                -1
+              ],
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        }
+      ]
+    },
+    "routing": {
+      "version": 1,
+      "zones": [
+        {
+          "id": "front-pool",
+          "owner": "floor",
+          "label": "电源机头端回转区",
+          "role": "slack",
+          "at": [
+            76.25,
+            94,
+            0
+          ],
+          "size": [
+            24,
+            31,
+            74
+          ]
+        },
+        {
+          "id": "board-edge",
+          "owner": "cable-stile",
+          "label": "板侧内存外缘",
+          "role": "channel",
+          "at": [
+            85.55,
+            -5,
+            23
+          ],
+          "size": [
+            24.2,
+            131,
+            29
+          ]
+        },
+        {
+          "id": "eps-edge",
+          "owner": "tray",
+          "label": "电源上沿与板下边",
+          "role": "channel",
+          "at": [
+            -1.05,
+            74.05,
+            28
+          ],
+          "size": [
+            155,
+            7.9,
+            28
+          ]
+        },
+        {
+          "id": "card-turn",
+          "owner": "cable-stile",
+          "label": "显卡前端出线",
+          "role": "slack",
+          "at": [
+            86.95,
+            4,
+            -25
+          ],
+          "size": [
+            23,
+            119,
+            22
+          ]
+        },
+        {
+          "id": "dock-edge",
+          "owner": "header",
+          "label": "抽盘插座前侧",
+          "role": "channel",
+          "at": [
+            58.95,
+            -108,
+            -3
+          ],
+          "size": [
+            46,
+            9.4,
+            28
+          ]
+        },
+        {
+          "id": "nose-lane",
+          "owner": "header",
+          "label": "开关线根槽下缘",
+          "role": "channel",
+          "at": [
+            85.95,
+            -82,
+            -18
+          ],
+          "size": [
+            15.4,
+            31.2,
+            15.5
+          ]
+        },
+        {
+          "id": "gpu-cross",
+          "owner": "tray",
+          "label": "板前开口 · 供电过渡",
+          "role": "window",
+          "at": [
+            80.95,
+            45,
+            0
+          ],
+          "size": [
+            13.4,
+            43,
+            2.4
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              80.95,
+              45,
+              0
+            ],
+            "size": [
+              12.6,
+              42,
+              2.4
+            ]
+          },
+          "open": true,
+          "thickness": 2.4
+        }
+      ],
+      "passages": [
+        {
+          "id": "nose-pass",
+          "owner": "cable-stile",
+          "label": "主板前缘与机头的通道",
+          "role": "window",
+          "at": [
+            94.31,
+            -11,
+            0
+          ],
+          "size": [
+            11.8,
+            137.5,
+            2.6
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              94.31,
+              -11,
+              0
+            ],
+            "size": [
+              11.55,
+              136,
+              2.6
+            ]
+          },
+          "open": true,
+          "thickness": 2.6
+        },
+        {
+          "id": "eps-return",
+          "owner": "tray",
+          "label": "倒置主板下沿 · 电源与内存之间",
+          "role": "window",
+          "at": [
+            40.95,
+            72.3,
+            32
+          ],
+          "size": [
+            2.6,
+            11.7,
+            19.5
+          ],
+          "axis": 0,
+          "gate": {
+            "at": [
+              40.95,
+              72.3,
+              32
+            ],
+            "size": [
+              2.6,
+              11.7,
+              19.5
+            ]
+          },
+          "open": true,
+          "thickness": 2.6
+        }
+      ],
+      "patterns": [
+        {
+          "id": "feed",
+          "label": "电源先接线，再入下仓",
+          "family": "atx",
+          "via": [
+            "front-pool",
+            "board-edge"
+          ],
+          "steps": [
+            "外部接好模组端，标签面朝下，推入电源再装回横梁。",
+            "绕机头走向内存外侧，24 针大端先落座。线束藏在前立边内侧。",
+            "视频未逐芯展示弯折，换板需按实际插座复查。"
+          ],
+          "evidence": [
+            "sai.feed",
+            "sai.main",
+            "xk.atx"
+          ]
+        },
+        {
+          "id": "cpu",
+          "label": "沿电源边缘接 CPU 线",
+          "family": "eps",
+          "via": [
+            "front-pool",
+            "eps-edge"
+          ],
+          "steps": [
+            "沿开放的下边回到 CPU 插口，先松开挡住插头的立边线束。",
+            "画面中段有遮挡，折弯为推定。检查扇叶和门板。"
+          ],
+          "evidence": [
+            "sai.cpu",
+            "xk.eps"
+          ]
+        },
+        {
+          "id": "card",
+          "label": "显卡先接线再入槽",
+          "family": "gpu",
+          "via": [
+            "front-pool",
+            "gpu-cross",
+            "card-turn"
+          ],
+          "steps": [
+            "合主板侧前把卡端留在显卡舱。",
+            "显卡在箱外时插好卡端，挡片入后窗后收余线，避开风扇和后压块。",
+            "高卡上缘的接头和线弯另核。"
+          ],
+          "evidence": [
+            "sai.gpu",
+            "xk.reserve"
+          ]
+        },
+        {
+          "id": "power-key",
+          "label": "开关线从前角回主板",
+          "family": "panel",
+          "via": [
+            "nose-lane",
+            "board-edge"
+          ],
+          "steps": [
+            "顶梁上可见两芯线根，沿前柱内缘接 PWR SW。",
+            "末段未拍全，合门先核铰轴和两针座。"
+          ],
+          "evidence": [
+            "xk.cap"
+          ]
+        },
+        {
+          "id": "dock",
+          "label": "先布顶仓电源线",
+          "family": "sata",
+          "via": [
+            "front-pool",
+            "card-turn",
+            "dock-edge"
+          ],
+          "steps": [
+            "固定座位于抽盘前端，预留机头端分支后再推入盘。",
+            "前柱到电源端的折线为推定，避免绕过排线中间。"
+          ],
+          "evidence": [
+            "xk.sata"
+          ]
+        },
+        {
+          "id": "signal",
+          "label": "抽盘和主板间的数据线",
+          "family": "sata-data",
+          "via": [
+            "dock-edge",
+            "board-edge"
+          ],
+          "steps": [
+            "先对准盘端固定转接座，数据线沿前角向板侧折回。",
+            "主板端未见全程，留出侧面翻门和托片滑动余量。"
+          ],
+          "evidence": [
+            "xk.signal"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sai.feed",
+          "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+          "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "桌面逐一接入 FL-600M，线头留向机头，机尾由外锁电源。",
+          "layout": "初版 BKB 背插",
+          "start": 89,
+          "end": 103
+        },
+        {
+          "id": "sai.main",
+          "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+          "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "direct",
+          "note": "内存条外沿可见弧形主干，沿立边收束后插到 24 针座，未压过扇面。",
+          "layout": "初版 BKB 背插",
+          "start": 119,
+          "end": 127
+        },
+        {
+          "id": "xk.atx",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "partial",
+          "note": "先固定主板，接好主板和 CPU 线，沿机头的余隙推入线束。未见每条线的全程。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 322,
+          "end": 334
+        },
+        {
+          "id": "sai.cpu",
+          "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+          "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "CPU 供电线从靠电源的一边贴着散热器外围到 EPS 插口。低角度镜头没有看清线束底部。",
+          "layout": "初版 BKB 背插",
+          "start": 117,
+          "end": 121
+        },
+        {
+          "id": "xk.eps",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "原厂字幕提及 CPU 供电。可见收线后合盖，手挡住 EPS 的进线面。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 325,
+          "end": 334
+        },
+        {
+          "id": "sai.gpu",
+          "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+          "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "卡仍在机外时连接 6+2 针供电，先斜入挡片，再垂直下压。上沿线束绕开风扇。",
+          "layout": "初版 BKB 背插",
+          "start": 145,
+          "end": 159
+        },
+        {
+          "id": "xk.reserve",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "保留一根显卡电源线，先合主板侧，再翻向另一面。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 331,
+          "end": 343
+        },
+        {
+          "id": "xk.cap",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "取开键帽饰面，再释放开关、四处顶盖锁点。前方开关线仍连在机内。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 490,
+          "end": 511
+        },
+        {
+          "id": "xk.sata",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "sata",
+          "visible": "partial",
+          "note": "2.5 英寸盘向前滑入，底视可见盲插转接座和一侧多根线。没有展示电源端最后一段。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 529,
+          "end": 536
+        },
+        {
+          "id": "xk.signal",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+          "build": "FF08 原厂银色 BKB 与黑色排线演示",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "sata-data",
+          "visible": "partial",
+          "note": "转接座的另一排窄口对应数据线。盘端接合可见，主板端走向遮挡。",
+          "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+          "start": 532,
+          "end": 537
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "plinth",
+        "label": "前下挡块",
+        "min": [
+          90.33,
+          74.55,
+          -56
+        ],
+        "max": [
+          115.45,
+          124,
+          56
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "固定前格栅",
+        "min": [
+          106.55,
+          -98.6,
+          -25.1
+        ],
+        "max": [
+          115.45,
+          74.12,
+          25.1
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前格栅横筋",
+        "min": [
+          100.25,
+          62.95,
+          -23.25
+        ],
+        "max": [
+          106.55,
+          73.95,
+          23.25
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前格栅横筋",
+        "min": [
+          100.25,
+          -98.4,
+          -23.25
+        ],
+        "max": [
+          106.55,
+          -87.4,
+          23.25
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前格栅侧筋",
+        "min": [
+          104.85,
+          -93.115,
+          21.56
+        ],
+        "max": [
+          106.55,
+          68.635,
+          25.04
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前格栅侧筋",
+        "min": [
+          104.85,
+          -93.115,
+          -25.04
+        ],
+        "max": [
+          106.55,
+          68.635,
+          -21.56
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "前立边压线耳",
+        "min": [
+          85.9,
+          -64.8,
+          -8.85
+        ],
+        "max": [
+          95.6,
+          -56.8,
+          -2.07
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "前立边压线耳",
+        "min": [
+          85.9,
+          -21.8,
+          -8.85
+        ],
+        "max": [
+          95.6,
+          -13.8,
+          -2.07
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "前立边压线耳",
+        "min": [
+          85.9,
+          27.8,
+          -8.85
+        ],
+        "max": [
+          95.6,
+          35.8,
+          -2.07
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "立边端块",
+        "min": [
+          86.05,
+          66.25,
+          -8.2
+        ],
+        "max": [
+          106.55,
+          72.75,
+          -2.72
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "立边端块",
+        "min": [
+          86.05,
+          -96.63,
+          -8.2
+        ],
+        "max": [
+          106.55,
+          -90.13,
+          -2.72
+        ]
+      },
+      {
+        "owner": "cable-stile",
+        "label": "铰柱内边",
+        "min": [
+          81.88,
+          -97.06,
+          -6.98
+        ],
+        "max": [
+          85.9,
+          71.26,
+          -3.94
+        ]
+      },
+      {
+        "owner": "top-ledge",
+        "label": "主板上梁",
+        "min": [
+          -98.57,
+          -98.86,
+          -8.44
+        ],
+        "max": [
+          81.37,
+          -96.52,
+          -2.56
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "下支承横梁",
+        "min": [
+          -96.55,
+          75.3,
+          -4.67
+        ],
+        "max": [
+          81.45,
+          78.34,
+          -0.57
+        ]
+      },
+      {
+        "owner": "leaf-neg",
+        "label": "翻门内壁",
+        "min": [
+          -95.8,
+          -98.6,
+          52
+        ],
+        "max": [
+          89.97,
+          74.12,
+          56
+        ]
+      },
+      {
+        "owner": "cheek-neg",
+        "label": "门前回转角块",
+        "min": [
+          96.15,
+          -98.6,
+          39.5
+        ],
+        "max": [
+          115.45,
+          74.12,
+          56
+        ]
+      },
+      {
+        "owner": "leaf-pos",
+        "label": "翻门内壁",
+        "min": [
+          -95.8,
+          -98.6,
+          -56
+        ],
+        "max": [
+          89.97,
+          74.12,
+          -52
+        ]
+      },
+      {
+        "owner": "cheek-pos",
+        "label": "门前回转角块",
+        "min": [
+          96.15,
+          -98.6,
+          -56
+        ],
+        "max": [
+          115.45,
+          74.12,
+          -39.5
+        ]
+      },
+      {
+        "owner": "drawer",
+        "label": "后抽盘",
+        "min": [
+          -103.68,
+          -117.14,
+          -37.42
+        ],
+        "max": [
+          -1.18,
+          -103.87,
+          37.42
+        ]
+      },
+      {
+        "owner": "sata-dock",
+        "label": "抽盘插座",
+        "min": [
+          -1.38,
+          -115,
+          -26
+        ],
+        "max": [
+          17.77,
+          -104.2,
+          29
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "BKB · 背面直插",
+        "steps": [
+          "从后缘掀开两翼。取下横梁，先接模组线，从侧面送入电源并锁紧后端。",
+          "复装横梁后，I/O 端先入窗，落下主板并对齐四孔。",
+          "沿前缘理好 24 针和 CPU 供电。预留显卡线，再合上主板侧。",
+          "松开显卡压块，提前接卡端供电，挡片就位后下压。复位压块和盘架，检查侧板。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=301"
+      }
+    ],
+    "version": 1,
+    "layout": "bkb",
+    "revision": "FF08 · 2025 · BKB · 背面直插",
+    "sideInnerZ": {
+      "positive": 50.7,
+      "negative": -50.7
+    },
+    "size": [
+      225,
+      248,
+      112
+    ],
+    "center": [
+      2.95,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 171,
+    "maxH": 171,
+    "maxAir": 37,
+    "maxGpu": 200,
+    "gpuH": 126,
+    "gpuD": 43,
+    "gpuSupport": [],
+    "psuLengthBasis": "reference",
+    "maxPsu": 165,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "无独立机箱风扇孔位",
+    "desc": "倒置 BKB，显卡从背面直接插入。拆除双盘架，保留全高双槽卡的空间。",
+    "manual": "https://xikii.com/products/ff08",
+    "mounts": {
+      "board": {
+        "at": [
+          -98.47,
+          72.85,
+          5.1
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "holes": [
+          [
+            -65.45,
+            66.5,
+            3.5
+          ],
+          [
+            66.63,
+            66.5,
+            3.5
+          ],
+          [
+            -88.31,
+            -90.98,
+            3.5
+          ],
+          [
+            66.63,
+            -90.98,
+            3.5
+          ]
+        ],
+        "io": {
+          "min": [
+            -103.15,
+            -82.85,
+            0.55
+          ],
+          "max": [
+            -100.75,
+            78.04,
+            49.86
+          ]
+        },
+        "owner": "tray",
+        "trayZ": -2.5,
+        "trayWindows": [
+          {
+            "id": "open-tray",
+            "min": [
+              -93.05,
+              -95
+            ],
+            "max": [
+              78.95,
+              71
+            ]
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -100.07,
+          63,
+          -2.6
+        ],
+        "slots": 2,
+        "owner": "keeper",
+        "covers": [
+          [],
+          []
+        ],
+        "rearDirect": {
+          "at": [
+            -11.42,
+            63,
+            -7
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "frontSlots": 0,
+          "frontCovers": []
+        }
+      },
+      "psu": {
+        "at": [
+          -103.3,
+          99.25,
+          0
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "owner": "inlet",
+        "across": [
+          0,
+          0,
+          -1
+        ],
+        "inspect": [
+          "inlet",
+          "power-collar"
+        ],
+        "positions": [
+          {
+            "id": "lower",
+            "label": "底置 Flex 1U",
+            "note": "须使用模组线，出线端朝机头，标签朝底板。后面风扇居左，交流口在右。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "show": [],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              150,
+              165
+            ],
+            "url": "https://xikii.com/products/ff08"
+          }
+        ]
+      },
+      "fans": [],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "leaf-pos",
+        "leaf-spine-pos",
+        "leaf-screw-pos",
+        "cheek-pos",
+        "pivot-pos",
+        "catch-pos"
+      ],
+      "frame": [
+        "leaf-pos",
+        "leaf-spine-pos",
+        "leaf-screw-pos",
+        "cheek-pos",
+        "pivot-pos",
+        "catch-pos",
+        "leaf-neg",
+        "leaf-spine-neg",
+        "leaf-screw-neg",
+        "cheek-neg",
+        "pivot-neg",
+        "catch-neg",
+        "nose",
+        "roof",
+        "roof-bands",
+        "floor",
+        "plinth",
+        "heels",
+        "power-collar",
+        "roof-tail",
+        "rear-locks",
+        "cap",
+        "header",
+        "header-locks",
+        "key",
+        "switch",
+        "switch-wire",
+        "switch-plug",
+        "top-ledge",
+        "cable-stile",
+        "drawer",
+        "drawer-stop",
+        "drawer-loop",
+        "drawer-guides",
+        "sata-dock",
+        "dock-cable",
+        "lp-rack",
+        "lp-lower"
+      ],
+      "sideBracket": [
+        "bridge",
+        "lp-rack",
+        "lp-lower"
+      ],
+      "rearBracket": [
+        "tail-badge",
+        "keeper",
+        "keeper-locks"
+      ],
+      "top": [
+        "roof",
+        "roof-bands",
+        "roof-tail",
+        "rear-locks",
+        "cap",
+        "header",
+        "header-locks",
+        "key",
+        "switch",
+        "top-ledge",
+        "drawer",
+        "drawer-stop",
+        "drawer-loop",
+        "drawer-guides",
+        "sata-dock",
+        "dock-cable"
+      ],
+      "front": [
+        "nose",
+        "plinth",
+        "cable-stile"
+      ],
+      "bottom": [
+        "floor",
+        "plinth",
+        "heels",
+        "power-collar"
+      ],
+      "power": [
+        "floor",
+        "inlet",
+        "power-collar"
+      ],
+      "back": [
+        "leaf-neg",
+        "leaf-spine-neg",
+        "leaf-screw-neg",
+        "cheek-neg",
+        "pivot-neg",
+        "catch-neg"
+      ],
+      "looseCable": [
+        "switch-wire",
+        "switch-plug",
+        "dock-cable"
+      ]
+    },
+    "notes": [
+      "初版机身，无原配机箱风扇或冷排架。",
+      "显卡 200 mm 为第三方参照，壳体、挡板和供电插头共同决定实际可用尺寸。",
+      "需使用模组化 Flex ATX 1U。推荐短线，先插模组头再入箱。",
+      "暗扣、内梁、沉孔、弹片和背线为装机估算。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "bkb",
+      "options": [
+        {
+          "id": "bkb",
+          "label": "BKB · 背面直插",
+          "note": "倒置 BKB，显卡从背面直接插入。拆除双盘架，保留全高双槽卡的空间。",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=301",
+          "rotation": [
+            180,
+            0,
+            0
+          ],
+          "hide": [
+            "spacers",
+            "host",
+            "seat",
+            "ribbon",
+            "lp-rack",
+            "lp-lower"
+          ],
+          "example": {
+            "caseProfile": "bkb",
+            "chassis": "xikii-ff08",
+            "board": "maxsun-b850bkb-wifi",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "cpu": "ryzen-5-9600x",
+            "gpu": "zephyr-rtx-4070-itx",
+            "drive": "samsung-990-evo-plus",
+            "omitCard": false,
+            "psuMount": "lower",
+            "fans": []
+          }
+        },
+        {
+          "id": "bkb-low",
+          "label": "BKB · 低矮卡与双盘架",
+          "note": "倒置 BKB，显卡从背面直接插入。保留低矮卡上方的双 2.5 英寸支架。",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=301",
+          "rotation": [
+            180,
+            0,
+            0
+          ],
+          "hide": [
+            "spacers",
+            "host",
+            "seat",
+            "ribbon"
+          ],
+          "example": {
+            "caseProfile": "bkb-low",
+            "chassis": "xikii-ff08",
+            "board": "maxsun-b850bkb-wifi",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "cpu": "ryzen-5-9600x",
+            "gpu": "asus-rtx-5060-lp",
+            "drive": "samsung-990-evo-plus",
+            "omitCard": false,
+            "psuMount": "lower",
+            "fans": []
+          },
+          "spec": {
+            "frontIO": [
+              {
+                "at": [
+                  84.57,
+                  -93.6,
+                  -22
+                ],
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "source": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=493",
+                "fixed": [
+                  [
+                    102.87,
+                    -115.43,
+                    -32.81
+                  ],
+                  [
+                    102.87,
+                    -116,
+                    -30
+                  ],
+                  [
+                    100.95,
+                    -114,
+                    -25
+                  ],
+                  [
+                    99.95,
+                    -107.52,
+                    -22
+                  ],
+                  [
+                    95.95,
+                    -106.31,
+                    -22
+                  ],
+                  [
+                    84.55,
+                    -106.9,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -99.4,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -93.6,
+                    -22
+                  ]
+                ],
+                "hide": [
+                  "switch-wire",
+                  "switch-plug"
+                ],
+                "radius": 1.1,
+                "type": "panel",
+                "pins": 2
+              }
+            ],
+            "storage": {
+              "version": 1,
+              "note": "后抽盘独立。半高卡布局才启用另两个盘位。",
+              "bays": [
+                {
+                  "id": "drawer",
+                  "label": "顶部 2.5 英寸后抽盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "drawer",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "drawer",
+                      "at": [
+                        -52.79,
+                        -106.3,
+                        0
+                      ],
+                      "along": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "normal": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                },
+                {
+                  "id": "low-1",
+                  "label": "半高卡上方 · 第 1 盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "lp-rack",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "lp-rack",
+                      "at": [
+                        -25.65,
+                        -52.73,
+                        -16.68
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                },
+                {
+                  "id": "low-2",
+                  "label": "半高卡上方 · 第 2 盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "lp-rack",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "lp-rack",
+                      "at": [
+                        -25.65,
+                        -52.73,
+                        -29.08
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                }
+              ]
+            },
+            "routing": {
+              "version": 1,
+              "zones": [
+                {
+                  "id": "front-pool",
+                  "owner": "floor",
+                  "label": "电源机头端回转区",
+                  "role": "slack",
+                  "at": [
+                    76.25,
+                    94,
+                    0
+                  ],
+                  "size": [
+                    24,
+                    31,
+                    74
+                  ]
+                },
+                {
+                  "id": "board-edge",
+                  "owner": "cable-stile",
+                  "label": "板侧内存外缘",
+                  "role": "channel",
+                  "at": [
+                    85.55,
+                    -5,
+                    23
+                  ],
+                  "size": [
+                    24.2,
+                    131,
+                    29
+                  ]
+                },
+                {
+                  "id": "eps-edge",
+                  "owner": "tray",
+                  "label": "电源上沿与板下边",
+                  "role": "channel",
+                  "at": [
+                    -1.05,
+                    74.05,
+                    28
+                  ],
+                  "size": [
+                    155,
+                    7.9,
+                    28
+                  ]
+                },
+                {
+                  "id": "card-turn",
+                  "owner": "cable-stile",
+                  "label": "显卡前端出线",
+                  "role": "slack",
+                  "at": [
+                    86.95,
+                    4,
+                    -25
+                  ],
+                  "size": [
+                    23,
+                    119,
+                    22
+                  ]
+                },
+                {
+                  "id": "dock-edge",
+                  "owner": "header",
+                  "label": "抽盘插座前侧",
+                  "role": "channel",
+                  "at": [
+                    58.95,
+                    -108,
+                    -3
+                  ],
+                  "size": [
+                    46,
+                    9.4,
+                    28
+                  ]
+                },
+                {
+                  "id": "nose-lane",
+                  "owner": "header",
+                  "label": "开关线根槽下缘",
+                  "role": "channel",
+                  "at": [
+                    85.95,
+                    -82,
+                    -18
+                  ],
+                  "size": [
+                    15.4,
+                    31.2,
+                    15.5
+                  ]
+                },
+                {
+                  "id": "gpu-cross",
+                  "owner": "tray",
+                  "label": "板前开口 · 供电过渡",
+                  "role": "window",
+                  "at": [
+                    80.95,
+                    45,
+                    0
+                  ],
+                  "size": [
+                    13.4,
+                    43,
+                    2.4
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      80.95,
+                      45,
+                      0
+                    ],
+                    "size": [
+                      12.6,
+                      42,
+                      2.4
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.4
+                }
+              ],
+              "passages": [
+                {
+                  "id": "nose-pass",
+                  "owner": "cable-stile",
+                  "label": "主板前缘与机头的通道",
+                  "role": "window",
+                  "at": [
+                    94.31,
+                    -11,
+                    0
+                  ],
+                  "size": [
+                    11.8,
+                    137.5,
+                    2.6
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      94.31,
+                      -11,
+                      0
+                    ],
+                    "size": [
+                      11.55,
+                      136,
+                      2.6
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                },
+                {
+                  "id": "eps-return",
+                  "owner": "tray",
+                  "label": "倒置主板下沿 · 电源与内存之间",
+                  "role": "window",
+                  "at": [
+                    40.95,
+                    72.3,
+                    32
+                  ],
+                  "size": [
+                    2.6,
+                    11.7,
+                    19.5
+                  ],
+                  "axis": 0,
+                  "gate": {
+                    "at": [
+                      40.95,
+                      72.3,
+                      32
+                    ],
+                    "size": [
+                      2.6,
+                      11.7,
+                      19.5
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "feed",
+                  "label": "电源先接线，再入下仓",
+                  "family": "atx",
+                  "via": [
+                    "front-pool",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "外部接好模组端，标签面朝下，推入电源再装回横梁。",
+                    "绕机头走向内存外侧，24 针大端先落座。线束藏在前立边内侧。",
+                    "视频未逐芯展示弯折，换板需按实际插座复查。"
+                  ],
+                  "evidence": [
+                    "sai.feed",
+                    "sai.main",
+                    "xk.atx"
+                  ]
+                },
+                {
+                  "id": "cpu",
+                  "label": "沿电源边缘接 CPU 线",
+                  "family": "eps",
+                  "via": [
+                    "front-pool",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "沿开放的下边回到 CPU 插口，先松开挡住插头的立边线束。",
+                    "画面中段有遮挡，折弯为推定。检查扇叶和门板。"
+                  ],
+                  "evidence": [
+                    "sai.cpu",
+                    "xk.eps"
+                  ]
+                },
+                {
+                  "id": "card",
+                  "label": "显卡先接线再入槽",
+                  "family": "gpu",
+                  "via": [
+                    "front-pool",
+                    "gpu-cross",
+                    "card-turn"
+                  ],
+                  "steps": [
+                    "合主板侧前把卡端留在显卡舱。",
+                    "显卡在箱外时插好卡端，挡片入后窗后收余线，避开风扇和后压块。",
+                    "先试合前插头，再装卡上双盘。"
+                  ],
+                  "evidence": [
+                    "xk.reserve",
+                    "xk.card"
+                  ]
+                },
+                {
+                  "id": "power-key",
+                  "label": "开关线从前角回主板",
+                  "family": "panel",
+                  "via": [
+                    "nose-lane",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "顶梁上可见两芯线根，沿前柱内缘接 PWR SW。",
+                    "末段未拍全，合门先核铰轴和两针座。"
+                  ],
+                  "evidence": [
+                    "xk.cap"
+                  ]
+                },
+                {
+                  "id": "dock",
+                  "label": "先布顶仓电源线",
+                  "family": "sata",
+                  "via": [
+                    "front-pool",
+                    "card-turn",
+                    "dock-edge"
+                  ],
+                  "steps": [
+                    "固定座位于抽盘前端，预留机头端分支后再推入盘。",
+                    "前柱到电源端的折线为推定，避免绕过排线中间。"
+                  ],
+                  "evidence": [
+                    "xk.sata"
+                  ]
+                },
+                {
+                  "id": "signal",
+                  "label": "抽盘和主板间的数据线",
+                  "family": "sata-data",
+                  "via": [
+                    "dock-edge",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "先对准盘端固定转接座，数据线沿前角向板侧折回。",
+                    "主板端未见全程，留出侧面翻门和托片滑动余量。"
+                  ],
+                  "evidence": [
+                    "xk.signal"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "sai.feed",
+                  "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+                  "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+                  "author": "不高兴的sai",
+                  "scope": "exact",
+                  "family": "harness",
+                  "visible": "direct",
+                  "note": "桌面逐一接入 FL-600M，线头留向机头，机尾由外锁电源。",
+                  "layout": "初版 BKB 背插",
+                  "start": 89,
+                  "end": 103
+                },
+                {
+                  "id": "sai.main",
+                  "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+                  "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+                  "author": "不高兴的sai",
+                  "scope": "exact",
+                  "family": "atx",
+                  "visible": "direct",
+                  "note": "内存条外沿可见弧形主干，沿立边收束后插到 24 针座，未压过扇面。",
+                  "layout": "初版 BKB 背插",
+                  "start": 119,
+                  "end": 127
+                },
+                {
+                  "id": "xk.atx",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "atx",
+                  "visible": "partial",
+                  "note": "先固定主板，接好主板和 CPU 线，沿机头的余隙推入线束。未见每条线的全程。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 322,
+                  "end": 334
+                },
+                {
+                  "id": "sai.cpu",
+                  "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+                  "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+                  "author": "不高兴的sai",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "CPU 供电线从靠电源的一边贴着散热器外围到 EPS 插口。低角度镜头没有看清线束底部。",
+                  "layout": "初版 BKB 背插",
+                  "start": 117,
+                  "end": 121
+                },
+                {
+                  "id": "xk.eps",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "原厂字幕提及 CPU 供电。可见收线后合盖，手挡住 EPS 的进线面。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 325,
+                  "end": 334
+                },
+                {
+                  "id": "xk.reserve",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "保留一根显卡电源线，先合主板侧，再翻向另一面。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 331,
+                  "end": 343
+                },
+                {
+                  "id": "xk.card",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "direct",
+                  "note": "卡端在外时预接电源，挡片先入，供电头推向机头后压下显卡，最后放回显卡压块。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 385,
+                  "end": 409
+                },
+                {
+                  "id": "xk.cap",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "panel",
+                  "visible": "partial",
+                  "note": "取开键帽饰面，再释放开关、四处顶盖锁点。前方开关线仍连在机内。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 490,
+                  "end": 511
+                },
+                {
+                  "id": "xk.sata",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata",
+                  "visible": "partial",
+                  "note": "2.5 英寸盘向前滑入，底视可见盲插转接座和一侧多根线。没有展示电源端最后一段。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 529,
+                  "end": 536
+                },
+                {
+                  "id": "xk.signal",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata-data",
+                  "visible": "partial",
+                  "note": "转接座的另一排窄口对应数据线。盘端接合可见，主板端走向遮挡。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 532,
+                  "end": 537
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "plinth",
+                "label": "前下挡块",
+                "min": [
+                  90.33,
+                  74.55,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  124,
+                  56
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "固定前格栅",
+                "min": [
+                  106.55,
+                  -98.6,
+                  -25.1
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  25.1
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  62.95,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  73.95,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  -98.4,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  -87.4,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  21.56
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  25.04
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  -25.04
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  -21.56
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -64.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -56.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -21.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -13.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  27.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  35.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  66.25,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  72.75,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  -96.63,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  -90.13,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "铰柱内边",
+                "min": [
+                  81.88,
+                  -97.06,
+                  -6.98
+                ],
+                "max": [
+                  85.9,
+                  71.26,
+                  -3.94
+                ]
+              },
+              {
+                "owner": "top-ledge",
+                "label": "主板上梁",
+                "min": [
+                  -98.57,
+                  -98.86,
+                  -8.44
+                ],
+                "max": [
+                  81.37,
+                  -96.52,
+                  -2.56
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "下支承横梁",
+                "min": [
+                  -96.55,
+                  75.3,
+                  -4.67
+                ],
+                "max": [
+                  81.45,
+                  78.34,
+                  -0.57
+                ]
+              },
+              {
+                "owner": "lp-rack",
+                "label": "副盘梁上沿",
+                "min": [
+                  -79.4,
+                  -89.845,
+                  -42.7
+                ],
+                "max": [
+                  28.1,
+                  -87.815,
+                  -12.5
+                ]
+              },
+              {
+                "owner": "lp-lower",
+                "label": "副盘梁下沿",
+                "min": [
+                  -79.4,
+                  -17.645,
+                  -42.7
+                ],
+                "max": [
+                  28.1,
+                  -15.615,
+                  -12.5
+                ]
+              },
+              {
+                "owner": "leaf-neg",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  52
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "cheek-neg",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  39.5
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "leaf-pos",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  -52
+                ]
+              },
+              {
+                "owner": "cheek-pos",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  -39.5
+                ]
+              },
+              {
+                "owner": "drawer",
+                "label": "后抽盘",
+                "min": [
+                  -103.68,
+                  -117.14,
+                  -37.42
+                ],
+                "max": [
+                  -1.18,
+                  -103.87,
+                  37.42
+                ]
+              },
+              {
+                "owner": "sata-dock",
+                "label": "抽盘插座",
+                "min": [
+                  -1.38,
+                  -115,
+                  -26
+                ],
+                "max": [
+                  17.77,
+                  -104.2,
+                  29
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "BKB · 低矮卡与双盘架",
+                "steps": [
+                  "从后缘掀开两翼。取下横梁，先接模组线，从侧面送入电源并锁紧后端。",
+                  "复装横梁后，I/O 端先入窗，落下主板并对齐四孔。",
+                  "沿前缘理好 24 针和 CPU 供电。预留显卡线，再合上主板侧。",
+                  "松开显卡压块，提前接卡端供电，挡片就位后下压。复位压块和盘架，检查侧板。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=301"
+              }
+            ],
+            "version": 1,
+            "layout": "bkb",
+            "revision": "FF08 · 2025 · BKB · 低矮卡与双盘架",
+            "sideInnerZ": {
+              "positive": 50.7,
+              "negative": -50.7
+            },
+            "size": [
+              225,
+              248,
+              112
+            ],
+            "center": [
+              2.95,
+              0,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 171,
+            "maxH": 171,
+            "maxAir": 37,
+            "maxGpu": 200,
+            "gpuH": 74,
+            "gpuD": 43,
+            "gpuSupport": [],
+            "psuLengthBasis": "reference",
+            "maxPsu": 165,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [],
+            "fanPos": "无独立机箱风扇孔位",
+            "desc": "倒置 BKB，显卡从背面直接插入。保留低矮卡上方的双 2.5 英寸支架。",
+            "manual": "https://xikii.com/products/ff08",
+            "mounts": {
+              "board": {
+                "at": [
+                  -98.47,
+                  72.85,
+                  5.1
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -65.45,
+                    66.5,
+                    3.5
+                  ],
+                  [
+                    66.63,
+                    66.5,
+                    3.5
+                  ],
+                  [
+                    -88.31,
+                    -90.98,
+                    3.5
+                  ],
+                  [
+                    66.63,
+                    -90.98,
+                    3.5
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -103.15,
+                    -82.85,
+                    0.55
+                  ],
+                  "max": [
+                    -100.75,
+                    78.04,
+                    49.86
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -2.5,
+                "trayWindows": [
+                  {
+                    "id": "open-tray",
+                    "min": [
+                      -93.05,
+                      -95
+                    ],
+                    "max": [
+                      78.95,
+                      71
+                    ]
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -100.07,
+                  63,
+                  -2.6
+                ],
+                "slots": 2,
+                "owner": "keeper",
+                "covers": [
+                  [],
+                  []
+                ],
+                "rearDirect": {
+                  "at": [
+                    -11.42,
+                    63,
+                    -7
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "frontSlots": 0,
+                  "frontCovers": []
+                }
+              },
+              "psu": {
+                "at": [
+                  -103.3,
+                  99.25,
+                  0
+                ],
+                "into": [
+                  1,
+                  0,
+                  0
+                ],
+                "owner": "inlet",
+                "across": [
+                  0,
+                  0,
+                  -1
+                ],
+                "inspect": [
+                  "inlet",
+                  "power-collar"
+                ],
+                "positions": [
+                  {
+                    "id": "lower",
+                    "label": "底置 Flex 1U",
+                    "note": "须使用模组线，出线端朝机头，标签朝底板。后面风扇居左，交流口在右。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "show": [],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      150,
+                      165
+                    ],
+                    "url": "https://xikii.com/products/ff08"
+                  }
+                ]
+              },
+              "fans": [],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos"
+              ],
+              "frame": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos",
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg",
+                "nose",
+                "roof",
+                "roof-bands",
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "switch-wire",
+                "switch-plug",
+                "top-ledge",
+                "cable-stile",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "sideBracket": [
+                "bridge",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "rearBracket": [
+                "tail-badge",
+                "keeper",
+                "keeper-locks"
+              ],
+              "top": [
+                "roof",
+                "roof-bands",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "top-ledge",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable"
+              ],
+              "front": [
+                "nose",
+                "plinth",
+                "cable-stile"
+              ],
+              "bottom": [
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar"
+              ],
+              "power": [
+                "floor",
+                "inlet",
+                "power-collar"
+              ],
+              "back": [
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg"
+              ],
+              "looseCable": [
+                "switch-wire",
+                "switch-plug",
+                "dock-cable"
+              ]
+            },
+            "notes": [
+              "初版机身，无原配机箱风扇或冷排架。",
+              "显卡 200 mm 为第三方参照，壳体、挡板和供电插头共同决定实际可用尺寸。",
+              "需使用模组化 Flex ATX 1U。推荐短线，先插模组头再入箱。",
+              "暗扣、内梁、沉孔、弹片和背线为装机估算。"
+            ]
+          }
+        },
+        {
+          "id": "itx",
+          "label": "普通 ITX · 反向排线",
+          "note": "普通 Mini-ITX 主板先插 PCIe 4.0 ×16 转接带，另加增高垫。拆除双盘架，保留全高双槽卡的空间。",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=451",
+          "rotation": [
+            180,
+            0,
+            0
+          ],
+          "hide": [
+            "lp-rack",
+            "lp-lower"
+          ],
+          "example": {
+            "caseProfile": "itx",
+            "chassis": "xikii-ff08",
+            "board": "asrock-b850i-lightning-wifi",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "cpu": "ryzen-5-9600x",
+            "gpu": "zephyr-rtx-4070-itx",
+            "drive": "samsung-990-evo-plus",
+            "omitCard": false,
+            "psuMount": "lower",
+            "fans": []
+          },
+          "spec": {
+            "frontIO": [
+              {
+                "at": [
+                  84.57,
+                  -93.6,
+                  -22
+                ],
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "source": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=493",
+                "fixed": [
+                  [
+                    102.87,
+                    -115.43,
+                    -32.81
+                  ],
+                  [
+                    102.87,
+                    -116,
+                    -30
+                  ],
+                  [
+                    100.95,
+                    -114,
+                    -25
+                  ],
+                  [
+                    99.95,
+                    -107.52,
+                    -22
+                  ],
+                  [
+                    95.95,
+                    -106.31,
+                    -22
+                  ],
+                  [
+                    84.55,
+                    -106.9,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -99.4,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -93.6,
+                    -22
+                  ]
+                ],
+                "hide": [
+                  "switch-wire",
+                  "switch-plug"
+                ],
+                "radius": 1.1,
+                "type": "panel",
+                "pins": 2
+              }
+            ],
+            "storage": {
+              "version": 1,
+              "note": "后抽盘独立。半高卡布局才启用另两个盘位。",
+              "bays": [
+                {
+                  "id": "drawer",
+                  "label": "顶部 2.5 英寸后抽盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "drawer",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "drawer",
+                      "at": [
+                        -52.79,
+                        -106.3,
+                        0
+                      ],
+                      "along": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "normal": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                }
+              ]
+            },
+            "routing": {
+              "version": 1,
+              "zones": [
+                {
+                  "id": "front-pool",
+                  "owner": "floor",
+                  "label": "电源机头端回转区",
+                  "role": "slack",
+                  "at": [
+                    76.25,
+                    94,
+                    0
+                  ],
+                  "size": [
+                    24,
+                    31,
+                    74
+                  ]
+                },
+                {
+                  "id": "board-edge",
+                  "owner": "cable-stile",
+                  "label": "板侧内存外缘",
+                  "role": "channel",
+                  "at": [
+                    85.55,
+                    -5,
+                    23
+                  ],
+                  "size": [
+                    24.2,
+                    131,
+                    29
+                  ]
+                },
+                {
+                  "id": "eps-edge",
+                  "owner": "tray",
+                  "label": "电源上沿与板下边",
+                  "role": "channel",
+                  "at": [
+                    -1.05,
+                    74.05,
+                    28
+                  ],
+                  "size": [
+                    155,
+                    7.9,
+                    28
+                  ]
+                },
+                {
+                  "id": "card-turn",
+                  "owner": "cable-stile",
+                  "label": "显卡前端出线",
+                  "role": "slack",
+                  "at": [
+                    86.95,
+                    4,
+                    -25
+                  ],
+                  "size": [
+                    23,
+                    119,
+                    22
+                  ]
+                },
+                {
+                  "id": "dock-edge",
+                  "owner": "header",
+                  "label": "抽盘插座前侧",
+                  "role": "channel",
+                  "at": [
+                    58.95,
+                    -108,
+                    -3
+                  ],
+                  "size": [
+                    46,
+                    9.4,
+                    28
+                  ]
+                },
+                {
+                  "id": "nose-lane",
+                  "owner": "header",
+                  "label": "开关线根槽下缘",
+                  "role": "channel",
+                  "at": [
+                    85.95,
+                    -82,
+                    -18
+                  ],
+                  "size": [
+                    15.4,
+                    31.2,
+                    15.5
+                  ]
+                },
+                {
+                  "id": "gpu-cross",
+                  "owner": "tray",
+                  "label": "板前开口 · 供电过渡",
+                  "role": "window",
+                  "at": [
+                    80.95,
+                    45,
+                    0
+                  ],
+                  "size": [
+                    13.4,
+                    43,
+                    2.4
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      80.95,
+                      45,
+                      0
+                    ],
+                    "size": [
+                      12.6,
+                      42,
+                      2.4
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.4
+                }
+              ],
+              "passages": [
+                {
+                  "id": "nose-pass",
+                  "owner": "cable-stile",
+                  "label": "主板前缘与机头的通道",
+                  "role": "window",
+                  "at": [
+                    94.31,
+                    -11,
+                    0
+                  ],
+                  "size": [
+                    11.8,
+                    137.5,
+                    2.6
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      94.31,
+                      -11,
+                      0
+                    ],
+                    "size": [
+                      11.55,
+                      136,
+                      2.6
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                },
+                {
+                  "id": "eps-return",
+                  "owner": "tray",
+                  "label": "倒置主板下沿 · 电源与内存之间",
+                  "role": "window",
+                  "at": [
+                    40.95,
+                    72.3,
+                    32
+                  ],
+                  "size": [
+                    2.6,
+                    11.7,
+                    19.5
+                  ],
+                  "axis": 0,
+                  "gate": {
+                    "at": [
+                      40.95,
+                      72.3,
+                      32
+                    ],
+                    "size": [
+                      2.6,
+                      11.7,
+                      19.5
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "feed",
+                  "label": "电源先接线，再入下仓",
+                  "family": "atx",
+                  "via": [
+                    "front-pool",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "外部接好模组端，标签面朝下，推入电源再装回横梁。",
+                    "绕机头走向内存外侧，24 针大端先落座。线束藏在前立边内侧。",
+                    "视频未逐芯展示弯折，换板需按实际插座复查。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "sai.feed"
+                  ]
+                },
+                {
+                  "id": "cpu",
+                  "label": "沿电源边缘接 CPU 线",
+                  "family": "eps",
+                  "via": [
+                    "front-pool",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "沿开放的下边回到 CPU 插口，先松开挡住插头的立边线束。",
+                    "画面中段有遮挡，折弯为推定。检查扇叶和门板。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "xk.eps"
+                  ]
+                },
+                {
+                  "id": "card",
+                  "label": "显卡先接线再入槽",
+                  "family": "gpu",
+                  "via": [
+                    "front-pool",
+                    "gpu-cross",
+                    "card-turn"
+                  ],
+                  "steps": [
+                    "合主板侧前把卡端留在显卡舱。",
+                    "显卡在箱外时插好卡端，挡片入后窗后收余线，避开风扇和后压块。",
+                    "高卡上缘的接头和线弯另核。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "dj.gpu"
+                  ]
+                },
+                {
+                  "id": "power-key",
+                  "label": "开关线从前角回主板",
+                  "family": "panel",
+                  "via": [
+                    "nose-lane",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "顶梁上可见两芯线根，沿前柱内缘接 PWR SW。",
+                    "末段未拍全，合门先核铰轴和两针座。"
+                  ],
+                  "evidence": [
+                    "xk.cap"
+                  ]
+                },
+                {
+                  "id": "dock",
+                  "label": "先布顶仓电源线",
+                  "family": "sata",
+                  "via": [
+                    "front-pool",
+                    "card-turn",
+                    "dock-edge"
+                  ],
+                  "steps": [
+                    "固定座位于抽盘前端，预留机头端分支后再推入盘。",
+                    "前柱到电源端的折线为推定，避免绕过排线中间。"
+                  ],
+                  "evidence": [
+                    "xk.sata"
+                  ]
+                },
+                {
+                  "id": "signal",
+                  "label": "抽盘和主板间的数据线",
+                  "family": "sata-data",
+                  "via": [
+                    "dock-edge",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "先对准盘端固定转接座，数据线沿前角向板侧折回。",
+                    "主板端未见全程，留出侧面翻门和托片滑动余量。"
+                  ],
+                  "evidence": [
+                    "xk.signal"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "dj.feed",
+                  "url": "https://www.bilibili.com/video/BV1e5b3zCEs7/",
+                  "build": "FF08 黑色 · 标准 Mini-ITX 反向排线",
+                  "author": "Devyn Johnston",
+                  "scope": "exact",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "线束从模组端沿排线外缘分开，卡端留在显卡侧，不经过排线的主平面。",
+                  "layout": "普通 ITX · 双槽单风扇卡",
+                  "start": 265,
+                  "end": 269
+                },
+                {
+                  "id": "sai.feed",
+                  "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+                  "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+                  "author": "不高兴的sai",
+                  "scope": "exact",
+                  "family": "harness",
+                  "visible": "direct",
+                  "note": "桌面逐一接入 FL-600M，线头留向机头，机尾由外锁电源。",
+                  "layout": "初版 BKB 背插",
+                  "start": 89,
+                  "end": 103
+                },
+                {
+                  "id": "xk.eps",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "原厂字幕提及 CPU 供电。可见收线后合盖，手挡住 EPS 的进线面。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 325,
+                  "end": 334
+                },
+                {
+                  "id": "dj.gpu",
+                  "url": "https://www.bilibili.com/video/BV1e5b3zCEs7/",
+                  "build": "FF08 黑色 · 标准 Mini-ITX 反向排线",
+                  "author": "Devyn Johnston",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "direct",
+                  "note": "卡端在外时先插上供电，沿卡尾推入线束，再将显卡装入。",
+                  "layout": "普通 ITX · 双槽单风扇卡",
+                  "start": 281,
+                  "end": 290
+                },
+                {
+                  "id": "xk.cap",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "panel",
+                  "visible": "partial",
+                  "note": "取开键帽饰面，再释放开关、四处顶盖锁点。前方开关线仍连在机内。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 490,
+                  "end": 511
+                },
+                {
+                  "id": "xk.sata",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata",
+                  "visible": "partial",
+                  "note": "2.5 英寸盘向前滑入，底视可见盲插转接座和一侧多根线。没有展示电源端最后一段。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 529,
+                  "end": 536
+                },
+                {
+                  "id": "xk.signal",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata-data",
+                  "visible": "partial",
+                  "note": "转接座的另一排窄口对应数据线。盘端接合可见，主板端走向遮挡。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 532,
+                  "end": 537
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "plinth",
+                "label": "前下挡块",
+                "min": [
+                  90.33,
+                  74.55,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  124,
+                  56
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "固定前格栅",
+                "min": [
+                  106.55,
+                  -98.6,
+                  -25.1
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  25.1
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  62.95,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  73.95,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  -98.4,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  -87.4,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  21.56
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  25.04
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  -25.04
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  -21.56
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -64.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -56.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -21.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -13.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  27.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  35.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  66.25,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  72.75,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  -96.63,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  -90.13,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "铰柱内边",
+                "min": [
+                  81.88,
+                  -97.06,
+                  -6.98
+                ],
+                "max": [
+                  85.9,
+                  71.26,
+                  -3.94
+                ]
+              },
+              {
+                "owner": "top-ledge",
+                "label": "主板上梁",
+                "min": [
+                  -98.57,
+                  -98.86,
+                  -8.44
+                ],
+                "max": [
+                  81.37,
+                  -96.52,
+                  -2.56
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "下支承横梁",
+                "min": [
+                  -96.55,
+                  75.3,
+                  -4.67
+                ],
+                "max": [
+                  81.45,
+                  78.34,
+                  -0.57
+                ]
+              },
+              {
+                "owner": "leaf-neg",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  52
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "cheek-neg",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  39.5
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "leaf-pos",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  -52
+                ]
+              },
+              {
+                "owner": "cheek-pos",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  -39.5
+                ]
+              },
+              {
+                "owner": "drawer",
+                "label": "后抽盘",
+                "min": [
+                  -103.68,
+                  -117.14,
+                  -37.42
+                ],
+                "max": [
+                  -1.18,
+                  -103.87,
+                  37.42
+                ]
+              },
+              {
+                "owner": "sata-dock",
+                "label": "抽盘插座",
+                "min": [
+                  -1.38,
+                  -115,
+                  -26
+                ],
+                "max": [
+                  17.77,
+                  -104.2,
+                  29
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "普通 ITX · 反向排线",
+                "steps": [
+                  "从后缘掀开两翼。取下横梁，先接模组线，从侧面送入电源并锁紧后端。",
+                  "套好增高垫，先接主板端的排线，再装主板和背面插座。",
+                  "沿前缘理好 24 针和 CPU 供电。预留显卡线，再合上主板侧。",
+                  "松开显卡压块，提前接卡端供电，挡片就位后下压。复位压块和盘架，检查侧板。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=451"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "FF08 · 2025 · 普通 ITX · 反向排线",
+            "sideInnerZ": {
+              "positive": 50.7,
+              "negative": -50.7
+            },
+            "size": [
+              225,
+              248,
+              112
+            ],
+            "center": [
+              2.95,
+              0,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 171,
+            "maxH": 171,
+            "maxAir": 35,
+            "maxGpu": 200,
+            "gpuH": 126,
+            "gpuD": 43,
+            "gpuSupport": [],
+            "psuLengthBasis": "reference",
+            "maxPsu": 165,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [],
+            "fanPos": "无独立机箱风扇孔位",
+            "desc": "普通 Mini-ITX 主板先插 PCIe 4.0 ×16 转接带，另加增高垫。拆除双盘架，保留全高双槽卡的空间。",
+            "manual": "https://xikii.com/products/ff08",
+            "mounts": {
+              "board": {
+                "at": [
+                  -98.47,
+                  72.85,
+                  7.1
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -65.45,
+                    66.5,
+                    5.5
+                  ],
+                  [
+                    66.63,
+                    66.5,
+                    5.5
+                  ],
+                  [
+                    -88.31,
+                    -90.98,
+                    5.5
+                  ],
+                  [
+                    66.63,
+                    -90.98,
+                    5.5
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -103.15,
+                    -82.85,
+                    0.55
+                  ],
+                  "max": [
+                    -100.75,
+                    78.04,
+                    49.86
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -2.5,
+                "trayWindows": [
+                  {
+                    "id": "open-tray",
+                    "min": [
+                      -93.05,
+                      -95
+                    ],
+                    "max": [
+                      78.95,
+                      71
+                    ]
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -100.07,
+                  63,
+                  -2.6
+                ],
+                "slots": 2,
+                "owner": "keeper",
+                "covers": [
+                  [],
+                  []
+                ],
+                "riser": {
+                  "owner": "seat",
+                  "at": [
+                    -11.42,
+                    63,
+                    -7
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 4,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "host",
+                    "at": [
+                      -11.36,
+                      -89.41,
+                      11.273
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "id": "default",
+                      "label": "PCIe 4.0 ×16 · 反向",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "firstSlot": 0,
+                      "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=469"
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  -103.3,
+                  99.25,
+                  0
+                ],
+                "into": [
+                  1,
+                  0,
+                  0
+                ],
+                "owner": "inlet",
+                "across": [
+                  0,
+                  0,
+                  -1
+                ],
+                "inspect": [
+                  "inlet",
+                  "power-collar"
+                ],
+                "positions": [
+                  {
+                    "id": "lower",
+                    "label": "底置 Flex 1U",
+                    "note": "须使用模组线，出线端朝机头，标签朝底板。后面风扇居左，交流口在右。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "show": [],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      150,
+                      165
+                    ],
+                    "url": "https://xikii.com/products/ff08"
+                  }
+                ]
+              },
+              "fans": [],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos"
+              ],
+              "frame": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos",
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg",
+                "nose",
+                "roof",
+                "roof-bands",
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "switch-wire",
+                "switch-plug",
+                "top-ledge",
+                "cable-stile",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "sideBracket": [
+                "bridge",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "rearBracket": [
+                "tail-badge",
+                "keeper",
+                "keeper-locks"
+              ],
+              "top": [
+                "roof",
+                "roof-bands",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "top-ledge",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable"
+              ],
+              "front": [
+                "nose",
+                "plinth",
+                "cable-stile"
+              ],
+              "bottom": [
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar"
+              ],
+              "power": [
+                "floor",
+                "inlet",
+                "power-collar"
+              ],
+              "back": [
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg"
+              ],
+              "looseCable": [
+                "switch-wire",
+                "switch-plug",
+                "dock-cable"
+              ]
+            },
+            "notes": [
+              "初版机身，无原配机箱风扇或冷排架。",
+              "显卡 200 mm 为第三方参照，壳体、挡板和供电插头共同决定实际可用尺寸。",
+              "需使用模组化 Flex ATX 1U。推荐短线，先插模组头再入箱。",
+              "暗扣、内梁、沉孔、弹片和背线为装机估算。"
+            ]
+          }
+        },
+        {
+          "id": "itx-low",
+          "label": "普通 ITX · 反向排线与双盘架",
+          "note": "普通 Mini-ITX 主板先插 PCIe 4.0 ×16 转接带，另加增高垫。保留低矮卡上方的双 2.5 英寸支架。",
+          "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=451",
+          "rotation": [
+            180,
+            0,
+            0
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "itx-low",
+            "chassis": "xikii-ff08",
+            "board": "asrock-b850i-lightning-wifi",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "cpu": "ryzen-5-9600x",
+            "gpu": "asus-rtx-5060-lp",
+            "drive": "samsung-990-evo-plus",
+            "omitCard": false,
+            "psuMount": "lower",
+            "fans": []
+          },
+          "spec": {
+            "frontIO": [
+              {
+                "at": [
+                  84.57,
+                  -93.6,
+                  -22
+                ],
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "source": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=493",
+                "fixed": [
+                  [
+                    102.87,
+                    -115.43,
+                    -32.81
+                  ],
+                  [
+                    102.87,
+                    -116,
+                    -30
+                  ],
+                  [
+                    100.95,
+                    -114,
+                    -25
+                  ],
+                  [
+                    99.95,
+                    -107.52,
+                    -22
+                  ],
+                  [
+                    95.95,
+                    -106.31,
+                    -22
+                  ],
+                  [
+                    84.55,
+                    -106.9,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -99.4,
+                    -22
+                  ],
+                  [
+                    84.57,
+                    -93.6,
+                    -22
+                  ]
+                ],
+                "hide": [
+                  "switch-wire",
+                  "switch-plug"
+                ],
+                "radius": 1.1,
+                "type": "panel",
+                "pins": 2
+              }
+            ],
+            "storage": {
+              "version": 1,
+              "note": "后抽盘独立。半高卡布局才启用另两个盘位。",
+              "bays": [
+                {
+                  "id": "drawer",
+                  "label": "顶部 2.5 英寸后抽盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "drawer",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "drawer",
+                      "at": [
+                        -52.79,
+                        -106.3,
+                        0
+                      ],
+                      "along": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "normal": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                },
+                {
+                  "id": "low-1",
+                  "label": "半高卡上方 · 第 1 盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "lp-rack",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "lp-rack",
+                      "at": [
+                        -25.65,
+                        -52.73,
+                        -16.68
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                },
+                {
+                  "id": "low-2",
+                  "label": "半高卡上方 · 第 2 盘",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "lp-rack",
+                  "note": "定位和螺纹按通用 2.5 英寸孔距估算，需复核盘端外壳与接头。",
+                  "excludes": [],
+                  "allow": [],
+                  "maxHeight": 9.5,
+                  "maxDepth": 100.5,
+                  "maxWidth": 70.2,
+                  "placements": {
+                    "2.5": {
+                      "fastener": {
+                        "code": "M3x4",
+                        "thread": "M3",
+                        "length": 4,
+                        "stack": 2.43,
+                        "grade": "inferred"
+                      },
+                      "refDepth": 100.5,
+                      "owner": "lp-rack",
+                      "at": [
+                        -25.65,
+                        -52.73,
+                        -29.08
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                }
+              ]
+            },
+            "routing": {
+              "version": 1,
+              "zones": [
+                {
+                  "id": "front-pool",
+                  "owner": "floor",
+                  "label": "电源机头端回转区",
+                  "role": "slack",
+                  "at": [
+                    76.25,
+                    94,
+                    0
+                  ],
+                  "size": [
+                    24,
+                    31,
+                    74
+                  ]
+                },
+                {
+                  "id": "board-edge",
+                  "owner": "cable-stile",
+                  "label": "板侧内存外缘",
+                  "role": "channel",
+                  "at": [
+                    85.55,
+                    -5,
+                    23
+                  ],
+                  "size": [
+                    24.2,
+                    131,
+                    29
+                  ]
+                },
+                {
+                  "id": "eps-edge",
+                  "owner": "tray",
+                  "label": "电源上沿与板下边",
+                  "role": "channel",
+                  "at": [
+                    -1.05,
+                    74.05,
+                    28
+                  ],
+                  "size": [
+                    155,
+                    7.9,
+                    28
+                  ]
+                },
+                {
+                  "id": "card-turn",
+                  "owner": "cable-stile",
+                  "label": "显卡前端出线",
+                  "role": "slack",
+                  "at": [
+                    86.95,
+                    4,
+                    -25
+                  ],
+                  "size": [
+                    23,
+                    119,
+                    22
+                  ]
+                },
+                {
+                  "id": "dock-edge",
+                  "owner": "header",
+                  "label": "抽盘插座前侧",
+                  "role": "channel",
+                  "at": [
+                    58.95,
+                    -108,
+                    -3
+                  ],
+                  "size": [
+                    46,
+                    9.4,
+                    28
+                  ]
+                },
+                {
+                  "id": "nose-lane",
+                  "owner": "header",
+                  "label": "开关线根槽下缘",
+                  "role": "channel",
+                  "at": [
+                    85.95,
+                    -82,
+                    -18
+                  ],
+                  "size": [
+                    15.4,
+                    31.2,
+                    15.5
+                  ]
+                },
+                {
+                  "id": "gpu-cross",
+                  "owner": "tray",
+                  "label": "板前开口 · 供电过渡",
+                  "role": "window",
+                  "at": [
+                    80.95,
+                    45,
+                    0
+                  ],
+                  "size": [
+                    13.4,
+                    43,
+                    2.4
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      80.95,
+                      45,
+                      0
+                    ],
+                    "size": [
+                      12.6,
+                      42,
+                      2.4
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.4
+                }
+              ],
+              "passages": [
+                {
+                  "id": "nose-pass",
+                  "owner": "cable-stile",
+                  "label": "主板前缘与机头的通道",
+                  "role": "window",
+                  "at": [
+                    94.31,
+                    -11,
+                    0
+                  ],
+                  "size": [
+                    11.8,
+                    137.5,
+                    2.6
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      94.31,
+                      -11,
+                      0
+                    ],
+                    "size": [
+                      11.55,
+                      136,
+                      2.6
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                },
+                {
+                  "id": "eps-return",
+                  "owner": "tray",
+                  "label": "倒置主板下沿 · 电源与内存之间",
+                  "role": "window",
+                  "at": [
+                    40.95,
+                    72.3,
+                    32
+                  ],
+                  "size": [
+                    2.6,
+                    11.7,
+                    19.5
+                  ],
+                  "axis": 0,
+                  "gate": {
+                    "at": [
+                      40.95,
+                      72.3,
+                      32
+                    ],
+                    "size": [
+                      2.6,
+                      11.7,
+                      19.5
+                    ]
+                  },
+                  "open": true,
+                  "thickness": 2.6
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "feed",
+                  "label": "电源先接线，再入下仓",
+                  "family": "atx",
+                  "via": [
+                    "front-pool",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "外部接好模组端，标签面朝下，推入电源再装回横梁。",
+                    "绕机头走向内存外侧，24 针大端先落座。线束藏在前立边内侧。",
+                    "视频未逐芯展示弯折，换板需按实际插座复查。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "sai.feed"
+                  ]
+                },
+                {
+                  "id": "cpu",
+                  "label": "沿电源边缘接 CPU 线",
+                  "family": "eps",
+                  "via": [
+                    "front-pool",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "沿开放的下边回到 CPU 插口，先松开挡住插头的立边线束。",
+                    "画面中段有遮挡，折弯为推定。检查扇叶和门板。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "xk.eps"
+                  ]
+                },
+                {
+                  "id": "card",
+                  "label": "显卡先接线再入槽",
+                  "family": "gpu",
+                  "via": [
+                    "front-pool",
+                    "gpu-cross",
+                    "card-turn"
+                  ],
+                  "steps": [
+                    "合主板侧前把卡端留在显卡舱。",
+                    "显卡在箱外时插好卡端，挡片入后窗后收余线，避开风扇和后压块。",
+                    "先试合前插头，再装卡上双盘。"
+                  ],
+                  "evidence": [
+                    "dj.feed",
+                    "dj.gpu"
+                  ]
+                },
+                {
+                  "id": "power-key",
+                  "label": "开关线从前角回主板",
+                  "family": "panel",
+                  "via": [
+                    "nose-lane",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "顶梁上可见两芯线根，沿前柱内缘接 PWR SW。",
+                    "末段未拍全，合门先核铰轴和两针座。"
+                  ],
+                  "evidence": [
+                    "xk.cap"
+                  ]
+                },
+                {
+                  "id": "dock",
+                  "label": "先布顶仓电源线",
+                  "family": "sata",
+                  "via": [
+                    "front-pool",
+                    "card-turn",
+                    "dock-edge"
+                  ],
+                  "steps": [
+                    "固定座位于抽盘前端，预留机头端分支后再推入盘。",
+                    "前柱到电源端的折线为推定，避免绕过排线中间。"
+                  ],
+                  "evidence": [
+                    "xk.sata"
+                  ]
+                },
+                {
+                  "id": "signal",
+                  "label": "抽盘和主板间的数据线",
+                  "family": "sata-data",
+                  "via": [
+                    "dock-edge",
+                    "board-edge"
+                  ],
+                  "steps": [
+                    "先对准盘端固定转接座，数据线沿前角向板侧折回。",
+                    "主板端未见全程，留出侧面翻门和托片滑动余量。"
+                  ],
+                  "evidence": [
+                    "xk.signal"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "dj.feed",
+                  "url": "https://www.bilibili.com/video/BV1e5b3zCEs7/",
+                  "build": "FF08 黑色 · 标准 Mini-ITX 反向排线",
+                  "author": "Devyn Johnston",
+                  "scope": "exact",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "线束从模组端沿排线外缘分开，卡端留在显卡侧，不经过排线的主平面。",
+                  "layout": "普通 ITX · 双槽单风扇卡",
+                  "start": 265,
+                  "end": 269
+                },
+                {
+                  "id": "sai.feed",
+                  "url": "https://www.bilibili.com/video/BV1UTEZzBExG/",
+                  "build": "黑色 FF08 · B760BKB · FL-600M · 4070 ITX",
+                  "author": "不高兴的sai",
+                  "scope": "exact",
+                  "family": "harness",
+                  "visible": "direct",
+                  "note": "桌面逐一接入 FL-600M，线头留向机头，机尾由外锁电源。",
+                  "layout": "初版 BKB 背插",
+                  "start": 89,
+                  "end": 103
+                },
+                {
+                  "id": "xk.eps",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "eps",
+                  "visible": "partial",
+                  "note": "原厂字幕提及 CPU 供电。可见收线后合盖，手挡住 EPS 的进线面。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 325,
+                  "end": 334
+                },
+                {
+                  "id": "dj.gpu",
+                  "url": "https://www.bilibili.com/video/BV1e5b3zCEs7/",
+                  "build": "FF08 黑色 · 标准 Mini-ITX 反向排线",
+                  "author": "Devyn Johnston",
+                  "scope": "exact",
+                  "family": "gpu",
+                  "visible": "direct",
+                  "note": "卡端在外时先插上供电，沿卡尾推入线束，再将显卡装入。",
+                  "layout": "普通 ITX · 双槽单风扇卡",
+                  "start": 281,
+                  "end": 290
+                },
+                {
+                  "id": "xk.cap",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "panel",
+                  "visible": "partial",
+                  "note": "取开键帽饰面，再释放开关、四处顶盖锁点。前方开关线仍连在机内。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 490,
+                  "end": 511
+                },
+                {
+                  "id": "xk.sata",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata",
+                  "visible": "partial",
+                  "note": "2.5 英寸盘向前滑入，底视可见盲插转接座和一侧多根线。没有展示电源端最后一段。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 529,
+                  "end": 536
+                },
+                {
+                  "id": "xk.signal",
+                  "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/",
+                  "build": "FF08 原厂银色 BKB 与黑色排线演示",
+                  "author": "Xikii厂长",
+                  "scope": "exact",
+                  "family": "sata-data",
+                  "visible": "partial",
+                  "note": "转接座的另一排窄口对应数据线。盘端接合可见，主板端走向遮挡。",
+                  "layout": "银色 BKB，439 秒后仅演示黑色普通 ITX 转接和顶盖机构",
+                  "start": 532,
+                  "end": 537
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "plinth",
+                "label": "前下挡块",
+                "min": [
+                  90.33,
+                  74.55,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  124,
+                  56
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "固定前格栅",
+                "min": [
+                  106.55,
+                  -98.6,
+                  -25.1
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  25.1
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  62.95,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  73.95,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅横筋",
+                "min": [
+                  100.25,
+                  -98.4,
+                  -23.25
+                ],
+                "max": [
+                  106.55,
+                  -87.4,
+                  23.25
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  21.56
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  25.04
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前格栅侧筋",
+                "min": [
+                  104.85,
+                  -93.115,
+                  -25.04
+                ],
+                "max": [
+                  106.55,
+                  68.635,
+                  -21.56
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -64.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -56.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  -21.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  -13.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "前立边压线耳",
+                "min": [
+                  85.9,
+                  27.8,
+                  -8.85
+                ],
+                "max": [
+                  95.6,
+                  35.8,
+                  -2.07
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  66.25,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  72.75,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "立边端块",
+                "min": [
+                  86.05,
+                  -96.63,
+                  -8.2
+                ],
+                "max": [
+                  106.55,
+                  -90.13,
+                  -2.72
+                ]
+              },
+              {
+                "owner": "cable-stile",
+                "label": "铰柱内边",
+                "min": [
+                  81.88,
+                  -97.06,
+                  -6.98
+                ],
+                "max": [
+                  85.9,
+                  71.26,
+                  -3.94
+                ]
+              },
+              {
+                "owner": "top-ledge",
+                "label": "主板上梁",
+                "min": [
+                  -98.57,
+                  -98.86,
+                  -8.44
+                ],
+                "max": [
+                  81.37,
+                  -96.52,
+                  -2.56
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "下支承横梁",
+                "min": [
+                  -96.55,
+                  75.3,
+                  -4.67
+                ],
+                "max": [
+                  81.45,
+                  78.34,
+                  -0.57
+                ]
+              },
+              {
+                "owner": "lp-rack",
+                "label": "副盘梁上沿",
+                "min": [
+                  -79.4,
+                  -89.845,
+                  -42.7
+                ],
+                "max": [
+                  28.1,
+                  -87.815,
+                  -12.5
+                ]
+              },
+              {
+                "owner": "lp-lower",
+                "label": "副盘梁下沿",
+                "min": [
+                  -79.4,
+                  -17.645,
+                  -42.7
+                ],
+                "max": [
+                  28.1,
+                  -15.615,
+                  -12.5
+                ]
+              },
+              {
+                "owner": "leaf-neg",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  52
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "cheek-neg",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  39.5
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  56
+                ]
+              },
+              {
+                "owner": "leaf-pos",
+                "label": "翻门内壁",
+                "min": [
+                  -95.8,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  89.97,
+                  74.12,
+                  -52
+                ]
+              },
+              {
+                "owner": "cheek-pos",
+                "label": "门前回转角块",
+                "min": [
+                  96.15,
+                  -98.6,
+                  -56
+                ],
+                "max": [
+                  115.45,
+                  74.12,
+                  -39.5
+                ]
+              },
+              {
+                "owner": "drawer",
+                "label": "后抽盘",
+                "min": [
+                  -103.68,
+                  -117.14,
+                  -37.42
+                ],
+                "max": [
+                  -1.18,
+                  -103.87,
+                  37.42
+                ]
+              },
+              {
+                "owner": "sata-dock",
+                "label": "抽盘插座",
+                "min": [
+                  -1.38,
+                  -115,
+                  -26
+                ],
+                "max": [
+                  17.77,
+                  -104.2,
+                  29
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "普通 ITX · 反向排线与双盘架",
+                "steps": [
+                  "从后缘掀开两翼。取下横梁，先接模组线，从侧面送入电源并锁紧后端。",
+                  "套好增高垫，先接主板端的排线，再装主板和背面插座。",
+                  "沿前缘理好 24 针和 CPU 供电。预留显卡线，再合上主板侧。",
+                  "松开显卡压块，提前接卡端供电，挡片就位后下压。复位压块和盘架，检查侧板。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=451"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "FF08 · 2025 · 普通 ITX · 反向排线与双盘架",
+            "sideInnerZ": {
+              "positive": 50.7,
+              "negative": -50.7
+            },
+            "size": [
+              225,
+              248,
+              112
+            ],
+            "center": [
+              2.95,
+              0,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 171,
+            "maxH": 171,
+            "maxAir": 35,
+            "maxGpu": 200,
+            "gpuH": 74,
+            "gpuD": 43,
+            "gpuSupport": [],
+            "psuLengthBasis": "reference",
+            "maxPsu": 165,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [],
+            "fanPos": "无独立机箱风扇孔位",
+            "desc": "普通 Mini-ITX 主板先插 PCIe 4.0 ×16 转接带，另加增高垫。保留低矮卡上方的双 2.5 英寸支架。",
+            "manual": "https://xikii.com/products/ff08",
+            "mounts": {
+              "board": {
+                "at": [
+                  -98.47,
+                  72.85,
+                  7.1
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -65.45,
+                    66.5,
+                    5.5
+                  ],
+                  [
+                    66.63,
+                    66.5,
+                    5.5
+                  ],
+                  [
+                    -88.31,
+                    -90.98,
+                    5.5
+                  ],
+                  [
+                    66.63,
+                    -90.98,
+                    5.5
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -103.15,
+                    -82.85,
+                    0.55
+                  ],
+                  "max": [
+                    -100.75,
+                    78.04,
+                    49.86
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -2.5,
+                "trayWindows": [
+                  {
+                    "id": "open-tray",
+                    "min": [
+                      -93.05,
+                      -95
+                    ],
+                    "max": [
+                      78.95,
+                      71
+                    ]
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -100.07,
+                  63,
+                  -2.6
+                ],
+                "slots": 2,
+                "owner": "keeper",
+                "covers": [
+                  [],
+                  []
+                ],
+                "riser": {
+                  "owner": "seat",
+                  "at": [
+                    -11.42,
+                    63,
+                    -7
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 4,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "host",
+                    "at": [
+                      -11.36,
+                      -89.41,
+                      11.273
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "id": "default",
+                      "label": "PCIe 4.0 ×16 · 反向",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "firstSlot": 0,
+                      "url": "https://www.bilibili.com/video/BV1jnJqzAE3K/?t=469"
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  -103.3,
+                  99.25,
+                  0
+                ],
+                "into": [
+                  1,
+                  0,
+                  0
+                ],
+                "owner": "inlet",
+                "across": [
+                  0,
+                  0,
+                  -1
+                ],
+                "inspect": [
+                  "inlet",
+                  "power-collar"
+                ],
+                "positions": [
+                  {
+                    "id": "lower",
+                    "label": "底置 Flex 1U",
+                    "note": "须使用模组线，出线端朝机头，标签朝底板。后面风扇居左，交流口在右。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "show": [],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      150,
+                      165
+                    ],
+                    "url": "https://xikii.com/products/ff08"
+                  }
+                ]
+              },
+              "fans": [],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos"
+              ],
+              "frame": [
+                "leaf-pos",
+                "leaf-spine-pos",
+                "leaf-screw-pos",
+                "cheek-pos",
+                "pivot-pos",
+                "catch-pos",
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg",
+                "nose",
+                "roof",
+                "roof-bands",
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "switch-wire",
+                "switch-plug",
+                "top-ledge",
+                "cable-stile",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "sideBracket": [
+                "bridge",
+                "lp-rack",
+                "lp-lower"
+              ],
+              "rearBracket": [
+                "tail-badge",
+                "keeper",
+                "keeper-locks"
+              ],
+              "top": [
+                "roof",
+                "roof-bands",
+                "roof-tail",
+                "rear-locks",
+                "cap",
+                "header",
+                "header-locks",
+                "key",
+                "switch",
+                "top-ledge",
+                "drawer",
+                "drawer-stop",
+                "drawer-loop",
+                "drawer-guides",
+                "sata-dock",
+                "dock-cable"
+              ],
+              "front": [
+                "nose",
+                "plinth",
+                "cable-stile"
+              ],
+              "bottom": [
+                "floor",
+                "plinth",
+                "heels",
+                "power-collar"
+              ],
+              "power": [
+                "floor",
+                "inlet",
+                "power-collar"
+              ],
+              "back": [
+                "leaf-neg",
+                "leaf-spine-neg",
+                "leaf-screw-neg",
+                "cheek-neg",
+                "pivot-neg",
+                "catch-neg"
+              ],
+              "looseCable": [
+                "switch-wire",
+                "switch-plug",
+                "dock-cable"
+              ]
+            },
+            "notes": [
+              "初版机身，无原配机箱风扇或冷排架。",
+              "显卡 200 mm 为第三方参照，壳体、挡板和供电插头共同决定实际可用尺寸。",
+              "需使用模组化 Flex ATX 1U。推荐短线，先插模组头再入箱。",
+              "暗扣、内梁、沉孔、弹片和背线为装机估算。"
+            ]
+          }
+        }
+      ]
+    },
+    "editions": {
+      "version": 1,
+      "default": "ff08-b-0-0",
+      "options": [
+        {
+          "id": "ff08-b-0-0",
+          "label": "黑色 · 空箱",
+          "sku": "FF08-B-0-0",
+          "url": "https://xikii.com/products/ff08?variant=51443230966065",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "不含主板和电源。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-b-0-fl600m",
+          "label": "黑色 · FL-600M",
+          "sku": "FF08-B-0-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443230998833",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-b-b760bkb-0",
+          "label": "黑色 · B760 BKB",
+          "sku": "FF08-B-B760BKB-0",
+          "url": "https://xikii.com/products/ff08?variant=51443231064369",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B760 BKB，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-b-b760bkb-fl600m",
+          "label": "黑色 · B760 BKB + FL-600M",
+          "sku": "FF08-B-B760BKB-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443231097137",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B760 BKB 和 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-b-b850bkb-0",
+          "label": "黑色 · B850 BKB",
+          "sku": "FF08-B-B850BKB-0",
+          "url": "https://xikii.com/products/ff08?variant=51443231162673",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B850 BKB，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-b-b850bkb-fl600m",
+          "label": "黑色 · B850 BKB + FL-600M",
+          "sku": "FF08-B-B850BKB-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443231195441",
+          "front": "fluted",
+          "finish": "black",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B850 BKB 和 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-0-0",
+          "label": "银色 · 空箱",
+          "sku": "FF08-S-0-0",
+          "url": "https://xikii.com/products/ff08?variant=51443231260977",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "不含主板和电源。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-0-fl600m",
+          "label": "银色 · FL-600M",
+          "sku": "FF08-S-0-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443231293745",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-b760bkb-0",
+          "label": "银色 · B760 BKB",
+          "sku": "FF08-S-B760BKB-0",
+          "url": "https://xikii.com/products/ff08?variant=51443231359281",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B760 BKB，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-b760bkb-fl600m",
+          "label": "银色 · B760 BKB + FL-600M",
+          "sku": "FF08-S-B760BKB-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443231392049",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B760 BKB 和 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-b850bkb-0",
+          "label": "银色 · B850 BKB",
+          "sku": "FF08-S-B850BKB-0",
+          "url": "https://xikii.com/products/ff08?variant=51443231457585",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B850 BKB，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        },
+        {
+          "id": "ff08-s-b850bkb-fl600m",
+          "label": "银色 · B850 BKB + FL-600M",
+          "sku": "FF08-S-B850BKB-FL600M",
+          "url": "https://xikii.com/products/ff08?variant=51443231490353",
+          "front": "fluted",
+          "finish": "silver",
+          "base": "integrated",
+          "hide": [],
+          "dimensions": [
+            230.9,
+            248,
+            112
+          ],
+          "note": "订购含 B850 BKB 和 FL-600M，按实物型号在装机台另选硬件。原厂初版共用同一壳体，显卡及散热器另选。"
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "xikii-ff08",
+    "caseProfile": "bkb",
+    "board": "maxsun-b850bkb-wifi",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "cpu": "ryzen-5-9600x",
+    "gpu": "zephyr-rtx-4070-itx",
+    "drive": "samsung-990-evo-plus",
+    "omitCard": false,
+    "psuMount": "lower",
+    "fans": []
+  },
+  "finishes": {
+    "version": 1,
+    "default": "black",
+    "options": [
+      {
+        "id": "black",
+        "label": "黑色",
+        "swatch": "#36373a",
+        "materials": {}
+      },
+      {
+        "id": "silver",
+        "label": "银色",
+        "swatch": "#c9cdce",
+        "materials": {
+          "ff08-anode": {
+            "color": "#c6cacc",
+            "metalness": 0.74,
+            "roughness": 0.4
+          },
+          "ff08-face": {
+            "color": "#cacece",
+            "metalness": 0.74,
+            "roughness": 0.393
+          },
+          "ff08-mesh": {
+            "color": "#c6c9cb",
+            "metalness": 0.7,
+            "roughness": 0.423
+          },
+          "ff08-steel": {
+            "color": "#aeb4ba",
+            "metalness": 0.69,
+            "roughness": 0.421
+          },
+          "ff08-edge": {
+            "color": "#cdced2",
+            "metalness": 0.91,
+            "roughness": 0.269
+          },
+          "ff08-oxide": {
+            "color": "#909397",
+            "metalness": 0.83,
+            "roughness": 0.304
+          },
+          "ff08-stamp": {
+            "color": "#51565a",
+            "metalness": 0.47,
+            "roughness": 0.43
+          },
+          "ff08-letter": {
+            "color": "#777a7e",
+            "metalness": 0.62,
+            "roughness": 0.46
+          }
+        }
+      }
+    ]
+  }
+}

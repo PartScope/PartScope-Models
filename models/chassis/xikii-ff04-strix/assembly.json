@@ -1,0 +1,2744 @@
+{
+  "name": "FF04 STRIX",
+  "info": {
+    "modelLimits": {
+      "gpu": {
+        "ids": [
+          "rog-strix-rtx-4090d-btf"
+        ],
+        "label": "ROG STRIX RTX 4090D BTF"
+      }
+    },
+    "frontIO": [
+      {
+        "at": [
+          33.5,
+          68.41,
+          -75.4045
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=34",
+        "fixed": [
+          [
+            -75,
+            65.9,
+            -121.0145
+          ],
+          [
+            -75,
+            65.9,
+            -116.6545
+          ],
+          [
+            -71,
+            65.9,
+            -105.6545
+          ],
+          [
+            -63,
+            68.41,
+            -91.6545
+          ],
+          [
+            -59,
+            68.41,
+            -84.8545
+          ],
+          [
+            -50,
+            68.41,
+            -76.0545
+          ],
+          [
+            -39,
+            68.41,
+            -75.4045
+          ],
+          [
+            -12,
+            68.41,
+            -75.4045
+          ],
+          [
+            33.5,
+            68.41,
+            -75.4045
+          ]
+        ],
+        "hide": [
+          "lead-typee",
+          "lead-typee-end"
+        ],
+        "radius": 2.24,
+        "type": "typeE"
+      },
+      {
+        "at": [
+          33.5,
+          72.8,
+          -75.4045
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=34",
+        "fixed": [
+          [
+            -105,
+            70.1,
+            -121.0145
+          ],
+          [
+            -105,
+            70.1,
+            -116.6545
+          ],
+          [
+            -101,
+            70.1,
+            -105.6545
+          ],
+          [
+            -93,
+            72.8,
+            -91.6545
+          ],
+          [
+            -89,
+            72.8,
+            -84.8545
+          ],
+          [
+            -80,
+            72.8,
+            -76.0545
+          ],
+          [
+            -69,
+            72.8,
+            -75.4045
+          ],
+          [
+            -12,
+            72.8,
+            -75.4045
+          ],
+          [
+            33.5,
+            72.8,
+            -75.4045
+          ]
+        ],
+        "hide": [
+          "lead-panel",
+          "lead-panel-end"
+        ],
+        "radius": 1.08,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "storage": {
+      "version": 1,
+      "note": "同期报道为两个 2.5 英寸盘位，托盘高度与安装方向为示意。",
+      "bays": [
+        {
+          "id": "lower",
+          "label": "顶置 2.5 英寸 · 下层",
+          "formats": [
+            "2.5"
+          ],
+          "owner": "disk-sled",
+          "note": "先装下托，接口朝前，紧固和插头余量依实物复核。",
+          "side": true,
+          "maxHeight": 7,
+          "maxDepth": 100.5,
+          "placements": {
+            "2.5": {
+              "refDepth": 100.45,
+              "owner": "disk-sled",
+              "at": [
+                182.55,
+                4,
+                -17.6545
+              ],
+              "along": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        },
+        {
+          "id": "upper",
+          "label": "顶置 2.5 英寸 · 上层",
+          "formats": [
+            "2.5"
+          ],
+          "owner": "disk-sled",
+          "note": "先装下托，接口朝前，紧固和插头余量依实物复核。",
+          "side": true,
+          "maxHeight": 7,
+          "maxDepth": 100.5,
+          "placements": {
+            "2.5": {
+              "refDepth": 100.45,
+              "owner": "disk-sled",
+              "at": [
+                193.4,
+                4,
+                -17.6545
+              ],
+              "along": [
+                0,
+                1,
+                0
+              ],
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "show": [],
+              "hide": []
+            }
+          }
+        }
+      ]
+    },
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "front-win",
+          "owner": "tray",
+          "label": "托盘上边 · 模组侧口",
+          "role": "window",
+          "at": [
+            24,
+            27,
+            -53.8545
+          ],
+          "size": [
+            13,
+            79,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              24,
+              27,
+              -53.8545
+            ],
+            "size": [
+              11.8,
+              74,
+              1.8
+            ]
+          }
+        },
+        {
+          "id": "rear-win",
+          "owner": "tray",
+          "label": "托盘上边 · 板侧回线口",
+          "role": "window",
+          "at": [
+            24,
+            -51,
+            -53.8545
+          ],
+          "size": [
+            13,
+            37,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              24,
+              -51,
+              -53.8545
+            ],
+            "size": [
+              11.8,
+              32,
+              1.8
+            ]
+          }
+        },
+        {
+          "id": "cooler-win",
+          "owner": "tray",
+          "label": "CPU 背板检修孔",
+          "role": "window",
+          "at": [
+            -65,
+            0,
+            -53.8545
+          ],
+          "size": [
+            141,
+            137,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -65,
+              0,
+              -53.8545
+            ],
+            "size": [
+              139.8,
+              132,
+              1.8
+            ]
+          }
+        },
+        {
+          "id": "mod-space",
+          "owner": "psu-key",
+          "label": "模组线出口",
+          "role": "slack",
+          "at": [
+            94,
+            72.4,
+            -16.6545
+          ],
+          "size": [
+            81,
+            29,
+            58
+          ]
+        },
+        {
+          "id": "top-gap",
+          "owner": "tray",
+          "label": "主板与电源之间",
+          "role": "channel",
+          "at": [
+            35,
+            8,
+            -20.6545
+          ],
+          "size": [
+            21,
+            126,
+            47
+          ]
+        },
+        {
+          "id": "eps-edge",
+          "owner": "tray",
+          "label": "CPU 侧前边折返",
+          "role": "channel",
+          "at": [
+            -51,
+            79,
+            -11.6545
+          ],
+          "size": [
+            177,
+            14,
+            34
+          ]
+        },
+        {
+          "id": "io-side",
+          "owner": "riser-rail",
+          "label": "前置线沿转接架内侧上行",
+          "role": "channel",
+          "at": [
+            -26,
+            70,
+            -74.6545
+          ],
+          "size": [
+            117,
+            11,
+            13
+          ]
+        },
+        {
+          "id": "io-return",
+          "owner": "tray",
+          "label": "板上沿回线区",
+          "role": "channel",
+          "at": [
+            33,
+            4,
+            -67.6545
+          ],
+          "size": [
+            14,
+            116,
+            16
+          ]
+        },
+        {
+          "id": "ac-post",
+          "owner": "rear",
+          "label": "交流线沿后角上行",
+          "role": "channel",
+          "at": [
+            -35,
+            -80.8,
+            -14.7045
+          ],
+          "size": [
+            220,
+            11,
+            18
+          ]
+        },
+        {
+          "id": "ac-back",
+          "owner": "psu",
+          "label": "交流弯头下缘",
+          "role": "channel",
+          "at": [
+            112,
+            -80.8,
+            -14.7045
+          ],
+          "size": [
+            34,
+            14,
+            23
+          ]
+        },
+        {
+          "id": "pipe",
+          "owner": "socket",
+          "label": "水路沿板侧弯向底窗",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -98,
+            -18,
+            5.3455
+          ],
+          "size": [
+            108,
+            73,
+            25
+          ]
+        },
+        {
+          "id": "btf",
+          "owner": "riser-rail",
+          "label": "显卡侧转接板下缘",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -60,
+            48,
+            -62.6545
+          ],
+          "size": [
+            91,
+            38,
+            7
+          ]
+        },
+        {
+          "id": "drives",
+          "owner": "disk-sled",
+          "label": "盘托前缘",
+          "role": "slack",
+          "at": [
+            190,
+            72,
+            -16.6545
+          ],
+          "size": [
+            22,
+            27,
+            58
+          ]
+        }
+      ],
+      "passages": [],
+      "patterns": [
+        {
+          "id": "eps-side",
+          "label": "沿 CPU 侧立边接 EPS",
+          "family": "eps",
+          "via": [
+            "mod-space",
+            "eps-edge"
+          ],
+          "steps": [
+            "先在电源前端整束，沿主板靠前的窄边下行。",
+            "在 CPU 供电座旁折返，不横穿散热器正面。同族线束可见，折点为推断。"
+          ],
+          "evidence": [
+            "modular",
+            "side"
+          ]
+        },
+        {
+          "id": "atx-top",
+          "label": "24 针 · 从模组侧接板上沿",
+          "family": "atx",
+          "via": [
+            "mod-space",
+            "top-gap"
+          ],
+          "steps": [
+            "把宽线束置于电源下缘与主板上沿之间。",
+            "从靠近内存的端部直落插座。只用同族走向，预留锁扣操作空间。"
+          ],
+          "evidence": [
+            "modular",
+            "side"
+          ]
+        },
+        {
+          "id": "type-column",
+          "label": "接口柱 · USB-C 形插口",
+          "family": "type-e",
+          "via": [
+            "io-side",
+            "io-return",
+            "rear-win"
+          ],
+          "steps": [
+            "侧柱出线后沿托盘边上行。",
+            "由主板上沿靠后窗口进入板侧。插口和内侧端子按外形推定。"
+          ],
+          "evidence": [
+            "column",
+            "side"
+          ]
+        },
+        {
+          "id": "panel-column",
+          "label": "开机键 · 板侧短跨",
+          "family": "panel",
+          "via": [
+            "io-side",
+            "io-return",
+            "rear-win"
+          ],
+          "steps": [
+            "细线与前置数据线分开排入侧柱。",
+            "经过板上沿小窗，在插针旁留短弯。专用接口未证实。"
+          ],
+          "evidence": [
+            "column"
+          ]
+        },
+        {
+          "id": "ac-route",
+          "label": "后角供电",
+          "family": "ac",
+          "via": [
+            "ac-post",
+            "ac-back"
+          ],
+          "steps": [
+            "交流线由底座后角向上，弯头先插到电源。",
+            "核对弯头出口与托盘上沿净距。同族弯头可见，中段据空间估算。"
+          ],
+          "evidence": [
+            "elbow"
+          ]
+        },
+        {
+          "id": "ihk-route",
+          "label": "XikiiWB 双管到 IHK",
+          "family": "hose",
+          "via": [
+            "pipe"
+          ],
+          "steps": [
+            "双管贴冷头同侧转到底座，保留弧度与盘管间隙。",
+            "水冷塔与主机底脚对齐，确认快接及电触点同轴。片中只显示已接好的内部水管与对接动作。"
+          ],
+          "evidence": [
+            "wb",
+            "dock"
+          ]
+        },
+        {
+          "id": "btf-path",
+          "label": "专用转接 · 背面横跨",
+          "family": "pcie",
+          "via": [
+            "btf"
+          ],
+          "steps": [
+            "从 PCIe 插座旁绕至背托，屏蔽软排贴框敷设。",
+            "显卡朝外且接口向下。转接路径推定，未验证 BTF 电气供电。"
+          ],
+          "evidence": [
+            "card"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "modular",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "BV1Rp421X7Xn",
+          "author": "Xikii 厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "同族电源模组端朝前，在顶端与主板上边之间理线。各插头终点待核实。",
+          "layout": "FF04 ProArt · 同族参考",
+          "start": 103,
+          "end": 131
+        },
+        {
+          "id": "side",
+          "url": "https://www.bilibili.com/video/BV18z421B78o/",
+          "build": "BV18z421B78o",
+          "author": "机叔",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "同族实装可辨下托、电源和主板边缘线束。STRIX 的线径和束线点按空间估算。",
+          "layout": "FF04 ProArt · 同族参考",
+          "start": 382,
+          "end": 410
+        },
+        {
+          "id": "column",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "BV1Rp421X7Xn",
+          "author": "Xikii 厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "同族接口柱排线进入板侧，接头类型和中间折点不能从影片确定。",
+          "layout": "FF04 ProArt · 同族参考",
+          "start": 146,
+          "end": 174
+        },
+        {
+          "id": "elbow",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "BV1Rp421X7Xn",
+          "author": "Xikii 厂长",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "同族电源装入承架，交流侧使用弯头。机身下段走向按余量估算。",
+          "layout": "FF04 ProArt · 同族参考",
+          "start": 132,
+          "end": 142
+        },
+        {
+          "id": "wb",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "build": "BV1UZ421K7WV",
+          "author": "Xikii 厂长",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "冷头在板面，编织双管沿板侧向下。盖板遮住的转角仅取连续弧形。",
+          "layout": "FF04 STRIX · 2024 展示原型",
+          "start": 12,
+          "end": 18
+        },
+        {
+          "id": "dock",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "build": "BV1UZ421K7WV",
+          "author": "Xikii 厂长",
+          "scope": "exact",
+          "family": "hose",
+          "visible": "direct",
+          "note": "IHK 沿底座接口方向贴合。电触点与两路快接同侧，不向机箱内绕行。",
+          "layout": "FF04 STRIX · 2024 展示原型",
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "card",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "BV1Rp421X7Xn",
+          "author": "Xikii 厂长",
+          "scope": "series",
+          "family": "pcie",
+          "visible": "partial",
+          "note": "同族显卡装在独立背面，输出朝下。STRIX 专用供电转接区域不可从此片确认。",
+          "layout": "FF04 ProArt · 同族参考",
+          "start": 79,
+          "end": 101
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "nose",
+        "label": "滚边与前框",
+        "min": [
+          -151,
+          78.7,
+          11.1455
+        ],
+        "max": [
+          205,
+          92.5,
+          25.3455
+        ]
+      },
+      {
+        "owner": "console",
+        "label": "接口柱背挡",
+        "min": [
+          -21.2,
+          41.73,
+          -85.7545
+        ],
+        "max": [
+          205,
+          83.73,
+          -83.8545
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "前板内止口",
+        "min": [
+          -151,
+          88.55,
+          -113.6545
+        ],
+        "max": [
+          205,
+          92.5,
+          20.9455
+        ]
+      },
+      {
+        "owner": "signal",
+        "label": "竖灯扩散件",
+        "min": [
+          62,
+          87.94,
+          -46.6545
+        ],
+        "max": [
+          148.7,
+          91.7,
+          -38.1545
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "前侧顶柱",
+        "min": [
+          36,
+          77.7,
+          -56.2545
+        ],
+        "max": [
+          205,
+          83.5,
+          -50.4545
+        ]
+      },
+      {
+        "owner": "psu-key",
+        "label": "电源下压条",
+        "min": [
+          48.59,
+          0.1,
+          -46.2045
+        ],
+        "max": [
+          49.81,
+          65.9,
+          19.8955
+        ]
+      },
+      {
+        "owner": "psu",
+        "label": "电源下缘",
+        "min": [
+          49.86,
+          -60,
+          -45.5745
+        ],
+        "max": [
+          52.33,
+          48,
+          19.2655
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "转接屏蔽带",
+        "min": [
+          -101,
+          -80,
+          -63.6445
+        ],
+        "max": [
+          -19,
+          61,
+          -60.9545
+        ]
+      },
+      {
+        "owner": "riser",
+        "label": "卡座与线路板",
+        "min": [
+          -111,
+          48.8,
+          -82.9545
+        ],
+        "max": [
+          28.05,
+          61.96,
+          -63.3545
+        ]
+      },
+      {
+        "owner": "riser-rail",
+        "label": "转接下托立壁",
+        "min": [
+          -134.9,
+          62.3,
+          -85.0545
+        ],
+        "max": [
+          32.47,
+          64.26,
+          -65.0545
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "后托盘下梁",
+        "min": [
+          -151,
+          -82,
+          -54.7545
+        ],
+        "max": [
+          -136,
+          82,
+          -52.9545
+        ]
+      },
+      {
+        "owner": "disk-sled",
+        "label": "顶部双盘托",
+        "min": [
+          181.45,
+          -49.5,
+          -54.7545
+        ],
+        "max": [
+          201.41,
+          57.5,
+          19.4455
+        ]
+      },
+      {
+        "owner": "console",
+        "label": "接口柱内压条",
+        "min": [
+          -151.9,
+          79.6,
+          -127.1545
+        ],
+        "max": [
+          204.9,
+          84,
+          -85.1545
+        ]
+      },
+      {
+        "owner": "disk-air",
+        "label": "后端散热扇",
+        "min": [
+          151.62,
+          -88.09,
+          -42.7545
+        ],
+        "max": [
+          191.84,
+          -72.55,
+          -2.5545
+        ]
+      },
+      {
+        "owner": "roof",
+        "label": "上盖内侧",
+        "min": [
+          206.34,
+          -84,
+          -125.6545
+        ],
+        "max": [
+          219.92,
+          84,
+          16.3455
+        ]
+      },
+      {
+        "owner": "riser-rail",
+        "label": "转接板侧梁",
+        "min": [
+          -145,
+          65.4,
+          -65.8545
+        ],
+        "max": [
+          46,
+          85.4,
+          -63.8545
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "主机准备",
+        "steps": [
+          "移开外置 IHK，拆下板侧格栅和窄竖盖。先核对托盘及四个支柱。",
+          "展机显卡和水冷头仅作原型对照，进入装机时自动移除。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=5"
+      },
+      {
+        "label": "双面安装参考",
+        "steps": [
+          "让主板 I/O 及显卡输出朝下，专用转接排线从后柱绕到另一面。",
+          "电源交流面靠后，模组面朝前，先留弯头空间。此段方向参考首代 FF04。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/?t=79"
+      },
+      {
+        "label": "固定与合盖",
+        "steps": [
+          "把 24 针线留在主板上沿，EPS 紧贴 CPU 侧前边。插针线与数据线沿侧柱分开收束。",
+          "先检查接口和导线高度，再合上滑盖。位置按同族推断，未核实水冷样机所用线长。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/?t=146"
+      },
+      {
+        "label": "展机水路",
+        "steps": [
+          "核对冷头与底座的两条管路。副塔贴合前，检查两个圆接头和六芯触点的朝向。",
+          "对接视图仅表达外廓与相对位置，未模拟实际通液或供电。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=25"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "2024.07 · 展示原型",
+    "sideInnerZ": {
+      "positive": 22.6455,
+      "negative": -131.9545
+    },
+    "size": [
+      440,
+      185,
+      160
+    ],
+    "center": [
+      0,
+      0,
+      -54.6545
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 48,
+    "maxGpu": 357.6,
+    "gpuH": 149.3,
+    "gpuD": 70.1,
+    "gpuSupport": [
+      "仅展示原型的 ROG STRIX RTX 4090D BTF 专用卡，转接几何按同族估算。"
+    ],
+    "psuLengthBasis": "reference",
+    "maxPsu": 125,
+    "power": [
+      "SFX",
+      "SFX-L"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "盘仓小扇约 40 mm，另置 IHK 带双 120 mm，对应专用结构未开放换装。",
+    "desc": "2024 年 7 月 Xikii 展示的 FF04 STRIX。参考 COMPUTEX FF04 Pro MOD 特别机，主机约 13 L，独立 IHK 约 4.8 L。三向外廓依图测估算，主体积不含快接凸出。显卡与双管冷头是可拆的展机外观参照，装机时隐藏。主机仅登记展机 BTF 显卡，未证实量产配置。内架、托盘、接头、线束及水冷模组内构依据同族教程和机电尺寸推定。",
+    "manual": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+    "mounts": {
+      "board": {
+        "at": [
+          -147.15,
+          83.57,
+          -46.9545
+        ],
+        "holes": [
+          [
+            -114.13,
+            77.22,
+            -46.9545
+          ],
+          [
+            17.95,
+            77.22,
+            -46.9545
+          ],
+          [
+            -136.99,
+            -80.26,
+            -46.9545
+          ],
+          [
+            17.95,
+            -80.26,
+            -46.9545
+          ]
+        ],
+        "io": {
+          "min": [
+            -165,
+            -72.03,
+            -50.1545
+          ],
+          "max": [
+            -145,
+            89.57,
+            -1.3545
+          ]
+        },
+        "owner": "tray",
+        "trayZ": -52.9545,
+        "trayWindows": [
+          {
+            "id": "cpu",
+            "min": [
+              -134.5,
+              -67
+            ],
+            "max": [
+              4.5,
+              67
+            ]
+          },
+          {
+            "id": "front",
+            "min": [
+              18.5,
+              -11
+            ],
+            "max": [
+              29.5,
+              65
+            ]
+          },
+          {
+            "id": "rear",
+            "min": [
+              18.5,
+              -68
+            ],
+            "max": [
+              29.5,
+              -34
+            ]
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -152,
+          55.9,
+          -75.5195
+        ],
+        "slots": 4,
+        "owner": "lower-jaw",
+        "riser": {
+          "owner": "riser",
+          "at": [
+            -60.05,
+            55.9,
+            -71.8545
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 4,
+          "lanes": 16,
+          "host": {
+            "owner": "peg-card",
+            "at": [
+              -60.05,
+              -78.69,
+              -40.7795
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "fixed",
+              "label": "展机专用 BTF 转接",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "firstSlot": 0,
+              "show": [],
+              "url": "https://www.bilibili.com/video/BV1UZ421K7WV/"
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          115,
+          -58,
+          -13.1545
+        ],
+        "into": [
+          0,
+          1,
+          0
+        ],
+        "owner": "psu",
+        "across": [
+          1,
+          0,
+          0
+        ],
+        "fasteners": {
+          "length": 6,
+          "sheet": 1.62,
+          "diameter": 3.486,
+          "thread": "#6-32 UNC",
+          "points": [
+            [
+              -56.5,
+              -25.75
+            ],
+            [
+              -56.5,
+              25.75
+            ],
+            [
+              56.5,
+              -25.75
+            ],
+            [
+              56.5,
+              25.75
+            ]
+          ]
+        },
+        "inspect": [
+          "psu",
+          "psu-key",
+          "ac-wire",
+          "ac-plug",
+          "board-cover",
+          "rear",
+          "disk-sled"
+        ],
+        "ac": {
+          "at": [
+            -128,
+            -80.8,
+            -14.7045
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "radius": 3.08,
+          "plug": "ac-plug",
+          "plugAt": [
+            150.7,
+            -61,
+            -14.7045
+          ],
+          "plugAxis": [
+            0,
+            1,
+            0
+          ],
+          "exit": [
+            123.6,
+            -80.8,
+            -14.7045
+          ],
+          "exitAxis": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "fans": [],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "nose",
+        "signal",
+        "board-cover",
+        "service-rail",
+        "console",
+        "switch",
+        "c-port",
+        "console-pcb"
+      ],
+      "frame": [
+        "heel",
+        "floor",
+        "tray",
+        "posts",
+        "tray-lock",
+        "riser-rail",
+        "lower-jaw",
+        "disk-sled",
+        "socket"
+      ],
+      "sideBracket": [],
+      "rearBracket": [],
+      "top": [
+        "roof"
+      ],
+      "front": [
+        "heel",
+        "badge",
+        "nose",
+        "signal",
+        "console",
+        "switch",
+        "c-port",
+        "console-pcb"
+      ],
+      "bottom": [
+        "foot",
+        "sole",
+        "sole-fix"
+      ],
+      "power": [
+        "psu",
+        "psu-key",
+        "ac-tail",
+        "ac-wire",
+        "ac-plug"
+      ],
+      "back": [
+        "board-cover",
+        "service-rail"
+      ],
+      "looseCable": [
+        "ac-wire",
+        "lead-typee",
+        "lead-typee-end",
+        "lead-panel",
+        "lead-panel-end"
+      ],
+      "accessories": [
+        "ihk-frame",
+        "ihk-lid",
+        "ihk-pair",
+        "ihk-intake",
+        "ihk-exhaust",
+        "ihk-metal",
+        "ihk-mover",
+        "ihk-rotor-1",
+        "ihk-rotor-2",
+        "ihk-pump",
+        "ihk-port",
+        "ihk-coupler"
+      ]
+    },
+    "notes": [
+      "三向尺寸由 13 L、4.8 L 与影像比例估计。主机图测约 185 × 440 × 160 mm，不含外露接头和独立水冷塔。",
+      "主板与 SFX 电源按同族布局估算。量规示例使用库中 ITX 主板、低矮风冷和短电源，不代表展机原配或原厂兼容认证。",
+      "国内报道的显卡为 4090D BTF。同族 4090 BTF 尺寸只用于参照，未将通用卡登记为兼容。机内专用接口与水冷模组缺乏尺寸图。",
+      "外壳内构、导线折点、盘托与转接为近似结构。盘托上层及 SFX-L 的插拔净距必须另核。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "main",
+      "options": [
+        {
+          "id": "main",
+          "label": "13 L 主机 · 装机量规",
+          "note": "隐藏外接副塔和展机参照件，ITX 主板位置按同族推定。",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "rotation": [
+            180,
+            0,
+            -90
+          ],
+          "worldRotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "card-board",
+            "card-core",
+            "card-cowl",
+            "card-fan-1",
+            "card-fan-2",
+            "card-fan-3",
+            "card-light",
+            "chipblock",
+            "hoses",
+            "ihk-frame",
+            "ihk-lid",
+            "ihk-pair",
+            "ihk-intake",
+            "ihk-exhaust",
+            "ihk-metal",
+            "ihk-mover",
+            "ihk-rotor-1",
+            "ihk-rotor-2",
+            "ihk-pump",
+            "ihk-port",
+            "ihk-coupler"
+          ],
+          "example": {
+            "caseProfile": "main",
+            "chassis": "xikii-ff04-strix",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-7-9700x",
+            "cooler": "axp90-x47-full",
+            "psu": "corsair-sf1000",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "dimmSlot": "DDR5_B1",
+            "drive": "s990-2tb-bare",
+            "omitCard": true
+          }
+        },
+        {
+          "id": "paired",
+          "label": "主机与 IHK · 对接量规",
+          "note": "保留外置 240 mm 水冷塔检查外廓，CPU 冷头和管路不作为通用装机配件。",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "rotation": [
+            180,
+            0,
+            -90
+          ],
+          "worldRotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "card-board",
+            "card-core",
+            "card-cowl",
+            "card-fan-1",
+            "card-fan-2",
+            "card-fan-3",
+            "card-light",
+            "chipblock",
+            "hoses"
+          ],
+          "example": {
+            "caseProfile": "paired",
+            "chassis": "xikii-ff04-strix",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-7-9700x",
+            "cooler": "axp90-x47-full",
+            "psu": "corsair-sf1000",
+            "memory": "kvr56u46bs8-16",
+            "count": 1,
+            "dimmSlot": "DDR5_B1",
+            "drive": "s990-2tb-bare",
+            "omitCard": true
+          },
+          "spec": {
+            "modelLimits": {
+              "gpu": {
+                "ids": [
+                  "rog-strix-rtx-4090d-btf"
+                ],
+                "label": "ROG STRIX RTX 4090D BTF"
+              }
+            },
+            "frontIO": [
+              {
+                "at": [
+                  33.5,
+                  68.41,
+                  -75.4045
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "source": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=34",
+                "fixed": [
+                  [
+                    -75,
+                    65.9,
+                    -121.0145
+                  ],
+                  [
+                    -75,
+                    65.9,
+                    -116.6545
+                  ],
+                  [
+                    -71,
+                    65.9,
+                    -105.6545
+                  ],
+                  [
+                    -63,
+                    68.41,
+                    -91.6545
+                  ],
+                  [
+                    -59,
+                    68.41,
+                    -84.8545
+                  ],
+                  [
+                    -50,
+                    68.41,
+                    -76.0545
+                  ],
+                  [
+                    -39,
+                    68.41,
+                    -75.4045
+                  ],
+                  [
+                    -12,
+                    68.41,
+                    -75.4045
+                  ],
+                  [
+                    33.5,
+                    68.41,
+                    -75.4045
+                  ]
+                ],
+                "hide": [
+                  "lead-typee",
+                  "lead-typee-end"
+                ],
+                "radius": 2.24,
+                "type": "typeE"
+              },
+              {
+                "at": [
+                  33.5,
+                  72.8,
+                  -75.4045
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "source": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=34",
+                "fixed": [
+                  [
+                    -105,
+                    70.1,
+                    -121.0145
+                  ],
+                  [
+                    -105,
+                    70.1,
+                    -116.6545
+                  ],
+                  [
+                    -101,
+                    70.1,
+                    -105.6545
+                  ],
+                  [
+                    -93,
+                    72.8,
+                    -91.6545
+                  ],
+                  [
+                    -89,
+                    72.8,
+                    -84.8545
+                  ],
+                  [
+                    -80,
+                    72.8,
+                    -76.0545
+                  ],
+                  [
+                    -69,
+                    72.8,
+                    -75.4045
+                  ],
+                  [
+                    -12,
+                    72.8,
+                    -75.4045
+                  ],
+                  [
+                    33.5,
+                    72.8,
+                    -75.4045
+                  ]
+                ],
+                "hide": [
+                  "lead-panel",
+                  "lead-panel-end"
+                ],
+                "radius": 1.08,
+                "type": "panel",
+                "pins": 2
+              }
+            ],
+            "storage": {
+              "version": 1,
+              "note": "同期报道为两个 2.5 英寸盘位，托盘高度与安装方向为示意。",
+              "bays": [
+                {
+                  "id": "lower",
+                  "label": "顶置 2.5 英寸 · 下层",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "disk-sled",
+                  "note": "先装下托，接口朝前，紧固和插头余量依实物复核。",
+                  "side": true,
+                  "maxHeight": 7,
+                  "maxDepth": 100.5,
+                  "placements": {
+                    "2.5": {
+                      "refDepth": 100.45,
+                      "owner": "disk-sled",
+                      "at": [
+                        182.55,
+                        4,
+                        -17.6545
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                },
+                {
+                  "id": "upper",
+                  "label": "顶置 2.5 英寸 · 上层",
+                  "formats": [
+                    "2.5"
+                  ],
+                  "owner": "disk-sled",
+                  "note": "先装下托，接口朝前，紧固和插头余量依实物复核。",
+                  "side": true,
+                  "maxHeight": 7,
+                  "maxDepth": 100.5,
+                  "placements": {
+                    "2.5": {
+                      "refDepth": 100.45,
+                      "owner": "disk-sled",
+                      "at": [
+                        193.4,
+                        4,
+                        -17.6545
+                      ],
+                      "along": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "normal": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "show": [],
+                      "hide": []
+                    }
+                  }
+                }
+              ]
+            },
+            "routing": {
+              "version": 1,
+              "separateWires": true,
+              "zones": [
+                {
+                  "id": "front-win",
+                  "owner": "tray",
+                  "label": "托盘上边 · 模组侧口",
+                  "role": "window",
+                  "at": [
+                    24,
+                    27,
+                    -53.8545
+                  ],
+                  "size": [
+                    13,
+                    79,
+                    14
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      24,
+                      27,
+                      -53.8545
+                    ],
+                    "size": [
+                      11.8,
+                      74,
+                      1.8
+                    ]
+                  }
+                },
+                {
+                  "id": "rear-win",
+                  "owner": "tray",
+                  "label": "托盘上边 · 板侧回线口",
+                  "role": "window",
+                  "at": [
+                    24,
+                    -51,
+                    -53.8545
+                  ],
+                  "size": [
+                    13,
+                    37,
+                    14
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      24,
+                      -51,
+                      -53.8545
+                    ],
+                    "size": [
+                      11.8,
+                      32,
+                      1.8
+                    ]
+                  }
+                },
+                {
+                  "id": "cooler-win",
+                  "owner": "tray",
+                  "label": "CPU 背板检修孔",
+                  "role": "window",
+                  "at": [
+                    -65,
+                    0,
+                    -53.8545
+                  ],
+                  "size": [
+                    141,
+                    137,
+                    14
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -65,
+                      0,
+                      -53.8545
+                    ],
+                    "size": [
+                      139.8,
+                      132,
+                      1.8
+                    ]
+                  }
+                },
+                {
+                  "id": "mod-space",
+                  "owner": "psu-key",
+                  "label": "模组线出口",
+                  "role": "slack",
+                  "at": [
+                    94,
+                    72.4,
+                    -16.6545
+                  ],
+                  "size": [
+                    81,
+                    29,
+                    58
+                  ]
+                },
+                {
+                  "id": "top-gap",
+                  "owner": "tray",
+                  "label": "主板与电源之间",
+                  "role": "channel",
+                  "at": [
+                    35,
+                    8,
+                    -20.6545
+                  ],
+                  "size": [
+                    21,
+                    126,
+                    47
+                  ]
+                },
+                {
+                  "id": "eps-edge",
+                  "owner": "tray",
+                  "label": "CPU 侧前边折返",
+                  "role": "channel",
+                  "at": [
+                    -51,
+                    79,
+                    -11.6545
+                  ],
+                  "size": [
+                    177,
+                    14,
+                    34
+                  ]
+                },
+                {
+                  "id": "io-side",
+                  "owner": "riser-rail",
+                  "label": "前置线沿转接架内侧上行",
+                  "role": "channel",
+                  "at": [
+                    -26,
+                    70,
+                    -74.6545
+                  ],
+                  "size": [
+                    117,
+                    11,
+                    13
+                  ]
+                },
+                {
+                  "id": "io-return",
+                  "owner": "tray",
+                  "label": "板上沿回线区",
+                  "role": "channel",
+                  "at": [
+                    33,
+                    4,
+                    -67.6545
+                  ],
+                  "size": [
+                    14,
+                    116,
+                    16
+                  ]
+                },
+                {
+                  "id": "ac-post",
+                  "owner": "rear",
+                  "label": "交流线沿后角上行",
+                  "role": "channel",
+                  "at": [
+                    -35,
+                    -80.8,
+                    -14.7045
+                  ],
+                  "size": [
+                    220,
+                    11,
+                    18
+                  ]
+                },
+                {
+                  "id": "ac-back",
+                  "owner": "psu",
+                  "label": "交流弯头下缘",
+                  "role": "channel",
+                  "at": [
+                    112,
+                    -80.8,
+                    -14.7045
+                  ],
+                  "size": [
+                    34,
+                    14,
+                    23
+                  ]
+                },
+                {
+                  "id": "pipe",
+                  "owner": "socket",
+                  "label": "水路沿板侧弯向底窗",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -98,
+                    -18,
+                    5.3455
+                  ],
+                  "size": [
+                    108,
+                    73,
+                    25
+                  ]
+                },
+                {
+                  "id": "btf",
+                  "owner": "riser-rail",
+                  "label": "显卡侧转接板下缘",
+                  "role": "channel",
+                  "guideOnly": true,
+                  "at": [
+                    -60,
+                    48,
+                    -62.6545
+                  ],
+                  "size": [
+                    91,
+                    38,
+                    7
+                  ]
+                },
+                {
+                  "id": "drives",
+                  "owner": "disk-sled",
+                  "label": "盘托前缘",
+                  "role": "slack",
+                  "at": [
+                    190,
+                    72,
+                    -16.6545
+                  ],
+                  "size": [
+                    22,
+                    27,
+                    58
+                  ]
+                }
+              ],
+              "passages": [],
+              "patterns": [
+                {
+                  "id": "eps-side",
+                  "label": "沿 CPU 侧立边接 EPS",
+                  "family": "eps",
+                  "via": [
+                    "mod-space",
+                    "eps-edge"
+                  ],
+                  "steps": [
+                    "先在电源前端整束，沿主板靠前的窄边下行。",
+                    "在 CPU 供电座旁折返，不横穿散热器正面。同族线束可见，折点为推断。"
+                  ],
+                  "evidence": [
+                    "modular",
+                    "side"
+                  ]
+                },
+                {
+                  "id": "atx-top",
+                  "label": "24 针 · 从模组侧接板上沿",
+                  "family": "atx",
+                  "via": [
+                    "mod-space",
+                    "top-gap"
+                  ],
+                  "steps": [
+                    "把宽线束置于电源下缘与主板上沿之间。",
+                    "从靠近内存的端部直落插座。只用同族走向，预留锁扣操作空间。"
+                  ],
+                  "evidence": [
+                    "modular",
+                    "side"
+                  ]
+                },
+                {
+                  "id": "type-column",
+                  "label": "接口柱 · USB-C 形插口",
+                  "family": "type-e",
+                  "via": [
+                    "io-side",
+                    "io-return",
+                    "rear-win"
+                  ],
+                  "steps": [
+                    "侧柱出线后沿托盘边上行。",
+                    "由主板上沿靠后窗口进入板侧。插口和内侧端子按外形推定。"
+                  ],
+                  "evidence": [
+                    "column",
+                    "side"
+                  ]
+                },
+                {
+                  "id": "panel-column",
+                  "label": "开机键 · 板侧短跨",
+                  "family": "panel",
+                  "via": [
+                    "io-side",
+                    "io-return",
+                    "rear-win"
+                  ],
+                  "steps": [
+                    "细线与前置数据线分开排入侧柱。",
+                    "经过板上沿小窗，在插针旁留短弯。专用接口未证实。"
+                  ],
+                  "evidence": [
+                    "column"
+                  ]
+                },
+                {
+                  "id": "ac-route",
+                  "label": "后角供电",
+                  "family": "ac",
+                  "via": [
+                    "ac-post",
+                    "ac-back"
+                  ],
+                  "steps": [
+                    "交流线由底座后角向上，弯头先插到电源。",
+                    "核对弯头出口与托盘上沿净距。同族弯头可见，中段据空间估算。"
+                  ],
+                  "evidence": [
+                    "elbow"
+                  ]
+                },
+                {
+                  "id": "ihk-route",
+                  "label": "XikiiWB 双管到 IHK",
+                  "family": "hose",
+                  "via": [
+                    "pipe"
+                  ],
+                  "steps": [
+                    "双管贴冷头同侧转到底座，保留弧度与盘管间隙。",
+                    "水冷塔与主机底脚对齐，确认快接及电触点同轴。片中只显示已接好的内部水管与对接动作。"
+                  ],
+                  "evidence": [
+                    "wb",
+                    "dock"
+                  ]
+                },
+                {
+                  "id": "btf-path",
+                  "label": "专用转接 · 背面横跨",
+                  "family": "pcie",
+                  "via": [
+                    "btf"
+                  ],
+                  "steps": [
+                    "从 PCIe 插座旁绕至背托，屏蔽软排贴框敷设。",
+                    "显卡朝外且接口向下。转接路径推定，未验证 BTF 电气供电。"
+                  ],
+                  "evidence": [
+                    "card"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "modular",
+                  "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+                  "build": "BV1Rp421X7Xn",
+                  "author": "Xikii 厂长",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "同族电源模组端朝前，在顶端与主板上边之间理线。各插头终点待核实。",
+                  "layout": "FF04 ProArt · 同族参考",
+                  "start": 103,
+                  "end": 131
+                },
+                {
+                  "id": "side",
+                  "url": "https://www.bilibili.com/video/BV18z421B78o/",
+                  "build": "BV18z421B78o",
+                  "author": "机叔",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "同族实装可辨下托、电源和主板边缘线束。STRIX 的线径和束线点按空间估算。",
+                  "layout": "FF04 ProArt · 同族参考",
+                  "start": 382,
+                  "end": 410
+                },
+                {
+                  "id": "column",
+                  "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+                  "build": "BV1Rp421X7Xn",
+                  "author": "Xikii 厂长",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "同族接口柱排线进入板侧，接头类型和中间折点不能从影片确定。",
+                  "layout": "FF04 ProArt · 同族参考",
+                  "start": 146,
+                  "end": 174
+                },
+                {
+                  "id": "elbow",
+                  "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+                  "build": "BV1Rp421X7Xn",
+                  "author": "Xikii 厂长",
+                  "scope": "series",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "同族电源装入承架，交流侧使用弯头。机身下段走向按余量估算。",
+                  "layout": "FF04 ProArt · 同族参考",
+                  "start": 132,
+                  "end": 142
+                },
+                {
+                  "id": "wb",
+                  "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+                  "build": "BV1UZ421K7WV",
+                  "author": "Xikii 厂长",
+                  "scope": "exact",
+                  "family": "hose",
+                  "visible": "direct",
+                  "note": "冷头在板面，编织双管沿板侧向下。盖板遮住的转角仅取连续弧形。",
+                  "layout": "FF04 STRIX · 2024 展示原型",
+                  "start": 12,
+                  "end": 18
+                },
+                {
+                  "id": "dock",
+                  "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+                  "build": "BV1UZ421K7WV",
+                  "author": "Xikii 厂长",
+                  "scope": "exact",
+                  "family": "hose",
+                  "visible": "direct",
+                  "note": "IHK 沿底座接口方向贴合。电触点与两路快接同侧，不向机箱内绕行。",
+                  "layout": "FF04 STRIX · 2024 展示原型",
+                  "start": 25,
+                  "end": 33
+                },
+                {
+                  "id": "card",
+                  "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+                  "build": "BV1Rp421X7Xn",
+                  "author": "Xikii 厂长",
+                  "scope": "series",
+                  "family": "pcie",
+                  "visible": "partial",
+                  "note": "同族显卡装在独立背面，输出朝下。STRIX 专用供电转接区域不可从此片确认。",
+                  "layout": "FF04 ProArt · 同族参考",
+                  "start": 79,
+                  "end": 101
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "nose",
+                "label": "滚边与前框",
+                "min": [
+                  -151,
+                  78.7,
+                  11.1455
+                ],
+                "max": [
+                  205,
+                  92.5,
+                  25.3455
+                ]
+              },
+              {
+                "owner": "console",
+                "label": "接口柱背挡",
+                "min": [
+                  -21.2,
+                  41.73,
+                  -85.7545
+                ],
+                "max": [
+                  205,
+                  83.73,
+                  -83.8545
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "前板内止口",
+                "min": [
+                  -151,
+                  88.55,
+                  -113.6545
+                ],
+                "max": [
+                  205,
+                  92.5,
+                  20.9455
+                ]
+              },
+              {
+                "owner": "signal",
+                "label": "竖灯扩散件",
+                "min": [
+                  62,
+                  87.94,
+                  -46.6545
+                ],
+                "max": [
+                  148.7,
+                  91.7,
+                  -38.1545
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "前侧顶柱",
+                "min": [
+                  36,
+                  77.7,
+                  -56.2545
+                ],
+                "max": [
+                  205,
+                  83.5,
+                  -50.4545
+                ]
+              },
+              {
+                "owner": "psu-key",
+                "label": "电源下压条",
+                "min": [
+                  48.59,
+                  0.1,
+                  -46.2045
+                ],
+                "max": [
+                  49.81,
+                  65.9,
+                  19.8955
+                ]
+              },
+              {
+                "owner": "psu",
+                "label": "电源下缘",
+                "min": [
+                  49.86,
+                  -60,
+                  -45.5745
+                ],
+                "max": [
+                  52.33,
+                  48,
+                  19.2655
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "转接屏蔽带",
+                "min": [
+                  -101,
+                  -80,
+                  -63.6445
+                ],
+                "max": [
+                  -19,
+                  61,
+                  -60.9545
+                ]
+              },
+              {
+                "owner": "riser",
+                "label": "卡座与线路板",
+                "min": [
+                  -111,
+                  48.8,
+                  -82.9545
+                ],
+                "max": [
+                  28.05,
+                  61.96,
+                  -63.3545
+                ]
+              },
+              {
+                "owner": "riser-rail",
+                "label": "转接下托立壁",
+                "min": [
+                  -134.9,
+                  62.3,
+                  -85.0545
+                ],
+                "max": [
+                  32.47,
+                  64.26,
+                  -65.0545
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "后托盘下梁",
+                "min": [
+                  -151,
+                  -82,
+                  -54.7545
+                ],
+                "max": [
+                  -136,
+                  82,
+                  -52.9545
+                ]
+              },
+              {
+                "owner": "disk-sled",
+                "label": "顶部双盘托",
+                "min": [
+                  181.45,
+                  -49.5,
+                  -54.7545
+                ],
+                "max": [
+                  201.41,
+                  57.5,
+                  19.4455
+                ]
+              },
+              {
+                "owner": "console",
+                "label": "接口柱内压条",
+                "min": [
+                  -151.9,
+                  79.6,
+                  -127.1545
+                ],
+                "max": [
+                  204.9,
+                  84,
+                  -85.1545
+                ]
+              },
+              {
+                "owner": "disk-air",
+                "label": "后端散热扇",
+                "min": [
+                  151.62,
+                  -88.09,
+                  -42.7545
+                ],
+                "max": [
+                  191.84,
+                  -72.55,
+                  -2.5545
+                ]
+              },
+              {
+                "owner": "roof",
+                "label": "上盖内侧",
+                "min": [
+                  206.34,
+                  -84,
+                  -125.6545
+                ],
+                "max": [
+                  219.92,
+                  84,
+                  16.3455
+                ]
+              },
+              {
+                "owner": "riser-rail",
+                "label": "转接板侧梁",
+                "min": [
+                  -145,
+                  65.4,
+                  -65.8545
+                ],
+                "max": [
+                  46,
+                  85.4,
+                  -63.8545
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "主机准备",
+                "steps": [
+                  "移开外置 IHK，拆下板侧格栅和窄竖盖。先核对托盘及四个支柱。",
+                  "展机显卡和水冷头仅作原型对照，进入装机时自动移除。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=5"
+              },
+              {
+                "label": "双面安装参考",
+                "steps": [
+                  "让主板 I/O 及显卡输出朝下，专用转接排线从后柱绕到另一面。",
+                  "电源交流面靠后，模组面朝前，先留弯头空间。此段方向参考首代 FF04。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/?t=79"
+              },
+              {
+                "label": "固定与合盖",
+                "steps": [
+                  "把 24 针线留在主板上沿，EPS 紧贴 CPU 侧前边。插针线与数据线沿侧柱分开收束。",
+                  "先检查接口和导线高度，再合上滑盖。位置按同族推断，未核实水冷样机所用线长。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/?t=146"
+              },
+              {
+                "label": "展机水路",
+                "steps": [
+                  "核对冷头与底座的两条管路。副塔贴合前，检查两个圆接头和六芯触点的朝向。",
+                  "对接视图仅表达外廓与相对位置，未模拟实际通液或供电。"
+                ],
+                "url": "https://www.bilibili.com/video/BV1UZ421K7WV/?t=25"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "2024.07 · 展示原型 · IHK 对接",
+            "sideInnerZ": {
+              "positive": 22.6455,
+              "negative": -131.9545
+            },
+            "size": [
+              440,
+              185,
+              269.321
+            ],
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 170,
+            "maxH": 170,
+            "maxAir": 48,
+            "maxGpu": 357.6,
+            "gpuH": 149.3,
+            "gpuD": 70.1,
+            "gpuSupport": [
+              "仅展示原型的 ROG STRIX RTX 4090D BTF 专用卡，转接几何按同族估算。"
+            ],
+            "psuLengthBasis": "reference",
+            "maxPsu": 125,
+            "power": [
+              "SFX",
+              "SFX-L"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [],
+            "fanPos": "盘仓小扇约 40 mm，另置 IHK 带双 120 mm，对应专用结构未开放换装。",
+            "desc": "2024 年 7 月 Xikii 展示的 FF04 STRIX。参考 COMPUTEX FF04 Pro MOD 特别机，主机约 13 L，独立 IHK 约 4.8 L。三向外廓依图测估算，主体积不含快接凸出。显卡与双管冷头是可拆的展机外观参照，装机时隐藏。主机仅登记展机 BTF 显卡，未证实量产配置。内架、托盘、接头、线束及水冷模组内构依据同族教程和机电尺寸推定。",
+            "manual": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+            "mounts": {
+              "board": {
+                "at": [
+                  -147.15,
+                  83.57,
+                  -46.9545
+                ],
+                "holes": [
+                  [
+                    -114.13,
+                    77.22,
+                    -46.9545
+                  ],
+                  [
+                    17.95,
+                    77.22,
+                    -46.9545
+                  ],
+                  [
+                    -136.99,
+                    -80.26,
+                    -46.9545
+                  ],
+                  [
+                    17.95,
+                    -80.26,
+                    -46.9545
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -165,
+                    -72.03,
+                    -50.1545
+                  ],
+                  "max": [
+                    -145,
+                    89.57,
+                    -1.3545
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -52.9545,
+                "trayWindows": [
+                  {
+                    "id": "cpu",
+                    "min": [
+                      -134.5,
+                      -67
+                    ],
+                    "max": [
+                      4.5,
+                      67
+                    ]
+                  },
+                  {
+                    "id": "front",
+                    "min": [
+                      18.5,
+                      -11
+                    ],
+                    "max": [
+                      29.5,
+                      65
+                    ]
+                  },
+                  {
+                    "id": "rear",
+                    "min": [
+                      18.5,
+                      -68
+                    ],
+                    "max": [
+                      29.5,
+                      -34
+                    ]
+                  }
+                ]
+              },
+              "gpu": {
+                "at": [
+                  -152,
+                  55.9,
+                  -75.5195
+                ],
+                "slots": 4,
+                "owner": "lower-jaw",
+                "riser": {
+                  "owner": "riser",
+                  "at": [
+                    -60.05,
+                    55.9,
+                    -71.8545
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 4,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "peg-card",
+                    "at": [
+                      -60.05,
+                      -78.69,
+                      -40.7795
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "hide": [],
+                      "id": "fixed",
+                      "label": "展机专用 BTF 转接",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "firstSlot": 0,
+                      "show": [],
+                      "url": "https://www.bilibili.com/video/BV1UZ421K7WV/"
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  115,
+                  -58,
+                  -13.1545
+                ],
+                "into": [
+                  0,
+                  1,
+                  0
+                ],
+                "owner": "psu",
+                "across": [
+                  1,
+                  0,
+                  0
+                ],
+                "fasteners": {
+                  "length": 6,
+                  "sheet": 1.62,
+                  "diameter": 3.486,
+                  "thread": "#6-32 UNC",
+                  "points": [
+                    [
+                      -56.5,
+                      -25.75
+                    ],
+                    [
+                      -56.5,
+                      25.75
+                    ],
+                    [
+                      56.5,
+                      -25.75
+                    ],
+                    [
+                      56.5,
+                      25.75
+                    ]
+                  ]
+                },
+                "inspect": [
+                  "psu",
+                  "psu-key",
+                  "ac-wire",
+                  "ac-plug",
+                  "board-cover",
+                  "rear",
+                  "disk-sled"
+                ],
+                "ac": {
+                  "at": [
+                    -128,
+                    -80.8,
+                    -14.7045
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "radius": 3.08,
+                  "plug": "ac-plug",
+                  "plugAt": [
+                    150.7,
+                    -61,
+                    -14.7045
+                  ],
+                  "plugAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "exit": [
+                    123.6,
+                    -80.8,
+                    -14.7045
+                  ],
+                  "exitAxis": [
+                    -1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "fans": [],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "nose",
+                "signal",
+                "board-cover",
+                "service-rail",
+                "console",
+                "switch",
+                "c-port",
+                "console-pcb"
+              ],
+              "frame": [
+                "heel",
+                "floor",
+                "tray",
+                "posts",
+                "tray-lock",
+                "riser-rail",
+                "lower-jaw",
+                "disk-sled",
+                "socket"
+              ],
+              "sideBracket": [],
+              "rearBracket": [],
+              "top": [
+                "roof"
+              ],
+              "front": [
+                "heel",
+                "badge",
+                "nose",
+                "signal",
+                "console",
+                "switch",
+                "c-port",
+                "console-pcb"
+              ],
+              "bottom": [
+                "foot",
+                "sole",
+                "sole-fix"
+              ],
+              "power": [
+                "psu",
+                "psu-key",
+                "ac-tail",
+                "ac-wire",
+                "ac-plug"
+              ],
+              "back": [
+                "board-cover",
+                "service-rail"
+              ],
+              "looseCable": [
+                "ac-wire",
+                "lead-typee",
+                "lead-typee-end",
+                "lead-panel",
+                "lead-panel-end"
+              ],
+              "accessories": [
+                "ihk-frame",
+                "ihk-lid",
+                "ihk-pair",
+                "ihk-intake",
+                "ihk-exhaust",
+                "ihk-metal",
+                "ihk-mover",
+                "ihk-rotor-1",
+                "ihk-rotor-2",
+                "ihk-pump",
+                "ihk-port",
+                "ihk-coupler"
+              ]
+            },
+            "notes": [
+              "三向尺寸由 13 L、4.8 L 与影像比例估计。主机图测约 185 × 440 × 160 mm，不含外露接头和独立水冷塔。",
+              "主板与 SFX 电源按同族布局估算。量规示例使用库中 ITX 主板、低矮风冷和短电源，不代表展机原配或原厂兼容认证。",
+              "国内报道的显卡为 4090D BTF。同族 4090 BTF 尺寸只用于参照，未将通用卡登记为兼容。机内专用接口与水冷模组缺乏尺寸图。",
+              "外壳内构、导线折点、盘托与转接为近似结构。盘托上层及 SFX-L 的插拔净距必须另核。"
+            ]
+          }
+        }
+      ]
+    },
+    "editions": {
+      "version": 1,
+      "default": "show",
+      "options": [
+        {
+          "id": "show",
+          "label": "展机外观参照",
+          "sku": "FF04 STRIX",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "front": "slotted",
+          "finish": "graphite",
+          "base": "ihk",
+          "hide": [],
+          "dimensions": [
+            185,
+            440,
+            269.321
+          ],
+          "note": "显示展机的三扇显卡、XikiiWB 冷头和双管。装机时自动移除。"
+        },
+        {
+          "id": "shell",
+          "label": "机架与 IHK",
+          "sku": "FF04 STRIX",
+          "url": "https://www.bilibili.com/video/BV1UZ421K7WV/",
+          "front": "slotted",
+          "finish": "graphite",
+          "base": "ihk",
+          "hide": [
+            "card-board",
+            "card-core",
+            "card-cowl",
+            "card-fan-1",
+            "card-fan-2",
+            "card-fan-3",
+            "card-light",
+            "chipblock",
+            "hoses"
+          ],
+          "dimensions": [
+            185,
+            440,
+            269.321
+          ],
+          "note": "同一台展示原型，移除外观参照件，露出后方专用转接与板托。"
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "xikii-ff04-strix",
+    "caseProfile": "main",
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "ryzen-7-9700x",
+    "cooler": "axp90-x47-full",
+    "psu": "corsair-sf1000",
+    "memory": "kvr56u46bs8-16",
+    "count": 1,
+    "dimmSlot": "DDR5_B1",
+    "drive": "s990-2tb-bare",
+    "omitCard": true
+  }
+}

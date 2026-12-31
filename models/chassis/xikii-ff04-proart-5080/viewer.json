@@ -1,0 +1,6807 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "cpu-short"
+      },
+      {
+        "id": "cpu-long"
+      },
+      {
+        "id": "loki-side"
+      },
+      {
+        "id": "ac-side"
+      },
+      {
+        "id": "io-spine"
+      },
+      {
+        "id": "roof-ring"
+      },
+      {
+        "id": "roof-hardware"
+      },
+      {
+        "id": "roof-latch"
+      },
+      {
+        "id": "roof-skin"
+      },
+      {
+        "id": "pedestal"
+      },
+      {
+        "id": "desk-pads"
+      },
+      {
+        "id": "ff04-emblem"
+      },
+      {
+        "id": "io-deck"
+      },
+      {
+        "id": "io-ac-deck"
+      },
+      {
+        "id": "io-collar"
+      },
+      {
+        "id": "floor-screws"
+      },
+      {
+        "id": "iec-in"
+      },
+      {
+        "id": "spine"
+      },
+      {
+        "id": "itx-post-1"
+      },
+      {
+        "id": "itx-post-2"
+      },
+      {
+        "id": "itx-post-3"
+      },
+      {
+        "id": "itx-post-4"
+      },
+      {
+        "id": "tray-sill"
+      },
+      {
+        "id": "console"
+      },
+      {
+        "id": "usb-c"
+      },
+      {
+        "id": "gold-button"
+      },
+      {
+        "id": "io-pcb"
+      },
+      {
+        "id": "io-race"
+      },
+      {
+        "id": "front-root-typeE"
+      },
+      {
+        "id": "front-wire-typeE"
+      },
+      {
+        "id": "front-plug-typeE"
+      },
+      {
+        "id": "front-root-panel"
+      },
+      {
+        "id": "front-wire-panel"
+      },
+      {
+        "id": "front-plug-panel"
+      },
+      {
+        "id": "riser-host"
+      },
+      {
+        "id": "host-tail"
+      },
+      {
+        "id": "riser-seat"
+      },
+      {
+        "id": "riser-pcb"
+      },
+      {
+        "id": "riser-support"
+      },
+      {
+        "id": "flex-a"
+      },
+      {
+        "id": "flex-b"
+      },
+      {
+        "id": "loki-cradle"
+      },
+      {
+        "id": "loki-rail"
+      },
+      {
+        "id": "loki-lid"
+      },
+      {
+        "id": "iec-wire"
+      },
+      {
+        "id": "iec-elbow"
+      },
+      {
+        "id": "u-turn"
+      },
+      {
+        "id": "u-shield"
+      },
+      {
+        "id": "u-harness"
+      },
+      {
+        "id": "u-psu"
+      }
+    ],
+    "shots": {
+      "cpu-short": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-short",
+          "frame": [
+            "cpu-short"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "cpu-long": {
+        "main": {
+          "view": "detail",
+          "target": "cpu-long",
+          "frame": [
+            "cpu-long"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "loki-side": {
+        "main": {
+          "view": "detail",
+          "target": "loki-side",
+          "frame": [
+            "loki-side"
+          ],
+          "direction": [
+            -1,
+            0.03,
+            -0.24
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "ac-side": {
+        "main": {
+          "view": "detail",
+          "target": "ac-side",
+          "frame": [
+            "ac-side"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "io-spine": {
+        "main": {
+          "view": "detail",
+          "target": "io-spine",
+          "frame": [
+            "io-spine"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "roof-ring": {
+        "main": {
+          "view": "detail",
+          "target": "roof-ring",
+          "frame": [
+            "roof-ring"
+          ],
+          "direction": [
+            0.02,
+            1,
+            -0.16
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin"
+          ]
+        }
+      },
+      "roof-hardware": {
+        "main": {
+          "view": "detail",
+          "target": "roof-hardware",
+          "frame": [
+            "roof-hardware"
+          ],
+          "direction": [
+            0.02,
+            1,
+            -0.16
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "roof-ring",
+            "roof-latch",
+            "roof-skin"
+          ]
+        }
+      },
+      "roof-latch": {
+        "main": {
+          "view": "detail",
+          "target": "roof-latch",
+          "frame": [
+            "roof-latch"
+          ],
+          "direction": [
+            0.02,
+            1,
+            -0.16
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "roof-ring",
+            "roof-hardware",
+            "roof-skin"
+          ]
+        }
+      },
+      "roof-skin": {
+        "main": {
+          "view": "detail",
+          "target": "roof-skin",
+          "frame": [
+            "roof-skin"
+          ],
+          "direction": [
+            0.02,
+            1,
+            -0.16
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch"
+          ]
+        }
+      },
+      "pedestal": {
+        "main": {
+          "view": "detail",
+          "target": "pedestal",
+          "frame": [
+            "pedestal"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "desk-pads": {
+        "main": {
+          "view": "detail",
+          "target": "desk-pads",
+          "frame": [
+            "desk-pads"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "ff04-emblem": {
+        "main": {
+          "view": "detail",
+          "target": "ff04-emblem",
+          "frame": [
+            "ff04-emblem"
+          ],
+          "direction": [
+            -1,
+            0.03,
+            -0.24
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "io-deck": {
+        "main": {
+          "view": "detail",
+          "target": "io-deck",
+          "frame": [
+            "io-deck"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "io-ac-deck": {
+        "main": {
+          "view": "detail",
+          "target": "io-ac-deck",
+          "frame": [
+            "io-ac-deck"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "io-collar": {
+        "main": {
+          "view": "detail",
+          "target": "io-collar",
+          "frame": [
+            "io-collar"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "floor-screws": {
+        "main": {
+          "view": "detail",
+          "target": "floor-screws",
+          "frame": [
+            "floor-screws"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "iec-in": {
+        "main": {
+          "view": "detail",
+          "target": "iec-in",
+          "frame": [
+            "iec-in"
+          ],
+          "direction": [
+            -0.17,
+            -1,
+            -0.14
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "spine": {
+        "main": {
+          "view": "detail",
+          "target": "spine",
+          "frame": [
+            "spine"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "itx-post-1": {
+        "main": {
+          "view": "detail",
+          "target": "itx-post-1",
+          "frame": [
+            "itx-post-1"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "itx-post-2": {
+        "main": {
+          "view": "detail",
+          "target": "itx-post-2",
+          "frame": [
+            "itx-post-2"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "itx-post-3": {
+        "main": {
+          "view": "detail",
+          "target": "itx-post-3",
+          "frame": [
+            "itx-post-3"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "itx-post-4": {
+        "main": {
+          "view": "detail",
+          "target": "itx-post-4",
+          "frame": [
+            "itx-post-4"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "tray-sill": {
+        "main": {
+          "view": "detail",
+          "target": "tray-sill",
+          "frame": [
+            "tray-sill"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "console": {
+        "main": {
+          "view": "detail",
+          "target": "console",
+          "frame": [
+            "console"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "usb-c": {
+        "main": {
+          "view": "detail",
+          "target": "usb-c",
+          "frame": [
+            "usb-c"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "gold-button": {
+        "main": {
+          "view": "detail",
+          "target": "gold-button",
+          "frame": [
+            "gold-button"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": []
+        }
+      },
+      "io-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "io-pcb",
+          "frame": [
+            "io-pcb"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "io-race": {
+        "main": {
+          "view": "detail",
+          "target": "io-race",
+          "frame": [
+            "io-race"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-root-typeE": {
+        "main": {
+          "view": "detail",
+          "target": "front-root-typeE",
+          "frame": [
+            "front-root-typeE"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-wire-typeE": {
+        "main": {
+          "view": "detail",
+          "target": "front-wire-typeE",
+          "frame": [
+            "front-wire-typeE"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-plug-typeE": {
+        "main": {
+          "view": "detail",
+          "target": "front-plug-typeE",
+          "frame": [
+            "front-plug-typeE"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-root-panel": {
+        "main": {
+          "view": "detail",
+          "target": "front-root-panel",
+          "frame": [
+            "front-root-panel"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-wire-panel": {
+        "main": {
+          "view": "detail",
+          "target": "front-wire-panel",
+          "frame": [
+            "front-wire-panel"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "front-plug-panel": {
+        "main": {
+          "view": "detail",
+          "target": "front-plug-panel",
+          "frame": [
+            "front-plug-panel"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "riser-support",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "riser-host": {
+        "main": {
+          "view": "detail",
+          "target": "riser-host",
+          "frame": [
+            "riser-host"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "host-tail": {
+        "main": {
+          "view": "detail",
+          "target": "host-tail",
+          "frame": [
+            "host-tail"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "riser-seat": {
+        "main": {
+          "view": "detail",
+          "target": "riser-seat",
+          "frame": [
+            "riser-seat"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "riser-pcb": {
+        "main": {
+          "view": "detail",
+          "target": "riser-pcb",
+          "frame": [
+            "riser-pcb"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "riser-support": {
+        "main": {
+          "view": "detail",
+          "target": "riser-support",
+          "frame": [
+            "riser-support"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "io-spine",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "pedestal",
+            "desk-pads",
+            "ff04-emblem",
+            "io-deck",
+            "io-ac-deck",
+            "io-collar",
+            "floor-screws",
+            "iec-in",
+            "spine",
+            "itx-post-1",
+            "itx-post-2",
+            "itx-post-3",
+            "itx-post-4",
+            "tray-sill",
+            "console",
+            "usb-c",
+            "gold-button",
+            "io-pcb",
+            "io-race",
+            "front-root-typeE",
+            "front-wire-typeE",
+            "front-plug-typeE",
+            "front-root-panel",
+            "front-wire-panel",
+            "front-plug-panel",
+            "riser-host",
+            "host-tail",
+            "riser-seat",
+            "riser-pcb",
+            "flex-a",
+            "flex-b",
+            "loki-cradle",
+            "loki-rail",
+            "loki-lid",
+            "iec-wire",
+            "iec-elbow",
+            "u-turn",
+            "u-shield",
+            "u-harness",
+            "u-psu"
+          ]
+        }
+      },
+      "flex-a": {
+        "main": {
+          "view": "detail",
+          "target": "flex-a",
+          "frame": [
+            "flex-a"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "flex-b": {
+        "main": {
+          "view": "detail",
+          "target": "flex-b",
+          "frame": [
+            "flex-b"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "loki-cradle": {
+        "main": {
+          "view": "detail",
+          "target": "loki-cradle",
+          "frame": [
+            "loki-cradle"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "loki-rail": {
+        "main": {
+          "view": "detail",
+          "target": "loki-rail",
+          "frame": [
+            "loki-rail"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "loki-lid": {
+        "main": {
+          "view": "detail",
+          "target": "loki-lid",
+          "frame": [
+            "loki-lid"
+          ],
+          "direction": [
+            0.38,
+            0.31,
+            1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "iec-wire": {
+        "main": {
+          "view": "detail",
+          "target": "iec-wire",
+          "frame": [
+            "iec-wire"
+          ],
+          "direction": [
+            -0.54,
+            0.21,
+            -1
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "iec-elbow": {
+        "main": {
+          "view": "detail",
+          "target": "iec-elbow",
+          "frame": [
+            "iec-elbow"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "u-turn": {
+        "main": {
+          "view": "detail",
+          "target": "u-turn",
+          "frame": [
+            "u-turn"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "u-shield": {
+        "main": {
+          "view": "detail",
+          "target": "u-shield",
+          "frame": [
+            "u-shield"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "u-harness": {
+        "main": {
+          "view": "detail",
+          "target": "u-harness",
+          "frame": [
+            "u-harness"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      },
+      "u-psu": {
+        "main": {
+          "view": "detail",
+          "target": "u-psu",
+          "frame": [
+            "u-psu"
+          ],
+          "direction": [
+            1,
+            0.22,
+            -0.33
+          ],
+          "fit": 0.76,
+          "lit": [],
+          "hidden": [
+            "cpu-short",
+            "cpu-long",
+            "loki-side",
+            "ac-side",
+            "roof-ring",
+            "roof-hardware",
+            "roof-latch",
+            "roof-skin",
+            "io-spine",
+            "console"
+          ]
+        }
+      }
+    },
+    "pick": {
+      "cpu-short": "cpu-short",
+      "cpu-long": "cpu-long",
+      "loki-side": "loki-side",
+      "ac-side": "ac-side",
+      "io-spine": "io-spine",
+      "roof-ring": "roof-ring",
+      "roof-hardware": "roof-hardware",
+      "roof-latch": "roof-latch",
+      "roof-skin": "roof-skin",
+      "pedestal": "pedestal",
+      "desk-pads": "desk-pads",
+      "ff04-emblem": "ff04-emblem",
+      "io-deck": "io-deck",
+      "io-ac-deck": "io-ac-deck",
+      "io-collar": "io-collar",
+      "floor-screws": "floor-screws",
+      "iec-in": "iec-in",
+      "spine": "spine",
+      "itx-post-1": "itx-post-1",
+      "itx-post-2": "itx-post-2",
+      "itx-post-3": "itx-post-3",
+      "itx-post-4": "itx-post-4",
+      "tray-sill": "tray-sill",
+      "console": "console",
+      "usb-c": "usb-c",
+      "gold-button": "gold-button",
+      "io-pcb": "io-pcb",
+      "io-race": "io-race",
+      "front-root-typeE": "front-root-typeE",
+      "front-wire-typeE": "front-wire-typeE",
+      "front-plug-typeE": "front-plug-typeE",
+      "front-root-panel": "front-root-panel",
+      "front-wire-panel": "front-wire-panel",
+      "front-plug-panel": "front-plug-panel",
+      "riser-host": "riser-host",
+      "host-tail": "host-tail",
+      "riser-seat": "riser-seat",
+      "riser-pcb": "riser-pcb",
+      "riser-support": "riser-support",
+      "flex-a": "flex-a",
+      "flex-b": "flex-b",
+      "loki-cradle": "loki-cradle",
+      "loki-rail": "loki-rail",
+      "loki-lid": "loki-lid",
+      "iec-wire": "iec-wire",
+      "iec-elbow": "iec-elbow",
+      "u-turn": "u-turn",
+      "u-shield": "u-shield",
+      "u-harness": "u-harness",
+      "u-psu": "u-psu"
+    },
+    "markers": [
+      {
+        "part": "cpu-short",
+        "owner": "cpu-short",
+        "origin": [
+          37.76,
+          164.505,
+          72.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "cpu-long",
+        "owner": "cpu-long",
+        "origin": [
+          121.3,
+          164.505,
+          72.5
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "loki-side",
+        "owner": "loki-side",
+        "origin": [
+          3.75,
+          164.5,
+          72.500005
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "console",
+        "owner": "console",
+        "origin": [
+          24.25,
+          265.3,
+          -72.113
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "usb-c",
+        "owner": "usb-c",
+        "origin": [
+          24.25,
+          247.6,
+          -71.56
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      },
+      {
+        "part": "gold-button",
+        "owner": "gold-button",
+        "origin": [
+          24.25,
+          283,
+          -72.48599999999999
+        ],
+        "rear": true,
+        "covered": true,
+        "cover": false
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          0.69,
+          0.41,
+          1
+        ]
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          -0.13,
+          -1
+        ],
+        "yaw": 170
+      },
+      "inside": {
+        "view": "inside",
+        "direction": [
+          0.32,
+          0.28,
+          1
+        ],
+        "hidden": [
+          "cpu-short",
+          "cpu-long",
+          "loki-side",
+          "ac-side",
+          "roof-ring",
+          "roof-hardware",
+          "roof-latch",
+          "roof-skin"
+        ]
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.52,
+          0.54,
+          1
+        ],
+        "amount": 1
+      },
+      "frame": {
+        "view": "frame",
+        "direction": [
+          -0.36,
+          0.33,
+          1
+        ],
+        "hidden": [
+          "cpu-short",
+          "cpu-long",
+          "loki-side",
+          "ac-side",
+          "io-spine",
+          "roof-ring",
+          "roof-hardware",
+          "roof-latch",
+          "roof-skin",
+          "desk-pads",
+          "ff04-emblem",
+          "io-collar",
+          "floor-screws",
+          "iec-in",
+          "itx-post-1",
+          "itx-post-2",
+          "itx-post-3",
+          "itx-post-4",
+          "tray-sill",
+          "console",
+          "usb-c",
+          "gold-button",
+          "io-pcb",
+          "io-race",
+          "front-root-typeE",
+          "front-wire-typeE",
+          "front-plug-typeE",
+          "front-root-panel",
+          "front-wire-panel",
+          "front-plug-panel",
+          "riser-host",
+          "host-tail",
+          "riser-seat",
+          "riser-pcb",
+          "riser-support",
+          "flex-a",
+          "flex-b",
+          "loki-cradle",
+          "loki-rail",
+          "loki-lid",
+          "iec-wire",
+          "iec-elbow",
+          "u-turn",
+          "u-shield",
+          "u-harness",
+          "u-psu"
+        ]
+      },
+      "rear": {
+        "view": "rear",
+        "direction": [
+          -1,
+          0.08,
+          0.09
+        ]
+      }
+    },
+    "chassis": true
+  },
+  "detail": [
+    {
+      "id": "cpu-short",
+      "part": "cpu-short",
+      "label": "短侧叶 · 进风窗左列",
+      "name": "短侧叶 · 进风窗左列",
+      "subtitle": "短侧叶 · 进风窗左列",
+      "title": "短侧叶 · 进风窗左列",
+      "description": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "cpu-long",
+      "part": "cpu-long",
+      "label": "长侧叶 · 下压式风冷进气格栅",
+      "name": "长侧叶 · 下压式风冷进气格栅",
+      "subtitle": "长侧叶 · 下压式风冷进气格栅",
+      "title": "长侧叶 · 下压式风冷进气格栅",
+      "description": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "loki-side",
+      "part": "loki-side",
+      "label": "前侧 · 电源取风狭缝与侧排窗",
+      "name": "前侧 · 电源取风狭缝与侧排窗",
+      "subtitle": "前侧 · 电源取风狭缝与侧排窗",
+      "title": "前侧 · 电源取风狭缝与侧排窗",
+      "description": "x05、x06 和 x09。上部长孔借用 Loki 风扇灯光，空箱没有固定灯带。下方 14 个贯通排风口与下部 FF04 铭牌同面。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "ac-side",
+      "part": "ac-side",
+      "label": "后侧 · 纵列排风与转接桥检查窗",
+      "name": "后侧 · 纵列排风与转接桥检查窗",
+      "subtitle": "后侧 · 纵列排风与转接桥检查窗",
+      "title": "后侧 · 纵列排风与转接桥检查窗",
+      "description": "x06、x09。25 行 CNC 长孔，靠显卡供电桥有独立长窗，沿电源和 CPU 风道纵向分布。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "io-spine",
+      "part": "io-spine",
+      "label": "显卡侧立柱 · 通孔与内埋字标",
+      "name": "显卡侧立柱 · 通孔与内埋字标",
+      "subtitle": "显卡侧立柱 · 通孔与内埋字标",
+      "title": "显卡侧立柱 · 通孔与内埋字标",
+      "description": "同版 x02、x09、x12。立柱在显卡右侧，连续竖窗内另有横向筋片，侧缘与窄面齐平。沿槽藏线并在外层切出品牌字形。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "roof-ring",
+      "part": "roof-ring",
+      "label": "顶架 · 沉孔与内侧台阶",
+      "name": "顶架 · 沉孔与内侧台阶",
+      "subtitle": "顶架 · 沉孔与内侧台阶",
+      "title": "顶架 · 沉孔与内侧台阶",
+      "description": "原厂 x09 底排。硬质框沿固定前后侧板、主骨架和显卡上端。内槽供饰盖入扣，紧固件位置按件图配准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "roof-hardware",
+      "part": "roof-hardware",
+      "label": "上盖螺组 · M3 沉头",
+      "name": "上盖螺组 · M3 沉头",
+      "subtitle": "上盖螺组 · M3 沉头",
+      "title": "上盖螺组 · M3 沉头",
+      "description": "x09 可见沉孔。深度、螺纹与实际紧固方式依同系列装配片推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "roof-latch",
+      "part": "roof-latch",
+      "label": "两根压盖卡条",
+      "name": "两根压盖卡条",
+      "subtitle": "两根压盖卡条",
+      "title": "两根压盖卡条",
+      "description": "配件图中的两列窄长安装条。沿条留出限位沉槽，弹性行程未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "roof-skin",
+      "part": "roof-skin",
+      "label": "按压式顶饰盖",
+      "name": "按压式顶饰盖",
+      "subtitle": "按压式顶饰盖",
+      "title": "按压式顶饰盖",
+      "description": "x02、x09。先按下装饰盖一侧露出指缝，再提起饰盖。两条限位筋与压条相对，盖面不设通风孔。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "panel"
+    },
+    {
+      "id": "pedestal",
+      "part": "pedestal",
+      "label": "一体式抬高底座 · 三面走线",
+      "name": "一体式抬高底座 · 三面走线",
+      "subtitle": "一体式抬高底座 · 三面走线",
+      "title": "一体式抬高底座 · 三面走线",
+      "description": "x07、x12 和 06:27 的底面实拍。左右开口连通，窄边出口可平放视频线、主板线和交流线，另一端带 FF04 嵌牌。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "desk-pads",
+      "part": "desk-pads",
+      "label": "底部四条软垫",
+      "name": "底部四条软垫",
+      "subtitle": "底部四条软垫",
+      "title": "底部四条软垫",
+      "description": "视频 06:27。沿封闭短边两条，出线口两侧各一条。颜色、形状按底视图取样，压缩厚度未知。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "foot"
+    },
+    {
+      "id": "ff04-emblem",
+      "part": "ff04-emblem",
+      "label": "FF04 · 香槟金嵌牌",
+      "name": "FF04 · 香槟金嵌牌",
+      "subtitle": "FF04 · 香槟金嵌牌",
+      "title": "FF04 · 香槟金嵌牌",
+      "description": "依据同版 x12 与 00:07 特写。金色轮廓在深色嵌牌表面，标牌插入底座浅槽。嵌深与字层厚度推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "trim"
+    },
+    {
+      "id": "io-deck",
+      "part": "io-deck",
+      "label": "下置 I/O 承板 · 主板窗与定制显卡输出",
+      "name": "下置 I/O 承板 · 主板窗与定制显卡输出",
+      "subtitle": "下置 I/O 承板 · 主板窗与定制显卡输出",
+      "title": "下置 I/O 承板 · 主板窗与定制显卡输出",
+      "description": "按 x09 原厂件图和 06:27 机底特写分别开出主板窗口、拆挡板后的显卡四孔和交流插座。下侧回线空间供弯头使用，端口轮廓按图推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "io-ac-deck",
+      "part": "io-ac-deck",
+      "label": "下置 I/O 辅板 · 交流法兰",
+      "name": "下置 I/O 辅板 · 交流法兰",
+      "subtitle": "下置 I/O 辅板 · 交流法兰",
+      "title": "下置 I/O 辅板 · 交流法兰",
+      "description": "原厂拆件图 x09 的交流侧短板。主板后置窗口横跨两段，接缝、沉孔和内侧止口依照片定位。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "io-collar",
+      "part": "io-collar",
+      "label": "出线喉口 · 黑色护圈",
+      "name": "出线喉口 · 黑色护圈",
+      "subtitle": "出线喉口 · 黑色护圈",
+      "title": "出线喉口 · 黑色护圈",
+      "description": "下端长圆窗和内侧二级导向边，按配件图的孔口形状重建。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "floor-screws",
+      "part": "floor-screws",
+      "label": "底座沉头螺钉与滑槽锁点",
+      "name": "底座沉头螺钉与滑槽锁点",
+      "subtitle": "底座沉头螺钉与滑槽锁点",
+      "title": "底座沉头螺钉与滑槽锁点",
+      "description": "原厂 06:27 底视固定孔和两侧止口。螺纹、头形和长度依标准件选取。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "iec-in",
+      "part": "iec-in",
+      "label": "底面 IEC C14 插座",
+      "name": "底面 IEC C14 插座",
+      "subtitle": "底面 IEC C14 插座",
+      "title": "底面 IEC C14 插座",
+      "description": "x09 底图、06:27 机底。三极、电绝缘腔和两孔法兰取自标准件，内部线尾指向上仓。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "spine",
+      "part": "spine",
+      "label": "双仓中板 · 立式 Mini-ITX 托盘",
+      "name": "双仓中板 · 立式 Mini-ITX 托盘",
+      "subtitle": "双仓中板 · 立式 Mini-ITX 托盘",
+      "title": "双仓中板 · 立式 Mini-ITX 托盘",
+      "description": "x09 及 x12。四颗板柱把 ITX 主板与卡仓隔开。中央为背板沉台，靠后留延长线窄窗，电源支架和 180° 接头通过阶梯缺口。槽深和背面铣削推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "itx-post-1",
+      "part": "itx-post-1",
+      "label": "ITX 螺柱 1 · 6 mm",
+      "name": "ITX 螺柱 1 · 6 mm",
+      "subtitle": "ITX 螺柱 1 · 6 mm",
+      "title": "ITX 螺柱 1 · 6 mm",
+      "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "itx-post-2",
+      "part": "itx-post-2",
+      "label": "ITX 螺柱 2 · 6 mm",
+      "name": "ITX 螺柱 2 · 6 mm",
+      "subtitle": "ITX 螺柱 2 · 6 mm",
+      "title": "ITX 螺柱 2 · 6 mm",
+      "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "itx-post-3",
+      "part": "itx-post-3",
+      "label": "ITX 螺柱 3 · 6 mm",
+      "name": "ITX 螺柱 3 · 6 mm",
+      "subtitle": "ITX 螺柱 3 · 6 mm",
+      "title": "ITX 螺柱 3 · 6 mm",
+      "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "itx-post-4",
+      "part": "itx-post-4",
+      "label": "ITX 螺柱 4 · 6 mm",
+      "name": "ITX 螺柱 4 · 6 mm",
+      "subtitle": "ITX 螺柱 4 · 6 mm",
+      "title": "ITX 螺柱 4 · 6 mm",
+      "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "fastener"
+    },
+    {
+      "id": "tray-sill",
+      "part": "tray-sill",
+      "label": "中板下止口与显卡压梁",
+      "name": "中板下止口与显卡压梁",
+      "subtitle": "中板下止口与显卡压梁",
+      "title": "中板下止口与显卡压梁",
+      "description": "下沿把主板、显卡和转接座定位到同一块端板。固定耳及锁孔深度据照片估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "console",
+      "part": "console",
+      "label": "窄条面板 · 按键与 Type-C 双开口",
+      "name": "窄条面板 · 按键与 Type-C 双开口",
+      "subtitle": "窄条面板 · 按键与 Type-C 双开口",
+      "title": "窄条面板 · 按键与 Type-C 双开口",
+      "description": "x12 空箱和 x13 实装。上方黑色 Type-C、下方金色短条键。板面竖直，插入方向与柱面正交。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "panel"
+    },
+    {
+      "id": "usb-c",
+      "part": "usb-c",
+      "label": "前置 USB-C 母座",
+      "name": "前置 USB-C 母座",
+      "subtitle": "前置 USB-C 母座",
+      "title": "前置 USB-C 母座",
+      "description": "原厂黑色 Type-C 开口。标准 24 触点双面母座，速率取决于主板内部 Type-E 接口。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "gold-button",
+      "part": "gold-button",
+      "label": "金色短行程开机键",
+      "name": "金色短行程开机键",
+      "subtitle": "金色短行程开机键",
+      "title": "金色短行程开机键",
+      "description": "同版 x02 与 x13。金属键帽嵌入竖向圆槽。键轴和轻触开关的内部形状按功能推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "button"
+    },
+    {
+      "id": "io-pcb",
+      "part": "io-pcb",
+      "label": "前置小板与出线焊座",
+      "name": "前置小板与出线焊座",
+      "subtitle": "前置小板与出线焊座",
+      "title": "前置小板与出线焊座",
+      "description": "首代教程 02:28–02:31 可见柱内走线。以本版 Type-C 和开机键位置布置小板、开关、焊盘和护套，内部层叠推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pcb"
+    },
+    {
+      "id": "io-race",
+      "part": "io-race",
+      "label": "立柱藏线槽 · 可卸压线片",
+      "name": "立柱藏线槽 · 可卸压线片",
+      "subtitle": "立柱藏线槽 · 可卸压线片",
+      "title": "立柱藏线槽 · 可卸压线片",
+      "description": "对应 x09 两根窄压片与首代教程 02:28 的调线动作。空箱的两条自由段临时收向主板仓。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "front-root-typeE",
+      "part": "front-root-typeE",
+      "label": "USB-C · Type-E · 立柱内固定段",
+      "name": "USB-C · Type-E · 立柱内固定段",
+      "subtitle": "USB-C · Type-E · 立柱内固定段",
+      "title": "USB-C · Type-E · 立柱内固定段",
+      "description": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "front-wire-typeE",
+      "part": "front-wire-typeE",
+      "label": "USB-C · Type-E · 空箱收线",
+      "name": "USB-C · Type-E · 空箱收线",
+      "subtitle": "USB-C · Type-E · 空箱收线",
+      "title": "USB-C · Type-E · 空箱收线",
+      "description": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "front-plug-typeE",
+      "part": "front-plug-typeE",
+      "label": "USB-C · Type-E · 主板端",
+      "name": "USB-C · Type-E · 主板端",
+      "subtitle": "USB-C · Type-E · 主板端",
+      "title": "USB-C · Type-E · 主板端",
+      "description": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "front-root-panel",
+      "part": "front-root-panel",
+      "label": "开机触点 · 两针 · 立柱内固定段",
+      "name": "开机触点 · 两针 · 立柱内固定段",
+      "subtitle": "开机触点 · 两针 · 立柱内固定段",
+      "title": "开机触点 · 两针 · 立柱内固定段",
+      "description": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "front-wire-panel",
+      "part": "front-wire-panel",
+      "label": "开机触点 · 两针 · 空箱收线",
+      "name": "开机触点 · 两针 · 空箱收线",
+      "subtitle": "开机触点 · 两针 · 空箱收线",
+      "title": "开机触点 · 两针 · 空箱收线",
+      "description": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "front-plug-panel",
+      "part": "front-plug-panel",
+      "label": "开机触点 · 两针 · 主板端",
+      "name": "开机触点 · 两针 · 主板端",
+      "subtitle": "开机触点 · 两针 · 主板端",
+      "title": "开机触点 · 两针 · 主板端",
+      "description": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-host",
+      "part": "riser-host",
+      "label": "PCIe 5.0 ×16 · 主板端金手指",
+      "name": "PCIe 5.0 ×16 · 主板端金手指",
+      "subtitle": "PCIe 5.0 ×16 · 主板端金手指",
+      "title": "PCIe 5.0 ×16 · 主板端金手指",
+      "description": "原厂 x09 的 ADT 转接线经主板侧长槽引出。采用双面 x16 标准金手指，插入深度以 ITX 板插槽承托点为基准。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "host-tail",
+      "part": "host-tail",
+      "label": "延长线 · 硬板与端部夹条",
+      "name": "延长线 · 硬板与端部夹条",
+      "subtitle": "延长线 · 硬板与端部夹条",
+      "title": "延长线 · 硬板与端部夹条",
+      "description": "末端补强板与两处限位耳。焊接层、耳片和屏蔽分区根据零件图估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "riser-seat",
+      "part": "riser-seat",
+      "label": "ADT 转接座 · 显卡端 ×16",
+      "name": "ADT 转接座 · 显卡端 ×16",
+      "subtitle": "ADT 转接座 · 显卡端 ×16",
+      "title": "ADT 转接座 · 显卡端 ×16",
+      "description": "沿竖直轴装配，开口朝显卡的主板边。插槽为每面 11 + 71 个触点，短段朝机底。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "riser-pcb",
+      "part": "riser-pcb",
+      "label": "卡端基板与焊尾",
+      "name": "卡端基板与焊尾",
+      "subtitle": "卡端基板与焊尾",
+      "title": "卡端基板与焊尾",
+      "description": "转接座鞋板、焊脚与屏蔽夹。布线和尾端焊盘不作为电气引脚图。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "pcb"
+    },
+    {
+      "id": "riser-support",
+      "part": "riser-support",
+      "label": "转接座下夹角与压钉",
+      "name": "转接座下夹角与压钉",
+      "subtitle": "转接座下夹角与压钉",
+      "title": "转接座下夹角与压钉",
+      "description": "中板上的两个支点与转接座两端对位。沿口留出卡扣和触点区。螺纹与夹角深度推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "flex-a",
+      "part": "flex-a",
+      "label": "PCIe 5.0 · 短段侧屏蔽排线",
+      "name": "PCIe 5.0 · 短段侧屏蔽排线",
+      "subtitle": "PCIe 5.0 · 短段侧屏蔽排线",
+      "title": "PCIe 5.0 · 短段侧屏蔽排线",
+      "description": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "flex-b",
+      "part": "flex-b",
+      "label": "PCIe 5.0 · 长段侧屏蔽排线",
+      "name": "PCIe 5.0 · 长段侧屏蔽排线",
+      "subtitle": "PCIe 5.0 · 长段侧屏蔽排线",
+      "title": "PCIe 5.0 · 长段侧屏蔽排线",
+      "description": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "loki-cradle",
+      "part": "loki-cradle",
+      "label": "Loki 滑入式托架 · 双线槽",
+      "name": "Loki 滑入式托架 · 双线槽",
+      "subtitle": "Loki 滑入式托架 · 双线槽",
+      "title": "Loki 滑入式托架 · 双线槽",
+      "description": "x04、x09 及 02:55–03:00。电源取下风扇护网后依两条长边定位。靠下横梁同时约束 AC 延长线和 12+4 针供电线。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "loki-rail",
+      "part": "loki-rail",
+      "label": "电源上导轨与两端挡肩",
+      "name": "电源上导轨与两端挡肩",
+      "subtitle": "电源上导轨与两端挡肩",
+      "title": "电源上导轨与两端挡肩",
+      "description": "x09 分件图与首代 02:05 结构对照。两处锁点跨接电源风扇面，导轨配合位推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bracket"
+    },
+    {
+      "id": "loki-lid",
+      "part": "loki-lid",
+      "label": "线槽压盖及四个压头",
+      "name": "线槽压盖及四个压头",
+      "subtitle": "线槽压盖及四个压头",
+      "title": "线槽压盖及四个压头",
+      "description": "x04 和 02:56。压盖沿电源架长边滑入，开盖后可见交流圆线和显卡并行线束。线槽高度按接头体积估计。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "iec-wire",
+      "part": "iec-wire",
+      "label": "内部交流延长线",
+      "name": "内部交流延长线",
+      "subtitle": "内部交流延长线",
+      "title": "内部交流延长线",
+      "description": "同版 02:55–02:59 可见两条线共穿电源架。下端来自底置 C14，未入镜的回转路线和线径依据空间推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "iec-elbow",
+      "part": "iec-elbow",
+      "label": "Loki 端 · 低矮 C13 弯头",
+      "name": "Loki 端 · 低矮 C13 弯头",
+      "subtitle": "Loki 端 · 低矮 C13 弯头",
+      "title": "Loki 端 · 低矮 C13 弯头",
+      "description": "x04。插接端横向进入电源，出线口朝中板，连接共享线槽。外部 90° 市电线不预接在空箱上。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "connector"
+    },
+    {
+      "id": "u-turn",
+      "part": "u-turn",
+      "label": "180° 显卡供电转接器 · 12+4",
+      "name": "180° 显卡供电转接器 · 12+4",
+      "subtitle": "180° 显卡供电转接器 · 12+4",
+      "title": "180° 显卡供电转接器 · 12+4",
+      "description": "同版专用件。加深的 5080 供电凹口容纳较厚转接块，外侧与排风面齐平。内触片和 4 个检测针为推定示意。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "u-shield",
+      "part": "u-shield",
+      "label": "齐平转接盖与定位臂",
+      "name": "齐平转接盖与定位臂",
+      "subtitle": "齐平转接盖与定位臂",
+      "title": "齐平转接盖与定位臂",
+      "description": "x04、03:47 和 03:52 可见本版平齐的侧盖。回折方向、与外壁的接缝及嵌入式固定耳依照片配准。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "bracket"
+    },
+    {
+      "id": "u-harness",
+      "part": "u-harness",
+      "label": "Loki 定制显卡束 · 线槽内回折",
+      "name": "Loki 定制显卡束 · 线槽内回折",
+      "subtitle": "Loki 定制显卡束 · 线槽内回折",
+      "title": "Loki 定制显卡束 · 线槽内回折",
+      "description": "02:55–03:00 可见并行线束、转接块与弯插共槽。动力线和检测线的独立走向根据槽宽与弯折空间推定，不能据此接线。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "u-psu",
+      "part": "u-psu",
+      "label": "显卡供电束 · 电源端插头",
+      "name": "显卡供电束 · 电源端插头",
+      "subtitle": "显卡供电束 · 电源端插头",
+      "title": "显卡供电束 · 电源端插头",
+      "description": "Loki 专用模组口端，按 x09 配件图还原插头与扣舌。端子定义和线材电气额定值须依原厂成套件。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "connector"
+    }
+  ],
+  "data": {
+    "id": "xikii-ff04-proart-5080",
+    "hash": "v-aefcc7d8a9c249",
+    "assetId": "v-aefcc7d8a9c249",
+    "dimensions": {
+      "width": 183,
+      "height": 374,
+      "depth": 145
+    },
+    "triangles": 577512,
+    "components": [
+      {
+        "id": "cpu-short",
+        "name": "短侧叶 · 进风窗左列",
+        "kind": "panel",
+        "explode": [
+          -42,
+          35,
+          86
+        ],
+        "detail": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+        "grade": "observed",
+        "side": "front",
+        "label": "短侧叶 · 进风窗左列",
+        "level": "observed",
+        "center": [
+          37.76,
+          164.505,
+          70.5875
+        ],
+        "size": [
+          60.48,
+          298.41,
+          3.825
+        ]
+      },
+      {
+        "id": "cpu-long",
+        "name": "长侧叶 · 下压式风冷进气格栅",
+        "kind": "panel",
+        "explode": [
+          42,
+          35,
+          86
+        ],
+        "detail": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+        "grade": "observed",
+        "side": "front",
+        "label": "长侧叶 · 下压式风冷进气格栅",
+        "level": "observed",
+        "center": [
+          121.3,
+          164.505,
+          70.5875
+        ],
+        "size": [
+          108.36,
+          298.41,
+          3.825
+        ]
+      },
+      {
+        "id": "loki-side",
+        "name": "前侧 · 电源取风狭缝与侧排窗",
+        "kind": "panel",
+        "explode": [
+          -84,
+          38,
+          0
+        ],
+        "detail": "x05、x06 和 x09。上部长孔借用 Loki 风扇灯光，空箱没有固定灯带。下方 14 个贯通排风口与下部 FF04 铭牌同面。",
+        "grade": "observed",
+        "side": "front",
+        "label": "前侧 · 电源取风狭缝与侧排窗",
+        "level": "observed",
+        "center": [
+          3.75,
+          164.5,
+          3.76
+        ],
+        "size": [
+          7.5,
+          298.39998,
+          137.48001
+        ]
+      },
+      {
+        "id": "ac-side",
+        "name": "后侧 · 纵列排风与转接桥检查窗",
+        "kind": "panel",
+        "explode": [
+          84,
+          38,
+          0
+        ],
+        "detail": "x06、x09。25 行 CNC 长孔，靠显卡供电桥有独立长窗，沿电源和 CPU 风道纵向分布。",
+        "grade": "observed",
+        "side": "front",
+        "label": "后侧 · 纵列排风与转接桥检查窗",
+        "level": "observed",
+        "center": [
+          179.25,
+          164.5,
+          27.4
+        ],
+        "size": [
+          7.5,
+          298.39998,
+          90.2
+        ]
+      },
+      {
+        "id": "io-spine",
+        "name": "显卡侧立柱 · 通孔与内埋字标",
+        "kind": "frame",
+        "explode": [
+          -6,
+          16,
+          -95
+        ],
+        "detail": "同版 x02、x09、x12。立柱在显卡右侧，连续竖窗内另有横向筋片，侧缘与窄面齐平。沿槽藏线并在外层切出品牌字形。",
+        "grade": "observed",
+        "side": "back",
+        "label": "显卡侧立柱 · 通孔与内埋字标",
+        "level": "observed",
+        "center": [
+          28.45,
+          164.5,
+          -55.11
+        ],
+        "size": [
+          56.9,
+          298.39998,
+          34.78
+        ]
+      },
+      {
+        "id": "roof-ring",
+        "name": "顶架 · 沉孔与内侧台阶",
+        "kind": "bracket",
+        "explode": [
+          0,
+          67,
+          0
+        ],
+        "detail": "原厂 x09 底排。硬质框沿固定前后侧板、主骨架和显卡上端。内槽供饰盖入扣，紧固件位置按件图配准。",
+        "grade": "observed",
+        "side": "front",
+        "label": "顶架 · 沉孔与内侧台阶",
+        "level": "observed",
+        "center": [
+          91.5,
+          7.4175,
+          0
+        ],
+        "size": [
+          183,
+          14.83501,
+          145
+        ]
+      },
+      {
+        "id": "roof-hardware",
+        "name": "上盖螺组 · M3 沉头",
+        "kind": "fastener",
+        "explode": [
+          0,
+          92,
+          0
+        ],
+        "detail": "x09 可见沉孔。深度、螺纹与实际紧固方式依同系列装配片推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "上盖螺组 · M3 沉头",
+        "level": "inferred",
+        "center": [
+          91.5,
+          14.148,
+          0
+        ],
+        "size": [
+          171.6,
+          9.298,
+          134
+        ]
+      },
+      {
+        "id": "roof-latch",
+        "name": "两根压盖卡条",
+        "kind": "bracket",
+        "explode": [
+          0,
+          104,
+          0
+        ],
+        "detail": "配件图中的两列窄长安装条。沿条留出限位沉槽，弹性行程未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "两根压盖卡条",
+        "level": "inferred",
+        "center": [
+          91.5,
+          9.15,
+          26.2
+        ],
+        "size": [
+          99,
+          2.87001,
+          78.4
+        ]
+      },
+      {
+        "id": "roof-skin",
+        "name": "按压式顶饰盖",
+        "kind": "panel",
+        "explode": [
+          0,
+          137,
+          0
+        ],
+        "detail": "x02、x09。先按下装饰盖一侧露出指缝，再提起饰盖。两条限位筋与压条相对，盖面不设通风孔。",
+        "grade": "observed",
+        "side": "front",
+        "label": "按压式顶饰盖",
+        "level": "observed",
+        "center": [
+          91.5,
+          3.905,
+          0
+        ],
+        "size": [
+          168.9,
+          7.54001,
+          131.55
+        ]
+      },
+      {
+        "id": "pedestal",
+        "name": "一体式抬高底座 · 三面走线",
+        "kind": "frame",
+        "explode": [
+          0,
+          -75,
+          0
+        ],
+        "detail": "x07、x12 和 06:27 的底面实拍。左右开口连通，窄边出口可平放视频线、主板线和交流线，另一端带 FF04 嵌牌。",
+        "grade": "observed",
+        "side": "front",
+        "label": "一体式抬高底座 · 三面走线",
+        "level": "observed",
+        "center": [
+          91.5,
+          343.42,
+          0
+        ],
+        "size": [
+          183,
+          58.36001,
+          145
+        ]
+      },
+      {
+        "id": "desk-pads",
+        "name": "底部四条软垫",
+        "kind": "foot",
+        "explode": [
+          0,
+          -106,
+          0
+        ],
+        "detail": "视频 06:27。沿封闭短边两条，出线口两侧各一条。颜色、形状按底视图取样，压缩厚度未知。",
+        "grade": "observed",
+        "side": "front",
+        "label": "底部四条软垫",
+        "level": "observed",
+        "center": [
+          88.2,
+          373.3,
+          0
+        ],
+        "size": [
+          159.70001,
+          1.39999,
+          139.2
+        ]
+      },
+      {
+        "id": "ff04-emblem",
+        "name": "FF04 · 香槟金嵌牌",
+        "kind": "trim",
+        "explode": [
+          -42,
+          -7,
+          0
+        ],
+        "detail": "依据同版 x12 与 00:07 特写。金色轮廓在深色嵌牌表面，标牌插入底座浅槽。嵌深与字层厚度推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "FF04 · 香槟金嵌牌",
+        "level": "observed",
+        "center": [
+          0.478,
+          329,
+          44.8
+        ],
+        "size": [
+          0.926,
+          12.25,
+          25.8
+        ]
+      },
+      {
+        "id": "io-deck",
+        "name": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "kind": "bracket",
+        "explode": [
+          0,
+          -49,
+          0
+        ],
+        "detail": "按 x09 原厂件图和 06:27 机底特写分别开出主板窗口、拆挡板后的显卡四孔和交流插座。下侧回线空间供弯头使用，端口轮廓按图推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "level": "observed",
+        "center": [
+          124.42,
+          318.735,
+          0
+        ],
+        "size": [
+          104.4,
+          8.71,
+          132.17999
+        ]
+      },
+      {
+        "id": "io-ac-deck",
+        "name": "下置 I/O 辅板 · 交流法兰",
+        "kind": "bracket",
+        "explode": [
+          -19,
+          -59,
+          0
+        ],
+        "detail": "原厂拆件图 x09 的交流侧短板。主板后置窗口横跨两段，接缝、沉孔和内侧止口依照片定位。",
+        "grade": "observed",
+        "side": "front",
+        "label": "下置 I/O 辅板 · 交流法兰",
+        "level": "observed",
+        "center": [
+          36.515,
+          317.33,
+          0
+        ],
+        "size": [
+          70.93,
+          5.9,
+          132.17999
+        ]
+      },
+      {
+        "id": "io-collar",
+        "name": "出线喉口 · 黑色护圈",
+        "kind": "bracket",
+        "explode": [
+          0,
+          -83,
+          0
+        ],
+        "detail": "下端长圆窗和内侧二级导向边，按配件图的孔口形状重建。",
+        "grade": "observed",
+        "side": "front",
+        "label": "出线喉口 · 黑色护圈",
+        "level": "observed",
+        "center": [
+          117.62,
+          321.02,
+          51.92
+        ],
+        "size": [
+          72,
+          1.35001,
+          22.08
+        ]
+      },
+      {
+        "id": "floor-screws",
+        "name": "底座沉头螺钉与滑槽锁点",
+        "kind": "fastener",
+        "explode": [
+          0,
+          -125,
+          0
+        ],
+        "detail": "原厂 06:27 底视固定孔和两侧止口。螺纹、头形和长度依标准件选取。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "底座沉头螺钉与滑槽锁点",
+        "level": "inferred",
+        "center": [
+          91.45,
+          342.794,
+          0
+        ],
+        "size": [
+          168.9,
+          61.26799,
+          128.99999
+        ]
+      },
+      {
+        "id": "iec-in",
+        "name": "底面 IEC C14 插座",
+        "kind": "connector",
+        "explode": [
+          0,
+          -98,
+          -6
+        ],
+        "detail": "x09 底图、06:27 机底。三极、电绝缘腔和两孔法兰取自标准件，内部线尾指向上仓。",
+        "grade": "observed",
+        "side": "back",
+        "label": "底面 IEC C14 插座",
+        "level": "observed",
+        "center": [
+          37.12,
+          305.08,
+          -33.3
+        ],
+        "size": [
+          48.8,
+          37.96,
+          23.2
+        ]
+      },
+      {
+        "id": "spine",
+        "name": "双仓中板 · 立式 Mini-ITX 托盘",
+        "kind": "frame",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "detail": "x09 及 x12。四颗板柱把 ITX 主板与卡仓隔开。中央为背板沉台，靠后留延长线窄窗，电源支架和 180° 接头通过阶梯缺口。槽深和背面铣削推定。",
+        "grade": "observed",
+        "side": "front",
+        "label": "双仓中板 · 立式 Mini-ITX 托盘",
+        "level": "observed",
+        "center": [
+          91.63,
+          164.645,
+          -14.4325
+        ],
+        "size": [
+          171.85999,
+          299.07,
+          6.735
+        ]
+      },
+      {
+        "id": "itx-post-1",
+        "name": "ITX 螺柱 1 · 6 mm",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          38
+        ],
+        "detail": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "label": "ITX 螺柱 1 · 6 mm",
+        "level": "verified",
+        "center": [
+          15.05,
+          278.98,
+          -13.09
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          8.78
+        ]
+      },
+      {
+        "id": "itx-post-2",
+        "name": "ITX 螺柱 2 · 6 mm",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          38
+        ],
+        "detail": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "label": "ITX 螺柱 2 · 6 mm",
+        "level": "verified",
+        "center": [
+          15.05,
+          146.9,
+          -13.09
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          8.78
+        ]
+      },
+      {
+        "id": "itx-post-3",
+        "name": "ITX 螺柱 3 · 6 mm",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          38
+        ],
+        "detail": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "label": "ITX 螺柱 3 · 6 mm",
+        "level": "verified",
+        "center": [
+          172.53,
+          301.84,
+          -13.09
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          8.78
+        ]
+      },
+      {
+        "id": "itx-post-4",
+        "name": "ITX 螺柱 4 · 6 mm",
+        "kind": "fastener",
+        "explode": [
+          0,
+          0,
+          38
+        ],
+        "detail": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "label": "ITX 螺柱 4 · 6 mm",
+        "level": "verified",
+        "center": [
+          172.53,
+          146.9,
+          -13.09
+        ],
+        "size": [
+          6.27863,
+          5.5,
+          8.78
+        ]
+      },
+      {
+        "id": "tray-sill",
+        "name": "中板下止口与显卡压梁",
+        "kind": "bracket",
+        "explode": [
+          0,
+          -34,
+          0
+        ],
+        "detail": "下沿把主板、显卡和转接座定位到同一块端板。固定耳及锁孔深度据照片估计。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "中板下止口与显卡压梁",
+        "level": "inferred",
+        "center": [
+          91.4,
+          311.44,
+          -20.034
+        ],
+        "size": [
+          161.9,
+          5.2,
+          4.358
+        ]
+      },
+      {
+        "id": "console",
+        "name": "窄条面板 · 按键与 Type-C 双开口",
+        "kind": "panel",
+        "explode": [
+          -4,
+          14,
+          -126
+        ],
+        "detail": "x12 空箱和 x13 实装。上方黑色 Type-C、下方金色短条键。板面竖直，插入方向与柱面正交。",
+        "grade": "observed",
+        "side": "back",
+        "label": "窄条面板 · 按键与 Type-C 双开口",
+        "level": "observed",
+        "center": [
+          24.25,
+          265.3,
+          -70.174
+        ],
+        "size": [
+          14.16,
+          88,
+          3.878
+        ]
+      },
+      {
+        "id": "usb-c",
+        "name": "前置 USB-C 母座",
+        "kind": "connector",
+        "explode": [
+          -4,
+          14,
+          -148
+        ],
+        "detail": "原厂黑色 Type-C 开口。标准 24 触点双面母座，速率取决于主板内部 Type-E 接口。",
+        "grade": "observed",
+        "side": "back",
+        "label": "前置 USB-C 母座",
+        "level": "observed",
+        "center": [
+          24.25,
+          247.6,
+          -66.455
+        ],
+        "size": [
+          3.16,
+          8.94,
+          10.21
+        ]
+      },
+      {
+        "id": "gold-button",
+        "name": "金色短行程开机键",
+        "kind": "button",
+        "explode": [
+          -4,
+          14,
+          -151
+        ],
+        "detail": "同版 x02 与 x13。金属键帽嵌入竖向圆槽。键轴和轻触开关的内部形状按功能推定。",
+        "grade": "observed",
+        "side": "back",
+        "label": "金色短行程开机键",
+        "level": "observed",
+        "center": [
+          24.25,
+          283,
+          -67.008
+        ],
+        "size": [
+          6.46001,
+          12.24001,
+          10.956
+        ]
+      },
+      {
+        "id": "io-pcb",
+        "name": "前置小板与出线焊座",
+        "kind": "pcb",
+        "explode": [
+          -4,
+          21,
+          -115
+        ],
+        "detail": "首代教程 02:28–02:31 可见柱内走线。以本版 Type-C 和开机键位置布置小板、开关、焊盘和护套，内部层叠推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "前置小板与出线焊座",
+        "level": "inferred",
+        "center": [
+          27.59,
+          265.05,
+          -60.99
+        ],
+        "size": [
+          20.82,
+          68.5,
+          3.81
+        ]
+      },
+      {
+        "id": "io-race",
+        "name": "立柱藏线槽 · 可卸压线片",
+        "kind": "bracket",
+        "explode": [
+          0,
+          20,
+          -77
+        ],
+        "detail": "对应 x09 两根窄压片与首代教程 02:28 的调线动作。空箱的两条自由段临时收向主板仓。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "立柱藏线槽 · 可卸压线片",
+        "level": "inferred",
+        "center": [
+          28.79,
+          226.7,
+          -49.5575
+        ],
+        "size": [
+          19.3,
+          124.8,
+          11.545
+        ]
+      },
+      {
+        "id": "front-root-typeE",
+        "name": "USB-C · Type-E · 立柱内固定段",
+        "kind": "cable",
+        "explode": [
+          -3,
+          16,
+          -88
+        ],
+        "detail": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "USB-C · Type-E · 立柱内固定段",
+        "level": "inferred",
+        "center": [
+          24.66147,
+          190.76291,
+          -34.98497
+        ],
+        "size": [
+          10.67706,
+          112.27418,
+          50.63007
+        ]
+      },
+      {
+        "id": "front-wire-typeE",
+        "name": "USB-C · Type-E · 空箱收线",
+        "kind": "cable",
+        "explode": [
+          -3,
+          16,
+          -88
+        ],
+        "detail": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "USB-C · Type-E · 空箱收线",
+        "level": "inferred",
+        "center": [
+          44.44829,
+          154.08262,
+          8.97693
+        ],
+        "size": [
+          50.10362,
+          36.5813,
+          37.38529
+        ]
+      },
+      {
+        "id": "front-plug-typeE",
+        "name": "USB-C · Type-E · 主板端",
+        "kind": "connector",
+        "explode": [
+          -3,
+          16,
+          -88
+        ],
+        "detail": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "USB-C · Type-E · 主板端",
+        "level": "inferred",
+        "center": [
+          81.03,
+          170,
+          25.2
+        ],
+        "size": [
+          23.1,
+          6.6,
+          13
+        ]
+      },
+      {
+        "id": "front-root-panel",
+        "name": "开机触点 · 两针 · 立柱内固定段",
+        "kind": "cable",
+        "explode": [
+          0,
+          16,
+          -88
+        ],
+        "detail": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "开机触点 · 两针 · 立柱内固定段",
+        "level": "inferred",
+        "center": [
+          24.86989,
+          207.83643,
+          -34.80994
+        ],
+        "size": [
+          19.81022,
+          138.12713,
+          50.98011
+        ]
+      },
+      {
+        "id": "front-wire-panel",
+        "name": "开机触点 · 两针 · 空箱收线",
+        "kind": "cable",
+        "explode": [
+          0,
+          16,
+          -88
+        ],
+        "detail": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "开机触点 · 两针 · 空箱收线",
+        "level": "inferred",
+        "center": [
+          39.98805,
+          149.21452,
+          7.28374
+        ],
+        "size": [
+          49.02415,
+          20.77373,
+          33.20768
+        ]
+      },
+      {
+        "id": "front-plug-panel",
+        "name": "开机触点 · 两针 · 主板端",
+        "kind": "connector",
+        "explode": [
+          0,
+          16,
+          -88
+        ],
+        "detail": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "开机触点 · 两针 · 主板端",
+        "level": "inferred",
+        "center": [
+          71.48,
+          158.5,
+          22.5
+        ],
+        "size": [
+          14,
+          2.6,
+          5.08
+        ]
+      },
+      {
+        "id": "riser-host",
+        "name": "PCIe 5.0 ×16 · 主板端金手指",
+        "kind": "connector",
+        "explode": [
+          28,
+          0,
+          65
+        ],
+        "detail": "原厂 x09 的 ADT 转接线经主板侧长槽引出。采用双面 x16 标准金手指，插入深度以 ITX 板插槽承托点为基准。",
+        "grade": "observed",
+        "side": "front",
+        "label": "PCIe 5.0 ×16 · 主板端金手指",
+        "level": "observed",
+        "center": [
+          170.96,
+          224.89,
+          0.573
+        ],
+        "size": [
+          1.57,
+          84.3,
+          7
+        ]
+      },
+      {
+        "id": "host-tail",
+        "name": "延长线 · 硬板与端部夹条",
+        "kind": "pcb",
+        "explode": [
+          28,
+          0,
+          66
+        ],
+        "detail": "末端补强板与两处限位耳。焊接层、耳片和屏蔽分区根据零件图估计。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "延长线 · 硬板与端部夹条",
+        "level": "inferred",
+        "center": [
+          170.96,
+          223.39,
+          8.6965
+        ],
+        "size": [
+          7.65,
+          103.30001,
+          9.247
+        ]
+      },
+      {
+        "id": "riser-seat",
+        "name": "ADT 转接座 · 显卡端 ×16",
+        "kind": "connector",
+        "explode": [
+          -10,
+          0,
+          -52
+        ],
+        "detail": "沿竖直轴装配，开口朝显卡的主板边。插槽为每面 11 + 71 个触点，短段朝机底。",
+        "grade": "observed",
+        "side": "back",
+        "label": "ADT 转接座 · 显卡端 ×16",
+        "level": "observed",
+        "center": [
+          57.1945,
+          224.89,
+          -27.35
+        ],
+        "size": [
+          11.095,
+          89,
+          8.468
+        ]
+      },
+      {
+        "id": "riser-pcb",
+        "name": "卡端基板与焊尾",
+        "kind": "pcb",
+        "explode": [
+          -10,
+          0,
+          -48
+        ],
+        "detail": "转接座鞋板、焊脚与屏蔽夹。布线和尾端焊盘不作为电气引脚图。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "卡端基板与焊尾",
+        "level": "inferred",
+        "center": [
+          51.6575,
+          224.89,
+          -27.405
+        ],
+        "size": [
+          8.885,
+          112.47999,
+          10.95
+        ]
+      },
+      {
+        "id": "riser-support",
+        "name": "转接座下夹角与压钉",
+        "kind": "bracket",
+        "explode": [
+          12,
+          0,
+          -32
+        ],
+        "detail": "中板上的两个支点与转接座两端对位。沿口留出卡扣和触点区。螺纹与夹角深度推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "转接座下夹角与压钉",
+        "level": "inferred",
+        "center": [
+          50.17,
+          224.89,
+          -23.805
+        ],
+        "size": [
+          7.6,
+          112.86,
+          16.75
+        ]
+      },
+      {
+        "id": "flex-a",
+        "name": "PCIe 5.0 · 短段侧屏蔽排线",
+        "kind": "cable",
+        "explode": [
+          -10,
+          -7,
+          -24
+        ],
+        "detail": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "PCIe 5.0 · 短段侧屏蔽排线",
+        "level": "inferred",
+        "center": [
+          113.94846,
+          245.865,
+          -7.33048
+        ],
+        "size": [
+          131.60393,
+          40.228,
+          39.83915
+        ]
+      },
+      {
+        "id": "flex-b",
+        "name": "PCIe 5.0 · 长段侧屏蔽排线",
+        "kind": "cable",
+        "explode": [
+          10,
+          7,
+          -24
+        ],
+        "detail": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "PCIe 5.0 · 长段侧屏蔽排线",
+        "level": "inferred",
+        "center": [
+          113.94846,
+          203.915,
+          -7.33048
+        ],
+        "size": [
+          131.60393,
+          40.228,
+          39.83915
+        ]
+      },
+      {
+        "id": "loki-cradle",
+        "name": "Loki 滑入式托架 · 双线槽",
+        "kind": "bracket",
+        "explode": [
+          0,
+          55,
+          26
+        ],
+        "detail": "x04、x09 及 02:55–03:00。电源取下风扇护网后依两条长边定位。靠下横梁同时约束 AC 延长线和 12+4 针供电线。",
+        "grade": "observed",
+        "side": "front",
+        "label": "Loki 滑入式托架 · 双线槽",
+        "level": "observed",
+        "center": [
+          98.675,
+          129.31,
+          -4.2225
+        ],
+        "size": [
+          123.85,
+          25.66,
+          20.845
+        ]
+      },
+      {
+        "id": "loki-rail",
+        "name": "电源上导轨与两端挡肩",
+        "kind": "bracket",
+        "explode": [
+          0,
+          65,
+          18
+        ],
+        "detail": "x09 分件图与首代 02:05 结构对照。两处锁点跨接电源风扇面，导轨配合位推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "电源上导轨与两端挡肩",
+        "level": "inferred",
+        "center": [
+          97.925,
+          69.64,
+          -4.243
+        ],
+        "size": [
+          125.25,
+          108.63999,
+          20.886
+        ]
+      },
+      {
+        "id": "loki-lid",
+        "name": "线槽压盖及四个压头",
+        "kind": "bracket",
+        "explode": [
+          0,
+          26,
+          -43
+        ],
+        "detail": "x04 和 02:56。压盖沿电源架长边滑入，开盖后可见交流圆线和显卡并行线束。线槽高度按接头体积估计。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "线槽压盖及四个压头",
+        "level": "inferred",
+        "center": [
+          97.33,
+          133.365,
+          -10.289
+        ],
+        "size": [
+          120.16,
+          16.65,
+          1.448
+        ]
+      },
+      {
+        "id": "iec-wire",
+        "name": "内部交流延长线",
+        "kind": "cable",
+        "explode": [
+          -14,
+          20,
+          13
+        ],
+        "detail": "同版 02:55–02:59 可见两条线共穿电源架。下端来自底置 C14，未入镜的回转路线和线径依据空间推定。",
+        "grade": "inferred",
+        "side": "front",
+        "label": "内部交流延长线",
+        "level": "inferred",
+        "center": [
+          99.8617,
+          199.29696,
+          -15.29249
+        ],
+        "size": [
+          146.78262,
+          174.36899,
+          41.20498
+        ]
+      },
+      {
+        "id": "iec-elbow",
+        "name": "Loki 端 · 低矮 C13 弯头",
+        "kind": "connector",
+        "explode": [
+          45,
+          20,
+          25
+        ],
+        "detail": "x04。插接端横向进入电源，出线口朝中板，连接共享线槽。外部 90° 市电线不预接在空箱上。",
+        "grade": "observed",
+        "side": "front",
+        "label": "Loki 端 · 低矮 C13 弯头",
+        "level": "observed",
+        "center": [
+          162.865,
+          114.6,
+          24.855
+        ],
+        "size": [
+          27.53,
+          26.4,
+          41.37
+        ]
+      },
+      {
+        "id": "u-turn",
+        "name": "180° 显卡供电转接器 · 12+4",
+        "kind": "connector",
+        "explode": [
+          51,
+          0,
+          -4
+        ],
+        "detail": "同版专用件。加深的 5080 供电凹口容纳较厚转接块，外侧与排风面齐平。内触片和 4 个检测针为推定示意。",
+        "grade": "observed",
+        "side": "back",
+        "label": "180° 显卡供电转接器 · 12+4",
+        "level": "observed",
+        "center": [
+          171.0135,
+          125.55,
+          -21.37
+        ],
+        "size": [
+          13.143,
+          28.9,
+          30.66
+        ]
+      },
+      {
+        "id": "u-shield",
+        "name": "齐平转接盖与定位臂",
+        "kind": "bracket",
+        "explode": [
+          75,
+          0,
+          -9
+        ],
+        "detail": "x04、03:47 和 03:52 可见本版平齐的侧盖。回折方向、与外壁的接缝及嵌入式固定耳依照片配准。",
+        "grade": "observed",
+        "side": "back",
+        "label": "齐平转接盖与定位臂",
+        "level": "observed",
+        "center": [
+          170.7825,
+          126.2125,
+          -21.75
+        ],
+        "size": [
+          23.855,
+          33.935,
+          34.36
+        ]
+      },
+      {
+        "id": "u-harness",
+        "name": "Loki 定制显卡束 · 线槽内回折",
+        "kind": "cable",
+        "explode": [
+          16,
+          38,
+          -22
+        ],
+        "detail": "02:55–03:00 可见并行线束、转接块与弯插共槽。动力线和检测线的独立走向根据槽宽与弯折空间推定，不能据此接线。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "Loki 定制显卡束 · 线槽内回折",
+        "level": "inferred",
+        "center": [
+          92.14989,
+          121.9308,
+          12.24838
+        ],
+        "size": [
+          157.97442,
+          27.56212,
+          54.38852
+        ]
+      },
+      {
+        "id": "u-psu",
+        "name": "显卡供电束 · 电源端插头",
+        "kind": "connector",
+        "explode": [
+          15,
+          42,
+          -24
+        ],
+        "detail": "Loki 专用模组口端，按 x09 配件图还原插头与扣舌。端子定义和线材电气额定值须依原厂成套件。",
+        "grade": "inferred",
+        "side": "back",
+        "label": "显卡供电束 · 电源端插头",
+        "level": "inferred",
+        "center": [
+          30.0875,
+          116.15,
+          34.3125
+        ],
+        "size": [
+          10.825,
+          19.5,
+          11.745
+        ]
+      }
+    ],
+    "skill": {
+      "category": "chassis",
+      "scopeNote": "XIKII FF04 PA5080，单一深色阳极铝竖装版。显卡与 Mini-ITX 主板背靠背，I/O 朝下。空箱含齐平 180° 供电桥和 ADT PCIe 5.0 延长线。按同款件图与实装片定位，内槽、紧固件、端子和被遮挡的走线按结构推定。仅适用 ProArt RTX 5080 和 ROG Loki 电源，需配套专用线。",
+      "hide": [
+        "cpu-short",
+        "cpu-long",
+        "loki-side",
+        "ac-side",
+        "roof-ring",
+        "roof-hardware",
+        "roof-latch",
+        "roof-skin",
+        "loki-lid"
+      ],
+      "port": [
+        0.026,
+        -1,
+        -0.13
+      ],
+      "focus": [
+        "console",
+        "usb-c",
+        "gold-button"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    }
+  },
+  "assembly": {
+    "id": "xikii-ff04-proart-5080",
+    "sku": "FF04 for ProArt 5080",
+    "category": "chassis",
+    "rev": "1.0.0",
+    "hash": "v-aefcc7d8a9c249",
+    "areas": [
+      {
+        "id": "cpu-short",
+        "part": "cpu-short",
+        "label": "短侧叶 · 进风窗左列",
+        "name": "短侧叶 · 进风窗左列",
+        "subtitle": "短侧叶 · 进风窗左列",
+        "title": "短侧叶 · 进风窗左列",
+        "description": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "cpu-long",
+        "part": "cpu-long",
+        "label": "长侧叶 · 下压式风冷进气格栅",
+        "name": "长侧叶 · 下压式风冷进气格栅",
+        "subtitle": "长侧叶 · 下压式风冷进气格栅",
+        "title": "长侧叶 · 下压式风冷进气格栅",
+        "description": "原厂 x06、x09 及 02:32。两片分别滑入顶底台阶，17 横行按同一节距对齐。竖缝保留细长内舌，通孔有独立孔壁。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "loki-side",
+        "part": "loki-side",
+        "label": "前侧 · 电源取风狭缝与侧排窗",
+        "name": "前侧 · 电源取风狭缝与侧排窗",
+        "subtitle": "前侧 · 电源取风狭缝与侧排窗",
+        "title": "前侧 · 电源取风狭缝与侧排窗",
+        "description": "x05、x06 和 x09。上部长孔借用 Loki 风扇灯光，空箱没有固定灯带。下方 14 个贯通排风口与下部 FF04 铭牌同面。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "ac-side",
+        "part": "ac-side",
+        "label": "后侧 · 纵列排风与转接桥检查窗",
+        "name": "后侧 · 纵列排风与转接桥检查窗",
+        "subtitle": "后侧 · 纵列排风与转接桥检查窗",
+        "title": "后侧 · 纵列排风与转接桥检查窗",
+        "description": "x06、x09。25 行 CNC 长孔，靠显卡供电桥有独立长窗，沿电源和 CPU 风道纵向分布。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "io-spine",
+        "part": "io-spine",
+        "label": "显卡侧立柱 · 通孔与内埋字标",
+        "name": "显卡侧立柱 · 通孔与内埋字标",
+        "subtitle": "显卡侧立柱 · 通孔与内埋字标",
+        "title": "显卡侧立柱 · 通孔与内埋字标",
+        "description": "同版 x02、x09、x12。立柱在显卡右侧，连续竖窗内另有横向筋片，侧缘与窄面齐平。沿槽藏线并在外层切出品牌字形。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "roof-ring",
+        "part": "roof-ring",
+        "label": "顶架 · 沉孔与内侧台阶",
+        "name": "顶架 · 沉孔与内侧台阶",
+        "subtitle": "顶架 · 沉孔与内侧台阶",
+        "title": "顶架 · 沉孔与内侧台阶",
+        "description": "原厂 x09 底排。硬质框沿固定前后侧板、主骨架和显卡上端。内槽供饰盖入扣，紧固件位置按件图配准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "roof-hardware",
+        "part": "roof-hardware",
+        "label": "上盖螺组 · M3 沉头",
+        "name": "上盖螺组 · M3 沉头",
+        "subtitle": "上盖螺组 · M3 沉头",
+        "title": "上盖螺组 · M3 沉头",
+        "description": "x09 可见沉孔。深度、螺纹与实际紧固方式依同系列装配片推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "roof-latch",
+        "part": "roof-latch",
+        "label": "两根压盖卡条",
+        "name": "两根压盖卡条",
+        "subtitle": "两根压盖卡条",
+        "title": "两根压盖卡条",
+        "description": "配件图中的两列窄长安装条。沿条留出限位沉槽，弹性行程未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "roof-skin",
+        "part": "roof-skin",
+        "label": "按压式顶饰盖",
+        "name": "按压式顶饰盖",
+        "subtitle": "按压式顶饰盖",
+        "title": "按压式顶饰盖",
+        "description": "x02、x09。先按下装饰盖一侧露出指缝，再提起饰盖。两条限位筋与压条相对，盖面不设通风孔。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "panel"
+      },
+      {
+        "id": "pedestal",
+        "part": "pedestal",
+        "label": "一体式抬高底座 · 三面走线",
+        "name": "一体式抬高底座 · 三面走线",
+        "subtitle": "一体式抬高底座 · 三面走线",
+        "title": "一体式抬高底座 · 三面走线",
+        "description": "x07、x12 和 06:27 的底面实拍。左右开口连通，窄边出口可平放视频线、主板线和交流线，另一端带 FF04 嵌牌。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "desk-pads",
+        "part": "desk-pads",
+        "label": "底部四条软垫",
+        "name": "底部四条软垫",
+        "subtitle": "底部四条软垫",
+        "title": "底部四条软垫",
+        "description": "视频 06:27。沿封闭短边两条，出线口两侧各一条。颜色、形状按底视图取样，压缩厚度未知。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "foot"
+      },
+      {
+        "id": "ff04-emblem",
+        "part": "ff04-emblem",
+        "label": "FF04 · 香槟金嵌牌",
+        "name": "FF04 · 香槟金嵌牌",
+        "subtitle": "FF04 · 香槟金嵌牌",
+        "title": "FF04 · 香槟金嵌牌",
+        "description": "依据同版 x12 与 00:07 特写。金色轮廓在深色嵌牌表面，标牌插入底座浅槽。嵌深与字层厚度推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "trim"
+      },
+      {
+        "id": "io-deck",
+        "part": "io-deck",
+        "label": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "name": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "subtitle": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "title": "下置 I/O 承板 · 主板窗与定制显卡输出",
+        "description": "按 x09 原厂件图和 06:27 机底特写分别开出主板窗口、拆挡板后的显卡四孔和交流插座。下侧回线空间供弯头使用，端口轮廓按图推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "io-ac-deck",
+        "part": "io-ac-deck",
+        "label": "下置 I/O 辅板 · 交流法兰",
+        "name": "下置 I/O 辅板 · 交流法兰",
+        "subtitle": "下置 I/O 辅板 · 交流法兰",
+        "title": "下置 I/O 辅板 · 交流法兰",
+        "description": "原厂拆件图 x09 的交流侧短板。主板后置窗口横跨两段，接缝、沉孔和内侧止口依照片定位。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "io-collar",
+        "part": "io-collar",
+        "label": "出线喉口 · 黑色护圈",
+        "name": "出线喉口 · 黑色护圈",
+        "subtitle": "出线喉口 · 黑色护圈",
+        "title": "出线喉口 · 黑色护圈",
+        "description": "下端长圆窗和内侧二级导向边，按配件图的孔口形状重建。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "floor-screws",
+        "part": "floor-screws",
+        "label": "底座沉头螺钉与滑槽锁点",
+        "name": "底座沉头螺钉与滑槽锁点",
+        "subtitle": "底座沉头螺钉与滑槽锁点",
+        "title": "底座沉头螺钉与滑槽锁点",
+        "description": "原厂 06:27 底视固定孔和两侧止口。螺纹、头形和长度依标准件选取。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "iec-in",
+        "part": "iec-in",
+        "label": "底面 IEC C14 插座",
+        "name": "底面 IEC C14 插座",
+        "subtitle": "底面 IEC C14 插座",
+        "title": "底面 IEC C14 插座",
+        "description": "x09 底图、06:27 机底。三极、电绝缘腔和两孔法兰取自标准件，内部线尾指向上仓。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "spine",
+        "part": "spine",
+        "label": "双仓中板 · 立式 Mini-ITX 托盘",
+        "name": "双仓中板 · 立式 Mini-ITX 托盘",
+        "subtitle": "双仓中板 · 立式 Mini-ITX 托盘",
+        "title": "双仓中板 · 立式 Mini-ITX 托盘",
+        "description": "x09 及 x12。四颗板柱把 ITX 主板与卡仓隔开。中央为背板沉台，靠后留延长线窄窗，电源支架和 180° 接头通过阶梯缺口。槽深和背面铣削推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "itx-post-1",
+        "part": "itx-post-1",
+        "label": "ITX 螺柱 1 · 6 mm",
+        "name": "ITX 螺柱 1 · 6 mm",
+        "subtitle": "ITX 螺柱 1 · 6 mm",
+        "title": "ITX 螺柱 1 · 6 mm",
+        "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "itx-post-2",
+        "part": "itx-post-2",
+        "label": "ITX 螺柱 2 · 6 mm",
+        "name": "ITX 螺柱 2 · 6 mm",
+        "subtitle": "ITX 螺柱 2 · 6 mm",
+        "title": "ITX 螺柱 2 · 6 mm",
+        "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "itx-post-3",
+        "part": "itx-post-3",
+        "label": "ITX 螺柱 3 · 6 mm",
+        "name": "ITX 螺柱 3 · 6 mm",
+        "subtitle": "ITX 螺柱 3 · 6 mm",
+        "title": "ITX 螺柱 3 · 6 mm",
+        "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "itx-post-4",
+        "part": "itx-post-4",
+        "label": "ITX 螺柱 4 · 6 mm",
+        "name": "ITX 螺柱 4 · 6 mm",
+        "subtitle": "ITX 螺柱 4 · 6 mm",
+        "title": "ITX 螺柱 4 · 6 mm",
+        "description": "固定在中板。承托面按 Mini-ITX 四孔和 1.6 mm 板厚校验。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "fastener"
+      },
+      {
+        "id": "tray-sill",
+        "part": "tray-sill",
+        "label": "中板下止口与显卡压梁",
+        "name": "中板下止口与显卡压梁",
+        "subtitle": "中板下止口与显卡压梁",
+        "title": "中板下止口与显卡压梁",
+        "description": "下沿把主板、显卡和转接座定位到同一块端板。固定耳及锁孔深度据照片估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "console",
+        "part": "console",
+        "label": "窄条面板 · 按键与 Type-C 双开口",
+        "name": "窄条面板 · 按键与 Type-C 双开口",
+        "subtitle": "窄条面板 · 按键与 Type-C 双开口",
+        "title": "窄条面板 · 按键与 Type-C 双开口",
+        "description": "x12 空箱和 x13 实装。上方黑色 Type-C、下方金色短条键。板面竖直，插入方向与柱面正交。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "panel"
+      },
+      {
+        "id": "usb-c",
+        "part": "usb-c",
+        "label": "前置 USB-C 母座",
+        "name": "前置 USB-C 母座",
+        "subtitle": "前置 USB-C 母座",
+        "title": "前置 USB-C 母座",
+        "description": "原厂黑色 Type-C 开口。标准 24 触点双面母座，速率取决于主板内部 Type-E 接口。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "gold-button",
+        "part": "gold-button",
+        "label": "金色短行程开机键",
+        "name": "金色短行程开机键",
+        "subtitle": "金色短行程开机键",
+        "title": "金色短行程开机键",
+        "description": "同版 x02 与 x13。金属键帽嵌入竖向圆槽。键轴和轻触开关的内部形状按功能推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "button"
+      },
+      {
+        "id": "io-pcb",
+        "part": "io-pcb",
+        "label": "前置小板与出线焊座",
+        "name": "前置小板与出线焊座",
+        "subtitle": "前置小板与出线焊座",
+        "title": "前置小板与出线焊座",
+        "description": "首代教程 02:28–02:31 可见柱内走线。以本版 Type-C 和开机键位置布置小板、开关、焊盘和护套，内部层叠推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pcb"
+      },
+      {
+        "id": "io-race",
+        "part": "io-race",
+        "label": "立柱藏线槽 · 可卸压线片",
+        "name": "立柱藏线槽 · 可卸压线片",
+        "subtitle": "立柱藏线槽 · 可卸压线片",
+        "title": "立柱藏线槽 · 可卸压线片",
+        "description": "对应 x09 两根窄压片与首代教程 02:28 的调线动作。空箱的两条自由段临时收向主板仓。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "front-root-typeE",
+        "part": "front-root-typeE",
+        "label": "USB-C · Type-E · 立柱内固定段",
+        "name": "USB-C · Type-E · 立柱内固定段",
+        "subtitle": "USB-C · Type-E · 立柱内固定段",
+        "title": "USB-C · Type-E · 立柱内固定段",
+        "description": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "front-wire-typeE",
+        "part": "front-wire-typeE",
+        "label": "USB-C · Type-E · 空箱收线",
+        "name": "USB-C · Type-E · 空箱收线",
+        "subtitle": "USB-C · Type-E · 空箱收线",
+        "title": "USB-C · Type-E · 空箱收线",
+        "description": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "front-plug-typeE",
+        "part": "front-plug-typeE",
+        "label": "USB-C · Type-E · 主板端",
+        "name": "USB-C · Type-E · 主板端",
+        "subtitle": "USB-C · Type-E · 主板端",
+        "title": "USB-C · Type-E · 主板端",
+        "description": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "front-root-panel",
+        "part": "front-root-panel",
+        "label": "开机触点 · 两针 · 立柱内固定段",
+        "name": "开机触点 · 两针 · 立柱内固定段",
+        "subtitle": "开机触点 · 两针 · 立柱内固定段",
+        "title": "开机触点 · 两针 · 立柱内固定段",
+        "description": "沿立柱内壁上行，过压线片后从靠近主板上缘的侧孔出线。压接和线长未实测。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "front-wire-panel",
+        "part": "front-wire-panel",
+        "label": "开机触点 · 两针 · 空箱收线",
+        "name": "开机触点 · 两针 · 空箱收线",
+        "subtitle": "开机触点 · 两针 · 空箱收线",
+        "title": "开机触点 · 两针 · 空箱收线",
+        "description": "空箱为预收线位置。连接主板后自由段由装机台按端点和可用空间重新布线。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "front-plug-panel",
+        "part": "front-plug-panel",
+        "label": "开机触点 · 两针 · 主板端",
+        "name": "开机触点 · 两针 · 主板端",
+        "subtitle": "开机触点 · 两针 · 主板端",
+        "title": "开机触点 · 两针 · 主板端",
+        "description": "从线槽上方回到主板的标准插头，装板前可取下预摆姿态。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-host",
+        "part": "riser-host",
+        "label": "PCIe 5.0 ×16 · 主板端金手指",
+        "name": "PCIe 5.0 ×16 · 主板端金手指",
+        "subtitle": "PCIe 5.0 ×16 · 主板端金手指",
+        "title": "PCIe 5.0 ×16 · 主板端金手指",
+        "description": "原厂 x09 的 ADT 转接线经主板侧长槽引出。采用双面 x16 标准金手指，插入深度以 ITX 板插槽承托点为基准。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "host-tail",
+        "part": "host-tail",
+        "label": "延长线 · 硬板与端部夹条",
+        "name": "延长线 · 硬板与端部夹条",
+        "subtitle": "延长线 · 硬板与端部夹条",
+        "title": "延长线 · 硬板与端部夹条",
+        "description": "末端补强板与两处限位耳。焊接层、耳片和屏蔽分区根据零件图估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "riser-seat",
+        "part": "riser-seat",
+        "label": "ADT 转接座 · 显卡端 ×16",
+        "name": "ADT 转接座 · 显卡端 ×16",
+        "subtitle": "ADT 转接座 · 显卡端 ×16",
+        "title": "ADT 转接座 · 显卡端 ×16",
+        "description": "沿竖直轴装配，开口朝显卡的主板边。插槽为每面 11 + 71 个触点，短段朝机底。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "riser-pcb",
+        "part": "riser-pcb",
+        "label": "卡端基板与焊尾",
+        "name": "卡端基板与焊尾",
+        "subtitle": "卡端基板与焊尾",
+        "title": "卡端基板与焊尾",
+        "description": "转接座鞋板、焊脚与屏蔽夹。布线和尾端焊盘不作为电气引脚图。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "pcb"
+      },
+      {
+        "id": "riser-support",
+        "part": "riser-support",
+        "label": "转接座下夹角与压钉",
+        "name": "转接座下夹角与压钉",
+        "subtitle": "转接座下夹角与压钉",
+        "title": "转接座下夹角与压钉",
+        "description": "中板上的两个支点与转接座两端对位。沿口留出卡扣和触点区。螺纹与夹角深度推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "flex-a",
+        "part": "flex-a",
+        "label": "PCIe 5.0 · 短段侧屏蔽排线",
+        "name": "PCIe 5.0 · 短段侧屏蔽排线",
+        "subtitle": "PCIe 5.0 · 短段侧屏蔽排线",
+        "title": "PCIe 5.0 · 短段侧屏蔽排线",
+        "description": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "flex-b",
+        "part": "flex-b",
+        "label": "PCIe 5.0 · 长段侧屏蔽排线",
+        "name": "PCIe 5.0 · 长段侧屏蔽排线",
+        "subtitle": "PCIe 5.0 · 长段侧屏蔽排线",
+        "title": "PCIe 5.0 · 长段侧屏蔽排线",
+        "description": "按 x09 双片定长 ADT 延长线重建。沿主板长边折返，绕过板背，经中板长口到达卡端。线径、折弯和分组推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "loki-cradle",
+        "part": "loki-cradle",
+        "label": "Loki 滑入式托架 · 双线槽",
+        "name": "Loki 滑入式托架 · 双线槽",
+        "subtitle": "Loki 滑入式托架 · 双线槽",
+        "title": "Loki 滑入式托架 · 双线槽",
+        "description": "x04、x09 及 02:55–03:00。电源取下风扇护网后依两条长边定位。靠下横梁同时约束 AC 延长线和 12+4 针供电线。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "loki-rail",
+        "part": "loki-rail",
+        "label": "电源上导轨与两端挡肩",
+        "name": "电源上导轨与两端挡肩",
+        "subtitle": "电源上导轨与两端挡肩",
+        "title": "电源上导轨与两端挡肩",
+        "description": "x09 分件图与首代 02:05 结构对照。两处锁点跨接电源风扇面，导轨配合位推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bracket"
+      },
+      {
+        "id": "loki-lid",
+        "part": "loki-lid",
+        "label": "线槽压盖及四个压头",
+        "name": "线槽压盖及四个压头",
+        "subtitle": "线槽压盖及四个压头",
+        "title": "线槽压盖及四个压头",
+        "description": "x04 和 02:56。压盖沿电源架长边滑入，开盖后可见交流圆线和显卡并行线束。线槽高度按接头体积估计。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "iec-wire",
+        "part": "iec-wire",
+        "label": "内部交流延长线",
+        "name": "内部交流延长线",
+        "subtitle": "内部交流延长线",
+        "title": "内部交流延长线",
+        "description": "同版 02:55–02:59 可见两条线共穿电源架。下端来自底置 C14，未入镜的回转路线和线径依据空间推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "iec-elbow",
+        "part": "iec-elbow",
+        "label": "Loki 端 · 低矮 C13 弯头",
+        "name": "Loki 端 · 低矮 C13 弯头",
+        "subtitle": "Loki 端 · 低矮 C13 弯头",
+        "title": "Loki 端 · 低矮 C13 弯头",
+        "description": "x04。插接端横向进入电源，出线口朝中板，连接共享线槽。外部 90° 市电线不预接在空箱上。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "connector"
+      },
+      {
+        "id": "u-turn",
+        "part": "u-turn",
+        "label": "180° 显卡供电转接器 · 12+4",
+        "name": "180° 显卡供电转接器 · 12+4",
+        "subtitle": "180° 显卡供电转接器 · 12+4",
+        "title": "180° 显卡供电转接器 · 12+4",
+        "description": "同版专用件。加深的 5080 供电凹口容纳较厚转接块，外侧与排风面齐平。内触片和 4 个检测针为推定示意。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "u-shield",
+        "part": "u-shield",
+        "label": "齐平转接盖与定位臂",
+        "name": "齐平转接盖与定位臂",
+        "subtitle": "齐平转接盖与定位臂",
+        "title": "齐平转接盖与定位臂",
+        "description": "x04、03:47 和 03:52 可见本版平齐的侧盖。回折方向、与外壁的接缝及嵌入式固定耳依照片配准。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "bracket"
+      },
+      {
+        "id": "u-harness",
+        "part": "u-harness",
+        "label": "Loki 定制显卡束 · 线槽内回折",
+        "name": "Loki 定制显卡束 · 线槽内回折",
+        "subtitle": "Loki 定制显卡束 · 线槽内回折",
+        "title": "Loki 定制显卡束 · 线槽内回折",
+        "description": "02:55–03:00 可见并行线束、转接块与弯插共槽。动力线和检测线的独立走向根据槽宽与弯折空间推定，不能据此接线。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "u-psu",
+        "part": "u-psu",
+        "label": "显卡供电束 · 电源端插头",
+        "name": "显卡供电束 · 电源端插头",
+        "subtitle": "显卡供电束 · 电源端插头",
+        "title": "显卡供电束 · 电源端插头",
+        "description": "Loki 专用模组口端，按 x09 配件图还原插头与扣舌。端子定义和线材电气额定值须依原厂成套件。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "connector"
+      }
+    ],
+    "scope": "XIKII FF04 PA5080，单一深色阳极铝竖装版。显卡与 Mini-ITX 主板背靠背，I/O 朝下。空箱含齐平 180° 供电桥和 ADT PCIe 5.0 延长线。按同款件图与实装片定位，内槽、紧固件、端子和被遮挡的走线按结构推定。仅适用 ProArt RTX 5080 和 ROG Loki 电源，需配套专用线。",
+    "width": 183,
+    "height": 374,
+    "depth": 145,
+    "missing": [],
+    "dies": []
+  },
+  "chassis": {
+    "modelLimits": {
+      "gpu": {
+        "ids": [
+          "asus-proart-rtx-5080"
+        ],
+        "label": "ASUS ProArt GeForce RTX 5080"
+      },
+      "psu": {
+        "ids": [
+          "loki",
+          "rog-loki-850w",
+          "rog-loki-750w"
+        ],
+        "label": "ROG Loki SFX-L"
+      }
+    },
+    "frontIO": [
+      {
+        "at": [
+          48.8,
+          69.8,
+          -9.67
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+        "fixed": [
+          [
+            -52,
+            64.5,
+            -52.9
+          ],
+          [
+            -42,
+            64.5,
+            -52.9
+          ],
+          [
+            -27,
+            64.5,
+            -52.9
+          ],
+          [
+            5,
+            64.5,
+            -52.9
+          ],
+          [
+            24,
+            64.5,
+            -52.9
+          ],
+          [
+            39,
+            64.8,
+            -52.9
+          ],
+          [
+            47.8,
+            67.25,
+            -48.1
+          ],
+          [
+            50,
+            68.43,
+            -39.9
+          ],
+          [
+            49.4,
+            69.8,
+            -28.5
+          ],
+          [
+            48.8,
+            69.8,
+            -17.72
+          ],
+          [
+            48.8,
+            69.8,
+            -9.67
+          ]
+        ],
+        "hide": [
+          "front-wire-typeE",
+          "front-plug-typeE"
+        ],
+        "radius": 2.29,
+        "type": "typeE"
+      },
+      {
+        "at": [
+          47.1,
+          75,
+          -9.32
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+        "fixed": [
+          [
+            -82,
+            58.6,
+            -53.3
+          ],
+          [
+            -71,
+            58.6,
+            -53.3
+          ],
+          [
+            -17,
+            58.6,
+            -53.3
+          ],
+          [
+            6,
+            58.6,
+            -53.3
+          ],
+          [
+            24,
+            58.6,
+            -53.3
+          ],
+          [
+            30.2,
+            58.7,
+            -52.1
+          ],
+          [
+            36.2,
+            60.7,
+            -46.77
+          ],
+          [
+            40.36,
+            69.9,
+            -37.71
+          ],
+          [
+            44.23,
+            75,
+            -30.6
+          ],
+          [
+            47.1,
+            75,
+            -15.82
+          ],
+          [
+            47.1,
+            75,
+            -9.32
+          ]
+        ],
+        "hide": [
+          "front-wire-panel",
+          "front-plug-panel"
+        ],
+        "radius": 1.02,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "mains-rail",
+          "owner": "iec-in",
+          "label": "机底交流输入线道",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -38,
+            60.75,
+            -30.32
+          ],
+          "size": [
+            116,
+            7.8,
+            9.1
+          ]
+        },
+        {
+          "id": "mains-bridge",
+          "owner": "loki-cradle",
+          "label": "托架交流线槽",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            49.9,
+            -5.4,
+            -5.08
+          ],
+          "size": [
+            5.9,
+            109,
+            7.6
+          ]
+        },
+        {
+          "id": "power-bridge",
+          "owner": "loki-cradle",
+          "label": "托架显卡线槽",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            56.32,
+            -5.4,
+            -5.46
+          ],
+          "size": [
+            6.54,
+            109,
+            7.6
+          ]
+        },
+        {
+          "id": "power-elbow",
+          "owner": "u-turn",
+          "label": "显卡侧回转接头",
+          "role": "anchor",
+          "guideOnly": true,
+          "at": [
+            61.45,
+            -78,
+            -22
+          ],
+          "size": [
+            26,
+            14,
+            22
+          ]
+        },
+        {
+          "id": "loki-out",
+          "owner": "loki-side",
+          "label": "Loki 模组侧线槽",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            102,
+            70,
+            38
+          ],
+          "size": [
+            86,
+            20,
+            37
+          ]
+        },
+        {
+          "id": "board-side",
+          "owner": "spine",
+          "label": "主板上缘供电线槽",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -31,
+            85.2,
+            4
+          ],
+          "size": [
+            151,
+            4.2,
+            25.8
+          ]
+        },
+        {
+          "id": "io-bend",
+          "owner": "spine",
+          "label": "I/O 线束入板窗",
+          "role": "window",
+          "at": [
+            49.09,
+            71.1,
+            -16.25
+          ],
+          "size": [
+            8.9,
+            28,
+            17.8
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              49.09,
+              71.1,
+              -16.25
+            ],
+            "size": [
+              8.9,
+              28,
+              3.1
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "io-strip",
+          "owner": "loki-cradle",
+          "label": "主板与电源之间的过线边",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            37,
+            0,
+            41
+          ],
+          "size": [
+            11,
+            120,
+            16
+          ]
+        },
+        {
+          "id": "host-turn",
+          "owner": "host-tail",
+          "label": "PCIe 插槽末端折返",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -37.89,
+            -85.1,
+            4.1
+          ],
+          "size": [
+            84.3,
+            7.29,
+            17.4
+          ]
+        },
+        {
+          "id": "card-return",
+          "owner": "flex-a",
+          "label": "背板夹层双排线",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -37.89,
+            -19.7,
+            -19.9
+          ],
+          "size": [
+            82.24,
+            106,
+            2.32
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "id": "loki-iec",
+          "label": "内部交流延长线",
+          "family": "ac",
+          "via": [
+            "mains-rail",
+            "mains-bridge"
+          ],
+          "steps": [
+            "沿电源面板柱内侧向上走线，穿中板上缘的转角窗。",
+            "通过横梁下槽，弯插靠紧电源，检查滑梁不压线。"
+          ],
+          "evidence": [
+            "pa-iec",
+            "ff-ac"
+          ]
+        },
+        {
+          "id": "loki-pa",
+          "label": "显卡 180° 供电桥",
+          "family": "gpu",
+          "via": [
+            "power-bridge",
+            "power-elbow"
+          ],
+          "steps": [
+            "使用机箱所配转接件和线组。用槽盖分隔交流线与显卡束。",
+            "滑梁对齐后核对 12+4 针接合，再扣装后侧叶片。"
+          ],
+          "evidence": [
+            "pa-gpu",
+            "pa-port",
+            "ff-loki"
+          ]
+        },
+        {
+          "id": "loki-eps",
+          "label": "CPU 供电沿板边折返",
+          "family": "eps",
+          "via": [
+            "loki-out",
+            "board-side"
+          ],
+          "steps": [
+            "先从模组侧把线组理入背板与板侧外缘。",
+            "沿靠前竖边分股铺开，再返回主板 EPS 座。避开下部开孔与下压风扇。"
+          ],
+          "evidence": [
+            "ff-eps",
+            "ff-clip"
+          ]
+        },
+        {
+          "id": "loki-atx",
+          "label": "主板侧短接线",
+          "family": "atx",
+          "via": [
+            "loki-out"
+          ],
+          "steps": [
+            "先接好模组端两组插头。",
+            "向板边收束，折回靠电源侧的主板 24 针座。两组线在出线口分别留出弯曲余量。"
+          ],
+          "evidence": [
+            "ff-clip"
+          ]
+        },
+        {
+          "id": "case-usb",
+          "label": "前置 USB-C",
+          "family": "type-e",
+          "via": [
+            "io-bend",
+            "io-strip"
+          ],
+          "steps": [
+            "把线从按键立柱内引到主板上缘缺口，避开共槽电源线。",
+            "趁电源梁仍可滑动时，沿板边预接 Type-E 插头。"
+          ],
+          "evidence": [
+            "ff-iowire"
+          ]
+        },
+        {
+          "id": "case-pwr",
+          "label": "电源按键",
+          "family": "panel",
+          "via": [
+            "io-bend",
+            "io-strip"
+          ],
+          "steps": [
+            "与 USB-C 分开过窗。沿靠电源的板边走线，再接到主板开关针脚。"
+          ],
+          "evidence": [
+            "ff-iowire"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "pa-iec",
+          "url": "https://www.bilibili.com/video/BV1giC2B4EX2/",
+          "build": "FF04的50系版本更新① FF04 ProArt 5080",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "ac",
+          "visible": "direct",
+          "note": "托架翻面后看得到交流弯头以及穿入下横梁的独立线缆。下端至底座的转弯被遮挡。",
+          "layout": "50 系 · ProArt 5080",
+          "start": 175.95,
+          "end": 178.95
+        },
+        {
+          "id": "ff-ac",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "Xikii Industry FF04 安装教程",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "将弯插接入电源，线贴近电源侧收拢，避开滑轨的夹点。",
+          "layout": "首代 FF04 · 仅参照共用装配动作",
+          "start": 138,
+          "end": 142
+        },
+        {
+          "id": "pa-gpu",
+          "url": "https://www.bilibili.com/video/BV1giC2B4EX2/",
+          "build": "FF04的50系版本更新① FF04 ProArt 5080",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "横梁另一端的显卡转接块引出黑色线组，线组沿托架槽横向穿行。",
+          "layout": "50 系 · ProArt 5080",
+          "start": 176.35,
+          "end": 179.37
+        },
+        {
+          "id": "pa-port",
+          "url": "https://www.bilibili.com/video/BV1giC2B4EX2/",
+          "build": "FF04的50系版本更新① FF04 ProArt 5080",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "两代并排时，50 系专用供电桥位于竖长窗偏下。卡侧接合处藏在外壳里。",
+          "layout": "50 系 · ProArt 5080",
+          "start": 226.3,
+          "end": 228.55
+        },
+        {
+          "id": "ff-loki",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "Xikii Industry FF04 安装教程",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "安装供电支架后将显卡束插回模组端。镜头可辨插口所在列和风扇面。",
+          "layout": "首代 FF04 · 仅参照共用装配动作",
+          "start": 129.5,
+          "end": 133.9
+        },
+        {
+          "id": "ff-eps",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "Xikii Industry FF04 安装教程",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "eps",
+          "visible": "partial",
+          "note": "镜头指示 CPU 供电整理在出风口外，机内转折没有全部露出。",
+          "layout": "首代 FF04 · 仅参照共用装配动作",
+          "start": 171,
+          "end": 175.5
+        },
+        {
+          "id": "ff-clip",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "Xikii Industry FF04 安装教程",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "侧板装回前，示意图标出需将主板侧线束放进狭长侧槽的两处位置。",
+          "layout": "首代 FF04 · 仅参照共用装配动作",
+          "start": 178,
+          "end": 181.85
+        },
+        {
+          "id": "ff-iowire",
+          "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+          "build": "Xikii Industry FF04 安装教程",
+          "author": "Xikii厂长",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "先拔开支架与主板间的遮挡，再接入前置 I/O 线束。两根线的完整行程不可见。",
+          "layout": "首代 FF04 · 仅参照共用装配动作",
+          "start": 164.3,
+          "end": 168.6
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "spine",
+        "label": "中板主梁",
+        "min": [
+          -126.9,
+          -53.62,
+          -17.8
+        ],
+        "max": [
+          35.8,
+          85.7,
+          -14.7
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "电源侧上梁",
+        "min": [
+          35.8,
+          -14.5,
+          -17.8
+        ],
+        "max": [
+          140.2,
+          53.2,
+          -14.7
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "电源侧端部",
+        "min": [
+          66.1,
+          53.2,
+          -17.8
+        ],
+        "max": [
+          140.2,
+          85.65,
+          -14.7
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "中板下半段",
+        "min": [
+          -126.9,
+          -85,
+          -17.8
+        ],
+        "max": [
+          -100.35,
+          -53.62,
+          -14.7
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "中板外肋",
+        "min": [
+          -100.2,
+          -85.4,
+          -17.8
+        ],
+        "max": [
+          41.5,
+          -80.7,
+          -14.7
+        ]
+      },
+      {
+        "owner": "spine",
+        "label": "中板上翼",
+        "min": [
+          6,
+          -80.6,
+          -17.8
+        ],
+        "max": [
+          33.9,
+          -53.65,
+          -14.7
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "下托架底面",
+        "min": [
+          45.32,
+          -69.1,
+          -0.525
+        ],
+        "max": [
+          62.4,
+          54.75,
+          0.485
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "双线槽边肋",
+        "min": [
+          45.214999999999996,
+          -63.3,
+          -9.54
+        ],
+        "max": [
+          46.745,
+          52.5,
+          -0.52
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "双线槽边肋",
+        "min": [
+          60.655,
+          -63.3,
+          -9.54
+        ],
+        "max": [
+          62.185,
+          52.5,
+          -0.52
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "交流与显卡线隔板",
+        "min": [
+          52.79,
+          -58.82,
+          -8.055
+        ],
+        "max": [
+          53.85,
+          48.02,
+          -1.305
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "线槽压条",
+        "min": [
+          44.86,
+          43.945,
+          -1.1
+        ],
+        "max": [
+          61.14,
+          47.654999999999994,
+          -0.56
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "线槽压条",
+        "min": [
+          44.86,
+          -14.255,
+          -1.1
+        ],
+        "max": [
+          61.14,
+          -10.545,
+          -0.56
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "线槽压条",
+        "min": [
+          44.86,
+          -56.605,
+          -1.1
+        ],
+        "max": [
+          61.14,
+          -52.895,
+          -0.56
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "下梁背肩",
+        "min": [
+          50.36,
+          18.21,
+          -14.645
+        ],
+        "max": [
+          60.36,
+          29.61,
+          -10.515
+        ]
+      },
+      {
+        "owner": "loki-rail",
+        "label": "上梁背肩",
+        "min": [
+          154.08,
+          18.21,
+          -14.686
+        ],
+        "max": [
+          170.38,
+          29.61,
+          -7.866
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "下梁背肩",
+        "min": [
+          50.36,
+          -46.970000000000006,
+          -14.645
+        ],
+        "max": [
+          60.36,
+          -35.57,
+          -10.515
+        ]
+      },
+      {
+        "owner": "loki-rail",
+        "label": "上梁背肩",
+        "min": [
+          154.08,
+          -46.970000000000006,
+          -14.686
+        ],
+        "max": [
+          170.38,
+          -35.57,
+          -7.866
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "风扇法兰支柱",
+        "min": [
+          56.040000000000006,
+          33.09,
+          0.34
+        ],
+        "max": [
+          62.86,
+          39.91,
+          3.6
+        ]
+      },
+      {
+        "owner": "loki-cradle",
+        "label": "风扇法兰支柱",
+        "min": [
+          62.040000000000006,
+          -58.91,
+          0.34
+        ],
+        "max": [
+          68.86,
+          -52.09,
+          3.6
+        ]
+      },
+      {
+        "owner": "loki-rail",
+        "label": "风扇法兰支柱",
+        "min": [
+          154.04,
+          33.09,
+          0.34
+        ],
+        "max": [
+          160.85999999999999,
+          39.91,
+          3.6
+        ]
+      },
+      {
+        "owner": "loki-rail",
+        "label": "风扇法兰支柱",
+        "min": [
+          154.04,
+          -52.91,
+          0.34
+        ],
+        "max": [
+          160.85999999999999,
+          -46.09,
+          3.6
+        ]
+      },
+      {
+        "owner": "u-harness",
+        "label": "显卡束槽内段",
+        "min": [
+          54.93,
+          -47.99,
+          -9.14
+        ],
+        "max": [
+          58.49,
+          47.99,
+          -1.78
+        ]
+      },
+      {
+        "owner": "loki-lid",
+        "label": "下托架槽盖",
+        "min": [
+          45.31,
+          -65.57,
+          -10.425
+        ],
+        "max": [
+          61.96,
+          54.25,
+          -9.565
+        ]
+      },
+      {
+        "owner": "loki-rail",
+        "label": "顶托架",
+        "min": [
+          153.68,
+          -69.05,
+          -7.465
+        ],
+        "max": [
+          171.68,
+          56.2,
+          0.345
+        ]
+      },
+      {
+        "owner": "loki-side",
+        "label": "前侧滑盖",
+        "min": [
+          -126,
+          88.7,
+          -70.45
+        ],
+        "max": [
+          171.9,
+          91.42,
+          69.49
+        ]
+      },
+      {
+        "owner": "ac-side",
+        "label": "后侧滑盖",
+        "min": [
+          -126,
+          -91.42,
+          -70.45
+        ],
+        "max": [
+          171.9,
+          -88.79,
+          69.49
+        ]
+      },
+      {
+        "owner": "u-shield",
+        "label": "回转件保护盖",
+        "min": [
+          45.9,
+          -91.18,
+          -38.83
+        ],
+        "max": [
+          76.98,
+          -86.25,
+          -6.9
+        ]
+      },
+      {
+        "owner": "u-turn",
+        "label": "专用转接件主体",
+        "min": [
+          47.1,
+          -86.05,
+          -34.85
+        ],
+        "max": [
+          75.86,
+          -77.9,
+          -8.55
+        ]
+      },
+      {
+        "owner": "u-psu",
+        "label": "模组端 16 针插头",
+        "min": [
+          61.1,
+          56,
+          28.4
+        ],
+        "max": [
+          80.6,
+          66.83,
+          40.19
+        ]
+      },
+      {
+        "owner": "u-harness",
+        "label": "转接束回弯",
+        "min": [
+          56.4,
+          69.7,
+          10.2
+        ],
+        "max": [
+          64,
+          78.9,
+          29.35
+        ]
+      },
+      {
+        "owner": "iec-elbow",
+        "label": "内接电源弯头",
+        "min": [
+          59.2,
+          -85.13,
+          12.23
+        ],
+        "max": [
+          85.6,
+          -69.1,
+          45.54
+        ]
+      },
+      {
+        "owner": "io-deck",
+        "label": "底部承力边",
+        "min": [
+          -133.27,
+          -85.1,
+          -65.7
+        ],
+        "max": [
+          -127.5,
+          85.1,
+          -11.95
+        ]
+      },
+      {
+        "owner": "roof-ring",
+        "label": "上盖内沿",
+        "min": [
+          172.1,
+          -89.11,
+          -68.2
+        ],
+        "max": [
+          180,
+          89.1,
+          68.8
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 1",
+        "min": [
+          -79.00999999999999,
+          -83.771,
+          11.949
+        ],
+        "max": [
+          -38.72,
+          -81.109,
+          12.610999999999999
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 2",
+        "min": [
+          -79.00999999999999,
+          -86.531,
+          11.299000000000001
+        ],
+        "max": [
+          -38.72,
+          -83.109,
+          12.610999999999999
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 3",
+        "min": [
+          -79.00999999999999,
+          -87.901,
+          9.069
+        ],
+        "max": [
+          -38.72,
+          -85.869,
+          11.961
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 4",
+        "min": [
+          -79.00999999999999,
+          -88.20100000000001,
+          6.069
+        ],
+        "max": [
+          -38.72,
+          -87.23899999999999,
+          9.731
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 5",
+        "min": [
+          -79.00999999999999,
+          -88.20100000000001,
+          -7.131
+        ],
+        "max": [
+          -38.72,
+          -87.539,
+          6.731000000000001
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 6",
+        "min": [
+          -79.00999999999999,
+          -88.20100000000001,
+          -9.491
+        ],
+        "max": [
+          -38.72,
+          -87.469,
+          -6.468999999999999
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 7",
+        "min": [
+          -79.00999999999999,
+          -88.131,
+          -11.391
+        ],
+        "max": [
+          -38.72,
+          -85.699,
+          -8.829
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 8",
+        "min": [
+          -79.00999999999999,
+          -86.361,
+          -11.751
+        ],
+        "max": [
+          -38.72,
+          -82.79899999999999,
+          -10.729000000000001
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 9",
+        "min": [
+          -79.00999999999999,
+          -83.461,
+          -11.940999999999999
+        ],
+        "max": [
+          -38.72,
+          -80.439,
+          -11.089
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 10",
+        "min": [
+          -79.00999999999999,
+          -81.101,
+          -12.620999999999999
+        ],
+        "max": [
+          -38.72,
+          -78.359,
+          -11.279
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 11",
+        "min": [
+          -79.00999999999999,
+          -79.021,
+          -14.741
+        ],
+        "max": [
+          -38.72,
+          -76.729,
+          -11.959
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 12",
+        "min": [
+          -79.00999999999999,
+          -77.391,
+          -17.691
+        ],
+        "max": [
+          -38.72,
+          -75.399,
+          -14.079
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 13",
+        "min": [
+          -79.00999999999999,
+          -76.061,
+          -19.480999999999998
+        ],
+        "max": [
+          -38.72,
+          -72.709,
+          -17.029
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 14",
+        "min": [
+          -79.00999999999999,
+          -73.37100000000001,
+          -20.191
+        ],
+        "max": [
+          -38.72,
+          -68.529,
+          -18.819
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 15",
+        "min": [
+          -79.00999999999999,
+          -69.191,
+          -20.201
+        ],
+        "max": [
+          -38.72,
+          -55.669,
+          -19.529
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 16",
+        "min": [
+          -79.00999999999999,
+          -56.331,
+          -20.230999999999998
+        ],
+        "max": [
+          -38.72,
+          -27.669,
+          -19.539
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 17",
+        "min": [
+          -79.00999999999999,
+          -28.331,
+          -20.230999999999998
+        ],
+        "max": [
+          -38.72,
+          3.331,
+          -19.569
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 18",
+        "min": [
+          -79.00999999999999,
+          2.669,
+          -20.230999999999998
+        ],
+        "max": [
+          -38.72,
+          26.331,
+          -19.569
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 19",
+        "min": [
+          -79.00999999999999,
+          25.669,
+          -20.230999999999998
+        ],
+        "max": [
+          -38.72,
+          34.331,
+          -19.549
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 20",
+        "min": [
+          -79.00999999999999,
+          33.669,
+          -20.561
+        ],
+        "max": [
+          -38.72,
+          40.081,
+          -19.549
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 21",
+        "min": [
+          -79.00999999999999,
+          39.419,
+          -22.221
+        ],
+        "max": [
+          -38.72,
+          42.941,
+          -19.899
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 22",
+        "min": [
+          -79.00999999999999,
+          42.278999999999996,
+          -24.521
+        ],
+        "max": [
+          -38.72,
+          43.341,
+          -21.559
+        ]
+      },
+      {
+        "owner": "flex-a",
+        "label": "ADT 双片延长线折弯 23",
+        "min": [
+          -79.00999999999999,
+          42.678999999999995,
+          -27.581
+        ],
+        "max": [
+          -38.72,
+          43.341,
+          -23.859
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 1",
+        "min": [
+          -37.06,
+          -83.771,
+          11.949
+        ],
+        "max": [
+          3.229999999999997,
+          -81.109,
+          12.610999999999999
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 2",
+        "min": [
+          -37.06,
+          -86.531,
+          11.299000000000001
+        ],
+        "max": [
+          3.229999999999997,
+          -83.109,
+          12.610999999999999
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 3",
+        "min": [
+          -37.06,
+          -87.901,
+          9.069
+        ],
+        "max": [
+          3.229999999999997,
+          -85.869,
+          11.961
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 4",
+        "min": [
+          -37.06,
+          -88.20100000000001,
+          6.069
+        ],
+        "max": [
+          3.229999999999997,
+          -87.23899999999999,
+          9.731
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 5",
+        "min": [
+          -37.06,
+          -88.20100000000001,
+          -7.131
+        ],
+        "max": [
+          3.229999999999997,
+          -87.539,
+          6.731000000000001
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 6",
+        "min": [
+          -37.06,
+          -88.20100000000001,
+          -9.491
+        ],
+        "max": [
+          3.229999999999997,
+          -87.469,
+          -6.468999999999999
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 7",
+        "min": [
+          -37.06,
+          -88.131,
+          -11.391
+        ],
+        "max": [
+          3.229999999999997,
+          -85.699,
+          -8.829
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 8",
+        "min": [
+          -37.06,
+          -86.361,
+          -11.751
+        ],
+        "max": [
+          3.229999999999997,
+          -82.79899999999999,
+          -10.729000000000001
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 9",
+        "min": [
+          -37.06,
+          -83.461,
+          -11.940999999999999
+        ],
+        "max": [
+          3.229999999999997,
+          -80.439,
+          -11.089
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 10",
+        "min": [
+          -37.06,
+          -81.101,
+          -12.620999999999999
+        ],
+        "max": [
+          3.229999999999997,
+          -78.359,
+          -11.279
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 11",
+        "min": [
+          -37.06,
+          -79.021,
+          -14.741
+        ],
+        "max": [
+          3.229999999999997,
+          -76.729,
+          -11.959
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 12",
+        "min": [
+          -37.06,
+          -77.391,
+          -17.691
+        ],
+        "max": [
+          3.229999999999997,
+          -75.399,
+          -14.079
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 13",
+        "min": [
+          -37.06,
+          -76.061,
+          -19.480999999999998
+        ],
+        "max": [
+          3.229999999999997,
+          -72.709,
+          -17.029
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 14",
+        "min": [
+          -37.06,
+          -73.37100000000001,
+          -20.191
+        ],
+        "max": [
+          3.229999999999997,
+          -68.529,
+          -18.819
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 15",
+        "min": [
+          -37.06,
+          -69.191,
+          -20.201
+        ],
+        "max": [
+          3.229999999999997,
+          -55.669,
+          -19.529
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 16",
+        "min": [
+          -37.06,
+          -56.331,
+          -20.230999999999998
+        ],
+        "max": [
+          3.229999999999997,
+          -27.669,
+          -19.539
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 17",
+        "min": [
+          -37.06,
+          -28.331,
+          -20.230999999999998
+        ],
+        "max": [
+          3.229999999999997,
+          3.331,
+          -19.569
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 18",
+        "min": [
+          -37.06,
+          2.669,
+          -20.230999999999998
+        ],
+        "max": [
+          3.229999999999997,
+          26.331,
+          -19.569
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 19",
+        "min": [
+          -37.06,
+          25.669,
+          -20.230999999999998
+        ],
+        "max": [
+          3.229999999999997,
+          34.331,
+          -19.549
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 20",
+        "min": [
+          -37.06,
+          33.669,
+          -20.561
+        ],
+        "max": [
+          3.229999999999997,
+          40.081,
+          -19.549
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 21",
+        "min": [
+          -37.06,
+          39.419,
+          -22.221
+        ],
+        "max": [
+          3.229999999999997,
+          42.941,
+          -19.899
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 22",
+        "min": [
+          -37.06,
+          42.278999999999996,
+          -24.521
+        ],
+        "max": [
+          3.229999999999997,
+          43.341,
+          -21.559
+        ]
+      },
+      {
+        "owner": "flex-b",
+        "label": "ADT 双片延长线折弯 23",
+        "min": [
+          -37.06,
+          42.678999999999995,
+          -27.581
+        ],
+        "max": [
+          3.229999999999997,
+          43.341,
+          -23.859
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "准备主板和延长线",
+        "steps": [
+          "按下顶饰盖，退出顶板螺丝，向上滑出侧叶和立柱。",
+          "先插 ADT 主板端，再旋落 Mini-ITX 主板并锁紧四柱。主板接口必须朝下。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1Rp421X7Xn/",
+        "ref": "首代共用动作 00:34–01:16"
+      },
+      {
+        "label": "对准显卡底部与 180° 供电桥",
+        "steps": [
+          "按原厂流程处理专用显卡挡板，底部四个端口对准机箱输出窗。",
+          "按厂商装机演示拆下 Loki 进风网和四枚原装螺钉。风扇面朝中板，安装配套梁及 12+4 针转接块。将交流延长线和显卡短线收入线槽，检查没有夹线后再落座。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1giC2B4EX2/",
+        "ref": "50 系 02:55–03:52、06:27"
+      },
+      {
+        "label": "复核供电与合盖",
+        "steps": [
+          "沿主板边安放 EPS 与 24 针线，避开 CPU 风扇及其四周进气。",
+          "确认电源灯光狭缝与 Loki 风扇相对，滑回两片格栅、侧板、顶框及顶盖。外部线从抬高的底座后方接出。"
+        ],
+        "url": "https://xikii.com/products/xikii-industry-ff04-for-proart-5080",
+        "ref": "原厂面板与零件图"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "FF04 PA5080 · 50 系专用款",
+    "sideInnerZ": {
+      "positive": 69.49,
+      "negative": -72.5
+    },
+    "size": [
+      374,
+      183,
+      145
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 67,
+    "maxGpu": 304,
+    "gpuH": 126,
+    "gpuD": 50,
+    "gpuSupport": [
+      "ASUS ProArt GeForce RTX 5080"
+    ],
+    "psuLengthBasis": "published",
+    "maxPsu": 125,
+    "power": [
+      "SFX-L"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "机内无独立机箱扇位。处理器采用下压式风冷，左侧开槽进风，Loki 电源从独立狭缝取风。",
+    "desc": "Mini-ITX 竖装，背靠背。板卡接口向下，分体滑盖，Loki 上挂，PCIe 5.0 ×16 转接。",
+    "manual": "https://xikii.com/products/xikii-industry-ff04-for-proart-5080",
+    "mounts": {
+      "board": {
+        "at": [
+          -125,
+          82.8,
+          -7.1
+        ],
+        "posts": [
+          {
+            "id": "itx-post-1",
+            "seat": 1
+          },
+          {
+            "id": "itx-post-2",
+            "seat": 2
+          },
+          {
+            "id": "itx-post-3",
+            "seat": 3
+          },
+          {
+            "id": "itx-post-4",
+            "seat": 4
+          }
+        ],
+        "holes": [
+          [
+            -91.98,
+            76.45,
+            -8.7
+          ],
+          [
+            40.1,
+            76.45,
+            -8.7
+          ],
+          [
+            -114.84,
+            -81.03,
+            -8.7
+          ],
+          [
+            40.1,
+            -81.03,
+            -8.7
+          ]
+        ],
+        "io": {
+          "min": [
+            -133.3,
+            -73.47,
+            -11.74
+          ],
+          "max": [
+            -127.22,
+            88.15,
+            37.36
+          ]
+        },
+        "owner": "spine",
+        "trayZ": -14.7,
+        "trayWindows": [
+          {
+            "id": "board-edge",
+            "min": [
+              44.64,
+              57.1
+            ],
+            "max": [
+              53.54,
+              85.1
+            ],
+            "backZ": -31.18
+          },
+          {
+            "id": "bridge-window",
+            "min": [
+              46.2,
+              -85.1
+            ],
+            "max": [
+              72.4,
+              -37.5
+            ],
+            "backZ": -20.1
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -127,
+          35.75,
+          -22.5
+        ],
+        "slots": 3,
+        "owner": "io-deck",
+        "riser": {
+          "owner": "riser-seat",
+          "at": [
+            -37.89,
+            35.75,
+            -27.35
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 5,
+          "lanes": 16,
+          "host": {
+            "owner": "riser-host",
+            "at": [
+              -37.89,
+              -79.46,
+              -2.927
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "pa5080",
+              "label": "原厂 ProArt RTX 5080 · 2.5 槽",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 304,
+              "gpuD": 50,
+              "firstSlot": 0,
+              "show": []
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          108.45,
+          -69,
+          33.05
+        ],
+        "into": [
+          0,
+          1,
+          0
+        ],
+        "owner": "loki-cradle",
+        "removeParts": [
+          {
+            "model": "loki",
+            "ids": [
+              "fan-guard",
+              "fan-screws"
+            ]
+          }
+        ],
+        "across": [
+          1,
+          0,
+          0
+        ],
+        "ac": {
+          "at": [
+            -99.48,
+            54.38,
+            -33.3
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "radius": 2.46,
+          "plug": "iec-elbow",
+          "plugAt": [
+            72.4,
+            -72,
+            32.19
+          ],
+          "plugAxis": [
+            0,
+            1,
+            0
+          ],
+          "exit": [
+            72.4,
+            -79.28,
+            5.31
+          ],
+          "exitAxis": [
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      "fans": []
+    },
+    "groups": {
+      "open": [
+        "cpu-short",
+        "cpu-long",
+        "loki-side",
+        "ac-side",
+        "roof-ring",
+        "roof-hardware",
+        "roof-latch",
+        "roof-skin"
+      ],
+      "frame": [
+        "cpu-short",
+        "cpu-long",
+        "loki-side",
+        "ac-side",
+        "io-spine",
+        "roof-ring",
+        "roof-hardware",
+        "roof-latch",
+        "roof-skin",
+        "desk-pads",
+        "ff04-emblem",
+        "io-collar",
+        "floor-screws",
+        "iec-in",
+        "itx-post-1",
+        "itx-post-2",
+        "itx-post-3",
+        "itx-post-4",
+        "tray-sill",
+        "console",
+        "usb-c",
+        "gold-button",
+        "io-pcb",
+        "io-race",
+        "front-root-typeE",
+        "front-wire-typeE",
+        "front-plug-typeE",
+        "front-root-panel",
+        "front-wire-panel",
+        "front-plug-panel",
+        "riser-host",
+        "host-tail",
+        "riser-seat",
+        "riser-pcb",
+        "riser-support",
+        "flex-a",
+        "flex-b",
+        "loki-cradle",
+        "loki-rail",
+        "loki-lid",
+        "iec-wire",
+        "iec-elbow",
+        "u-turn",
+        "u-shield",
+        "u-harness",
+        "u-psu"
+      ],
+      "sideBracket": [],
+      "rearBracket": [],
+      "top": [
+        "roof-ring",
+        "roof-hardware",
+        "roof-latch",
+        "roof-skin"
+      ],
+      "front": [
+        "loki-side",
+        "io-spine",
+        "console",
+        "usb-c",
+        "gold-button",
+        "io-pcb",
+        "io-race",
+        "front-root-typeE",
+        "front-root-panel"
+      ],
+      "bottom": [
+        "pedestal",
+        "desk-pads",
+        "ff04-emblem",
+        "io-deck",
+        "io-ac-deck",
+        "io-collar",
+        "floor-screws",
+        "iec-in",
+        "tray-sill"
+      ],
+      "power": [
+        "loki-cradle",
+        "loki-rail",
+        "loki-lid",
+        "iec-wire",
+        "iec-elbow",
+        "u-turn",
+        "u-shield",
+        "u-harness",
+        "u-psu"
+      ],
+      "back": [
+        "cpu-short",
+        "cpu-long",
+        "ac-side"
+      ],
+      "looseCable": [
+        "front-wire-typeE",
+        "front-plug-typeE",
+        "front-wire-panel",
+        "front-plug-panel",
+        "iec-wire",
+        "iec-elbow"
+      ]
+    },
+    "notes": [
+      "以实物姿态建模。求解时绕 Z 旋转 −90°，对齐主板水平基准。",
+      "显卡仓只适配 ProArt RTX 5080。40 系不兼容，5070 Ti 未确认。电源限 Loki，额定功率、线序与电气兼容性须另核。",
+      "转接块、镂孔和卡位按同版实拍定位，隐藏固定件、共槽线径、弯曲半径和内部接头深度推定。",
+      "试装按 Loki 接口和支架定位。显卡只用轮廓量规，示例不装实卡。原装直出线和交流线的自动布线未通过，定制线还需核实插头外伸和折弯余量。"
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ]
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "name": "ROG Loki SFX-L 1000W",
+  "info": {
+    "size": [
+      125,
+      63.5,
+      125
+    ],
+    "factor": "SFX-L",
+    "watts": 1000,
+    "eps": 2,
+    "gpu16": 1,
+    "gpu16Type": "12V-2x6",
+    "gpu16Ports": 1,
+    "gpu16Sockets": 1,
+    "shared8": 3,
+    "fanGuard": {
+      "ids": [
+        "fan-guard",
+        "fan-screws"
+      ]
+    },
+    "bodyCenter": [
+      -1.5,
+      0,
+      0
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "impeller",
+          "rotor-ring"
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "center": [
+          -1.5,
+          0,
+          21.68
+        ],
+        "sign": 1
+      }
+    ],
+    "outlets": {
+      "gpu-16": {
+        "role": "12V-2x6",
+        "at": [
+          -64,
+          37.6,
+          -0.55
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 3,
+        "depth": 15.3,
+        "plug": [
+          18.9,
+          9.41
+        ],
+        "grade": "observed",
+        "sense": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "mb-18": {
+        "role": "atx",
+        "at": [
+          -64,
+          6.45,
+          -1.17
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          39.93,
+          10.08
+        ],
+        "grade": "observed"
+      },
+      "mb-10": {
+        "role": "atx",
+        "at": [
+          -64,
+          -25.45,
+          -1.17
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          22.3,
+          10.08
+        ],
+        "grade": "observed"
+      },
+      "sata-1": {
+        "role": "peripheral",
+        "at": [
+          -64,
+          -44.55,
+          -1.17
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          14.52,
+          10.12
+        ],
+        "grade": "observed"
+      },
+      "cpu-1": {
+        "role": "cpu-pcie",
+        "at": [
+          -64,
+          37.6,
+          -18.02
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          18.52,
+          10.06
+        ],
+        "grade": "observed"
+      },
+      "cpu-2": {
+        "role": "cpu-pcie",
+        "at": [
+          -64,
+          16.1,
+          -18.02
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          18.52,
+          10.06
+        ],
+        "grade": "observed"
+      },
+      "cpu-3": {
+        "role": "cpu-pcie",
+        "at": [
+          -64,
+          -2.35,
+          -18.02
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          18.52,
+          10.06
+        ],
+        "grade": "observed"
+      },
+      "sata-2": {
+        "role": "peripheral",
+        "at": [
+          -64,
+          -21,
+          -18.02
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          14.52,
+          10.12
+        ],
+        "grade": "observed"
+      },
+      "sata-3": {
+        "role": "peripheral",
+        "at": [
+          -64,
+          -36,
+          -18.02
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "pitch": 4.2,
+        "depth": 16.8,
+        "plug": [
+          14.52,
+          10.12
+        ],
+        "grade": "observed"
+      }
+    },
+    "gpuLead": {
+      "overallLength": 450,
+      "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/",
+      "part": "gpu-16"
+    },
+    "gpuLeads": [
+      {
+        "overallLength": 450,
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/",
+        "part": "gpu-16"
+      }
+    ],
+    "cpuLead": {
+      "overallLength": 550,
+      "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+    },
+    "atxLead": {
+      "overallLength": 450,
+      "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+    },
+    "pcieLead": {
+      "overallLength": 450,
+      "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/",
+      "singles": 1,
+      "ports": [
+        "cpu-1",
+        "cpu-2",
+        "cpu-3"
+      ]
+    },
+    "sataPlugs": 6,
+    "molex": 4,
+    "sataLead": {
+      "overallLength": 600,
+      "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/",
+      "lengths": [
+        300,
+        200,
+        100
+      ],
+      "count": 2,
+      "pins": 6,
+      "parts": [
+        "sata-1",
+        "sata-2",
+        "sata-3"
+      ]
+    },
+    "cableInventory": [
+      {
+        "role": "atx",
+        "qty": 1,
+        "device": "24",
+        "segments": [
+          450
+        ],
+        "parts": [
+          "mb-18",
+          "mb-10"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "eps",
+        "qty": 2,
+        "device": "4+4",
+        "segments": [
+          550
+        ],
+        "parts": [
+          "cpu-1",
+          "cpu-2",
+          "cpu-3"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "gpu16",
+        "qty": 1,
+        "device": "12+4",
+        "segments": [
+          450
+        ],
+        "parts": [
+          "gpu-16"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "pcie",
+        "qty": 1,
+        "device": "2 × 8",
+        "segments": [
+          450
+        ],
+        "parts": [
+          "gpu-16"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "pcie",
+        "qty": 1,
+        "device": "8",
+        "segments": [
+          450
+        ],
+        "parts": [
+          "cpu-1",
+          "cpu-2",
+          "cpu-3"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "sata",
+        "qty": 2,
+        "device": "3 × SATA",
+        "segments": [
+          300,
+          200,
+          100
+        ],
+        "parts": [
+          "sata-1",
+          "sata-2",
+          "sata-3"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "pata",
+        "qty": 1,
+        "device": "4 × Peripheral",
+        "segments": [
+          300,
+          100,
+          100,
+          100
+        ],
+        "parts": [
+          "sata-1",
+          "sata-2",
+          "sata-3"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      },
+      {
+        "role": "argb",
+        "qty": 1,
+        "device": "Aura",
+        "segments": [
+          800
+        ],
+        "parts": [
+          "aura-sync"
+        ],
+        "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+      }
+    ],
+    "source": "https://rog.asus.com/us/power-supply-units/rog-loki/rog-loki-1000p-sfx-l-gaming-model/spec/"
+  }
+}

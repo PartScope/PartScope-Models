@@ -1,0 +1,1741 @@
+{
+  "name": "FF04 LP Horizontal",
+  "info": {
+    "modelLimits": {
+      "gpu": {
+        "ids": [
+          "asus-rtx-4060-lp"
+        ],
+        "label": "ASUS RTX4060-8G-LP"
+      },
+      "psu": {
+        "ids": [
+          "enhance-enp-8345l",
+          "enhance-enp-7660b-custom"
+        ],
+        "label": "Enhance ENP-8345L / 定制 ENP-7660B"
+      },
+      "maxMemoryHeight": 43
+    },
+    "frontIO": [
+      {
+        "at": [
+          83.74,
+          48.5,
+          7.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1UKqWY2E4y/?t=291",
+        "fixed": [
+          [
+            87.35,
+            48.5,
+            -45.9
+          ],
+          [
+            87.35,
+            48.5,
+            -40
+          ],
+          [
+            87.35,
+            48.5,
+            -30
+          ],
+          [
+            83.74,
+            48.5,
+            -15
+          ],
+          [
+            83.74,
+            48.5,
+            -3
+          ],
+          [
+            83.74,
+            48.5,
+            7.5
+          ]
+        ],
+        "hide": [
+          "lead-typeE",
+          "lead-typeE-tail",
+          "lead-typeE-plug"
+        ],
+        "radius": 2.08,
+        "type": "typeE"
+      },
+      {
+        "at": [
+          87.42,
+          12.5,
+          7.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "source": "https://www.bilibili.com/video/BV1UKqWY2E4y/?t=291",
+        "fixed": [
+          [
+            87.35,
+            12.5,
+            -45.9
+          ],
+          [
+            87.35,
+            12.5,
+            -40
+          ],
+          [
+            87.35,
+            12.5,
+            -30
+          ],
+          [
+            87.42,
+            12.5,
+            -15
+          ],
+          [
+            87.42,
+            12.5,
+            -3
+          ],
+          [
+            87.42,
+            12.5,
+            7.5
+          ]
+        ],
+        "hide": [
+          "lead-panel",
+          "lead-panel-tail",
+          "lead-panel-plug"
+        ],
+        "radius": 1.17,
+        "type": "panel",
+        "pins": 2
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "pass-adt-lift",
+          "owner": "tray",
+          "label": "上部横窗",
+          "role": "window",
+          "at": [
+            -14.45,
+            -82.42,
+            -1.95
+          ],
+          "size": [
+            118,
+            7.92,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -14.45,
+              -82.42,
+              -1.95
+            ],
+            "size": [
+              116.2,
+              5.47,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "pass-riser-feed",
+          "owner": "tray",
+          "label": "转接座横窗",
+          "role": "window",
+          "at": [
+            -14.45,
+            -18.05,
+            -1.95
+          ],
+          "size": [
+            118,
+            10.8,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -14.45,
+              -18.05,
+              -1.95
+            ],
+            "size": [
+              116.2,
+              8.350000000000001,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "pass-front-io",
+          "owner": "tray",
+          "label": "前端小窗",
+          "role": "window",
+          "at": [
+            85,
+            -73,
+            -1.95
+          ],
+          "size": [
+            12.8,
+            24.6,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              85,
+              -73,
+              -1.95
+            ],
+            "size": [
+              11,
+              22.150000000000002,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "pass-main-loom",
+          "owner": "tray",
+          "label": "前端长窗",
+          "role": "window",
+          "at": [
+            85,
+            30.6,
+            -1.95
+          ],
+          "size": [
+            12.8,
+            78.4,
+            14
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              85,
+              30.6,
+              -1.95
+            ],
+            "size": [
+              11,
+              75.95,
+              3.1
+            ]
+          }
+        },
+        {
+          "id": "front-rail",
+          "owner": "tray",
+          "label": "机鼻侧理线余量",
+          "role": "channel",
+          "at": [
+            79,
+            -6.5,
+            19
+          ],
+          "size": [
+            18.5,
+            147,
+            34
+          ]
+        },
+        {
+          "id": "plug-elbow",
+          "owner": "tray",
+          "label": "主板 24 针外侧回弯",
+          "role": "channel",
+          "at": [
+            76,
+            37,
+            32
+          ],
+          "size": [
+            16,
+            55,
+            33
+          ]
+        },
+        {
+          "id": "psu-nose",
+          "owner": "flex-seat",
+          "label": "电源尾端分束区",
+          "role": "slack",
+          "at": [
+            79,
+            41,
+            -21.5
+          ],
+          "size": [
+            26,
+            68,
+            33
+          ]
+        },
+        {
+          "id": "eps-edge",
+          "owner": "tray",
+          "label": "CPU 侧板边理线槽",
+          "role": "channel",
+          "at": [
+            -10,
+            69.6,
+            37.5
+          ],
+          "size": [
+            155,
+            14,
+            17
+          ]
+        },
+        {
+          "id": "eps-near",
+          "owner": "tray",
+          "label": "靠后 I/O 的 EPS 抬升区",
+          "role": "channel",
+          "at": [
+            -76.8,
+            69.6,
+            34
+          ],
+          "size": [
+            27,
+            17,
+            20
+          ]
+        },
+        {
+          "id": "gpu-tail",
+          "owner": "adt-rail",
+          "label": "卡尾插头回弯区",
+          "role": "channel",
+          "at": [
+            96,
+            -53,
+            -26.5
+          ],
+          "size": [
+            12.5,
+            74,
+            20
+          ]
+        },
+        {
+          "id": "cpu-ring",
+          "owner": "tray",
+          "label": "CPU 风扇外框边缘",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -13,
+            51,
+            40
+          ],
+          "size": [
+            95,
+            16,
+            16
+          ]
+        },
+        {
+          "id": "io-edge",
+          "owner": "tray",
+          "label": "开关和 Type-E 板边过渡区",
+          "role": "channel",
+          "at": [
+            79,
+            -59,
+            24
+          ],
+          "size": [
+            20,
+            45,
+            28
+          ]
+        },
+        {
+          "id": "top-wrap",
+          "owner": "adt-link",
+          "label": "主槽上缘 ADT 折返区",
+          "role": "channel",
+          "guideOnly": true,
+          "at": [
+            -14.45,
+            -91,
+            12
+          ],
+          "size": [
+            90,
+            13.5,
+            32
+          ]
+        }
+      ],
+      "passages": [],
+      "patterns": [
+        {
+          "id": "atx-u",
+          "label": "主板长窗外翻",
+          "family": "atx",
+          "via": [
+            "pass-main-loom",
+            "plug-elbow"
+          ],
+          "steps": [
+            "从电源尾端分出 24 针，先穿长窗再固定主板。",
+            "从内存外侧绕回到 24 针插座。压低弧顶并给开关线留出独立通道。"
+          ],
+          "evidence": [
+            "x870-atx",
+            "b650-atx"
+          ]
+        },
+        {
+          "id": "eps-u",
+          "label": "CPU 沿板边回送",
+          "family": "eps",
+          "via": [
+            "pass-main-loom",
+            "eps-edge",
+            "eps-near"
+          ],
+          "steps": [
+            "先在板托背面将 EPS 送入靠 CPU 一端的长窗。",
+            "沿 CPU 侧外缘扎紧，靠后 I/O 后才向 EPS 插座回弯。不得横跨风扇进气。"
+          ],
+          "evidence": [
+            "x870-eps",
+            "b650-eps"
+          ]
+        },
+        {
+          "id": "card-nose",
+          "label": "机鼻端显卡供电",
+          "family": "gpu",
+          "via": [
+            "pass-main-loom",
+            "front-rail",
+            "pass-front-io",
+            "gpu-tail"
+          ],
+          "steps": [
+            "定制支路先过长窗，贴板托机鼻一边走到短窗，穿回显卡侧。",
+            "先接半高卡的 6 针插头再插卡。到后端锁紧前，复核线束与面板余量。"
+          ],
+          "evidence": [
+            "b650-gpu",
+            "b650-loop"
+          ]
+        },
+        {
+          "id": "panel-io",
+          "label": "开关线沿板缘",
+          "family": "panel",
+          "via": [
+            "front-rail",
+            "io-edge"
+          ],
+          "steps": [
+            "蜂窝罩上的细线从机鼻长窗穿到板侧，沿内存外侧收束。",
+            "接至 F_PANEL 的开关两针，线序以主板说明为准。"
+          ],
+          "evidence": [
+            "x870-io",
+            "b650-switch",
+            "maker-controls"
+          ]
+        },
+        {
+          "id": "type-e",
+          "label": "Type-E 靠外缘收束",
+          "family": "type-e",
+          "via": [
+            "front-rail",
+            "io-edge"
+          ],
+          "steps": [
+            "单独预穿 USB-C 线再回装侧罩。",
+            "在内存外侧转弯至 Type-E，插头外壳不得顶压侧板。"
+          ],
+          "evidence": [
+            "b650-usb",
+            "b650-slack"
+          ]
+        },
+        {
+          "id": "pwm-short",
+          "label": "下压风扇短线",
+          "family": "pwm",
+          "via": [
+            "cpu-ring"
+          ],
+          "steps": [
+            "装入主板以前先接 CPU 风扇。",
+            "依插座方向转动风扇使出线口朝向最近板边，沿外框收余线。实际出口按风扇选择。"
+          ],
+          "evidence": [
+            "x870-fan"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "x870-atx",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 9600X · 横版",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "direct",
+          "note": "24 针从主板前缘外侧上翻，贴近内存的一侧竖直入座。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 193,
+          "end": 199
+        },
+        {
+          "id": "b650-atx",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "atx",
+          "visible": "direct",
+          "note": "24 针沿机鼻侧开孔上翻，开孔与主板之间的短直段有束线梳。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 229,
+          "end": 242
+        },
+        {
+          "id": "x870-eps",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 9600X · 横版",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "partial",
+          "note": "CPU 供电支路贴主板边走到靠近后 I/O 的 EPS 插头，机鼻端可以看到成束引线。板托内侧部分被遮住。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 187,
+          "end": 195
+        },
+        {
+          "id": "b650-eps",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "eps",
+          "visible": "direct",
+          "note": "EPS 先穿靠近机鼻的下窗，沿 CPU 一侧的板边向 I/O 方向固定，接近插座才抬起。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 232,
+          "end": 254
+        },
+        {
+          "id": "b650-gpu",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "托板前缘小窗露出 6 针支线。显卡斜置时先接卡尾电源，随后推入卡位。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 255,
+          "end": 261
+        },
+        {
+          "id": "b650-loop",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "gpu",
+          "visible": "direct",
+          "note": "从主板面看，6 针线由靠机鼻长窗绕到短窗，再回显卡侧。三道理线梳属于这台定制装机。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 289,
+          "end": 299
+        },
+        {
+          "id": "x870-io",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 9600X · 横版",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "开关小线随侧盖挪动，沿板托靠机鼻的孔位到达前面板针排。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 197,
+          "end": 203
+        },
+        {
+          "id": "b650-switch",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "细线与 USB 线分别收束，前面板引线末端在主板边缘。针序不可见。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 291,
+          "end": 299
+        },
+        {
+          "id": "maker-controls",
+          "url": "https://www.bilibili.com/video/BV1vr421M7FL/",
+          "build": "横版装机演示 · 厂方",
+          "author": "Xikii厂长",
+          "scope": "exact",
+          "family": "panel",
+          "visible": "partial",
+          "note": "展示开关与 Type-C 连接，沿前缘收线，然后折回蜂窝罩。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 347,
+          "end": 373
+        },
+        {
+          "id": "b650-usb",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "type-e",
+          "visible": "direct",
+          "note": "Type-E 绕过板托边缘到靠内存侧的接口，旁边的短窗用于显卡供电。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 287,
+          "end": 298
+        },
+        {
+          "id": "b650-slack",
+          "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/",
+          "build": "ROG B650E-I · 7600X3D · 定制束线",
+          "author": "嘻哈之嘻嘻哈哈",
+          "scope": "exact",
+          "family": "harness",
+          "visible": "direct",
+          "note": "合上蜂窝罩前把余线收在机鼻空腔，卡尾和显卡叶轮上没有横跨的线。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 302,
+          "end": 327
+        },
+        {
+          "id": "x870-fan",
+          "url": "https://www.bilibili.com/video/BV18Hx2evEAW/",
+          "build": "ROG X870-I · 9600X · 横版",
+          "author": "不高兴的sai",
+          "scope": "exact",
+          "family": "pwm",
+          "visible": "partial",
+          "note": "CPU 风扇短线沿扇框边收束后插上主板。散热器底下的一小段被挡住。",
+          "layout": "FF04LP-H · 横版 · 机尾直出",
+          "start": 97,
+          "end": 104
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          -103.5,
+          -92.5,
+          -3.5
+        ],
+        "max": [
+          -72.8,
+          78.1,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          -72.8,
+          -13.41,
+          -3.5
+        ],
+        "max": [
+          43.9,
+          78.1,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          -72.8,
+          -79.22,
+          -3.5
+        ],
+        "max": [
+          43.9,
+          -22.69,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          -72.8,
+          -92.5,
+          -3.5
+        ],
+        "max": [
+          43.9,
+          -85.62,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          43.9,
+          -92.5,
+          -3.5
+        ],
+        "max": [
+          79.25,
+          78.1,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          79.25,
+          69.04,
+          -3.5
+        ],
+        "max": [
+          90.75,
+          78.1,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          79.25,
+          -61.46,
+          -3.5
+        ],
+        "max": [
+          90.75,
+          -7.84,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          79.25,
+          -92.5,
+          -3.5
+        ],
+        "max": [
+          90.75,
+          -84.54,
+          -0.4
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "主板托",
+        "min": [
+          90.75,
+          -92.5,
+          -3.5
+        ],
+        "max": [
+          99.92,
+          78.1,
+          -0.4
+        ]
+      },
+      {
+        "owner": "canopy",
+        "label": "上护罩",
+        "min": [
+          -100,
+          -100,
+          -59
+        ],
+        "max": [
+          100,
+          -97.8,
+          59
+        ]
+      },
+      {
+        "owner": "cradle",
+        "label": "下护罩",
+        "min": [
+          -100,
+          80.5,
+          -59
+        ],
+        "max": [
+          100,
+          82.7,
+          59
+        ]
+      },
+      {
+        "owner": "magnet-bed",
+        "label": "机鼻内面",
+        "min": [
+          107.14,
+          -100,
+          -59
+        ],
+        "max": [
+          111,
+          99.36,
+          59
+        ]
+      },
+      {
+        "owner": "nose-frame",
+        "label": "机鼻上梁",
+        "min": [
+          99.92,
+          -100,
+          -59
+        ],
+        "max": [
+          107.14,
+          -91.85,
+          59
+        ]
+      },
+      {
+        "owner": "nose-frame",
+        "label": "机鼻下梁",
+        "min": [
+          99.92,
+          77.98,
+          -59
+        ],
+        "max": [
+          107.14,
+          99.36,
+          59
+        ]
+      },
+      {
+        "owner": "rear-bulkhead",
+        "label": "机尾内端板",
+        "min": [
+          -107.62,
+          -100,
+          -59
+        ],
+        "max": [
+          -103.5,
+          99.36,
+          59
+        ]
+      },
+      {
+        "owner": "nose-frame",
+        "label": "机鼻侧梁",
+        "min": [
+          99.92,
+          -92,
+          51
+        ],
+        "max": [
+          107.14,
+          78,
+          59
+        ]
+      },
+      {
+        "owner": "nose-frame",
+        "label": "机鼻侧梁",
+        "min": [
+          99.92,
+          -92,
+          -59
+        ],
+        "max": [
+          107.14,
+          78,
+          -51
+        ]
+      },
+      {
+        "owner": "psu-screen",
+        "label": "防护网",
+        "min": [
+          -72.9,
+          -0.25,
+          -55.3
+        ],
+        "max": [
+          72.9,
+          63.65,
+          -55.04
+        ]
+      },
+      {
+        "owner": "flex-seat",
+        "label": "电源下承轨",
+        "min": [
+          -103.1,
+          70.6,
+          -44.53
+        ],
+        "max": [
+          39.9,
+          73.95,
+          -3.5
+        ]
+      },
+      {
+        "owner": "gpu-spine",
+        "label": "显卡下缘分隔梁",
+        "min": [
+          -99.82,
+          -27.19,
+          -52.13
+        ],
+        "max": [
+          99.82,
+          -17.11,
+          -31.88
+        ]
+      },
+      {
+        "owner": "adt-rail",
+        "label": "延长座支架",
+        "min": [
+          -74.25,
+          -18.8,
+          -28.3
+        ],
+        "max": [
+          45.35,
+          -14.28,
+          -10.95
+        ]
+      },
+      {
+        "owner": "adt-seat",
+        "label": "显卡端长槽",
+        "min": [
+          -58.95,
+          -29.9,
+          -24.01
+        ],
+        "max": [
+          30.05,
+          -18.8,
+          -15.49
+        ]
+      },
+      {
+        "owner": "adt-blade",
+        "label": "主板端引出板",
+        "min": [
+          -60.65,
+          -88.71,
+          18.37
+        ],
+        "max": [
+          31.75,
+          -85.81,
+          26.85
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -87.53,
+          26.58
+        ],
+        "max": [
+          23.41,
+          -86.99,
+          27.82
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -87.91,
+          27.28
+        ],
+        "max": [
+          23.41,
+          -86.99,
+          28.55
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -89.23,
+          28.01
+        ],
+        "max": [
+          23.41,
+          -87.37,
+          28.84
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -90.54,
+          28.08
+        ],
+        "max": [
+          23.41,
+          -88.69,
+          28.84
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -92.27,
+          27.33
+        ],
+        "max": [
+          23.41,
+          -90,
+          28.62
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -94.98,
+          23.4
+        ],
+        "max": [
+          23.41,
+          -91.73,
+          27.87
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -96.3,
+          19.85
+        ],
+        "max": [
+          23.41,
+          -94.44,
+          23.94
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -96.64,
+          16.53
+        ],
+        "max": [
+          23.41,
+          -95.76,
+          20.39
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -96.64,
+          5.33
+        ],
+        "max": [
+          23.41,
+          -96.1,
+          17.07
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -96.64,
+          0.73
+        ],
+        "max": [
+          23.41,
+          -95.96,
+          5.87
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -96.5,
+          -3.17
+        ],
+        "max": [
+          23.41,
+          -94.8,
+          1.27
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -95.34,
+          -6.16
+        ],
+        "max": [
+          23.41,
+          -91.88,
+          -2.63
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -92.42,
+          -7.31
+        ],
+        "max": [
+          23.41,
+          -87.83,
+          -5.62
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -88.37,
+          -7.39
+        ],
+        "max": [
+          23.41,
+          -73.73,
+          -6.77
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -74.27,
+          -7.39
+        ],
+        "max": [
+          23.41,
+          -36.73,
+          -6.85
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -37.27,
+          -7.41
+        ],
+        "max": [
+          23.41,
+          -24.28,
+          -6.85
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -24.82,
+          -8.1
+        ],
+        "max": [
+          23.41,
+          -21.43,
+          -6.87
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -21.97,
+          -9.59
+        ],
+        "max": [
+          23.41,
+          -19.32,
+          -7.56
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -19.86,
+          -10.63
+        ],
+        "max": [
+          23.41,
+          -17.74,
+          -9.05
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -18.28,
+          -11.15
+        ],
+        "max": [
+          23.41,
+          -17.74,
+          -10.09
+        ]
+      },
+      {
+        "owner": "adt-link",
+        "label": "双束软排线",
+        "min": [
+          -52.21,
+          -18.28,
+          -11.56
+        ],
+        "max": [
+          23.41,
+          -17.74,
+          -10.61
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "拆除外罩",
+        "steps": [
+          "取下磁吸前板，卸三颗内锁和机尾外框。",
+          "取下上罩，松开侧面引线，再移出下罩。"
+        ],
+        "url": "https://www.bilibili.com/video/BV18Hx2evEAW/?t=136"
+      },
+      {
+        "label": "电源与主板",
+        "steps": [
+          "先将 Flex 电源锁在后内板，EPS 从板背预穿，经靠近 CPU 一端的长窗引出。",
+          "按四个螺柱锁紧 ITX。主板电源线从内存侧短回弯接入，EPS 沿 CPU 侧边到插座再抬升。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/?t=224"
+      },
+      {
+        "label": "延长线与显卡",
+        "steps": [
+          "接好 ADT。显卡卸下原挡板，先接卡尾 6 针供电，再插入延长座。",
+          "从机尾用三颗螺钉固定。只确认后板一排三个可达显示口。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1vr421M7FL/?t=280"
+      },
+      {
+        "label": "回装面罩",
+        "steps": [
+          "将开关两针和 Type-E 线束沿机鼻收紧。检查散热器叶轮、显卡风扇和插头均不顶盖。",
+          "依次回装上下罩、两端和磁吸面板，复查机尾外接插头是否能完全插入。"
+        ],
+        "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/?t=290"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "FF04LP-H · 横版 · ADT Gen3",
+    "sideInnerZ": {
+      "positive": 56.8,
+      "negative": -56.8
+    },
+    "size": [
+      234,
+      200,
+      118
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 40,
+    "maxGpu": 188,
+    "gpuH": 69,
+    "gpuD": 39,
+    "gpuSupport": [],
+    "psuLengthBasis": "reference",
+    "maxPsu": 165,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [],
+    "fanPos": "无独立机箱风扇位。显卡三孔、主板侧竖栅与电源蜂窝分别供硬件自带风扇进气。",
+    "desc": "横版固定双仓。主板倒置，ADT 定长线转到对侧。仅支持去挡板的指定华硕半高显卡，电源线须预穿，机身无冷排架。",
+    "manual": "https://xikii.com/products/xikii-industry-ff04-lp-horizontal",
+    "mounts": {
+      "board": {
+        "at": [
+          -101.56,
+          75,
+          7.2
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "postTemplate": "post-1",
+        "holes": [
+          [
+            -68.54,
+            68.65,
+            5.6
+          ],
+          [
+            63.54,
+            68.65,
+            5.6
+          ],
+          [
+            -91.4,
+            -88.83,
+            5.6
+          ],
+          [
+            63.54,
+            -88.83,
+            5.6
+          ]
+        ],
+        "io": {
+          "min": [
+            -117,
+            -81,
+            2.92
+          ],
+          "max": [
+            -103.5,
+            80.45,
+            50.9
+          ]
+        },
+        "owner": "tray",
+        "trayZ": -0.4,
+        "trayWindows": [
+          {
+            "id": "adt-lift",
+            "min": [
+              -72.35,
+              -85.07
+            ],
+            "max": [
+              43.45,
+              -79.77
+            ]
+          },
+          {
+            "id": "riser-feed",
+            "min": [
+              -72.35,
+              -22.14
+            ],
+            "max": [
+              43.45,
+              -13.96
+            ]
+          },
+          {
+            "id": "front-io",
+            "min": [
+              79.7,
+              -83.99
+            ],
+            "max": [
+              90.3,
+              -62.01
+            ]
+          },
+          {
+            "id": "main-loom",
+            "min": [
+              79.7,
+              -7.29
+            ],
+            "max": [
+              90.3,
+              68.49
+            ]
+          }
+        ]
+      },
+      "gpu": {
+        "at": [
+          -103.5,
+          -23,
+          -17.25
+        ],
+        "lowProfile": true,
+        "slots": 2,
+        "owner": "rear-bulkhead",
+        "covers": [
+          [],
+          []
+        ],
+        "riser": {
+          "owner": "adt-seat",
+          "at": [
+            -14.45,
+            -23,
+            -19.75
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 3,
+          "lanes": 16,
+          "host": {
+            "owner": "adt-host",
+            "at": [
+              -14.45,
+              -87.26,
+              11.373
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "adt-lp",
+              "label": "ADT · PCIe 3.0 ×16 定长排线",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 188,
+              "gpuD": 39,
+              "firstSlot": 0,
+              "show": [],
+              "url": "https://xikii.com/products/xikii-industry-ff04-lp-horizontal"
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          -103.5,
+          29.85,
+          -28.4
+        ],
+        "into": [
+          1,
+          0,
+          0
+        ],
+        "owner": "flex-seat",
+        "across": [
+          0,
+          1,
+          0
+        ],
+        "fasteners": {
+          "length": 8,
+          "sheet": 4.12,
+          "diameter": 3,
+          "thread": "M3",
+          "points": [
+            [
+              25.75,
+              -17
+            ],
+            [
+              -35.15,
+              -16.05
+            ],
+            [
+              -35.15,
+              15.95
+            ]
+          ]
+        },
+        "inspect": [
+          "flex-seat",
+          "flex-lip",
+          "rear-bulkhead",
+          "psu-fasteners",
+          "tail-returns",
+          "tray"
+        ],
+        "positions": [
+          {
+            "id": "flex",
+            "label": "电源下仓 · 机尾直出",
+            "note": "限已核对的两种项目电源。定制 7660B 的端板、尾线和针序须单独确认。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "viewAxis": [
+              0.4504161389941565,
+              -0.33519340576309326,
+              -0.8275087204776365
+            ],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              150,
+              165
+            ],
+            "url": "https://www.bilibili.com/video/BV1UKqWY2E4y/?t=194"
+          }
+        ]
+      },
+      "fans": [],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "mb-upper",
+        "mb-lower"
+      ],
+      "frame": [
+        "mb-upper",
+        "mb-lower",
+        "gpu-mask",
+        "psu-mask",
+        "psu-honey",
+        "filter-frame",
+        "psu-screen",
+        "insignia",
+        "io-well",
+        "io-switch",
+        "io-c",
+        "io-board",
+        "lead-typeE",
+        "lead-panel",
+        "lead-typeE-tail",
+        "lead-typeE-plug",
+        "lead-panel-tail",
+        "lead-panel-plug",
+        "canopy",
+        "cradle",
+        "rear-feet",
+        "front-feet",
+        "nose-frame",
+        "nose-fasteners",
+        "magnet-bed",
+        "magnet-bars",
+        "front-clamps",
+        "magnetic-cover",
+        "rear-locks",
+        "rear-bridge",
+        "rear-fascia",
+        "tail-lock",
+        "gpu-fasteners",
+        "psu-fasteners"
+      ],
+      "sideBracket": [],
+      "rearBracket": [
+        "rear-bulkhead",
+        "tail-lock",
+        "gpu-fasteners",
+        "rear-bridge",
+        "rear-fascia",
+        "rear-locks",
+        "rear-feet"
+      ],
+      "top": [
+        "canopy"
+      ],
+      "front": [
+        "nose-frame",
+        "nose-fasteners",
+        "magnet-bed",
+        "magnet-bars",
+        "front-clamps",
+        "magnetic-cover",
+        "front-feet"
+      ],
+      "bottom": [
+        "cradle",
+        "rear-feet",
+        "front-feet"
+      ],
+      "power": [
+        "psu-fasteners",
+        "flex-seat",
+        "flex-lip"
+      ],
+      "back": [
+        "gpu-mask",
+        "psu-mask",
+        "psu-honey",
+        "filter-frame",
+        "psu-screen",
+        "insignia",
+        "io-well",
+        "io-switch",
+        "io-c",
+        "io-board",
+        "lead-typeE",
+        "lead-panel",
+        "lead-typeE-tail",
+        "lead-typeE-plug",
+        "lead-panel-tail",
+        "lead-panel-plug"
+      ],
+      "looseCable": [
+        "lead-typeE",
+        "lead-typeE-tail",
+        "lead-typeE-plug",
+        "lead-panel",
+        "lead-panel-tail",
+        "lead-panel-plug"
+      ],
+      "accessories": []
+    },
+    "notes": [
+      "234 × 200 × 118 mm，适用 170 × 170 mm Mini-ITX。下压式风冷限高 40 mm，内存限高 43 mm。",
+      "华硕原卡外形 188 × 69 × 39 mm。专用卡位需要去挡板并复核三颗机尾锁钉，不能据此推定其它半高卡。",
+      "两种电源依据同系列实装和定制线版本。端板、孔距与引线弯曲半径按照片估算，不代表任意 Flex 电源都适用。",
+      "尺寸量规仅验证外形，实际电源、显卡和风冷缺件时不能据此认定整机可用。实际插座、线长和线序另核。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "horizontal",
+      "options": [
+        {
+          "id": "horizontal",
+          "label": "横版 · 主板与半高卡背靠背",
+          "url": "https://xikii.com/products/xikii-industry-ff04-lp-horizontal",
+          "rotation": [
+            180,
+            0,
+            0
+          ],
+          "hide": [],
+          "example": {
+            "caseProfile": "horizontal",
+            "chassis": "xikii-ff04-lp-horizontal",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "drive": "s990-2tb-bare",
+            "psuMount": "flex",
+            "omitCard": true
+          }
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "xikii-ff04-lp-horizontal",
+    "caseProfile": "horizontal",
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "ryzen-5-9600x",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "drive": "s990-2tb-bare",
+    "psuMount": "flex",
+    "omitCard": true
+  }
+}
