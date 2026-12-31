@@ -1,0 +1,142 @@
+{
+  "name": "NO-9215",
+  "info": {
+    "diameter": 92,
+    "frameWidth": 92,
+    "thickness": 15,
+    "stackDepth": 15,
+    "nominal": 15,
+    "padDepth": 0,
+    "padIds": [],
+    "pitch": 82.5,
+    "mountingHoleDiameter": 4.5,
+    "mountSource": "https://static.idcooling.com/file/image/20191031/20191031164857_57817.jpg",
+    "mountGrade": "inferred",
+    "center": [
+      0,
+      -13.35,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "mountPatterns": [
+      {
+        "pitch": [
+          82.5,
+          82.5
+        ],
+        "holes": [
+          [
+            41.25,
+            27.9,
+            0
+          ],
+          [
+            -41.25,
+            27.9,
+            0
+          ],
+          [
+            -41.25,
+            -54.6,
+            0
+          ],
+          [
+            41.25,
+            -54.6,
+            0
+          ]
+        ]
+      }
+    ],
+    "mountNote": "厂称 92 × 92 × 15 mm。照片图测孔距约 82.8 ± 0.5 mm，模型按 92 mm 级通行的 82.5 方阵、孔径约 4.5 mm 配准。图中未见突出硬框的角垫。限厚 15 mm 需另核钉头和安装工具净空。",
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "blade-8",
+          "blade-9",
+          "blade-10",
+          "blade-11",
+          "hub",
+          "shield",
+          "cup",
+          "magnet",
+          "balance",
+          "shaft"
+        ],
+        "center": [
+          0,
+          -13.35,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "sign": 1,
+        "rpm": 2500
+      }
+    ],
+    "fitHidden": [
+      "lead",
+      "pwm",
+      "screws"
+    ],
+    "exit": [
+      31.7,
+      32.65,
+      -6.04
+    ],
+    "exitAxis": [
+      0,
+      1,
+      0
+    ],
+    "exitGrade": "observed",
+    "source": "https://www.idcooling.com/product/detail?id=180",
+    "ratingSource": "https://www.idcooling.com/product/detail?id=180",
+    "ratedAmps": 0.16,
+    "labelAmps": 0.3,
+    "amps": 0.3,
+    "ampBasis": "label",
+    "pins": 4,
+    "volts": 12,
+    "radius": 1.45,
+    "fromStraight": 7,
+    "toStraight": 7,
+    "minBendRadius": 9,
+    "bendGrade": "inferred",
+    "outletCores": {
+      "length": 5.3,
+      "radius": 0.462,
+      "pitch": 1.04,
+      "gather": 0.54,
+      "lift": 0.39
+    },
+    "wireLengthNote": "同版未列原线长度。仅展示端部，装机按实际端点求解。官网表为 0.16 A，图中旧样铭牌 0.30 A，接线按较大铭牌值预留。",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  }
+}

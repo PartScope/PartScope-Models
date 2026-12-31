@@ -1,0 +1,137 @@
+{
+  "name": "TL-B4010W",
+  "info": {
+    "diameter": 40,
+    "frameWidth": 40,
+    "thickness": 10.5,
+    "nominal": 10,
+    "padDepth": 0.5,
+    "pitch": 32,
+    "mountingHoleDiameter": 4.4,
+    "mountSource": "https://www.thermalright.com/wp-content/uploads/2026/03/TL-B4010.jpg",
+    "center": [
+      13.85,
+      0,
+      0
+    ],
+    "inlet": [
+      0,
+      0,
+      1
+    ],
+    "mountPatterns": [
+      {
+        "pitch": [
+          32,
+          32
+        ],
+        "holes": [
+          [
+            29.85,
+            16,
+            0
+          ],
+          [
+            -2.15,
+            16,
+            0
+          ],
+          [
+            -2.15,
+            -16,
+            0
+          ],
+          [
+            29.85,
+            -16,
+            0
+          ]
+        ]
+      }
+    ],
+    "mountNote": "原厂图标注 32 ±0.3 mm，直径 4.4 ±0.1 mm，厚 10.5 ±0.5 mm。规格表给出名义 10 mm。按含垫外廓 10.5 mm、硬框约 10 mm 建模，单面 0.25 mm 高差来自侧视估计。按实际公差预留余量。",
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "hub",
+          "collar",
+          "yoke",
+          "magnet",
+          "balance",
+          "shaft",
+          "bearing-front-inner",
+          "bearing-back-inner"
+        ],
+        "center": [
+          13.85,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 5500,
+        "sign": 1
+      }
+    ],
+    "padIds": [
+      "pad-b1",
+      "pad-f1",
+      "pad-b2",
+      "pad-f2",
+      "pad-b3",
+      "pad-f3",
+      "pad-b4",
+      "pad-f4"
+    ],
+    "fitHidden": [
+      "lead",
+      "pwm"
+    ],
+    "exit": [
+      -6.15,
+      -10.94,
+      -3.75
+    ],
+    "exitAxis": [
+      -1,
+      0,
+      0
+    ],
+    "exitGrade": "inferred",
+    "wireLengthNote": "背视右下白色线槽可见。框边具体弯折和护套直径为近似，原线长度未知，展示线不用于核算。",
+    "source": "https://www.thermalright.com/product/tl-b4010w/",
+    "ratingSource": "https://www.thermalright.com/product/tl-b4010w/",
+    "amps": 0.11,
+    "ampBasis": "rated",
+    "pins": 4,
+    "volts": 12,
+    "radius": 1.68,
+    "fromStraight": 3,
+    "toStraight": 6,
+    "minBendRadius": 8,
+    "bendGrade": "inferred",
+    "plug": {
+      "pitch": 2.54,
+      "size": [
+        10.8,
+        5.822,
+        12.7
+      ],
+      "opening": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  }
+}

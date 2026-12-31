@@ -1,0 +1,6058 @@
+{
+  "scene": {
+    "assembly": true,
+    "parts": [
+      {
+        "id": "aao"
+      },
+      {
+        "id": "pad-front-1"
+      },
+      {
+        "id": "pad-back-1"
+      },
+      {
+        "id": "pad-front-2"
+      },
+      {
+        "id": "pad-back-2"
+      },
+      {
+        "id": "pad-front-3"
+      },
+      {
+        "id": "pad-back-3"
+      },
+      {
+        "id": "pad-front-4"
+      },
+      {
+        "id": "pad-back-4"
+      },
+      {
+        "id": "inner"
+      },
+      {
+        "id": "inlet"
+      },
+      {
+        "id": "arrows"
+      },
+      {
+        "id": "carrier"
+      },
+      {
+        "id": "brace"
+      },
+      {
+        "id": "wire-guide"
+      },
+      {
+        "id": "cores"
+      },
+      {
+        "id": "blade-1"
+      },
+      {
+        "id": "blade-2"
+      },
+      {
+        "id": "blade-3"
+      },
+      {
+        "id": "blade-4"
+      },
+      {
+        "id": "blade-5"
+      },
+      {
+        "id": "blade-6"
+      },
+      {
+        "id": "blade-7"
+      },
+      {
+        "id": "hub"
+      },
+      {
+        "id": "flux-cup"
+      },
+      {
+        "id": "magnet"
+      },
+      {
+        "id": "balance"
+      },
+      {
+        "id": "spindle"
+      },
+      {
+        "id": "laminations"
+      },
+      {
+        "id": "winding"
+      },
+      {
+        "id": "bearing"
+      },
+      {
+        "id": "retainer"
+      },
+      {
+        "id": "thrust"
+      },
+      {
+        "id": "drive"
+      },
+      {
+        "id": "driver"
+      },
+      {
+        "id": "hall"
+      },
+      {
+        "id": "passives"
+      },
+      {
+        "id": "lead"
+      },
+      {
+        "id": "pwm"
+      },
+      {
+        "id": "label"
+      },
+      {
+        "id": "na-av3"
+      },
+      {
+        "id": "fan-screws"
+      },
+      {
+        "id": "na-rc8"
+      },
+      {
+        "id": "na-yc1"
+      },
+      {
+        "id": "na-ec1"
+      },
+      {
+        "id": "omnijoin"
+      },
+      {
+        "id": "shaft-clip"
+      }
+    ],
+    "shots": {
+      "aao": {
+        "main": {
+          "view": "detail",
+          "target": "aao",
+          "frame": [
+            "aao"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.64,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.11
+        }
+      },
+      "pad-front-1": {
+        "main": {
+          "view": "detail",
+          "target": "pad-front-1",
+          "frame": [
+            "pad-front-1"
+          ],
+          "hidden": [
+            "aao",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            0.94
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "pad-back-1": {
+        "main": {
+          "view": "detail",
+          "target": "pad-back-1",
+          "frame": [
+            "pad-back-1"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            -0.94
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "pad-front-2": {
+        "main": {
+          "view": "detail",
+          "target": "pad-front-2",
+          "frame": [
+            "pad-front-2"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            0.94
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "pad-back-2": {
+        "main": {
+          "view": "detail",
+          "target": "pad-back-2",
+          "frame": [
+            "pad-back-2"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            -0.94
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "pad-front-3": {
+        "main": {
+          "view": "detail",
+          "target": "pad-front-3",
+          "frame": [
+            "pad-front-3"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            0.94
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "pad-back-3": {
+        "main": {
+          "view": "detail",
+          "target": "pad-back-3",
+          "frame": [
+            "pad-back-3"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            -0.94
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "pad-front-4": {
+        "main": {
+          "view": "detail",
+          "target": "pad-front-4",
+          "frame": [
+            "pad-front-4"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            0.94
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "pad-back-4": {
+        "main": {
+          "view": "detail",
+          "target": "pad-back-4",
+          "frame": [
+            "pad-back-4"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.31,
+            -0.57,
+            -0.94
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "inner": {
+        "main": {
+          "view": "detail",
+          "target": "inner",
+          "frame": [
+            "inner"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.46,
+            -0.79,
+            0.62
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.13
+        }
+      },
+      "inlet": {
+        "main": {
+          "view": "detail",
+          "target": "inlet",
+          "frame": [
+            "inlet"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            -0.4,
+            -0.62,
+            0.64
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.16
+        }
+      },
+      "arrows": {
+        "main": {
+          "view": "detail",
+          "target": "arrows",
+          "frame": [
+            "arrows"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            -1,
+            0.06,
+            0.02
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.45,
+          "up": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "carrier": {
+        "main": {
+          "view": "detail",
+          "target": "carrier",
+          "frame": [
+            "carrier"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.32,
+            -0.36,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.37
+        }
+      },
+      "brace": {
+        "main": {
+          "view": "detail",
+          "target": "brace",
+          "frame": [
+            "brace"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.27,
+            -0.3,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.19
+        }
+      },
+      "wire-guide": {
+        "main": {
+          "view": "detail",
+          "target": "wire-guide",
+          "frame": [
+            "wire-guide"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            -0.24,
+            -0.27,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.37
+        }
+      },
+      "cores": {
+        "main": {
+          "view": "detail",
+          "target": "cores",
+          "frame": [
+            "cores"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            -0.16,
+            0.16,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.34
+        }
+      },
+      "blade-1": {
+        "main": {
+          "view": "detail",
+          "target": "blade-1",
+          "frame": [
+            "blade-1"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-2": {
+        "main": {
+          "view": "detail",
+          "target": "blade-2",
+          "frame": [
+            "blade-2"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-3": {
+        "main": {
+          "view": "detail",
+          "target": "blade-3",
+          "frame": [
+            "blade-3"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-4": {
+        "main": {
+          "view": "detail",
+          "target": "blade-4",
+          "frame": [
+            "blade-4"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-5": {
+        "main": {
+          "view": "detail",
+          "target": "blade-5",
+          "frame": [
+            "blade-5"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-6": {
+        "main": {
+          "view": "detail",
+          "target": "blade-6",
+          "frame": [
+            "blade-6"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "blade-7": {
+        "main": {
+          "view": "detail",
+          "target": "blade-7",
+          "frame": [
+            "blade-7"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.21,
+            -0.4,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.19
+        }
+      },
+      "hub": {
+        "main": {
+          "view": "detail",
+          "target": "hub",
+          "frame": [
+            "hub"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.17,
+            -0.33,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "flux-cup": {
+        "main": {
+          "view": "detail",
+          "target": "flux-cup",
+          "frame": [
+            "flux-cup"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            -0.84
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "magnet": {
+        "main": {
+          "view": "detail",
+          "target": "magnet",
+          "frame": [
+            "magnet"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            0.88
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "balance": {
+        "main": {
+          "view": "detail",
+          "target": "balance",
+          "frame": [
+            "magnet"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.13,
+            -0.31,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.26
+        }
+      },
+      "spindle": {
+        "main": {
+          "view": "detail",
+          "target": "spindle",
+          "frame": [
+            "spindle"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            0.88
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "laminations": {
+        "main": {
+          "view": "detail",
+          "target": "laminations",
+          "frame": [
+            "laminations"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.49,
+            -0.66,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.29
+        }
+      },
+      "winding": {
+        "main": {
+          "view": "detail",
+          "target": "winding",
+          "frame": [
+            "winding"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.49,
+            -0.66,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.29
+        }
+      },
+      "bearing": {
+        "main": {
+          "view": "detail",
+          "target": "bearing",
+          "frame": [
+            "bearing"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            0.88
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "retainer": {
+        "main": {
+          "view": "detail",
+          "target": "retainer",
+          "frame": [
+            "retainer"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            0.88
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.25
+        }
+      },
+      "thrust": {
+        "main": {
+          "view": "detail",
+          "target": "thrust",
+          "frame": [
+            "thrust"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.44,
+            -0.66,
+            -0.84
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.25
+        }
+      },
+      "drive": {
+        "main": {
+          "view": "detail",
+          "target": "drive",
+          "frame": [
+            "drive"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.11,
+            -0.3,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.26
+        }
+      },
+      "driver": {
+        "main": {
+          "view": "detail",
+          "target": "driver",
+          "frame": [
+            "driver"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.11,
+            -0.3,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.78
+        }
+      },
+      "hall": {
+        "main": {
+          "view": "detail",
+          "target": "hall",
+          "frame": [
+            "hall"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.11,
+            -0.3,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.26
+        }
+      },
+      "passives": {
+        "main": {
+          "view": "detail",
+          "target": "passives",
+          "frame": [
+            "passives"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.11,
+            -0.3,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.26
+        }
+      },
+      "lead": {
+        "main": {
+          "view": "detail",
+          "target": "lead",
+          "frame": [
+            "lead"
+          ],
+          "hidden": [
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            -0.22,
+            -0.31,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.09
+        }
+      },
+      "pwm": {
+        "main": {
+          "view": "detail",
+          "target": "pwm",
+          "frame": [
+            "pwm"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            1,
+            0.42,
+            0.56
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.34,
+          "up": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "label": {
+        "main": {
+          "view": "detail",
+          "target": "label",
+          "frame": [
+            "label"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.015,
+            -0.035,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.21
+        }
+      },
+      "na-av3": {
+        "main": {
+          "view": "detail",
+          "target": "na-av3",
+          "frame": [
+            "na-av3"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "fan-screws": {
+        "main": {
+          "view": "detail",
+          "target": "fan-screws",
+          "frame": [
+            "fan-screws"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "na-rc8": {
+        "main": {
+          "view": "detail",
+          "target": "na-rc8",
+          "frame": [
+            "na-rc8"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "na-yc1": {
+        "main": {
+          "view": "detail",
+          "target": "na-yc1",
+          "frame": [
+            "na-yc1"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-ec1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "na-ec1": {
+        "main": {
+          "view": "detail",
+          "target": "na-ec1",
+          "frame": [
+            "na-ec1"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "omnijoin",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "omnijoin": {
+        "main": {
+          "view": "detail",
+          "target": "omnijoin",
+          "frame": [
+            "omnijoin"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "shaft-clip"
+          ],
+          "direction": [
+            0.08,
+            -0.25,
+            1
+          ],
+          "lit": [],
+          "yaw": 0,
+          "fit": 1.23
+        }
+      },
+      "shaft-clip": {
+        "main": {
+          "view": "detail",
+          "target": "shaft-clip",
+          "frame": [
+            "shaft-clip"
+          ],
+          "hidden": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin"
+          ],
+          "direction": [
+            0.23,
+            -0.41,
+            -1
+          ],
+          "lit": [],
+          "yaw": 170,
+          "fit": 1.31
+        }
+      }
+    },
+    "pick": {
+      "aao": "aao",
+      "pad-front-1": "pad-front-1",
+      "pad-back-1": "pad-back-1",
+      "pad-front-2": "pad-front-2",
+      "pad-back-2": "pad-back-2",
+      "pad-front-3": "pad-front-3",
+      "pad-back-3": "pad-back-3",
+      "pad-front-4": "pad-front-4",
+      "pad-back-4": "pad-back-4",
+      "inner": "inner",
+      "inlet": "inlet",
+      "arrows": "arrows",
+      "carrier": "carrier",
+      "brace": "brace",
+      "wire-guide": "wire-guide",
+      "cores": "cores",
+      "blade-1": "blade-1",
+      "blade-2": "blade-2",
+      "blade-3": "blade-3",
+      "blade-4": "blade-4",
+      "blade-5": "blade-5",
+      "blade-6": "blade-6",
+      "blade-7": "blade-7",
+      "hub": "hub",
+      "flux-cup": "flux-cup",
+      "magnet": "magnet",
+      "balance": "balance",
+      "spindle": "spindle",
+      "laminations": "laminations",
+      "winding": "winding",
+      "bearing": "bearing",
+      "retainer": "retainer",
+      "thrust": "thrust",
+      "drive": "drive",
+      "driver": "driver",
+      "hall": "hall",
+      "passives": "passives",
+      "lead": "lead",
+      "pwm": "pwm",
+      "label": "label",
+      "na-av3": "na-av3",
+      "fan-screws": "fan-screws",
+      "na-rc8": "na-rc8",
+      "na-yc1": "na-yc1",
+      "na-ec1": "na-ec1",
+      "omnijoin": "omnijoin",
+      "shaft-clip": "shaft-clip"
+    },
+    "markers": [
+      {
+        "part": "aao",
+        "owner": "aao",
+        "origin": [
+          94.7,
+          95.45,
+          -0.36513
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "brace",
+        "owner": "brace",
+        "origin": [
+          94.7,
+          95.45,
+          -4.67013
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "wire-guide",
+        "owner": "wire-guide",
+        "origin": [
+          89.3,
+          109.55,
+          -5.51513
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "blade-2",
+        "owner": "blade-2",
+        "origin": [
+          94.69871,
+          80.31789,
+          2.52842
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "hub",
+        "owner": "hub",
+        "origin": [
+          91.1,
+          92.05,
+          4.58487
+        ],
+        "rear": false,
+        "covered": false,
+        "cover": true
+      },
+      {
+        "part": "label",
+        "owner": "label",
+        "origin": [
+          94.7,
+          95.45,
+          -5.76413
+        ],
+        "rear": true,
+        "covered": false,
+        "cover": true
+      }
+    ],
+    "targets": {
+      "m2all": "@none"
+    },
+    "views": {
+      "normal": {
+        "view": "angle",
+        "direction": [
+          -0.58,
+          0.09,
+          1
+        ],
+        "frame": [
+          "aao",
+          "hub"
+        ],
+        "fit": 1.27
+      },
+      "back": {
+        "view": "back",
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "yaw": 170,
+        "frame": [
+          "aao"
+        ],
+        "fit": 1.24
+      },
+      "inside": {
+        "view": "inside",
+        "hidden": [
+          "aao",
+          "pad-front-1",
+          "pad-back-1",
+          "pad-front-2",
+          "pad-back-2",
+          "pad-front-3",
+          "pad-back-3",
+          "pad-front-4",
+          "pad-back-4",
+          "inner",
+          "inlet",
+          "arrows",
+          "carrier",
+          "brace",
+          "wire-guide",
+          "cores",
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle",
+          "lead",
+          "pwm",
+          "label"
+        ],
+        "direction": [
+          0.53,
+          -0.61,
+          1
+        ],
+        "frame": [
+          "drive",
+          "laminations",
+          "winding"
+        ],
+        "fit": 1.37
+      },
+      "explode": {
+        "view": "explode",
+        "direction": [
+          0.46,
+          -1,
+          0.53
+        ],
+        "amount": 1,
+        "fit": 1.045
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "aao",
+      "part": "aao",
+      "label": "AAO 方框与贯穿孔",
+      "name": "AAO 方框与贯穿孔",
+      "subtitle": "AAO 方框与贯穿孔",
+      "title": "AAO 方框与贯穿孔",
+      "description": "米色 PBT GF30。四个安装孔按 32 ±0.30 mm 方阵排布，通孔直径 4.30 ±0.10 mm。4010 是系列规格，去垫外廓 11 mm，含垫 12 mm。侧边凹入部分、接缝和倒角按斜视重建。",
+      "grade": "verified",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "pad-front-1",
+      "part": "pad-front-1",
+      "label": "进风硅胶角垫 1",
+      "name": "进风硅胶角垫 1",
+      "subtitle": "进风硅胶角垫 1",
+      "title": "进风硅胶角垫 1",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-back-1",
+      "part": "pad-back-1",
+      "label": "出风硅胶角垫 1",
+      "name": "出风硅胶角垫 1",
+      "subtitle": "出风硅胶角垫 1",
+      "title": "出风硅胶角垫 1",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-front-2",
+      "part": "pad-front-2",
+      "label": "进风硅胶角垫 2",
+      "name": "进风硅胶角垫 2",
+      "subtitle": "进风硅胶角垫 2",
+      "title": "进风硅胶角垫 2",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-back-2",
+      "part": "pad-back-2",
+      "label": "出风硅胶角垫 2",
+      "name": "出风硅胶角垫 2",
+      "subtitle": "出风硅胶角垫 2",
+      "title": "出风硅胶角垫 2",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-front-3",
+      "part": "pad-front-3",
+      "label": "进风硅胶角垫 3",
+      "name": "进风硅胶角垫 3",
+      "subtitle": "进风硅胶角垫 3",
+      "title": "进风硅胶角垫 3",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-back-3",
+      "part": "pad-back-3",
+      "label": "出风硅胶角垫 3",
+      "name": "出风硅胶角垫 3",
+      "subtitle": "出风硅胶角垫 3",
+      "title": "出风硅胶角垫 3",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-front-4",
+      "part": "pad-front-4",
+      "label": "进风硅胶角垫 4",
+      "name": "进风硅胶角垫 4",
+      "subtitle": "进风硅胶角垫 4",
+      "title": "进风硅胶角垫 4",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rubber"
+    },
+    {
+      "id": "pad-back-4",
+      "part": "pad-back-4",
+      "label": "出风硅胶角垫 4",
+      "name": "出风硅胶角垫 4",
+      "subtitle": "出风硅胶角垫 4",
+      "title": "出风硅胶角垫 4",
+      "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "rubber"
+    },
+    {
+      "id": "inner",
+      "part": "inner",
+      "label": "风道与内壁微结构",
+      "name": "风道与内壁微结构",
+      "subtitle": "风道与内壁微结构",
+      "title": "风道与内壁微结构",
+      "description": "风道采用真实内壁及两排浅环形微结构。微结构的形状、节距、深度和圆角由局部图拟合，不用于流体仿真。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "inlet",
+      "part": "inlet",
+      "label": "阶梯式进气口",
+      "name": "阶梯式进气口",
+      "subtitle": "阶梯式进气口",
+      "title": "阶梯式进气口",
+      "description": "环形阶梯将外侧圆角与风道喉部连接，进气端面对叶轮。模型内径接近 38 mm，端隙按正视图拟合。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "arrows",
+      "part": "arrows",
+      "label": "气流和旋转箭头",
+      "name": "气流和旋转箭头",
+      "subtitle": "气流和旋转箭头",
+      "title": "气流和旋转箭头",
+      "description": "按原厂规格书第 2 页侧视。气流由进气端流向四臂背面；面向叶轮正面时转子逆时针旋转。两箭头位置依据图示，冲印深度为估计。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "frame"
+    },
+    {
+      "id": "carrier",
+      "part": "carrier",
+      "label": "背面电机座",
+      "name": "背面电机座",
+      "subtitle": "背面电机座",
+      "title": "背面电机座",
+      "description": "排风端的圆形托盘承托驱动和轴承，后方贴有覆膜铭牌。内部定位台、过线缺口及轴套支撑为推定。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "brace",
+      "part": "brace",
+      "label": "四根弧形支臂",
+      "name": "四根弧形支臂",
+      "subtitle": "四根弧形支臂",
+      "title": "四根弧形支臂",
+      "description": "出风侧四条弯臂按等角接入电机座，起点沿轮毂切向过渡，末端连接后法兰。背视图以铭牌朝上为准。截面弧度按斜视估计。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "wire-guide",
+      "part": "wire-guide",
+      "label": "线槽、压片与出线口",
+      "name": "线槽、压片与出线口",
+      "subtitle": "线槽、压片与出线口",
+      "title": "线槽、压片与出线口",
+      "description": "原厂机械图从排风面右下角引出，换到进风面后位于左下侧。弯形线槽从电机底部沿支臂向框外延伸，卡舌防止线束进入叶轮。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "frame"
+    },
+    {
+      "id": "cores",
+      "part": "cores",
+      "label": "固定段四芯线",
+      "name": "固定段四芯线",
+      "subtitle": "固定段四芯线",
+      "title": "固定段四芯线",
+      "description": "由黑色地线、黄色 12 V、绿色测速和蓝色 PWM 线组成。工位保留从盘底到框边的固定段，背面图中的走向依据第 2 页机械图补全。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "blade-1",
+      "part": "blade-1",
+      "label": "扭转翼面 1",
+      "name": "扭转翼面 1",
+      "subtitle": "扭转翼面 1",
+      "title": "扭转翼面 1",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-2",
+      "part": "blade-2",
+      "label": "扭转翼面 2",
+      "name": "扭转翼面 2",
+      "subtitle": "扭转翼面 2",
+      "title": "扭转翼面 2",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-3",
+      "part": "blade-3",
+      "label": "扭转翼面 3",
+      "name": "扭转翼面 3",
+      "subtitle": "扭转翼面 3",
+      "title": "扭转翼面 3",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-4",
+      "part": "blade-4",
+      "label": "扭转翼面 4",
+      "name": "扭转翼面 4",
+      "subtitle": "扭转翼面 4",
+      "title": "扭转翼面 4",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-5",
+      "part": "blade-5",
+      "label": "扭转翼面 5",
+      "name": "扭转翼面 5",
+      "subtitle": "扭转翼面 5",
+      "title": "扭转翼面 5",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-6",
+      "part": "blade-6",
+      "label": "扭转翼面 6",
+      "name": "扭转翼面 6",
+      "subtitle": "扭转翼面 6",
+      "title": "扭转翼面 6",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "blade-7",
+      "part": "blade-7",
+      "label": "扭转翼面 7",
+      "name": "扭转翼面 7",
+      "subtitle": "扭转翼面 7",
+      "title": "扭转翼面 7",
+      "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "hub",
+      "part": "hub",
+      "label": "小直径转子轮毂",
+      "name": "小直径转子轮毂",
+      "subtitle": "小直径转子轮毂",
+      "title": "小直径转子轮毂",
+      "description": "进风端为棕色素面，中心圆形成型点，右上有一处椭圆浅印。外径按照片拟合约 18 mm，内部压装面与钢杯形状为推定。",
+      "grade": "observed",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "flux-cup",
+      "part": "flux-cup",
+      "label": "转子钢杯",
+      "name": "转子钢杯",
+      "subtitle": "转子钢杯",
+      "title": "转子钢杯",
+      "description": "按外转子无刷电机的回磁路径补建冲压钢杯与压轴凸缘。钢杯随轮毂转动，包在磁环外。此版没有公开的杯壁厚度。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "magnet",
+      "part": "magnet",
+      "label": "四极永磁环",
+      "name": "四极永磁环",
+      "subtitle": "四极永磁环",
+      "title": "四极永磁环",
+      "description": "官方给出单相四极四槽。这里用内表面交替磁化的整圈磁环展示四极外转子的工作关系，实际磁材、极弧和装配间隙未知。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "balance",
+      "part": "balance",
+      "label": "轮内配平示意",
+      "name": "轮内配平示意",
+      "subtitle": "轮内配平示意",
+      "title": "轮内配平示意",
+      "description": "模型给出一处位于转子内沿的弧形配平胶示意，用来说明局部加重如何改变转子的质量分布。实机是否在这里配平、胶量和颜色均未证实。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "spindle",
+      "part": "spindle",
+      "label": "旋转主轴",
+      "name": "旋转主轴",
+      "subtitle": "旋转主轴",
+      "title": "旋转主轴",
+      "description": "轴端与轮毂同转，在静止黄铜壳内由油膜支撑。轴径、退刀槽与顶部压配关系依据轴承原理示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "rotor"
+    },
+    {
+      "id": "laminations",
+      "part": "laminations",
+      "label": "四槽叠片定子",
+      "name": "四槽叠片定子",
+      "subtitle": "四槽叠片定子",
+      "title": "四槽叠片定子",
+      "description": "单相四槽来自规格表。四枚极靴由中心轭连成一体，硅钢片沿轴向绝缘叠放以限制涡流。叠片数、齿形和尺寸据罩内空间推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "motor"
+    },
+    {
+      "id": "winding",
+      "part": "winding",
+      "label": "四组漆包铜线",
+      "name": "四组漆包铜线",
+      "subtitle": "四组漆包铜线",
+      "title": "四组漆包铜线",
+      "description": "绕组分布与四个定子齿对应。电流换向产生变化磁场，带动外侧永磁转子。以连续圆线表现绕制方向，线径、匝数和端接仅示意。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "coil"
+    },
+    {
+      "id": "bearing",
+      "part": "bearing",
+      "label": "SSO2 黄铜轴承壳",
+      "name": "SSO2 黄铜轴承壳",
+      "subtitle": "SSO2 黄铜轴承壳",
+      "title": "SSO2 黄铜轴承壳",
+      "description": "原厂给出 SSO2 轴承和后置磁体，轴套和壳体材质按常见黄铜结构推定。这里拆分轴套、端面和油腔，内孔台阶与润滑沟纹为工程推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "retainer",
+      "part": "retainer",
+      "label": "轴端密封圈",
+      "name": "轴端密封圈",
+      "subtitle": "轴端密封圈",
+      "title": "轴端密封圈",
+      "description": "轴承顶部的弹性密封圈抑制润滑介质外逸。上圈与轴套同向分解，后侧另有轴向限位卡片。密封圈截面为推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "bearing"
+    },
+    {
+      "id": "thrust",
+      "part": "thrust",
+      "label": "后置稳定磁体与止推片",
+      "name": "后置稳定磁体与止推片",
+      "subtitle": "后置稳定磁体与止推片",
+      "title": "后置稳定磁体与止推片",
+      "description": "SSO2 把后置磁体布置在轴端附近，协助维持转轴中心位置。后盖带下部黄铜围壁，先沿轴线向后移开，为抽出限位片留出空间。磁体、止推片与可拆后盖的结构为工程推定。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    },
+    {
+      "id": "drive",
+      "part": "drive",
+      "label": "环形电机驱动板",
+      "name": "环形电机驱动板",
+      "subtitle": "环形电机驱动板",
+      "title": "环形电机驱动板",
+      "description": "围绕轴承座的环形驱动板承载 PWM 控制、供电滤波和四组绕线端接。板形、阻焊颜色、器件位置与走线均为示意，不代表同版电路实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "pcb"
+    },
+    {
+      "id": "driver",
+      "part": "driver",
+      "label": "NE-FD1 调速芯片",
+      "name": "NE-FD1 调速芯片",
+      "subtitle": "NE-FD1 调速芯片",
+      "title": "NE-FD1 调速芯片",
+      "description": "原厂给出 NE-FD1 控制器。按空间采用 DFN 3 × 2 mm 示意封装，焊盘位置及焊接方式未见同版拆解。未推写批次和顶面丝印。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "hall",
+      "part": "hall",
+      "label": "霍尔磁场检测示意",
+      "name": "霍尔磁场检测示意",
+      "subtitle": "霍尔磁场检测示意",
+      "title": "霍尔磁场检测示意",
+      "description": "在板面另一侧示意磁场位置检测功能，未确认是否集成在驱动芯片内部。用通用封装展示感测区，不主张存在相同的独立芯片。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "ic"
+    },
+    {
+      "id": "passives",
+      "part": "passives",
+      "label": "小型阻容与焊点",
+      "name": "小型阻容与焊点",
+      "subtitle": "小型阻容与焊点",
+      "title": "小型阻容与焊点",
+      "description": "驱动小板上的滤波和偏置器件借用 0402 公共封装，数量、容量、阻值和位置均属推定。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "component"
+    },
+    {
+      "id": "lead",
+      "part": "lead",
+      "label": "200 mm 玻纤编织原线",
+      "name": "200 mm 玻纤编织原线",
+      "subtitle": "200 mm 玻纤编织原线",
+      "title": "200 mm 玻纤编织原线",
+      "description": "4 根 28 AWG 导线。图鉴按 200 mm 平面路径围绕外框收纳，护套编织覆盖约 160 mm，端部各约 35 mm。装机时按框边出线轴重新布线。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "cable"
+    },
+    {
+      "id": "pwm",
+      "part": "pwm",
+      "label": "四针 PWM 母座",
+      "name": "四针 PWM 母座",
+      "subtitle": "四针 PWM 母座",
+      "title": "四针 PWM 母座",
+      "description": "2.54 mm 节距 A2543-4PIN 或等效件，双导向筋和四组压接簧片。通过标准四针控制口回传转速并接收 PWM 占空比。",
+      "grade": "verified",
+      "side": "back",
+      "kind": "connector"
+    },
+    {
+      "id": "label",
+      "part": "label",
+      "label": "棕蓝双色铭牌",
+      "name": "棕蓝双色铭牌",
+      "subtitle": "棕蓝双色铭牌",
+      "title": "棕蓝双色铭牌",
+      "description": "按 12 V 原色产品图重排品牌图形、NF-A4x10 PWM、DC12V、0.48W、0.04A、网址和标识。无额外序列号。",
+      "grade": "observed",
+      "side": "back",
+      "kind": "label"
+    },
+    {
+      "id": "na-av3",
+      "part": "na-av3",
+      "label": "NA-AV3 双头减振钉 ×4",
+      "name": "NA-AV3 双头减振钉 ×4",
+      "subtitle": "NA-AV3 双头减振钉 ×4",
+      "title": "NA-AV3 双头减振钉 ×4",
+      "description": "先将风扇端拉过一侧法兰，再把另一端穿入机箱孔。安装深度按手册选择。外形和止退齿参照安装图，具体尺寸为图测估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "fan-screws",
+      "part": "fan-screws",
+      "label": "风扇自攻螺钉 ×4",
+      "name": "风扇自攻螺钉 ×4",
+      "subtitle": "风扇自攻螺钉 ×4",
+      "title": "风扇自攻螺钉 ×4",
+      "description": "随附 4 颗风扇螺钉，为橡胶拉钉的替代安装件。牙型和长度按同类件示意，不据此确定机箱用钉规格。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "mount"
+    },
+    {
+      "id": "na-rc8",
+      "part": "na-rc8",
+      "label": "NA-RC8 降噪转接线",
+      "name": "NA-RC8 降噪转接线",
+      "subtitle": "NA-RC8 降噪转接线",
+      "title": "NA-RC8 降噪转接线",
+      "description": "接在风扇和主板之间，限制最高转速至 3700 rpm。黑标、端头样式按同品牌配件推定，线长、内部阻值未实测。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "na-yc1",
+      "part": "na-yc1",
+      "label": "NA-YC1 四针 Y 形分线",
+      "name": "NA-YC1 四针 Y 形分线",
+      "subtitle": "NA-YC1 四针 Y 形分线",
+      "title": "NA-YC1 四针 Y 形分线",
+      "description": "一只母座分到两只带护套针座。只有一支回传转速信号，副支路不装第 3 针。此件为可选附件。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "na-ec1",
+      "part": "na-ec1",
+      "label": "NA-EC1 编织延长线",
+      "name": "NA-EC1 编织延长线",
+      "subtitle": "NA-EC1 编织延长线",
+      "title": "NA-EC1 编织延长线",
+      "description": "两端分别为四针母座和带护套的针座，延长 300 mm。原线接上本件后共 500 mm。展示姿态折回放置。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "omnijoin",
+      "part": "omnijoin",
+      "label": "OmniJoin 两芯转接组件",
+      "name": "OmniJoin 两芯转接组件",
+      "subtitle": "OmniJoin 两芯转接组件",
+      "title": "OmniJoin 两芯转接组件",
+      "description": "说明书示意成对供电线和两枚压接件。用标准护套座示意黑红供电端，两条信号通道不接线，外形、自由长度和压线件尺寸为估计。",
+      "grade": "inferred",
+      "side": "front",
+      "kind": "cable"
+    },
+    {
+      "id": "shaft-clip",
+      "part": "shaft-clip",
+      "label": "轴槽限位卡片",
+      "name": "轴槽限位卡片",
+      "subtitle": "轴槽限位卡片",
+      "title": "轴槽限位卡片",
+      "description": "开口卡片嵌入主轴退刀槽，挡住两侧轴肩。分解示意先退后盖，再将卡片沿槽侧向抽出，随后抽出主轴和叶轮。卡片形状和顺序按结构推定，未取得同批剖面。",
+      "grade": "inferred",
+      "side": "back",
+      "kind": "bearing"
+    }
+  ],
+  "data": {
+    "id": "noctua-nf-a4x10-pwm",
+    "hash": "v-4ec6ad10199a41",
+    "assetId": "v-4ec6ad10199a41",
+    "dimensions": {
+      "width": 186.28,
+      "height": 184.463,
+      "depth": 13.04227
+    },
+    "triangles": 499172,
+    "components": [
+      {
+        "id": "aao",
+        "name": "AAO 方框与贯穿孔",
+        "kind": "frame",
+        "grade": "verified",
+        "detail": "米色 PBT GF30。四个安装孔按 32 ±0.30 mm 方阵排布，通孔直径 4.30 ±0.10 mm。4010 是系列规格，去垫外廓 11 mm，含垫 12 mm。侧边凹入部分、接缝和倒角按斜视重建。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "AAO 方框与贯穿孔",
+        "level": "verified",
+        "center": [
+          94.7,
+          95.45,
+          -0.36513
+        ],
+        "size": [
+          40,
+          40,
+          11
+        ]
+      },
+      {
+        "id": "pad-front-1",
+        "name": "进风硅胶角垫 1",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          5.7
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "进风硅胶角垫 1",
+        "level": "observed",
+        "center": [
+          111.24,
+          78.92,
+          5.38487
+        ],
+        "size": [
+          6.918,
+          6.938,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-back-1",
+        "name": "出风硅胶角垫 1",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          -5.7
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "出风硅胶角垫 1",
+        "level": "observed",
+        "center": [
+          111.23,
+          78.91,
+          -6.11513
+        ],
+        "size": [
+          6.938,
+          6.918,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-front-2",
+        "name": "进风硅胶角垫 2",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          5.7
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "进风硅胶角垫 2",
+        "level": "observed",
+        "center": [
+          78.17,
+          78.91,
+          5.38487
+        ],
+        "size": [
+          6.938,
+          6.918,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-back-2",
+        "name": "出风硅胶角垫 2",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          -5.7
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "出风硅胶角垫 2",
+        "level": "observed",
+        "center": [
+          78.16,
+          78.92,
+          -6.11513
+        ],
+        "size": [
+          6.918,
+          6.938,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-front-3",
+        "name": "进风硅胶角垫 3",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          5.7
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "进风硅胶角垫 3",
+        "level": "observed",
+        "center": [
+          78.16,
+          111.98,
+          5.38487
+        ],
+        "size": [
+          6.918,
+          6.938,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-back-3",
+        "name": "出风硅胶角垫 3",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          -5.7
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "出风硅胶角垫 3",
+        "level": "observed",
+        "center": [
+          78.17,
+          111.99,
+          -6.11513
+        ],
+        "size": [
+          6.938,
+          6.918,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-front-4",
+        "name": "进风硅胶角垫 4",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          5.7
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "进风硅胶角垫 4",
+        "level": "observed",
+        "center": [
+          111.23,
+          111.99,
+          5.38487
+        ],
+        "size": [
+          6.938,
+          6.918,
+          0.5
+        ]
+      },
+      {
+        "id": "pad-back-4",
+        "name": "出风硅胶角垫 4",
+        "kind": "rubber",
+        "grade": "observed",
+        "detail": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "explode": [
+          0,
+          0,
+          -5.7
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "出风硅胶角垫 4",
+        "level": "observed",
+        "center": [
+          111.24,
+          111.98,
+          -6.11513
+        ],
+        "size": [
+          6.918,
+          6.938,
+          0.5
+        ]
+      },
+      {
+        "id": "inner",
+        "name": "风道与内壁微结构",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "风道采用真实内壁及两排浅环形微结构。微结构的形状、节距、深度和圆角由局部图拟合，不用于流体仿真。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "风道与内壁微结构",
+        "level": "observed",
+        "center": [
+          94.7,
+          95.45,
+          -0.36513
+        ],
+        "size": [
+          39.56,
+          39.56,
+          7.3
+        ]
+      },
+      {
+        "id": "inlet",
+        "name": "阶梯式进气口",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "环形阶梯将外侧圆角与风道喉部连接，进气端面对叶轮。模型内径接近 38 mm，端隙按正视图拟合。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "阶梯式进气口",
+        "level": "observed",
+        "center": [
+          94.7,
+          95.45,
+          4.20987
+        ],
+        "size": [
+          39.18,
+          39.18,
+          1.85
+        ]
+      },
+      {
+        "id": "arrows",
+        "name": "气流和旋转箭头",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "按原厂规格书第 2 页侧视。气流由进气端流向四臂背面；面向叶轮正面时转子逆时针旋转。两箭头位置依据图示，冲印深度为估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "气流和旋转箭头",
+        "level": "observed",
+        "center": [
+          74.7545,
+          95.42138,
+          -0.49159
+        ],
+        "size": [
+          0.071,
+          5.65477,
+          3.69234
+        ]
+      },
+      {
+        "id": "carrier",
+        "name": "背面电机座",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "排风端的圆形托盘承托驱动和轴承，后方贴有覆膜铭牌。内部定位台、过线缺口及轴套支撑为推定。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "背面电机座",
+        "level": "observed",
+        "center": [
+          94.70036,
+          95.43818,
+          -4.41413
+        ],
+        "size": [
+          17.22715,
+          17.20364,
+          2.518
+        ]
+      },
+      {
+        "id": "brace",
+        "name": "四根弧形支臂",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "出风侧四条弯臂按等角接入电机座，起点沿轮毂切向过渡，末端连接后法兰。背视图以铭牌朝上为准。截面弧度按斜视估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "四根弧形支臂",
+        "level": "observed",
+        "center": [
+          94.7,
+          95.45,
+          -4.67013
+        ],
+        "size": [
+          39.57425,
+          39.57425,
+          1.97
+        ]
+      },
+      {
+        "id": "wire-guide",
+        "name": "线槽、压片与出线口",
+        "kind": "frame",
+        "grade": "observed",
+        "detail": "原厂机械图从排风面右下角引出，换到进风面后位于左下侧。弯形线槽从电机底部沿支臂向框外延伸，卡舌防止线束进入叶轮。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "线槽、压片与出线口",
+        "level": "observed",
+        "center": [
+          90.296,
+          108.80696,
+          -4.66138
+        ],
+        "size": [
+          15.80686,
+          13.09793,
+          1.7325
+        ]
+      },
+      {
+        "id": "cores",
+        "name": "固定段四芯线",
+        "kind": "cable",
+        "grade": "observed",
+        "detail": "由黑色地线、黄色 12 V、绿色测速和蓝色 PWM 线组成。工位保留从盘底到框边的固定段，背面图中的走向依据第 2 页机械图补全。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "固定段四芯线",
+        "level": "observed",
+        "center": [
+          90.39091,
+          108.46163,
+          -4.39573
+        ],
+        "size": [
+          14.45906,
+          14.2754,
+          1.20656
+        ]
+      },
+      {
+        "id": "blade-1",
+        "name": "扭转翼面 1",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 1",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          104.7655,
+          87.41299,
+          0.84632
+        ],
+        "size": [
+          10.93272,
+          11.84176,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-2",
+        "name": "扭转翼面 2",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 2",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.71593,
+          82.46048,
+          0.84632
+        ],
+        "size": [
+          10.25808,
+          9.91937,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-3",
+        "name": "扭转翼面 3",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 3",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          84.76209,
+          87.30871,
+          0.84632
+        ],
+        "size": [
+          11.92988,
+          10.67472,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-4",
+        "name": "扭转翼面 4",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 4",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          82.12266,
+          98.65613,
+          0.84632
+        ],
+        "size": [
+          10.31618,
+          10.57126,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-5",
+        "name": "扭转翼面 5",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 5",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          88.69835,
+          106.86436,
+          0.84632
+        ],
+        "size": [
+          10.26706,
+          11.56756,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-6",
+        "name": "扭转翼面 6",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 6",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          100.50474,
+          107.01488,
+          0.84632
+        ],
+        "size": [
+          11.30314,
+          10.8023,
+          7.02368
+        ]
+      },
+      {
+        "id": "blade-7",
+        "name": "扭转翼面 7",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "扭转翼面 7",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          107.11588,
+          98.8185,
+          0.84632
+        ],
+        "size": [
+          10.82006,
+          9.87278,
+          7.02368
+        ]
+      },
+      {
+        "id": "hub",
+        "name": "小直径转子轮毂",
+        "kind": "rotor",
+        "grade": "observed",
+        "detail": "进风端为棕色素面，中心圆形成型点，右上有一处椭圆浅印。外径按照片拟合约 18 mm，内部压装面与钢杯形状为推定。",
+        "explode": [
+          0,
+          0,
+          26
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "小直径转子轮毂",
+        "level": "observed",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.80687
+        ],
+        "size": [
+          18.12,
+          18.12,
+          7.684
+        ]
+      },
+      {
+        "id": "flux-cup",
+        "name": "转子钢杯",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "按外转子无刷电机的回磁路径补建冲压钢杯与压轴凸缘。钢杯随轮毂转动，包在磁环外。此版没有公开的杯壁厚度。",
+        "explode": [
+          0,
+          0,
+          19.758
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "转子钢杯",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.55597
+        ],
+        "size": [
+          15.9666,
+          15.9666,
+          6.068
+        ]
+      },
+      {
+        "id": "magnet",
+        "name": "四极永磁环",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "官方给出单相四极四槽。这里用内表面交替磁化的整圈磁环展示四极外转子的工作关系，实际磁材、极弧和装配间隙未知。",
+        "explode": [
+          0,
+          0,
+          14.208
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "四极永磁环",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.16562
+        ],
+        "size": [
+          15.3036,
+          15.3036,
+          5.1171
+        ]
+      },
+      {
+        "id": "balance",
+        "name": "轮内配平示意",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "模型给出一处位于转子内沿的弧形配平胶示意，用来说明局部加重如何改变转子的质量分布。实机是否在这里配平、胶量和颜色均未证实。",
+        "explode": [
+          0,
+          0,
+          16.65
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "轮内配平示意",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          89.53392,
+          90.45814,
+          2.85552
+        ],
+        "size": [
+          2.45983,
+          2.51474,
+          0.2553
+        ]
+      },
+      {
+        "id": "spindle",
+        "name": "旋转主轴",
+        "kind": "rotor",
+        "grade": "inferred",
+        "detail": "轴端与轮毂同转，在静止黄铜壳内由油膜支撑。轴径、退刀槽与顶部压配关系依据轴承原理示意。",
+        "explode": [
+          0,
+          0,
+          12.21
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "旋转主轴",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.22482
+        ],
+        "size": [
+          1.1778,
+          1.1778,
+          6.7525
+        ]
+      },
+      {
+        "id": "laminations",
+        "name": "四槽叠片定子",
+        "kind": "motor",
+        "grade": "inferred",
+        "detail": "单相四槽来自规格表。四枚极靴由中心轭连成一体，硅钢片沿轴向绝缘叠放以限制涡流。叠片数、齿形和尺寸据罩内空间推定。",
+        "explode": [
+          0,
+          0,
+          5.6610000000000005
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "四槽叠片定子",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.17487
+        ],
+        "size": [
+          13.14536,
+          13.14536,
+          3.9738
+        ]
+      },
+      {
+        "id": "winding",
+        "name": "四组漆包铜线",
+        "kind": "coil",
+        "grade": "inferred",
+        "detail": "绕组分布与四个定子齿对应。电流换向产生变化磁场，带动外侧永磁转子。以连续圆线表现绕制方向，线径、匝数和端接仅示意。",
+        "explode": [
+          0,
+          0,
+          5.6610000000000005
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "四组漆包铜线",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          -0.48391
+        ],
+        "size": [
+          10.76322,
+          10.76322,
+          5.50003
+        ]
+      },
+      {
+        "id": "bearing",
+        "name": "SSO2 黄铜轴承壳",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "原厂给出 SSO2 轴承和后置磁体，轴套和壳体材质按常见黄铜结构推定。这里拆分轴套、端面和油腔，内孔台阶与润滑沟纹为工程推定。",
+        "explode": [
+          0,
+          0,
+          8.88
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "SSO2 黄铜轴承壳",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          0.15526
+        ],
+        "size": [
+          3.7752,
+          3.7752,
+          5.27842
+        ]
+      },
+      {
+        "id": "retainer",
+        "name": "轴端密封圈",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "轴承顶部的弹性密封圈抑制润滑介质外逸。上圈与轴套同向分解，后侧另有轴向限位卡片。密封圈截面为推定。",
+        "explode": [
+          0,
+          0,
+          8.88
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "轴端密封圈",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          2.75284
+        ],
+        "size": [
+          2.47494,
+          2.47494,
+          0.22015
+        ]
+      },
+      {
+        "id": "thrust",
+        "name": "后置稳定磁体与止推片",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "SSO2 把后置磁体布置在轴端附近，协助维持转轴中心位置。后盖带下部黄铜围壁，先沿轴线向后移开，为抽出限位片留出空间。磁体、止推片与可拆后盖的结构为工程推定。",
+        "explode": [
+          0,
+          0,
+          -3.774
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "后置稳定磁体与止推片",
+        "level": "inferred",
+        "center": [
+          94.7,
+          95.45,
+          -3.19417
+        ],
+        "size": [
+          3.2214,
+          3.2214,
+          1.38713
+        ]
+      },
+      {
+        "id": "drive",
+        "name": "环形电机驱动板",
+        "kind": "pcb",
+        "grade": "inferred",
+        "detail": "围绕轴承座的环形驱动板承载 PWM 控制、供电滤波和四组绕线端接。板形、阻焊颜色、器件位置与走线均为示意，不代表同版电路实测。",
+        "explode": [
+          0,
+          0,
+          0.7992
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "环形电机驱动板",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.7,
+          95.45,
+          -3.46985
+        ],
+        "size": [
+          15.08287,
+          15.08287,
+          0.65735
+        ]
+      },
+      {
+        "id": "driver",
+        "name": "NE-FD1 调速芯片",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "原厂给出 NE-FD1 控制器。按空间采用 DFN 3 × 2 mm 示意封装，焊盘位置及焊接方式未见同版拆解。未推写批次和顶面丝印。",
+        "explode": [
+          0,
+          0,
+          2.22
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "NE-FD1 调速芯片",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          98.44,
+          91.71,
+          -2.97977
+        ],
+        "size": [
+          3.53553,
+          3.53553,
+          0.6
+        ]
+      },
+      {
+        "id": "hall",
+        "name": "霍尔磁场检测示意",
+        "kind": "ic",
+        "grade": "inferred",
+        "detail": "在板面另一侧示意磁场位置检测功能，未确认是否集成在驱动芯片内部。用通用封装展示感测区，不主张存在相同的独立芯片。",
+        "explode": [
+          0,
+          0,
+          2.22
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "霍尔磁场检测示意",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          90.96,
+          91.71,
+          -2.97977
+        ],
+        "size": [
+          3.53553,
+          3.53553,
+          0.6
+        ]
+      },
+      {
+        "id": "passives",
+        "name": "小型阻容与焊点",
+        "kind": "component",
+        "grade": "inferred",
+        "detail": "驱动小板上的滤波和偏置器件借用 0402 公共封装，数量、容量、阻值和位置均属推定。",
+        "explode": [
+          0,
+          0,
+          1.776
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "小型阻容与焊点",
+        "level": "inferred",
+        "explodeWindow": [
+          0.18,
+          1
+        ],
+        "center": [
+          94.86329,
+          95.30504,
+          -3.02677
+        ],
+        "size": [
+          11.54399,
+          11.50733,
+          0.5
+        ]
+      },
+      {
+        "id": "lead",
+        "name": "200 mm 玻纤编织原线",
+        "kind": "cable",
+        "grade": "verified",
+        "detail": "4 根 28 AWG 导线。图鉴按 200 mm 平面路径围绕外框收纳，护套编织覆盖约 160 mm，端部各约 35 mm。装机时按框边出线轴重新布线。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "200 mm 玻纤编织原线",
+        "level": "verified",
+        "center": [
+          95.93632,
+          95.4949,
+          -2.49963
+        ],
+        "size": [
+          69.78,
+          75.06981,
+          7.489
+        ]
+      },
+      {
+        "id": "pwm",
+        "name": "四针 PWM 母座",
+        "kind": "connector",
+        "grade": "verified",
+        "detail": "2.54 mm 节距 A2543-4PIN 或等效件，双导向筋和四组压接簧片。通过标准四针控制口回传转速并接收 PWM 占空比。",
+        "explode": [
+          0,
+          -4,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "四针 PWM 母座",
+        "level": "verified",
+        "center": [
+          126.7,
+          107.17133,
+          -0.36513
+        ],
+        "size": [
+          10.8,
+          12.7,
+          5.822
+        ]
+      },
+      {
+        "id": "label",
+        "name": "棕蓝双色铭牌",
+        "kind": "label",
+        "grade": "observed",
+        "detail": "按 12 V 原色产品图重排品牌图形、NF-A4x10 PWM、DC12V、0.48W、0.04A、网址和标识。无额外序列号。",
+        "explode": [
+          0,
+          0,
+          -7.5
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "棕蓝双色铭牌",
+        "level": "observed",
+        "center": [
+          94.7,
+          95.45,
+          -5.76413
+        ],
+        "size": [
+          15.78,
+          15.78,
+          0.182
+        ]
+      },
+      {
+        "id": "na-av3",
+        "name": "NA-AV3 双头减振钉 ×4",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "先将风扇端拉过一侧法兰，再把另一端穿入机箱孔。安装深度按手册选择。外形和止退齿参照安装图，具体尺寸为图测估计。",
+        "explode": [
+          -4,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "NA-AV3 双头减振钉 ×4",
+        "level": "inferred",
+        "center": [
+          37.835,
+          26.45,
+          -0.36513
+        ],
+        "size": [
+          74.27,
+          45.52,
+          9.52
+        ]
+      },
+      {
+        "id": "fan-screws",
+        "name": "风扇自攻螺钉 ×4",
+        "kind": "mount",
+        "grade": "inferred",
+        "detail": "随附 4 颗风扇螺钉，为橡胶拉钉的替代安装件。牙型和长度按同类件示意，不据此确定机箱用钉规格。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "风扇自攻螺钉 ×4",
+        "level": "inferred",
+        "center": [
+          173.7,
+          21.31962,
+          0.44181
+        ],
+        "size": [
+          25.16,
+          27.91956,
+          12.15866
+        ]
+      },
+      {
+        "id": "na-rc8",
+        "name": "NA-RC8 降噪转接线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "接在风扇和主板之间，限制最高转速至 3700 rpm。黑标、端头样式按同品牌配件推定，线长、内部阻值未实测。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "NA-RC8 降噪转接线",
+        "level": "inferred",
+        "center": [
+          90.685,
+          68.45,
+          -0.36513
+        ],
+        "size": [
+          165.37,
+          12.6,
+          12.312
+        ]
+      },
+      {
+        "id": "na-yc1",
+        "name": "NA-YC1 四针 Y 形分线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "一只母座分到两只带护套针座。只有一支回传转速信号，副支路不装第 3 针。此件为可选附件。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "NA-YC1 四针 Y 形分线",
+        "level": "inferred",
+        "center": [
+          86.685,
+          101.45,
+          -0.36513
+        ],
+        "size": [
+          173.37,
+          28.026,
+          12.312
+        ]
+      },
+      {
+        "id": "na-ec1",
+        "name": "NA-EC1 编织延长线",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "两端分别为四针母座和带护套的针座，延长 300 mm。原线接上本件后共 500 mm。展示姿态折回放置。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "NA-EC1 编织延长线",
+        "level": "inferred",
+        "center": [
+          87.65703,
+          159.3065,
+          -0.36513
+        ],
+        "size": [
+          155.25406,
+          50.313,
+          12.312
+        ]
+      },
+      {
+        "id": "omnijoin",
+        "name": "OmniJoin 两芯转接组件",
+        "kind": "cable",
+        "grade": "inferred",
+        "detail": "说明书示意成对供电线和两枚压接件。用标准护套座示意黑红供电端，两条信号通道不接线，外形、自由长度和压线件尺寸为估计。",
+        "explode": [
+          0,
+          0,
+          0
+        ],
+        "side": "front",
+        "hotspot": true,
+        "label": "OmniJoin 两芯转接组件",
+        "level": "inferred",
+        "center": [
+          111.5325,
+          13.2315,
+          -0.36513
+        ],
+        "size": [
+          56.335,
+          26.463,
+          12.312
+        ]
+      },
+      {
+        "id": "shaft-clip",
+        "name": "轴槽限位卡片",
+        "kind": "bearing",
+        "grade": "inferred",
+        "detail": "开口卡片嵌入主轴退刀槽，挡住两侧轴肩。分解示意先退后盖，再将卡片沿槽侧向抽出，随后抽出主轴和叶轮。卡片形状和顺序按结构推定，未取得同批剖面。",
+        "explode": [
+          -1.05561,
+          0,
+          0
+        ],
+        "side": "back",
+        "hotspot": true,
+        "label": "轴槽限位卡片",
+        "level": "inferred",
+        "explodeWindow": [
+          0.06,
+          0.18
+        ],
+        "center": [
+          94.61893,
+          95.45,
+          -2.62603
+        ],
+        "size": [
+          1.66542,
+          1.82745,
+          0.1332
+        ]
+      }
+    ],
+    "skill": {
+      "category": "fan",
+      "scopeNote": "NF-A4x10 PWM 12 V 原色版。4010 代表标称尺寸，裸框实装限厚按规格书 11 mm，含垫外廓 12 mm。七叶投影、四臂、铭牌按同版产品图拟合，出线方向和孔列按原厂机械图。叶片弧度、微结构、垫片单侧厚度、出线轴深度为近似值。原厂确认单相四极四槽、SSO2 和 NE-FD1，磁路、绕组、轴封、配平、驱动板和感应器为工程推定。配件尺寸及线材收束姿态仅示意。装机从固定线根重新布线。",
+      "hide": [
+        "aao",
+        "pad-front-1",
+        "pad-back-1",
+        "pad-front-2",
+        "pad-back-2",
+        "pad-front-3",
+        "pad-back-3",
+        "pad-front-4",
+        "pad-back-4",
+        "inner",
+        "inlet",
+        "arrows",
+        "carrier",
+        "brace",
+        "wire-guide",
+        "cores",
+        "blade-1",
+        "blade-2",
+        "blade-3",
+        "blade-4",
+        "blade-5",
+        "blade-6",
+        "blade-7",
+        "hub",
+        "flux-cup",
+        "magnet",
+        "balance",
+        "spindle",
+        "lead",
+        "pwm",
+        "label",
+        "na-av3",
+        "fan-screws",
+        "na-rc8",
+        "na-yc1",
+        "na-ec1",
+        "omnijoin"
+      ],
+      "defaultHidden": [
+        "na-av3",
+        "fan-screws",
+        "na-rc8",
+        "na-yc1",
+        "na-ec1",
+        "omnijoin"
+      ],
+      "port": [
+        -1,
+        0.09,
+        0.48
+      ],
+      "focus": [
+        "blade-3"
+      ],
+      "emitting": false,
+      "lighting": null,
+      "explodeSpace": "world"
+    },
+    "spin": [
+      "blade-1",
+      "blade-2",
+      "blade-3",
+      "blade-4",
+      "blade-5",
+      "blade-6",
+      "blade-7",
+      "hub",
+      "flux-cup",
+      "magnet",
+      "balance",
+      "spindle"
+    ],
+    "shafts": {
+      "blade-1": [
+        94.7,
+        95.45
+      ],
+      "blade-2": [
+        94.7,
+        95.45
+      ],
+      "blade-3": [
+        94.7,
+        95.45
+      ],
+      "blade-4": [
+        94.7,
+        95.45
+      ],
+      "blade-5": [
+        94.7,
+        95.45
+      ],
+      "blade-6": [
+        94.7,
+        95.45
+      ],
+      "blade-7": [
+        94.7,
+        95.45
+      ],
+      "hub": [
+        94.7,
+        95.45
+      ],
+      "flux-cup": [
+        94.7,
+        95.45
+      ],
+      "magnet": [
+        94.7,
+        95.45
+      ],
+      "balance": [
+        94.7,
+        95.45
+      ],
+      "spindle": [
+        94.7,
+        95.45
+      ]
+    },
+    "rotors": [
+      {
+        "ids": [
+          "blade-1",
+          "blade-2",
+          "blade-3",
+          "blade-4",
+          "blade-5",
+          "blade-6",
+          "blade-7",
+          "hub",
+          "flux-cup",
+          "magnet",
+          "balance",
+          "spindle"
+        ],
+        "center": [
+          1.56,
+          -3.2185,
+          -0.36513
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "rpm": 5000,
+        "sign": 1
+      }
+    ],
+    "inserts": {
+      "label": "包装内容",
+      "default": "fan",
+      "options": [
+        {
+          "id": "fan",
+          "label": "风扇本体",
+          "ids": [
+            "aao",
+            "pad-front-1",
+            "pad-back-1",
+            "pad-front-2",
+            "pad-back-2",
+            "pad-front-3",
+            "pad-back-3",
+            "pad-front-4",
+            "pad-back-4",
+            "inner",
+            "inlet",
+            "arrows",
+            "carrier",
+            "brace",
+            "wire-guide",
+            "cores",
+            "blade-1",
+            "blade-2",
+            "blade-3",
+            "blade-4",
+            "blade-5",
+            "blade-6",
+            "blade-7",
+            "hub",
+            "flux-cup",
+            "magnet",
+            "balance",
+            "spindle",
+            "laminations",
+            "winding",
+            "bearing",
+            "retainer",
+            "thrust",
+            "drive",
+            "driver",
+            "hall",
+            "passives",
+            "lead",
+            "pwm",
+            "label",
+            "shaft-clip"
+          ]
+        },
+        {
+          "id": "kit",
+          "label": "随附配件",
+          "ids": [
+            "na-av3",
+            "fan-screws",
+            "na-rc8",
+            "na-yc1",
+            "na-ec1",
+            "omnijoin"
+          ]
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "id": "noctua-nf-a4x10-pwm",
+    "sku": "NF-A4x10 PWM",
+    "category": "fan",
+    "rev": "1.0.0",
+    "hash": "v-4ec6ad10199a41",
+    "areas": [
+      {
+        "id": "aao",
+        "part": "aao",
+        "label": "AAO 方框与贯穿孔",
+        "name": "AAO 方框与贯穿孔",
+        "subtitle": "AAO 方框与贯穿孔",
+        "title": "AAO 方框与贯穿孔",
+        "description": "米色 PBT GF30。四个安装孔按 32 ±0.30 mm 方阵排布，通孔直径 4.30 ±0.10 mm。4010 是系列规格，去垫外廓 11 mm，含垫 12 mm。侧边凹入部分、接缝和倒角按斜视重建。",
+        "grade": "verified",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "pad-front-1",
+        "part": "pad-front-1",
+        "label": "进风硅胶角垫 1",
+        "name": "进风硅胶角垫 1",
+        "subtitle": "进风硅胶角垫 1",
+        "title": "进风硅胶角垫 1",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-back-1",
+        "part": "pad-back-1",
+        "label": "出风硅胶角垫 1",
+        "name": "出风硅胶角垫 1",
+        "subtitle": "出风硅胶角垫 1",
+        "title": "出风硅胶角垫 1",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-front-2",
+        "part": "pad-front-2",
+        "label": "进风硅胶角垫 2",
+        "name": "进风硅胶角垫 2",
+        "subtitle": "进风硅胶角垫 2",
+        "title": "进风硅胶角垫 2",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-back-2",
+        "part": "pad-back-2",
+        "label": "出风硅胶角垫 2",
+        "name": "出风硅胶角垫 2",
+        "subtitle": "出风硅胶角垫 2",
+        "title": "出风硅胶角垫 2",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-front-3",
+        "part": "pad-front-3",
+        "label": "进风硅胶角垫 3",
+        "name": "进风硅胶角垫 3",
+        "subtitle": "进风硅胶角垫 3",
+        "title": "进风硅胶角垫 3",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-back-3",
+        "part": "pad-back-3",
+        "label": "出风硅胶角垫 3",
+        "name": "出风硅胶角垫 3",
+        "subtitle": "出风硅胶角垫 3",
+        "title": "出风硅胶角垫 3",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-front-4",
+        "part": "pad-front-4",
+        "label": "进风硅胶角垫 4",
+        "name": "进风硅胶角垫 4",
+        "subtitle": "进风硅胶角垫 4",
+        "title": "进风硅胶角垫 4",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rubber"
+      },
+      {
+        "id": "pad-back-4",
+        "part": "pad-back-4",
+        "label": "出风硅胶角垫 4",
+        "name": "出风硅胶角垫 4",
+        "subtitle": "出风硅胶角垫 4",
+        "title": "出风硅胶角垫 4",
+        "description": "棕色开口式减振角垫。沿贯穿孔外缘贴合，螺杆轴线和通孔保持畅通。前后垫合计高出硬框 1 mm，单侧各约 0.5 mm。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "rubber"
+      },
+      {
+        "id": "inner",
+        "part": "inner",
+        "label": "风道与内壁微结构",
+        "name": "风道与内壁微结构",
+        "subtitle": "风道与内壁微结构",
+        "title": "风道与内壁微结构",
+        "description": "风道采用真实内壁及两排浅环形微结构。微结构的形状、节距、深度和圆角由局部图拟合，不用于流体仿真。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "inlet",
+        "part": "inlet",
+        "label": "阶梯式进气口",
+        "name": "阶梯式进气口",
+        "subtitle": "阶梯式进气口",
+        "title": "阶梯式进气口",
+        "description": "环形阶梯将外侧圆角与风道喉部连接，进气端面对叶轮。模型内径接近 38 mm，端隙按正视图拟合。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "arrows",
+        "part": "arrows",
+        "label": "气流和旋转箭头",
+        "name": "气流和旋转箭头",
+        "subtitle": "气流和旋转箭头",
+        "title": "气流和旋转箭头",
+        "description": "按原厂规格书第 2 页侧视。气流由进气端流向四臂背面；面向叶轮正面时转子逆时针旋转。两箭头位置依据图示，冲印深度为估计。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "frame"
+      },
+      {
+        "id": "carrier",
+        "part": "carrier",
+        "label": "背面电机座",
+        "name": "背面电机座",
+        "subtitle": "背面电机座",
+        "title": "背面电机座",
+        "description": "排风端的圆形托盘承托驱动和轴承，后方贴有覆膜铭牌。内部定位台、过线缺口及轴套支撑为推定。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "brace",
+        "part": "brace",
+        "label": "四根弧形支臂",
+        "name": "四根弧形支臂",
+        "subtitle": "四根弧形支臂",
+        "title": "四根弧形支臂",
+        "description": "出风侧四条弯臂按等角接入电机座，起点沿轮毂切向过渡，末端连接后法兰。背视图以铭牌朝上为准。截面弧度按斜视估计。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "wire-guide",
+        "part": "wire-guide",
+        "label": "线槽、压片与出线口",
+        "name": "线槽、压片与出线口",
+        "subtitle": "线槽、压片与出线口",
+        "title": "线槽、压片与出线口",
+        "description": "原厂机械图从排风面右下角引出，换到进风面后位于左下侧。弯形线槽从电机底部沿支臂向框外延伸，卡舌防止线束进入叶轮。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "frame"
+      },
+      {
+        "id": "cores",
+        "part": "cores",
+        "label": "固定段四芯线",
+        "name": "固定段四芯线",
+        "subtitle": "固定段四芯线",
+        "title": "固定段四芯线",
+        "description": "由黑色地线、黄色 12 V、绿色测速和蓝色 PWM 线组成。工位保留从盘底到框边的固定段，背面图中的走向依据第 2 页机械图补全。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "blade-1",
+        "part": "blade-1",
+        "label": "扭转翼面 1",
+        "name": "扭转翼面 1",
+        "subtitle": "扭转翼面 1",
+        "title": "扭转翼面 1",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-2",
+        "part": "blade-2",
+        "label": "扭转翼面 2",
+        "name": "扭转翼面 2",
+        "subtitle": "扭转翼面 2",
+        "title": "扭转翼面 2",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-3",
+        "part": "blade-3",
+        "label": "扭转翼面 3",
+        "name": "扭转翼面 3",
+        "subtitle": "扭转翼面 3",
+        "title": "扭转翼面 3",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-4",
+        "part": "blade-4",
+        "label": "扭转翼面 4",
+        "name": "扭转翼面 4",
+        "subtitle": "扭转翼面 4",
+        "title": "扭转翼面 4",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-5",
+        "part": "blade-5",
+        "label": "扭转翼面 5",
+        "name": "扭转翼面 5",
+        "subtitle": "扭转翼面 5",
+        "title": "扭转翼面 5",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-6",
+        "part": "blade-6",
+        "label": "扭转翼面 6",
+        "name": "扭转翼面 6",
+        "subtitle": "扭转翼面 6",
+        "title": "扭转翼面 6",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "blade-7",
+        "part": "blade-7",
+        "label": "扭转翼面 7",
+        "name": "扭转翼面 7",
+        "subtitle": "扭转翼面 7",
+        "title": "扭转翼面 7",
+        "description": "PBT GF30 曲面叶，前缘朝进风方向抬起，翼尖外段有三条收尖的导流线。七叶角宽和扫掠角由正面照片配准，螺距、叶厚及约 1 mm 端隙为图测近似。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "hub",
+        "part": "hub",
+        "label": "小直径转子轮毂",
+        "name": "小直径转子轮毂",
+        "subtitle": "小直径转子轮毂",
+        "title": "小直径转子轮毂",
+        "description": "进风端为棕色素面，中心圆形成型点，右上有一处椭圆浅印。外径按照片拟合约 18 mm，内部压装面与钢杯形状为推定。",
+        "grade": "observed",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "flux-cup",
+        "part": "flux-cup",
+        "label": "转子钢杯",
+        "name": "转子钢杯",
+        "subtitle": "转子钢杯",
+        "title": "转子钢杯",
+        "description": "按外转子无刷电机的回磁路径补建冲压钢杯与压轴凸缘。钢杯随轮毂转动，包在磁环外。此版没有公开的杯壁厚度。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "magnet",
+        "part": "magnet",
+        "label": "四极永磁环",
+        "name": "四极永磁环",
+        "subtitle": "四极永磁环",
+        "title": "四极永磁环",
+        "description": "官方给出单相四极四槽。这里用内表面交替磁化的整圈磁环展示四极外转子的工作关系，实际磁材、极弧和装配间隙未知。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "balance",
+        "part": "balance",
+        "label": "轮内配平示意",
+        "name": "轮内配平示意",
+        "subtitle": "轮内配平示意",
+        "title": "轮内配平示意",
+        "description": "模型给出一处位于转子内沿的弧形配平胶示意，用来说明局部加重如何改变转子的质量分布。实机是否在这里配平、胶量和颜色均未证实。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "spindle",
+        "part": "spindle",
+        "label": "旋转主轴",
+        "name": "旋转主轴",
+        "subtitle": "旋转主轴",
+        "title": "旋转主轴",
+        "description": "轴端与轮毂同转，在静止黄铜壳内由油膜支撑。轴径、退刀槽与顶部压配关系依据轴承原理示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "rotor"
+      },
+      {
+        "id": "laminations",
+        "part": "laminations",
+        "label": "四槽叠片定子",
+        "name": "四槽叠片定子",
+        "subtitle": "四槽叠片定子",
+        "title": "四槽叠片定子",
+        "description": "单相四槽来自规格表。四枚极靴由中心轭连成一体，硅钢片沿轴向绝缘叠放以限制涡流。叠片数、齿形和尺寸据罩内空间推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "motor"
+      },
+      {
+        "id": "winding",
+        "part": "winding",
+        "label": "四组漆包铜线",
+        "name": "四组漆包铜线",
+        "subtitle": "四组漆包铜线",
+        "title": "四组漆包铜线",
+        "description": "绕组分布与四个定子齿对应。电流换向产生变化磁场，带动外侧永磁转子。以连续圆线表现绕制方向，线径、匝数和端接仅示意。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "coil"
+      },
+      {
+        "id": "bearing",
+        "part": "bearing",
+        "label": "SSO2 黄铜轴承壳",
+        "name": "SSO2 黄铜轴承壳",
+        "subtitle": "SSO2 黄铜轴承壳",
+        "title": "SSO2 黄铜轴承壳",
+        "description": "原厂给出 SSO2 轴承和后置磁体，轴套和壳体材质按常见黄铜结构推定。这里拆分轴套、端面和油腔，内孔台阶与润滑沟纹为工程推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "retainer",
+        "part": "retainer",
+        "label": "轴端密封圈",
+        "name": "轴端密封圈",
+        "subtitle": "轴端密封圈",
+        "title": "轴端密封圈",
+        "description": "轴承顶部的弹性密封圈抑制润滑介质外逸。上圈与轴套同向分解，后侧另有轴向限位卡片。密封圈截面为推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "bearing"
+      },
+      {
+        "id": "thrust",
+        "part": "thrust",
+        "label": "后置稳定磁体与止推片",
+        "name": "后置稳定磁体与止推片",
+        "subtitle": "后置稳定磁体与止推片",
+        "title": "后置稳定磁体与止推片",
+        "description": "SSO2 把后置磁体布置在轴端附近，协助维持转轴中心位置。后盖带下部黄铜围壁，先沿轴线向后移开，为抽出限位片留出空间。磁体、止推片与可拆后盖的结构为工程推定。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      },
+      {
+        "id": "drive",
+        "part": "drive",
+        "label": "环形电机驱动板",
+        "name": "环形电机驱动板",
+        "subtitle": "环形电机驱动板",
+        "title": "环形电机驱动板",
+        "description": "围绕轴承座的环形驱动板承载 PWM 控制、供电滤波和四组绕线端接。板形、阻焊颜色、器件位置与走线均为示意，不代表同版电路实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "pcb"
+      },
+      {
+        "id": "driver",
+        "part": "driver",
+        "label": "NE-FD1 调速芯片",
+        "name": "NE-FD1 调速芯片",
+        "subtitle": "NE-FD1 调速芯片",
+        "title": "NE-FD1 调速芯片",
+        "description": "原厂给出 NE-FD1 控制器。按空间采用 DFN 3 × 2 mm 示意封装，焊盘位置及焊接方式未见同版拆解。未推写批次和顶面丝印。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "hall",
+        "part": "hall",
+        "label": "霍尔磁场检测示意",
+        "name": "霍尔磁场检测示意",
+        "subtitle": "霍尔磁场检测示意",
+        "title": "霍尔磁场检测示意",
+        "description": "在板面另一侧示意磁场位置检测功能，未确认是否集成在驱动芯片内部。用通用封装展示感测区，不主张存在相同的独立芯片。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "ic"
+      },
+      {
+        "id": "passives",
+        "part": "passives",
+        "label": "小型阻容与焊点",
+        "name": "小型阻容与焊点",
+        "subtitle": "小型阻容与焊点",
+        "title": "小型阻容与焊点",
+        "description": "驱动小板上的滤波和偏置器件借用 0402 公共封装，数量、容量、阻值和位置均属推定。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "component"
+      },
+      {
+        "id": "lead",
+        "part": "lead",
+        "label": "200 mm 玻纤编织原线",
+        "name": "200 mm 玻纤编织原线",
+        "subtitle": "200 mm 玻纤编织原线",
+        "title": "200 mm 玻纤编织原线",
+        "description": "4 根 28 AWG 导线。图鉴按 200 mm 平面路径围绕外框收纳，护套编织覆盖约 160 mm，端部各约 35 mm。装机时按框边出线轴重新布线。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "cable"
+      },
+      {
+        "id": "pwm",
+        "part": "pwm",
+        "label": "四针 PWM 母座",
+        "name": "四针 PWM 母座",
+        "subtitle": "四针 PWM 母座",
+        "title": "四针 PWM 母座",
+        "description": "2.54 mm 节距 A2543-4PIN 或等效件，双导向筋和四组压接簧片。通过标准四针控制口回传转速并接收 PWM 占空比。",
+        "grade": "verified",
+        "side": "back",
+        "kind": "connector"
+      },
+      {
+        "id": "label",
+        "part": "label",
+        "label": "棕蓝双色铭牌",
+        "name": "棕蓝双色铭牌",
+        "subtitle": "棕蓝双色铭牌",
+        "title": "棕蓝双色铭牌",
+        "description": "按 12 V 原色产品图重排品牌图形、NF-A4x10 PWM、DC12V、0.48W、0.04A、网址和标识。无额外序列号。",
+        "grade": "observed",
+        "side": "back",
+        "kind": "label"
+      },
+      {
+        "id": "na-av3",
+        "part": "na-av3",
+        "label": "NA-AV3 双头减振钉 ×4",
+        "name": "NA-AV3 双头减振钉 ×4",
+        "subtitle": "NA-AV3 双头减振钉 ×4",
+        "title": "NA-AV3 双头减振钉 ×4",
+        "description": "先将风扇端拉过一侧法兰，再把另一端穿入机箱孔。安装深度按手册选择。外形和止退齿参照安装图，具体尺寸为图测估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "fan-screws",
+        "part": "fan-screws",
+        "label": "风扇自攻螺钉 ×4",
+        "name": "风扇自攻螺钉 ×4",
+        "subtitle": "风扇自攻螺钉 ×4",
+        "title": "风扇自攻螺钉 ×4",
+        "description": "随附 4 颗风扇螺钉，为橡胶拉钉的替代安装件。牙型和长度按同类件示意，不据此确定机箱用钉规格。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "mount"
+      },
+      {
+        "id": "na-rc8",
+        "part": "na-rc8",
+        "label": "NA-RC8 降噪转接线",
+        "name": "NA-RC8 降噪转接线",
+        "subtitle": "NA-RC8 降噪转接线",
+        "title": "NA-RC8 降噪转接线",
+        "description": "接在风扇和主板之间，限制最高转速至 3700 rpm。黑标、端头样式按同品牌配件推定，线长、内部阻值未实测。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "na-yc1",
+        "part": "na-yc1",
+        "label": "NA-YC1 四针 Y 形分线",
+        "name": "NA-YC1 四针 Y 形分线",
+        "subtitle": "NA-YC1 四针 Y 形分线",
+        "title": "NA-YC1 四针 Y 形分线",
+        "description": "一只母座分到两只带护套针座。只有一支回传转速信号，副支路不装第 3 针。此件为可选附件。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "na-ec1",
+        "part": "na-ec1",
+        "label": "NA-EC1 编织延长线",
+        "name": "NA-EC1 编织延长线",
+        "subtitle": "NA-EC1 编织延长线",
+        "title": "NA-EC1 编织延长线",
+        "description": "两端分别为四针母座和带护套的针座，延长 300 mm。原线接上本件后共 500 mm。展示姿态折回放置。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "omnijoin",
+        "part": "omnijoin",
+        "label": "OmniJoin 两芯转接组件",
+        "name": "OmniJoin 两芯转接组件",
+        "subtitle": "OmniJoin 两芯转接组件",
+        "title": "OmniJoin 两芯转接组件",
+        "description": "说明书示意成对供电线和两枚压接件。用标准护套座示意黑红供电端，两条信号通道不接线，外形、自由长度和压线件尺寸为估计。",
+        "grade": "inferred",
+        "side": "front",
+        "kind": "cable"
+      },
+      {
+        "id": "shaft-clip",
+        "part": "shaft-clip",
+        "label": "轴槽限位卡片",
+        "name": "轴槽限位卡片",
+        "subtitle": "轴槽限位卡片",
+        "title": "轴槽限位卡片",
+        "description": "开口卡片嵌入主轴退刀槽，挡住两侧轴肩。分解示意先退后盖，再将卡片沿槽侧向抽出，随后抽出主轴和叶轮。卡片形状和顺序按结构推定，未取得同批剖面。",
+        "grade": "inferred",
+        "side": "back",
+        "kind": "bearing"
+      }
+    ],
+    "scope": "NF-A4x10 PWM 12 V 原色版。4010 代表标称尺寸，裸框实装限厚按规格书 11 mm，含垫外廓 12 mm。七叶投影、四臂、铭牌按同版产品图拟合，出线方向和孔列按原厂机械图。叶片弧度、微结构、垫片单侧厚度、出线轴深度为近似值。原厂确认单相四极四槽、SSO2 和 NE-FD1，磁路、绕组、轴封、配平、驱动板和感应器为工程推定。配件尺寸及线材收束姿态仅示意。装机从固定线根重新布线。",
+    "width": 186.28,
+    "height": 184.463,
+    "depth": 13.04227,
+    "missing": [],
+    "dies": []
+  }
+}

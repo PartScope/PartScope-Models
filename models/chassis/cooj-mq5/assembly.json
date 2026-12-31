@@ -1,0 +1,3183 @@
+{
+  "name": "Sparrow-MQ5",
+  "info": {
+    "frontIO": [
+      {
+        "at": [
+          111.134,
+          64.75,
+          42.51
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "hide": [
+          "key-lead"
+        ],
+        "radius": 1.33,
+        "type": "panel",
+        "pins": 2
+      },
+      {
+        "at": [
+          94.144,
+          94.75,
+          46.1
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "hide": [
+          "typee"
+        ],
+        "radius": 2.259,
+        "type": "typeE"
+      }
+    ],
+    "routing": {
+      "version": 1,
+      "separateWires": true,
+      "zones": [
+        {
+          "id": "ac-sill",
+          "owner": "sole",
+          "label": "交流口与机首弯头之间",
+          "role": "channel",
+          "at": [
+            -10.856,
+            -87.25,
+            -31
+          ],
+          "size": [
+            130,
+            16,
+            23
+          ]
+        },
+        {
+          "id": "gpu-sill",
+          "owner": "sole",
+          "label": "显卡下沿的插头空间",
+          "role": "channel",
+          "at": [
+            -7.856,
+            -67.25,
+            -30
+          ],
+          "size": [
+            143,
+            24,
+            35
+          ]
+        },
+        {
+          "id": "upper-loom",
+          "owner": "roof",
+          "label": "主板上缘与顶扇外缘",
+          "role": "channel",
+          "at": [
+            -19.856,
+            87.75,
+            43
+          ],
+          "size": [
+            153,
+            10,
+            17
+          ]
+        },
+        {
+          "id": "pin-loop",
+          "owner": "psu-seat",
+          "label": "模组口向主板面回弯区",
+          "role": "slack",
+          "at": [
+            70.144,
+            74.75,
+            30
+          ],
+          "size": [
+            37,
+            20,
+            41
+          ]
+        },
+        {
+          "id": "atx-side",
+          "owner": "psu-shield",
+          "label": "主板边缘到电源罩之间",
+          "role": "channel",
+          "at": [
+            66.144,
+            25.75,
+            24
+          ],
+          "size": [
+            6,
+            85,
+            36
+          ]
+        },
+        {
+          "id": "ac-nose",
+          "owner": "ac-inlet",
+          "label": "后窗线尾过渡",
+          "role": "slack",
+          "at": [
+            -74.856,
+            -81.25,
+            -31
+          ],
+          "size": [
+            20,
+            22,
+            20
+          ]
+        },
+        {
+          "id": "gpu-bridge",
+          "owner": "psu-shield",
+          "label": "显卡侧隔热罩外缘",
+          "role": "channel",
+          "at": [
+            73.144,
+            -3.25,
+            -48
+          ],
+          "size": [
+            19,
+            134,
+            9
+          ]
+        },
+        {
+          "id": "return",
+          "owner": "roof",
+          "label": "电源端的上方空隙",
+          "role": "slack",
+          "at": [
+            77.144,
+            89.75,
+            -10
+          ],
+          "size": [
+            29,
+            13,
+            42
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "roof-gap",
+          "owner": "tray",
+          "label": "前端折耳与后柱之间的顶部开放边",
+          "role": "window",
+          "at": [
+            -5.856,
+            90.75,
+            -8.804
+          ],
+          "size": [
+            116,
+            10,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -5.856,
+              90.75,
+              -8.804
+            ],
+            "size": [
+              116,
+              10,
+              1.2
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "flank",
+          "owner": "psu-shield",
+          "label": "机头右侧主板边缘开放缝",
+          "role": "window",
+          "at": [
+            66.444,
+            8.75,
+            8
+          ],
+          "size": [
+            5.7,
+            106,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              66.444,
+              8.75,
+              8
+            ],
+            "size": [
+              5.7,
+              106,
+              4
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "foot-gap",
+          "owner": "tray",
+          "label": "板底折返线前端的开放边",
+          "role": "window",
+          "at": [
+            46.344,
+            -93.7,
+            -8.804
+          ],
+          "size": [
+            21.3,
+            6.14,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              46.344,
+              -93.7,
+              -8.804
+            ],
+            "size": [
+              21.3,
+              6.14,
+              1.2
+            ]
+          },
+          "open": true
+        },
+        {
+          "id": "plate-cut",
+          "owner": "tray",
+          "label": "中架背板大窗",
+          "role": "window",
+          "at": [
+            -18.856,
+            0.75,
+            -8.804
+          ],
+          "size": [
+            118,
+            117,
+            22
+          ],
+          "axis": 2,
+          "gate": {
+            "at": [
+              -18.856,
+              0.75,
+              -8.804
+            ],
+            "size": [
+              118,
+              117,
+              1.2
+            ]
+          }
+        },
+        {
+          "id": "shield-lip",
+          "owner": "psu-shield",
+          "label": "电源折边与显卡侧网间隙",
+          "role": "window",
+          "at": [
+            85.144,
+            65.75,
+            -47.9
+          ],
+          "size": [
+            21,
+            22,
+            9.3
+          ],
+          "axis": 1,
+          "gate": {
+            "at": [
+              85.144,
+              65.75,
+              -47.9
+            ],
+            "size": [
+              21,
+              3,
+              9.3
+            ]
+          },
+          "open": true
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ac-bottom",
+          "label": "沿卡下侧接交流弯头",
+          "family": "ac",
+          "via": [
+            "ac-nose",
+            "ac-sill"
+          ],
+          "steps": [
+            "先放机尾延长线，从显卡下沿穿向机首，给尾套留直段。",
+            "按早期实装方向先将弯头插入电源，再把电源放在底托上。复核地极朝向，避开风扇和显卡线。"
+          ],
+          "evidence": [
+            "a-ac",
+            "a-sill"
+          ]
+        },
+        {
+          "id": "atx-right",
+          "label": "机首折回主板右缘",
+          "family": "atx",
+          "via": [
+            "pin-loop",
+            "atx-side"
+          ],
+          "steps": [
+            "先接主板端，沿内存侧绕回电源上方，靠模组接口收住余线。",
+            "同系列只看见短回弯。板边太窄时改从散热器外缘绕行，复核内存和侧板。"
+          ],
+          "evidence": [
+            "a-bend",
+            "b-front",
+            "b-end"
+          ]
+        },
+        {
+          "id": "upper-eps",
+          "label": "沿主板上方回到 CPU 辅助供电",
+          "family": "eps",
+          "via": [
+            "pin-loop",
+            "upper-loom"
+          ],
+          "steps": [
+            "顶扇未装时，先接入板端 EPS，顺上缘回引至电源。",
+            "原片仅看到共用主干，具体支线推定。扇框挡住时先调整出线侧，避免越过风扇。"
+          ],
+          "evidence": [
+            "a-ready",
+            "b-front"
+          ]
+        },
+        {
+          "id": "gpu-bottom",
+          "label": "绕隔热罩开放边至卡下方",
+          "family": "gpu",
+          "via": [
+            "gpu-bridge",
+            "gpu-sill"
+          ],
+          "steps": [
+            "插卡前先把电源端导线引到显卡面，绕过隔热罩外缘。",
+            "从卡底预留上插距离，接头直出段不能在底部被压扁。该早期实装只证明短卡的局部走法。"
+          ],
+          "evidence": [
+            "b-card",
+            "b-in"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "a-ac",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "显卡侧，未落位电源的下端接好弯头，线尾朝机尾。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 171,
+          "end": 172
+        },
+        {
+          "id": "a-sill",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "ac",
+          "visible": "direct",
+          "note": "电源落座后交流线在显卡下方从机首沿底面转向机尾，未见线芯内部。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "id": "a-bend",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板面在内存边收线，上方短弧和电源上端局部可见。没有依据确定所有插座。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 231,
+          "end": 232
+        },
+        {
+          "id": "b-front",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板侧，内存上方和机首有一组回折线，未展示电源端针位。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 227,
+          "end": 228
+        },
+        {
+          "id": "b-end",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板面正视，内存右上由电源上沿向下回弯，较细的一根沿侧边斜下。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 253,
+          "end": 254
+        },
+        {
+          "id": "a-ready",
+          "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+          "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+          "author": "Relaxing SFF（詹豆包额转载）",
+          "scope": "series",
+          "family": "harness",
+          "visible": "partial",
+          "note": "主板侧近景，电源上方一组线束向内存旁绕回，细支路靠近顶框。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 246,
+          "end": 247
+        },
+        {
+          "id": "b-card",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "白色独显未压到底，手握下沿供电接头，蓝色转接线可见。电源段在罩内。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 188,
+          "end": 189
+        },
+        {
+          "id": "b-in",
+          "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+          "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+          "author": "Anderの装机实验室",
+          "scope": "series",
+          "family": "gpu",
+          "visible": "partial",
+          "note": "显卡就位后接头朝下，卡下可见短段和蓝色排线。此处是 3060，不能证明 5070 能装。",
+          "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+          "start": 201,
+          "end": 202
+        }
+      ]
+    },
+    "keepouts": [
+      {
+        "owner": "psu-shield",
+        "label": "显卡侧隔热壁",
+        "min": [
+          69.644,
+          -80.75,
+          -42
+        ],
+        "max": [
+          70.444,
+          63.25,
+          40.9
+        ]
+      },
+      {
+        "owner": "psu-shield",
+        "label": "显卡侧折边",
+        "min": [
+          70.444,
+          -80.75,
+          -42
+        ],
+        "max": [
+          110.144,
+          63.25,
+          -41.2
+        ]
+      },
+      {
+        "owner": "psu-shield",
+        "label": "主板侧折边",
+        "min": [
+          70.444,
+          -80.75,
+          40.94
+        ],
+        "max": [
+          110.144,
+          63.25,
+          41.74
+        ]
+      },
+      {
+        "owner": "nose",
+        "label": "机头内壁",
+        "min": [
+          111.644,
+          -94.25,
+          -58.5
+        ],
+        "max": [
+          119.644,
+          95.75,
+          58.5
+        ]
+      },
+      {
+        "owner": "roof",
+        "label": "顶面",
+        "min": [
+          -103.856,
+          104.75,
+          -58.5
+        ],
+        "max": [
+          108.144,
+          107.25,
+          58.5
+        ]
+      },
+      {
+        "owner": "sole",
+        "label": "机底支承面",
+        "min": [
+          -103.856,
+          -105.75,
+          -58.5
+        ],
+        "max": [
+          108.144,
+          -97.75,
+          58.5
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架风扇侧",
+        "min": [
+          69.944,
+          -82.18,
+          -10.12
+        ],
+        "max": [
+          111.614,
+          -80.75,
+          41
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架交流口边缘",
+        "min": [
+          69.964,
+          -82.18,
+          -41
+        ],
+        "max": [
+          77.694,
+          -80.75,
+          -10.12
+        ]
+      },
+      {
+        "owner": "psu-seat",
+        "label": "下托架前壁连边",
+        "min": [
+          109.794,
+          -82.18,
+          -41
+        ],
+        "max": [
+          111.614,
+          -80.75,
+          -10.12
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架机尾竖边",
+        "min": [
+          -107.256,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          -91.056,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架机头竖边",
+        "min": [
+          51.144,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          66.064,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架上缘",
+        "min": [
+          -91.056,
+          68.55,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          84.5,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架下缘",
+        "min": [
+          -91.056,
+          -89.5,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          -84.95,
+          -8.204
+        ]
+      },
+      {
+        "owner": "tray",
+        "label": "中架下横梁",
+        "min": [
+          -91.056,
+          -75.55,
+          -9.404
+        ],
+        "max": [
+          51.144,
+          -73.05,
+          -8.204
+        ]
+      },
+      {
+        "owner": "riser-seat",
+        "label": "显卡侧插槽",
+        "min": [
+          -66.856,
+          58.75,
+          -22.5
+        ],
+        "max": [
+          22.394,
+          70.25,
+          -13.97
+        ]
+      },
+      {
+        "owner": "riser-base",
+        "label": "板侧引出板和保护胶",
+        "min": [
+          -69.556,
+          -82.35,
+          10.97
+        ],
+        "max": [
+          32.894,
+          -76.88,
+          21.39
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 1",
+        "min": [
+          -63.456,
+          -85.97,
+          15.58
+        ],
+        "max": [
+          23.144,
+          -81.83,
+          16.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 2",
+        "min": [
+          -63.456,
+          -88.97,
+          13.58
+        ],
+        "max": [
+          23.144,
+          -85.13,
+          16.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 3",
+        "min": [
+          -63.456,
+          -91.07,
+          9.58
+        ],
+        "max": [
+          23.144,
+          -88.13,
+          14.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 4",
+        "min": [
+          -63.456,
+          -92.27,
+          4.58
+        ],
+        "max": [
+          23.144,
+          -90.23,
+          10.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 5",
+        "min": [
+          -63.456,
+          -92.27,
+          -4.52
+        ],
+        "max": [
+          23.144,
+          -91.43,
+          5.42
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 6",
+        "min": [
+          -63.456,
+          -92.27,
+          -9.37
+        ],
+        "max": [
+          23.144,
+          -90.23,
+          -3.68
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 7",
+        "min": [
+          -63.456,
+          -91.07,
+          -11.72
+        ],
+        "max": [
+          23.144,
+          -86.83,
+          -8.53
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 8",
+        "min": [
+          -63.456,
+          -87.67,
+          -12.07
+        ],
+        "max": [
+          23.144,
+          -80.83,
+          -10.88
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 9",
+        "min": [
+          -63.456,
+          -81.67,
+          -12.12
+        ],
+        "max": [
+          23.144,
+          -65.83,
+          -11.23
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 10",
+        "min": [
+          -63.456,
+          -66.67,
+          -12.28
+        ],
+        "max": [
+          23.144,
+          -41.83,
+          -11.28
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 11",
+        "min": [
+          -63.456,
+          -42.67,
+          -12.39
+        ],
+        "max": [
+          23.144,
+          -13.83,
+          -11.44
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 12",
+        "min": [
+          -63.456,
+          -14.67,
+          -12.39
+        ],
+        "max": [
+          23.144,
+          14.17,
+          -11.41
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 13",
+        "min": [
+          -63.456,
+          13.33,
+          -12.25
+        ],
+        "max": [
+          23.144,
+          40.17,
+          -11.27
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 14",
+        "min": [
+          -63.456,
+          39.33,
+          -12.11
+        ],
+        "max": [
+          23.144,
+          60.17,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 15",
+        "min": [
+          -63.456,
+          59.33,
+          -12.02
+        ],
+        "max": [
+          23.144,
+          67.17,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 16",
+        "min": [
+          -63.456,
+          66.33,
+          -12.72
+        ],
+        "max": [
+          23.144,
+          71.99,
+          -11.18
+        ]
+      },
+      {
+        "owner": "riser-flex",
+        "label": "延长线折返 17",
+        "min": [
+          -63.456,
+          71.15,
+          -15.54
+        ],
+        "max": [
+          23.144,
+          72.67,
+          -11.88
+        ]
+      },
+      {
+        "owner": "alloy-vga",
+        "label": "通风网内表面",
+        "min": [
+          -107.266,
+          -97.67,
+          -58.5
+        ],
+        "max": [
+          111.554,
+          99.17,
+          -56.5
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -97.65,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          -86.85,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          88.35,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          99.15,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -86.85,
+          -56.37
+        ],
+        "max": [
+          -96.406,
+          88.35,
+          -54.31
+        ]
+      },
+      {
+        "owner": "rim-vga",
+        "label": "侧框内边",
+        "min": [
+          100.694,
+          -86.85,
+          -56.37
+        ],
+        "max": [
+          111.544,
+          88.35,
+          -54.31
+        ]
+      },
+      {
+        "owner": "alloy-mb",
+        "label": "通风网内表面",
+        "min": [
+          -107.266,
+          -97.67,
+          56.5
+        ],
+        "max": [
+          111.554,
+          99.17,
+          58.5
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -97.65,
+          54.31
+        ],
+        "max": [
+          111.544,
+          -86.85,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          88.35,
+          54.31
+        ],
+        "max": [
+          111.544,
+          99.15,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          -107.256,
+          -86.85,
+          54.31
+        ],
+        "max": [
+          -96.406,
+          88.35,
+          56.37
+        ]
+      },
+      {
+        "owner": "rim-mb",
+        "label": "侧框内边",
+        "min": [
+          100.694,
+          -86.85,
+          54.31
+        ],
+        "max": [
+          111.544,
+          88.35,
+          56.37
+        ]
+      }
+    ],
+    "assemblyGuide": [
+      {
+        "label": "卸下两面侧网",
+        "steps": [
+          "从边角掀起侧板，保留磁吸框。先检查主板、散热器与上扇的余量。",
+          "将双反排线接到主板，在下缘留好回弯再固定主板和卡端。"
+        ],
+        "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "ref": "磁吸侧板和硬件预览"
+      },
+      {
+        "label": "固定电源与卡端",
+        "steps": [
+          "将交流线沿底部接至电源，端口朝下，检查风扇前方的开口。再接主板供电、开机线和 USB-C。",
+          "先将显卡供电穿到卡下沿。将卡向上推入转接座，确认后挡板折耳受力，再锁压条。",
+          "确认插头、扇叶、隔热罩和侧网之间没有夹线。换钢网前要先拿下铝板。"
+        ],
+        "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+        "ref": "隔热罩和风扇位置图"
+      }
+    ],
+    "version": 1,
+    "layout": "riser",
+    "revision": "Sparrow-MQ5 · USB-C · 铝网",
+    "sideInnerZ": {
+      "positive": 56.5,
+      "negative": -56.5
+    },
+    "size": [
+      235,
+      213,
+      117
+    ],
+    "center": [
+      2.144,
+      0.75,
+      0
+    ],
+    "formats": [
+      "Mini-ITX"
+    ],
+    "maxW": 170,
+    "maxH": 170,
+    "maxAir": 48,
+    "maxGpu": 178,
+    "gpuH": 125,
+    "gpuD": 43,
+    "gpuSupport": [],
+    "psuLengthBasis": "reference",
+    "maxPsu": 165,
+    "power": [
+      "Flex ATX"
+    ],
+    "topRad": 0,
+    "rearRad": 0,
+    "sideRad": [],
+    "fanSizes": [
+      80,
+      92
+    ],
+    "fanPos": "顶面 9015 一把或 8010 两把。按 82.5 mm 和 71.5 mm 孔距登记，厚度包含防振垫。",
+    "desc": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+    "manual": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+    "mounts": {
+      "board": {
+        "at": [
+          -105.356,
+          82.65,
+          -0.15
+        ],
+        "posts": [
+          {
+            "id": "post-1",
+            "seat": 1
+          },
+          {
+            "id": "post-2",
+            "seat": 2
+          },
+          {
+            "id": "post-3",
+            "seat": 3
+          },
+          {
+            "id": "post-4",
+            "seat": 4
+          }
+        ],
+        "holes": [
+          [
+            -72.336,
+            76.3,
+            -2.204
+          ],
+          [
+            59.744,
+            76.3,
+            -2.204
+          ],
+          [
+            -95.196,
+            -81.18,
+            -2.204
+          ],
+          [
+            59.744,
+            -81.18,
+            -2.204
+          ]
+        ],
+        "io": {
+          "min": [
+            -115.356,
+            -77.25,
+            -5.2
+          ],
+          "max": [
+            -107.356,
+            88.55,
+            45.1
+          ]
+        },
+        "owner": "tray",
+        "trayZ": -8.204
+      },
+      "gpu": {
+        "at": [
+          -108.356,
+          65.95,
+          -14.25
+        ],
+        "slots": 2,
+        "owner": "gpu-seat",
+        "riser": {
+          "owner": "riser-seat",
+          "at": [
+            -22.221,
+            65.95,
+            -18.2
+          ],
+          "along": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "face": "pegTip",
+          "gen": 4,
+          "lanes": 16,
+          "host": {
+            "owner": "riser-host",
+            "at": [
+              -18.256,
+              -79.61,
+              3.971
+            ]
+          },
+          "positions": [
+            {
+              "hide": [],
+              "id": "standard",
+              "label": "上置反向卡座 · 双槽",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "maxGpu": 178,
+              "gpuD": 43,
+              "firstSlot": 0,
+              "show": []
+            }
+          ]
+        }
+      },
+      "psu": {
+        "at": [
+          91.144,
+          -80.75,
+          0
+        ],
+        "into": [
+          0,
+          1,
+          0
+        ],
+        "owner": "psu-seat",
+        "gpuBay": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "wall": 111.644,
+          "divider": "psu-shield",
+          "tolerance": 2
+        },
+        "across": [
+          0,
+          0,
+          -1
+        ],
+        "fasteners": {
+          "length": 5,
+          "sheet": 1.43,
+          "diameter": 3,
+          "points": [
+            [
+              -36.4,
+              -15.7
+            ],
+            [
+              -25.5,
+              -16.5
+            ],
+            [
+              35,
+              -15.7
+            ],
+            [
+              35,
+              16.4
+            ]
+          ]
+        },
+        "positions": [
+          {
+            "id": "upright",
+            "label": "机首竖装",
+            "note": "朝底交流面。165 mm 为参考深度，模组端仍须核线束和顶扇。",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "factors": [
+              "Flex ATX"
+            ],
+            "depth": [
+              120,
+              165
+            ],
+            "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case"
+          }
+        ],
+        "ac": {
+          "at": [
+            -79.856,
+            -77.25,
+            -32
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "radius": 2.645,
+          "plug": "ac-plug",
+          "plugAt": [
+            93.744,
+            -83.75,
+            -26.1
+          ],
+          "plugAxis": [
+            0,
+            1,
+            0
+          ],
+          "exit": [
+            66.644,
+            -91,
+            -26.1
+          ],
+          "exitAxis": [
+            -1,
+            0,
+            0
+          ]
+        }
+      },
+      "fans": [
+        {
+          "at": [
+            -25.356,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "single",
+          "label": "中央薄扇 · 92 mm",
+          "size": 92,
+          "pitch": 82.5,
+          "group": "roof",
+          "maxThickness": 15,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            -52.856,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "pair-rear",
+          "label": "机尾薄扇 · 80 mm",
+          "size": 80,
+          "pitch": 71.5,
+          "group": "roof",
+          "maxThickness": 10,
+          "flow": "exhaust"
+        },
+        {
+          "at": [
+            29.644,
+            104.75,
+            0
+          ],
+          "into": [
+            0,
+            -1,
+            0
+          ],
+          "owner": "roof",
+          "id": "pair-front",
+          "label": "机首薄扇 · 80 mm",
+          "size": 80,
+          "pitch": 71.5,
+          "group": "roof",
+          "maxThickness": 10,
+          "flow": "exhaust"
+        }
+      ],
+      "radiators": []
+    },
+    "groups": {
+      "open": [
+        "alloy-mb",
+        "inox-mb",
+        "alloy-vga",
+        "inox-vga"
+      ],
+      "frame": [
+        "alloy-mb",
+        "inox-mb",
+        "alloy-vga",
+        "inox-vga",
+        "ac-line",
+        "ac-plug",
+        "key-lead",
+        "typee",
+        "drive-cage",
+        "rim-mb",
+        "magnet-mb",
+        "rim-fix-mb",
+        "rim-vga",
+        "magnet-vga",
+        "rim-fix-vga",
+        "psu-shield",
+        "riser-flex"
+      ],
+      "sideBracket": [
+        "rim-mb",
+        "magnet-mb",
+        "rim-fix-mb",
+        "rim-vga",
+        "magnet-vga",
+        "rim-fix-vga"
+      ],
+      "rearBracket": [
+        "gpu-seat",
+        "gpu-clamp"
+      ],
+      "top": [
+        "roof"
+      ],
+      "front": [
+        "nose",
+        "key",
+        "key-pcb",
+        "key-lead",
+        "typec",
+        "typee"
+      ],
+      "bottom": [
+        "sole",
+        "foot",
+        "sole-fix"
+      ],
+      "power": [
+        "ac-inlet",
+        "psu-seat",
+        "psu-shield",
+        "ac-boot",
+        "ac-line",
+        "ac-plug"
+      ],
+      "back": [
+        "rear-wall",
+        "rear-pin",
+        "ac-inlet"
+      ],
+      "looseCable": [
+        "ac-line",
+        "ac-plug",
+        "key-lead",
+        "typee"
+      ],
+      "accessories": [
+        "drive-cage"
+      ]
+    },
+    "notes": [
+      "仅指有前置 Type-C 的 5.6 L 修订。机身不含脚垫与突出压条。",
+      "显卡按去掉挡片的 178 × 125 × 43 mm 判断，带挡片的 188 × 140 mm 不是卡身限值。",
+      "显卡反向安装，排线和供电插头另占空间。实际卡尾与交流端、隔热板均需核对。",
+      "Flex ATX 标称版型，165 mm 为试装参考。壳内肩、隔热板与紧固位置按图估计，余量小于 2 mm 不能确认实物可装。",
+      "未见原生冷排、40 mm 风扇和独立背仓。盘架为选配结构，须检查内存、线束和显卡。"
+    ],
+    "profiles": {
+      "version": 1,
+      "default": "alloy",
+      "options": [
+        {
+          "id": "alloy",
+          "label": "铝合金圆孔板",
+          "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "inox-mb",
+            "inox-vga",
+            "drive-cage"
+          ],
+          "example": {
+            "caseProfile": "alloy",
+            "chassis": "cooj-mq5",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "cooler": "deepcool-an400",
+            "gpu": "igame-rtx-5070-mini",
+            "psu": "enhance-enp-8345l",
+            "fan": "id-cooling-no-9215",
+            "fanSlot": "single",
+            "fans": [
+              {
+                "slot": "single",
+                "id": "id-cooling-no-9215",
+                "quarter": 0
+              }
+            ],
+            "riserMount": "standard",
+            "omitCard": true
+          }
+        },
+        {
+          "id": "inox",
+          "label": "不锈钢细网",
+          "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": [
+            "alloy-mb",
+            "alloy-vga",
+            "drive-cage"
+          ],
+          "example": {
+            "caseProfile": "inox",
+            "chassis": "cooj-mq5",
+            "board": "asrock-b850i-lightning-wifi",
+            "cpu": "ryzen-5-9600x",
+            "memory": "kvr56u46bs8-16",
+            "count": 2,
+            "cooler": "deepcool-an400",
+            "gpu": "igame-rtx-5070-mini",
+            "psu": "enhance-enp-8345l",
+            "fan": "id-cooling-no-9215",
+            "fanSlot": "single",
+            "fans": [
+              {
+                "slot": "single",
+                "id": "id-cooling-no-9215",
+                "quarter": 0
+              }
+            ],
+            "riserMount": "standard",
+            "omitCard": true
+          },
+          "spec": {
+            "frontIO": [
+              {
+                "at": [
+                  111.134,
+                  64.75,
+                  42.51
+                ],
+                "axis": [
+                  -1,
+                  0,
+                  0
+                ],
+                "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "hide": [
+                  "key-lead"
+                ],
+                "radius": 1.33,
+                "type": "panel",
+                "pins": 2
+              },
+              {
+                "at": [
+                  94.144,
+                  94.75,
+                  46.1
+                ],
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "source": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "hide": [
+                  "typee"
+                ],
+                "radius": 2.259,
+                "type": "typeE"
+              }
+            ],
+            "routing": {
+              "version": 1,
+              "separateWires": true,
+              "zones": [
+                {
+                  "id": "ac-sill",
+                  "owner": "sole",
+                  "label": "交流口与机首弯头之间",
+                  "role": "channel",
+                  "at": [
+                    -10.856,
+                    -87.25,
+                    -31
+                  ],
+                  "size": [
+                    130,
+                    16,
+                    23
+                  ]
+                },
+                {
+                  "id": "gpu-sill",
+                  "owner": "sole",
+                  "label": "显卡下沿的插头空间",
+                  "role": "channel",
+                  "at": [
+                    -7.856,
+                    -67.25,
+                    -30
+                  ],
+                  "size": [
+                    143,
+                    24,
+                    35
+                  ]
+                },
+                {
+                  "id": "upper-loom",
+                  "owner": "roof",
+                  "label": "主板上缘与顶扇外缘",
+                  "role": "channel",
+                  "at": [
+                    -19.856,
+                    87.75,
+                    43
+                  ],
+                  "size": [
+                    153,
+                    10,
+                    17
+                  ]
+                },
+                {
+                  "id": "pin-loop",
+                  "owner": "psu-seat",
+                  "label": "模组口向主板面回弯区",
+                  "role": "slack",
+                  "at": [
+                    70.144,
+                    74.75,
+                    30
+                  ],
+                  "size": [
+                    37,
+                    20,
+                    41
+                  ]
+                },
+                {
+                  "id": "atx-side",
+                  "owner": "psu-shield",
+                  "label": "主板边缘到电源罩之间",
+                  "role": "channel",
+                  "at": [
+                    66.144,
+                    25.75,
+                    24
+                  ],
+                  "size": [
+                    6,
+                    85,
+                    36
+                  ]
+                },
+                {
+                  "id": "ac-nose",
+                  "owner": "ac-inlet",
+                  "label": "后窗线尾过渡",
+                  "role": "slack",
+                  "at": [
+                    -74.856,
+                    -81.25,
+                    -31
+                  ],
+                  "size": [
+                    20,
+                    22,
+                    20
+                  ]
+                },
+                {
+                  "id": "gpu-bridge",
+                  "owner": "psu-shield",
+                  "label": "显卡侧隔热罩外缘",
+                  "role": "channel",
+                  "at": [
+                    73.144,
+                    -3.25,
+                    -48
+                  ],
+                  "size": [
+                    19,
+                    134,
+                    9
+                  ]
+                },
+                {
+                  "id": "return",
+                  "owner": "roof",
+                  "label": "电源端的上方空隙",
+                  "role": "slack",
+                  "at": [
+                    77.144,
+                    89.75,
+                    -10
+                  ],
+                  "size": [
+                    29,
+                    13,
+                    42
+                  ]
+                }
+              ],
+              "passages": [
+                {
+                  "id": "roof-gap",
+                  "owner": "tray",
+                  "label": "前端折耳与后柱之间的顶部开放边",
+                  "role": "window",
+                  "at": [
+                    -5.856,
+                    90.75,
+                    -8.804
+                  ],
+                  "size": [
+                    116,
+                    10,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -5.856,
+                      90.75,
+                      -8.804
+                    ],
+                    "size": [
+                      116,
+                      10,
+                      1.2
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "flank",
+                  "owner": "psu-shield",
+                  "label": "机头右侧主板边缘开放缝",
+                  "role": "window",
+                  "at": [
+                    66.444,
+                    8.75,
+                    8
+                  ],
+                  "size": [
+                    5.7,
+                    106,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      66.444,
+                      8.75,
+                      8
+                    ],
+                    "size": [
+                      5.7,
+                      106,
+                      4
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "foot-gap",
+                  "owner": "tray",
+                  "label": "板底折返线前端的开放边",
+                  "role": "window",
+                  "at": [
+                    46.344,
+                    -93.7,
+                    -8.804
+                  ],
+                  "size": [
+                    21.3,
+                    6.14,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      46.344,
+                      -93.7,
+                      -8.804
+                    ],
+                    "size": [
+                      21.3,
+                      6.14,
+                      1.2
+                    ]
+                  },
+                  "open": true
+                },
+                {
+                  "id": "plate-cut",
+                  "owner": "tray",
+                  "label": "中架背板大窗",
+                  "role": "window",
+                  "at": [
+                    -18.856,
+                    0.75,
+                    -8.804
+                  ],
+                  "size": [
+                    118,
+                    117,
+                    22
+                  ],
+                  "axis": 2,
+                  "gate": {
+                    "at": [
+                      -18.856,
+                      0.75,
+                      -8.804
+                    ],
+                    "size": [
+                      118,
+                      117,
+                      1.2
+                    ]
+                  }
+                },
+                {
+                  "id": "shield-lip",
+                  "owner": "psu-shield",
+                  "label": "电源折边与显卡侧网间隙",
+                  "role": "window",
+                  "at": [
+                    85.144,
+                    65.75,
+                    -47.9
+                  ],
+                  "size": [
+                    21,
+                    22,
+                    9.3
+                  ],
+                  "axis": 1,
+                  "gate": {
+                    "at": [
+                      85.144,
+                      65.75,
+                      -47.9
+                    ],
+                    "size": [
+                      21,
+                      3,
+                      9.3
+                    ]
+                  },
+                  "open": true
+                }
+              ],
+              "patterns": [
+                {
+                  "id": "ac-bottom",
+                  "label": "沿卡下侧接交流弯头",
+                  "family": "ac",
+                  "via": [
+                    "ac-nose",
+                    "ac-sill"
+                  ],
+                  "steps": [
+                    "先放机尾延长线，从显卡下沿穿向机首，给尾套留直段。",
+                    "按早期实装方向先将弯头插入电源，再把电源放在底托上。复核地极朝向，避开风扇和显卡线。"
+                  ],
+                  "evidence": [
+                    "a-ac",
+                    "a-sill"
+                  ]
+                },
+                {
+                  "id": "atx-right",
+                  "label": "机首折回主板右缘",
+                  "family": "atx",
+                  "via": [
+                    "pin-loop",
+                    "atx-side"
+                  ],
+                  "steps": [
+                    "先接主板端，沿内存侧绕回电源上方，靠模组接口收住余线。",
+                    "同系列只看见短回弯。板边太窄时改从散热器外缘绕行，复核内存和侧板。"
+                  ],
+                  "evidence": [
+                    "a-bend",
+                    "b-front",
+                    "b-end"
+                  ]
+                },
+                {
+                  "id": "upper-eps",
+                  "label": "沿主板上方回到 CPU 辅助供电",
+                  "family": "eps",
+                  "via": [
+                    "pin-loop",
+                    "upper-loom"
+                  ],
+                  "steps": [
+                    "顶扇未装时，先接入板端 EPS，顺上缘回引至电源。",
+                    "原片仅看到共用主干，具体支线推定。扇框挡住时先调整出线侧，避免越过风扇。"
+                  ],
+                  "evidence": [
+                    "a-ready",
+                    "b-front"
+                  ]
+                },
+                {
+                  "id": "gpu-bottom",
+                  "label": "绕隔热罩开放边至卡下方",
+                  "family": "gpu",
+                  "via": [
+                    "gpu-bridge",
+                    "gpu-sill"
+                  ],
+                  "steps": [
+                    "插卡前先把电源端导线引到显卡面，绕过隔热罩外缘。",
+                    "从卡底预留上插距离，接头直出段不能在底部被压扁。该早期实装只证明短卡的局部走法。"
+                  ],
+                  "evidence": [
+                    "b-card",
+                    "b-in"
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "id": "a-ac",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "显卡侧，未落位电源的下端接好弯头，线尾朝机尾。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 171,
+                  "end": 172
+                },
+                {
+                  "id": "a-sill",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "ac",
+                  "visible": "direct",
+                  "note": "电源落座后交流线在显卡下方从机首沿底面转向机尾，未见线芯内部。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 186,
+                  "end": 187
+                },
+                {
+                  "id": "a-bend",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板面在内存边收线，上方短弧和电源上端局部可见。没有依据确定所有插座。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 231,
+                  "end": 232
+                },
+                {
+                  "id": "b-front",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板侧，内存上方和机首有一组回折线，未展示电源端针位。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 227,
+                  "end": 228
+                },
+                {
+                  "id": "b-end",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板面正视，内存右上由电源上沿向下回弯，较细的一根沿侧边斜下。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 253,
+                  "end": 254
+                },
+                {
+                  "id": "a-ready",
+                  "url": "https://www.bilibili.com/video/BV1124y127Fw/",
+                  "build": "银色 MQ5 / Z590i / RX 5600 XT ITX",
+                  "author": "Relaxing SFF（詹豆包额转载）",
+                  "scope": "series",
+                  "family": "harness",
+                  "visible": "partial",
+                  "note": "主板侧近景，电源上方一组线束向内存旁绕回，细支路靠近顶框。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 246,
+                  "end": 247
+                },
+                {
+                  "id": "b-card",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "白色独显未压到底，手握下沿供电接头，蓝色转接线可见。电源段在罩内。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 188,
+                  "end": 189
+                },
+                {
+                  "id": "b-in",
+                  "url": "https://www.bilibili.com/video/BV1184y1H7R8/",
+                  "build": "深色 MQ5 / B760i / iGame RTX 3060 Mini",
+                  "author": "Anderの装机实验室",
+                  "scope": "series",
+                  "family": "gpu",
+                  "visible": "partial",
+                  "note": "显卡就位后接头朝下，卡下可见短段和蓝色排线。此处是 3060，不能证明 5070 能装。",
+                  "layout": "早期 MQ5 · 顶扇向上、机首 Flex、主板和显卡背靠背",
+                  "start": 201,
+                  "end": 202
+                }
+              ]
+            },
+            "keepouts": [
+              {
+                "owner": "psu-shield",
+                "label": "显卡侧隔热壁",
+                "min": [
+                  69.644,
+                  -80.75,
+                  -42
+                ],
+                "max": [
+                  70.444,
+                  63.25,
+                  40.9
+                ]
+              },
+              {
+                "owner": "psu-shield",
+                "label": "显卡侧折边",
+                "min": [
+                  70.444,
+                  -80.75,
+                  -42
+                ],
+                "max": [
+                  110.144,
+                  63.25,
+                  -41.2
+                ]
+              },
+              {
+                "owner": "psu-shield",
+                "label": "主板侧折边",
+                "min": [
+                  70.444,
+                  -80.75,
+                  40.94
+                ],
+                "max": [
+                  110.144,
+                  63.25,
+                  41.74
+                ]
+              },
+              {
+                "owner": "nose",
+                "label": "机头内壁",
+                "min": [
+                  111.644,
+                  -94.25,
+                  -58.5
+                ],
+                "max": [
+                  119.644,
+                  95.75,
+                  58.5
+                ]
+              },
+              {
+                "owner": "roof",
+                "label": "顶面",
+                "min": [
+                  -103.856,
+                  104.75,
+                  -58.5
+                ],
+                "max": [
+                  108.144,
+                  107.25,
+                  58.5
+                ]
+              },
+              {
+                "owner": "sole",
+                "label": "机底支承面",
+                "min": [
+                  -103.856,
+                  -105.75,
+                  -58.5
+                ],
+                "max": [
+                  108.144,
+                  -97.75,
+                  58.5
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架风扇侧",
+                "min": [
+                  69.944,
+                  -82.18,
+                  -10.12
+                ],
+                "max": [
+                  111.614,
+                  -80.75,
+                  41
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架交流口边缘",
+                "min": [
+                  69.964,
+                  -82.18,
+                  -41
+                ],
+                "max": [
+                  77.694,
+                  -80.75,
+                  -10.12
+                ]
+              },
+              {
+                "owner": "psu-seat",
+                "label": "下托架前壁连边",
+                "min": [
+                  109.794,
+                  -82.18,
+                  -41
+                ],
+                "max": [
+                  111.614,
+                  -80.75,
+                  -10.12
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架机尾竖边",
+                "min": [
+                  -107.256,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  -91.056,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架机头竖边",
+                "min": [
+                  51.144,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  66.064,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架上缘",
+                "min": [
+                  -91.056,
+                  68.55,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  84.5,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架下缘",
+                "min": [
+                  -91.056,
+                  -89.5,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  -84.95,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "tray",
+                "label": "中架下横梁",
+                "min": [
+                  -91.056,
+                  -75.55,
+                  -9.404
+                ],
+                "max": [
+                  51.144,
+                  -73.05,
+                  -8.204
+                ]
+              },
+              {
+                "owner": "riser-seat",
+                "label": "显卡侧插槽",
+                "min": [
+                  -66.856,
+                  58.75,
+                  -22.5
+                ],
+                "max": [
+                  22.394,
+                  70.25,
+                  -13.97
+                ]
+              },
+              {
+                "owner": "riser-base",
+                "label": "板侧引出板和保护胶",
+                "min": [
+                  -69.556,
+                  -82.35,
+                  10.97
+                ],
+                "max": [
+                  32.894,
+                  -76.88,
+                  21.39
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 1",
+                "min": [
+                  -63.456,
+                  -85.97,
+                  15.58
+                ],
+                "max": [
+                  23.144,
+                  -81.83,
+                  16.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 2",
+                "min": [
+                  -63.456,
+                  -88.97,
+                  13.58
+                ],
+                "max": [
+                  23.144,
+                  -85.13,
+                  16.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 3",
+                "min": [
+                  -63.456,
+                  -91.07,
+                  9.58
+                ],
+                "max": [
+                  23.144,
+                  -88.13,
+                  14.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 4",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  4.58
+                ],
+                "max": [
+                  23.144,
+                  -90.23,
+                  10.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 5",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  -4.52
+                ],
+                "max": [
+                  23.144,
+                  -91.43,
+                  5.42
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 6",
+                "min": [
+                  -63.456,
+                  -92.27,
+                  -9.37
+                ],
+                "max": [
+                  23.144,
+                  -90.23,
+                  -3.68
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 7",
+                "min": [
+                  -63.456,
+                  -91.07,
+                  -11.72
+                ],
+                "max": [
+                  23.144,
+                  -86.83,
+                  -8.53
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 8",
+                "min": [
+                  -63.456,
+                  -87.67,
+                  -12.07
+                ],
+                "max": [
+                  23.144,
+                  -80.83,
+                  -10.88
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 9",
+                "min": [
+                  -63.456,
+                  -81.67,
+                  -12.12
+                ],
+                "max": [
+                  23.144,
+                  -65.83,
+                  -11.23
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 10",
+                "min": [
+                  -63.456,
+                  -66.67,
+                  -12.28
+                ],
+                "max": [
+                  23.144,
+                  -41.83,
+                  -11.28
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 11",
+                "min": [
+                  -63.456,
+                  -42.67,
+                  -12.39
+                ],
+                "max": [
+                  23.144,
+                  -13.83,
+                  -11.44
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 12",
+                "min": [
+                  -63.456,
+                  -14.67,
+                  -12.39
+                ],
+                "max": [
+                  23.144,
+                  14.17,
+                  -11.41
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 13",
+                "min": [
+                  -63.456,
+                  13.33,
+                  -12.25
+                ],
+                "max": [
+                  23.144,
+                  40.17,
+                  -11.27
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 14",
+                "min": [
+                  -63.456,
+                  39.33,
+                  -12.11
+                ],
+                "max": [
+                  23.144,
+                  60.17,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 15",
+                "min": [
+                  -63.456,
+                  59.33,
+                  -12.02
+                ],
+                "max": [
+                  23.144,
+                  67.17,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 16",
+                "min": [
+                  -63.456,
+                  66.33,
+                  -12.72
+                ],
+                "max": [
+                  23.144,
+                  71.99,
+                  -11.18
+                ]
+              },
+              {
+                "owner": "riser-flex",
+                "label": "延长线折返 17",
+                "min": [
+                  -63.456,
+                  71.15,
+                  -15.54
+                ],
+                "max": [
+                  23.144,
+                  72.67,
+                  -11.88
+                ]
+              },
+              {
+                "owner": "inox-vga",
+                "label": "通风网内表面",
+                "min": [
+                  -107.266,
+                  -97.67,
+                  -58.5
+                ],
+                "max": [
+                  111.554,
+                  99.17,
+                  -57.66
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -97.65,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  -86.85,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  88.35,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  99.15,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -86.85,
+                  -56.37
+                ],
+                "max": [
+                  -96.406,
+                  88.35,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "rim-vga",
+                "label": "侧框内边",
+                "min": [
+                  100.694,
+                  -86.85,
+                  -56.37
+                ],
+                "max": [
+                  111.544,
+                  88.35,
+                  -54.31
+                ]
+              },
+              {
+                "owner": "inox-mb",
+                "label": "通风网内表面",
+                "min": [
+                  -107.266,
+                  -97.67,
+                  57.66
+                ],
+                "max": [
+                  111.554,
+                  99.17,
+                  58.5
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -97.65,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  -86.85,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  88.35,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  99.15,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  -107.256,
+                  -86.85,
+                  54.31
+                ],
+                "max": [
+                  -96.406,
+                  88.35,
+                  56.37
+                ]
+              },
+              {
+                "owner": "rim-mb",
+                "label": "侧框内边",
+                "min": [
+                  100.694,
+                  -86.85,
+                  54.31
+                ],
+                "max": [
+                  111.544,
+                  88.35,
+                  56.37
+                ]
+              }
+            ],
+            "assemblyGuide": [
+              {
+                "label": "卸下两面侧网",
+                "steps": [
+                  "从边角掀起侧板，保留磁吸框。先检查主板、散热器与上扇的余量。",
+                  "将双反排线接到主板，在下缘留好回弯再固定主板和卡端。"
+                ],
+                "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "ref": "磁吸侧板和硬件预览"
+              },
+              {
+                "label": "固定电源与卡端",
+                "steps": [
+                  "将交流线沿底部接至电源，端口朝下，检查风扇前方的开口。再接主板供电、开机线和 USB-C。",
+                  "先将显卡供电穿到卡下沿。将卡向上推入转接座，确认后挡板折耳受力，再锁压条。",
+                  "确认插头、扇叶、隔热罩和侧网之间没有夹线。换钢网前要先拿下铝板。"
+                ],
+                "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+                "ref": "隔热罩和风扇位置图"
+              }
+            ],
+            "version": 1,
+            "layout": "riser",
+            "revision": "Sparrow-MQ5 · USB-C · 钢网",
+            "sideInnerZ": {
+              "positive": 57.66,
+              "negative": -57.66
+            },
+            "size": [
+              235,
+              213,
+              117
+            ],
+            "center": [
+              2.144,
+              0.75,
+              0
+            ],
+            "formats": [
+              "Mini-ITX"
+            ],
+            "maxW": 170,
+            "maxH": 170,
+            "maxAir": 48,
+            "maxGpu": 178,
+            "gpuH": 125,
+            "gpuD": 43,
+            "gpuSupport": [],
+            "psuLengthBasis": "reference",
+            "maxPsu": 165,
+            "power": [
+              "Flex ATX"
+            ],
+            "topRad": 0,
+            "rearRad": 0,
+            "sideRad": [],
+            "fanSizes": [
+              80,
+              92
+            ],
+            "fanPos": "顶面 9015 一把或 8010 两把。按 82.5 mm 和 71.5 mm 孔距登记，厚度包含防振垫。",
+            "desc": "COOJ Sparrow-MQ5 5.6 L，银色现行 USB-C 版。默认铝合金侧板、PCIe 4.0 ×16 双反向线。钢网为可选替代。风扇、主板、显卡、电源、硬盘均须自备。按厂图和装机照片还原，框内铣深、挂位、罩板、锁点及线束按结构推定，后窗轴向约有 ±2 mm 不确定度。",
+            "manual": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case",
+            "mounts": {
+              "board": {
+                "at": [
+                  -105.356,
+                  82.65,
+                  -0.15
+                ],
+                "posts": [
+                  {
+                    "id": "post-1",
+                    "seat": 1
+                  },
+                  {
+                    "id": "post-2",
+                    "seat": 2
+                  },
+                  {
+                    "id": "post-3",
+                    "seat": 3
+                  },
+                  {
+                    "id": "post-4",
+                    "seat": 4
+                  }
+                ],
+                "holes": [
+                  [
+                    -72.336,
+                    76.3,
+                    -2.204
+                  ],
+                  [
+                    59.744,
+                    76.3,
+                    -2.204
+                  ],
+                  [
+                    -95.196,
+                    -81.18,
+                    -2.204
+                  ],
+                  [
+                    59.744,
+                    -81.18,
+                    -2.204
+                  ]
+                ],
+                "io": {
+                  "min": [
+                    -115.356,
+                    -77.25,
+                    -5.2
+                  ],
+                  "max": [
+                    -107.356,
+                    88.55,
+                    45.1
+                  ]
+                },
+                "owner": "tray",
+                "trayZ": -8.204
+              },
+              "gpu": {
+                "at": [
+                  -108.356,
+                  65.95,
+                  -14.25
+                ],
+                "slots": 2,
+                "owner": "gpu-seat",
+                "riser": {
+                  "owner": "riser-seat",
+                  "at": [
+                    -22.221,
+                    65.95,
+                    -18.2
+                  ],
+                  "along": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "up": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "face": "pegTip",
+                  "gen": 4,
+                  "lanes": 16,
+                  "host": {
+                    "owner": "riser-host",
+                    "at": [
+                      -18.256,
+                      -79.61,
+                      3.971
+                    ]
+                  },
+                  "positions": [
+                    {
+                      "hide": [],
+                      "id": "standard",
+                      "label": "上置反向卡座 · 双槽",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "maxGpu": 178,
+                      "gpuD": 43,
+                      "firstSlot": 0,
+                      "show": []
+                    }
+                  ]
+                }
+              },
+              "psu": {
+                "at": [
+                  91.144,
+                  -80.75,
+                  0
+                ],
+                "into": [
+                  0,
+                  1,
+                  0
+                ],
+                "owner": "psu-seat",
+                "gpuBay": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "wall": 111.644,
+                  "divider": "psu-shield",
+                  "tolerance": 2
+                },
+                "across": [
+                  0,
+                  0,
+                  -1
+                ],
+                "fasteners": {
+                  "length": 5,
+                  "sheet": 1.43,
+                  "diameter": 3,
+                  "points": [
+                    [
+                      -36.4,
+                      -15.7
+                    ],
+                    [
+                      -25.5,
+                      -16.5
+                    ],
+                    [
+                      35,
+                      -15.7
+                    ],
+                    [
+                      35,
+                      16.4
+                    ]
+                  ]
+                },
+                "positions": [
+                  {
+                    "id": "upright",
+                    "label": "机首竖装",
+                    "note": "朝底交流面。165 mm 为参考深度，模组端仍须核线束和顶扇。",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "factors": [
+                      "Flex ATX"
+                    ],
+                    "depth": [
+                      120,
+                      165
+                    ],
+                    "url": "https://cooj.cc/products/sparrow-mq5-5-5l-one-piece-aluminum-itx-pc-case"
+                  }
+                ],
+                "ac": {
+                  "at": [
+                    -79.856,
+                    -77.25,
+                    -32
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "radius": 2.645,
+                  "plug": "ac-plug",
+                  "plugAt": [
+                    93.744,
+                    -83.75,
+                    -26.1
+                  ],
+                  "plugAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "exit": [
+                    66.644,
+                    -91,
+                    -26.1
+                  ],
+                  "exitAxis": [
+                    -1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "fans": [
+                {
+                  "at": [
+                    -25.356,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "single",
+                  "label": "中央薄扇 · 92 mm",
+                  "size": 92,
+                  "pitch": 82.5,
+                  "group": "roof",
+                  "maxThickness": 15,
+                  "flow": "exhaust"
+                },
+                {
+                  "at": [
+                    -52.856,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "pair-rear",
+                  "label": "机尾薄扇 · 80 mm",
+                  "size": 80,
+                  "pitch": 71.5,
+                  "group": "roof",
+                  "maxThickness": 10,
+                  "flow": "exhaust"
+                },
+                {
+                  "at": [
+                    29.644,
+                    104.75,
+                    0
+                  ],
+                  "into": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "owner": "roof",
+                  "id": "pair-front",
+                  "label": "机首薄扇 · 80 mm",
+                  "size": 80,
+                  "pitch": 71.5,
+                  "group": "roof",
+                  "maxThickness": 10,
+                  "flow": "exhaust"
+                }
+              ],
+              "radiators": []
+            },
+            "groups": {
+              "open": [
+                "alloy-mb",
+                "inox-mb",
+                "alloy-vga",
+                "inox-vga"
+              ],
+              "frame": [
+                "alloy-mb",
+                "inox-mb",
+                "alloy-vga",
+                "inox-vga",
+                "ac-line",
+                "ac-plug",
+                "key-lead",
+                "typee",
+                "drive-cage",
+                "rim-mb",
+                "magnet-mb",
+                "rim-fix-mb",
+                "rim-vga",
+                "magnet-vga",
+                "rim-fix-vga",
+                "psu-shield",
+                "riser-flex"
+              ],
+              "sideBracket": [
+                "rim-mb",
+                "magnet-mb",
+                "rim-fix-mb",
+                "rim-vga",
+                "magnet-vga",
+                "rim-fix-vga"
+              ],
+              "rearBracket": [
+                "gpu-seat",
+                "gpu-clamp"
+              ],
+              "top": [
+                "roof"
+              ],
+              "front": [
+                "nose",
+                "key",
+                "key-pcb",
+                "key-lead",
+                "typec",
+                "typee"
+              ],
+              "bottom": [
+                "sole",
+                "foot",
+                "sole-fix"
+              ],
+              "power": [
+                "ac-inlet",
+                "psu-seat",
+                "psu-shield",
+                "ac-boot",
+                "ac-line",
+                "ac-plug"
+              ],
+              "back": [
+                "rear-wall",
+                "rear-pin",
+                "ac-inlet"
+              ],
+              "looseCable": [
+                "ac-line",
+                "ac-plug",
+                "key-lead",
+                "typee"
+              ],
+              "accessories": [
+                "drive-cage"
+              ]
+            },
+            "notes": [
+              "仅指有前置 Type-C 的 5.6 L 修订。机身不含脚垫与突出压条。",
+              "显卡按去掉挡片的 178 × 125 × 43 mm 判断，带挡片的 188 × 140 mm 不是卡身限值。",
+              "显卡反向安装，排线和供电插头另占空间。实际卡尾与交流端、隔热板均需核对。",
+              "Flex ATX 标称版型，165 mm 为试装参考。壳内肩、隔热板与紧固位置按图估计，余量小于 2 mm 不能确认实物可装。",
+              "未见原生冷排、40 mm 风扇和独立背仓。盘架为选配结构，须检查内存、线束和显卡。"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "example": {
+    "chassis": "cooj-mq5",
+    "caseProfile": "alloy",
+    "board": "asrock-b850i-lightning-wifi",
+    "cpu": "ryzen-5-9600x",
+    "memory": "kvr56u46bs8-16",
+    "count": 2,
+    "cooler": "deepcool-an400",
+    "gpu": "igame-rtx-5070-mini",
+    "psu": "enhance-enp-8345l",
+    "fan": "id-cooling-no-9215",
+    "fanSlot": "single",
+    "fans": [
+      {
+        "slot": "single",
+        "id": "id-cooling-no-9215",
+        "quarter": 0
+      }
+    ],
+    "riserMount": "standard",
+    "omitCard": true
+  }
+}

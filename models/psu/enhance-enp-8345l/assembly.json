@@ -1,0 +1,594 @@
+{
+  "name": "ENP-8345L",
+  "info": {
+    "size": [
+      165,
+      40.5,
+      81.5
+    ],
+    "factor": "Flex ATX",
+    "watts": 450,
+    "eps": 1,
+    "gpu16": 0,
+    "gpu16Ports": 0,
+    "gpu16Sockets": 0,
+    "shared8": 0,
+    "bodyCenter": [
+      0,
+      0,
+      0
+    ],
+    "rotors": [
+      {
+        "ids": [
+          "rotor"
+        ],
+        "center": [
+          71.8,
+          19,
+          0.25
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "sign": 1
+      }
+    ],
+    "envelopeBoxes": [
+      {
+        "id": "main",
+        "min": [
+          -61.5,
+          -40.75,
+          -20.25
+        ],
+        "max": [
+          82.5,
+          40.75,
+          20.25
+        ]
+      },
+      {
+        "id": "tray",
+        "min": [
+          -82.5,
+          -40.75,
+          -20.25
+        ],
+        "max": [
+          -61.5,
+          40.75,
+          -19.65
+        ]
+      },
+      {
+        "id": "lip",
+        "min": [
+          -82.5,
+          -21.3,
+          -19.89
+        ],
+        "max": [
+          -81.9,
+          21.3,
+          -16.87
+        ]
+      },
+      {
+        "id": "wall-a",
+        "min": [
+          -82.5,
+          -40.75,
+          -20.25
+        ],
+        "max": [
+          -61.3,
+          -40.15,
+          -7.86
+        ]
+      },
+      {
+        "id": "ear-a",
+        "min": [
+          -82.5,
+          -40.24,
+          -20.25
+        ],
+        "max": [
+          -80.7,
+          -21.15,
+          -7.7
+        ]
+      },
+      {
+        "id": "post-a",
+        "min": [
+          -78.24,
+          -37.42,
+          -19.65
+        ],
+        "max": [
+          -71.15,
+          -30.18,
+          -12.39
+        ]
+      },
+      {
+        "id": "wall-b",
+        "min": [
+          -82.5,
+          40.15,
+          -20.25
+        ],
+        "max": [
+          -61.3,
+          40.75,
+          -7.86
+        ]
+      },
+      {
+        "id": "ear-b",
+        "min": [
+          -82.5,
+          21.15,
+          -20.25
+        ],
+        "max": [
+          -80.7,
+          40.24,
+          -7.7
+        ]
+      },
+      {
+        "id": "post-b",
+        "min": [
+          -78.24,
+          30.18,
+          -19.65
+        ],
+        "max": [
+          -71.15,
+          37.42,
+          -12.39
+        ]
+      },
+      {
+        "id": "c14",
+        "min": [
+          82.5,
+          -38.3,
+          -18.3
+        ],
+        "max": [
+          85.5,
+          -13.9,
+          13.1
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "bus",
+        "min": [
+          -78.81,
+          15.69,
+          -14.495
+        ],
+        "max": [
+          -59.1,
+          18.31,
+          -12.875
+        ]
+      },
+      {
+        "id": "module",
+        "min": [
+          -80.881,
+          -39.281,
+          -16.515
+        ],
+        "max": [
+          -59.719,
+          39.281,
+          -14.484
+        ]
+      },
+      {
+        "id": "rating",
+        "min": [
+          -8.85499,
+          -38.285,
+          20.25
+        ],
+        "max": [
+          76.595,
+          -0.635,
+          20.355
+        ]
+      },
+      {
+        "id": "channel",
+        "min": [
+          15.57,
+          -0.385,
+          20.25
+        ],
+        "max": [
+          60.65,
+          14.325,
+          20.355
+        ]
+      },
+      {
+        "id": "qc",
+        "min": [
+          42.45,
+          40.75,
+          -8.365
+        ],
+        "max": [
+          78.65,
+          40.816,
+          11.64
+        ]
+      },
+      {
+        "id": "fan-screws",
+        "min": [
+          80.1,
+          0.2895,
+          -19.0305
+        ],
+        "max": [
+          83.44,
+          5.7105,
+          18.4405
+        ]
+      },
+      {
+        "id": "con3",
+        "min": [
+          -72.92525,
+          -36.337,
+          -17.698
+        ],
+        "max": [
+          -62.19475,
+          -26.263,
+          -1.78
+        ],
+        "outletAxis": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "con4",
+        "min": [
+          -72.92525,
+          -25.637,
+          -17.698
+        ],
+        "max": [
+          -62.19475,
+          -15.563,
+          -1.78
+        ],
+        "outletAxis": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "con5",
+        "min": [
+          -73.385,
+          -15,
+          -18.03
+        ],
+        "max": [
+          -62.2,
+          15.6,
+          -1.7
+        ],
+        "outletAxis": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "con6",
+        "min": [
+          -72.9,
+          18.675,
+          -18.04
+        ],
+        "max": [
+          -61.65,
+          37.525,
+          -1.7
+        ],
+        "outletAxis": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "acInlet": {
+      "id": "c14",
+      "at": [
+        85.5,
+        -26.1,
+        -2.6
+      ],
+      "earth": [
+        0,
+        -1,
+        0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "flange": [
+        31.4,
+        24.4,
+        3
+      ],
+      "cut": [
+        27.8,
+        20.3
+      ]
+    },
+    "mounts": [
+      [
+        82.5,
+        -36.4,
+        15.7
+      ],
+      [
+        82.5,
+        -25.5,
+        16.5
+      ],
+      [
+        82.5,
+        35,
+        15.7
+      ],
+      [
+        82.5,
+        35,
+        -16.4
+      ]
+    ],
+    "outlets": {
+      "con3": {
+        "role": "peripheral",
+        "at": [
+          -67,
+          -31.3,
+          -1.78
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "depth": 16.8,
+        "plug": [
+          10.1,
+          10.1
+        ],
+        "pitch": 4.2,
+        "grade": "observed",
+        "depthGrade": "inferred",
+        "electrical": false,
+        "source": "ue3, ue6"
+      },
+      "con4": {
+        "role": "peripheral",
+        "at": [
+          -67,
+          -20.6,
+          -1.78
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "depth": 16.8,
+        "plug": [
+          10.1,
+          10.1
+        ],
+        "pitch": 4.2,
+        "grade": "observed",
+        "depthGrade": "inferred",
+        "electrical": false,
+        "source": "ue3, ue6"
+      },
+      "con5": {
+        "role": "atx",
+        "at": [
+          -67,
+          0.3,
+          -1.7
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "depth": 16.8,
+        "plug": [
+          31.2,
+          10.1
+        ],
+        "pitch": 4.2,
+        "grade": "observed",
+        "depthGrade": "inferred",
+        "electrical": false,
+        "source": "ue3, ue6"
+      },
+      "con6": {
+        "role": "cpu-pcie",
+        "at": [
+          -68,
+          28.1,
+          -1.7
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          -1,
+          0,
+          0
+        ],
+        "depth": 15.3,
+        "plug": [
+          18.9,
+          9.41
+        ],
+        "pitch": 3,
+        "grade": "observed",
+        "depthGrade": "inferred",
+        "electrical": false,
+        "source": "ue3, ue6"
+      }
+    },
+    "cpuLead": {
+      "overallLength": 350,
+      "part": "con6",
+      "source": "https://www.uenorth.com/power/enp-8345l"
+    },
+    "atxLead": {
+      "overallLength": 300,
+      "part": "con5",
+      "source": "https://www.uenorth.com/power/enp-8345l"
+    },
+    "pcieLead": {
+      "overallLength": 350,
+      "part": "con6",
+      "source": "https://www.uenorth.com/power/enp-8345l",
+      "singles": 1,
+      "ports": [
+        "con6"
+      ]
+    },
+    "sataPlugs": 2,
+    "molex": 2,
+    "sataLead": {
+      "overallLength": 500,
+      "part": "con3",
+      "source": "https://www.uenorth.com/power/enp-8345l",
+      "lengths": [
+        350,
+        150
+      ],
+      "count": 1,
+      "pins": 4,
+      "parts": [
+        "con3",
+        "con4"
+      ]
+    },
+    "cableInventory": [
+      {
+        "role": "atx",
+        "qty": 1,
+        "device": "20+4",
+        "segments": [
+          300
+        ],
+        "parts": [
+          "con5"
+        ],
+        "source": "https://www.uenorth.com/power/enp-8345l"
+      },
+      {
+        "role": "eps",
+        "qty": 1,
+        "device": "4+4",
+        "segments": [
+          350
+        ],
+        "parts": [
+          "con6"
+        ],
+        "source": "https://www.uenorth.com/power/enp-8345l"
+      },
+      {
+        "role": "pcie",
+        "qty": 1,
+        "device": "6+2",
+        "segments": [
+          350
+        ],
+        "parts": [
+          "con6"
+        ],
+        "source": "https://www.uenorth.com/power/enp-8345l"
+      },
+      {
+        "role": "sata",
+        "qty": 1,
+        "device": "2 × SATA",
+        "segments": [
+          350,
+          150
+        ],
+        "parts": [
+          "con3",
+          "con4"
+        ],
+        "source": "https://www.uenorth.com/power/enp-8345l"
+      },
+      {
+        "role": "pata",
+        "qty": 1,
+        "device": "2 × Peripheral",
+        "segments": [
+          350,
+          150
+        ],
+        "parts": [
+          "con3",
+          "con4"
+        ],
+        "source": "https://www.uenorth.com/power/enp-8345l"
+      }
+    ],
+    "source": "https://www.uenorth.com/power/enp-8345l",
+    "note": "黑色全模组版，UENORTH 四座线束。钢壳 165 × 81.5 × 40.5 mm，模组板下沉，沿铭牌面法向出线。C14 法兰另占约 3 mm。安装孔与台阶取自照片，底面、内构、插头长度、风扇叶型及旋向为推定，功率图只说明功能，不能据此接线。原配显卡端仅一路 PCIe 6+2。"
+  }
+}

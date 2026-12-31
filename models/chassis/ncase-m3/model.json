@@ -1,0 +1,32 @@
+{
+  "schema": "partscope/model@1",
+  "id": "ncase-m3",
+  "version": "1.0.0",
+  "name": "M3",
+  "brand": "NCASE",
+  "category": "chassis",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "9915246926f7d5880cf65ff0cab8cb78842a1977f33ebdd5d40d648ddf4fcb45",
+    "cover.webp": "c0753bd9f47dfc6cf65e54e2f975c7cb1892edf035fd9eaa444e3d579e522ad5",
+    "credits.json": "d2affd6ab6685c2c859cd536d8ca26a61e1ab18ee73124823efa58e1d9b47700",
+    "fit.glb.br": "91eb6605ca15e4a549b4cfc628b26c07504e76a3c7f7217b408152e1e9d2a9c5",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "1161f5db9573fad19cfc9b8d350f0fda5b581660db1bc71d1645e274993ec476",
+    "product.glb.br": "91eb6605ca15e4a549b4cfc628b26c07504e76a3c7f7217b408152e1e9d2a9c5",
+    "product.json": "3664ca4cb00ee14b56e7e0e79cb065f577595709752e22cbbbb658f28d40ec8d",
+    "sources.json": "b020f14c375ac250d252cc23233629a2054ad03feb5f8d0cbde09b6dbe717fc9",
+    "viewer.json": "447e005736d1c24b8ef0b95beb7122f4762a83c2d19f66ebd81731f9e55e6495"
+  }
+}

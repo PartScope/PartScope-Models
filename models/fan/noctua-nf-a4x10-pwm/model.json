@@ -1,0 +1,33 @@
+{
+  "schema": "partscope/model@1",
+  "id": "noctua-nf-a4x10-pwm",
+  "version": "1.0.0",
+  "name": "NF-A4x10 PWM",
+  "brand": "Noctua",
+  "category": "fan",
+  "scope": "public",
+  "adapter": "workbench",
+  "order": 10000,
+  "entries": {
+    "catalog": "product.json",
+    "geometry": "product.glb",
+    "cover": "cover.webp",
+    "sources": "sources.json",
+    "assembly": "assembly.json",
+    "viewer": "viewer.json",
+    "fit": "fit.glb"
+  },
+  "sha256": {
+    "assembly.json": "a7bf7007317cd5c85f08d2da3f0b868d5686f26712daad66f271a875a1d57729",
+    "cover.webp": "ff9fe267753ef5ee816cc59725fec5ad6ac8aa0280c6103832aa1dbf1ab096bb",
+    "credits.json": "bca6076c27c31d080798492ce5a670820fc19d54a38027e5ff83bcbcb805fb1f",
+    "fit.glb.br": "42870cf5e8bf0d7cf0b244400c68ae5af8a84c4c1d8e85c8efc7881ab90c1917",
+    "licenses/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "licenses/NOTICE.txt": "9c4ff3f5ac345e791ce07ec7f1fb2a5025599a1fe4d4be8d58370a3cf69d9d4b",
+    "product.glb.br": "42870cf5e8bf0d7cf0b244400c68ae5af8a84c4c1d8e85c8efc7881ab90c1917",
+    "product.json": "00d5eb6dd1a85bd6269f694d023aec1a8c98465e18ef9a9338d09358a8d8f1ac",
+    "sources.json": "3d34f9f8f2896598e0b4269fe401d8109ae08c8ad10c25543098a3b1a7be941e",
+    "vendor.webp": "d4071dfd6c9e36395b5e78ec405b0f0d8b9415b244007cd62eab702c8c231693",
+    "viewer.json": "ae8556715025f170fbd36daff3cff4b6ebbbdf63e45e1c1c87ce1310a405f75e"
+  }
+}
