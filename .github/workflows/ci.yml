@@ -10,7 +10,12 @@ concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  verify:
+  test:
+    strategy:
+      matrix:
+        suite: [catalog, packages]
+    env:
+      PARTSCOPE_APP: application
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -29,24 +34,31 @@ jobs:
           path: application
           persist-credentials: false
       - run: npm ci --prefix application --no-audit --no-fund
-      - name: Verify packages, cloud reader and installed models
-        shell: bash
+      # Give the software-rendered browser its own runner, separate from ZIP compression.
+      - if: matrix.suite == 'catalog'
+        run: npm run verify
+      - if: matrix.suite == 'catalog'
+        run: npm run build:cloud
+      - if: matrix.suite == 'catalog'
+        name: Load the staged registry in Chrome and reload offline
+        run: node tests/reader.mjs
+      - if: matrix.suite == 'catalog'
+        run: npm run test:contract
+      - if: matrix.suite == 'packages'
+        run: npm run bundle
         env:
-          PARTSCOPE_APP: application
           PARTSCOPE_BUNDLE_JOBS: 2
-        run: |
-          set -euo pipefail
-          # Each chain owns its outputs. The reader builds dist-public, and the
-          # installation uses a separate temporary library. Keep one large checkout.
-          (npm run bundle && npm run test:installed) &
-          packages=$!
-          (npm run build:cloud && node tests/reader.mjs) &
-          registry=$!
-          (npm run verify && npm run test:contract) &
-          contracts=$!
+      - if: matrix.suite == 'packages'
+        run: npm run test:installed
 
-          failed=0
-          for pid in "$packages" "$registry" "$contracts"; do
-            wait "$pid" || failed=1
-          done
-          exit "$failed"
+  # The branch rule requires this exact check name. Never skip it on a failed matrix.
+  verify:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require every suite to pass
+        env:
+          RESULT: ${{ needs.test.result }}
+        run: test "$RESULT" = success
