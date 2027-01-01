@@ -50,6 +50,16 @@
       "TechPowerUp · GB202 裸片",
       "https://www.techpowerup.com/331657/nvidia-gb202-blackwell-die-exposed-shows-the-massive-24-576-cuda-core-configuration",
       "依据公开同芯片分析绘制功能分组，未嵌入照片。"
+    ],
+    [
+      "4Gamers · Founders Edition 开箱特写",
+      "https://www.4gamers.com.tw/news/detail/69704/nvidia-geforce-rtx-5090-founders-edition-unboxing",
+      "图 24 和 25 为斜边与背盖的 RTX 5090，图 27 为 NVIDIA 眼形和字标，图 28 为 GEFORCE RTX 透光字。"
+    ],
+    [
+      "Club386 · 同版近照",
+      "https://www.club386.com/nvidia-geforce-rtx-5090-founders-edition-unboxing-and-first-look/",
+      "对照双面 X 框的斜切面、背盖字重与侧面字标位置。"
     ]
   ],
   "notes": "NVIDIA GeForce RTX 5090 Founders Edition，PG144A。卡身 304 × 137 mm，按双槽和同版侧面图估厚约 40 mm。折耳、挡片下舌另计。以同版正反照固定孔、卡边及标称长度配准。斜置电源座、三块电路板、双贯穿散热器和可拆饰框按拆解顺序分层。供电相数据评测标注，未追踪电气网络。隐藏扇叶背面、电机与排线、导热层厚度、孔位、管道弯折和多数小件有估计。封装批次、唯一标识及刻蚀测试码省略。拆解视图将风扇扁线在弯折处分段展示。芯片架构页为逻辑示意。",
@@ -57,7 +67,7 @@
   "adapter": "workbench",
   "review": {
     "parts": 98,
-    "triangles": 2174528,
+    "triangles": 2191440,
     "materials": 107,
     "grades": {
       "verified": 7,
@@ -67,6 +77,18 @@
     "thumbnail": {
       "recipe": "studio-2",
       "renderer": "webgl"
+    },
+    "exteriorLettering": {
+      "revision": "1.0.5",
+      "observed": "NVIDIA gallery and 4Gamers close-ups 24, 25, 27 and 28. Rounded GEFORCE RTX light windows, lighter numerals alongside RTX, and a recessed eye and wordmark on the opposing diagonal.",
+      "datum": "Fitted to the existing PG144A frame and 304 mm body. Original component transforms, card edge and bracket retained.",
+      "estimatesMm": {
+        "frontRecess": 0.052,
+        "rearRecess": 0.048,
+        "backCoverRecess": 0.094,
+        "lightGuideRise": 1.902
+      },
+      "basis": "Letter outlines and alignment are photo-derived. Depths, chamfers, diffuser construction and finishes are visual estimates."
     }
   }
 }
