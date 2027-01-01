@@ -8,7 +8,7 @@ Third-party parts retain their own terms, including the KiCad library exception 
 
 Verify inferred dimensions, internal details and fit assumptions against manufacturer documentation. A preview is unsuitable as a fabrication drawing or safety certification.
 
-The cover and examples use renders by PartScope contributors under [CC BY-SA 4.0](LICENSE). The cover pairs the [A140](models/fan/masterfan-a140/) and [A120 GOLD](models/fan/masterfan-a120-gold/) in a new layout. Screenshots show the [NH-C14S](models/cooler/nh-c14s/) in exploded view and the [MB218E5P-B](models/bay/icydock-mb218e5p-b/) loaded with drives.
+README artwork © PartScope contributors · [CC BY-SA 4.0](LICENSE). These [PartScope renders](https://github.com/PartScope/PartScope/tree/fdce383a5957c30c6d1d5857ad87a13765b539ad) use custom lighting, framing, captions and crops of the tray picker. The cover keeps studio lighting on for the exploded [NH-C14S](models/cooler/nh-c14s/). The examples show the [T1 Reference](models/chassis/formd-t1-reference/) with the [cooler’s example parts list](models/cooler/nh-c14s/assembly.json), and the [MB218E5P-B](models/bay/icydock-mb218e5p-b/) with eight [D7-PS1010 drives](models/ssd/solidigm-d7-ps1010-e1s/).
 
 ---
 
@@ -22,4 +22,4 @@ PartScope contributors 发布的原创几何、配方、装配数据、渲染预
 
 未实测的尺寸、内部结构与安装推断须对照原厂资料核实。请勿将预览结果直接用作加工图纸或安全认证。
 
-封面和示例使用 PartScope contributors 按 [CC BY-SA 4.0](LICENSE) 发布的模型渲染。封面将 [A140](models/fan/masterfan-a140/) 与 [A120 GOLD](models/fan/masterfan-a120-gold/) 重新排版。截图展示 [NH-C14S](models/cooler/nh-c14s/) 拆解及 [MB218E5P-B](models/bay/icydock-mb218e5p-b/) 装盘。
+README 配图由 PartScope contributors 按 [CC BY-SA 4.0](LICENSE) 共享，重新布光、取景、排版并裁取托盘试装界面。封面在 [NH-C14S](models/cooler/nh-c14s/) 拆解时保留影棚灯光。示例展示 [T1 Reference](models/chassis/formd-t1-reference/) 的[试装方案](models/cooler/nh-c14s/assembly.json)，以及装满八块 [D7-PS1010](models/ssd/solidigm-d7-ps1010-e1s/) 的 [MB218E5P-B](models/bay/icydock-mb218e5p-b/)。
