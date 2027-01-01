@@ -37,7 +37,7 @@
   "adapter": "workbench",
   "review": {
     "parts": 91,
-    "triangles": 6398200,
+    "triangles": 6398680,
     "materials": 37,
     "grades": {
       "verified": 0,
@@ -47,6 +47,23 @@
     "thumbnail": {
       "recipe": "studio-2",
       "renderer": "webgl"
+    },
+    "crossbar": {
+      "revision": "T1 Sandwich v2.1",
+      "part": "riser-bar",
+      "observed": "The side rib opens toward the two riser pillars. See FormD V8 p. 11 and the PCIe riser assembly photos in EIGA’s 5090 air build.",
+      "datum": "Unshifted chassis origin in mm, X along the beam and Y upward. Centered on the existing riser bores.",
+      "centersXmm": [
+        -124.48,
+        -16.32
+      ],
+      "estimatesMm": {
+        "width": 8,
+        "depth": 3,
+        "insideRadius": 0.81,
+        "edgeRadius": 0.22
+      },
+      "basis": "Width scaled from the manual. Depth and radii are fitted estimates, not machining specifications."
     }
   }
 }
